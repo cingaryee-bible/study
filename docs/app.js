@@ -491,10 +491,12 @@ function unlock(){
  return newItems
 }
 function postage(b){
+ const collected=got(bookId(b))
  const j=featured.indexOf(b),k=j<0?others.indexOf(b):j,size=j<0?4:2
  const sheet=j<0?'cats'+Math.floor(k/16):'companions'
  const pos=p=>100*p/(size-1)+'%'
- return '<span class="ticket '+(got(bookId(b))?'inked':'waiting')+'"><span class="portrait" style="background-image:url('+sheet+'.webp);background-size:'+size*100+'%;background-position:'+pos(k%size)+' '+pos(Math.floor(k/size)%size)+'"></span><span class="caption">'+b+'</span></span>'
+ const artStyle=collected?' style="background-image:url('+sheet+'.webp);background-size:'+size*100+'%;background-position:'+pos(k%size)+' '+pos(Math.floor(k/size)%size)+'"':''
+ return '<span class="ticket '+(collected?'inked':'waiting')+'"><span class="portrait"'+artStyle+'></span><span class="caption">'+b+'</span></span>'
 }
 const colors=['#96512d','#286879','#487342','#9d3f43','#624886']
 function seal(name,top,bottom,color){

@@ -18,6 +18,19 @@ assert.equal(illustrated.length,72)
 assert.equal((bag().match(/ silhouette/g)||[]).length,72)
 assert.equal((guideShelf().match(/ silhouette/g)||[]).length,72)
 const beforePreview=JSON.stringify(state)
+assert.equal(canon.length,66)
+for(const b of canon){
+ const i=bookId(b),locked=postage(b)
+ assert(locked.includes('ticket waiting')&&locked.includes(b)&&!locked.includes('background-image'),b)
+ assert(stampGrid([b]).includes(locked))
+ gift(i)
+ assert(dialog.innerHTML.includes(locked)&&dialog.innerHTML.includes('主讀經文'),b)
+ assert.equal(JSON.stringify(state),beforePreview)
+ state.prizes.push(i)
+ assert(postage(b).includes('ticket inked')&&postage(b).includes('background-image:url('),b)
+ assert(stampPair(b).includes(postage(b)))
+ state.prizes.pop()
+}
 for(const i of illustrated){
  assert(drawGift(i).includes(' silhouette'),rewards[i][0])
  dialog.innerHTML=''
