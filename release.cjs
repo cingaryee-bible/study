@@ -1,3 +1,4 @@
+require('./test/introductions.cjs')
 // Run before packaging. Include reader content so text-only releases refresh open sessions too.
 const fs=require('node:fs'),{createHash}=require('node:crypto')
 const base='docs/',read=p=>fs.readFileSync(base+p,'utf8')

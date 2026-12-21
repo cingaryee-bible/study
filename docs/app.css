@@ -178,3 +178,9 @@ header .account{flex:none;border-radius:22px}
 .identity.paused .avatar:after{content:"!";background:var(--amber)}
 .identity small{display:block;font-size:11px;font-weight:600;color:inherit}
 @media(max-width:350px){header .brand{font-size:16px}.identity{gap:4px;padding-right:8px}}
+
+.intro-link{display:flex;align-items:center;width:100%;gap:.75rem;text-align:left;background:#edf5ef;color:#235951;border:1px solid #c4dcd2;border-radius:15px;padding:13px 16px;margin:.7rem 0;font-size:1rem;line-height:1.5;font-weight:650}
+.intro-link>span{flex:1}
+.intro-link small{display:block;color:#49655e;font-size:.84rem;font-weight:400}
+.intro-link .ico{width:1.65rem;height:1.65rem}
+.intro-link:hover,.intro-link:focus-visible{background:#dbeee7}

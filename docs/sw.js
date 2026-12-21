@@ -1,4 +1,4 @@
-const release='83b568a4ea835b62'
+const release='3cb29ec4f63ce718'
 const version='journal-shell-'+release,pin='study-genesis-pinned-1',recent='study-recent-1'
 const shell=['pals/reader.webp','pals/guide.webp','pals/garden.webp','pals/travel.webp','pals/shepherd.webp','pals/scribe.webp','pals/lake.webp','pals/singer.webp','pals/letter.webp','pals/trailcat.webp','pals/priestcat.webp','pals/scoutcat.webp','pals/scrollcat.webp','pals/horncat.webp','pals/valorcat.webp','pals/gleanercat.webp','pals/boycat.webp','pals/courtcat.webp','pals/taxcat.webp','pals/disciplecat.webp','pals/gatecat.webp','pals/craftcat.webp','pals/marketcat.webp','pals/vinecat.webp','pals/seedcat.webp','pals/prophetcat.webp','pals/starcat.webp','pals/deercat.webp','pals/oilcat.webp','pals/figcat.webp','pals/lilycat.webp','pals/sailcat.webp','companions.webp','cats0.webp','cats1.webp','cats2.webp','cats3.webp','./index.html','app.css','app.js','art.js','plan.js','route.js','cloud.js','updates.js','app.webmanifest','icon-180.png','icon-192.png','icon-512.png']
 const entry=new URL('./index.html',self.registration.scope).href
@@ -58,7 +58,7 @@ async function reading(r){
 self.addEventListener('fetch',e=>{
  const r=e.request,u=new URL(r.url)
  if(r.method!=='GET'||!u.href.startsWith(self.registration.scope))return
- const path=u.href.slice(self.registration.scope.length).split('?')[0]
+ const path=u.href.slice(self.registration.scope.length).split(/[?#]/)[0]
  if(path.startsWith('study/')){e.respondWith(reading(r));return}
  if(!path||path==='index.html'||shell.includes(path)){
   e.respondWith((async()=>{
