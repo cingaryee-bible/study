@@ -66,6 +66,20 @@ for(let i=0;i<4;i++){
 assert.equal(all[28].name,'馬可福音導論');assert.equal(all[29].name,'馬可福音 1:1–13')
 assert.deepEqual([29,52,53,70,71,95].map(dayOf),[49,72,101,118,130,154])
 assert.equal(all[154].book,'出埃及記')
+// Day numbers and legacy Genesis IDs diverge. Always use the canonical route order.
+state.last=all[118].id
+state.done[state.last]=today
+for(const d of all){
+ if(d.day===119)continue
+ assert.equal(focus().day,d.day)
+ state.done[d.id]=today
+}
+assert.equal(focus().day,1);assert(home().includes('重溫研讀'))
+delete state.done[all[28].id]
+assert.equal(focus().day,29)
+const savedData=data;data=[lesson(all[118].id)]
+assert(home().includes('data-a="read:10029"'))
+data=savedData;state=initial()
 state.start='2027-01-01'
 assert.equal(at('2027-01-29').book,'馬可福音')
 assert.equal(at('2027-02-18').id,29)

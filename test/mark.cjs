@@ -11,6 +11,16 @@ for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileS
 vm.runInContext(`
 data=src;loaded=true
 assert.equal(state.positions,undefined)
+// Jump to James and return without completing anything.
+go('today');go('read',10119);act('return')
+assert.equal(page,'today');assert.equal(state.last,10119);assert.equal(focus().day,1)
+assert(home().includes('data-a="read:1"'));assert(!home().includes('data-a="read:10119"'))
+assert(itinerary().includes('data-a="read:1"'));assert(journal().includes('data-a="edit:1"'))
+state.start=today;state.done[10119]=today
+assert.equal(focus().day,1);assert(home().includes('data-a="read:1"'))
+state.done[1]=today;assert.equal(focus().day,2);assert(home().includes('data-a="read:2"'))
+delete state.done[1];assert.equal(focus().day,1)
+state=initial();location.hash='#mark'
 assert.equal(validate({...state,positions:{1:999}}).positions,undefined)
 routing(true)
 assert.equal(lib,3)

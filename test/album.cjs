@@ -32,8 +32,10 @@ for(let k=0;k<8;k++){
  selected=all[s.end-1].id
  assert(article().includes('class="soft crossing"'))
  assert(article().includes('read:'+all[s.end].id+'"'))
- state.last=all[s.start-1].id
- assert(journey().includes('read:'+state.last+'"'))
+ state.last=selected
+ for(const d of all.slice(0,s.start-1))state.done[d.id]=today
+ assert.equal(focus().day,s.start)
+ assert(journey().includes('read:'+all[s.start-1].id+'"'))
 }
 for(const b of canon){
  state=initial()
@@ -131,6 +133,9 @@ assert.equal(bag().split(' silhouette').length-1,30)
 cat=4
 assert.equal(bag().split(' silhouette').length-1,90)
 state.last=30
+assert(itinerary().includes('pals/guide.webp'))
+for(const d of all.slice(0,dayOf(30)-1))state.done[d.id]=today
+assert.equal(focus().id,30)
 assert(itinerary().includes(' silhouette'))
 mode=1
 assert(journey().includes('travel-locked'))
