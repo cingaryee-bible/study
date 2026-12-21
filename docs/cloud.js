@@ -29,6 +29,23 @@ async function startLogin(){
   response_type:'code',access_type:'offline',prompt:'consent select_account',state:nonce,code_challenge:challenge,code_challenge_method:'S256'
  }))
 }
+let checkingAccount=false,syncPaused=false
+function accountStatus(){
+ if(blocked)return ['pending','待確認','尚未合併']
+ if(checkingAccount)return ['checking','連接中','']
+ if(!linked)return ['guest','訪客','']
+ if(syncPaused||window.navigator?.onLine===false)return ['paused','已登入','同步暫停']
+ return ['signed','已登入','']
+}
+function paintAccount(){
+ const button=head?.querySelector?.('.account')
+ if(!button)return
+ const [kind,label,detail]=accountStatus()
+ if(button.getAttribute?.('data-status')===kind)return
+ button.setAttribute('data-status',kind)
+ button.setAttribute('aria-label',[label,detail,'設定及備份'].filter(Boolean).join('，'))
+ button.innerHTML='<span class="identity '+kind+'"><span class="avatar">'+icon('user')+'</span><span>'+label+(detail?'<small>'+detail+'</small>':'')+'</span></span>'
+}
 function cloudPanel(){
  if(!window.GOOGLE_CLIENT_ID)return '<h3>Google 同步</h3>'+txt('請在 <a href="https://study.cingaryee.com/">正式網站</a> 連接 Google。')
  if(blocked)return txt('等待確認，尚未上傳。')+pair(btn('disconnect','取消連接','btn'),btn('review','查看合併','primary'))
@@ -36,6 +53,7 @@ function cloudPanel(){
  return '<h3>Google 雲端同步</h3>'+txt(detail)+(cloudLabel?txt(cloudLabel,'accent'):'')+(linked?pair(btn('sync','立即同步','primary'),btn('disconnect','登出並停止同步','btn')):btn('google','連接 Google','primary wide'))
 }
 function refreshPanel(){
+ paintAccount()
  const box=dialog.open&&$('#cloud-panel')
  if(box)box.innerHTML=cloudPanel()
 }
@@ -92,6 +110,7 @@ async function restoreDevice(localId){
 }
 function forget(reason,remove=true){
  const prior=device
+ checkingAccount=false;syncPaused=false
  sessionNumber++;clearTimeout(cloudTimer);cloudTimer=null;waiting=false;delayedRead=false
  bearer='';expires=0;device=null;cloudFile='';cloudStamp='';baseline=null;linked=false;blocked=false;cloudData=null;cloudLabel=reason
  if(prior&&remove){
@@ -228,6 +247,7 @@ async function syncDrive(n){
   checkSession(n)
   baseline=snapshot;cloudFile=file;cloudStamp=stamp
  }
+ syncPaused=false
  cloudLabel='已同步 · '+new Date().toLocaleTimeString('zh-HK')
  if($('#notice')?.textContent?.startsWith('雲端同步'))warning('')
 }
@@ -241,6 +261,7 @@ async function cloudAction(a){
  if(a==='sync'&&(!linked||blocked)||a==='cloudMerge'&&!blocked)return
  const n=sessionNumber
  writing=true
+ if(a==='connect'||a==='google'){checkingAccount=true;paintAccount()}
  try{
   if(a==='google'){
    if(localStorage.getItem(deviceKey)){cloudLabel='請重新開啟手帳以恢復此裝置的連線。';return}
@@ -260,6 +281,7 @@ async function cloudAction(a){
   if(a==='restore'){
    const localId=localStorage.getItem(deviceKey)
    if(!localId)return
+   checkingAccount=true;paintAccount()
    const saved=await restoreDevice(localId)
    const base=await deviceStore('get','base:'+localId)
    checkSession(n)
@@ -294,23 +316,28 @@ async function cloudAction(a){
    forget(msg);warning('雲端同步暫停。'+msg)
    if(a==='connect'||a==='cloudMerge'||a==='google')settings()
   }else{
-   cloudLabel='尚未同步，連線後會自動重試。'
+   syncPaused=true;cloudLabel='尚未同步，連線後會自動重試。'
    if(e.message!=='storage')warning('雲端同步未完成，本機紀錄已保留，稍後會自動重試。')
   }
  }finally{
-  writing=false;refreshPanel()
+  checkingAccount=false;writing=false;refreshPanel()
   if(waiting){waiting=false;cloudQueue()}
  }
 }
 function beginCloud(){
  if(!window.GOOGLE_CLIENT_ID||localReadFailed)return
  dialog.addEventListener('close',()=>{if(delayedRead){delayedRead=false;cloudQueue(0)}})
+ window.addEventListener('offline',()=>{if(linked){syncPaused=true;paintAccount()}})
  window.addEventListener('online',()=>cloudQueue(0))
  window.addEventListener('pageshow',()=>cloudQueue(0))
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)cloudQueue(0)})
  window.addEventListener('storage',e=>{
   if(e.key===key&&e.newValue&&!editingNote()){
    try{if(absorbTab()&&page&&page!=='read'&&!dialog.open&&!$('#qnotes')?.value&&!$('#search')?.value)update()}catch{}
+  }
+  if(e.key===deviceKey&&e.newValue&&!device&&!writing){
+   cloudAction('restore')
+   return
   }
   if((e.key===deviceKey||e.key===null)&&device&&e.newValue!==device.localId){
    forget('連線已在其他分頁變更。請重新開啟手帳。',false)

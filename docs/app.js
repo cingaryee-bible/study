@@ -170,8 +170,8 @@ function draw(){
  const read=page==='read'
  $('#shell').classList.toggle('reader',read)
  head.className=''
- head.innerHTML=read?`${btn('return','〈 '+names[pages.indexOf(back)])}<strong>Day ${pad(dayOf(selected))}</strong><div>${btn('size','Aa')}${btn('edit:'+selected,icon('pencil'))}${btn('star:'+selected,bookmark(selected))}</div><span id="track"></span>`:`${btn('today',icon('face')+'我的讀經手帳','brand')}${btn('settings',icon('user'))}`
- if(!read)head.lastChild.setAttribute('aria-label','設定及備份')
+ head.innerHTML=read?`${btn('return','〈 '+names[pages.indexOf(back)])}<strong>Day ${pad(dayOf(selected))}</strong><div>${btn('size','Aa')}${btn('edit:'+selected,icon('pencil'))}${btn('star:'+selected,bookmark(selected))}</div><span id="track"></span>`:`${btn('today',icon('face')+'我的讀經手帳','brand')}${btn('settings','','account')}`
+ if(!read)paintAccount()
  else{$('[data-a="size"]').setAttribute('aria-label','字體大小');head.querySelector('[data-a^="edit"]').setAttribute('aria-label','寫筆記');head.querySelector('[data-a^="star"]').setAttribute('aria-label','收藏本篇')}
  nav.innerHTML=pages.map((p,i)=>`<button data-a="${p}" ${page===p?'aria-current="page"':''}>${icon(icons[i])}${names[i]}</button>`).join('')
  main.innerHTML=({today:home,read:article,bible:library,journey,bag,notes:journal})[page]()

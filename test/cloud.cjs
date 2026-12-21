@@ -30,14 +30,17 @@ function browser(){
  const db=new Map(),local=new Map(),session=new Map()
  const storage=m=>({getItem:k=>m.get(k)||null,setItem:(k,v)=>m.set(k,v),removeItem:k=>m.delete(k)})
  function open(){
-  const mock={location:{origin:'https://study.cingaryee.com'},addEventListener(){},querySelector(){return {addEventListener(){}}},querySelectorAll(){return []}}
+  const badge={setAttribute(k,v){this[k]=v},getAttribute(k){return this[k]}}
+  const header={addEventListener(){},querySelector:s=>s==='.account'?badge:null}
+  const mock={location:{origin:'https://study.cingaryee.com'},addEventListener(){},querySelector(s){return s==='header'?header:{addEventListener(){}}},querySelectorAll(){return []}}
   const ctx=vm.createContext({window:mock,document:mock,history:{},localStorage:storage(local),sessionStorage:storage(session),
    setTimeout(){return 1},clearTimeout(){},crypto:webcrypto,fetch,TextEncoder,TextDecoder,AbortSignal,console,
    store:async(op,id,v)=>op==='get'?structuredClone(db.get(id)):op==='delete'?db.delete(id):db.set(id,structuredClone(v))})
   for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
   const run=s=>vm.runInContext(s,ctx)
   run("modal=close=settings=update=warning=()=>{};deviceStore=store;loginResult={code:'test',verifier:'v'}")
-  return {run,act:a=>run("cloudAction('"+a+"')")}
+  run('paintAccount()')
+  return {run,badge,act:a=>run("cloudAction('"+a+"')")}
  }
  return {open,db,local}
 }
@@ -46,14 +49,27 @@ async function test(){
  let first=a.open(),second=b.open()
  first.run("state.notes[1]={lines:['本機','','',''],mode:0,time:1};state.done[2]=today;save()")
  assert.match(first.run('cloudPanel()'),/連接 Google/)
- await first.act('connect')
+ assert.match(first.badge.innerHTML,/訪客/)
+ assert.equal(first.badge['aria-label'],'訪客，設定及備份')
+ const login=first.act('connect')
+ assert.match(first.badge.innerHTML,/連接中/)
+ await login
+ assert.equal(first.badge['data-status'],'pending')
+ assert.match(first.badge.innerHTML,/待確認/)
+ assert.doesNotMatch(first.badge.innerHTML,/已登入/)
  assert.equal(writes,0);assert.equal(a.db.size,0)
  assert.match(first.run('cloudPanel()'),/查看合併/)
  await first.act('review');await first.act('cloudMerge')
+ assert.equal(first.badge['data-status'],'signed')
+ assert.match(first.badge.innerHTML,/已登入/)
  assert.equal(writes,1);assert.equal(a.db.size,2)
  assert(!JSON.stringify([...a.local]).includes('secret-ticket'))
  assert(!JSON.stringify([...a.db]).includes('secret-ticket'))
- first=a.open();await first.act('restore')
+ first=a.open()
+ const resume=first.act('restore')
+ assert.match(first.badge.innerHTML,/連接中/)
+ await resume
+ assert.equal(first.badge['data-status'],'signed')
  assert.equal(first.run('linked'),true)
  assert.equal(refreshes,1);assert.equal(writes,1)
  second.run('state.done[4]=today;save()')
@@ -61,7 +77,9 @@ async function test(){
  await second.act('cloudMerge')
  assert(second.run('done(2)&&done(4)'));assert.equal(writes,2)
  fail=true;await first.act('sync');assert.equal(first.run('cloudStamp'),'1');assert.equal(writes,2)
+ assert.equal(first.badge['aria-label'],'已登入，同步暫停，設定及備份')
  fail=false;await first.act('sync');assert(first.run('done(4)'));assert.equal(writes,2)
+ assert.equal(first.badge['data-status'],'signed')
  first.run("state.notes[1].lines[0]='新版本';delete state.done[2];save()")
  await first.act('sync')
  second.run("state.notes[1].lines[0]='另一部裝置';state.notes[1].lines[2]='禱告';save()")
@@ -78,10 +96,12 @@ async function test(){
  second.run('dialog.open=false');await second.act('sync');assert.equal(second.run('state.notes[1].lines[0]'),'修訂')
  once=true;await first.act('sync');assert(first.run('linked'));assert.equal(refreshes,2)
  await second.act('disconnect')
+ assert.equal(second.badge['data-status'],'guest')
  assert.equal(b.db.size,0);assert(!b.local.has('journal:linked-device'))
  second=b.open();await second.act('restore');assert(!second.run('linked'))
  assert(second.run('done(4)'));assert(!second.run('done(2)'))
  expired=true;revoked=true;await first.act('sync')
+ assert.equal(first.badge['data-status'],'guest')
  assert.equal(first.run('bearer'),'');assert.equal(first.run('linked'),false);assert.equal(a.db.size,0)
  console.log('PASS: first consent, encrypted device storage, reopen, refresh, two-way sync, edits, conflict, retry, expiry and sign-out')
 }
