@@ -18,12 +18,15 @@ const psalmItems=all.filter(isPsalmStudy)
 const vols=[
  ['exodus','出埃及記','EXO','出',[8,10,12]],
  ['hebrews','希伯來書','HEB','來',[11,14]],
- ['leviticus','利未記','LEV','利',[13]]
+ ['leviticus','利未記','LEV','利',[13,15]],
+ ['numbers','民數記','NUM','民',[16,18]],
+ ['deuteronomy','申命記','DEU','申',[19,21]],
+ ['joshua','約書亞記','JOS','書',[22]]
 ].map(([slug,name,code,abbr,steps],i)=>({slug,name,code,abbr,steps,lib:i+6,items:all.filter(l=>steps.includes(l.segment))}))
 const volume=l=>vols.find(v=>v.name===l?.book&&v.steps.includes(l.segment))
 const volProgress=v=>v.items.filter(l=>done(l.id)).length+' / '+v.items.length
 const volLinks=()=>vols.map(v=>btn(v.slug,v.name+' · '+volProgress(v)+' 篇　›','btn wide top')).join('')
-const newPins=[false,false,false,false]
+const newPins=Array(vols.length+3).fill(false)
 const psalmDone=()=>psalmItems.filter(l=>done(l.id)).length
 const studyNumber=l=>isPsalmStudy(l)?'選讀第 '+l.no+' 日':'第 '+l.no+' 篇'
 const deep=l=>!!(volume(l)||isPsalmStudy(l)||l?.gen||l?.book==='馬可福音'||l?.book==='雅各書')
@@ -42,7 +45,7 @@ function fullRoute(){
  '<section class="soft atlas">'+row('<h2>'+yearLabels[i]+'</h2>','<b>'+read+' / 365</b>')+
  txt('Day '+(from+1)+'–'+(from+365)+'　·　全程 1,460 日，66 卷')+
  '<div class="bar"><div style="width:'+100*read/365+'%"></div></div>'+
- txt('第 1–254 日均有完整研讀。從創世記到希伯來書第十三章，途中穿插馬可福音、詩篇和雅各書，並讀完出埃及記和利未記首十六章。其餘日子可按分段讀經、默想和寫手帳。','muted gap')+
+ txt('第一年 365 日均有完整研讀。從創世記到約書亞記，穿插馬可福音、雅各書、希伯來書及四組詩篇。其餘日子可按分段讀經、默想和寫手帳。','muted gap')+
  '<form id="jump" class="row"><label for="dayNumber">Day</label><input id="dayNumber" type="number" min="1" max="1460" required inputmode="numeric" placeholder="1–1460"><button type="submit" class="btn">前往</button></form></section>'+
  route.segments.map((s,j)=>{
   if(s.start<=from||s.end>from+365)return ''
@@ -64,7 +67,7 @@ document.addEventListener('submit',e=>{
 })
 function foot(l){
  const prev=all[l.day-2],next=all[l.day]
- return (l.segment>=8&&l.segment<=14&&route.segments[l.segment].end===l.day?'<aside class="soft crossing"><b>下一段　'+route.segments[l.segment+1].label+'</b>'+txt(firstLegs[l.segment+1][1],'gap')+btn('gift:'+legId(l.segment+1),'回顧這段旅程','gap')+'</aside>':'')+(l.segment<8&&route.segments[l.segment].end===l.day?'<aside class="soft crossing"><b>'+(l.day===154?'從創世記到出埃及記':'下一段　'+firstLegs[l.segment+1][2])+'</b>'+txt(firstLegs[l.segment+1][1],'gap')+btn('gift:'+(l.day===154?87:legBase+l.segment),'回顧這段旅程','gap')+'</aside>':'')+'<div class="top">'+btn('complete:'+l.id,done(l.id)?'✓ 已完成 · 取消標記':'完成今日研讀','primary wide')+'</div>'+
+ return (l.segment>=8&&l.segment<=22&&route.segments[l.segment].end===l.day?'<aside class="soft crossing"><b>下一段　'+route.segments[l.segment+1].label+'</b>'+txt(firstLegs[l.segment+1][1],'gap')+btn('gift:'+legId(l.segment+1),'回顧這段旅程','gap')+'</aside>':'')+(l.segment<8&&route.segments[l.segment].end===l.day?'<aside class="soft crossing"><b>'+(l.day===154?'從創世記到出埃及記':'下一段　'+firstLegs[l.segment+1][2])+'</b>'+txt(firstLegs[l.segment+1][1],'gap')+btn('gift:'+(l.day===154?87:legBase+l.segment),'回顧這段旅程','gap')+'</aside>':'')+'<div class="top">'+btn('complete:'+l.id,done(l.id)?'✓ 已完成 · 取消標記':'完成今日研讀','primary wide')+'</div>'+
  pair(prev?btn('read:'+prev.id,'上一日','btn'):'',btn('route:'+l.id,'四年全程','btn'),next?btn('read:'+next.id,'下一日','btn'):'')+
  (next?txt('下一日　'+next.name,'center gap muted'):'')+
  (l.day===48?btn('read:'+markItems[20].id,'繼續讀馬可福音第 21 篇　›','wide gap'):'')+
@@ -182,8 +185,8 @@ function home(){
  return `<div class="date spread"><div>${+today.slice(5,7)} 月 ${+today.slice(8)} 日 <small>星期${week[new Date().getDay()]}</small></div>${btn('schedule',label,'tag')}</div>${cover(l)}
  <div class="spread catch">${late.length?btn('late','尚有 '+late.length+' 篇待補讀　›'):start?btn('date:'+today,due?'今日安排 · '+due.name:'查看今日'):'<span class="muted">自由進度</span>'}${btn('schedule',start?'重設日期　›':'自訂讀經日程　›')}</div>
  <section class="paper cal">${row('<h2>'+icon('cal')+(+today.slice(5,7))+' 月讀經日曆</h2>',btn('calendar:'+today.slice(0,7),'查看月曆　›','sm'))}<div class="week">${Array.from({length:7},(_,i)=>cell(shift(today,i-6),true)).join('')}</div></section>
- <section class="progress">${row('<h2>'+icon('paw')+'我的進度</h2>',btn('progress',(volume(l)?l.book+'　'+volProgress(volume(l)):isPsalmStudy(l)?'詩篇選讀　'+psalmDone()+' / 14':l.book==='雅各書'?'雅各書　'+jamesDone()+' / 11':l.book==='馬可福音'?'馬可福音　'+markDone()+' / 41':l.gen?'創世記　'+count()+' / '+items.length:l.book+'　'+all.filter(x=>x.book===l.book&&done(x.id)).length+' / '+all.filter(x=>x.book===l.book).length),'muted'))}<div class="bar"><div style="width:${100*totalDone()/all.length}%"></div></div><div class="center">${btn('progress','全程 '+totalDone()+' / 1,460 日　 ·　 已讀完 '+finishedBooks()+' 卷','muted')}</div></section>
- <div class="shelf-links">${btn('bible',icon('books')+'創世記 · 95 篇','btn')}${btn('mark',icon('books')+'馬可福音 · 41 篇','btn')}${btn('psalms',icon('books')+'詩篇選讀 · 14 篇','btn')}${btn('james',icon('books')+'雅各書 · 11 篇','btn')}${vols.map(v=>btn(v.slug,icon('books')+v.name+' · '+v.items.length+' 篇','btn')).join('')}${btn('route:0',icon('books')+'四年全程','btn')}</div><p class="small top">可選用 Google Drive 同步進度及筆記 · <a href="privacy.html">私隱說明</a></p>`
+ <section class="progress">${row('<h2>'+icon('paw')+'我的進度</h2>',btn('progress',(volume(l)?l.book+'　'+volProgress(volume(l)):isPsalmStudy(l)?'詩篇選讀　'+psalmDone()+' / 26':l.book==='雅各書'?'雅各書　'+jamesDone()+' / 11':l.book==='馬可福音'?'馬可福音　'+markDone()+' / 41':l.gen?'創世記　'+count()+' / '+items.length:l.book+'　'+all.filter(x=>x.book===l.book&&done(x.id)).length+' / '+all.filter(x=>x.book===l.book).length),'muted'))}<div class="bar"><div style="width:${100*totalDone()/all.length}%"></div></div><div class="center">${btn('progress','全程 '+totalDone()+' / 1,460 日　 ·　 已讀完 '+finishedBooks()+' 卷','muted')}</div></section>
+ <div class="shelf-links">${btn('bible',icon('books')+'創世記 · 95 篇','btn')}${btn('mark',icon('books')+'馬可福音 · 41 篇','btn')}${btn('psalms',icon('books')+'詩篇選讀 · 26 篇','btn')}${btn('james',icon('books')+'雅各書 · 11 篇','btn')}${vols.map(v=>btn(v.slug,icon('books')+v.name+' · '+v.items.length+' 篇','btn')).join('')}${btn('route:0',icon('books')+'四年全程','btn')}</div><p class="small top">可選用 Google Drive 同步進度及筆記 · <a href="privacy.html">私隱說明</a></p>`
 }
 function schedule(){
  let next=pending()
@@ -234,11 +237,13 @@ function studyLibrary(list,groups,abbr,chapters,pinned){
 function psalmLibrary(){
  const current=isPsalmStudy(focus())?focus():psalmItems.find(l=>!done(l.id))||psalmItems[0]
  const later=route.segments.map((s,i)=>[s,all.filter(l=>l.book==='詩篇'&&l.segment===i&&!isPsalmStudy(l))]).filter(([,ls])=>ls.length)
- return `<div class="soft stack"><div class="spread"><div><h2>詩篇選讀</h2><p class="muted">Day 73–79、174–180 · 已完成 ${psalmDone()} / 14 篇</p></div>${btn('offline',psalmPinned||newPins[0]?'離線管理':'下載選讀','btn')}</div>
- <div class="bar"><div style="width:${100*psalmDone()/14}%"></div></div>
+ return `<div class="soft stack"><div class="spread"><div><h2>詩篇選讀</h2><p class="muted">Day 73–79、174–180、285–290、323–328 · 已完成 ${psalmDone()} / 26 篇</p></div>${btn('offline',psalmPinned||newPins[0]||newPins[8]?'離線管理':'下載選讀','btn')}</div>
+ <div class="bar"><div style="width:${100*psalmDone()/psalmItems.length}%"></div></div>
  ${btn('read:'+current.id,current.name+'　'+current.title+'　›','mark-start')}</div>
  <h3 class="mark-part">受造世界怎樣讚美？</h3>
- <div class="paper unit psalm-list">${psalmItems.slice(0,7).map(entry).join('')}</div><h3 class="mark-part">後代怎樣記述出埃及？</h3><div class="paper unit psalm-list">${psalmItems.slice(7).map(entry).join('')}</div>
+ <div class="paper unit psalm-list">${psalmItems.slice(0,7).map(entry).join('')}</div><h3 class="mark-part">後代怎樣記述出埃及？</h3><div class="paper unit psalm-list">${psalmItems.slice(7,14).map(entry).join('')}</div>
+ <h3 class="mark-part">曠野的禱告 · 詩篇 90–96</h3><div class="paper unit psalm-list">${psalmItems.slice(14,20).map(entry).join('')}</div>
+ <h3 class="mark-part">把律法讀成禱告 · 詩篇 119</h3><div class="paper unit psalm-list">${psalmItems.slice(20).map(entry).join('')}</div>
  <h3 class="mark-part">四年計劃中的其他詩篇</h3>
  <p class="muted">以下日子提供經文分段、閱讀提示和手帳。</p>`+
  later.map(([s,ls])=>'<details class="paper unit segment"><summary><span class="stretch"><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small>'+s.title+'</span><small>'+ls.filter(l=>done(l.id)).length+' / '+ls.length+'</small></summary>'+ls.map(entry).join('')+'</details>').join('')
@@ -246,13 +251,13 @@ function psalmLibrary(){
 function volumeLibrary(v){
  const current=v.items.includes(focus())?focus():v.items.find(l=>!done(l.id))||v.items[0]
  const later=all.filter(l=>l.book===v.name&&!deep(l))
- return `<div class="soft stack"><div class="spread"><div><h2>${v.name}</h2><p class="muted">${v.code==='LEV'?'第 1–16 章':'全卷'} · 已完成 ${volProgress(v)} 篇</p></div>${btn('offline',newPins[v.lib-5]?'離線管理':'下載研讀','btn')}</div>
+ return `<div class="soft stack"><div class="spread"><div><h2>${v.name}</h2><p class="muted">全卷 · 已完成 ${volProgress(v)} 篇</p></div>${btn('offline',newPins[v.lib-5]||v.code==='LEV'&&newPins[7]?'離線管理':'下載研讀','btn')}</div>
  <div class="bar"><div style="width:${100*v.items.filter(l=>done(l.id)).length/v.items.length}%"></div></div>
  ${btn('read:'+current.id,'Day '+current.day+' · '+current.title+'　›','mark-start')}</div>`+
  v.steps.map((k,i)=>{
-  const s=route.segments[k],prev=route.segments[v.steps[i-1]],bridge=i?'第 '+(prev.end+1)+'–'+(s.start-1)+' 日　'+(k===10?'詩篇重述出埃及':k===12?'先聽希伯來書的勸勉':'回到會幕與祭禮')+'　›':''
+  const s=route.segments[k],prev=route.segments[v.steps[i-1]],bridge=i?'第 '+(prev.end+1)+'–'+(s.start-1)+' 日　'+route.segments[v.steps[i-1]+1].title+'　›':''
   return (bridge?btn('read:'+all[prev.end].id,bridge,'wide top muted'):'')+'<h3 class="mark-part">'+s.title+'</h3><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small><div class="paper unit psalm-list gap">'+v.items.filter(l=>l.segment===k).map(entry).join('')+'</div>'
- }).join('')+(later.length?'<details class="paper unit segment top"><summary>第 17 章起 · 經文分段與手帳</summary>'+later.map(entry).join('')+'</details>':'')
+ }).join('')+(later.length?'<details class="paper unit segment top"><summary>其他經文分段與手帳</summary>'+later.map(entry).join('')+'</details>':'')
 }
 function library(){
  const menu='<div class="subnav shelves">'+[[0,'創世記'],[3,'馬可福音'],[5,'詩篇'],[4,'雅各書'],...vols.map(v=>[v.lib,v.name]),[1,'66 卷'],[2,'搜尋']].map(([id,t])=>btn('lib:'+id,t,'pill '+(lib===id?'active':''))).join('')+'</div>'
@@ -310,11 +315,11 @@ function article(){
  out+=section('回應詩歌',`<h3>${song}</h3><small>${credit}</small>${paras([why])}<div id="player">${btn('play','在這裏播放','btn gap')}</div>${link('https://www.youtube.com/watch?v='+id,'前往 YouTube ↗')}`)+section('延伸閱讀',scripture(l.further)+paras([l.further[2]]))+section('註釋與參考資料','<ol class="ref">'+l.sources.map(s=>'<li>'+source(s)+'</li>').join('')+'</ol>')
  if(isPs){
   if(l.recap)out+=section('從第一天到明天',entry(psalmItems[0])+entry(all[l.day]))
-  out+=btn('psalms','詩篇選讀 · 兩組目錄　›','wide gap')
+  out+=btn('psalms','詩篇選讀 · 四組目錄　›','wide gap')
  }
  if(vbook){
   if(g)out+=section('從創世記到出埃及記',entry(by(95))+entry(all[155]))
-  out+=btn(vbook.slug,vbook.name+(vbook.code==='LEV'?' · 第 1–16 章目錄':' · 全卷目錄')+'　›','wide gap')
+  out+=btn(vbook.slug,vbook.name+' · 全卷目錄'+'　›','wide gap')
  }
  if(isJames){
   if(g)out+=section('這十一日的前後',txt('第 118 日回顧雅各的經歷，第 130 日回到約瑟與哥哥們的故事。')+entry(by(70))+entry(by(71)))
@@ -343,7 +348,7 @@ const finishedBooks=()=>canon.filter(b=>mainReadings[b].length&&mainReadings[b].
 function progress(){
  let part=0,gen=0,mrk=0,jas=0,ps=0
  for(let l of all.filter(x=>done(x.id)))for(let [,,a,b,c] of l.refs){part+=(b-a+1)/c;if(l.gen)gen+=(b-a+1)/c;if(l.book==='馬可福音')mrk+=(b-a+1)/c;if(l.book==='雅各書')jas+=(b-a+1)/c;if(l.book==='詩篇')ps+=(b-a+1)/c}
- modal('我的進度',`${btn('bag','我的郵票與護照　'+albumCount()+' / 66 卷','btn wide gap')}<div class="soft stack top"><h2>創世記　${count()} / 95 篇</h2><p>創世記經文　${(gen/50*100).toFixed(2)}%</p><h2>馬可福音　${markDone()} / 41 篇</h2><p>馬可福音經文　${(mrk/16*100).toFixed(2)}%</p><h2>詩篇選讀　${psalmDone()} / 14 篇</h2><p>全卷詩篇經文　${(ps/150*100).toFixed(2)}%</p><h2>雅各書　${jamesDone()} / 11 篇</h2><p>雅各書經文　${(jas/5*100).toFixed(2)}%</p>${vols.map(v=>'<h2>'+v.name+(v.code==='LEV'?' 1–16 章':'')+'　'+volProgress(v)+' 篇</h2>').join('')}<p>全程　${totalDone()} / 1,460 日</p><p>全本經文進度　${(part/1189*100).toFixed(3)}%</p></div>${txt('每章按已讀經節比例計算。導論、專題、整合及總結只計入篇數。','muted gap')}${btn('route:0','查看四年全程','primary wide')}`)
+ modal('我的進度',`${btn('bag','我的郵票與護照　'+albumCount()+' / 66 卷','btn wide gap')}<div class="soft stack top"><h2>創世記　${count()} / 95 篇</h2><p>創世記經文　${(gen/50*100).toFixed(2)}%</p><h2>馬可福音　${markDone()} / 41 篇</h2><p>馬可福音經文　${(mrk/16*100).toFixed(2)}%</p><h2>詩篇選讀　${psalmDone()} / 26 篇</h2><p>全卷詩篇經文　${(ps/150*100).toFixed(2)}%</p><h2>雅各書　${jamesDone()} / 11 篇</h2><p>雅各書經文　${(jas/5*100).toFixed(2)}%</p>${vols.map(v=>'<h2>'+v.name+'　'+volProgress(v)+' 篇</h2>').join('')}<p>全程　${totalDone()} / 1,460 日</p><p>全本經文進度　${(part/1189*100).toFixed(3)}%</p></div>${txt('每章按已讀經節比例計算。導論、專題、整合及總結只計入篇數。','muted gap')}${btn('route:0','查看四年全程','primary wide')}`)
 }
 const prompts=['今日經文有甚麼發現？','有甚麼值得繼續思考？','我的禱告','自由筆記']
 const hasNote=n=>state.notes[n]?.lines.some(s=>s.trim())
@@ -420,8 +425,8 @@ rewards.push(...canon.slice(1).map(b=>[b,'book','book','']),
  ['弓形豎琴',10078,'harp','沿着弧形木架找琴弦的位置。埃及館藏供比較形制，詩篇第三十三篇提到哪些樂器？'],
  ['銀鏡',10121,'mirror','看過鏡子，轉身便忘記。雅各如何用一個日常動作，說明聽道與行道的距離？'])
 // Keep the first 95 rewards at their original indexes, including the Day 154 milestone.
-const legId=k=>k<9?k+legBase:k+86
-const legIndex=i=>i<95?i-legBase:i-86
+const legId=k=>k<9?k+legBase:k<16?k+86:k+94
+const legIndex=i=>i<95?i-legBase:i<110?i-86:i-94
 const journeyNotes=[
  ['海邊的歌','百姓從磚窯走到海邊，才唱完又要找水。接下來七天，聽失眠的人、父母和會眾怎樣重述這條路。'],
  ['海中腳蹤','同一段歷史，詩人有時追問、有時認罪、有時一再唱出慈愛。帶着這些聲音回到曠野，看看今天的食物從哪裏來。'],
@@ -472,13 +477,13 @@ function bookSeal(b){
 }
 function legSeal(k){
  const i=legId(k)
- return seal(firstLegs[k][0],k===8?'154 日紀念':'旅程 · '+pad(k>8?k:k+1),got(i)?esc(dateOf(i)||'已收藏'):'待蓋章',got(i)?colors[k%5]:'#887f73')
+ return seal(firstLegs[k][0],k===24?'365 日紀念':k===8?'154 日紀念':'旅程 · '+pad(k>8?k:k+1),got(i)?esc(dateOf(i)||'已收藏'):'待蓋章',got(i)?colors[k%5]:'#887f73')
 }
 function stampPair(b){return '<div class="stampPair">'+postage(b)+bookSeal(b)+'</div>'}
 function stampPage(b){
  const i=bookId(b),r=rewards[i],ids=needed(r),left=missing(r),j=featured.indexOf(b)
  modal(b+' · 旅行護照',stampPair(b)+txt(got(i)?'已收藏　'+esc(dateOf(i)):'主讀經文　'+(ids.length-left.length)+' / '+ids.length+' 段','center accent gap')+
- (j<0?'':txt(scenes[j],'gap'))+(b==='詩篇'?txt('第 73–79 日可得「溪邊的歌」紀念章，第 174–180 日可得「海中腳蹤」紀念章。詩篇全卷共 150 篇，分為 127 段主讀經文。讀齊後可獲全卷郵票和護照章。','soft top')+btn('gift:82','查看七日紀念章','btn wide gap'):'')+
+ (j<0?'':txt(scenes[j],'gap'))+(b==='詩篇'?txt('第 73–79 日可得「溪邊的歌」紀念章，第 174–180 日可得「海中腳蹤」紀念章，另有第 285–290 日「晨光之歌」及第 323–328 日「腳前的燈」。詩篇全卷共 150 篇，分為 127 段主讀經文。讀齊後可獲全卷郵票和護照章。','soft top')+btn('gift:82','查看七日紀念章','btn wide gap'):'')+
  (left.length?txt((got(i)?'你的收藏已保留。':'讀齊主讀經文，郵票就會添上色彩，同時蓋上日期章。')+'導論、專題、整合及總結不計。','muted gap')+btn('read:'+left[0],'接着讀　Day '+dayOf(left[0])+' · '+by(left[0]).name,'primary wide top')+'<details class="top"><summary>待讀經文 · '+left.length+' 段</summary>'+left.map(n=>entry(by(n))).join('')+'</details>':btn('book:'+books.findIndex(x=>x.name===b),'重溫'+b,'btn wide top')))
 }
 function stampGrid(names){
@@ -492,7 +497,7 @@ function legPage(k){
  modal(s[0],legSeal(k)+txt(s[2]+' · '+(ls.length-left.length)+' / '+ls.length+' 日','center accent')+txt(s[1],'gap')+
  (got(i)?txt('已收藏　'+esc(dateOf(i)),'center gap'):txt('完成這段的所有研讀日便可蓋章，包括導論、專題和回顧。可隨時補讀。','muted gap'))+
  (next?btn('read:'+next.id,'接着讀　Day '+next.day,'primary wide top'):'')+
- (k===8?btn('edit:95','寫下旅程回顧','btn wide top')+firstLegs.slice(0,8).map(([name],j)=>btn('gift:'+(legBase+j),name,'line wide')).join(''):ls.map(l=>entry(l)+(hasNote(l.id)?txt(esc(noteText(l.id)),'notes soft'):'')).join('')))
+ (k===24?btn('edit:10365','寫下第一年回顧','btn wide top')+firstLegs.slice(0,24).map(([name],j)=>btn('gift:'+legId(j),name,'line wide')).join(''):k===8?btn('edit:95','寫下旅程回顧','btn wide top')+firstLegs.slice(0,8).map(([name],j)=>btn('gift:'+(legBase+j),name,'line wide')).join(''):ls.map(l=>entry(l)+(hasNote(l.id)?txt(esc(noteText(l.id)),'notes soft'):'')).join('')))
 }
 const use=(n,x,y,s=1)=>`<use href="#${n}" transform="translate(${x} ${y}) scale(${s})"/>`
 const picture=s=>`<svg viewBox="0 0 140 108" class="art" aria-hidden="true">${s}</svg>`
@@ -688,6 +693,25 @@ function notesFor(i){
  return fieldNotes[i===4?'wall':i===9?'granary':rewards[i]?.[2]]
 }
 rewards.push(...[["曠野旅伴",[10157,10158,10169],"trailcat","比較出 12:11，那一夜眾人吃飯反而要穿上鞋。兩次指示要人準備迎接甚麼？",10158],["蒲草箱",[10157],"basket2","把創 6:14 和出 2:3 並讀，兩個容器都經過甚麼處理？"],["木磚模",[10156,10160],"mould","法老抽走了哪一道工序的供應？每天交磚的數目有沒有變？"],["米利暗的手鼓",[10171],"timbrel","一人發起，眾人應答。試把詩 136 的重複句交給另一組人朗讀。"],["約櫃",[10208,10220],"ark","讀出 37:1–9 的製作記錄，再讀出 40:20–21。誰把甚麼放進去？幔子最後遮住甚麼？"],["以弗得",[10211,10222],"ephod","再看出 39:3，工匠怎樣令金可以和線一同編織？"],["會幕的幔子",[10209,10223],"veil","在利 16:2 和來 10:19–22 各圈出一次進入的主語。誰可以走近？"],["素祭的細麵",[10225],"meal","重讀利 6:14–18，留意剩下的部分由誰、在甚麼地方吃。"]])
+// Append after the original 110 prizes. Saved prize ids are shared across devices.
+const yearLegs=[
+ ['田邊留穗','祭壇旁的聖潔走到田邊，成了留給別人的一角。下一卷仍從會幕傳出聲音，這次要數點誰？'],
+ ['雲下安營','從名冊到曠野的兩場喪事，百姓起行又停下。接着聽摩西的禱告，想想人怎樣數算自己的日子。'],
+ ['晨光之歌','詩人由人的年歲唱到全地歡樂。回到往摩押的路上，百姓會怎樣面對挫折和祝福？'],
+ ['兩代名冊','第二份名冊裏，有人為家族的產業發問。過河之前，摩西要向這一代重述他們從哪裏來。'],
+ ['門框上的話','律法進入家門、田間和城門。先停六日，聽一個人如何用二十二組詩句向上帝回話。'],
+ ['腳前的燈','一百七十六節結束時，詩人仍求上帝尋回自己。明天讀到以色列的王也要天天讀律法。'],
+ ['山上遠望','摩西留在山上，約書亞接過帶領百姓的責任。留意第一章裏誰對誰說要剛強壯膽。'],
+ ['示劍立石','從吉甲十二塊石頭到示劍的一塊大石，應許成了可講述的故事。士師記會問，領袖死後，下一代還記得多少？']
+]
+yearLegs.forEach(([name,note],j)=>{
+ const s=route.segments[j+15],ls=all.slice(s.start-1,s.end)
+ firstLegs.push([name,note,s.label]);legLists.push(ls)
+ rewards.push([name,ls.map(l=>l.id),'leg',note])
+})
+firstLegs.push(['第一年同行','由創造的第一天到示劍的立約。重讀一篇最想留下的手帳，為下一年寫一個問題。','第一年'])
+legLists.push(all.slice(0,365))
+rewards.push([firstLegs[24][0],legLists[24].map(l=>l.id),'leg',firstLegs[24][1]])
 Object.assign(fieldNotes,{"trailcat":[["草編鞋",[10158,10169],"study158","出埃及記 3:1–6","EXO/3","為甚麼要在荒野脫鞋？","古埃及的草鞋可以用紙莎草編製，鞋底和鞋帶的粗幼各有不同。摩西在何烈山被吩咐脫鞋，理由是他所站的地方是聖地。經文沒有交代他那雙鞋的用料。","比較出 12:11，那一夜眾人吃飯反而要穿上鞋。兩次指示要人準備迎接甚麼？"],["馱架",[10169],"study169","出埃及記 13:13–19","EXO/13","泥驢背上的短枝有甚麼作用？","模型用幾根小枝支撐驢背兩旁的馱物，讓人看見負重時要顧及平衡。以色列人要為頭生的驢預備代贖的羊。把驢放回運送物資的生活裏，才看得出這條吩咐有多少分量。","經文還提到摩西帶走的一份行李。作者有沒有說明用甚麼運送？"]],"basket2":[["蒲草箱",[10157],"study157","出埃及記 2:1–10","EXO/2","編好的箱子為甚麼還要抹上塗料？","編織物有縫隙。摩西的母親取來蒲草箱，又抹上防水的材料，放在河邊蘆葦間。館藏是一個放小物件的小籃，只供觀察植物纖維的編法。","把創 6:14 和出 2:3 並讀，兩個容器都經過甚麼處理？"]],"mould":[["木磚模",[10156,10160],"study160","出埃及記 5:6–14","EXO/5","同一個木框可以做多少塊磚？","木框讓工人把濕泥壓出相若的尺寸，移開框便能再用。這件來自埃及神廟地基的埋藏物，讓我們想像模具的形制。製磚還涉及備料、搬運和晾乾。","法老抽走了哪一道工序的供應？每天交磚的數目有沒有變？"]],"timbrel":[["手鼓",[10171,10180],"study171","出埃及記 15:19–21","EXO/15","手鼓一定是圓的嗎？","這幅埃及圖像有人拿着長方形的鼓。框鼓有不同形狀，經文沒有給米利暗的鼓標上尺寸和輪廓，卻記下她怎樣拿起鼓、領人起舞。","一人發起，眾人應答。試把詩 136 的重複句交給另一組人朗讀。"]],"ark":[["約櫃",[10208,10209,10220,10223,10239,10244],"study208","出埃及記 25:10–22","EXO/25","約櫃的槓為甚麼一直留在環裏？","櫃用金合歡木製成，內外包金，四個金環穿上包金的木槓，用來抬櫃。上主吩咐槓要留在環內，櫃中安放法版。上方有施恩座，兩端的基路伯展翅遮掩。經文把上主與摩西說話的位置指向兩個基路伯中間。","讀出 37:1–9 的製作記錄，再讀出 40:20–21。誰把甚麼放進去？幔子最後遮住甚麼？"]],"ephod":[["以弗得",[10211,10222,10231],"study211","出埃及記 28:6–14","EXO/28","肩帶上兩塊石頭刻了誰的名字？","以弗得是祭司穿戴的衣物。這裏的一件用金線、藍紫朱紅線和細麻織成，有兩條肩帶和織帶。兩塊寶石各刻六個名字。亞倫進到上主面前，肩上就帶着以色列眾子的名字。","再看出 39:3，工匠怎樣令金可以和線一同編織？"],["決斷的胸牌",[10211,10222,10231],"study211","出埃及記 28:15–30","EXO/28","兩肩已經有名字，心口還有甚麼？","胸牌和以弗得是兩件相連的物件。胸牌疊成方形，四行寶石，每行三塊，各有支派名字。金環和藍細帶使胸牌貼着以弗得。烏陵和土明另放在胸牌內，經文沒有留下完整的操作說明。","從第 12、29、30 節找出「肩上」與「心上」，每次亞倫帶到上主面前的是甚麼？"]],"veil":[["會幕的幔子",[10209,10223,10239,10244,10247,10254],"study209","出埃及記 26:31–37","EXO/26","入口的簾子和裏面的幔子有何不同？","兩者都用彩線和細麻。裏面的幔子繡有基路伯，掛在四根柱子上，隔開聖所和至聖所。帳幕入口的簾子則用五根柱子支撐。讀到祭司進出，要先認清他走過哪一重。","在利 16:2 和來 10:19–22 各圈出一次進入的主語。誰可以走近？"]],"meal":[["細麵與油",[10225,10229],"study168","利未記 2:1–10","LEV/2","不上祭壇的那一份去了哪裏？","細麵可以加油和乳香，另有烤、煎等做法。祭司取出作記念的部分燒在壇上，所餘的歸亞倫和他的子孫。埃及工場模型可用來分辨製餅的工序，不能用來重建以色列的祭禮。","重讀利 6:14–18，留意剩下的部分由誰、在甚麼地方吃。"]]})
 Object.assign(exhibits,{"study158":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/555893/1746778/main-image","紙莎草涼鞋｜埃及，約公元前 1580–1479 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/555893"],"study169":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/544787/2188149/main-image","馱物的驢｜埃及，約公元前 1640–1450 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/544787"],"study157":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/552485/1229286/main-image","有蓋小籃｜埃及後期，約公元前 712–525 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/552485"],"study160":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/547576/1224776/main-image","木製磚模｜埃及新王國，約公元前 1473–1458 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/547576"],"study171":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/549205/2474642/main-image","樂器與舞者浮雕｜埃及新王國，約公元前 1347–1330 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/549205"],"study208":["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ark_des_Verbonds_L%27Arche_de_l%27Alliance_dans_le_S._des_Saints_%28titel_op_object%29%2C_RP-P-1896-A-19368-2379.jpg/960px-Ark_des_Verbonds_L%27Arche_de_l%27Alliance_dans_le_S._des_Saints_%28titel_op_object%29%2C_RP-P-1896-A-19368-2379.jpg","至聖所內的約櫃｜Jan Luyken，1705 年，版畫","Rijksmuseum · 公有領域 · Wikimedia Commons","https://commons.wikimedia.org/wiki/File%3AArk_des_Verbonds_L%27Arche_de_l%27Alliance_dans_le_S._des_Saints_%28titel_op_object%29%2C_RP-P-1896-A-19368-2379.jpg"],"study211":["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/A%C3%A4ron_draagt_het_priestergewaad_%28efod%29%2C_RP-P-OB-44.899.jpg/960px-A%C3%A4ron_draagt_het_priestergewaad_%28efod%29%2C_RP-P-OB-44.899.jpg","亞倫穿上以弗得｜Jan Luyken，1700 年，蝕刻版畫","Rijksmuseum · 公有領域 · 館藏原頁","https://www.rijksmuseum.nl/en/collection/object/Aaron-draagt-het-priestergewaad-efod--a9cc8cff224f8604011995c12986aacf"],"study209":["https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Bouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg/1280px-Bouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg","搭建會幕｜Jan Luyken，1705 年，版畫","Rijksmuseum · 公有領域 · Wikimedia Commons","https://commons.wikimedia.org/wiki/File%3ABouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg"],"study168":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image","食物工場模型｜埃及中王國，約公元前 2030–1640 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/555953"]})
 Object.assign(costumes,{trailcat:'頭巾和領巾是想像中的旅裝。放在地上的草鞋，提醒人記住摩西在何烈山脫鞋的時刻。',ark:'約櫃小圖簡化了雙翼和抬槓。館藏作品是後世藝術家的想像，實物樣貌未能由畫作確定。',ephod:'圖中可見肩帶與胸牌。後世版畫是按經文繪製的想像圖，顏色和剪裁只供參考。',veil:'手帳小圖只示意幔子所在的位置。後世繪畫供比較經文，細節可有不同。'})
@@ -763,8 +787,8 @@ function bag(){
   out+='<section class="passport top">'+row('<h2>貓咪郵票與護照</h2>','<b>'+albumCount()+' / 66 卷</b>')+
   txt('讀齊一卷的主讀經文，郵票便會上色。段數不包括導論、專題和回顧。輕按郵票，查看護照章或補讀。','muted gap')+
   stampGrid(featured)+'<details class="sheets"><summary>其餘 62 卷郵票</summary>'+stampGrid(others)+'</details></section>'+
-  '<h3 class="top">旅程紀念章　'+legLists.filter((_,k)=>got(legId(k))).length+' / 16</h3>'+txt('Day 1–254 · 按章查看每段的銜接及進度。')+
-  '<div class="rewardgrid gap">'+firstLegs.map(([name],k)=>btn('gift:'+legId(k),legSeal(k)+'<span class="sr-text">'+name+'</span><span>'+(k===8?'全段紀念':'Day '+legLists[k][0].day+'–'+legLists[k].at(-1).day)+'</span>','collect paper '+(got(legId(k))?'':'unfilled'))).join('')+'</div>'
+  '<h3 class="top">旅程紀念章　'+legLists.filter((_,k)=>got(legId(k))).length+' / '+legLists.length+'</h3>'+txt('Day 1–365 · 按章查看每段的銜接及進度。')+
+  '<div class="rewardgrid gap">'+firstLegs.map(([name],k)=>btn('gift:'+legId(k),legSeal(k)+'<span class="sr-text">'+name+'</span><span>'+(k===24?'第一年紀念':k===8?'全段紀念':'Day '+legLists[k][0].day+'–'+legLists[k].at(-1).day)+'</span>','collect paper '+(got(legId(k))?'':'unfilled'))).join('')+'</div>'
  }
  if(!cat||cat===1)out+=grid(1)
  if(!cat||cat===2)out+=grid(2)
@@ -772,7 +796,7 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function itinerary(){
- const l=focus(),avatar=l.gen?[null,2,2,5,5,8,8,10,10,10][l.unit]:({1:88,3:89,4:88,6:90,8:102,9:89,10:102,12:102,13:102})[l.segment]
+ const l=focus(),avatar=l.gen?[null,2,2,5,5,8,8,10,10,10][l.unit]:({1:88,3:89,4:88,6:90,8:102,9:89,10:102,12:102,13:102,15:102,16:102,17:89,18:102,19:102,20:89,21:102,22:102})[l.segment]
  const seen=legLists[8].filter(x=>done(x.id)).length
  const pal=avatar?drawGift(avatar):palArt('guide')
  const name=avatar?rewards[avatar][0]:'我的旅伴'
@@ -790,8 +814,13 @@ function itinerary(){
  journeyNotes.map(([name],j)=>{
   const k=j+9,list=legLists[k],s=route.segments[k-1],c=list.filter(x=>done(x.id)).length
   return '<div class="route">'+btn('gift:'+legId(k),'<span class="num '+(l.segment===k-1?'active':'')+'">'+(got(legId(k))?'✓':pad(k))+'</span>')+btn('gift:'+legId(k),'<span class="stretch"><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small>'+s.title+'</span><small>'+c+' / '+list.length+'</small>','line')+'</div>'
- }).join('')+btn('route:'+l.id,'查看四年全程','primary wide top')+
- '<details class="paper top"><summary>按書卷與單元研讀</summary>'+volLinks()+btn('mark','馬可福音 · '+markDone()+' / 41 篇','btn wide top')+btn('psalms','詩篇選讀 · '+psalmDone()+' / 14 篇','btn wide top')+btn('james','雅各書 · '+jamesDone()+' / 11 篇','btn wide top')+
+ }).join('')+ '<h2 class="top">從田邊到示劍</h2>'+txt('Day 255–365　·　已完成 '+all.slice(254,365).filter(x=>done(x.id)).length+' / 111 日')+
+ yearLegs.map(([name],j)=>{
+  const k=j+16,list=legLists[k],s=route.segments[k-1],c=list.filter(x=>done(x.id)).length
+  return '<div class="route">'+btn('gift:'+legId(k),'<span class="num '+(l.segment===k-1?'active':'')+'">'+(got(legId(k))?'✓':pad(k))+'</span>')+btn('gift:'+legId(k),'<span class="stretch"><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small>'+s.title+'</span><small>'+c+' / '+list.length+'</small>','line')+'</div>'
+ }).join('')+ btn('gift:'+legId(24),'第一年紀念章　'+legLists[24].filter(x=>done(x.id)).length+' / 365 日　›','wide top')+
+ btn('route:'+l.id,'查看四年全程','primary wide top')+
+ '<details class="paper top"><summary>按書卷與單元研讀</summary>'+volLinks()+btn('mark','馬可福音 · '+markDone()+' / 41 篇','btn wide top')+btn('psalms','詩篇選讀 · '+psalmDone()+' / 26 篇','btn wide top')+btn('james','雅各書 · '+jamesDone()+' / 11 篇','btn wide top')+
  units.map(([name,range],j)=>btn('unit:'+j,'創世記 '+range+'　'+name,'line wide')).join('')+'</details>'
 }
 function journey(){
@@ -814,7 +843,7 @@ function complete(n){
 }
 
 function settings(){
- modal('設定與備份',`<div class="stack"><div class="row"><img style="width:56px;border-radius:14px" src="icon-180.png" alt=""><div><b>我的讀經手帳</b>${txt('進度及筆記預設儲存於本機')}</div></div>${btn('schedule',state.start?'重設日期 · '+state.start:'設定開始日期','btn wide')}${btn('size','Aa　閱讀字體大小','btn wide')}${btn('offline','離線閱讀','btn wide')}<h3>進度及私人手帳</h3>${txt('切換裝置或清除瀏覽器資料前，請先下載備份。備份包括私人筆記及禱告，請妥善保存。')}${pair(btn('backup','下載備份','primary'),btn('import','匯入備份','btn'))}<input type="file" accept=".json" id="file" hidden>${cloudPanel()}<a class="small" href="privacy.html" target="_blank" rel="noopener">私隱說明及刪除資料方法</a><p class="small">全程分段已編排，第 1–254 日提供七卷書的深度研讀，詩篇及利未記按進度選讀。舊網址的進度可透過「匯入備份」合併。</p></div>`)
+ modal('設定與備份',`<div class="stack"><div class="row"><img style="width:56px;border-radius:14px" src="icon-180.png" alt=""><div><b>我的讀經手帳</b>${txt('進度及筆記預設儲存於本機')}</div></div>${btn('schedule',state.start?'重設日期 · '+state.start:'設定開始日期','btn wide')}${btn('size','Aa　閱讀字體大小','btn wide')}${btn('offline','離線閱讀','btn wide')}<h3>進度及私人手帳</h3>${txt('切換裝置或清除瀏覽器資料前，請先下載備份。備份包括私人筆記及禱告，請妥善保存。')}${pair(btn('backup','下載備份','primary'),btn('import','匯入備份','btn'))}<input type="file" accept=".json" id="file" hidden>${cloudPanel()}<a class="small" href="privacy.html" target="_blank" rel="noopener">私隱說明及刪除資料方法</a><p class="small">全程分段已編排，第 1–365 日提供九卷完整書卷和四組詩篇的深度研讀。舊網址的進度可透過「匯入備份」合併。</p></div>`)
 }
 function fontSize(){
  modal('閱讀字體大小',`<p style="font-size:${18+state.font*2}px" class="soft">讀經時，留意經文中重複出現的字句。</p>${pair(btn('font:-1','字 −','btn'),btn('font:1','字 ＋','btn'))}${btn('close','完成','primary wide top')}`)
@@ -889,11 +918,12 @@ async function recent(id){
  }catch{}
 }
 const markAssets=['study/mark.json'],jamesAssets=['study/james.json'],psalmAssets=['study/psalms.json']
-const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.map(v=>['study/'+v.slug+'.json'])],bookLists=[items,markItems,jamesItems,psalmItems.slice(0,7),psalmItems.slice(7),...vols.map(v=>v.items)]
+const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json']]
+const bookLists=[items,markItems,jamesItems,psalmItems.slice(0,7),psalmItems.slice(7,14),...vols.map(v=>v.code==='LEV'?v.items.slice(0,16):v.items),vols[2].items.slice(16),psalmItems.slice(14)]
 const validBook=(list,i)=>Array.isArray(list)&&list.length===bookLists[i].length&&list.every((l,j)=>l.id===bookLists[i][j].id)
 function offline(){
  const section=(m,pinned,title,n)=>'<h3>'+title+' · '+n+' 篇</h3>'+btn('pin:'+m,pinned?'移除'+title+'下載':'下載'+title,'primary wide')+txt(pinned?'✓ 已下載':'尚未下載')
- modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏、註釋連結及影片需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',7)+section(4,newPins[0],'詩篇選讀（二）',7)+vols.map((v,j)=>section(j+5,newPins[j+1],v.name+(j===2?' 1–16 章':''),v.items.length)).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
+ modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏、註釋連結及影片需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',7)+section(4,newPins[0],'詩篇選讀（二）',7)+section(12,newPins[8],'詩篇選讀（三、四）',12)+vols.map((v,j)=>section(j+5,newPins[j+1],v.name+(j===2?' 1–16 章':''),bookLists[j+5].length)+(j===2?section(11,newPins[7],'利未記 17–27 章',12):'')).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
 }
 async function pin(iBook){
  const msg=$('#offlineMsg'),files=bookFiles[iBook],enabled=[state.pinned,markPinned,jamesPinned,psalmPinned,...newPins][iBook]
@@ -920,7 +950,7 @@ function act(command){
  const [a,arg]=command.split(':'),n=Number(arg)
  if(pages.includes(a)){lib=notetab=mode=cat=0;yearIndex=openSegment=-1;return go(a)}
  switch(a){
- case 'exodus':case 'hebrews':case 'leviticus':lib=vols.find(v=>v.slug===a).lib;return go('bible')
+ case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':lib=vols.find(v=>v.slug===a).lib;return go('bible')
  case 'psalms':lib=5;return go('bible')
  case 'james':lib=4;return go('bible')
  case 'mark':lib=3;return go('bible')
@@ -1012,7 +1042,7 @@ function afterRelease(){
  try{r=JSON.parse(sessionStorage.getItem('journal:resume'));sessionStorage.removeItem('journal:resume')}catch{}
  if(!r||r.hash!==location.hash)return
  const choice=(x,max)=>Number.isInteger(x)&&x>=0&&x<=max?x:0
- mode=choice(r.mode,2);yearIndex=r.yearIndex??-1;openSegment=r.openSegment??-1;station=choice(r.station,2);lib=choice(r.lib,8);notetab=choice(r.notetab,2);cat=choice(r.cat,4)
+ mode=choice(r.mode,2);yearIndex=r.yearIndex??-1;openSegment=r.openSegment??-1;station=choice(r.station,2);lib=choice(r.lib,5+vols.length);notetab=choice(r.notetab,2);cat=choice(r.cat,4)
  if(pages.includes(r.back))back=r.back
  if(page!=='read'){
   draw()
@@ -1042,7 +1072,7 @@ async function init(){
  unlock()
  if(window.caches)try{
   const cache=await caches.open(cacheName)
-  state.pinned=!!await cache.match(assets[0]);markPinned=!!await cache.match(markAssets[0]);jamesPinned=!!await cache.match(jamesAssets[0]);psalmPinned=!!await cache.match(psalmAssets[0]);for(let j=0;j<4;j++)newPins[j]=!!await cache.match(bookFiles[j+4][0])
+  state.pinned=!!await cache.match(assets[0]);markPinned=!!await cache.match(markAssets[0]);jamesPinned=!!await cache.match(jamesAssets[0]);psalmPinned=!!await cache.match(psalmAssets[0]);for(let j=0;j<newPins.length;j++)newPins[j]=!!await cache.match(bookFiles[j+4][0])
  }catch{}
  if(state.reading&&!lesson(state.last))state.reading=false
  if(state.last&&data.length&&!lesson(state.last))state.last=data[0].id

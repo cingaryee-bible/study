@@ -120,7 +120,7 @@ main>.subnav button[data-a^="cat:"]{padding-inline:4px;min-width:0;min-height:42
 .unfilled small{color:var(--amber)}
 
 .subnav.shelves{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
-@media(min-width:740px){.subnav.shelves{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:740px){.subnav.shelves{grid-template-columns:repeat(6,minmax(0,1fr))}}
 
 /* Journey illustrations */
 .art.pal { object-fit:contain; background:none; border:0; border-radius:0; }
@@ -165,3 +165,5 @@ main>.subnav button[data-a^="cat:"]{padding-inline:4px;min-width:0;min-height:42
  .trail-pal .pal,.pal-grid .pal{transition:transform .18s ease}
  .trail-pal:hover .pal,.pal-grid button:hover .pal{transform:translateY(-3px) rotate(-3deg)}
 }
+
+.shelf-links .btn:last-child:nth-child(odd){grid-column:1/-1}

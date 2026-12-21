@@ -1,12 +1,12 @@
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict')
-const node={addEventListener(){},querySelector(){return this},querySelectorAll(){return []},classList:{toggle(){},remove(){}},style:{setProperty(){}},setAttribute(){},documentElement:{scrollHeight:8000}}
+const node={showModal(){this.open=true},addEventListener(){},querySelector(){return this},querySelectorAll(){return []},classList:{toggle(){},remove(){}},style:{setProperty(){}},setAttribute(){},documentElement:{scrollHeight:8000}}
 node.lastChild=node
 const location={hash:'#mark'},pushState=(_,__,hash)=>location.hash=hash
 const ctx=vm.createContext({document:node,window:node,location,history:{pushState,replaceState:pushState},
  localStorage:{getItem(){return '{"positions":{"1":550,"10029":2000}}'},setItem(k,v){this.raw=v}},
  innerHeight:800,scrollY:1000,scrollTo(x,y){ctx.scrollY=y},requestAnimationFrame:fn=>fn(),
  sessionStorage:{getItem(){return JSON.stringify({hash:location.hash,y:890,open:[2]})},removeItem(){}},
- console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json')]})
+ console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json')]})
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
@@ -44,6 +44,38 @@ for(const d of all.slice(154,254)){
 }
 assert(got(bookId('出埃及記'))&&got(bookId('希伯來書')))
 assert(!got(bookId('利未記'))&&!got(bookId('詩篇')))
-assert(!deep(all[254]))
-console.log('PASS: 100 new articles, 8 offline packs, 7 journeys, linked sources and versions, day 255 boundary, partial books and scroll')
+assert(deep(all[254]))
+assert.equal(bookLists.length,13)
+assert.equal(legLists.length,25)
+assert.equal(rewards[102][0],'曠野旅伴')
+assert.equal(legId(16),110)
+assert.equal(legId(24),118)
+for(const d of all.slice(0,154))state.done[d.id]=today
+unlock()
+const pictures=new Set(),tracks=new Set()
+for(const d of all.slice(254,365)){
+ const k=d.segment+1,id=legId(k)
+ assert.equal(legIndex(id),k)
+ assert.equal(rewards[id][2],'leg')
+ assert(!got(id)&&!got(118))
+ scrollY=2080;act('read:'+d.id);assert.equal(scrollY,0)
+ const html=article(),l=lesson(d.id)
+ assert.equal(l.title,d.title)
+ assert.equal(l.day,d.day)
+ assert(!/undefined|NaN|object Object/.test(html),d.day)
+ assert(l.readings.length&&l.words.length===2&&l.trail.length===3)
+ for(const p of ['三譯本對讀','lang="he"','回應詩歌','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳',l.image[0],l.song[2],'read:'+(d.id+1)])assert(html.includes(p),d.day+' '+p)
+ for(let n=1;n<=l.sources.length;n++)assert(html.includes('data-a="ref:'+n+'"'),d.day+' '+n)
+ for(const r of l.readings)assert(html.includes('312/'+r[1].replace('/','.')+'.CSBT'),d.day)
+ pictures.add(l.image[0]);tracks.add(l.song[2])
+ state.done[d.id]=today;unlock()
+ assert.equal(got(id),d.day===route.segments[d.segment].end)
+}
+assert.equal(pictures.size,111);assert.equal(tracks.size,111)
+for(const b of ['利未記','民數記','申命記','約書亞記'])assert(got(bookId(b)))
+assert(got(118)&&!got(bookId('詩篇')))
+assert(!deep(all[365]))
+legPage(24);offline()
+assert(validate(JSON.parse(JSON.stringify(state))).prizes.includes(118))
+console.log('PASS: 211 studies from Exodus, 13 offline packs, 25 journey stamps, linked sources, day 366 boundary and scroll')
 `,ctx)
