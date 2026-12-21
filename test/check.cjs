@@ -34,5 +34,12 @@ state.notes[1]={lines:['甲','','',''],time:1}
 const v=validate(JSON.parse(JSON.stringify(state)));v.notes[1].lines[0]='乙'
 assert(merge(v));assert(state.notes[1].lines[0].includes('甲')&&state.notes[1].lines[0].includes('乙'))
 assert(home().includes('95 / 95'));assert(library().includes('創世記'));assert(journey().includes('我的旅程'));assert(bag().includes('星空下的旅人'))
+assert(!journal().includes('閱讀紀錄'))
+assert.equal((journal().match(/data-a="notesTab:/g)||[]).length,2)
+assert(entries('甲').includes('edit:1'))
+notetab=1;state.stars[2]=true
+assert(entries('').includes('edit:2'));assert(!entries('').includes('edit:1'))
+assert.deepEqual(validate({...state,history:[1,2]}).history,[])
+assert.deepEqual(validate({...state,history:undefined}).history,[])
 console.log('PASS: articles, references, chapter ranges, 66 books, unlocks, reschedule, backup merge')
 `,ctx)

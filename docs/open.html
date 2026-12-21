@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="e5f6cb8970bc7c37">
+<meta name="journal-build" content="db11e4ef1ec446a4">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -359,7 +359,6 @@ function combine(base,here,there){
  if(same(schedule(here),schedule(base)))[out.start,out.base,out.skip]=schedule(there)
  for(const name of ['prizes','medals'])out[name]=[...new Set([...here[name],...there[name]])].sort((a,b)=>a-b)
  for(const [i,d] of Object.entries(there.collected))if(!out.collected[i]||d<out.collected[i])out.collected[i]=d
- out.history=[...new Set([...choose(base.history,here.history,there.history),...there.history,...here.history])]
  out.last=choose(base.last,here.last,there.last)
  out.font=choose(base.font,here.font,there.font)
  return out
@@ -484,7 +483,7 @@ async function cloudAction(a){
    checkSession(n)
    if(localId!==localStorage.getItem(deviceKey))return
    if(!base)throw Error('missing')
-   device=saved;baseline=base.data;cloudFile=base.file;cloudStamp=base.stamp;linked=true
+   device=saved;baseline=journalCopy(base.data);cloudFile=base.file;cloudStamp=base.stamp;linked=true
    cloudLabel='正在同步…';refreshPanel()
   }
   if(a==='cloudMerge'){
@@ -760,6 +759,8 @@ function warning(s){$('#notice').hidden=!s;$('#notice').textContent=s}
 let state=initial(),lastSaved=null,localReadFailed=false
 try{lastSaved=localStorage.getItem(key);Object.assign(state,JSON.parse(lastSaved))}catch{localReadFailed=true;warning('未能讀取本機資料，請先備份筆記。')}
 delete state.positions
+// Keep the v1 array for older backup readers without recording a list of opened articles.
+state.history=[]
 const done=n=>!!state.done[n], count=()=>items.filter(l=>done(l.id)).length, totalDone=()=>all.filter(l=>done(l.id)).length, pending=()=>all.find(l=>!done(l.id)),focus=()=>by(state.last)&&!done(state.last)?by(state.last):pending()||by(state.last)||items[0]
 const queue=()=>{const skip=new Set(state.skip);return all.slice((dayOf(state.base)||1)-1).filter(l=>!skip.has(l.id))}
 const at=d=>state.start?queue()[diff(d,state.start)]:null
@@ -841,7 +842,7 @@ function schedule(){
 }
 function calendar(m){
  const first=m+'-01',prev=shift(first,-1).slice(0,7),next=shift(first,32).slice(0,7),span=diff(next+'-01',first)
- modal('讀經日曆',`${row(btn('calendar:'+prev,'〈 上月'),'<b>'+m.replace('-',' 年 ')+' 月</b>',btn('calendar:'+next,'下月 〉'))}<div class="week top">${[...week].map(x=>'<small>'+x+'</small>').join('')}${'<i></i>'.repeat(new Date(first).getUTCDay())}${Array.from({length:span},(_,i)=>cell(shift(first,i),false)).join('')}</div><p class="muted gap">${icon('paw-stamp')} 已完成該日安排　✓ 當日有閱讀紀錄<br>按日期查看安排及實際完成的篇章。</p>${pair(btn('schedule',state.start?'重設日期':'設定開始日期','btn'),btn('late','待補讀 '+missed().length+' 篇','primary'))}`)
+ modal('讀經日曆',`${row(btn('calendar:'+prev,'〈 上月'),'<b>'+m.replace('-',' 年 ')+' 月</b>',btn('calendar:'+next,'下月 〉'))}<div class="week top">${[...week].map(x=>'<small>'+x+'</small>').join('')}${'<i></i>'.repeat(new Date(first).getUTCDay())}${Array.from({length:span},(_,i)=>cell(shift(first,i),false)).join('')}</div><p class="muted gap">${icon('paw-stamp')} 已完成該日安排　✓ 當日有完成研讀<br>按日期查看安排及實際完成的篇章。</p>${pair(btn('schedule',state.start?'重設日期':'設定開始日期','btn'),btn('late','待補讀 '+missed().length+' 篇','primary'))}`)
 }
 function entry(x){
  const l=by(x.id)
@@ -1013,12 +1014,14 @@ function progress(){
 const prompts=['今日經文有甚麼發現？','有甚麼值得繼續思考？','我的禱告','自由筆記']
 const hasNote=n=>state.notes[n]?.lines.some(s=>s.trim())
 function journal(){
- return title('journal','我的手帳')+tabs('notesTab',['讀經筆記','收藏','閱讀紀錄'],notetab)+btn('edit:'+focus().id,icon('pencil')+'Day '+pad(focus().day)+' · 寫筆記','primary wide')+'<input id="qnotes" type="search" class="top" aria-label="搜尋手帳" placeholder="搜尋篇名、經文或筆記"><div id="entries">'+entries('')+'</div>'+pair(btn('export','匯出筆記','btn'),btn('print','列印筆記','btn'))
+ return title('journal','我的手帳')+tabs('notesTab',['讀經筆記','收藏'],notetab)+btn('edit:'+focus().id,icon('pencil')+'Day '+pad(focus().day)+' · 寫筆記','primary wide')+'<input id="qnotes" type="search" class="top" aria-label="搜尋手帳" placeholder="搜尋篇名、經文或筆記"><div id="entries">'+entries('')+'</div>'+pair(btn('export','匯出筆記','btn'),btn('print','列印筆記','btn'))
 }
 const noteText=n=>(state.notes[n]?.lines||[]).map((s,i)=>s.trim()?prompts[i]+'\n'+s:'').filter(Boolean).join('\n\n')
 function entries(q){
- let ls=all.filter(l=>([hasNote(l.id),state.stars[l.id],done(l.id)||state.history.includes(l.id)][notetab])&&[l.name,l.title,noteText(l.id)].join('').toLowerCase().includes(q.toLowerCase())).sort((a,b)=>notetab===2?(state.history.indexOf(a.id)<0?999:state.history.indexOf(a.id))-(state.history.indexOf(b.id)<0?999:state.history.indexOf(b.id)):(state.notes[b.id]?.time||0)-(state.notes[a.id]?.time||0))
- return ls.map(l=>`<section class="paper note">${row('<small>Day '+pad(l.day)+'　'+l.name+'</small>',btn('star:'+l.id,bookmark(l.id)))}<h3>${l.title}</h3>${notetab===0?txt(esc(noteText(l.id)),'notes'):txt(done(l.id)?'完成於 '+state.done[l.id]:'未完成')}${pair(btn('read:'+l.id,'研讀文章','btn'),btn('edit:'+l.id,hasNote(l.id)?'編輯筆記':'寫筆記','btn'))}</section>`).join('')||'<div class="soft gap center">'+icon('quiet')+txt(q?'沒有相符記錄。':['從研讀頁右上角的鉛筆，寫下第一則筆記。','按研讀頁右上角的書籤收藏篇章。','閱讀後可在這裏重溫。'][notetab])+'</div>'
+ const query=q.toLowerCase()
+ const ls=all.filter(l=>(notetab===1?state.stars[l.id]:hasNote(l.id))&&[l.name,l.title,noteText(l.id)].join('').toLowerCase().includes(query))
+  .sort((a,b)=>(state.notes[b.id]?.time||0)-(state.notes[a.id]?.time||0))
+ return ls.map(l=>`<section class="paper note">${row('<small>Day '+pad(l.day)+'　'+l.name+'</small>',btn('star:'+l.id,bookmark(l.id)))}<h3>${l.title}</h3>${notetab===0?txt(esc(noteText(l.id)),'notes'):txt(done(l.id)?'完成於 '+state.done[l.id]:'未完成')}${pair(btn('read:'+l.id,'研讀文章','btn'),btn('edit:'+l.id,hasNote(l.id)?'編輯筆記':'寫筆記','btn'))}</section>`).join('')||'<div class="soft gap center">'+icon('quiet')+txt(q?'沒有相符記錄。':['從研讀頁右上角的鉛筆，寫下第一則筆記。','按研讀頁右上角的書籤收藏篇章。'][notetab])+'</div>'
 }
 let noteId=0
 function edit(n){
@@ -2152,12 +2155,12 @@ function fontSize(){
 let incoming=null
 function validate(v){
  const o=initial()
- if(v?.v!==1||!v.done||!v.notes||!v.stars||!Array.isArray(v.prizes)||!Array.isArray(v.history)||!Array.isArray(v.skip))throw Error()
+ if(v?.v!==1||!v.done||!v.notes||!v.stars||!Array.isArray(v.prizes)||!Array.isArray(v.skip))throw Error()
  const date=s=>typeof s==='string'&&/^(19|20|21)\d\d-\d\d-\d\d$/.test(s)&&shift(s,0)===s
  if(v.start!==''&&!date(v.start))throw Error()
  o.start=v.start;o.base=by(v.base)?.id||1;o.skip=v.skip.filter(n=>by(n)&&Number.isInteger(n))
  o.last=by(v.last)?.id||0;o.font=Number.isInteger(v.font)?Math.max(-1,Math.min(5,v.font)):0
- o.medals=Array.isArray(v.medals)?v.medals.filter(i=>Number.isInteger(i)&&units[i]):[];o.history=v.history.filter(n=>by(n)&&Number.isInteger(n));o.prizes=v.prizes.filter(n=>Number.isInteger(n)&&rewards[n])
+ o.medals=Array.isArray(v.medals)?v.medals.filter(i=>Number.isInteger(i)&&units[i]):[];o.prizes=v.prizes.filter(n=>Number.isInteger(n)&&rewards[n])
  o.medals=[...new Set(o.medals)];o.prizes=[...new Set(o.prizes)]
  for(const i of o.prizes)if(date(v.collected?.[i]))o.collected[i]=v.collected[i]
  for(let {id} of all){
@@ -2176,7 +2179,6 @@ function merge(v){
  state.medals=[...new Set([...state.medals,...v.medals])]
  state.prizes=[...new Set([...state.prizes,...v.prizes])]
  for(const [i,date] of Object.entries(v.collected||{}))if(!dateOf(i)||date<dateOf(i))state.collected[i]=date
- state.history=[...new Set([...state.history,...v.history])]
  state.done={...v.done,...state.done};state.stars={...v.stars,...state.stars}
  if(!state.last)state.last=v.last
  for(let [id,n] of Object.entries(v.notes)){
@@ -2207,12 +2209,10 @@ document.addEventListener('input',e=>{
 const cacheName='study-genesis-pinned-1',recentCache='study-recent-1'
 const assets=['study/genesis.json','study/tablet.jpg','study/abraham.jpg','study/light.png']
 async function recent(id){
- state.history=[id,...state.history.filter(n=>n!==id)]
  if(!deep(by(id))||!window.caches)return
  try{const cache=await caches.open(recentCache),file=lesson(id).image[0]
- const ids=state.history.filter(n=>deep(by(n))).slice(0,7)
  const saved=await cache.match('recent.json'), old=saved?await saved.json():[]
- const recentData=ids.map(n=>lesson(n)||old.find(l=>l.id===n)).filter(Boolean)
+ const recentData=[lesson(id),...old.filter(l=>l.id!==id).map(l=>lesson(l.id)||l)].slice(0,7)
  await cache.put('recent.json',new Response(JSON.stringify(recentData)))
  if(!file.startsWith('https:')&&!state.pinned)await cache.add('study/'+file)
  }catch{}
@@ -2283,7 +2283,7 @@ function act(command){
  case 'learn':return knowledge(...arg.split('-').map(Number))
  case 'gift':return gift(n)
  case 'look':{let ls=unit(n),own=state.medals.includes(n);return modal(units[n][0],'<div class="'+(own?'':'unfilled')+'">'+unitMedal(n)+'</div>'+txt((own?'單元回顧':'完成以下各篇可蓋章')+' · 創世記 '+units[n][1],'center')+ls.map(l=>entry(l)+(hasNote(l.id)?txt(esc(noteText(l.id)),'notes soft'):'')).join(''))}
- case 'notesTab':notetab=n;return draw()
+ case 'notesTab':notetab=n===1?1:0;return draw()
  case 'write':$$('.prompt').forEach((x,i)=>x.hidden=(i===3)!==(n===1));$$('dialog .subnav button').forEach((b,i)=>b.classList.toggle('active',i===n));return
  case 'edit':return edit(n)
  case 'save':if(persistNote()){close();toast('已儲存筆記')}return
@@ -2341,7 +2341,7 @@ function afterRelease(){
  try{r=JSON.parse(sessionStorage.getItem('journal:resume'));sessionStorage.removeItem('journal:resume')}catch{}
  if(!r||r.hash!==location.hash)return
  const choice=(x,max)=>Number.isInteger(x)&&x>=0&&x<=max?x:0
- mode=choice(r.mode,2);yearIndex=r.yearIndex??-1;openSegment=r.openSegment??-1;station=choice(r.station,2);lib=choice(r.lib,5+vols.length);notetab=choice(r.notetab,2);cat=choice(r.cat,4)
+ mode=choice(r.mode,2);yearIndex=r.yearIndex??-1;openSegment=r.openSegment??-1;station=choice(r.station,2);lib=choice(r.lib,5+vols.length);notetab=choice(r.notetab,1);cat=choice(r.cat,4)
  if(pages.includes(r.back))back=r.back
  if(page!=='read'){
   draw()

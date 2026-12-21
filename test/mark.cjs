@@ -36,11 +36,11 @@ assert.equal(verses,678);assert.equal(pics.size,41)
 state.stars[10029]=true;state.done[1]=today;state.notes[1]={lines:['測試','','',''],time:5}
 for(const id of [10029,10029,1,10119,10099]){
  scrollY=2400;go('read',id)
- assert.equal(scrollY,0);assert.equal(state.last,id);assert.equal(state.history[0],id)
+ assert.equal(scrollY,0);assert.equal(state.last,id);assert.deepEqual(state.history,[])
  scrollY=500;afterRelease();assert.equal(scrollY,0)
  scrollY=1400;routing();assert.equal(scrollY,0)
  const saved=JSON.parse(localStorage.raw)
- assert(!('positions' in saved));assert(saved.stars[10029]&&saved.done[1]&&saved.notes[1].lines[0]==='測試')
+ assert(!('positions' in saved));assert.deepEqual(saved.history,[]);assert(saved.stars[10029]&&saved.done[1]&&saved.notes[1].lines[0]==='測試')
 }
 console.log('PASS: 41 studies, 678 verse numbers, sources, dual routes, old/new scroll state and re-entry')
 location.hash='#james';routing(true)

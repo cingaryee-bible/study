@@ -162,7 +162,6 @@ function combine(base,here,there){
  if(same(schedule(here),schedule(base)))[out.start,out.base,out.skip]=schedule(there)
  for(const name of ['prizes','medals'])out[name]=[...new Set([...here[name],...there[name]])].sort((a,b)=>a-b)
  for(const [i,d] of Object.entries(there.collected))if(!out.collected[i]||d<out.collected[i])out.collected[i]=d
- out.history=[...new Set([...choose(base.history,here.history,there.history),...there.history,...here.history])]
  out.last=choose(base.last,here.last,there.last)
  out.font=choose(base.font,here.font,there.font)
  return out
@@ -287,7 +286,7 @@ async function cloudAction(a){
    checkSession(n)
    if(localId!==localStorage.getItem(deviceKey))return
    if(!base)throw Error('missing')
-   device=saved;baseline=base.data;cloudFile=base.file;cloudStamp=base.stamp;linked=true
+   device=saved;baseline=journalCopy(base.data);cloudFile=base.file;cloudStamp=base.stamp;linked=true
    cloudLabel='正在同步…';refreshPanel()
   }
   if(a==='cloudMerge'){
