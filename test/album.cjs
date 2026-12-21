@@ -79,10 +79,10 @@ for(cat=0;cat<=3;cat++)assert(!/undefined|NaN/.test(bag()))
 console.log('PASS: 66 paired stamps, 8 transitions, 7 Psalms, milestone, backup dates, legacy awards, out-of-order reading, all gift views')
 `,ctx)
 vm.runInContext(`
-assert.equal(guides.length,73)
-assert.equal(guides.filter(i=>rewards[i][4]).length,24)
-assert.equal(guides.filter(i=>!rewards[i][4]&&i!==0).length,48)
-assert.equal(guides.flatMap(notesFor).length,86)
+assert.equal(guides.length,91)
+assert.equal(guides.filter(i=>rewards[i][4]).length,30)
+assert.equal(guides.filter(i=>!rewards[i][4]&&i!==0).length,60)
+assert.equal(guides.flatMap(notesFor).length,104)
 for(const earned of [true,false]){
  if(!earned)state=initial()
  const before=JSON.stringify(state)
@@ -118,7 +118,7 @@ for(const i of guides){
  gift(i)
  assert(dialog.innerHTML.includes('研讀小知識')&&/館藏(版畫|實物)?對照/.test(dialog.innerHTML))
 }
-console.log('PASS: 86 field notes, linked from '+topicsByLesson.size+' studies, locked/unlocked and offline text, no personal state change')
+console.log('PASS: 104 field notes, linked from '+topicsByLesson.size+' studies, locked/unlocked and offline text, no personal state change')
 `,ctx)
 
 vm.runInContext(`
@@ -127,9 +127,9 @@ assert(home().includes('pals/reader.webp'))
 assert(!home().includes(' silhouette'))
 assert(itinerary().includes('pals/guide.webp')&&!itinerary().includes(' silhouette'))
 cat=1
-assert.equal(bag().split(' silhouette').length-1,24)
+assert.equal(bag().split(' silhouette').length-1,30)
 cat=4
-assert.equal(bag().split(' silhouette').length-1,72)
+assert.equal(bag().split(' silhouette').length-1,90)
 state.last=30
 assert(itinerary().includes(' silhouette'))
 mode=1
@@ -139,6 +139,6 @@ unlock()
 assert(!journey().includes('travel-locked'))
 delete state.done[30]
 assert(itinerary().includes('pals/travel.webp')&&!itinerary().includes(' silhouette'))
-assert.equal(bag().split(' silhouette').length-1,72-guides.filter(i=>i!==0&&got(i)).length)
+assert.equal(bag().split(' silhouette').length-1,90-guides.filter(i=>i!==0&&got(i)).length)
 console.log('PASS: locked and earned illustrations, guide, knowledge, map, home and retained collections')
 `,ctx)
