@@ -39,17 +39,26 @@ async function installTest(){
  self.registration={scope};self.clients={claim:async()=>{},matchAll:async()=>[{postMessage:x=>messages.push(x)}]}
  let skipped=0,login=false
  self.skipWaiting=async()=>skipped++
- const caches={open:async name=>({put:async(k,v)=>shell.set(k.href,v)}),keys:async()=>['journal-shell-old','study-genesis-pinned-1','study-recent-1'],delete:async k=>assert.equal(k,'journal-shell-old')}
+ const stored=['study-genesis-pinned-1','study-recent-1'].map((name,i)=>{
+  const key=new URL(i?'recent.json':'study/genesis.json',scope)
+  const values=new Map([[key.href,JSON.stringify([{id:1,title:'保留研讀',song:['x','y','z','w']}])],[scope+'study/tablet.jpg','untouched']])
+  return {name,key,values,keys:async()=>Array.from(values.keys(),url=>({url})),match:async r=>new Response(values.get(r.url)),put:async(r,v)=>values.set(r.url,await v.text())}
+ })
+ const caches={open:async name=>stored.find(c=>c.name===name)||({put:async(k,v)=>shell.set(k.href,v)}),keys:async()=>['journal-shell-old','study-genesis-pinned-1','study-recent-1'],delete:async k=>assert.equal(k,'journal-shell-old')}
  const fetch=async url=>{
   assert.notEqual(url.pathname,'/index.html','hosting redirects /index.html')
   let f=url.pathname.slice(1)||'index.html'
   return new Response(login?'<html>Login</html>':fs.readFileSync('docs/'+f),{headers:{'Content-Type':login||f==='index.html'?'text/html':'text/plain'}})
  }
- vm.runInNewContext(fs.readFileSync('docs/sw.js','utf8'),{self,caches,fetch,URL})
+ vm.runInNewContext(fs.readFileSync('docs/sw.js','utf8'),{self,caches,fetch,URL,Response})
  function lifecycle(name){return new Promise((r,j)=>self.fire(name,{waitUntil:p=>p.then(r,j)}))}
  login=true;await assert.rejects(lifecycle('install'));assert.equal(skipped,0)
  login=false;await lifecycle('install');assert.equal(skipped,1);assert(shell.has(scope+'updates.js'))
  await lifecycle('activate');assert.equal(messages[0].version,version)
+ for(const {key,values} of stored){
+  assert.deepEqual(JSON.parse(values.get(key.href)),[{id:1,title:'保留研讀'}])
+  assert.equal(values.get(scope+'study/tablet.jpg'),'untouched')
+ }
  console.log('PASS: invalid response rejected, complete shell installed, recent and pinned preserved')
 }
 test().then(installTest).catch(e=>{console.error(e);process.exitCode=1})

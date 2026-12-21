@@ -19,11 +19,14 @@ for(const [i,l] of all.entries()){
  assert.equal(l.day,i+1)
  assert.equal(dayOf(l.id),i+1)
  const html=article()
+ assert(!/回應詩歌|聽歌詞，回到經文|youtube|youtu[.]be|<iframe|id="player"/i.test(html),'music on day '+l.day)
  assert(!/undefined|NaN|\\[object Object\\]/.test(html),'render '+l.day)
  assert(html.includes('禱告')&&html.includes('完成今日研讀'))
  assert(html.includes('下一日')===(l.day<1460))
  if(l.day<=544){
   const full=lesson(l.id)
+  assert(!Object.hasOwn(full,'song'))
+  assert(html.includes('延伸閱讀')&&html.includes('註釋與參考資料'))
   assert(full.compareNote||full.comparePrompt,'missing prompt '+l.day)
   const comp=html.split('三譯本對讀 · ')[1]?.split('</details>')[0]
   assert(comp,'comparison '+l.day)

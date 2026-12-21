@@ -322,7 +322,7 @@ function translationComparison(l,vbook){
 }
 function article(){
  if(!deep(by(selected)))return readingCard(by(selected))
- const l=lesson(selected),isMark=l.book==='馬可福音',isJames=l.book==='雅各書',isPs=isPsalmStudy(l),vbook=volume(l),g=l.guide,intro=g||l.kind==='書卷導論',[song,credit,id,why]=l.song
+ const l=lesson(selected),isMark=l.book==='馬可福音',isJames=l.book==='雅各書',isPs=isPsalmStudy(l),vbook=volume(l),g=l.guide,intro=g||l.kind==='書卷導論'
  let out=`<article><div class="intro row">${icon('reading-cat')}<div class="stretch"><b>${l.name}</b><small>${studyNumber(by(selected))} · ${l.kind}</small></div><small>${icon('clock')} ${l.minutes} 分鐘</small></div><h1>${l.title}</h1>${paras([l.lead])}${l.family?familyTree(l.family):''}`
  if(g&&vbook)out+=section(l.day>365?'讀前經文':'從卷首讀到卷末',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join(''),'soft','books')
  if(g)out+=txt('今天先認識這卷書，文中的經節可留待日後逐段研讀。','soft top')+[g.opening,g.names,g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image)+section('全卷閱讀地圖',paras([g.outlineNote])+l.outline.map(([r,b,p])=>'<details open><summary>'+r+'　'+b+'</summary>'+paras([p])+'</details>').join(''))
@@ -336,7 +336,7 @@ function article(){
  if(g&&l.parallel)out+=section('經文對讀',scripture(l.parallel)+paras([l.parallel[2]]))
  if(l.recap)out+=prose(l.recap)
  out+=section((intro?'讀前預備':'整合靈修')+' · '+l.devotion[0],paras(l.devotion.slice(1)),'soft','paw')+section('留一點時間默想',paras(l.questions)+btn('edit:'+l.id,icon('journal')+'寫在手帳','btn'))+section(intro?'讀經前的禱告':'回應禱告',paras([l.prayer]),'soft','quiet')+section('今日實踐',paras([l.action]))
- out+=section('回應詩歌',`<h3>${esc(song)}</h3><small>${esc(credit)}</small>${l.day>=366?'<h4 class="gap">聽歌詞，回到經文</h4>':''}${paras([why])}<div id="player">${btn('play','在這裏播放','btn gap')}</div>${link('https://www.youtube.com/watch?v='+id,'前往 YouTube ↗')}`)+section('延伸閱讀',scripture(l.further)+paras([l.further[2]]))+section('註釋與參考資料','<ol class="ref">'+l.sources.map(s=>'<li>'+source(s)+'</li>').join('')+'</ol>')
+ out+=section('延伸閱讀',scripture(l.further)+paras([l.further[2]]))+section('註釋與參考資料','<ol class="ref">'+l.sources.map(s=>'<li>'+source(s)+'</li>').join('')+'</ol>')
  if(isPs){
   if(l.day===79&&l.recap)out+=section('回到詩篇第一篇，接着讀馬可福音',entry(psalmItems[0])+entry(all[l.day]))
   out+=btn('psalms','詩篇選讀 · 六組目錄　›','wide gap')
@@ -971,7 +971,7 @@ const bookLists=[items,markItems,jamesItems,psalmItems.slice(0,7),psalmItems.sli
 const validBook=(list,i)=>Array.isArray(list)&&list.length===bookLists[i].length&&list.every((l,j)=>l.id===bookLists[i][j].id)
 function offline(){
  const section=(m,pinned,title,n)=>'<h3>'+title+' · '+n+' 篇</h3>'+btn('pin:'+m,pinned?'移除'+title+'下載':'下載'+title,'primary wide')+txt(pinned?'✓ 已下載':'尚未下載')
- modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏、註釋連結及影片需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',7)+section(4,newPins[0],'詩篇選讀（二）',7)+section(12,newPins[8],'詩篇選讀（三、四）',12)+section(18,newPins[14],'詩篇選讀（五、六）',22)+vols.map((v,j)=>section(v.pack,newPins[v.pack-4],v.name+(j===2?' 1–16 章':''),bookLists[v.pack].length)+(j===2?section(11,newPins[7],'利未記 17–27 章',12):'')).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
+ modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏及註釋連結需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',7)+section(4,newPins[0],'詩篇選讀（二）',7)+section(12,newPins[8],'詩篇選讀（三、四）',12)+section(18,newPins[14],'詩篇選讀（五、六）',22)+vols.map((v,j)=>section(v.pack,newPins[v.pack-4],v.name+(j===2?' 1–16 章':''),bookLists[v.pack].length)+(j===2?section(11,newPins[7],'利未記 17–27 章',12):'')).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
 }
 async function pin(iBook){
  const msg=$('#offlineMsg'),files=bookFiles[iBook],enabled=[state.pinned,markPinned,jamesPinned,psalmPinned,...newPins][iBook]
@@ -1040,7 +1040,6 @@ function act(command){
  return toast(state.stars[n]?'已加入收藏':'已移除收藏')
  case 'ref':return modal('註釋 〔'+n+'〕',source(lesson(selected).sources[n-1]))
  case 'versions':{const r=lesson(selected).readings[n];return modal(r[0],['中文標準譯本（繁體）','和合本修訂版（神版）','新譯本'].map((v,i)=>'<div class="gap">'+scripture([v,r[1]],['312','2625','40'][i])+'</div>').join('')+txt('在 YouVersion 按章開啟，請按所列經節閱讀。'))}
- case 'play':$('#player').innerHTML='<iframe title="回應詩歌" allowfullscreen src="https://www.youtube-nocookie.com/embed/'+lesson(selected).song[2]+'?autoplay=1"></iframe>';return
  case 'complete':return complete(n)
  case 'undo':delete state.done[n];save();close();$('[data-a^="complete:"]').textContent='完成今日研讀';return toast('已取消標記')
  case 'offline':return offline()
@@ -1071,7 +1070,7 @@ function watchForRelease(){
   ready:()=>loaded&&!!page,
   canLeave:()=>!dialog.open&&!writing&&!waiting&&!cloudTimer&&
     !document.activeElement?.matches('input,textarea,select,[contenteditable]')&&
-    !$('#player iframe')&&!$('#search')?.value&&!$('#qnotes')?.value,
+    !$('#search')?.value&&!$('#qnotes')?.value,
   prepare:()=>{
    if(page==='read'&&!save(false))return false
    session.setItem('journal:resume',JSON.stringify({hash:location.hash,mode,yearIndex,openSegment,station,lib,notetab,cat,back,y:page==='read'?0:scrollY,
