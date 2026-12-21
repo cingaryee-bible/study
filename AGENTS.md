@@ -1,0 +1,1 @@
+Before publishing edits run `node release.cjs` then `node test/check.cjs` and `node test/updates.cjs`. Commit the resulting manifest, service worker and index together so returning readers can update. Keep personal notes, pinned books and the recent cache outside the versioned shell.

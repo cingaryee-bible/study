@@ -1,0 +1,141 @@
+const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict')
+const node={addEventListener(){},showModal(){},close(){},querySelector(){return this},querySelectorAll(){return []}}
+const ctx=vm.createContext({document:node,window:node,history:{},localStorage:{getItem(){return null},setItem(){}},console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json')]})
+for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
+vm.runInContext(`
+data=src;loaded=true
+assert.equal(canon.length,66)
+assert.equal(new Set(canon).size,66)
+assert.equal(new Set(canon.map(postage)).size,66)
+assert.equal(new Set(canon.map(x=>postage(x).match(/style="([^"]+)"/)[1])).size,66)
+assert.equal((bag().match(/class="postal"/g)||[]).length,66)
+assert(!bag().includes('星空下的旅人'))
+assert(canon.every(b=>books.some(x=>x.name===b)&&mainReadings[b].length))
+assert(bookSeal('創世記').includes('全卷 · 01'))
+assert(bookSeal('詩篇').includes('全卷 · 19'))
+assert(bookSeal('啟示錄').includes('全卷 · 66'))
+assert.deepEqual(featured.map(b=>mainReadings[b].length),[82,38,127,10])
+assert(bag().includes('0 / 127 段'))
+assert.equal(rewards[12][0],'創世記')
+assert.equal(rewards[88][4],10031)
+for(let i=0;i<rewards.length;i++){
+ const ids=needed(rewards[i])
+ assert(ids.length&&ids.every(by))
+ if(i===13)continue
+ gift(i);assert(!/undefined|NaN/.test(dialog.innerHTML),'locked '+i)
+}
+for(let k=0;k<8;k++){
+ const s=route.segments[k]
+ selected=all[s.end-1].id
+ assert(article().includes('class="soft crossing"'))
+ assert(article().includes('read:'+all[s.end].id+'"'))
+ state.last=all[s.start-1].id
+ assert(journey().includes('read:'+state.last+'"'))
+}
+for(const b of canon){
+ state=initial()
+ const ids=[...mainReadings[b]].reverse(),last=ids.pop(),i=bookId(b)
+ for(const n of ids)state.done[n]='2026-12-01'
+ unlock();assert(!got(i));assert.equal(finishedBooks(),0)
+ state.done[last]='2026-12-15';assert(unlock().includes(i))
+ assert.equal(finishedBooks(),1);assert.equal(albumCount(),1)
+ assert(bookSeal(b).includes('2026-12-15'));assert(postage(b).includes('inked'))
+ delete state.done[last];assert(got(i));assert.equal(finishedBooks(),0)
+ state.done[last]='2026-12-21';assert(!unlock().length)
+ state=validate(JSON.parse(JSON.stringify(state)));assert.equal(dateOf(i),'2026-12-15')
+}
+state=initial()
+for(const l of psalmItems)state.done[l.id]=today
+unlock();assert(got(82));assert(!got(bookId('詩篇')));assert.equal(albumCount(),0)
+state=initial()
+const legacy=initial()
+delete legacy.collected
+legacy.prizes=[0,12,12];legacy.notes[1]={lines:['甲','','',''],time:1}
+for(const l of all.slice(0,154))legacy.done[l.id]=l.day<153?'2026-12-18':'2026-12-20'
+delete legacy.done[10031]
+assert(merge(validate(legacy)))
+assert.equal(dateOf(12),'2026-12-20')
+assert.equal(albumCount(),2);assert(!got(87));assert(!got(80))
+complete(10031)
+assert(dialog.innerHTML.includes('郵票與護照章')&&dialog.innerHTML.includes('154 日紀念'))
+assert(got(87));assert(got(80));assert.equal(albumCount(),3)
+assert.equal(new Set(state.prizes).size,state.prizes.length)
+assert(!got(bookId('詩篇')))
+assert(state.medals.length===10);assert(state.notes[1].lines[0]==='甲')
+assert.equal(state.prizes.length,32)
+assert(state.prizes.every(i=>dateOf(i)))
+assert(unlock().length===0)
+for(const l of all)state.done[l.id]=today
+unlock()
+assert.equal(state.prizes.length,rewards.length);assert.equal(albumCount(),66)
+assert.equal(nextGift(),'')
+for(let i=0;i<rewards.length;i++){
+ gift(i);assert(!/undefined|NaN|object Object/.test(dialog.innerHTML),'open '+i)
+}
+for(cat=0;cat<=3;cat++)assert(!/undefined|NaN/.test(bag()))
+console.log('PASS: 66 paired stamps, 8 transitions, 7 Psalms, milestone, backup dates, legacy awards, out-of-order reading, all gift views')
+`,ctx)
+vm.runInContext(`
+assert.equal(guides.length,27)
+assert.equal(guides.filter(i=>rewards[i][4]).length,8)
+assert.equal(guides.filter(i=>!rewards[i][4]&&i!==0).length,18)
+assert.equal(guides.flatMap(notesFor).length,40)
+for(const earned of [true,false]){
+ if(!earned)state=initial()
+ const before=JSON.stringify(state)
+ cat=4
+ const shelf=bag()
+ assert(!shelf.includes('星空下的旅人'))
+ for(const i of guides){
+  const title=rewards[i][0]
+  assert(shelf.includes(title))
+  gift(i);assert(dialog.innerHTML.includes('研讀小知識'))
+  if(rewards[i][4]){
+   assert.equal(drawGift(i).includes('pal-locked'),!earned)
+   assert.equal(dialog.innerHTML.includes('pal-locked'),!earned)
+  }
+  for(const [part,[label,ids,key,passage,code,question]] of notesFor(i).entries()){
+   page='bag';act(asGuide(i,part))
+   let html=dialog.innerHTML
+   for(const v of [title,passage,question,exhibits[key][0],exhibits[key][1],'插畫演繹',...(exhibits[key].length>2?[exhibits[key][2],exhibits[key][3]]:['The Met','https://www.metmuseum.org/'])])assert(html.includes(v),v)
+   assert.equal(html.includes('怎樣收藏'),!earned)
+   assert(!/undefined|NaN|object Object/.test(html))
+   for(const id of ids){
+    selected=id;page='read'
+    const out=article()
+    assert(out.includes('研讀小知識')&&out.includes(asGuide(i,part)+'"'))
+    act(asGuide(i,part));assert.equal(selected,id);assert(dialog.innerHTML.includes('返回原文'))
+   }
+  }
+ }
+ assert.equal(JSON.stringify(state),before)
+}
+data=[]
+for(const i of guides){
+ gift(i)
+ assert(dialog.innerHTML.includes('研讀小知識')&&/館藏(版畫|實物)對照/.test(dialog.innerHTML))
+}
+console.log('PASS: 40 field notes, linked from '+topicsByLesson.size+' studies, locked/unlocked and offline text, no personal state change')
+`,ctx)
+
+vm.runInContext(`
+state=initial()
+assert(home().includes('pals/reader.webp'))
+assert(!home().includes('pal-locked'))
+assert(itinerary().includes('pals/guide.webp')&&!itinerary().includes('pal-locked'))
+cat=1
+assert.equal(bag().split('pal-locked').length-1,8)
+cat=4
+assert.equal(bag().split('pal-locked').length-1,8)
+state.last=30
+assert(itinerary().includes('pal-locked'))
+mode=1
+assert(journey().includes('travel-locked'))
+for(const n of needed(rewards[5]))state.done[n]=today
+unlock()
+assert(!journey().includes('travel-locked'))
+delete state.done[30]
+assert(itinerary().includes('pals/travel.webp')&&!itinerary().includes('pal-locked'))
+assert.equal(bag().split('pal-locked').length-1,7)
+console.log('PASS: locked and earned illustrations, guide, knowledge, map, home and retained collections')
+`,ctx)

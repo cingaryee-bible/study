@@ -1,0 +1,106 @@
+const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict')
+const node={addEventListener(){},querySelector(){return this},querySelectorAll(){return []},classList:{toggle(){},remove(){}},style:{setProperty(){}},setAttribute(){},documentElement:{scrollHeight:8000}}
+node.lastChild=node
+const location={hash:'#mark'},pushState=(_,__,hash)=>location.hash=hash
+const ctx=vm.createContext({document:node,window:node,location,history:{pushState,replaceState:pushState},
+ localStorage:{getItem(){return '{"positions":{"1":550,"10029":2000}}'},setItem(k,v){this.raw=v}},
+ innerHeight:800,scrollY:1000,scrollTo(x,y){ctx.scrollY=y},requestAnimationFrame:fn=>fn(),
+ sessionStorage:{getItem(){return JSON.stringify({hash:location.hash,y:890,open:[2]})},removeItem(){}},
+ console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json')]})
+for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
+vm.runInContext(`
+data=src;loaded=true
+assert.equal(state.positions,undefined)
+assert.equal(validate({...state,positions:{1:999}}).positions,undefined)
+routing(true)
+assert.equal(lib,3)
+assert.equal(markGroups.flatMap(([a,b])=>markItems.slice(a-1,b)).map(x=>x.id).join(),markItems.map(x=>x.id).join())
+assert.equal(markItems.length,41)
+const index=markLibrary(),songs=new Set(),pics=new Set()
+let verses=0
+for(const [j,d] of markItems.entries()){
+ assert.equal(d.no,j+1);assert.equal(d.day,j<20?29+j:60+j)
+ assert(index.includes('read:'+d.id+'"'))
+ const l=lesson(d.id);assert.equal(l.title,d.title);assert.equal(l.name,d.name)
+ selected=d.id;const html=article()
+ for(const s of ['三譯本對讀 · 可 ','lang="grc"','回應詩歌','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','馬可福音 · 全卷目錄',j?'整合靈修':'全卷閱讀地圖',l.image[0],l.song[2],'2625/MRK.','40/MRK.','312/MRK.'])assert(html.includes(s),l.no+' '+s)
+ assert(l.compareNote||l.comparePrompt)
+ assert.equal(new Set([...html.matchAll(/data-a="ref:(\\d+)"/g)].map(m=>+m[1])).size,l.sources.length,'refs '+l.no)
+ for(let i=1;i<=l.sources.length;i++)assert(html.includes('data-a="ref:'+i+'"'))
+ for(const [,,a,b] of d.refs)verses+=b-a+1
+ songs.add(l.song[2]);pics.add(l.image[0])
+ if(l.day===48)assert(html.includes('read:10080')&&html.includes('read:29"'))
+ if(l.day===100)assert(html.includes('read:53"'))
+}
+assert.equal(verses,678);assert.equal(songs.size,41);assert.equal(pics.size,41)
+state.stars[10029]=true;state.done[1]=today;state.notes[1]={lines:['測試','','',''],time:5}
+for(const id of [10029,10029,1,10119,10099]){
+ scrollY=2400;go('read',id)
+ assert.equal(scrollY,0);assert.equal(state.last,id);assert.equal(state.history[0],id)
+ scrollY=500;afterRelease();assert.equal(scrollY,0)
+ scrollY=1400;routing();assert.equal(scrollY,0)
+ const saved=JSON.parse(localStorage.raw)
+ assert(!('positions' in saved));assert(saved.stars[10029]&&saved.done[1]&&saved.notes[1].lines[0]==='測試')
+}
+console.log('PASS: 41 studies, 678 verse numbers, sources, dual routes, old/new scroll state and re-entry')
+location.hash='#james';routing(true)
+assert.equal(lib,4)
+assert.equal(jamesItems.length,11);assert.equal(jamesItems[0].day,119)
+assert.equal(jamesItems[10].day,129)
+assert.equal(jamesGroups.flatMap(([a,b])=>jamesItems.slice(a-1,b)).map(x=>x.id).join(),jamesItems.map(x=>x.id).join())
+const shelf=jamesLibrary()
+assert.equal(jamesItems.flatMap(x=>x.refs).reduce((sum,[,,a,b])=>sum+b-a+1,0),108)
+assert(validBook(src.filter(l=>l.book==='雅各書'),2));assert(!validBook(src.filter(l=>l.book==='雅各書').reverse(),2))
+const urls=new Set(),video=new Set()
+for(const l of src.filter(l=>l.day<=154&&l.book!=='雅各書'&&!isPsalmStudy(l))){urls.add(l.image[0]);video.add(l.song[2])}
+for(const [i,d] of jamesItems.entries()){
+ selected=d.id;const html=article(),l=lesson(selected)
+ assert.equal(l.id,10119+i);assert.equal(l.title,d.title);assert(shelf.includes('read:'+selected+'"'))
+ for(const s of ['三譯本對讀 · 雅 ','lang="grc"','回應詩歌','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','雅各書 · 全卷目錄',i?'整合靈修':'全卷閱讀地圖',l.image[0],l.song[2],'2625/JAS.','40/JAS.','312/JAS.',l.compareNote])assert(html.includes(s),l.no+' '+s)
+ assert(!html.includes('/MRK.')&&!urls.has(l.image[0])&&!video.has(l.song[2]))
+ urls.add(l.image[0]);video.add(l.song[2])
+ for(let j=1;j<=l.sources.length;j++)assert(html.includes('data-a="ref:'+j+'"'))
+ if(!i)assert(html.includes('read:70"')&&html.includes('read:71"')&&html.includes('偏愛')&&html.includes('亞伯拉罕'))
+ if(i===10)assert(html.includes('read:71"')&&html.includes('創世記 37:1–11'))
+}
+state.notes[10119]={lines:['雅各書舊筆記','','',''],time:12}
+state.stars[10119]=true;state.done[10119]=today
+state=validate(JSON.parse(JSON.stringify(state)))
+assert.equal(jamesDone(),1);assert(state.stars[10119]&&noteText(10119).includes('雅各書舊筆記'))
+scrollY=800;go('read',10119);assert.equal(scrollY,0)
+act('return');assert.equal(location.hash,'#james')
+act('read:10129');act('read:71');assert.equal(dayOf(selected),130)
+console.log('PASS: 11 James studies, 108 verses, 3 translations, inline references, progress, previous notes, and return to Joseph')
+location.hash='#psalms';routing(true)
+assert.equal(lib,5)
+const psIndex=psalmLibrary(),psAll=all.filter(l=>l.book==='詩篇')
+assert.equal(psalmItems.length,14);assert.equal(psAll.length,130)
+assert.equal(psalmItems.slice(0,7).flatMap(l=>l.refs).reduce((n,[,,a,b])=>n+b-a+1,0),109)
+assert(validBook(src.filter(isPsalmStudy).slice(0,7),3))
+assert(!validBook(src.filter(isPsalmStudy).slice(0,7).reverse(),3))
+assert(psAll.every(l=>psIndex.includes('read:'+l.id+'"')))
+assert(deep(all[173]));assert.equal(lesson(all[173].id).day,174)
+assert(all.slice(0,254).every(d=>deep(d)&&lesson(d.id).sources.length>0))
+assert.equal(all.filter(deep).length,254)
+const finishedBefore=finishedBooks()
+for(const [i,d] of psalmItems.slice(0,7).entries()){
+ const n=[1,2,8,19,29,33,104][i]
+ scrollY=1900;act('read:'+d.id);assert.equal(scrollY,0)
+ const html=article(),l=lesson(selected)
+ assert.equal(l.id,10073+i);assert.equal(l.name,'詩篇 '+n);assert.equal(l.title,d.title)
+ for(const k of ['三譯本對讀 · 詩 '+n+':','lang="he" dir="rtl"','回應詩歌','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','詩篇選讀 · 兩組目錄','整合靈修',l.image[0],l.song[2],'2625/PSA.'+n+'.','40/PSA.'+n+'.','312/PSA.'+n+'.',l.compareNote])assert(html.includes(k),d.day+' '+k)
+ assert(!urls.has(l.image[0])&&!video.has(l.song[2]))
+ urls.add(l.image[0]);video.add(l.song[2])
+ for(let j=1;j<=l.sources.length;j++)assert(html.includes('data-a="ref:'+j+'"'))
+ if(!i)assert(html.includes('read:52"'))
+ if(i===6)assert(html.includes('read:10080"')&&html.includes('七日回望'))
+ state.done[d.id]=today
+}
+assert.equal(psalmDone(),7);assert.equal(finishedBooks(),finishedBefore)
+state.notes[10075]={lines:['早前詩篇筆記','','',''],time:99};state.stars[10075]=true
+state=validate(JSON.parse(JSON.stringify(state)))
+assert.equal(psalmDone(),7);assert(state.stars[10075]&&noteText(10075).includes('早前詩篇筆記'))
+act('psalms');assert.equal(location.hash,'#psalms')
+act('read:10079');act('read:10080');assert.equal(lesson(selected).book,'馬可福音')
+console.log('PASS: 254 consecutive full studies, first 7 Psalms and 109 verses, 130 Psalms days accessible, prior notes, partial completion, day 80')
+`,ctx)

@@ -1,0 +1,38 @@
+const fs=require('fs'), assert=require('node:assert/strict'),vm=require('node:vm')
+const mock={addEventListener(){},querySelector(){return {addEventListener(){}}},querySelectorAll(){return []}}
+const ctx=vm.createContext({document:mock,history:{},window:mock,localStorage:{setItem(){},getItem(){return null}},console,setTimeout,clearTimeout,assert,src:require('../docs/study/genesis.json')})
+for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
+vm.runInContext(`
+data=src;loaded=true
+assert.equal(books.length,66);assert.equal(data.length,95)
+let chapters=Array(50).fill(0)
+for(const l of items){
+ selected=l.id
+ const html=article()
+ assert.equal((html.match(/class="word"/g)||[]).length,lesson(l.id).words.length);assert(html.includes('lang="he" dir="rtl"'));assert(html.includes('class="sound" dir="ltr"'));assert(html.includes('class="sense"'))
+ assert(!/undefined|NaN|\\[object Object\\]/.test(html),'bad article '+l.id)
+ assert(html.includes('禱告')&&html.includes('完成今日研讀'))
+ for(const m of html.matchAll(/data-a="ref:(\\d+)"/g))assert(lesson(l.id).sources[+m[1]-1],l.id+' citation '+m[1])
+ for(const [c,a,b,t] of l.coverage||[]){assert.equal(chapters[c-1]+1,a);chapters[c-1]=b}
+ if(l.kind!=='書卷導論')assert(html.includes('bible/312/'))
+}
+assert.equal(chapters.reduce((x,y)=>x+y),1533)
+state.start=shift(today,-5)
+assert.equal(missed().length,5)
+state.done[5]=today;assert.deepEqual(unlock(),[0]);delete state.done[5];assert.deepEqual(unlock(),[]);assert(got(0))
+state.done[2]=today;state.done[3]=today;state.skip=[2,3];assert.equal(at(shift(state.start,1)).id,4)
+for(const l of [...items].reverse()){state.done[l.id]=today;unlock()}
+assert(rewards.slice(0,14).every((_,i)=>got(i)))
+assert.equal(albumCount(),1);assert.equal(state.medals.length,10)
+assert(nextGift().includes('尚欠'))
+for(const l of all)state.done[l.id]=today
+unlock()
+assert.equal(state.prizes.length,rewards.length)
+assert.equal(nextGift(),'')
+for(let i=0;i<rewards.length;i++)assert(!/undefined/.test(drawGift(i)))
+state.notes[1]={lines:['甲','','',''],time:1}
+const v=validate(JSON.parse(JSON.stringify(state)));v.notes[1].lines[0]='乙'
+assert(merge(v));assert(state.notes[1].lines[0].includes('甲')&&state.notes[1].lines[0].includes('乙'))
+assert(home().includes('95 / 95'));assert(library().includes('創世記'));assert(journey().includes('我的旅程'));assert(bag().includes('星空下的旅人'))
+console.log('PASS: articles, references, chapter ranges, 66 books, unlocks, reschedule, backup merge')
+`,ctx)
