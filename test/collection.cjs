@@ -13,6 +13,18 @@ assert.equal(new Set(added.map(r=>r[2])).size,46)
 assert.equal(rewards[130][2],'leg')
 assert(bag().includes('旅伴造型　0 / 24'))
 assert(bag().includes('歷史道具　0 / 48'))
+const illustrated=rewards.map((r,i)=>i).filter(i=>!['book','leg','star','sky'].includes(rewards[i][2]))
+assert.equal(illustrated.length,72)
+assert.equal((bag().match(/ silhouette/g)||[]).length,72)
+assert.equal((guideShelf().match(/ silhouette/g)||[]).length,72)
+const beforePreview=JSON.stringify(state)
+for(const i of illustrated){
+ assert(drawGift(i).includes(' silhouette'),rewards[i][0])
+ dialog.innerHTML=''
+ gift(i)
+ assert(dialog.innerHTML.includes(' silhouette')&&dialog.innerHTML.includes('怎樣收藏'),rewards[i][0])
+}
+assert.equal(JSON.stringify(state),beforePreview)
 for(let i=131;i<rewards.length;i++){
  if(i>=160&&i<167){assert.equal(rewards[i][2],"leg");continue}
  const r=rewards[i],ids=needed(r)
@@ -63,6 +75,8 @@ const extra=unlock().filter(i=>i>=167)
 assert.equal(extra.length,17)
 assert(extra.every(i=>dateOf(i)==='2026-04-01'))
 assert(bag().includes('旅伴造型　24 / 24')&&bag().includes('歷史道具　48 / 48'))
+assert(!bag().includes(' silhouette')&&!guideShelf().includes(' silhouette'))
+for(const i of illustrated)assert(!drawGift(i).includes(' silhouette'))
 assert.deepEqual(validate(JSON.parse(JSON.stringify(state))).prizes,state.prizes)
 assert.deepEqual(unlock(),[])
 console.log('PASS: 46 study cards, article links, assets, dates, retroactive unlocks and existing notes')

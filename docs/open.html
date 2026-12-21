@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="f911d93512bc111d">
+<meta name="journal-build" content="f29994419dfda3d3">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -151,7 +151,7 @@ main>.subnav button[data-a^="cat:"]{padding-inline:4px;min-width:0;min-height:42
 .pal-grid .collect .pal{height:auto;aspect-ratio:1;max-width:158px;width:92%;margin:0 auto 6px}
 .pal-grid small{font-size:.8rem;color:var(--green)}
 .pal-grid .unfilled small{color:var(--amber)}
-.pal.pal-locked,.scene.travel-locked use[href="#cat"]{filter:grayscale(1);opacity:.79}
+.art.silhouette,.scene.travel-locked use[href="#cat"]{filter:brightness(0) invert(35%) sepia(14%) saturate(652%) hue-rotate(341deg);opacity:1}
 .cover .cover-kitten{object-fit:contain;object-position:center bottom;bottom:0;width:49%;height:calc(100% + 8px)}
 .cover .ribbon{max-width:52%;line-height:1.35}
 @media (max-width:355px){.cover .cover-kitten{width:44%}.cover .ribbon{font-size:12px;padding:3px 5px;max-width:55%}}
@@ -864,7 +864,7 @@ function legPage(k){
  (k===24?btn('edit:10365','寫下第一年回顧','btn wide top')+firstLegs.slice(0,24).map(([name],j)=>btn('gift:'+legId(j),name,'line wide')).join(''):k===8?btn('edit:95','寫下旅程回顧','btn wide top')+firstLegs.slice(0,8).map(([name],j)=>btn('gift:'+(legBase+j),name,'line wide')).join(''):ls.map(l=>entry(l)+(hasNote(l.id)?txt(esc(noteText(l.id)),'notes soft'):'')).join('')))
 }
 const use=(n,x,y,s=1)=>`<use href="#${n}" transform="translate(${x} ${y}) scale(${s})"/>`
-const picture=s=>`<svg viewBox="0 0 140 108" class="art" aria-hidden="true">${s}</svg>`
+const picture=(s,locked=false)=>`<svg viewBox="0 0 140 108" class="art${locked?' silhouette':''}" aria-hidden="true">${s}</svg>`
 const palDescriptions={
  "guide": "攤開地圖的三色貓",
  "garden": "戴草帽、捧着小樹苗的橘貓",
@@ -876,7 +876,7 @@ const palDescriptions={
  "letter": "帶着封蠟信件奔跑的銀虎斑貓",
  "trailcat": "戴着頭巾、坐在草鞋旁的三色貓"
 }
-const palArt=(kind,locked=false)=>'<img class="art pal pal-'+kind+(locked?' pal-locked':'')+'" src="pals/'+kind+'.webp" width="400" height="400" alt="'+palDescriptions[kind]+'">'
+const palArt=(kind,locked=false)=>'<img class="art pal pal-'+kind+(locked?' silhouette':'')+'" src="pals/'+kind+'.webp" width="400" height="400" alt="'+(locked?'未收藏剪影':palDescriptions[kind])+'">'
 function drawGift(i){
  const [t,rule,kind]=rewards[i],styles='stroke="#433329" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"'
  if(rewards[i][4])return palArt(kind,!got(i))
@@ -927,9 +927,9 @@ function drawGift(i){
   mirror:'<path fill="#d4a264" d="M65 61L61 94Q70 103 79 94L75 61Z"/><circle cx="70" cy="40" r="34" fill="#f5cf89"/><circle cx="70" cy="40" r="28" fill="#b5d2d7"/><path d="M52 42L72 22M57 53L82 28" stroke="white" stroke-width="5"/>',
   coffin:'<g transform="rotate(14 70 54)"><path fill="#be8452" d="M45 23L57 11H100V84L87 97H45Z"/><path fill="#f3bf7d" d="M45 23H87V97H45Z"/><path d="M87 23L100 11M45 39H87L100 28M45 78H87L100 65M56 51V66M65 51V66M74 51V66" fill="none"/></g>'
  }
- if(motifs[kind])return picture('<g '+styles+'>'+motifs[kind]+'</g>')
+ if(motifs[kind])return picture('<g '+styles+'>'+motifs[kind]+'</g>',!got(i))
  let shapes={star:`<path ${styles} fill="#f7c64b" d="M70 10L84 39L116 44L92 66L98 97L70 82L42 97L48 66L24 44L56 39Z"/>`,tablet:`<g transform="rotate(-8 70 55)" ${styles}><rect x="40" y="13" width="60" height="84" rx="11" fill="#dca271"/><path d="M50 32h35M50 44h42M50 56h37M50 68h42M50 80h28"/></g>`,frog:`<g fill="#89a46e" ${styles}><ellipse cx="70" cy="64" rx="40" ry="25"/><circle cx="50" cy="39" r="14"/><circle cx="90" cy="39" r="14"/><path d="M50 39h1M90 39h1M56 60Q70 74 84 60" fill="none"/></g>`,seal:`<g ${styles} fill="#afbbad"><rect x="45" y="23" width="50" height="68" rx="10"/><ellipse cx="70" cy="24" rx="25" ry="8"/><path d="M45 43L70 66L95 43M45 60L70 83L95 60" fill="none"/></g>`}
- return picture(shapes[kind]||use(kind,70,94,1.65))
+ return picture(shapes[kind]||use(kind,70,94,1.65),kind!=='star'&&!got(i))
 }
 function nextGift(){
  const l=focus(),visible=rewards.map((r,i)=>i).filter(i=>!got(i)&&rewards[i][1]!=='secret')
