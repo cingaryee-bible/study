@@ -6,7 +6,7 @@ vm.runInContext(`
 const companions=rewards.filter(r=>r[4]).map(r=>r[0])
 assert.equal(new Set(companions).size,24)
 assert(companions.every(name=>name.endsWith('旅伴')))
-const added=[...rewards.slice(131,160),...rewards.slice(167)]
+const added=[...rewards.slice(131,160),...rewards.slice(167,184)]
 assert.equal(added.length,46)
 assert.equal(added.filter(r=>r[4]).length,16)
 assert.equal(new Set(added.map(r=>r[2])).size,46)
@@ -39,7 +39,7 @@ for(const i of illustrated){
 }
 assert.equal(JSON.stringify(state),beforePreview)
 for(let i=131;i<rewards.length;i++){
- if(i>=160&&i<167){assert.equal(rewards[i][2],"leg");continue}
+ if((i>=160&&i<167)||i>=184){assert.equal(rewards[i][2],"leg");continue}
  const r=rewards[i],ids=needed(r)
  state=initial()
  assert(ids.length&&ids.every(id=>i<160?dayOf(id)<=544:dayOf(id)>=545&&dayOf(id)<=635))

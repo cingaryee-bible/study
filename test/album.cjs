@@ -1,13 +1,16 @@
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict')
 const node={addEventListener(){},showModal(){},close(){},querySelector(){return this},querySelectorAll(){return []}}
-const ctx=vm.createContext({document:node,window:node,history:{},localStorage:{getItem(){return null},setItem(){}},console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
+const ctx=vm.createContext({document:node,window:node,history:{},localStorage:{getItem(){return null},setItem(){}},console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
 assert.equal(canon.length,66)
 assert.equal(new Set(canon).size,66)
 assert.equal(new Set(canon.map(postage)).size,66)
+assert(canon.every(b=>postage(b).includes('waiting')&&!postage(b).includes('background-image')))
+state.prizes=canon.map(bookId)
 assert.equal(new Set(canon.map(x=>postage(x).match(/style="([^"]+)"/)[1])).size,66)
+state=initial()
 assert.equal((bag().match(/class="postal"/g)||[]).length,66)
 assert(!bag().includes('星空下的旅人'))
 assert(canon.every(b=>books.some(x=>x.name===b)&&mainReadings[b].length))
@@ -76,10 +79,10 @@ for(cat=0;cat<=3;cat++)assert(!/undefined|NaN/.test(bag()))
 console.log('PASS: 66 paired stamps, 8 transitions, 7 Psalms, milestone, backup dates, legacy awards, out-of-order reading, all gift views')
 `,ctx)
 vm.runInContext(`
-assert.equal(guides.length,27)
-assert.equal(guides.filter(i=>rewards[i][4]).length,8)
-assert.equal(guides.filter(i=>!rewards[i][4]&&i!==0).length,18)
-assert.equal(guides.flatMap(notesFor).length,40)
+assert.equal(guides.length,73)
+assert.equal(guides.filter(i=>rewards[i][4]).length,24)
+assert.equal(guides.filter(i=>!rewards[i][4]&&i!==0).length,48)
+assert.equal(guides.flatMap(notesFor).length,86)
 for(const earned of [true,false]){
  if(!earned)state=initial()
  const before=JSON.stringify(state)
@@ -91,8 +94,8 @@ for(const earned of [true,false]){
   assert(shelf.includes(title))
   gift(i);assert(dialog.innerHTML.includes('研讀小知識'))
   if(rewards[i][4]){
-   assert.equal(drawGift(i).includes('pal-locked'),!earned)
-   assert.equal(dialog.innerHTML.includes('pal-locked'),!earned)
+   assert.equal(drawGift(i).includes(' silhouette'),!earned)
+   assert.equal(dialog.innerHTML.includes(' silhouette'),!earned)
   }
   for(const [part,[label,ids,key,passage,code,question]] of notesFor(i).entries()){
    page='bag';act(asGuide(i,part))
@@ -113,29 +116,29 @@ for(const earned of [true,false]){
 data=[]
 for(const i of guides){
  gift(i)
- assert(dialog.innerHTML.includes('研讀小知識')&&/館藏(版畫|實物)對照/.test(dialog.innerHTML))
+ assert(dialog.innerHTML.includes('研讀小知識')&&/館藏(版畫|實物)?對照/.test(dialog.innerHTML))
 }
-console.log('PASS: 40 field notes, linked from '+topicsByLesson.size+' studies, locked/unlocked and offline text, no personal state change')
+console.log('PASS: 86 field notes, linked from '+topicsByLesson.size+' studies, locked/unlocked and offline text, no personal state change')
 `,ctx)
 
 vm.runInContext(`
 state=initial()
 assert(home().includes('pals/reader.webp'))
-assert(!home().includes('pal-locked'))
-assert(itinerary().includes('pals/guide.webp')&&!itinerary().includes('pal-locked'))
+assert(!home().includes(' silhouette'))
+assert(itinerary().includes('pals/guide.webp')&&!itinerary().includes(' silhouette'))
 cat=1
-assert.equal(bag().split('pal-locked').length-1,8)
+assert.equal(bag().split(' silhouette').length-1,24)
 cat=4
-assert.equal(bag().split('pal-locked').length-1,8)
+assert.equal(bag().split(' silhouette').length-1,72)
 state.last=30
-assert(itinerary().includes('pal-locked'))
+assert(itinerary().includes(' silhouette'))
 mode=1
 assert(journey().includes('travel-locked'))
 for(const n of needed(rewards[5]))state.done[n]=today
 unlock()
 assert(!journey().includes('travel-locked'))
 delete state.done[30]
-assert(itinerary().includes('pals/travel.webp')&&!itinerary().includes('pal-locked'))
-assert.equal(bag().split('pal-locked').length-1,7)
+assert(itinerary().includes('pals/travel.webp')&&!itinerary().includes(' silhouette'))
+assert.equal(bag().split(' silhouette').length-1,72-guides.filter(i=>i!==0&&got(i)).length)
 console.log('PASS: locked and earned illustrations, guide, knowledge, map, home and retained collections')
 `,ctx)
