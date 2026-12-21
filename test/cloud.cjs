@@ -1,47 +1,88 @@
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict')
-let files=[],remote,fail=false,writes=[],expired=false
-const mock={location:{origin:'https://study.cingaryee.com'},addEventListener(){},querySelector(){return {addEventListener(){}}},querySelectorAll(){return []}}
-const ctx=vm.createContext({window:mock,document:mock,history:{},localStorage:{getItem(){},setItem(){}},setTimeout,clearTimeout,crypto:require('node:crypto'),fetch:async(url,opt)=>{
+const {webcrypto}=require('node:crypto')
+let files=[],remote,fail=false,writes=0,expired=false,revoked=false,refreshes=0,locked=false,once=false
+const ok=data=>({ok:true,json:async()=>structuredClone(data)})
+const bad=status=>({ok:false,status})
+async function fetch(url,opt){
+ if(url.startsWith('https://study-journal-auth.')){
+  const b=JSON.parse(opt.body)
+  assert(!('notes' in b));assert(!('done' in b))
+  switch(url.split('/').pop()){
+   case 'connect':return ok({ticket:'secret-ticket',account:'user',access:'mock',seconds:3600})
+   case 'refresh':assert.equal(b.ticket,'secret-ticket');refreshes++;return revoked?bad(401):ok({access:'mock',seconds:3600})
+   case 'lock':if(locked)return bad(409);locked=true;return ok({lock:'n'})
+   case 'release':locked=false;return ok({})
+   case 'logout':case 'confirm':return ok({})
+   default:throw Error('unexpected auth')
+  }
+ }
  assert.equal(opt.headers.Authorization,'Bearer mock')
- const result=data=>({ok:true,json:async()=>data})
- if(expired)return {ok:false,status:401}
- if(url.includes('spaces=appDataFolder'))return result({files})
- if(url.includes('alt=media'))return fail?{ok:false,status:503}:result(remote)
- writes.push(opt)
- files=[{id:'abc',modifiedTime:String(writes.length)}]
- return result(files[0])
-}})
-for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
-const run=s=>vm.runInContext(s,ctx)
-const action=a=>run("cloudAction('"+a+"')")
-async function test(){
- run("modal=close=settings=update=warning=()=>{};bearer='mock';state.notes[1]={lines:['本機','','','']}")
- assert.match(run('cloudPanel()'),/連接 Google/)
- await action('connect')
- assert.equal(writes.length,0)
- assert.match(run('cloudPanel()'),/查看合併/)
- await action('review')
- await action('cloudMerge')
- assert.equal(writes[0].method,'POST')
- assert.match(writes[0].body,/appDataFolder/)
- remote=run('JSON.parse(JSON.stringify(state))')
- remote.notes[1].lines[0]='另一部裝置'
- files[0].modifiedTime='changed'
- fail=true
- await action('sync')
- assert.equal(run('cloudStamp'),'1')
- fail=false
- await action('sync')
- assert.equal(writes.length,1)
- assert.equal(run('blocked'),true)
- await action('cloudMerge')
- assert.equal(writes[1].method,'PATCH')
- assert.match(writes[1].body,/本機.*另一部裝置/)
- expired=true
- await action('sync')
- assert.equal(run('bearer'),'')
- assert.equal(run('linked'),false)
- assert.equal(writes.length,2)
- console.log('PASS: Drive consent, create, failed read, retry, conflict, merge and expiry')
+ if(expired||once){once=false;return bad(401)}
+ if(url.includes('spaces=appDataFolder'))return ok({files})
+ if(url.includes('alt=media'))return fail?bad(503):ok(remote)
+ assert(locked);assert(!opt.body.includes('secret-ticket'));assert(!opt.body.includes('mock'))
+ if(!files.length){assert.equal(opt.method,'POST');assert.match(opt.body,/appDataFolder/);remote=JSON.parse(opt.body.split('\r\n').find(s=>s.startsWith('{"v":')))}
+ else{assert.equal(opt.method,'PATCH');remote=JSON.parse(opt.body)}
+ files=[{id:'abc',version:String(++writes)}]
+ return ok(files[0])
 }
-test().catch(err=>{console.error(err);process.exitCode=1})
+function browser(){
+ const db=new Map(),local=new Map(),session=new Map()
+ const storage=m=>({getItem:k=>m.get(k)||null,setItem:(k,v)=>m.set(k,v),removeItem:k=>m.delete(k)})
+ function open(){
+  const mock={location:{origin:'https://study.cingaryee.com'},addEventListener(){},querySelector(){return {addEventListener(){}}},querySelectorAll(){return []}}
+  const ctx=vm.createContext({window:mock,document:mock,history:{},localStorage:storage(local),sessionStorage:storage(session),
+   setTimeout(){return 1},clearTimeout(){},crypto:webcrypto,fetch,TextEncoder,TextDecoder,AbortSignal,console,
+   store:async(op,id,v)=>op==='get'?structuredClone(db.get(id)):op==='delete'?db.delete(id):db.set(id,structuredClone(v))})
+  for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
+  const run=s=>vm.runInContext(s,ctx)
+  run("modal=close=settings=update=warning=()=>{};deviceStore=store;loginResult={code:'test',verifier:'v'}")
+  return {run,act:a=>run("cloudAction('"+a+"')")}
+ }
+ return {open,db,local}
+}
+async function test(){
+ const a=browser(),b=browser()
+ let first=a.open(),second=b.open()
+ first.run("state.notes[1]={lines:['本機','','',''],mode:0,time:1};state.done[2]=today;save()")
+ assert.match(first.run('cloudPanel()'),/連接 Google/)
+ await first.act('connect')
+ assert.equal(writes,0);assert.equal(a.db.size,0)
+ assert.match(first.run('cloudPanel()'),/查看合併/)
+ await first.act('review');await first.act('cloudMerge')
+ assert.equal(writes,1);assert.equal(a.db.size,2)
+ assert(!JSON.stringify([...a.local]).includes('secret-ticket'))
+ assert(!JSON.stringify([...a.db]).includes('secret-ticket'))
+ first=a.open();await first.act('restore')
+ assert.equal(first.run('linked'),true)
+ assert.equal(refreshes,1);assert.equal(writes,1)
+ second.run('state.done[4]=today;save()')
+ await second.act('connect');assert.equal(writes,1)
+ await second.act('cloudMerge')
+ assert(second.run('done(2)&&done(4)'));assert.equal(writes,2)
+ fail=true;await first.act('sync');assert.equal(first.run('cloudStamp'),'1');assert.equal(writes,2)
+ fail=false;await first.act('sync');assert(first.run('done(4)'));assert.equal(writes,2)
+ first.run("state.notes[1].lines[0]='新版本';delete state.done[2];save()")
+ await first.act('sync')
+ second.run("state.notes[1].lines[0]='另一部裝置';state.notes[1].lines[2]='禱告';save()")
+ await second.act('sync')
+ assert(!second.run('done(2)'));assert(!remote.done[2])
+ assert.match(remote.notes[1].lines[0],/另一部裝置[\s\S]*新版本/);assert.equal(remote.notes[1].lines[2],'禱告')
+ const count=writes
+ await first.act('sync');await second.act('sync')
+ assert.equal(writes,count)
+ first.run("state.notes[1].lines[0]='修訂';save()")
+ locked=true;await first.act('sync');assert.equal(writes,count);locked=false
+ await first.act('sync');assert.equal(writes,count+1)
+ second.run('dialog.open=true');await second.act('sync');assert(second.run('delayedRead'))
+ second.run('dialog.open=false');await second.act('sync');assert.equal(second.run('state.notes[1].lines[0]'),'修訂')
+ once=true;await first.act('sync');assert(first.run('linked'));assert.equal(refreshes,2)
+ await second.act('disconnect')
+ assert.equal(b.db.size,0);assert(!b.local.has('journal:linked-device'))
+ second=b.open();await second.act('restore');assert(!second.run('linked'))
+ assert(second.run('done(4)'));assert(!second.run('done(2)'))
+ expired=true;revoked=true;await first.act('sync')
+ assert.equal(first.run('bearer'),'');assert.equal(first.run('linked'),false);assert.equal(a.db.size,0)
+ console.log('PASS: first consent, encrypted device storage, reopen, refresh, two-way sync, edits, conflict, retry, expiry and sign-out')
+}
+test().catch(e=>{console.error(e);process.exitCode=1})

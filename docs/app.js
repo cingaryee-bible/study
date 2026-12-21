@@ -142,8 +142,8 @@ const diff=(a,b)=>(Date.parse(a)-Date.parse(b))/dayMs
 let today=iso(),page='',selected=0,mode=0,station=0,lib=0,notetab=0,cat=0,marked=0,back='today',data=[],toastTimer,markPinned=false,jamesPinned=false,psalmPinned=false,loaded=false
 const initial=()=>({v:1,start:'',base:1,done:{},notes:{},stars:{},prizes:[],medals:[],collected:{},font:0,last:0,reading:false,history:[],skip:[],pinned:false,updated:0})
 function warning(s){$('#notice').hidden=!s;$('#notice').textContent=s}
-let state=initial()
-try{Object.assign(state,JSON.parse(localStorage.getItem(key)))}catch{warning('未能讀取本機資料，請先備份筆記。')}
+let state=initial(),lastSaved=null,localReadFailed=false
+try{lastSaved=localStorage.getItem(key);Object.assign(state,JSON.parse(lastSaved))}catch{localReadFailed=true;warning('未能讀取本機資料，請先備份筆記。')}
 delete state.positions
 const done=n=>!!state.done[n], count=()=>items.filter(l=>done(l.id)).length, totalDone=()=>all.filter(l=>done(l.id)).length, pending=()=>all.find(l=>!done(l.id)),focus=()=>by(state.last)&&!done(state.last)?by(state.last):pending()||by(state.last)||items[0]
 const queue=()=>{const skip=new Set(state.skip);return all.slice((dayOf(state.base)||1)-1).filter(l=>!skip.has(l.id))}
@@ -152,7 +152,15 @@ const dates=()=>state.start?queue().map((l,i)=>({...l,date:shift(state.start,i)}
 const missed=()=>dates().filter(l=>l.date<today&&!done(l.id))
 function toast(s){clearTimeout(toastTimer);$('#toast').textContent=s;toastTimer=setTimeout(()=>$('#toast').textContent='',2600)}
 function save(sync=true){
- try{if(sync)state.updated=Date.now();localStorage.setItem(key,JSON.stringify(state));if(sync)cloudQueue();return true}
+ try{
+  if(localReadFailed)return false
+  absorbTab()
+  if(sync)state.updated=Date.now()
+  const json=JSON.stringify(state)
+  localStorage.setItem(key,json);lastSaved=json
+  if(sync)cloudQueue()
+  return true
+ }
  catch{warning('本機儲存失敗，請勿關閉此頁，請立即匯出備份。');return false}
 }
 function modal(title,s){dialog.innerHTML=`<div class="spread dhead"><h2 id="heading">${title}</h2>${btn('close','收起')}</div>${s}`;if(!dialog.open)dialog.showModal();dialog.scrollTop=0}
@@ -1520,7 +1528,7 @@ function complete(n){
 }
 
 function settings(){
- modal('設定與備份',`<div class="stack"><div class="row"><img style="width:56px;border-radius:14px" src="icon-180.png" alt=""><div><b>我的讀經手帳</b>${txt('進度及筆記預設儲存於本機')}</div></div>${btn('schedule',state.start?'重設日期 · '+state.start:'設定開始日期','btn wide')}${btn('size','Aa　閱讀字體大小','btn wide')}${btn('offline','離線閱讀','btn wide')}<h3>進度及私人手帳</h3>${txt('切換裝置或清除瀏覽器資料前，請先下載備份。備份包括私人筆記及禱告，請妥善保存。')}${pair(btn('backup','下載備份','primary'),btn('import','匯入備份','btn'))}<input type="file" accept=".json" id="file" hidden>${cloudPanel()}<a class="small" href="privacy.html" target="_blank" rel="noopener">私隱說明及刪除資料方法</a><p class="small">全程分段已編排，第 1–730 日提供深度研讀，包括七組詩篇及列王紀下 1–17 章。舊網址的進度可透過「匯入備份」合併。</p></div>`)
+ modal('設定與備份',`<div class="stack"><div class="row"><img style="width:56px;border-radius:14px" src="icon-180.png" alt=""><div><b>我的讀經手帳</b>${txt('進度及筆記預設儲存於本機')}</div></div>${btn('schedule',state.start?'重設日期 · '+state.start:'設定開始日期','btn wide')}${btn('size','Aa　閱讀字體大小','btn wide')}${btn('offline','離線閱讀','btn wide')}<h3>進度及私人手帳</h3>${txt('切換裝置或清除瀏覽器資料前，請先下載備份。備份包括私人筆記及禱告，請妥善保存。')}${pair(btn('backup','下載備份','primary'),btn('import','匯入備份','btn'))}<input type="file" accept=".json" id="file" hidden><div class="stack" id="cloud-panel">${cloudPanel()}</div><a class="small" href="privacy.html" target="_blank" rel="noopener">私隱說明及刪除資料方法</a><p class="small">全程分段已編排，第 1–730 日提供深度研讀，包括七組詩篇及列王紀下 1–17 章。舊網址的進度可透過「匯入備份」合併。</p></div>`)
 }
 function fontSize(){
  modal('閱讀字體大小',`<p style="font-size:${18+state.font*2}px" class="soft">讀經時，留意經文中重複出現的字句。</p>${pair(btn('font:-1','字 −','btn'),btn('font:1','字 ＋','btn'))}${btn('close','完成','primary wide top')}`)
@@ -1542,7 +1550,7 @@ function validate(v){
  if(v.stars[id])o.stars[id]=true
  let note=v.notes[id];if(note){
  if(!Array.isArray(note.lines)||note.lines.length!==4||!note.lines.every(s=>typeof s==='string'))throw Error()
- o.notes[id]={lines:note.lines,mode:note.mode===1?1:0,time:Number(note.time)||0}
+ o.notes[id]={lines:[...note.lines],mode:note.mode===1?1:0,time:Number(note.time)||0}
  }
 
  }
@@ -1755,6 +1763,7 @@ async function init(){
  if(location.hash.startsWith('#read-')&&!lesson(location.hash.slice(6)))history.replaceState(null,'','#today')
  routing(true)
  afterRelease()
+ beginCloud()
  updates.apply()
 }
 init()
