@@ -213,7 +213,7 @@ function calendar(m){
 function entry(x){
  const l=by(x.id)
  const heading=deep(l)||l.kind!=='經文'?l.title:l.name
- const desc=deep(l)?l.name+' · '+studyNumber(l)+' · '+l.minutes+' 分鐘':(heading===l.name?l.book+' · 研讀 '+pad(l.no):l.name)
+ const desc=deep(l)?l.name+' · '+studyNumber(l)+' · 約 '+l.minutes+' 分鐘':(heading===l.name?l.book+' · 研讀 '+pad(l.no):l.name)
  return `<button class="line ${l.id===focus().id?'focus':''}" data-a="read:${l.id}"><b><small>Day</small>${pad(l.day)}</b><span class="stretch">${heading}<small>${desc}</small></span>${done(l.id)?icon('paw-stamp'):state.stars[l.id]?bookmark(l.id):'›'}</button>`
 }
 function groups(){return units.map(([t,range],i)=>{let ls=unit(i);return `<details class="paper unit" ${(focus().unit??genesisFocus().unit)===i?'open':''}><summary>${pad(i+1)}　${t}<small>${ls.filter(l=>done(l.id)).length} / ${ls.length} 篇</small></summary>${ls.map(entry).join('')}</details>`}).join('')}
@@ -318,12 +318,12 @@ function translationComparison(l,vbook){
    '<div class="row wrap gap">'+versions.map(([label,id])=>scripture([label,path],id)).join('')+'</div>'
  }).join('')
  return '<details class="compare" open><summary>三譯本對讀 · '+abbr+' '+refs.join('、')+'</summary>'+
-  paras([prompt])+txt('連結按章開啟，請讀上方列出的經節。','muted')+links+'</details>'
+  paras([prompt+(l.compareCitations||'')])+txt('連結按章開啟。預計時間包括讀經、研讀和回應。逐節比較三個譯本和延伸閱讀可另選時間細讀。','muted')+links+'</details>'
 }
 function article(){
  if(!deep(by(selected)))return readingCard(by(selected))
  const l=lesson(selected),isMark=l.book==='馬可福音',isJames=l.book==='雅各書',isPs=isPsalmStudy(l),vbook=volume(l),g=l.guide,intro=g||l.kind==='書卷導論'
- let out=`<article><div class="intro row">${icon('reading-cat')}<div class="stretch"><b>${l.name}</b><small>${studyNumber(by(selected))} · ${l.kind}</small></div><small>${icon('clock')} ${l.minutes} 分鐘</small></div><h1>${l.title}</h1>${paras([l.lead])}${l.family?familyTree(l.family):''}`
+ let out=`<article><div class="intro row">${icon('reading-cat')}<div class="stretch"><b>${l.name}</b><small>${studyNumber(by(selected))} · ${l.kind}</small></div><small>${icon('clock')} 約 ${l.minutes} 分鐘</small></div><h1>${l.title}</h1>${paras([l.lead])}${l.family?familyTree(l.family):''}`
  if(g&&vbook)out+=section(l.day>365?'讀前經文':'從卷首讀到卷末',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join(''),'soft','books')
  if(g)out+=txt('今天先認識這卷書，文中的經節可留待日後逐段研讀。','soft top')+[g.opening,g.names,g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image)+section('全卷閱讀地圖',paras([g.outlineNote])+l.outline.map(([r,b,p])=>'<details open><summary>'+r+'　'+b+'</summary>'+paras([p])+'</details>').join(''))
  else out+=section(intro?'讀前經文':'先讀經文',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join('')+txt('YouVersion · 中文標準譯本，按章開啟。')+paras([l.observe])+(l.trail?'<ol>'+l.trail.map(t=>'<li>'+t+'</li>').join('')+'</ol>':''),'soft','books')+l.sections.map((a,i)=>prose(a)+(i?'':figure(l.image))).join('')
