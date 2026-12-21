@@ -65,14 +65,23 @@ document.addEventListener('submit',e=>{
  const l=all[Number($('#dayNumber').value)-1]
  if(l){yearIndex=Math.floor((l.day-1)/365);openSegment=l.segment;go('read',l.id)}
 })
+// Keep tomorrow's route distinct from reading straight through one book.
+function bookCrossing(l){
+ const v=volume(l)
+ const list=l.gen?items:l.book==='馬可福音'?markItems:v?.items
+ if(!list)return ''
+ const i=list.findIndex(a=>a.id===l.id),prev=list[i-1],next=list[i+1]
+ const jump=(target,verb)=>btn('read:'+target.id,verb+l.book+'第 '+target.no+' 篇 · Day '+target.day+'　›','wide gap')
+ if(next&&next.day>l.day+1)return jump(next,'繼續讀')
+ if(prev&&prev.day<l.day-1)return jump(prev,'回顧')
+ return ''
+}
 function foot(l){
  const prev=all[l.day-2],next=all[l.day]
  return (l.segment>=8&&l.segment<=22&&route.segments[l.segment].end===l.day?'<aside class="soft crossing"><b>下一段　'+route.segments[l.segment+1].label+'</b>'+txt(firstLegs[l.segment+1][1],'gap')+btn('gift:'+legId(l.segment+1),'回顧這段旅程','gap')+'</aside>':'')+(l.segment<8&&route.segments[l.segment].end===l.day?'<aside class="soft crossing"><b>'+(l.day===154?'從創世記到出埃及記':'下一段　'+firstLegs[l.segment+1][2])+'</b>'+txt(firstLegs[l.segment+1][1],'gap')+btn('gift:'+(l.day===154?87:legBase+l.segment),'回顧這段旅程','gap')+'</aside>':'')+'<div class="top">'+btn('complete:'+l.id,done(l.id)?'✓ 已完成 · 取消標記':'完成今日研讀','primary wide')+'</div>'+
  pair(prev?btn('read:'+prev.id,'上一日','btn'):'',btn('route:'+l.id,'四年全程','btn'),next?btn('read:'+next.id,'下一日','btn'):'')+
  (next?txt('下一日　'+next.name,'center gap muted'):'')+
- (l.day===48?btn('read:'+markItems[20].id,'繼續讀馬可福音第 21 篇　›','wide gap'):'')+
- (l.day===80?btn('read:'+markItems[19].id,'回顧馬可福音第 20 篇　›','wide gap'):'')+
- (l.gen&&next&&!next.gen&&l.gen<95?btn('read:'+(l.gen+1),'繼續讀創世記第 '+(l.gen+1)+' 篇　›','wide gap'):'')+'</article>'
+ bookCrossing(l)+'</article>'
 }
 const topics={
  '古代條約與西奈立約':['出埃及記 24:3–8','EXO/24','找出立約的話由誰宣告、誰寫下、誰聽見。若只看條款，不看出埃及的序言，對立約雙方的理解會有甚麼不同？'],
@@ -255,8 +264,9 @@ function volumeLibrary(v){
  <div class="bar"><div style="width:${100*v.items.filter(l=>done(l.id)).length/v.items.length}%"></div></div>
  ${btn('read:'+current.id,'Day '+current.day+' · '+current.title+'　›','mark-start')}</div>`+
  v.steps.map((k,i)=>{
-  const s=route.segments[k],prev=route.segments[v.steps[i-1]],bridge=i?'第 '+(prev.end+1)+'–'+(s.start-1)+' 日　'+route.segments[v.steps[i-1]+1].title+'　›':''
-  return (bridge?btn('read:'+all[prev.end].id,bridge,'wide top muted'):'')+'<h3 class="mark-part">'+s.title+'</h3><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small><div class="paper unit psalm-list gap">'+v.items.filter(l=>l.segment===k).map(entry).join('')+'</div>'
+  const s=route.segments[k]
+  const bridge=i?route.segments.slice(v.steps[i-1]+1,k).map(g=>btn('read:'+all[g.start-1].id,'穿插研讀 · Day '+g.start+'–'+g.end+'　'+g.label+'　›','wide top muted')).join(''):''
+  return bridge+'<h3 class="mark-part">'+s.title+'</h3><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small><div class="paper unit psalm-list gap">'+v.items.filter(l=>l.segment===k).map(entry).join('')+'</div>'
  }).join('')+(later.length?'<details class="paper unit segment top"><summary>其他經文分段與手帳</summary>'+later.map(entry).join('')+'</details>':'')
 }
 function library(){
@@ -290,6 +300,19 @@ function familyTree([heading,...notes]){
  const branch=(name,relation)=>'<li><b>'+name+'</b><small>'+relation+'</small></li>'
  return section(heading,'<div class="family"><b>塔拉（他拉）</b><ul>'+branch('亞伯蘭','妻子撒萊')+branch('拿鶴','亞伯蘭的兄弟')+branch('哈蘭','兒子羅得')+'</ul></div>'+paras(notes))
 }
+function translationComparison(l,vbook){
+ const [code,abbr]=vbook?[vbook.code,vbook.abbr]:({'詩篇':['PSA','詩'],'雅各書':['JAS','雅'],'馬可福音':['MRK','可']})[l.book]||['GEN','創']
+ const refs=l.compareRefs||[l.words[0][3].match(/\d+:\d+/)[0]]
+ const prompt=l.compareNote||l.comparePrompt
+ const versions=[['中文標準譯本','312'],['和合本修訂版','2625'],['新譯本','40']]
+ const links=refs.map(ref=>{
+  const path=code+'/'+ref.split(':')[0]
+  return (refs.length>1?'<h3 class="gap">'+abbr+' '+ref+'</h3>':'')+
+   '<div class="row wrap gap">'+versions.map(([label,id])=>scripture([label,path],id)).join('')+'</div>'
+ }).join('')
+ return '<details class="compare" open><summary>三譯本對讀 · '+abbr+' '+refs.join('、')+'</summary>'+
+  paras([prompt])+txt('連結按章開啟，請讀上方列出的經節。','muted')+links+'</details>'
+}
 function article(){
  if(!deep(by(selected)))return readingCard(by(selected))
  const l=lesson(selected),isMark=l.book==='馬可福音',isJames=l.book==='雅各書',isPs=isPsalmStudy(l),vbook=volume(l),g=l.guide,[song,credit,id,why]=l.song
@@ -300,13 +323,7 @@ function article(){
  if(l.mapNotes)out+=prose(l.mapNotes)
  out+=articleGuides(l.id)
  out+=section(g?'從原文認出全書的線索':'原文細讀',l.words.map(wordNote).join('')+(l.comparisons||[]).map(a=>'<div class="soft">'+a.map(([t,s])=>'<p><b>'+esc(t)+'</b>　'+esc(s)+'</p>').join('')+'</div>').join(''),'words','pencil')
- const keyRef=l.words[0][3].match(/(\d+):(\d+)/)
- if(keyRef){
-  const [,ch,v]=keyRef
-  const labels=['中文標準譯本','和合本修訂版','新譯本']
-  const links=labels.map((t,i)=>scripture([t,(vbook?vbook.code+'/':isPs?'PSA/':isJames?'JAS/':isMark?'MRK/':'GEN/')+ch],['312','2625','40'][i])).join('')
-  out+='<details class="compare" '+(l.compareNote?'open':'')+'><summary>三譯本對讀 · '+(vbook?vbook.abbr+' ':isPs?'詩 ':isJames?'雅 ':isMark?'可 ':'創 ')+ch+':'+v+'</summary>'+(l.compareNote||l.comparePrompt?paras([l.compareNote||l.comparePrompt]):'')+txt('按章開啟，對照第 '+v+' 節與上面的原文釋義。','muted')+'<div class="row wrap gap">'+links+'</div></details>'
- }
+ out+=translationComparison(l,vbook)
  if(g)out+=prose(g.themes)+prose(g.cautions)+section('帶着問題出發',paras(g.explore))
  else out+=prose(l.study)+(l.parallel?section('經文對讀',scripture(l.parallel)+paras([l.parallel[2]])):'')
  if(g&&l.parallel)out+=section('經文對讀',scripture(l.parallel)+paras([l.parallel[2]]))
@@ -314,11 +331,12 @@ function article(){
  out+=section((g?'讀前預備':'整合靈修')+' · '+l.devotion[0],paras(l.devotion.slice(1)),'soft','paw')+section('留一點時間默想',paras(l.questions)+btn('edit:'+l.id,icon('journal')+'寫在手帳','btn'))+section(g?'讀經前的禱告':'回應禱告',paras([l.prayer]),'soft','quiet')+section('今日實踐',paras([l.action]))
  out+=section('回應詩歌',`<h3>${song}</h3><small>${credit}</small>${paras([why])}<div id="player">${btn('play','在這裏播放','btn gap')}</div>${link('https://www.youtube.com/watch?v='+id,'前往 YouTube ↗')}`)+section('延伸閱讀',scripture(l.further)+paras([l.further[2]]))+section('註釋與參考資料','<ol class="ref">'+l.sources.map(s=>'<li>'+source(s)+'</li>').join('')+'</ol>')
  if(isPs){
-  if(l.recap)out+=section('從第一天到明天',entry(psalmItems[0])+entry(all[l.day]))
+  if(l.recap)out+=section('回到詩篇第一篇，接着讀馬可福音',entry(psalmItems[0])+entry(all[l.day]))
   out+=btn('psalms','詩篇選讀 · 四組目錄　›','wide gap')
  }
  if(vbook){
   if(g)out+=section('從創世記到出埃及記',entry(by(95))+entry(all[155]))
+  if(l.day===365)out+=section('回望第一年',entry(all[0])+entry(all[153])+entry(all[253])+btn('gift:'+legId(24),'查看第一年紀念章　›','wide gap'))
   out+=btn(vbook.slug,vbook.name+' · 全卷目錄'+'　›','wide gap')
  }
  if(isJames){
@@ -407,10 +425,10 @@ const firstLegs=[
  ['萬族與方舟','洪水過後，弓掛在雲中。巴別的人卻想把自己的名留在地上。家譜一路收窄到他拉一家，先記下這個名字。','創世記 1:1–11:26'],
  ['加利利湖','在巴別，人忙着為自己立名。來到約旦河邊，耶穌還未呼召門徒，天上的聲音已經怎樣稱呼他？彼得的答案要到路上才聽見。','馬可福音 1–8'],
  ['帳棚與星空','彼得為何不能接受耶穌將要受苦？把這個問題留到第 80 日。重讀創 11:26–27，接回他拉一家。上帝呼召一個人離開家鄉，為何又提到地上萬族？','創世記 11:27–25:18'],
- ['溪邊的歌','從曠野中被聽見的孩子，讀到溪水旁的樹。把亞伯拉罕看過的星空帶進詩篇第八篇，這一次，仰望的人問了甚麼？','詩篇 1、2、8、19、29、33、104'],
+ ['溪邊的歌','從曠野裏呼喊的孩子，讀到溪水旁的樹。把亞伯拉罕看過的星空帶進詩篇第八篇，這一次，仰望的人問了甚麼？','詩篇 1、2、8、19、29、33、104'],
  ['山上的聲音','重看第 48 日彼得的回答，再想起詩篇第二篇的兒子和第二十九篇的聲音。山上的門徒受吩咐要聽誰？走到十字架下，又是誰認出他？','馬可福音 9–16'],
  ['渡口重逢','耶穌曾問門徒在路上爭論甚麼。帶着他們爭論誰為大的問題，回到以撒家爭長幼的兄弟。創 25:9 的兩兄弟一起埋葬父親。到創 35:29，同一件事落在誰身上？','創世記 25:19–36:43'],
- ['聽見與行動','以撒和利百加各有所愛。先把故事停在約瑟出場之前，看看雅各書裏的一個座位、一件衣服和一句話，怎樣顯出人對人的偏待。','雅各書 1–5'],
+ ['聽見與行動','以撒和利百加各自偏愛一個兒子。約瑟還沒開口講夢，先讀雅各書，看看兩個穿着不同的人走進聚會時，誰可以選座位，誰只能站着。','雅各書 1–5'],
  ['糧倉與家人','帶着雅各書對舌頭的提醒，先看創 37:4，再聽約瑟講夢。到創 50:21，誰開口安慰人，又答應供養誰？','創世記 37:1–50:26'],
  ['天地、萬族與一家人','創世記以天地開始，以留在埃及的棺木作結。回望這八段，哪一次重讀，令你對一個人改了看法？把約瑟的囑咐帶到出埃及記，再聽一次雅各眾子的名字。','Day 1–154']
 ]
@@ -434,7 +452,7 @@ const journeyNotes=[
  ['幔內的錨','講員說到先行者進入幔內。回到出埃及記，沿着會幕的路走一次，看看這道幔子隔開甚麼。'],
  ['雲彩停留','上帝的榮光充滿會幕，摩西不能進去。利未記開首，從會幕傳出一聲呼喚。'],
  ['營內營外','跟着祭司走進去，再跟着人和祭牲走到營外。回到希伯來書，這兩個方向都會再出現。'],
- ['走出營外','這封信以接待、分享和祝福結束。接着回到利未記十七章，從營內外的宰牲規定讀起。']
+ ['走出營外','希伯來書從幔內走到營外。回到利未記十七章，看看營內和營外的人宰殺牲畜時，怎樣看待流出來的血。']
 ]
 journeyNotes.forEach(([name,note],j)=>{
  const s=route.segments[j+8],ls=all.slice(s.start-1,s.end)
@@ -699,7 +717,7 @@ const yearLegs=[
  ['雲下安營','從名冊到曠野的兩場喪事，百姓起行又停下。接着聽摩西的禱告，想想人怎樣數算自己的日子。'],
  ['晨光之歌','詩人由人的年歲唱到全地歡樂。回到往摩押的路上，百姓會怎樣面對挫折和祝福？'],
  ['兩代名冊','第二份名冊裏，有人為家族的產業發問。過河之前，摩西要向這一代重述他們從哪裏來。'],
- ['門框上的話','律法進入家門、田間和城門。先停六日，聽一個人如何用二十二組詩句向上帝回話。'],
+ ['門框上的話','律法進入家門、田間和城門。先停六日，聽詩人怎樣用二十二組詩句向上帝回話。'],
  ['腳前的燈','一百七十六節結束時，詩人仍求上帝尋回自己。明天讀到以色列的王也要天天讀律法。'],
  ['山上遠望','摩西留在山上，約書亞接過帶領百姓的責任。留意第一章裏誰對誰說要剛強壯膽。'],
  ['示劍立石','從吉甲十二塊石頭到示劍的一塊大石，應許成了可講述的故事。士師記會問，領袖死後，下一代還記得多少？']

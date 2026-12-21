@@ -22,6 +22,19 @@ for(const [i,l] of all.entries()){
  assert(!/undefined|NaN|\\[object Object\\]/.test(html),'render '+l.day)
  assert(html.includes('禱告')&&html.includes('完成今日研讀'))
  assert(html.includes('下一日')===(l.day<1460))
+ if(l.day<=365){
+  const full=lesson(l.id)
+  assert(full.compareNote||full.comparePrompt,'missing prompt '+l.day)
+  const comp=html.split('三譯本對讀 · ')[1]?.split('</details>')[0]
+  assert(comp,'comparison '+l.day)
+  const code=({'創世記':'GEN','馬可福音':'MRK','雅各書':'JAS','詩篇':'PSA'})[l.book]||volume(l).code
+  const refs=full.compareRefs||[full.words[0][3].match(/[0-9]+:[0-9]+/)[0]]
+  for(const ref of refs){
+   assert(comp.includes(ref),'comparison label '+l.day)
+   for(const v of ['312','2625','40'])assert(comp.includes('bible/'+v+'/'+code+'.'+ref.split(':')[0]+'.'),'comparison link '+l.day+' '+ref)
+  }
+  if(i&&![154,174].includes(l.day))assert.notEqual(full.image[0],lesson(all[i-1].id).image[0],'repeat image '+l.day)
+ }
  if(l.gen){
    assert.equal(lesson(l.id).title,l.title)
    assert(html.includes('三譯本對讀'))
@@ -33,6 +46,14 @@ for(const [i,l] of all.entries()){
   assert(a<=b&&b<=end);chapters.set(k,{b,end});total+=b-a+1
  }
 }
+for(const [a,b] of [[28,49],[48,80],[72,101],[118,130],[173,181],[194,208],[207,240],[239,255],[284,291],[322,329]]){
+ for(const [from,to] of [[a,b],[b,a]]){
+  selected=all[from-1].id
+  assert(article().includes('data-a="read:'+all[to-1].id+'"'),'book link '+from+' to '+to)
+ }
+}
+const hebrewsPage=volumeLibrary(vols.find(v=>v.slug==='hebrews'))
+for(const n of [208,224])assert(hebrewsPage.includes('read:'+all[n-1].id+'"'))
 assert.equal(total,31102);assert.equal(chapters.size,1189)
 for(const [k,v] of chapters)assert.equal(v.b,v.end,k)
 for(let i=0;i<4;i++){
