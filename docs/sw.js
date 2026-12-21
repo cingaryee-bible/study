@@ -1,4 +1,4 @@
-const release='48503823a269a92f'
+const release='57c373c31abdb3e9'
 const version='journal-shell-'+release,pin='study-genesis-pinned-1',recent='study-recent-1'
 const shell=['pals/reader.webp','pals/guide.webp','pals/garden.webp','pals/travel.webp','pals/shepherd.webp','pals/scribe.webp','pals/lake.webp','pals/singer.webp','pals/letter.webp','pals/trailcat.webp','pals/priestcat.webp','pals/scoutcat.webp','pals/scrollcat.webp','pals/horncat.webp','pals/valorcat.webp','pals/gleanercat.webp','pals/boycat.webp','pals/courtcat.webp','pals/taxcat.webp','pals/disciplecat.webp','companions.webp','cats0.webp','cats1.webp','cats2.webp','cats3.webp','./index.html','app.css','app.js','art.js','plan.js','route.js','cloud.js','updates.js','app.webmanifest','icon-180.png','icon-192.png','icon-512.png']
 const entry=new URL('./index.html',self.registration.scope).href

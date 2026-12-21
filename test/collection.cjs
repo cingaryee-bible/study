@@ -6,14 +6,14 @@ vm.runInContext(`
 const companions=rewards.filter(r=>r[4]).map(r=>r[0])
 assert.equal(new Set(companions).size,18)
 assert(companions.every(name=>name.endsWith('旅伴')))
-const added=rewards.slice(131)
+const added=rewards.slice(131,160)
 assert.equal(added.length,29)
 assert.equal(added.filter(r=>r[4]).length,10)
 assert.equal(new Set(added.map(r=>r[2])).size,29)
 assert.equal(rewards[130][2],'leg')
 assert(bag().includes('旅伴造型　0 / 18'))
 assert(bag().includes('歷史道具　0 / 37'))
-for(let i=131;i<rewards.length;i++){
+for(let i=131;i<160;i++){
  const r=rewards[i],ids=needed(r)
  state=initial()
  assert(ids.length&&ids.every(id=>dayOf(id)<=544))
@@ -39,7 +39,7 @@ for(let i=131;i<rewards.length;i++){
   assert(drawGift(i).includes(palDescriptions[r[2]]))
  }else assert(drawGift(i).includes('<path'))
 }
-for(const l of all.slice(223,544))assert(rewards[trailCompanion(l)]?.[4],l.day)
+for(const l of all.slice(223,635))assert(rewards[trailCompanion(l)]?.[4],l.day)
 state=initial()
 state.prizes=[2,102,130];state.collected[2]='2025-12-10'
 state.notes[1]={lines:['原有筆記','','',''],time:1,mode:0}

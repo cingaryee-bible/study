@@ -26,8 +26,13 @@ const vols=[
  ['ruth','路得記','RUT','得',[24]],
  ['matthew','馬太福音','MAT','太',[25,27,31,34]],
  ['samuel1','撒母耳記上','1SA','撒上',[26,28]],
- ['samuel2','撒母耳記下','2SA','撒下',[30,32]]
-].map(([slug,name,code,abbr,steps],i)=>({slug,name,code,abbr,steps,lib:i+6,pack:i<6?i+5:i+7,items:all.filter(l=>steps.includes(l.segment))}))
+ ['samuel2','撒母耳記下','2SA','撒下',[30,32]],
+ ['chronicles1','歷代志上','1CH','代上',[35]],
+ ['kings1','列王紀上','1KI','王上',[36,41]],
+ ['proverbs','箴言','PRO','箴',[37,39]],
+ ['song','雅歌','SNG','歌',[38]],
+ ['ecclesiastes','傳道書','ECC','傳',[40]]
+].map(([slug,name,code,abbr,steps],i)=>({slug,name,code,abbr,steps,lib:i+6,pack:i<6?i+5:i<11?i+7:i+8,items:all.filter(l=>steps.includes(l.segment))}))
 const volume=l=>vols.find(v=>v.name===l?.book&&v.steps.includes(l.segment))
 const volProgress=v=>v.items.filter(l=>done(l.id)).length+' / '+v.items.length
 const volLinks=()=>vols.map(v=>btn(v.slug,v.name+' · '+volProgress(v)+' 篇　›','btn wide top')).join('')
@@ -50,7 +55,7 @@ function fullRoute(){
  '<section class="soft atlas">'+row('<h2>'+yearLabels[i]+'</h2>','<b>'+read+' / 365</b>')+
  txt('Day '+(from+1)+'–'+(from+365)+'　·　全程 1,460 日，66 卷')+
  '<div class="bar"><div style="width:'+100*read/365+'%"></div></div>'+
- txt('Day 1–544 已有完整研讀。第二年從士師記、路得記走到撒母耳記，穿插馬太福音及兩組詩篇。Day 545 起可按分段讀經、默想和寫手帳。','muted gap')+
+ txt('Day 1–635 已有完整研讀。第二年從士師記走到列王紀上，中間穿插馬太福音、詩篇和智慧書。Day 636 起可按分段讀經、默想和寫手帳。','muted gap')+
  '<form id="jump" class="row"><label for="dayNumber">Day</label><input id="dayNumber" type="number" min="1" max="1460" required inputmode="numeric" placeholder="1–1460"><button type="submit" class="btn">前往</button></form></section>'+
  route.segments.map((s,j)=>{
   if(s.start<=from||s.end>from+365)return ''
@@ -83,7 +88,7 @@ function bookCrossing(l){
 }
 function foot(l){
  const prev=all[l.day-2],next=all[l.day],leg=l.segment+(l.segment>22?2:1)
- return (l.segment>=8&&l.segment<=34&&route.segments[l.segment].end===l.day?'<aside class="soft crossing"><b>下一段　'+route.segments[l.segment+1].label+'</b>'+txt(firstLegs[leg][1],'gap')+btn('gift:'+legId(leg),'回顧這段旅程','gap')+'</aside>':'')+(l.segment<8&&route.segments[l.segment].end===l.day?'<aside class="soft crossing"><b>'+(l.day===154?'從創世記到出埃及記':'下一段　'+firstLegs[l.segment+1][2])+'</b>'+txt(firstLegs[l.segment+1][1],'gap')+btn('gift:'+(l.day===154?87:legBase+l.segment),'回顧這段旅程','gap')+'</aside>':'')+'<div class="top">'+btn('complete:'+l.id,done(l.id)?'✓ 已完成 · 取消標記':'完成今日研讀','primary wide')+'</div>'+
+ return (l.segment>=8&&l.segment<=41&&route.segments[l.segment].end===l.day?'<aside class="soft crossing"><b>下一段　'+route.segments[l.segment+1].label+'</b>'+txt(firstLegs[leg][1],'gap')+btn('gift:'+legId(leg),'回顧這段旅程','gap')+'</aside>':'')+(l.segment<8&&route.segments[l.segment].end===l.day?'<aside class="soft crossing"><b>'+(l.day===154?'從創世記到出埃及記':'下一段　'+firstLegs[l.segment+1][2])+'</b>'+txt(firstLegs[l.segment+1][1],'gap')+btn('gift:'+(l.day===154?87:legBase+l.segment),'回顧這段旅程','gap')+'</aside>':'')+'<div class="top">'+btn('complete:'+l.id,done(l.id)?'✓ 已完成 · 取消標記':'完成今日研讀','primary wide')+'</div>'+
  pair(prev?btn('read:'+prev.id,'上一日','btn'):'',btn('route:'+l.id,'四年全程','btn'),next?btn('read:'+next.id,'下一日','btn'):'')+
  (next?txt('下一日　'+next.name,'center gap muted'):'')+
  bookCrossing(l)+'</article>'
@@ -450,8 +455,8 @@ rewards.push(...canon.slice(1).map(b=>[b,'book','book','']),
  ['弓形豎琴',10078,'harp','沿着弧形木架找琴弦的位置。埃及館藏供比較形制，詩篇第三十三篇提到哪些樂器？'],
  ['銀鏡',10121,'mirror','看過鏡子，轉身便忘記。雅各如何用一個日常動作，說明聽道與行道的距離？'])
 // Keep the first 95 rewards at their original indexes, including the Day 154 milestone.
-const legId=k=>k<9?k+legBase:k<16?k+86:k+94
-const legIndex=i=>i<95?i-legBase:i<110?i-86:i-94
+const legId=k=>k<9?k+legBase:k<16?k+86:k<37?k+94:k+123
+const legIndex=i=>i<95?i-legBase:i<110?i-86:i<160?i-94:i-123
 const journeyNotes=[
  ['海邊的歌','百姓從磚窯走到海邊，才唱完又要找水。接下來七天，聽失眠的人、父母和會眾怎樣重述這條路。'],
  ['海中腳蹤','同一段歷史，詩人有時追問、有時認罪、有時一再唱出慈愛。帶着這些聲音回到曠野，看看今天的食物從哪裏來。'],
@@ -1008,6 +1013,21 @@ for(const [kind,name,ids,key,passage,code,label,question,body,ask,design,referen
  costumes[kind]=design
  fieldNotes[kind]=[[label,ids,key,passage,code,question,body,ask,references]]
 }
+// Keep the original collection (ids 131–159) between the two sets of stamps.
+const wisdomLegs=[
+ ['家譜與殿','歷代志讓眾人看見大衛交棒。翻到列王紀上，留意在王的寢室裏，還有誰要為同一件事開口。'],
+ ['聆聽的王','所羅門曾求一顆會聽的心。把晚年那顆偏離的心也記住，再聽箴言開卷的父母向兒子說話。'],
+ ['兩席之間','智慧與愚昧都在邀請人赴席。雅歌開首，讓一位女子親自唱出她的渴望。留意筵席上換了誰的聲音。'],
+ ['葡萄園的歌','雅歌用家財換不到的愛作結。箴言十章把我們帶回家，先聽父母的喜憂，再看財富能保住甚麼。'],
+ ['城門的智慧','城門口的詩歌稱讚一雙手的勞動。傳道者望向日光之下，追問人一切勞碌還剩下甚麼。'],
+ ['日光之下','帶着傳道者對勞碌的追問，回到示劍。所羅門留下的工程，百姓用一個甚麼比喻說出來？'],
+ ['眾王與先知','君王怎樣聽先知，百姓便怎樣承受後果。下一卷先讓你認識一個正直的受苦人。你願意怎樣聽約伯？']
+]
+wisdomLegs.forEach(([name,note],j)=>{
+ const s=route.segments[j+35],ls=all.slice(s.start-1,s.end)
+ firstLegs.push([name,note,s.label]);legLists.push(ls)
+ rewards.push([name,ls.map(l=>l.id),'leg',note])
+})
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
 for(const i of guides)notesFor(i).forEach(([label,ids],part)=>{
@@ -1089,7 +1109,7 @@ function bag(){
   out+='<section class="passport top">'+row('<h2>貓咪郵票與護照</h2>','<b>'+albumCount()+' / 66 卷</b>')+
   txt('讀齊一卷的主讀經文，郵票便會上色。段數不包括導論、專題和回顧。輕按郵票，查看護照章或補讀。','muted gap')+
   stampGrid(featured)+'<details class="sheets"><summary>其餘 62 卷郵票</summary>'+stampGrid(others)+'</details></section>'+
-  '<h3 class="top">旅程紀念章　'+legLists.filter((_,k)=>got(legId(k))).length+' / '+legLists.length+'</h3>'+txt('Day 1–544 · 按章查看每段的銜接及進度。')+
+  '<h3 class="top">旅程紀念章　'+legLists.filter((_,k)=>got(legId(k))).length+' / '+legLists.length+'</h3>'+txt('Day 1–635 · 按章查看每段的銜接及進度。')+
   '<div class="rewardgrid gap">'+firstLegs.map(([name],k)=>btn('gift:'+legId(k),legSeal(k)+'<span class="sr-text">'+name+'</span><span>'+(k===24?'第一年紀念':k===8?'全段紀念':'Day '+legLists[k][0].day+'–'+legLists[k].at(-1).day)+'</span>','collect paper '+(got(legId(k))?'':'unfilled'))).join('')+'</div>'
  }
  if(!cat||cat===1)out+=grid(1)
@@ -1098,8 +1118,9 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
- if(l.day>544)return
+ if(l.day>635)return
  const kind=({'利未記':'priestcat','民數記':'scoutcat','申命記':'scrollcat','約書亞記':'horncat',
+  '歷代志上':'scrollcat','列王紀上':'courtcat','箴言':'scrollcat','雅歌':'gleanercat','傳道書':'boycat',
   '士師記':'valorcat','路得記':'gleanercat','撒母耳記上':'boycat','撒母耳記下':'courtcat',
   '馬太福音':((l.day>=426&&l.day<=442)||l.day===501)?'taxcat':'disciplecat'})[l.book]
  if(kind)return companionIds[kind]
@@ -1134,6 +1155,11 @@ function itinerary(){
  secondLegs.map(([name],j)=>{
   const k=j+25,list=legLists[k],s=route.segments[k-2],c=list.filter(x=>done(x.id)).length
   return '<div class="route">'+btn('gift:'+legId(k),'<span class="num '+(l.segment===k-2?'active':'')+'">'+(got(legId(k))?'✓':pad(k-1))+'</span>')+btn('gift:'+legId(k),'<span class="stretch"><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small>'+s.title+'</span><small>'+c+' / '+list.length+'</small>','line')+'</div>'
+ }).join('')+
+ '<h2 class="top">王與智慧的聲音</h2>'+txt('Day 545–635　·　已完成 '+all.slice(544,635).filter(x=>done(x.id)).length+' / 91 日')+
+ wisdomLegs.map(([name],j)=>{
+  const k=j+37,list=legLists[k],s=route.segments[k-2],c=list.filter(x=>done(x.id)).length
+  return '<div class="route">'+btn('gift:'+legId(k),'<span class="num '+(l.segment===k-2?'active':'')+'">'+(got(legId(k))?'✓':pad(k-1))+'</span>')+btn('gift:'+legId(k),'<span class="stretch"><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small>'+s.title+'</span><small>'+c+' / '+list.length+'</small>','line')+'</div>'
  }).join('')+ btn('route:'+l.id,'查看四年全程','primary wide top')+
  '<details class="paper top"><summary>按書卷與單元研讀</summary>'+volLinks()+btn('mark','馬可福音 · '+markDone()+' / 41 篇','btn wide top')+btn('psalms','詩篇選讀 · '+psalmDone()+' / 48 篇','btn wide top')+btn('james','雅各書 · '+jamesDone()+' / 11 篇','btn wide top')+
  units.map(([name,range],j)=>btn('unit:'+j,'創世記 '+range+'　'+name,'line wide')).join('')+'</details>'
@@ -1158,7 +1184,7 @@ function complete(n){
 }
 
 function settings(){
- modal('設定與備份',`<div class="stack"><div class="row"><img style="width:56px;border-radius:14px" src="icon-180.png" alt=""><div><b>我的讀經手帳</b>${txt('進度及筆記預設儲存於本機')}</div></div>${btn('schedule',state.start?'重設日期 · '+state.start:'設定開始日期','btn wide')}${btn('size','Aa　閱讀字體大小','btn wide')}${btn('offline','離線閱讀','btn wide')}<h3>進度及私人手帳</h3>${txt('切換裝置或清除瀏覽器資料前，請先下載備份。備份包括私人筆記及禱告，請妥善保存。')}${pair(btn('backup','下載備份','primary'),btn('import','匯入備份','btn'))}<input type="file" accept=".json" id="file" hidden>${cloudPanel()}<a class="small" href="privacy.html" target="_blank" rel="noopener">私隱說明及刪除資料方法</a><p class="small">全程分段已編排，第 1–365 日提供九卷完整書卷和四組詩篇的深度研讀。舊網址的進度可透過「匯入備份」合併。</p></div>`)
+ modal('設定與備份',`<div class="stack"><div class="row"><img style="width:56px;border-radius:14px" src="icon-180.png" alt=""><div><b>我的讀經手帳</b>${txt('進度及筆記預設儲存於本機')}</div></div>${btn('schedule',state.start?'重設日期 · '+state.start:'設定開始日期','btn wide')}${btn('size','Aa　閱讀字體大小','btn wide')}${btn('offline','離線閱讀','btn wide')}<h3>進度及私人手帳</h3>${txt('切換裝置或清除瀏覽器資料前，請先下載備份。備份包括私人筆記及禱告，請妥善保存。')}${pair(btn('backup','下載備份','primary'),btn('import','匯入備份','btn'))}<input type="file" accept=".json" id="file" hidden>${cloudPanel()}<a class="small" href="privacy.html" target="_blank" rel="noopener">私隱說明及刪除資料方法</a><p class="small">全程分段已編排，第 1–635 日提供十九卷完整書卷和六組詩篇的深度研讀。舊網址的進度可透過「匯入備份」合併。</p></div>`)
 }
 function fontSize(){
  modal('閱讀字體大小',`<p style="font-size:${18+state.font*2}px" class="soft">讀經時，留意經文中重複出現的字句。</p>${pair(btn('font:-1','字 −','btn'),btn('font:1','字 ＋','btn'))}${btn('close','完成','primary wide top')}`)
@@ -1233,8 +1259,8 @@ async function recent(id){
  }catch{}
 }
 const markAssets=['study/mark.json'],jamesAssets=['study/james.json'],psalmAssets=['study/psalms.json']
-const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json']]
-const bookLists=[items,markItems,jamesItems,psalmItems.slice(0,7),psalmItems.slice(7,14),...vols.slice(0,6).map(v=>v.code==='LEV'?v.items.slice(0,16):v.items),vols[2].items.slice(16),psalmItems.slice(14,26),...vols.slice(6).map(v=>v.items),psalmItems.slice(26)]
+const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6,11).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json'],...vols.slice(11).map(v=>['study/'+v.slug+'.json'])]
+const bookLists=[items,markItems,jamesItems,psalmItems.slice(0,7),psalmItems.slice(7,14),...vols.slice(0,6).map(v=>v.code==='LEV'?v.items.slice(0,16):v.items),vols[2].items.slice(16),psalmItems.slice(14,26),...vols.slice(6,11).map(v=>v.items),psalmItems.slice(26),...vols.slice(11).map(v=>v.items)]
 const validBook=(list,i)=>Array.isArray(list)&&list.length===bookLists[i].length&&list.every((l,j)=>l.id===bookLists[i][j].id)
 function offline(){
  const section=(m,pinned,title,n)=>'<h3>'+title+' · '+n+' 篇</h3>'+btn('pin:'+m,pinned?'移除'+title+'下載':'下載'+title,'primary wide')+txt(pinned?'✓ 已下載':'尚未下載')
@@ -1265,7 +1291,7 @@ function act(command){
  const [a,arg]=command.split(':'),n=Number(arg)
  if(pages.includes(a)){lib=notetab=mode=cat=0;yearIndex=openSegment=-1;return go(a)}
  switch(a){
- case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':lib=vols.find(v=>v.slug===a).lib;return go('bible')
+ case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':lib=vols.find(v=>v.slug===a).lib;return go('bible')
  case 'psalms':lib=5;return go('bible')
  case 'james':lib=4;return go('bible')
  case 'mark':lib=3;return go('bible')
