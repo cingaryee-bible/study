@@ -6336,6 +6336,247 @@
       "followUp": [
         "與創 26 重讀井名、立約和譯名，檢查井的圖像重用。"
       ]
+    },
+    "46": {
+      "id": 46,
+      "book": "創世記",
+      "day": 66,
+      "range": "22",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 22:1–24",
+      "focus": [
+        "22:1–2",
+        "22:7–8",
+        "22:11–14"
+      ],
+      "themes": [
+        "試驗與敬畏",
+        "應許的危機",
+        "代替與顯現"
+      ],
+      "words": [
+        [
+          "הִנֵּנִי",
+          "hinnēnî",
+          "創 22:1、7、11",
+          "我在這裏"
+        ],
+        [
+          "יִרְאֶה / יֵרָאֶה",
+          "yirʾeh / yērāʾeh",
+          "創 22:8、14",
+          "他會看見／會被看見、顯現"
+        ],
+        [
+          "וַיַּעֲקֹד",
+          "wayyaʿăqōḏ",
+          "創 22:9",
+          "他綁起"
+        ],
+        [
+          "יְחִידְךָ",
+          "yəḥîḏəḵā",
+          "創 22:2",
+          "你獨一的"
+        ]
+      ],
+      "history": [
+        "燔祭、猶太綁以撒傳統",
+        "摩利亞地與後來聖殿的聯繫"
+      ],
+      "arguments": [
+        "兩次去、三次回應、伸手和禁止伸手",
+        "獨一與以實瑪利並讀",
+        "第 19 節省略不能證明以撒沒有回來，家譜帶出莉百加"
+      ],
+      "connections": [
+        [
+          "申 12:31",
+          "禁焚獻兒女，不消解試驗的難題"
+        ],
+        [
+          "代下 3:1",
+          "後來的摩利亞與顯現"
+        ],
+        [
+          "來 11:17–19",
+          "復活的盼望是後來經卷的閱讀"
+        ]
+      ],
+      "debates": [
+        "預備或顯現",
+        "不可由沉默推斷同意、把試驗普遍化"
+      ],
+      "applications": [
+        "家長服事與子女的代價",
+        "拒絕以信仰要求傷害"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814704.jpg",
+          "title": "父親一手指向上方，孩子站在他對面，背後是濃密的斜線",
+          "credit": "1645 年蝕刻版畫 · The Met · 29.107.26 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/343139",
+          "reading": "版面 15.5 × 13 厘米。畫家選了以撒問羊在哪裏的一刻。在孩子背後，線條像雲一樣聚攏，父親背後卻留白。父親的手勢是畫家給的。第 6 節、10 節和 12 節，經文實際寫他用手做甚麼，又禁止他做甚麼？[5]",
+          "license": "1645 年蝕刻版畫 · The Met · 29.107.26 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 12:1、21:12–20、22、24:62，希伯來文和詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 22:1–2、5、8–14、16–18、23，試驗、動詞及異文",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+22&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Vanessa Lovelace｜Commentary on Genesis 22:1–14，Working Preacher，父子同行與兩個兒子",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-13/commentary-on-genesis-221-14-7"
+        },
+        {
+          "number": 4,
+          "label": "《七十士譯本》｜創 22:2、13–14，Swete 希臘文",
+          "url": "https://biblehub.com/sepd/genesis/22.htm"
+        },
+        {
+          "number": 5,
+          "label": "The Met｜林布蘭，Abraham and Isaac，29.107.26",
+          "url": "https://www.metmuseum.org/art/collection/search/343139"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.22.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.22.CNV"
+        ]
+      },
+      "translationNote": "第 7 節，《中文標準譯本》和《和合本修訂版》都保留「我在這裏」的回答。《新譯本》換成「有甚麼事」，很像聽見兒子叫爸爸時的自然回應，卻較難聽出三次重複。第 8 節三本都用「預備」，第 14 節都保留「耶和華以勒」和「必有預備」。和修旁註解釋地名，標準譯本旁註則為後半句留下「他會顯現」的可能。讀這兩個註腳時，要分清前後兩個動詞。",
+      "followUp": [
+        "總審連讀創 12、21、22、24，保留內容提示及第 12 節兩道禁令。"
+      ]
+    },
+    "47": {
+      "id": 47,
+      "book": "創世記",
+      "day": 67,
+      "range": "23",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 23:1–20",
+      "focus": [
+        "23:4–6",
+        "23:9–11",
+        "23:15–16"
+      ],
+      "themes": [
+        "寄居、應許與產業",
+        "哀悼與公共見證"
+      ],
+      "words": [
+        [
+          "אֲחֻזַּת קֶבֶר",
+          "ʾăḥuzzaṯ qeḇer",
+          "創 23:4、9、20",
+          "歸自己持有的墓地"
+        ],
+        [
+          "וַיִּשְׁקֹל",
+          "wayyišqōl",
+          "創 23:16",
+          "他秤了"
+        ],
+        [
+          "נתן",
+          "ntn",
+          "創 23:9、11、13",
+          "給，視語境出讓、送或付價"
+        ]
+      ],
+      "history": [
+        "城門交涉",
+        "商用銀重和不同衡制",
+        "家族墓地"
+      ],
+      "arguments": [
+        "從可使用到持有",
+        "安葬死者第七次語序變化",
+        "交接記錄之間再次叫出撒拉的名字"
+      ],
+      "connections": [
+        [
+          "耶 32:9–12",
+          "同為秤銀與見證，另有簽字封契"
+        ]
+      ],
+      "debates": [
+        "給與送的禮貌用語",
+        "赫人身分、法例及價格不能從名字或重量推算"
+      ],
+      "applications": [
+        "陪喪親者辦手續"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP235328.jpg",
+          "title": "深灰色石蛙伏在地上，四肢緊貼身體",
+          "credit": "The Met · 1988.301 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/327369",
+          "reading": "美索不達米亞，約公元前 2000–1600 年，閃長岩或安山岩。館方記錄喉下有四行阿卡德文，標明十米那和物主，實物重 4,676 克。這個重量跟兩本旁註的估算很接近，卻不能當作四百舍客勒的實物。按館方所述的當地制度，一米那合六十舍客勒。相近的重量，背後可能有不同的計算標準。[5]",
+          "license": "The Met · 1988.301 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 17:8、23:1–20、49:29–32，希伯來文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 23:3–6、9–11、15–18，身分與交易用語",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+23&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Gary A. Rendsburg｜Marking Closure，Vetus Testamentum 66（2016），羅格斯大學藏審稿前版本，創 23:4–15 對照表及分析",
+          "url": "https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/marking-closure-website.pdf"
+        },
+        {
+          "number": 4,
+          "label": "Cambridge Bible for Schools and Colleges｜Genesis 23:6、11、16–18，議價與交接",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/23.htm"
+        },
+        {
+          "number": 5,
+          "label": "The Met｜Weight in shape of frog，銘文、材質與重量，1988.301",
+          "url": "https://www.metmuseum.org/art/collection/search/327369"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.23.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.23.CNV"
+        ]
+      },
+      "translationNote": "第 9 節三本都把「給」按足價交易譯成「賣」，第 11 節談到田和洞又都用「送」。原文兩處都用 נתן（ntn，給）。第 16 節《中文標準譯本》用「四百謝克爾」，《和合本修訂版》用「四百舍客勒」，《新譯本》用「四百塊」。若只讀「塊」，很容易想到數錢。三本都有稱重動作。標準旁註折算約 4.6 公斤，新譯旁註作四千五百克。古代衡制有差異，兩個數字宜作估算。",
+      "followUp": [
+        "總審依 25:9、49:29–32、50:13 追蹤同一墓地，勿將蛙形砝碼套入交易。"
+      ]
     }
   }
 }
