@@ -5579,7 +5579,7 @@
       "day": 56,
       "range": "17:1–14",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 17:1–14",
       "focus": [
         "17:11–14",
@@ -5617,18 +5617,24 @@
       "arguments": [
         "從走遍地到行在面前",
         "獨立代詞與單複數轉換",
-        "記號、蒙福和承約名單不同"
+        "記號、蒙福和承約名單不同",
+        "守約的責任、實際行禮的決定權與承受後果者未必相同。"
       ],
       "connections": [
         [
           "羅 4:9–12",
           "割禮記號與算義的先後"
+        ],
+        [
+          "創 16:9、17:23–27、21:4",
+          "家主的權力及兩子行禮的年齡"
         ]
       ],
       "debates": [
         "新名字的諧音不能代替詞源",
         "剪除由誰執行未明",
-        "創 17:14 七十士譯本再提第八日，Thiessen 認為較早，仍有異議"
+        "創 17:14 七十士譯本再提第八日，Thiessen 認為較早，仍有異議",
+        "第八日異文的先後與兩子承約的因果要分開論證。"
       ],
       "applications": [
         "外傭休息日、全家福與拒絕邀請的自由"
@@ -5638,7 +5644,7 @@
           "file": "https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_320.jpg",
           "title": "一塊刻有楔形文字的古巴比倫泥版",
           "credit": "The Met · 86.11.320 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321944",
+          "url": "https://www.metmuseum.org/art/collection/search/321944",
           "reading": "約公元前 1637 年，很可能來自美索不達米亞的西帕爾。這塊八厘米長的泥版留下三枚圓筒印章的印痕，記錄的交易涉及一個人的自由。它讓我們停在「用銀子買來」這幾個字上。泥版沒有提供亞伯拉罕家行割禮的證據。[6]",
           "license": "The Met · 86.11.320 · 公有領域"
         }
@@ -5661,8 +5667,8 @@
         },
         {
           "number": 4,
-          "label": "七十士譯本｜創 17:14，Rahlfs 希臘文",
-          "url": "https://openscriptorium.org/rahlfs-lxx/genesis/17/14"
+          "label": "Robert J. V. Hiebert 譯｜NETS，創 17:12–14，七十士譯本英譯",
+          "url": "https://ccat.sas.upenn.edu/nets/edition/01-gen-nets.pdf#page=15"
         },
         {
           "number": 5,
@@ -5673,6 +5679,11 @@
           "number": 6,
           "label": "The Met｜Record of slave sale，86.11.320",
           "url": "https://www.metmuseum.org/art/collection/search/321944"
+        },
+        {
+          "number": 7,
+          "label": "Brill｜The Commandment of Circumcision and the Election of Israel，第二頁註釋對照撒馬利亞五經、七十士譯本和《禧年書》",
+          "url": "https://brill.com/previewpdf/book/9789047419488/Bej.9789004150577.i-372_015.xml#page=2"
         }
       ],
       "translations": {
@@ -5691,7 +5702,7 @@
       },
       "translationNote": "創 9:13 和 17:11 用同一個希伯來語短句。《中文標準譯本》兩處用「標記」，《和合本修訂版》和《新譯本》兩處用「記號」。到了 17:13，前兩本說約在「肉體上」，《新譯本》用「刻在你們身上」。希伯來文說約要在你們的肉身上，「刻」是譯者把割禮留下痕跡的意思寫了出來。",
       "followUp": [
-        "跟創 21:4 及第 57 日對看兩子的年齡，區分不同底本。"
+        "C 對看第 55、57、58 日及 21:4，保留文本分歧。"
       ]
     },
     "37": {
@@ -5700,7 +5711,7 @@
       "day": 57,
       "range": "17:15–27",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 17:15–27",
       "focus": [
         "17:17–21"
@@ -5749,12 +5760,18 @@
       "arguments": [
         "心裏問話先用新名",
         "兩句與以撒立約包住以實瑪利所得的祝福",
-        "家譜列十二族長，誰先受割禮不能決定承約"
+        "家譜列十二族長，誰先受割禮不能決定承約",
+        "「在我面前」成為父親為孩子所求的「在你面前」",
+        "行禮同日、年齡不同，分辨首次遵命與後代的要求"
       ],
       "connections": [
         [
           "羅 4:9–12",
           "保羅談父親的記號，創世記在此另有兩子的承約問題"
+        ],
+        [
+          "創 18:12–15、21:6",
+          "兩次笑與不同回應，命名後再聽母親解說"
         ]
       ],
       "debates": [
@@ -5770,15 +5787,15 @@
           "file": "https://images.metmuseum.org/CRDImages/eg/web-large/DT242488.jpg",
           "title": "尼卡雷坐在中央，身旁一人站立，一人跪着",
           "credit": "The Met · 52.19 · 彩繪石灰岩 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/543901",
-          "reading": "約公元前 2420–2389 年或稍後，可能來自薩卡拉，高 57 厘米。尼卡雷的左邊跪着妻子 Khuennub，右邊站着女兒 Khuennebti。這是埃及一家的造像。先看大小，再把三個名字讀一遍。回到創 17，誰在畫面以外，卻一再被提名？[5]",
+          "url": "https://www.metmuseum.org/art/collection/search/543901",
+          "reading": "約公元前 2420–2389 年或稍後，可能來自薩卡拉，高 57 厘米。尼卡雷的左邊跪着妻子 Khuennub，右邊站着女兒 Khuennebti。造像把三個人放在一起，卻讓父親佔去大半空間。讀創 17:15–21，只聽見上帝和亞伯拉罕說話。試數數他們提了多少次撒拉的名字。她自己聽見應許時怎樣反應，要到下一章才讀到。[5]",
           "license": "The Met · 52.19 · 彩繪石灰岩 · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 16:11、17:15–27、21:1–6、25:12–16，希伯來文與詞形",
+          "label": "Open Scriptures｜創 16:11、17、18:12–15、21:1–6、25:12–16，希伯來文與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -5815,7 +5832,7 @@
       },
       "translationNote": "第 19 節，《中文標準譯本》和《和合本修訂版》以「不」開頭，《新譯本》卻用「真的」肯定撒拉會生子。第 20 節，三本分別用「聽允」、「聽見」、「應允」。「聽見」最容易聽出孩子名字的回聲，另兩本把隨後的賜福也放進這個動詞裏。回看第 18 節，父親求的是以實瑪利活在上帝面前，沒有明說要取消誰的將來。",
       "followUp": [
-        "跟撒拉的笑、以撒出生與 25:12–18 族長家譜核對。"
+        "C 核第 56、58、59 日笑、21:4 與 25:13–16。"
       ]
     },
     "38": {
