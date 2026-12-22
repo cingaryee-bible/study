@@ -8163,7 +8163,7 @@
       "day": 104,
       "range": "27:1–29",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 27:1–29",
       "focus": [
         "27:20",
@@ -8195,7 +8195,8 @@
       "arguments": [
         "父母的吩咐分途，聽誰的聲音與辨別誰的聲音相照",
         "24:12 祈求遇見和 27:20 捏造遇見",
-        "衣物氣味過渡到土地出產，複數兄弟與列族相連"
+        "衣物氣味過渡到土地出產，複數兄弟與列族相連",
+        "27:27 與 37:32–33 兩位父親從衣物推斷兒子的身分或遭遇。"
       ],
       "connections": [
         [
@@ -8212,14 +8213,15 @@
         "神諭沒有授權調換兒子"
       ],
       "applications": [
-        "教會感恩分享與忠實記錄異議"
+        "緊急住宿的分配、覆核和私隱",
+        "感恩與為自己的決定負責"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145918.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436266/795787/main-image",
           "title": "臥牀的以撒向跪在牀前的人伸手，旁邊有人拿着杖",
           "credit": "Gerbrand van den Eeckhout · 1642 年 · 布本油畫 · The Met · 25.110.16 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436266",
+          "url": "https://www.metmuseum.org/art/collection/search/436266",
           "reading": "畫家讓我們同時看見牀前、牀邊和桌上的東西。若只靠以撒聽到的話，可以知道母親在哪裏嗎？敘事寫到她把食物交給雅各後，要到第 42 節才再提她。[6]",
           "license": "Gerbrand van den Eeckhout · 1642 年 · 布本油畫 · The Met · 25.110.16 · 公有領域"
         }
@@ -8227,7 +8229,7 @@
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 24–28，列寧格勒抄本與詞形",
+          "label": "Open Scriptures｜創 24–28、37:31–33，列寧格勒抄本與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -8248,7 +8250,7 @@
         {
           "number": 5,
           "label": "《和合本修訂版》｜申 33:28，安居與地的出產",
-          "url": "https://www.bible.com/zh-TW/bible/2625/DEU.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/DEU.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         },
         {
           "number": 6,
@@ -8278,11 +8280,12 @@
       "day": 105,
       "range": "27:30–46、28:1–9",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 27:30–46、28:1–9",
       "focus": [
         "27:34–36",
         "27:39–40",
+        "27:45–46",
         "28:3–4"
       ],
       "themes": [
@@ -8330,7 +8333,8 @@
         "父子同根句連起震動和喊叫",
         "以掃重述兩次拿走，讀者記得一次賣、一次受騙",
         "肥土與露水倒序，可能共用而地位有別",
-        "以撒知情後另提亞伯拉罕的福"
+        "以撒知情後另提亞伯拉罕的福",
+        "25:22 到 27:46 莉百加第二次問話明寫生命。用 33:9 和 36:7 檢驗 27:39 的兩個方向。"
       ],
       "connections": [
         [
@@ -8349,18 +8353,18 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/es/web-large/DT7466.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/229761/477635/main-image",
           "title": "林木和帳棚之間，一人坐着，另一人俯身向前，旁邊有獵犬",
           "credit": "布魯塞爾 · 1550–1575 年 · 羊毛、絲 · The Met · 1983.73.1 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/229761",
-          "reading": "重看第 102 日的掛毯。這次把目光移到後方，遠處有人打獵，右邊帳棚旁有人在爐火邊。館方推想莉百加正在為以撒預備食物。一幅掛毯容得下兩頓飯，就像以掃用一句話說完兩次損失。兩件事各有甚麼細節，這樣一看就不見了？[6]",
+          "url": "https://www.metmuseum.org/art/collection/search/229761",
+          "reading": "第 102 日看過這幅掛毯。今天先用手遮住前景兩兄弟相握的手，只看遠處正在打獵的以掃。父親叫他出門預備食物時，他會料到回來已經太遲嗎？再把手移開。第 36 節兩次說弟弟「拿走」，可是前一次，以掃自己也伸出了手。握手是畫家的想像，起誓卻是經文記下的（25:33）。[6]",
           "license": "布魯塞爾 · 1550–1575 年 · 羊毛、絲 · The Met · 1983.73.1 · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 24–28，列寧格勒抄本與詞形",
+          "label": "Open Scriptures｜創 24–28、33:9、36:7，列寧格勒抄本與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -8391,7 +8395,7 @@
         {
           "number": 7,
           "label": "《和合本修訂版》｜創 35:27–29，以撒的安葬",
-          "url": "https://www.bible.com/zh-TW/bible/2625/GEN.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/GEN.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         }
       ],
       "translations": {
