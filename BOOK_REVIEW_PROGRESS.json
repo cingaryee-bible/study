@@ -808,5 +808,12 @@
       ]
     ],
     "remaining": "其餘按 A1–A12 issues、repeat 及下列全卷清單逐項記錄取捨。未列優先不等於通過。"
+  },
+  "lease": {
+    "id": "50ba1b35-2188-493e-8cab-b85e85bc3d6d",
+    "started_at": "2026-12-22T13:11:14.187Z",
+    "expires_at": "2026-12-22T14:41:14.188Z",
+    "base": "a3bcaa0ba5c8b001342d973ca180a722a9b28371",
+    "scope": "原對話 B1 後繼續 B2，保護同一輪執行"
   }
 }
