@@ -10202,7 +10202,7 @@
       "day": 119,
       "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29",
       "kind": "整合研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 32:24–32、33:1–11、34:25–31、35:27–29",
       "focus": [
         "32:30",
@@ -10249,7 +10249,8 @@
       "arguments": [
         "兩次怕被擊打，主語由哥哥轉為眾人，受詞仍是我",
         "雅各所怕與示劍婦孺經歷須分清殺害與擄掠",
-        "兩次合葬列名先後不同，兩兄弟同心也能行惡"
+        "兩次合葬列名先後不同，兩兄弟同心也能行惡",
+        "母親在 27:45 的打算與 31:3、35:1 命令分讀，25:23 的兩國在 35:29 同為人子"
       ],
       "connections": [
         [
@@ -10271,15 +10272,15 @@
         "不把殺害與擄掠寫成完全相同"
       ],
       "applications": [
-        "共用禮堂時段",
-        "協議以外的人承擔甚麼"
+        "聯署改善屋苑行車安全",
+        "等復康巴士的孩子也需要通道"
       ],
       "images": [
         {
           "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP239582.jpg",
           "title": "一柄有弧度的青銅鐮形劍，劍身刻有銘文",
           "credit": "中亞述時期 · 美索不達米亞北部 · 約公元前 1307–1275 年 · 青銅 · The Met 11.166.1 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322443",
+          "url": "https://www.metmuseum.org/art/collection/search/322443",
           "reading": "銘文列出亞述王阿達德尼拉里一世及他父親、祖父的名字。館方推想這件兵器可能用於儀式，象徵王權。它不能告訴我們示劍的刀劍是甚麼形狀。它讓人想到另一個問題，當家族將武力視為榮耀，誰的名字會被刻下來？[6]",
           "license": "中亞述時期 · 美索不達米亞北部 · 約公元前 1307–1275 年 · 青銅 · The Met 11.166.1 · 公有領域"
         }
@@ -10287,7 +10288,7 @@
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 25、27、32–35，動詞、人稱及語序",
+          "label": "Open Scriptures｜創 25、27、31–35，動詞、人稱及語序",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
