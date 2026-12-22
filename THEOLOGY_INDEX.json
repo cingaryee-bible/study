@@ -9956,6 +9956,287 @@
       "followUp": [
         "回看 39:1、40:15、42:21、45:4，避免用後來的回望抹平本段異讀。"
       ]
+    },
+    "73": {
+      "id": 73,
+      "book": "創世記",
+      "day": 133,
+      "range": "38",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 38",
+      "focus": [
+        "38:15–21",
+        "38:25–26",
+        "37:32"
+      ],
+      "themes": [
+        "寡婦與家族責任",
+        "公義和自認失責",
+        "後代的延續"
+      ],
+      "words": [
+        [
+          "וְיַבֵּם אֹתָהּ",
+          "wəyabbēm ʾōtāh",
+          "創 38:8",
+          "向她盡亡夫兄弟的本分"
+        ],
+        [
+          "הַכֶּר־נָא",
+          "hakker-nāʾ",
+          "創 38:25",
+          "請認一認"
+        ],
+        [
+          "צָדְקָה מִמֶּנִּי",
+          "ṣādqāh mimmennî",
+          "創 38:26",
+          "她比我更有理"
+        ],
+        [
+          "זֹנָה",
+          "zônāh",
+          "創 38:15",
+          "妓女"
+        ],
+        [
+          "קְדֵשָׁה",
+          "qədēšāh",
+          "創 38:21",
+          "希拉用語，是否指廟妓有爭議"
+        ]
+      ],
+      "history": [
+        "兄弟為亡者立後",
+        "城門申訴及寡婦衣服",
+        "抵押與身分辨認"
+      ],
+      "arguments": [
+        "兩人的喪偶與等候不對稱",
+        "14 節被動到 26 節第一人稱",
+        "請認一認扭轉上一章的欺瞞",
+        "紅線與法勒斯名字的雙關"
+      ],
+      "connections": [
+        [
+          "申 25:5–10",
+          "用以比較，不倒推已有相同程序"
+        ],
+        [
+          "得 4:12",
+          "城門祝福點名她瑪與法勒斯"
+        ],
+        [
+          "太 1:3",
+          "家譜記母親與雙子"
+        ]
+      ],
+      "debates": [
+        "俄南動機不可擴大為一般避孕禁令",
+        "qədēšāh 是否涉廟妓",
+        "印章形制",
+        "比較的義不等同全盤贊同"
+      ],
+      "applications": [
+        "兼職留期",
+        "掌權者延誤與承擔成本"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/ss1991_368_1.jpg",
+          "title": "赤鐵礦圓筒印章與展開的現代滾印",
+          "credit": "The Met · 1991.368.1 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/327455",
+          "reading": "左邊的圓筒只有約 2.4 厘米高。右邊是現代滾出的圖像，才看得清一行人物。這件展品有助想像印面能容納多少細節，不能據以判定猶大用的是圓筒印。[5]",
+          "license": "The Met · 1991.368.1 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 37:32–33、38 全章，原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 38:8–9、14、21、24–26、29 註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+38&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 38:8、11、18、23、26，親屬責任與抵押",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/38.htm"
+        },
+        {
+          "number": 4,
+          "label": "Biblical Archaeology Society 編輯部 · Sacred Prostitution in the Story of Judah and Tamar，介紹 Edward Lipiński 的異議",
+          "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/sacred-prostitution-in-the-story-of-judah-and-tamar/"
+        },
+        {
+          "number": 5,
+          "label": "The Met · 赤鐵礦圓筒印章與現代滾印，1991.368.1",
+          "url": "https://www.metmuseum.org/art/collection/search/327455"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.38.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.38.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.37.CNV"
+        ]
+      },
+      "translationNote": "第 15 節猶大以為她是 זֹנָה（zônāh），三本都譯「妓女」。第 21 節希拉向當地人打聽她的下落，改稱 קְדֵשָׁה（qədēšāh）。《中文標準譯本》用「廟妓」，《和合本修訂版》用「神廟娼妓」，《新譯本》仍用「妓女」。NET 按傳統理解為與神廟有關的身分，Lipiński 則認為兩詞在這裏可以同義。場景中沒有神廟或儀式，當地人更否認有這樣的人。希拉用的稱呼不足以證明她瑪從事宗教活動。[2][4] 至於兩次「認一認」，《新譯本》兩處都說「請你認一認」，標準譯本到 38:25 改說「請你確認」，修訂版這次加了「你」。",
+      "followUp": [
+        "對讀 37:32 與 44 章猶大擔保，確認太 1:3 譯名。"
+      ]
+    },
+    "74": {
+      "id": 74,
+      "book": "創世記",
+      "day": 134,
+      "range": "39",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 39",
+      "focus": [
+        "39:7–12",
+        "39:13–18",
+        "39:21–23"
+      ],
+      "themes": [
+        "受託與被奴役",
+        "拒絕與向上帝負責",
+        "囚中同在"
+      ],
+      "words": [
+        [
+          "וְחָטָאתִי לֵאלֹהִים",
+          "wəḥāṭāʾtî lēʾlōhîm",
+          "創 39:9",
+          "而得罪上帝"
+        ],
+        [
+          "וַיַּעֲזֹב",
+          "wayyaʿăzōḇ",
+          "創 39:6、12",
+          "他留下、交託"
+        ],
+        [
+          "מַצְלִיחַ",
+          "maṣlîaḥ",
+          "創 39:2–3、23",
+          "辦事順利、使事情順利"
+        ],
+        [
+          "הוּרַד",
+          "hûrad",
+          "創 39:1",
+          "被帶下"
+        ],
+        [
+          "בְּיָדָהּ",
+          "bəyādāh",
+          "創 39:12–13",
+          "在她手裏"
+        ],
+        [
+          "אֶצְלִי",
+          "ʾeṣlî",
+          "創 39:15、18",
+          "在我身邊"
+        ]
+      ],
+      "history": [
+        "家務及田產",
+        "外族奴隸與家主權力",
+        "王的囚犯"
+      ],
+      "arguments": [
+        "下去和被帶下",
+        "同一動詞把產業及衣服留在別人手中",
+        "手中改身邊，聽眾與代詞改換",
+        "兩地受託，仍想獲釋"
+      ],
+      "connections": [
+        [
+          "詩 105:16–22",
+          "被差遣及腳鐐之痛並存"
+        ],
+        [
+          "創 40:14–15",
+          "同在沒有取消求救"
+        ]
+      ],
+      "debates": [
+        "沒有記錄答辯不等於記錄禁止",
+        "怒氣對象未明",
+        "不可藉此質疑求助者或責備未能逃走者"
+      ],
+      "applications": [
+        "更表及權力",
+        "獨立求助",
+        "保障安全與公平查證"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP818831.jpg",
+          "title": "婦人拿着衣物跪在眾人面前",
+          "credit": "The Met · 31.31.32 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/364707",
+          "reading": "看看衣物旁跪着的人，再看看身旁圍了多少人。畫家把指控放在眾目睽睽之下。回到經文，第 14 和 17 節其實分別說給誰聽？[5]",
+          "license": "The Met · 31.31.32 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 29:17、39:1–23、40:14–15，原文及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 39:2、6、12、14、17、20 註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+39&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Elna K. Solvang · Commentary on Genesis 39:1–23，兩次指控與身分，Working Preacher，2022",
+          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/joseph-in-prison/commentary-on-genesis-391-23-3"
+        },
+        {
+          "number": 4,
+          "label": "H. E. Ryle · Cambridge Bible，創 39:20–23，囚室及託付",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/39.htm"
+        },
+        {
+          "number": 5,
+          "label": "The Met · Lucas van Leyden，波提乏的妻子控告約瑟，31.31.32",
+          "url": "https://www.metmuseum.org/art/collection/search/364707"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.39.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.39.CNV"
+        ]
+      },
+      "translationNote": "第 12、13 節的 בְּיָדָהּ（bəyādāh）在三本都是「她手中」或「她手裏」。第 15、18 節婦人改用 אֶצְלִי（ʾeṣlî），只說「在我這裏、在我身旁」。《和合本修訂版》先譯「我這裏」，再譯「我身邊」，《中文標準譯本》和《新譯本》兩次都用「我身邊」。再看第 17 節，修訂版說「希伯來僕人」，標準譯本說「希伯來奴僕」，《新譯本》說「希伯來奴隸」。第 1 節已交代他是被買來的，最後一種譯法把這層權力關係說得最明白。[1][3]",
+      "followUp": [
+        "連讀 37–39 三件證物及 40 章的下一次求助，檢查受害者視角。"
+      ]
     }
   }
 }
