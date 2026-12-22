@@ -12017,6 +12017,248 @@
       "followUp": [
         "由按人口供糧轉到 47:13 饑荒。"
       ]
+    },
+    "90": {
+      "id": 90,
+      "book": "創世記",
+      "day": 150,
+      "range": "47:13–31",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 47:13–31",
+      "focus": [
+        "47:19–21",
+        "47:23–26",
+        "47:29–31"
+      ],
+      "themes": [
+        "救命與權力集中",
+        "產業與歸葬"
+      ],
+      "words": [
+        [
+          "הֶעֱבִיר אֹתוֹ לֶעָרִים",
+          "heʿĕḇîr ʾōṯô leʿārîm",
+          "創 47:21",
+          "把百姓遷到各城"
+        ],
+        [
+          "הֶחֱיִתָנוּ",
+          "heḥĕyîṯānû",
+          "創 47:25",
+          "你使我們活下來"
+        ],
+        [
+          "הַמִּטָּה",
+          "hammiṭṭāh",
+          "創 47:31",
+          "那張床"
+        ]
+      ],
+      "history": [
+        "饑荒中牲畜、種子和土地",
+        "祭司定額與常例"
+      ],
+      "arguments": [
+        "兩次求生的提議者",
+        "五分之一用途改變",
+        "百姓與父親求蒙恩"
+      ],
+      "connections": [
+        [
+          "利 25:23–28",
+          "贖回權"
+        ],
+        [
+          "來 11:21",
+          "杖頭"
+        ],
+        [
+          "創 41:34、45:7",
+          "賦糧與存活"
+        ]
+      ],
+      "debates": [
+        "奴役與遷城",
+        "床與杖",
+        "不從救命推定所有措施皆獲肯定"
+      ],
+      "applications": [
+        "水浸存貨與附帶條件"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545281/1467010/main-image",
+          "title": "底比斯梅克特拉墓糧倉模型，可見倉房及核算區",
+          "credit": "The Met · 20.3.11 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545281",
+          "reading": "第 137、139 日數過人手。今天沿着隔牆找存糧和記帳的空間。即使能把每袋糧的去向記得清清楚楚，模型仍不能告訴我們土地屬誰，更不能證實五分之一的比率。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 47:13–31 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 47:13–31 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+47&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 47:13–31 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/47.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Model of a Granary with Scribes，20.3.11",
+          "url": "https://www.metmuseum.org/art/collection/search/545281"
+        },
+        {
+          "number": 5,
+          "label": "Swete 七十士譯本 · 創 47:21、31，奴役和杖頭",
+          "url": "https://biblehub.com/sepd/genesis/47.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.47.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.47.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.47.CNV"
+        ]
+      },
+      "translationNote": "第 21 節《中文標準譯本》和《和合本修訂版》用「奴隸」，《新譯本》用「奴僕」。三本旁註都讓人讀到遷往城鎮的另一文本。修訂版註明正文依撒瑪利亞五經和七十士譯本。希臘文 κατεδουλώσατο（katedoulōsato）明說使人受奴役。這個讀法銜接第 19、23、25 節的身分轉變。若按馬所拉文本，這裏另多了一項人口遷移的措施。採哪一種讀法，都要面對第 23 節約瑟明說為法老買了人和地。[1][2][3][5]",
+      "followUp": [
+        "對照出 1 的人口增長和王權，避免把兩批奴役簡單等同。"
+      ]
+    },
+    "91": {
+      "id": 91,
+      "book": "創世記",
+      "day": 151,
+      "range": "48",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 48:1–22",
+      "focus": [
+        "48:13–16",
+        "48:17–20",
+        "48:22"
+      ],
+      "themes": [
+        "祝福與繼承",
+        "牧養與苦難"
+      ],
+      "words": [
+        [
+          "שִׂכֵּל אֶת־יָדָיו",
+          "śikkēl ʾeṯ-yāḏāw",
+          "創 48:14",
+          "交叉雙手"
+        ],
+        [
+          "הָרֹעֶה אֹתִי",
+          "hārōʿeh ʾōṯî",
+          "創 48:15",
+          "牧養我的"
+        ],
+        [
+          "שְׁכֶם אַחַד",
+          "šəḵem ʾaḥaḏ",
+          "創 48:22",
+          "一份、一段山坡"
+        ]
+      ],
+      "history": [
+        "孫兒歸入支派",
+        "牧人工作"
+      ],
+      "arguments": [
+        "名次先換、手再換",
+        "祝福父親與孩子",
+        "祖先行走與我被牧養"
+      ],
+      "connections": [
+        [
+          "民 1:32–35",
+          "支派分列"
+        ],
+        [
+          "創 27",
+          "眼睛和辨認"
+        ],
+        [
+          "詩 23",
+          "牧者與幽谷"
+        ]
+      ],
+      "debates": [
+        "交叉或有意安排、古譯祝福他們",
+        "使者與單數祝福",
+        "示劍與刀弓事件不確定"
+      ],
+      "applications": [
+        "長者決定權與視力"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/326655/713253/main-image",
+          "title": "公羊頭部的陶塑殘件",
+          "credit": "The Met · 1981.53 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326655",
+          "reading": "第 149 日從羊群看牧地，今天把自己放在被牧養的一方。羊頭旁邊沒有牧人。試從第 15–16 節動詞找出雅各認為牧人一生做過甚麼。陶塑本身沒有交代雅各的信仰或它原來的完整用途。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 48 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 48 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+48&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 48 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/48.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Head of a ram，1981.53",
+          "url": "https://www.metmuseum.org/art/collection/search/326655"
+        },
+        {
+          "number": 5,
+          "label": "Swete 七十士譯本 · 創 48:14–15、22，交叉、祝福與示劍",
+          "url": "https://biblehub.com/sepd/genesis/48.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.48.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.48.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.48.CNV"
+        ]
+      },
+      "translationNote": "第 15 節原文說祖先在上帝面前行走。《中文標準譯本》作「所跟隨的」，《和合本修訂版》作「所事奉的」，《新譯本》作「所侍候的」。接下來三本都用「牧養」，一直說到今日。上半句看祖先怎樣走，下半句卻看自己一生怎樣被帶領。第 22 節標準譯本和新譯本都寫出「山地」，修訂版正文用「一份」，旁註保留示劍城的解釋。[1][2][3]",
+      "followUp": [
+        "核 49:24 牧者與 49:5–7 示劍背景。"
+      ]
     }
   }
 }
