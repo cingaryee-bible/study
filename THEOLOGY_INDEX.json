@@ -8964,6 +8964,281 @@
       "followUp": [
         "與 ID 66、68、70 對讀，何 12 留意說話對象及節號。"
       ]
+    },
+    "66": {
+      "id": 66,
+      "book": "創世記",
+      "day": 115,
+      "range": "33",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 33",
+      "focus": [
+        "33:4",
+        "33:9–12",
+        "33:19–20"
+      ],
+      "themes": [
+        "接納與補還",
+        "弟兄稱呼",
+        "平安歸回與敬拜"
+      ],
+      "words": [
+        [
+          "וַיִּשָּׁקֵהוּ ／ וַיִּבְכּוּ",
+          "wayyiššāqēhû ／ wayyiḇkû",
+          "創 33:4",
+          "他親了他／他們哭了"
+        ],
+        [
+          "קַח־נָא אֶת־בִּרְכָתִי",
+          "qaḥ-nāʾ ʾeṯ-birḵāṯî",
+          "創 33:11",
+          "請收下我的祝福"
+        ]
+      ],
+      "history": [
+        "亞瑪拿 EA 286 屈身致敬",
+        "畜群行速與疏割的棚",
+        "示劍購地、可錫塔"
+      ],
+      "arguments": [
+        "兩次舉目和哭的複數",
+        "創 27:36 拿走我的祝福與 33:11 請收下我的祝福",
+        "擁抱先於收禮，同哭未必同行"
+      ],
+      "connections": [
+        [
+          "箴 18:19",
+          "手足反目如堅城"
+        ],
+        [
+          "創 32:20、30",
+          "面與接納"
+        ],
+        [
+          "創 45:14–15",
+          "親吻及哭泣的兩種句式"
+        ],
+        [
+          "創 34",
+          "賣地家族提親"
+        ]
+      ],
+      "debates": [
+        "點記或涉抄本文句，不能判定以掃動機",
+        "未交代是否赴約，禮物不等於轉讓祝福"
+      ],
+      "applications": [
+        "家人和解與院費安排",
+        "答應與更改"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835809.jpg",
+          "title": "兩個男子相向俯身，一人的手搭在另一人肩上，遠處有人觀看",
+          "credit": "Dalziel 兄弟據 George Frederic Watts 原作刻製 · 1881 年 · 木口木刻 · The Met 26.99.1(21) · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/642876",
+          "reading": "畫家把前景幾乎全留給兩兄弟。留意後方的人要從哪裏才看得見他們。回到第 5–7 節，兩人相擁以後，其他人又用甚麼姿勢走近以掃？[6]",
+          "license": "Dalziel 兄弟據 George Frederic Watts 原作刻製 · 1881 年 · 木口木刻 · The Met 26.99.1(21) · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 33 與創 27:35–36 的原文和詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 33，經文與譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+33&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle｜Cambridge Bible for Schools and Colleges，創 33 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/33.htm"
+        },
+        {
+          "number": 4,
+          "label": "Oracc｜亞瑪拿書信 EA 286，耶路撒冷來函，開首致敬語",
+          "url": "https://oracc.museum.upenn.edu/aemw/amarna/P271088"
+        },
+        {
+          "number": 5,
+          "label": "Albert I. Baumgarten｜Why Is Esau’s Kiss Dotted?，特別參照創 45:14–15 及註 23",
+          "url": "https://www.thetorah.com/article/why-is-esaus-kiss-dotted"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Esau Meeting Jacob，Dalziels’ Bible Gallery，26.99.1(21)",
+          "url": "https://www.metmuseum.org/art/collection/search/642876"
+        },
+        {
+          "number": 7,
+          "label": "《中文標準譯本》｜創 45:14–15，伏在頸項上哭和親吻眾兄弟",
+          "url": "https://www.bible.com/zh-TW/bible/312/GEN.45.CSBT"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.33.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.33.CNV"
+        ]
+      },
+      "translationNote": "第 10 節，雅各說見哥哥的面像見上帝的面。末句 וַתִּרְצֵנִי（wattirṣēnî），《中文標準譯本》作「悅納了我」，《和合本修訂版》作「寬容了我」，《新譯本》作「恩待了我」。第一個譯法尤其能接上他昨晚求接納的心願（32:20）。第 10、11 節三本都寫「禮物」，只有《中文標準譯本》在第 11 節另註「祝福」。於是，讀者既可聽到雅各從對方臉上讀到甚麼，也可聽出這份禮物牽動兄弟哪一段往事。",
+      "followUp": [
+        "對讀 ID 65、67–70 及創 45 的擁抱。"
+      ]
+    },
+    "67": {
+      "id": 67,
+      "book": "創世記",
+      "day": 116,
+      "range": "34",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 34",
+      "focus": [
+        "34:1–3",
+        "34:7",
+        "34:25–27",
+        "34:31"
+      ],
+      "themes": [
+        "受害者的聲音",
+        "詭詐與盟約記號",
+        "公義與集體報復"
+      ],
+      "words": [
+        [
+          "וַיְעַנֶּהָ",
+          "wayʿannehā",
+          "創 34:2",
+          "他凌辱了她"
+        ],
+        [
+          "בְּמִרְמָה",
+          "bəmirmāh",
+          "創 34:13",
+          "用詭詐的手段"
+        ],
+        [
+          "אֲחוֹתֵנוּ",
+          "ʾăḥôṯēnû",
+          "創 34:31",
+          "我們的姊妹"
+        ]
+      ],
+      "history": [
+        "聘金與嫁妝",
+        "城門與家族商議",
+        "割禮與族群融合"
+      ],
+      "arguments": [
+        "想見人與被看見，雅各沉默與底拿沒有引語有別",
+        "財物歸誰的逆轉",
+        "分開兩人殺戮和眾子掠奪，記得被擄婦孺"
+      ],
+      "connections": [
+        [
+          "創 17:9–14",
+          "約記號變成圈套"
+        ],
+        [
+          "創 23:10、27:35",
+          "城門見證與家族詭詐"
+        ],
+        [
+          "創 49:5–7",
+          "咒詛怒氣"
+        ],
+        [
+          "創 39",
+          "對讀權力和性暴力敘事"
+        ]
+      ],
+      "debates": [
+        "凌辱的語義、強暴的情境判斷與同意不可混淆",
+        "27 節複數不能推斷全城參與",
+        "Frankel 編修說為重構"
+      ],
+      "applications": [
+        "代禱私隱",
+        "按當事人需要支援"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/VS86.11.464X.JPG",
+          "title": "一塊中間留有接縫、刻着楔形文字的泥版殘片",
+          "credit": "美索不達米亞 · 約公元前五世紀末 · 泥版 · The Met 86.11.464a, b · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321837",
+          "reading": "館方未能確定這就是嫁妝協議。即使是，嫁妝和第 12 節男方向女家提出的聘金也有分別。這件異地材料提醒我們，記錄財物安排與聽見當事人的意願，相隔多遠？[3][7]",
+          "license": "美索不達米亞 · 約公元前五世紀末 · 泥版 · The Met 86.11.464a, b · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 34 與創 27:35–36 的原文和詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 34，經文與譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+34&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle｜Cambridge Bible for Schools and Colleges，創 34 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/34.htm"
+        },
+        {
+          "number": 4,
+          "label": "Shawna Dolansky｜The Debasement of Dinah，動詞所表達的貶抑與同意問題",
+          "url": "https://thetorah.com/article/the-debasement-of-dinah"
+        },
+        {
+          "number": 5,
+          "label": "Alison L. Joseph｜Who Is the Victim in the Dinah Story?，家族視角及底拿的聲音",
+          "url": "https://thetorah.com/article/who-is-the-victim-in-the-dinah-story"
+        },
+        {
+          "number": 6,
+          "label": "David Frankel｜The Rape of Dinah, Added as a Motive for the Sack of Shechem，編修層次的一種重構",
+          "url": "https://www.thetorah.com/article/the-rape-of-dinah-added-as-a-motive-for-the-sack-of-shechem"
+        },
+        {
+          "number": 7,
+          "label": "The Met｜Cuneiform tablet: fragment of an agreement concerning a dowry (?)，86.11.464a, b",
+          "url": "https://www.metmuseum.org/art/collection/search/321837"
+        },
+        {
+          "number": 8,
+          "label": "風雨蘭｜支援性暴力受害人，聆聽、信任和尊重選擇",
+          "url": "https://rainlily.org.hk/chi/supporterinfo"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.34.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.34.CNV"
+        ]
+      },
+      "translationNote": "第 2 節，《中文標準譯本》作「抓住她，與她同睡，玷辱了她」，《和合本修訂版》作「拉住她，與她同寢，玷辱了她」。《新譯本》直接用「強姦」說明它怎樣理解這連串動作。到第 27 節，原文「玷污」變為複數，沒有寫明主語。《中文標準譯本》補出「那城的人」，另外兩本用被動的「受」或「被」。前者讀來像是全城都犯了罪。回到第 2 節，敘述者點名行事的是誰？第 27 節的複數不足以證明城中每個人都參與了侵犯。[1][2]",
+      "followUp": [
+        "保留內容提示。對讀 ID 68、創 39、49，勿以保護或祝福認可報復。"
+      ]
     }
   }
 }
