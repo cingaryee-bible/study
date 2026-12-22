@@ -5433,7 +5433,7 @@
       "day": 55,
       "range": "16",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 16:1–16",
       "focus": [
         "16:3",
@@ -5475,11 +5475,16 @@
           "yišmāʿēl",
           "創 16:11",
           "以實瑪利，神聽見"
+        ],
+        [
+          "פֶּרֶא",
+          "pereʾ",
+          "創 16:12、伯 39:5",
+          "野驢，自由與關係中的衝突須同讀"
         ]
       ],
       "history": [
-        "古代家戶中婢女與妻的身分重疊",
-        "古亞述家書的收信人與女奴歸屬"
+        "古代家戶中婢女與妻的身分重疊"
       ],
       "arguments": [
         "苦待從 15:13 轉入 16:6、9",
@@ -5490,12 +5495,21 @@
         [
           "出 3:7–10",
           "上主聽見、救出，與本篇要求回去的張力"
+        ],
+        [
+          "伯 39:5–8",
+          "曠野的自由與母親受制的手"
+        ],
+        [
+          "創 17:20、21:17、25:18",
+          "聽見的對象與地理措辭"
         ]
       ],
       "debates": [
         "看見的主客與見神存活的旁註",
         "16:12 對立與方位",
-        "回去的命令不能施加給受虐者"
+        "回去的命令不能施加給受虐者",
+        "求生解釋與受苦敘事對照各有限度，不能證成返回危險的常規。"
       ],
       "applications": [
         "離家者的安全和私隱",
@@ -5503,18 +5517,18 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-13441-020.jpg",
-          "title": "楔形文字大泥版旁，泥封內還有小版",
-          "credit": "The Met · 1983.135.4a, b · 約公元前 20–19 世紀 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326712",
-          "reading": "這是第 49 日見過的家書，很可能來自安納托利亞的卡內什。這次讀收信人的名字。庫南尼婭（Kunanniya）是寫信人的妻子，也是收信人之一。館方推測家人為女奴的歸屬起了爭議。誰能參與商議，誰成為商議的對象？這封信沒有記載夏甲一家的事。[4]",
-          "license": "The Met · 1983.135.4a, b · 約公元前 20–19 世紀 · 公有領域"
+          "file": "https://upload.wikimedia.org/wikipedia/commons/d/db/Asiatic_Wild_Ass_at_sunset.jpg",
+          "title": "夕陽下，幾頭野驢並排站在開闊的地上，身影映在橙紅色的天際",
+          "credit": "Shaunak Chitgopkar 攝 · 2016 年 1 月 10 日 · 印度 Little Rann of Kutch · Wikimedia Commons · CC BY-SA 4.0 · 原圖",
+          "url": "https://commons.wikimedia.org/wiki/File:Asiatic_Wild_Ass_at_sunset.jpg",
+          "reading": "這群亞洲野驢拍攝於印度。借這幅近代照片想想《約伯記》39:5–8 的問題，誰解開野驢的繩索，讓牠以曠野為家？回到創 16:9、12，剛聽見自己要回到主母手下的夏甲，接着聽見兒子會像野驢。兩幅圖像放在一起，哪一處最叫你難受？[2][3][4][6]",
+          "license": "Shaunak Chitgopkar 攝 · 2016 年 1 月 10 日 · 印度 Little Rann of Kutch · Wikimedia Commons · CC BY-SA 4.0 · 原圖"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 15:13、16:1–16、21:14–21，希伯來文與詞形",
+          "label": "Open Scriptures｜創 15:13、16 全章、17:20、21:14–21、25:18，希伯來文與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -5529,13 +5543,18 @@
         },
         {
           "number": 4,
-          "label": "The Met｜Cuneiform tablet with a small second tablet: private letter，1983.135.4a, b",
-          "url": "https://www.metmuseum.org/art/collection/search/326712"
+          "label": "Shaunak Chitgopkar｜Asiatic Wild Ass at sunset，原圖、地點與使用條款",
+          "url": "https://commons.wikimedia.org/wiki/File:Asiatic_Wild_Ass_at_sunset.jpg"
         },
         {
           "number": 5,
           "label": "《和合本修訂版》｜出 3:7–10，聽見和救出",
-          "url": "https://www.bible.com/zh-TW/bible/2625/EXO.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/EXO.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 6,
+          "label": "《和合本修訂版》｜伯 39:5–8，野驢、繩索與曠野",
+          "url": "https://www.bible.com/bible/2625/JOB.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         }
       ],
       "translations": {
@@ -5549,9 +5568,9 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.16.CNV"
         ]
       },
-      "translationNote": "第 13 節，《中文標準譯本》譯「看顧的神」，夏甲驚歎自己竟見到看顧她的那位，旁註另有見後仍活着的讀法。《和合本修訂版》正文用「看見」，旁註「看顧」，問句先說祂看見我，再問我還能否看見祂。《新譯本》用「看顧人的神」，以反問肯定自己也看見了祂。「看顧」說出關懷，「看見」則讓讀者更容易聽出原文反覆用的同一個字根。[1][2]",
+      "translationNote": "第 12 節末，《中文標準譯本》寫「對立而居」，《和合本修訂版》正文用「作對」，旁註另列「住在眾弟兄的對面」。《新譯本》寫「東面」。前一句才描述雙方的手，順着讀容易想到敵對。到 25:18 再見「在眾弟兄面前」這組字，前面卻在交代居住的範圍。方位和關係，兩面都值得留意。[1][2] 第 13 節，《中文標準譯本》譯「看顧的神」，夏甲驚歎自己竟見到看顧她的那位，旁註另有見後仍活着的讀法。《和合本修訂版》正文用「看見」，旁註「看顧」，問句先說祂看見我，再問我還能否看見祂。《新譯本》用「看顧人的神」，以反問肯定自己也看見了祂。「看顧」說出關懷，「看見」則讓讀者更容易聽出原文反覆用的同一個字根。[1][2]",
       "followUp": [
-        "對讀 17:20 和創 21 兩次曠野場景及 25:18。其後避免再用 326712 作同一例證。"
+        "C 查 15:13、17:20、21:17、25:18 及第 58 日整合。核野驢照片載入及來源。"
       ]
     },
     "36": {
