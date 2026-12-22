@@ -11582,11 +11582,12 @@
       "day": 145,
       "range": "45:1–15",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 45:1–15",
       "focus": [
         "45:4–5",
         "45:7–8",
+        "45:9–11",
         "45:14–15"
       ],
       "themes": [
@@ -11607,6 +11608,12 @@
           "為保存生命差我來"
         ],
         [
+          "וְכִלְכַּלְתִּי אֹתְךָ שָׁם",
+          "wəḵilkaltî ʾōṯəḵā šām",
+          "創 45:11",
+          "我要在那裏供養你"
+        ],
+        [
           "וְאַחֲרֵי כֵן",
           "wəʾaḥărê ḵēn",
           "創 45:15",
@@ -11615,12 +11622,14 @@
       ],
       "history": [
         "王室稱謂和供糧年期",
-        "圖像的無聲與敘事省略"
+        "大臣頸繩上的印與法老印戒"
       ],
       "arguments": [
         "我父親與你們的父親",
         "賣與差遣的主語",
-        "保命成為五年供養"
+        "保命成為五年供養",
+        "45:11、47:12、50:21 供養的受詞",
+        "47:12–13 相接，家人有糧、全地無糧"
       ],
       "connections": [
         [
@@ -11635,25 +11644,28 @@
       "debates": [
         "餘民或大拯救",
         "法老之父職銜未明",
-        "不得代受傷者解釋"
+        "不得代受傷者解釋",
+        "Tanner 對苦難詮釋的警告",
+        "Soller 從車輛推想王決定糧政，須再評估"
       ],
       "applications": [
-        "調職與主管責任"
+        "跨年度接續糧食援助",
+        "拒絕以神意抵銷傷害"
       ],
       "images": [
         {
-          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/324572/2244442/main-image",
-          "title": "圓筒印和現代滾印，上下兩列人物",
-          "credit": "The Met · 56.157.1 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324572",
-          "reading": "第 142 日看上層共享飲料的人，今天看右邊整幅滾印。你能辨出誰面向誰，卻聽不見任何一句話。第 15 節恰好相反，讀者知道兄弟開口交談，卻不知道他們說了甚麼。這是宴飲圖像，沒有描繪約瑟相認。[4]",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/566835/1172896/main-image",
+          "title": "阿瑪爾納時期高官石像殘件，頸上有繩",
+          "credit": "The Met · 2007.363 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/566835",
+          "reading": "順着頸上的繩往下看。館方說，這類大臣的印章通常藏在衣服上緣之下。第 41 章法老給約瑟的是印戒（41:42）。兩處的印可以幫助我們想像權力怎樣交託，卻不能把這位大臣的職位直接套在「法老之父」身上。[4]",
           "license": "公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures · 創 45:1–15 原文與詞形",
+          "label": "Open Scriptures · 創 45:1–15，另核 47:12–14、20、25 及 50:20–21",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -11668,8 +11680,18 @@
         },
         {
           "number": 4,
-          "label": "The Met · Cylinder seal and modern impression: banquet scene with seated figures drinking a liquid through straws，56.157.1",
-          "url": "https://www.metmuseum.org/art/collection/search/324572"
+          "label": "The Met · Fragmentary Statuette of a Vizier，2007.363，頸繩與印章",
+          "url": "https://www.metmuseum.org/art/collection/search/566835"
+        },
+        {
+          "number": 5,
+          "label": "Beth L. Tanner · Commentary on Genesis 45:1–15，Working Preacher，從他人受苦推論神意的限度",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-20/commentary-on-genesis-451-15-4"
+        },
+        {
+          "number": 6,
+          "label": "Moshe Soller · Joseph and the Enslavement of the Egyptians，Jewish Bible Quarterly 47/1（2019），法老在供糧政策中的角色",
+          "url": "https://www.jewishbible.org/articles/joseph-and-the-enslavement-of-the-egyptians/"
         }
       ],
       "translations": {
@@ -11683,9 +11705,10 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.45.CNV"
         ]
       },
-      "translationNote": "第 5、7、8 節《中文標準譯本》用「派遣」，《和合本修訂版》用「差」，《新譯本》用「差派」。三本都讓第 8 節的否定落在「派遣」上，沒有改寫第 4 節的「賣」。第 7 節三本正文都突出拯救的規模。標準譯本旁註另作「使你們有眾多的倖存者活下來」。פְּלֵיטָה（pəlêṭāh）可着眼於逃脫，也可以指逃過災禍的人。讀下去，這群人包括誰？[1][3]",
+      "translationNote": "第 5、7、8 節《中文標準譯本》用「派遣」，《和合本修訂版》用「差」，《新譯本》用「差派」。三本都讓第 8 節的否定落在「派遣」上，沒有改寫第 4 節的「賣」。第 7 節三本正文都突出拯救的規模。標準譯本旁註另作「使你們有眾多的倖存者活下來」。פְּלֵיטָה（pəlêṭāh）可着眼於逃脫，也可以指逃過災禍的人。第 8 節標準譯本和新譯本寫「作法老之父」，修訂版加上「如同」，讓人一眼就知道這裏的父子關係是比喻。第 9 節卻要把話帶給親生父親。請聽聽一個有權向王進言的人，對自己的父親怎樣說話。[1][2][3]",
       "followUp": [
-        "50:20 核對謀算與此處差遣的分別。"
+        "第 150 日再評法老和約瑟的責任與 47:25",
+        "50:20、21 惡意與供養"
       ]
     },
     "86": {
