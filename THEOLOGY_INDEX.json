@@ -16419,7 +16419,7 @@
       "day": 48,
       "book": "馬可福音",
       "kind": "整合研讀",
-      "revision": 2,
+      "revision": 3,
       "range": "馬可福音 1:1–11、馬可福音 4:35–41、馬可福音 6:45–52、馬可福音 8:27–38",
       "passage": "可 1:1–11、4:35–41、6:45–52、8:27–38",
       "focus": [
@@ -16485,7 +16485,7 @@
         },
         {
           "number": 2,
-          "label": "SBLGNT｜可 1:1、11，短讀法與天上聲音，對照《中文標準譯本》1:1 註",
+          "label": "Bible Hub｜可 1:1，Nestle 1904 與 Westcott–Hort 1881 長短讀法，另見下列 MorphGNT",
           "url": "https://biblehub.com/text/mark/1-1.htm"
         },
         {
@@ -16582,6 +16582,330 @@
           "number": 21,
           "label": "《新譯本》可 8，正文與譯註",
           "url": "https://www.bible.com/zh-TW/bible/40/MRK.8.CNV"
+        }
+      ]
+    },
+    "10080": {
+      "id": 10080,
+      "day": 81,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "9:1–29",
+      "passage": "可 9:1–29",
+      "focus": [
+        "9:7、24、29"
+      ],
+      "words": [
+        [
+          "βοήθει",
+          "boēthei",
+          "可 9:24",
+          "求你幫助"
+        ],
+        [
+          "ἀκούετε αὐτοῦ",
+          "akouete autou",
+          "可 9:7",
+          "你們要聽從祂"
+        ]
+      ],
+      "themes": [
+        "聽從愛子",
+        "信與不信"
+      ],
+      "history": [
+        "西奈山雲彩及六天是呼應，未替山命名"
+      ],
+      "arguments": [
+        "9:1 說到有人未死以前會看見神的國帶着權能來到"
+      ],
+      "connections": [
+        [
+          "出埃及記 24:12–18",
+          "把六天、雲彩、呼喚三個細節放在一起。西奈山上誰要領受教導？馬可福音裏，雲中那句話交給誰去聽？"
+        ],
+        [
+          "詩篇 13:1–6",
+          "詩人怎樣把「要到幾時」和信靠放在同一首祈禱詩裏？"
+        ]
+      ],
+      "debates": [
+        "9:1 顯榮與榮耀來臨的讀法，9:29 禁食異讀"
+      ],
+      "applications": [
+        "讓家屬坦白求助，不以醫治結果評定信心"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/396179/774856/main-image",
+          "title": "基督顯榮｜Master of the Die 據拉斐爾作品刻製，1530–1560 年。大都會藝術博物館 62.600.397",
+          "collection": "https://www.metmuseum.org/art/collection/search/396179",
+          "rights": "The Met · Public Domain",
+          "note": "先看上方，再把視線移到人群。兩幕放在同一幅畫裏，會怎樣改變你理解門徒在山下遇到的困難？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》 · 馬可福音第 9 章，正文及註腳",
+          "url": "https://wd.bible/bible/mrk.9.csbt"
+        },
+        {
+          "number": 2,
+          "label": "USCCB · 馬可福音第 9 章，經文與註釋",
+          "url": "https://bible.usccb.org/bible/mark/9"
+        },
+        {
+          "number": 3,
+          "label": "《中文標準譯本》 · 出埃及記 24:12–18",
+          "url": "https://wd.bible/bible/exo.24.csbt"
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 可 9:24 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/interlinear/mark/9-24.htm"
+        },
+        {
+          "number": 5,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 6,
+          "label": "《中文標準譯本》可 9，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.9.CSBT"
+        },
+        {
+          "number": 7,
+          "label": "《和合本修訂版（神版）》可 9，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 8,
+          "label": "《新譯本》可 9，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.9.CNV"
+        }
+      ]
+    },
+    "10081": {
+      "id": 10081,
+      "day": 82,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "9:30–50",
+      "passage": "可 9:30–50",
+      "focus": [
+        "9:37、41、49–50"
+      ],
+      "words": [
+        [
+          "δέξηται",
+          "dexētai",
+          "可 9:37",
+          "接待、接納"
+        ],
+        [
+          "χριστοῦ ἐστε",
+          "Christou este",
+          "可 9:41",
+          "你們屬基督"
+        ]
+      ],
+      "themes": [
+        "奉名接納",
+        "服事眾人"
+      ],
+      "history": [
+        "古代兒童地位與家庭感情分開處理"
+      ],
+      "arguments": [
+        "先把第 35 節的兩個「眾人」圈起來"
+      ],
+      "connections": [
+        [
+          "民數記 11:24–30",
+          "約書亞請摩西制止兩個在營裏說預言的人。摩西的反問怎樣揭開這份熱心背後的顧慮？比較約翰所說的「我們」。"
+        ],
+        [
+          "雅各書 2:1–9",
+          "從一張好座位和一個腳凳，怎樣看出群體心裏早已排好的次序？"
+        ]
+      ],
+      "debates": [
+        "44、46 節重複與 49 節祭物異文，警告不用於傷害身體"
+      ],
+      "applications": [
+        "辨認被群體排除者，也學習接受別人的水"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/388045/770976/main-image",
+          "title": "基督為門徒洗腳｜杜勒，約 1508 年。大都會藝術博物館 1975.653.31",
+          "collection": "https://www.metmuseum.org/art/collection/search/388045",
+          "rights": "The Met · Public Domain",
+          "note": "洗腳這幕見於約 13。可 9:35–37 卻用另一個動作談服侍。若要依照馬可重畫，耶穌會把誰帶到中間？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》 · 馬可福音第 9 章，正文及註腳",
+          "url": "https://wd.bible/bible/mrk.9.csbt"
+        },
+        {
+          "number": 2,
+          "label": "USCCB · 馬可福音第 9 章，經文與註釋",
+          "url": "https://bible.usccb.org/bible/mark/9"
+        },
+        {
+          "number": 3,
+          "label": "Working Preacher · 可 9:30–37，孩子與地位",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25-2/commentary-on-mark-930-37-9"
+        },
+        {
+          "number": 4,
+          "label": "Working Preacher · 可 9:38–50，絆倒、火與和睦",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-26-2/commentary-on-mark-938-50-5"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 可 9:37 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/interlinear/mark/9-37.htm"
+        },
+        {
+          "number": 6,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 7,
+          "label": "《中文標準譯本》可 9，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.9.CSBT"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版（神版）》可 9，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 9,
+          "label": "《新譯本》可 9，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.9.CNV"
+        }
+      ]
+    },
+    "10082": {
+      "id": 10082,
+      "day": 83,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "10:1–16",
+      "passage": "可 10:1–16",
+      "focus": [
+        "10:3–5、11–14"
+      ],
+      "words": [
+        [
+          "σκληροκαρδίαν",
+          "sklērokardian",
+          "可 10:5",
+          "心裏剛硬"
+        ],
+        [
+          "ἐπ’ αὐτήν",
+          "ep’ autēn",
+          "可 10:11",
+          "對她，得罪她"
+        ]
+      ],
+      "themes": [
+        "婚約與責任",
+        "領受神國"
+      ],
+      "history": [
+        "申 24 的長案例及休棄可能帶來的生計損失"
+      ],
+      "arguments": [
+        "把 9:38–39 和 10:13–14 接起來讀"
+      ],
+      "connections": [
+        [
+          "申命記 24:1–4",
+          "先列出事情發生的次序，再找出最後被禁止的行動。若只讀第 1 節，會以為律法處理的是哪個問題？"
+        ],
+        [
+          "哥林多前書 7:10–16",
+          "保羅如何區分主的吩咐和他要處理的新處境？若不信的一方決意離開，他怎樣回應？"
+        ]
+      ],
+      "debates": [
+        "休妻另娶的責備不能直接套在為安全離開的人身上"
+      ],
+      "applications": [
+        "尊重求助者與孩子安全，保留本地支援"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436035/803492/main-image",
+          "title": "基督祝福孩子｜小盧卡斯・克拉納赫及工作坊，約 1545–1550 年。大都會藝術博物館 1982.60.36",
+          "collection": "https://www.metmuseum.org/art/collection/search/436035",
+          "rights": "The Met · Public Domain",
+          "note": "仔細看大人的手，有哪些正在承托、遞送或阻隔？回到 10:13–16，留意誰先責備人，誰又因而生氣。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》 · 馬可福音第 10 章，正文及註腳",
+          "url": "https://wd.bible/bible/mrk.10.csbt"
+        },
+        {
+          "number": 2,
+          "label": "《中文標準譯本》 · 申命記 24:1–4",
+          "url": "https://wd.bible/bible/deu.24.csbt"
+        },
+        {
+          "number": 3,
+          "label": "USCCB · 馬可福音第 10 章，經文與註釋",
+          "url": "https://bible.usccb.org/bible/mark/10"
+        },
+        {
+          "number": 4,
+          "label": "Working Preacher · 可 10:2–16，婚姻與家庭的社會處境",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-27-2/commentary-on-mark-102-16-2"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 可 10:5 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/interlinear/mark/10-5.htm"
+        },
+        {
+          "number": 6,
+          "label": "香港社會福利署 · 保護家庭及兒童服務",
+          "url": "https://www.swd.gov.hk/tc/pubsvc/family/cat_familyandc/familyandc/index.html"
+        },
+        {
+          "number": 7,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 8,
+          "label": "《中文標準譯本》可 10，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版（神版）》可 10，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 10,
+          "label": "《新譯本》可 10，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV"
         }
       ]
     }
