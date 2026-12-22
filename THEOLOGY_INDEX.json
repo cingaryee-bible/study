@@ -7217,6 +7217,308 @@
       "followUp": [
         "對讀 ID 33 圖下層、39–41、44、50；詩篇導論「七天」須明列導論另一天。"
       ]
+    },
+    "53": {
+      "id": 53,
+      "book": "創世記",
+      "day": 102,
+      "range": "25:19–34",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 25:19–34",
+      "focus": [
+        "25:22–23",
+        "25:30–31",
+        "25:33–34"
+      ],
+      "themes": [
+        "揀選與責任",
+        "人的求問",
+        "長子名分"
+      ],
+      "words": [
+        [
+          "לָמָּה זֶּה",
+          "lāmmāh zeh",
+          "創 25:22、32",
+          "為甚麼、何必"
+        ],
+        [
+          "הָאָדֹם הָאָדֹם",
+          "hāʾāḏōm hāʾāḏōm",
+          "創 25:30",
+          "那紅的，那紅的"
+        ],
+        [
+          "כַיּוֹם",
+          "ḵayyôm",
+          "創 25:31、33",
+          "今日、先"
+        ],
+        [
+          "וַיִּבֶז",
+          "wayyiḇez",
+          "創 25:34",
+          "他輕看了"
+        ],
+        [
+          "וְרַב יַעֲבֹד צָעִיר",
+          "wəraḇ yaʿăḇōḏ ṣāʿîr",
+          "創 25:23",
+          "大的要服事小的"
+        ]
+      ],
+      "history": [
+        "雙分產業與父親分家",
+        "野味、餅與小扁豆湯"
+      ],
+      "arguments": [
+        "母子兩個為甚麼",
+        "兩族與兩子的層次，古譯格位與後文支持大的服事小的",
+        "末句明評以掃，沒有嘉許雅各"
+      ],
+      "connections": [
+        [
+          "申 21:15–17",
+          "偏愛與分產，不能直接判交易"
+        ],
+        [
+          "羅 9:10–12",
+          "揀選先於行為"
+        ],
+        [
+          "來 12:14–17",
+          "以掃與群體警醒"
+        ],
+        [
+          "創 27:36、40；33:3",
+          "祝福、服事與俯伏"
+        ]
+      ],
+      "debates": [
+        "問句中有無活字",
+        "25:23 主受詞及族群強弱",
+        "諧音不等於詞源"
+      ],
+      "applications": [
+        "付款日期",
+        "不能利用對方急需逼他承諾"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/es/web-large/DT7466.jpg",
+          "title": "林木和帳棚之間，一人坐着，另一人俯身向前，旁邊有獵犬",
+          "credit": "布魯塞爾 · 1550–1575 年 · 羊毛、絲 · The Met · 1983.73.1 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/229761",
+          "reading": "這幅掛毯高近四米，邊飾織有猛禽、象和鹿。先看林木和獵物，再找兩個人相接的手。織工將一次交易留在眼前，希伯來文卻用幾個短促的動詞讓它迅速過去。圖像不能告訴我們古人怎樣辦理繼承。[5]",
+          "license": "布魯塞爾 · 1550–1575 年 · 羊毛、絲 · The Met · 1983.73.1 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 25:19–34、27:36、40，希伯來文及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 25:22–34，母親的問題、名字諧音與敘事評語",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+25&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Il-Seung Chung｜Liberating Esau: A Corrective Reading of the Esau-Jacob Narrative in Genesis 25–36，謝菲爾德大學博士論文（2008），頁 67–68，參長子名分一節",
+          "url": "https://etheses.whiterose.ac.uk/id/eprint/21815/1/490324.pdf"
+        },
+        {
+          "number": 4,
+          "label": "《七十士譯本》｜創 25:23，Swete 希臘文，大與小的格位",
+          "url": "https://biblehub.com/sepd/genesis/25.htm"
+        },
+        {
+          "number": 5,
+          "label": "The Met｜Esau Selling His Birthright to Jacob，1983.73.1",
+          "url": "https://www.metmuseum.org/art/collection/search/229761"
+        },
+        {
+          "number": 6,
+          "label": "《和合本修訂版》｜申 21:15–17，偏愛與雙分產業",
+          "url": "https://www.bible.com/zh-TW/bible/2625/DEU.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 7,
+          "label": "《和合本修訂版》｜羅 9:10–13，尚未行善作惡的雙胞胎",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ROM.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 8,
+          "label": "H. E. Ryle｜Cambridge Bible for Schools and Colleges，創 25:34，豆湯的材料",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/25.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.25.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.25.CNV"
+        ]
+      },
+      "translationNote": "第 22 節，《中文標準譯本》把問題補成「為什麼這事發生在我身上」，《和合本修訂版》問「我為甚麼會這樣」，旁註另列敘利亞譯本的「活着」。《新譯本》直接問「我為甚麼活著呢」。生命的疑問讀來格外沉重，希伯來文卻沒有明寫「活」。到第 31、33 節，雅各兩次用 כַיּוֹם（ḵayyôm）。標準譯本兩次說「現在就」，和修兩次說「今日」，新譯本兩次說「先」。前兩本突出時間之急，後一本讓人聽見交易次序，先承諾，後給湯。",
+      "followUp": [
+        "連讀 27:36、40、46 及 33:3，檢查以掃的評價與母親問話。"
+      ]
+    },
+    "54": {
+      "id": 54,
+      "book": "創世記",
+      "day": 103,
+      "range": "26",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 26:1–35",
+      "focus": [
+        "26:8",
+        "26:20–22",
+        "26:27–29",
+        "26:31–32"
+      ],
+      "themes": [
+        "寄居與應許",
+        "賜福與衝突",
+        "盟誓與平安"
+      ],
+      "words": [
+        [
+          "יִצְחָק מְצַחֵק",
+          "yiṣḥāq məṣaḥēq",
+          "創 26:8",
+          "以撒正在愛撫"
+        ],
+        [
+          "רְחֹבוֹת / הִרְחִיב",
+          "rəḥōḇôṯ / hirḥîḇ",
+          "創 26:22",
+          "利河伯／他使地方寬闊"
+        ],
+        [
+          "גּוּר",
+          "gûr",
+          "創 26:3",
+          "寄居"
+        ],
+        [
+          "שׁלח",
+          "šlḥ",
+          "創 26:27、29、31",
+          "趕、送走"
+        ],
+        [
+          "לָנוּ",
+          "lānû",
+          "創 26:20、22",
+          "屬我們、給我們"
+        ]
+      ],
+      "history": [
+        "河谷地下水與牧群",
+        "掘井、填井及用水權",
+        "王與軍長締約"
+      ],
+      "arguments": [
+        "王兩次看見，保護與結盟",
+        "舊井按父名，新井記爭議及空間",
+        "送走一詞反映不同回憶，立約先於水訊",
+        "末段婚姻連下文"
+      ],
+      "connections": [
+        [
+          "來 11:8–10",
+          "在應許地作客"
+        ],
+        [
+          "創 12:10–20、20:1–7",
+          "自保危及配偶及揭露方式"
+        ],
+        [
+          "創 21:22–34",
+          "兩代的盟約和地名"
+        ]
+      ],
+      "debates": [
+        "波斯時代重構非定論",
+        "希臘本 26:32 有否定詞，三中譯同希伯來文",
+        "賜福不等於嘉許說謊或保證退讓者成功"
+      ],
+      "applications": [
+        "調位成本",
+        "再次協商"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/es/web-large/DP-45615-001.jpg",
+          "title": "彩繪圓盤的前景是一對夫婦，右上方建築物裏有個細小的人影",
+          "credit": "Suzanne de Court · 十七世紀首二十五年 · 銅胎彩繪琺瑯，局部鎏金 · The Met · 14.40.700 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/192741",
+          "reading": "這件作品直徑 24.8 厘米，舊題以非利士王亞比米勒為主角。如今題名改用夫婦二人的名字。找找右上角的王，試按兩個題名各讀一次第 8–11 節。這件後世作品把誰畫得最小，事情又因誰看見而改變？[6]",
+          "license": "Suzanne de Court · 十七世紀首二十五年 · 銅胎彩繪琺瑯，局部鎏金 · The Met · 14.40.700 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 21:22–34、26 全章及 27:46，希伯來文和詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 26:3、8、17–22、26、29、32–35，谷地、井名和盟約",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+26&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Stephen Germany｜Abraham and Isaac in Gerar Foreshadows Judea under Persian Rule，TheTorah（2021），寄居與統治者的一種歷史重構",
+          "url": "https://thetorah.com/article/abraham-and-isaac-in-gerar-foreshadows-judea-under-persian-rule"
+        },
+        {
+          "number": 4,
+          "label": "H. E. Ryle｜Cambridge Bible for Schools and Colleges，創 26:3、8、18–22、33，寄居和地名傳統",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/26.htm"
+        },
+        {
+          "number": 5,
+          "label": "《七十士譯本》｜創 26:32–33，Swete 希臘文，否定詞及井名",
+          "url": "https://biblehub.com/sepd/genesis/26.htm"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Suzanne de Court，Isaac and Rebecca，14.40.700",
+          "url": "https://www.metmuseum.org/art/collection/search/192741"
+        },
+        {
+          "number": 7,
+          "label": "《和合本修訂版》｜來 11:8–10，在應許之地作客",
+          "url": "https://www.bible.com/zh-TW/bible/2625/HEB.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.26.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.26.CNV"
+        ]
+      },
+      "translationNote": "第 8 節，《中文標準譯本》作「親熱」，《和合本修訂版》作「撫愛」，《新譯本》作「愛撫」。留意第 27、29、31 節，同一個希伯來動詞 שׁלח（šlḥ，送走），在以撒口中三本都帶「趕」字。王一方卻說「送」或「讓」他平安離開。到第 31 節，三本都說以撒「送」他們走。讀者這一次聽見敘事者自己形容對方平安離去。",
+      "followUp": [
+        "比讀 27:46、28:6–9，留意妻子名字與敘事視角。"
+      ]
     }
   }
 }
