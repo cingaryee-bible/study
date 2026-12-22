@@ -10237,6 +10237,374 @@
       "followUp": [
         "連讀 37–39 三件證物及 40 章的下一次求助，檢查受害者視角。"
       ]
+    },
+    "75": {
+      "id": 75,
+      "book": "創世記",
+      "day": 135,
+      "range": "40",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "staged": "editorial/genesis-75-77.json",
+      "passage": "創 40",
+      "focus": [
+        "40:8",
+        "40:13–15",
+        "40:19–23"
+      ],
+      "themes": [
+        "解夢屬上帝",
+        "申冤及記念",
+        "結局與責任"
+      ],
+      "words": [
+        [
+          "פִּתְרֹנִים",
+          "pitrōnîm",
+          "創 40:8",
+          "各夢的解釋"
+        ],
+        [
+          "מֵעָלֶיךָ",
+          "mēʿālekā",
+          "創 40:19",
+          "從你身上"
+        ],
+        [
+          "זְכַרְתַּנִי … וְהִזְכַּרְתַּנִי",
+          "zəkartanî … wəhizkartanî",
+          "創 40:14",
+          "記得我，並且提起我"
+        ],
+        [
+          "בּוֹר",
+          "bôr",
+          "創 40:15",
+          "坑、地牢"
+        ]
+      ],
+      "history": [
+        "司酒與烘焙官職",
+        "法老的生日筵席",
+        "底比斯工場模型為類比"
+      ],
+      "arguments": [
+        "39:9 與 40:1 得罪的對象",
+        "杯遞到、餅被吃，抬頭加上從身上",
+        "記念與提起同根，沒記念再說忘記"
+      ],
+      "connections": [
+        [
+          "路 23:39–43",
+          "同是受刑者求記念，回答有別"
+        ],
+        [
+          "創 41:9–13",
+          "司酒長沒轉述身世"
+        ]
+      ],
+      "debates": [
+        "沒有供述罪行及判決理據",
+        "不可推論求助令約瑟久囚"
+      ],
+      "applications": [
+        "校方會議",
+        "經當事人同意代為發聲"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544258/1178720/main-image",
+          "title": "梅克特拉墓出土的麵包房和啤酒工場模型",
+          "credit": "The Met · 20.3.12 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544258",
+          "reading": "中間一道牆，分開使用相近穀物的兩個工場。這裏釀的是啤酒，司酒長夢見的卻是葡萄。用這座墓葬模型看食物製作的分工，勿把它當成夢境的實景。[4]",
+          "license": "The Met · 20.3.12 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 40:1–23，希伯來文本及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 40:1、13–16、19–20 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+40&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 40:1–23 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/40.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Model Bakery and Brewery from the Tomb of Meketre，20.3.12",
+          "url": "https://www.metmuseum.org/art/collection/search/544258"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.40.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.40.CNV"
+        ]
+      },
+      "translationNote": "第 13、19、20 節《中文標準譯本》和《和合本修訂版》都保留三次「抬」頭的說法，第 19 節再分別用「從你身上取下」和「身首異處」說明結果。《新譯本》先說「抬起頭來」，再說「砍下你的頭來」，到生日宴會則譯「提出監來」，交代兩人一同被帶出來的情景，原來的雙關就不易聽見。第 14 節也值得留心，《新譯本》作「提拔我」，另兩本的「提起我」較貼近原文的記念和轉述。約瑟接着求的是獲釋。[1][2]",
+      "followUp": [
+        "核 37:24、40:15、41:14 的坑及 41:9 的過犯。"
+      ]
+    },
+    "76": {
+      "id": 76,
+      "book": "創世記",
+      "day": 136,
+      "range": "41:1–36",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "staged": "editorial/genesis-75-77.json",
+      "passage": "創 41:1–36",
+      "focus": [
+        "41:8–16",
+        "41:21",
+        "41:30–36"
+      ],
+      "themes": [
+        "啟示與人的責任",
+        "智慧及預備",
+        "饑荒中的平安"
+      ],
+      "words": [
+        [
+          "בִּלְעָדָי",
+          "bilʿāday",
+          "創 41:16",
+          "撇開我，不在於我"
+        ],
+        [
+          "וְלֹא נוֹדַע",
+          "wəlōʾ nôdaʿ",
+          "創 41:21",
+          "卻看不出來"
+        ],
+        [
+          "וְעַתָּה יֵרֶא פַרְעֹה",
+          "wəʿattāh yēreʾ parʿōh",
+          "創 41:33",
+          "現在，請法老物色"
+        ],
+        [
+          "שְׁלוֹם פַּרְעֹה",
+          "šəlôm parʿōh",
+          "創 41:16",
+          "法老的平安、福祉"
+        ]
+      ],
+      "history": [
+        "尼羅河與穀物",
+        "埃及夢書 EA10683,3",
+        "各城儲糧歸法老調度"
+      ],
+      "arguments": [
+        "夢的單複數",
+        "21、31 節看不出的被動語態",
+        "32 節確定夢意，33 節意願式開始提議"
+      ],
+      "connections": [
+        [
+          "箴 6:6–11",
+          "沒有領袖的螞蟻與國家儲備"
+        ],
+        [
+          "創 47:26",
+          "五分之一成為常例"
+        ]
+      ],
+      "debates": [
+        "過犯不一定指忘記約瑟",
+        "平安與吉祥",
+        "儲備比例不等於神諭"
+      ],
+      "applications": [
+        "教會送飯",
+        "決策前讓受影響者參與"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/364704/769123/main-image",
+          "title": "約瑟跪在法老面前，眾人隔桌注視",
+          "credit": "The Met · 31.31.29 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/364704",
+          "reading": "沿着桌邊看，誰坐着，誰站着，誰跪着？畫家用自己的時代想像這場會面。試讓跪着的人讀出第 33–36 節，你會怎樣聽他的語氣？[5]",
+          "license": "The Met · 31.31.29 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 41:1–36，希伯來文本及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 41:8–9、16、32–35 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 41:1–36 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/41.htm"
+        },
+        {
+          "number": 4,
+          "label": "British Museum · Hieroglyphs: unlocking ancient Egypt，The interpretation of dreams，EA10683,3",
+          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=73"
+        },
+        {
+          "number": 5,
+          "label": "The Met · Lucas van Leyden，Joseph Interpreting Pharaoh’s Dreams，31.31.29",
+          "url": "https://www.metmuseum.org/art/collection/search/364704"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.41.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.41.CNV"
+        ]
+      },
+      "translationNote": "第 16 節的 שְׁלוֹם פַּרְעֹה（šəlôm parʿōh）可以指法老的福祉，也可理解為使他安心的答覆。《中文標準譯本》說「關乎法老的平安」，《和合本修訂版》說「應允法老平安」，《新譯本》說「一個吉祥的解答」。末一種聽來很像報喜，接下來卻有七年饑荒。若讀到第 36 節，便會發現一個關乎福祉的回答，可以先揭露足以毀滅這地的危險。[2]",
+      "followUp": [
+        "與 47:13–26 對讀稅率與地權，不倒置兩時期。"
+      ]
+    },
+    "77": {
+      "id": 77,
+      "book": "創世記",
+      "day": 137,
+      "range": "41:37–57",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "staged": "editorial/genesis-75-77.json",
+      "passage": "創 41:37–57",
+      "focus": [
+        "41:42–45",
+        "41:51–52",
+        "41:55–57"
+      ],
+      "themes": [
+        "權柄的託付",
+        "受苦與結果",
+        "存糧和買糧"
+      ],
+      "words": [
+        [
+          "אַבְרֵךְ",
+          "ʾabrēk",
+          "創 41:43",
+          "車前的呼聲"
+        ],
+        [
+          "נַשַּׁנִי",
+          "naššanî",
+          "創 41:51",
+          "使我忘記"
+        ],
+        [
+          "הִפְרַנִי",
+          "hip̄ranî",
+          "創 41:52",
+          "使我結果子"
+        ]
+      ],
+      "history": [
+        "印戒、細麻衣及戰車開路",
+        "安城祭司婚姻",
+        "底比斯穀倉書記"
+      ],
+      "arguments": [
+        "33、39 節同一描述",
+        "兩名兒子的名字留下受苦和父家的記憶",
+        "有糧不等於有能力買糧"
+      ],
+      "connections": [
+        [
+          "斯 8:2、8",
+          "王戒與代行權柄，朝廷有別"
+        ],
+        [
+          "創 22:17、42:7–9",
+          "海沙與後代，重遇父家"
+        ]
+      ],
+      "debates": [
+        "車前呼聲、埃及名字不確定",
+        "41:56 希伯來文不明示糧倉，希臘譯本補明"
+      ],
+      "applications": [
+        "周年特刊",
+        "讓見證人保留困苦部分"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545281/1467010/main-image",
+          "title": "梅克特拉墓的糧倉模型，有搬運者和書記",
+          "credit": "The Met · 20.3.11 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545281",
+          "reading": "跟第 135 日的工場模型出自同一墓室。留意左邊房內四位書記，兩人用紙草卷，兩人用木板。想像第 49 節停止計量前有哪些工作。這是理解分工的實物，不能給約瑟定年。[5]",
+          "license": "The Met · 20.3.11 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 41:37–57，希伯來文本及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 41:38、40、42–45、51–52、56 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 41:37–57 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/41.htm"
+        },
+        {
+          "number": 4,
+          "label": "Swete 七十士譯本 · 創 41:56，希臘文本明說糧倉",
+          "url": "https://biblehub.com/sepd/genesis/41.htm"
+        },
+        {
+          "number": 5,
+          "label": "The Met · Model of a Granary with Scribes，20.3.11",
+          "url": "https://www.metmuseum.org/art/collection/search/545281"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.41.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.41.CNV"
+        ]
+      },
+      "translationNote": "第 52 節《中文標準譯本》說「在受苦之地繁盛」，《和合本修訂版》說「在受苦的地方興盛」，《新譯本》說「在受苦之地繁盛起來」。三本都保留那個「在」，苦地和結果子的地方是同一處。第 56 節三本也都寫出「糧倉」，修訂版旁註卻讓人看見底本的難處。希伯來文直譯只說「所有在它們裏面的」，所指不清。希臘古譯明寫「所有糧倉」，也與第 48 節按城儲存的安排吻合。讀者可以明白譯者為何這樣取捨，原句如何形成則未能確定。[1][2][4]",
+      "followUp": [
+        "比對 48 章兩子及 47 章政策。"
+      ]
     }
   }
 }
