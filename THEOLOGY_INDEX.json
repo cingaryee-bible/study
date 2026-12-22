@@ -270,6 +270,160 @@
         "day147": "哥哥們的補述",
         "day155": "回應三問與舊相簿"
       }
+    },
+    "2": {
+      "id": 2,
+      "book": "創世記",
+      "day": 2,
+      "range": "創世記 1:26–31、創世記 2:1–3、詩篇 8 篇、出埃及記 20:8–11",
+      "kind": "歷史文化專題",
+      "revision": 4,
+      "passage": "創世記 1:26–31、創世記 2:1–3、詩篇 8 篇、出埃及記 20:8–11",
+      "focus": [
+        "1:26",
+        "2:2–3"
+      ],
+      "themes": [
+        "形像與代表權",
+        "受造者的工作與供應",
+        "安息的社會向度"
+      ],
+      "words": [
+        [
+          "בְּצַלְמֵנוּ",
+          "bəṣalmēnû",
+          "創 1:26",
+          "照着我們的形像"
+        ],
+        [
+          "וְיִרְדּוּ",
+          "wəyirdû",
+          "創 1:26",
+          "讓他們管理"
+        ],
+        [
+          "וַיִּשְׁבֹּת",
+          "wayyišbōt",
+          "創 2:2",
+          "他停止了工作"
+        ]
+      ],
+      "history": [
+        "新亞述尼尼微出土 K.3473 殘片，安沙爾召集眾神。",
+        "巴比倫新年誦讀與王權。Helle 第六泥版 1–38、49–64 行區別服役與主動建廟。"
+      ],
+      "arguments": [
+        "人由單數轉為複數，男和女同受託。",
+        "在治理與歇工之間，人和動物同領食物。創 2 的歇工沒有以疲累為理由。"
+      ],
+      "connections": [
+        [
+          "詩 8",
+          "動物名單與人的尊榮"
+        ],
+        [
+          "出 20:8–11",
+          "創造次序與全戶停工"
+        ],
+        [
+          "申 5:12–15",
+          "為奴記憶，僕婢有如主人一樣的休息。"
+        ]
+      ],
+      "debates": [
+        "王權背景能否盡釋形像",
+        "比較史詩不能證明直接改寫",
+        "區分創造敘述與後來的安息日誡命"
+      ],
+      "applications": [
+        "香港工作群組的截稿時間",
+        "輪班與家人照顧的決定權"
+      ],
+      "images": [
+        {
+          "file": "docs/study/tablet.jpg",
+          "title": "帶有密集楔形文字的長條泥版殘片 K.3473",
+          "credit": "大英博物館 K.3473，尼尼微出土。Zunkir 攝，縮小版，CC BY-SA 4.0。",
+          "url": "https://commons.wikimedia.org/wiki/File:Enuma_Elish_K.3473.jpg",
+          "reading": "放大看看泥版的斷口。這塊殘片保存了召集眾神的情節。要對讀造人和製磚兩幕，可按註釋第 2 項，分別看第六泥版第 1–38 行和第 49–64 行。",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "British Museum · Cuneiform tablet telling the Epic of Creation，K.3473 館藏說明",
+          "url": "https://artsandculture.google.com/asset/cuneiform-tablet-telling-the-epic-of-creation/agF5dgQPXf9L3g"
+        },
+        {
+          "number": 2,
+          "label": "Sophus Helle 譯 · Enuma Elish，第六泥版 1–38、49–64 行，造人與建城",
+          "url": "https://epub.ub.uni-muenchen.de/133826/1/b-9781350297425.pdf#page=90"
+        },
+        {
+          "number": 3,
+          "label": "Shawna Dolansky · Five Ancient Near Eastern Myths Behind the Bible’s Three Creation Accounts",
+          "url": "https://www.thetorah.com/article/five-ancient-near-eastern-myths-behind-the-bibles-three-creation-accounts"
+        },
+        {
+          "number": 4,
+          "label": "USCCB · Genesis 2，第七日與安息日的區別",
+          "url": "https://bible.usccb.org/bible/genesis/2"
+        },
+        {
+          "number": 5,
+          "label": "Justin Michael Reed · Commentary on Genesis 1:1–2:4a，王權與上帝的形像",
+          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/creation-by-the-word/commentary-on-genesis-11-24a-8"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 創 1:26 希伯來文逐詞分析",
+          "url": "https://biblehub.com/text/genesis/1-26.htm"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 創 2:2 希伯來文逐詞分析",
+          "url": "https://biblehub.com/text/genesis/2-2.htm"
+        },
+        {
+          "number": 8,
+          "label": "YouVersion · 《中文標準譯本》創世記第 2 章",
+          "url": "https://www.bible.com/bible/312/GEN.2.CSBT"
+        },
+        {
+          "number": 9,
+          "label": "Wayne Horowitz · Enuma Elish，巴比倫新年與馬爾杜克的王權",
+          "url": "https://www.thetorah.com/article/enuma-elish-babylonias-creation-myth-and-the-enthronement-of-marduk"
+        },
+        {
+          "number": 10,
+          "label": "Open Scriptures · Westminster Leningrad Codex，創世記原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 11,
+          "label": "NET Bible · 創 1:26，集體名詞和複數動詞，管理與受造目的",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+1&version=NET"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.1.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.2.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.1.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.2.CNV"
+        ]
+      },
+      "translationNote": "創 1:26《中文標準譯本》的「讓我們」接「讓他們」，讀來像兩個相連的決定。《和合本修訂版》和《新譯本》用「我們要」接「使他們」，較清楚帶出造人的目的。兩種讀法都保留了人稱的轉換。到 2:2，前兩本先說「安息」，再說「歇了」甚麼工，《新譯本》直接說「歇了」，到第 3 節才讀到「歇息」。希伯來文第 2 節用一個動詞交代歇工，中文分開來說，仍是同一個動作。[6][7][10][11]",
+      "followUp": [
+        "第二輪對讀 ID 7、8、9 的治理、歇工與飲食，留意 ID 38、95 的回應。"
+      ]
     }
   }
 }
