@@ -1435,10 +1435,10 @@
       "day": 10,
       "range": "2:4–17",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 2:4–17",
       "focus": [
-        "2:4",
+        "2:4–5",
         "2:7",
         "2:19"
       ],
@@ -1477,6 +1477,12 @@
           "nišmaṯ ḥayyîm",
           "創 2:7",
           "生命的氣息"
+        ],
+        [
+          "עֵשֶׂב הַשָּׂדֶה",
+          "ʿēśeḇ haśśāḏeh",
+          "創 2:5、3:18",
+          "田間的蔬草"
         ]
       ],
       "history": [
@@ -1486,7 +1492,8 @@
       "arguments": [
         "天地倒序過渡至地，兩次安置夾着樹木與河流。",
         "人耕地也由地而來，氣息使整個人成為活物。",
-        "許可和警告都有同根動詞重複，強調語氣不決定死亡時點。"
+        "許可和警告都有同根動詞重複，強調語氣不決定死亡時點。",
+        "第 5 節的人無冠詞，第 7 節有。田野的草跨到園外成了食物，栽園不同於創 1 全地出產。"
       ],
       "connections": [
         [
@@ -1502,18 +1509,18 @@
         "霧氣或湧水",
         "四河不足定位伊甸",
         "死亡定局與屬靈疏離",
-        "新譯本補明亞當，原文用帶冠詞的人。"
+        "新譯本補明亞當，原文用帶冠詞的人。",
+        "兩個創造開頭的次序與範圍"
       ],
       "applications": [
-        "學校長假照料植物",
-        "交接經驗與先受照顧"
+        "從米袋標示追溯稻田用水，謝飯時為耕種者求雨水。"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/eg/web-large/EG14.108.JPG",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544801/1085277/main-image",
           "title": "木板左面以波紋表示水，右面有建築、樹木和圍牆",
           "credit": "新王國第十八王朝，約公元前 1550–1300 年，木板敷灰彩繪。大都會藝術博物館 14.108，公有領域。",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544801",
+          "url": "https://www.metmuseum.org/art/collection/search/544801",
           "reading": "左面的波紋代表水，右面是樹和建築物。試把創 2:10–14 畫在另一張紙上。哪些地方可以寫上名稱？哪些距離只能留白？這是埃及的庭園圖，不能替我們補上伊甸的位置。",
           "license": "新王國第十八王朝，約公元前 1550–1300 年，木板敷灰彩繪。大都會藝術博物館 14.108，公有領域。"
         }
@@ -1541,13 +1548,18 @@
         },
         {
           "number": 5,
-          "label": "Yairah Amit · The Exposition of the Garden of Eden Story，註 2 談兩河源頭",
+          "label": "Yairah Amit · The Exposition of the Garden of Eden Story，田間蔬草首尾呼應及註 2 的四河問題",
           "url": "https://www.thetorah.com/article/the-exposition-of-the-garden-of-eden-story"
         },
         {
           "number": 6,
           "label": "The Met · Architectural Drawing of a Garden，14.108，圖上量度牆長的記號",
           "url": "https://www.metmuseum.org/art/collection/search/544801"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 創 2:5，兩個田野、無冠詞的人與有冠詞的土地",
+          "url": "https://biblehub.com/text/genesis/2-5.htm"
         }
       ],
       "translations": {
@@ -1572,12 +1584,11 @@
       "day": 11,
       "range": "2:18–25",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 2:18–25",
       "focus": [
-        "2:18",
-        "2:20",
-        "2:23"
+        "2:18–20",
+        "2:23–24"
       ],
       "themes": [
         "相稱的幫助",
@@ -1620,6 +1631,18 @@
           "dāḇaq / ʿāzaḇ",
           "創 2:24、得 1:14、16",
           "連合與離開"
+        ],
+        [
+          "וַיִּצֶר",
+          "wayyiṣer",
+          "創 2:19",
+          "他塑造"
+        ],
+        [
+          "עָזַב",
+          "ʿāzaḇ",
+          "創 2:24",
+          "他離開"
         ]
       ],
       "history": [
@@ -1629,7 +1652,8 @@
       "arguments": [
         "兩次帶到人面前，起名與認出骨肉有別。",
         "這一位重複三次，男女諧音不等於語源。",
-        "詩中的肉與敘述者的一體呼應。"
+        "詩中的肉與敘述者的一體呼應。",
+        "順敘使人聽見獨處、塑造和帶來的推進。倒敘讀法須以創 1 為先定次序。婚姻的說明沒有規定住所。"
       ],
       "connections": [
         [
@@ -1652,7 +1676,9 @@
       "debates": [
         "肋骨或身側的一部分",
         "稱為女人是否等同命名、能否推出權柄",
-        "幫助者與配偶的先後"
+        "幫助者與配偶的先後",
+        "NET 註 59 與 Collins 頁 139 的倒敘證據之爭",
+        "離開可讀為慣常描述或要求"
       ],
       "applications": [
         "家人覆診分工",
@@ -1660,10 +1686,10 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/eg/web-large/DT549.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544740/1151839/main-image",
           "title": "尤尼與雷嫩努泰特並坐，女方左手拿着一串珠飾",
           "credit": "約公元前 1299–1290 年，彩繪石灰岩，出自埃及中部 Amenhotep 墓。大都會藝術博物館 15.2.1，公有領域。",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544740",
+          "url": "https://www.metmuseum.org/art/collection/search/544740",
           "reading": "看看夫婦的坐姿。再讀創 2:23–24，哪幾位親人沒有在園裏出場，卻忽然在文中出現？",
           "license": "約公元前 1299–1290 年，彩繪石灰岩，出自埃及中部 Amenhotep 墓。大都會藝術博物館 15.2.1，公有領域。"
         }
@@ -1691,7 +1717,7 @@
         },
         {
           "number": 5,
-          "label": "NET Bible · 創 2:18–24，相稱、肋骨、稱呼和婚姻的語法",
+          "label": "NET Bible · 創 2:18–24，註 59 的敘事次序、相稱、肋骨、稱呼和婚姻的語法",
           "url": "https://www.biblegateway.com/passage/?search=Genesis+2&version=NET"
         },
         {
@@ -1707,7 +1733,7 @@
         {
           "number": 8,
           "label": "《中文標準譯本》創 24:57–67，離開家人的莉百加",
-          "url": "https://www.bible.com/zh-TW/bible/312/GEN.24.CSBT"
+          "url": "https://www.bible.com/bible/312/GEN.24.CSBT"
         },
         {
           "number": 9,
@@ -1723,6 +1749,16 @@
           "number": 11,
           "label": "《中文標準譯本》路得記 1:14–18，路得向婆婆說的話",
           "url": "https://www.bible.com/zh-TW/bible/312/RUT.1.CSBT"
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 創 2:19，塑造、帶來與起名",
+          "url": "https://biblehub.com/text/genesis/2-19.htm"
+        },
+        {
+          "number": 13,
+          "label": "C. John Collins · The Wayyiqtol as ‘Pluperfect’: When and Why，Tyndale Bulletin 46（1995），頁 136–139，尤見 139",
+          "url": "https://www.tyndalebulletin.org/api/v1/articles/30401-the-_wayyiqtol_-as-pluperfect-when-and-why.pdf#page=23"
         }
       ],
       "translations": {
