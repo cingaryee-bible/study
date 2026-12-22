@@ -15269,7 +15269,7 @@
       "day": 38,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 2,
+      "revision": 3,
       "range": "4:35–41",
       "passage": "可 4:35–41",
       "focus": [
@@ -15338,7 +15338,7 @@
         },
         {
           "number": 2,
-          "label": "Yigal Allon Center · 加利利湖古船的發現與年代",
+          "label": "Yigal Allon Center · 加利利海古船的發現與年代",
           "url": "https://en.yigal-allon-centre.org.il/the-ancient-boat/"
         },
         {
@@ -15960,7 +15960,7 @@
       "day": 44,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 2,
+      "revision": 3,
       "range": "7:1–23",
       "passage": "可 7:1–23",
       "focus": [
@@ -16296,6 +16296,290 @@
         },
         {
           "number": 9,
+          "label": "《新譯本》可 8，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.8.CNV"
+        }
+      ]
+    },
+    "10047": {
+      "id": 10047,
+      "day": 47,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "8:22–38",
+      "passage": "可 8:22–38",
+      "focus": [
+        "8:24、29–34"
+      ],
+      "words": [
+        [
+          "ὀπίσω μου",
+          "opisō mou",
+          "可 8:33",
+          "在我後面"
+        ],
+        [
+          "ἐπιτιμᾶν",
+          "epitiman",
+          "可 8:32",
+          "責備"
+        ]
+      ],
+      "themes": [
+        "認信與跟從",
+        "捨己的主體"
+      ],
+      "history": [
+        "十字架與橫木的羅馬刑罰背景"
+      ],
+      "arguments": [
+        "第 31 節，耶穌開始教導"
+      ],
+      "connections": [
+        [
+          "馬可福音 1:16–20",
+          "在加利利海邊，西門第一次聽見跟隨的呼召。現在耶穌把目的地說得更清楚。兩次呼召，各有甚麼要放下？"
+        ],
+        [
+          "馬可福音 15:16–22",
+          "往刑場的路上，另一個西門怎樣背起十字架？那一幕與第八章的邀請有何相同和不同？"
+        ]
+      ],
+      "debates": [
+        "敘事並置兩種看見，不能以失明推論信心"
+      ],
+      "applications": [
+        "不把別人所受傷害包裝成他應背的十字架"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/670696/1461382/main-image",
+          "title": "基督醫治失明者｜Hans Schäufelein，1517 年。大都會藝術博物館 61.663.344",
+          "collection": "https://www.metmuseum.org/art/collection/search/670696",
+          "rights": "The Met · Public Domain",
+          "note": "看畫時，你會怎樣分辨那人已經看見了多少？讀 8:23–25，留意是誰親口說出第一次看見的景象。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》 · 馬可福音第 8 章，正文及註腳",
+          "url": "https://wd.bible/bible/mrk.8.csbt"
+        },
+        {
+          "number": 2,
+          "label": "USCCB · 馬可福音第 8 章，經文與註釋",
+          "url": "https://bible.usccb.org/bible/mark/8"
+        },
+        {
+          "number": 3,
+          "label": "Oxford Classical Dictionary · crucifixion，羅馬刑罰與橫木",
+          "url": "https://academic.oup.com/edited-volume/61673/chapter-abstract/548754477"
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 可 8:33 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/interlinear/mark/8-33.htm"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 可 8:34 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/interlinear/mark/8-34.htm"
+        },
+        {
+          "number": 6,
+          "label": "Enter the Bible · 馬可福音分段與三次受難預告",
+          "url": "https://enterthebible.org/courses/mark/lessons/outline-of-mark/"
+        },
+        {
+          "number": 7,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 8,
+          "label": "《中文標準譯本》可 8，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.8.CSBT"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版（神版）》可 8，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 10,
+          "label": "《新譯本》可 8，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.8.CNV"
+        }
+      ]
+    },
+    "10048": {
+      "id": 10048,
+      "day": 48,
+      "book": "馬可福音",
+      "kind": "整合研讀",
+      "revision": 2,
+      "range": "馬可福音 1:1–11、馬可福音 4:35–41、馬可福音 6:45–52、馬可福音 8:27–38",
+      "passage": "可 1:1–11、4:35–41、6:45–52、8:27–38",
+      "focus": [
+        "1:11",
+        "4:41",
+        "6:50",
+        "8:29"
+      ],
+      "words": [
+        [
+          "Χριστός",
+          "Christos",
+          "可 8:29",
+          "基督，受膏者"
+        ],
+        [
+          "σὺ εἶ",
+          "sy ei",
+          "可 1:11、8:29",
+          "你是"
+        ]
+      ],
+      "themes": [
+        "愛子與基督",
+        "門徒從互問到認信"
+      ],
+      "history": [
+        "以膏立大衛為王作背景，不替彼得設定政治綱領"
+      ],
+      "arguments": [
+        "4:41 的問題說給同船的人聽，下一幕船已靠岸，讀者沒有聽見答案"
+      ],
+      "connections": [
+        [
+          "詩篇 107:23–32",
+          "水手在大浪中向耶和華呼求，風平後便要在會眾中讚美祂。馬可筆下的人卻互相發問。若帶着詩人的記憶上船，你會怎樣聽這個問題？"
+        ],
+        [
+          "馬可福音 2:1–12",
+          "回到迦百農的屋內。有人在心裏問誰能赦罪，耶穌在眾人面前用哪一件看得見的事回應？"
+        ]
+      ],
+      "debates": [
+        "辨別稱號與受難道路，1:1 異讀不影響 1:11 的聲音"
+      ],
+      "applications": [
+        "保留認信與疑問至第 81 日"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/388057/766080/main-image",
+          "title": "背着十字架的基督｜杜勒，約 1509 年。大都會藝術博物館 1975.653.43",
+          "collection": "https://www.metmuseum.org/art/collection/search/388057",
+          "rights": "The Met · Public Domain",
+          "note": "先看畫裏誰在背負重物，再重讀 8:34，耶穌說這句話時，除了門徒，還把誰叫到身邊？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》 · 馬可福音第 1 章，正文及註腳",
+          "url": "https://wd.bible/bible/mrk.1.csbt"
+        },
+        {
+          "number": 2,
+          "label": "SBLGNT｜可 1:1、11，短讀法與天上聲音，對照《中文標準譯本》1:1 註",
+          "url": "https://biblehub.com/text/mark/1-1.htm"
+        },
+        {
+          "number": 3,
+          "label": "《中文標準譯本》 · 馬可福音第 4 章，正文及註腳",
+          "url": "https://wd.bible/bible/mrk.4.csbt"
+        },
+        {
+          "number": 4,
+          "label": "《中文標準譯本》 · 馬可福音第 6 章，正文及註腳",
+          "url": "https://wd.bible/bible/mrk.6.csbt"
+        },
+        {
+          "number": 5,
+          "label": "《中文標準譯本》 · 撒母耳記上 16:1–13",
+          "url": "https://wd.bible/bible/1sa.16.csbt"
+        },
+        {
+          "number": 6,
+          "label": "《中文標準譯本》 · 馬可福音第 8 章，正文及註腳",
+          "url": "https://wd.bible/bible/mrk.8.csbt"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 可 8:29 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/interlinear/mark/8-29.htm"
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · Χριστός，受膏者與彌賽亞",
+          "url": "https://biblehub.com/greek/5547.htm"
+        },
+        {
+          "number": 9,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 10,
+          "label": "《中文標準譯本》可 1，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.1.CSBT"
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版（神版）》可 1，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 12,
+          "label": "《新譯本》可 1，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.1.CNV"
+        },
+        {
+          "number": 13,
+          "label": "《中文標準譯本》可 4，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.4.CSBT"
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版（神版）》可 4，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 15,
+          "label": "《新譯本》可 4，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.4.CNV"
+        },
+        {
+          "number": 16,
+          "label": "《中文標準譯本》可 6，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.6.CSBT"
+        },
+        {
+          "number": 17,
+          "label": "《和合本修訂版（神版）》可 6，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 18,
+          "label": "《新譯本》可 6，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.6.CNV"
+        },
+        {
+          "number": 19,
+          "label": "《中文標準譯本》可 8，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.8.CSBT"
+        },
+        {
+          "number": 20,
+          "label": "《和合本修訂版（神版）》可 8，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 21,
           "label": "《新譯本》可 8，正文與譯註",
           "url": "https://www.bible.com/zh-TW/bible/40/MRK.8.CNV"
         }
