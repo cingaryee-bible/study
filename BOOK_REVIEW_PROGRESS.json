@@ -874,13 +874,11 @@
     ],
     "remaining": "其餘按 A1–A12 issues、repeat 及下列全卷清單逐項記錄取捨。未列優先不等於通過。"
   },
-  "lease": null,
-  "handoff": {
-    "status": "ready",
-    "at": "2026-12-22T13:30:40.649Z",
-    "released": "50ba1b35-2188-493e-8cab-b85e85bc3d6d",
-    "next": "B7 先做固定 ID 79（Day 139，創 42，傳譯與聽懂的視角），連讀 78、80；同批或下一小批 ID 81（Day 141，創 43:14 向誰求與在誰面前蒙憐憫）。",
-    "completedThrough": "B6",
-    "instructions": "已明確交接。無其他執行且分支未變可直接接手，不必等滿 60 分鐘。先原子登記新租約，移除本次 ready。"
+  "lease": {
+    "id": "521c8f54-fae9-47dc-98fe-3c8e02f68932",
+    "started_at": "2026-12-22T13:40:26.534Z",
+    "expires_at": "2026-12-22T15:10:26.534Z",
+    "base": "66bde9b162d6d5af80777b59539c04e8cb7d3362",
+    "scope": "接 B6 明確交接，由 B7 第 139 日開始"
   }
 }
