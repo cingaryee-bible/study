@@ -7181,7 +7181,7 @@
       "day": 68,
       "range": "24:1–27",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 24:1–27",
       "focus": [
         "24:12–14",
@@ -7213,7 +7213,8 @@
       ],
       "arguments": [
         "人喝足才談駱駝，家世留到答問",
-        "第 14、21 節的知道與未知，避免把記號變成擇偶規則"
+        "第 14、21 節的知道與未知，避免把記號變成擇偶規則",
+        "誓言約束僕人，井旁的女子沒有起誓，接待亦未構成婚姻承諾。"
       ],
       "connections": [
         [
@@ -7230,15 +7231,14 @@
         "求成功或求一場特定相遇"
       ],
       "applications": [
-        "屋苑停水",
-        "支援與分工"
+        "教會招待初來者，款待不附帶參與或信主的條件"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP855009.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/336967/1515863/main-image",
           "title": "井旁的女子手持水罐，男子向她伸手，身後露出駱駝的頭",
           "credit": "Léon Davent 據 Francesco Primaticcio 原作 · 約 1542–1545 年 · The Met · 58.534.1 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/336967",
+          "url": "https://www.metmuseum.org/art/collection/search/336967",
           "reading": "畫中的兩個人幾乎佔滿了畫面，館藏題名還替兩人都取了名字。以利以謝見於創 15:2。翻回創 24:2、17、21，留意敘事者怎樣稱呼這個人。把兩處的人物認作同一人，是流傳下來的讀法。[4][5]",
           "license": "Léon Davent 據 Francesco Primaticcio 原作 · 約 1542–1545 年 · The Met · 58.534.1 · 公有領域"
         }
@@ -7256,8 +7256,8 @@
         },
         {
           "number": 3,
-          "label": "Sarah Shectman｜Women in the Pentateuch，頁 85–86，接待與婚議",
-          "url": "https://www.sbl-site.org/wp-content/uploads/2025/01/ShectmanWomen.pdf"
+          "label": "Amanda Benckhuysen｜Commentary on Genesis 24:34–38, 42–49, 58–67，Working Preacher，僕人的判斷和家人的回應",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-14/commentary-on-genesis-2434-38-42-49-58-67"
         },
         {
           "number": 4,
@@ -7281,9 +7281,9 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.24.CNV"
         ]
       },
-      "translationNote": "第 12 節，《中文標準譯本》譯「今天就成全我」，讓人想到整樁差事。《和合本修訂版》用「讓我今日就遇見吧」，留下「遇見甚麼」的懸念。《新譯本》補出「好機會」。第 14 節三本都寫到女子主動給駱駝水喝。到第 21 節，三本又都保留了僕人心裏那個「是否」。他已聽到想聽的話，怎麼仍未肯定？",
+      "translationNote": "第 12 節，《中文標準譯本》譯「今天就成全我」，讓人想到整樁差事。《和合本修訂版》用「讓我今日就遇見吧」，留下「遇見甚麼」的懸念。《新譯本》補出「好機會」。第 14 節三本都寫到女子主動給駱駝水喝。到第 21 節，前兩本問「是否」順利或亨通，《新譯本》乾脆問「亨通不亨通」。他已聽到想聽的話，怎麼仍未肯定？",
       "followUp": [
-        "比讀 ID 58另一場井旁相遇，勿混淆主動汲水者。"
+        "C 對照 24:8、41、58 及 ID 58，查台上見證與井旁款待的層次。"
       ]
     },
     "49": {
@@ -7292,7 +7292,7 @@
       "day": 69,
       "range": "24:28–49",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 24:28–49",
       "focus": [
         "24:22–23",
@@ -7332,7 +7332,8 @@
       "arguments": [
         "說吧引出十六節，親族成為回話者",
         "拿與戴的分別和希伯來轉述習慣",
-        "稱謝上帝所用的兩個名詞轉向親屬"
+        "稱謝上帝所用的兩個名詞轉向親屬",
+        "第 46 節將先後兩句合併，與禱告措辭更近，讀者仍記得等候和奔跑。"
       ],
       "connections": [
         [
@@ -7349,16 +7350,15 @@
         "房屋分翼屬重構"
       ],
       "applications": [
-        "調更",
-        "會議紀錄與承諾"
+        "畢業禮獎學金見證，略去的等待可能正是聽眾的處境"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/eg/web-large/DP348612.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545154/1517026/main-image",
           "title": "深色背景上分列多條窄鏈、兩件寬闊腕飾和一條貝形飾帶",
           "credit": "拉宏 · 約主前 1887–1813 年 · The Met · 16.1.12 館頁所附組照 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545154",
-          "reading": "這張照片把手鏈、腕飾、腰帶和足鏈排在一起。單看一串珠子，能確定佩戴的位置嗎？回看第 22、30、47 節，哪一節才指明金環戴在哪裏？這是埃及墓中的組合，不能用來復原莉百加的首飾。[5]",
+          "url": "https://www.metmuseum.org/art/collection/search/545154",
+          "reading": "由上往下看，最上方是兩條獅形手鏈，再往下才是兩件寬腕飾，下面還有貝形腰帶和足鏈。館頁標題是獅形手鏈，圖說卻把這個藏品號列在寬腕飾一組。單憑標題，能確定你正在看哪一件嗎？讀第 22、30、47 節，也要分清哪裏只提到一個環，哪裏才說是戴在鼻上的。這批埃及首飾不能用來復原莉百加的裝束。[5]",
           "license": "拉宏 · 約主前 1887–1813 年 · The Met · 16.1.12 館頁所附組照 · 公有領域"
         }
       ],
@@ -7376,7 +7376,7 @@
         {
           "number": 3,
           "label": "William A. Tooman｜Authenticating Oral and Memory Variants in Ancient Hebrew Literature，作者稿註 35，重述的變化",
-          "url": "https://research-portal.st-andrews.ac.uk/files/255852143/Oral_and_Memory_Variants_JSS_.pdf"
+          "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/21502/Oral_and_Memory_Variants_JSS_.pdf?isAllowed=y&sequence=1#page=18"
         },
         {
           "number": 4,
@@ -7402,7 +7402,7 @@
       },
       "translationNote": "第 22 節，《和合本修訂版》只寫「拿出」。《中文標準譯本》補明「給那少女戴上」，《新譯本》更分寫鼻環「戴」和手鐲「套」的動作。按後兩本讀，先戴首飾才問家世，和三本第 47 節先問後戴的次序相反。按和修讀，取出與戴上可以相隔一段時間。希伯來文容許追問這個次序，沒有交代兩個動作相隔多久。",
       "followUp": [
-        "留意館藏 16.1.12 標題與合照編號不一致，勿指定其中一條。"
+        "C 核對 24:14、18–20、45–46 及手鐲合照的圖說。"
       ]
     },
     "50": {
@@ -7411,7 +7411,7 @@
       "day": 70,
       "range": "24:50–67",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 24:50–67",
       "focus": [
         "24:55–58",
@@ -7451,7 +7451,8 @@
       "arguments": [
         "先同意婚議後問是否隨行",
         "兩次舉目製造知情差",
-        "主人稱謂變化與交接"
+        "主人稱謂變化與交接",
+        "第 55 節家人說她可以去，到 58 節她親口回應。第 41 節親族是否交人不可取代第 8 節的問題。"
       ],
       "connections": [
         [
@@ -7478,10 +7479,10 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/eg/web-large/11.150.8_view_1.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/555949/1179058/main-image",
           "title": "兩人分別站在兩頭馱着行裝的驢後，手伸向牲口",
           "credit": "埃及邁爾 · 中王國 · 約主前 2030–1850 年 · The Met · 11.150.8 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555949",
+          "url": "https://www.metmuseum.org/art/collection/search/555949",
           "reading": "先數一數模型裏有幾個人。創 24:59、61 提到乳母、使女和隨從。到了第 63 節，經文卻只提到以撒看見駱駝。模型用的是驢，不能當作這次旅程的實景。用它來試試，若只報出牲口數目，哪些同行的人會在描述中消失？[5]",
           "license": "埃及邁爾 · 中王國 · 約主前 2030–1850 年 · The Met · 11.150.8 · 公有領域"
         }
@@ -7489,7 +7490,7 @@
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 24 希伯來文與詞形，對讀創 12、18、22",
+          "label": "Open Scriptures｜創 24 希伯來文與詞形，對讀創 12、22、23、35:8",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -7499,8 +7500,8 @@
         },
         {
           "number": 3,
-          "label": "Sarah Shectman｜Women in the Pentateuch，頁 85–86，接待與婚議",
-          "url": "https://www.sbl-site.org/wp-content/uploads/2025/01/ShectmanWomen.pdf"
+          "label": "Amanda Benckhuysen｜Commentary on Genesis 24:34–38, 42–49, 58–67，Working Preacher，僕人的判斷和家人的回應",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-14/commentary-on-genesis-2434-38-42-49-58-67"
         },
         {
           "number": 4,
@@ -7526,7 +7527,7 @@
       },
       "translationNote": "第 57 節直譯是問「她的口」。《中文標準譯本》和《和合本修訂版》的旁註都提示這點，標準譯本與《新譯本》正文則寫「問問她的意思」。第 58 節，和修用「我去」，另兩本用「我願意去」。後者把作決定的意味說出來，和修保留原句的短促。三本問的都是是否與這人同行。眼前這人是僕人，以撒還在遠方。",
       "followUp": [
-        "連讀 23:2、25:11、35:8，核哀傷及乳母線索。"
+        "C 核「我去」、24:61 陰性複數、35:8 乳母和跨卷後的重返。"
       ]
     },
     "51": {
