@@ -7058,7 +7058,7 @@
       "day": 67,
       "range": "23",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 23:1–20",
       "focus": [
         "23:4–6",
@@ -7097,12 +7097,17 @@
       "arguments": [
         "從可使用到持有",
         "安葬死者第七次語序變化",
-        "交接記錄之間再次叫出撒拉的名字"
+        "交接記錄之間再次叫出撒拉的名字",
+        "49:31 從複數轉成第一人稱，墓地交接在 50:13 仍可辨認。"
       ],
       "connections": [
         [
           "耶 32:9–12",
           "同為秤銀與見證，另有簽字封契"
+        ],
+        [
+          "創 25:9–10、49:31、50:13",
+          "合葬父親、雅各親葬利亞、眾子抬回雅各。"
         ]
       ],
       "debates": [
@@ -7114,18 +7119,18 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP235328.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/327369/715221/main-image",
           "title": "深灰色石蛙伏在地上，四肢緊貼身體",
           "credit": "The Met · 1988.301 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/327369",
-          "reading": "美索不達米亞，約公元前 2000–1600 年，閃長岩或安山岩。館方記錄喉下有四行阿卡德文，標明十米那和物主，實物重 4,676 克。這個重量跟兩本旁註的估算很接近，卻不能當作四百舍客勒的實物。按館方所述的當地制度，一米那合六十舍客勒。相近的重量，背後可能有不同的計算標準。[5]",
+          "url": "https://www.metmuseum.org/art/collection/search/327369",
+          "reading": "美索不達米亞，約公元前 2000–1600 年，閃長岩或安山岩。館方記錄喉下有四行阿卡德文，標明十米那和物主，實物重 4,676 克。這個重量跟兩本旁註的估算很接近，卻不能當作四百舍客勒的實物。按館方所述的當地制度，一米那合六十舍客勒。這樣算來，蛙身標明的十米那，當地人會數作六百舍客勒。把兩個「舍客勒」當成同一個固定重量，會算出甚麼問題？[5]",
           "license": "The Met · 1988.301 · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 17:8、23:1–20、49:29–32，希伯來文與詞形",
+          "label": "Open Scriptures｜創 17:8、23、25:9–10、49:29–32、50:13，希伯來文與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -7147,6 +7152,11 @@
           "number": 5,
           "label": "The Met｜Weight in shape of frog，銘文、材質與重量，1988.301",
           "url": "https://www.metmuseum.org/art/collection/search/327369"
+        },
+        {
+          "number": 6,
+          "label": "NET Bible｜耶 32:9–12，秤銀、封存契據與見證人",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+32&version=NET"
         }
       ],
       "translations": {
@@ -7162,7 +7172,7 @@
       },
       "translationNote": "第 9 節三本都把「給」按足價交易譯成「賣」，第 11 節談到田和洞又都用「送」。原文兩處都用 נתן（ntn，給）。第 16 節《中文標準譯本》用「四百謝克爾」，《和合本修訂版》用「四百舍客勒」，《新譯本》用「四百塊」。若只讀「塊」，很容易想到數錢。三本都有稱重動作。標準旁註折算約 4.6 公斤，新譯旁註作四千五百克。古代衡制有差異，兩個數字宜作估算。",
       "followUp": [
-        "總審依 25:9、49:29–32、50:13 追蹤同一墓地，勿將蛙形砝碼套入交易。"
+        "C 對讀 23:20 與 50:13 的墓地用語、ID 83 砝碼圖說。"
       ]
     },
     "48": {
