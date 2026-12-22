@@ -10740,6 +10740,240 @@
       "followUp": [
         "留意 42:7–8 認出和裝作陌生。"
       ]
+    },
+    "79": {
+      "id": 79,
+      "book": "創世記",
+      "day": 139,
+      "range": "42:1–24",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 42:1–24",
+      "focus": [
+        "42:7–9",
+        "42:15–20",
+        "42:21–24"
+      ],
+      "themes": [
+        "敬畏與保全性命",
+        "聆聽和認罪"
+      ],
+      "words": [
+        [
+          "וַיַּכִּרֵם … וַיִּתְנַכֵּר",
+          "wayyakkirēm … wayyitnakkēr",
+          "創 42:7",
+          "認出他們，裝作陌生人"
+        ],
+        [
+          "צָרַת נַפְשׁוֹ … הַצָּרָה הַזֹּאת",
+          "ṣārat nap̄šô … haṣṣārāh hazzōʾt",
+          "創 42:21",
+          "他心裏的苦楚，這場苦楚"
+        ],
+        [
+          "שָׁמָעְנוּ … שְׁמַעְתֶּם … שֹׁמֵעַ",
+          "šāmaʿnû … šəmaʿtem … šōmēaʿ",
+          "創 42:21–23",
+          "我們聽、你們聽、他在聽"
+        ]
+      ],
+      "history": [
+        "糧倉分工",
+        "外來買糧者和傳譯"
+      ],
+      "arguments": [
+        "同根動詞認出和裝陌生",
+        "一人回去改為一人留下",
+        "苦楚重複，聽的主語轉換"
+      ],
+      "connections": [
+        [
+          "創 37:5–11、23–28",
+          "夢和坑旁遲來的聲音"
+        ],
+        [
+          "創 9:5",
+          "追討血債"
+        ]
+      ],
+      "debates": [
+        "試驗動機與選西緬未明",
+        "苦難與報應是人物判讀"
+      ],
+      "applications": [
+        "校園欺凌旁觀者",
+        "暫緩自辯"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545281/1467010/main-image",
+          "title": "梅克特拉墓的糧倉模型，搬運和量糧的人各有位置",
+          "credit": "The Met · 20.3.11 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545281",
+          "reading": "第 137 日看書記，今天試數搬糧的人。館方辨認出六人搬運，另有九人負責量度和記帳。出入一袋糧可以牽涉多少人？再看第 6 節，故事把整個賣糧過程集中在誰身上？模型沒有標示傳譯的職位。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 42:1–24 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 42:1–24 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+42&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 42:1–24 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/42.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Model of a Granary with Scribes，20.3.11",
+          "url": "https://www.metmuseum.org/art/collection/search/545281"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.42.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.42.CNV"
+        ]
+      },
+      "translationNote": "第 21 節《中文標準譯本》兩次用「苦楚」，《和合本修訂版》和《新譯本》都從「痛苦」轉到「苦難」，前者讓人聽到原文重複，後兩者分出內心感受和眼前遭遇。第 23 節，修訂版的「在聽」保留了那個正在發生的動作，標準譯本的「能聽懂」和新譯本的「聽得明白」則解釋了傳譯在場為何重要。第 22 節三本分別稱長兄為魯本、呂便和流本。",
+      "followUp": [
+        "比對 44 章猶大由我們轉到我。"
+      ]
+    },
+    "80": {
+      "id": 80,
+      "book": "創世記",
+      "day": 140,
+      "range": "42:25–38",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 42:25–38",
+      "focus": [
+        "42:27–28",
+        "42:33–36",
+        "42:37–38"
+      ],
+      "themes": [
+        "恐懼中的神學提問",
+        "家人失落與責任"
+      ],
+      "words": [
+        [
+          "הוּשַׁב כַּסְפִּי",
+          "hûšab kaspî",
+          "創 42:28",
+          "我的銀子被送回來了"
+        ],
+        [
+          "וַיֵּצֵא לִבָּם",
+          "wayyēṣēʾ libbām",
+          "創 42:28",
+          "他們的心出去了"
+        ],
+        [
+          "וַיִּרְאוּ … וַיִּירָאוּ",
+          "wayyirʾû … wayyîrāʾû",
+          "創 42:35",
+          "他們看見……他們害怕"
+        ]
+      ],
+      "history": [
+        "馱運和飼料",
+        "稱量銀子"
+      ],
+      "arguments": [
+        "還銀被動式與發問",
+        "看與怕近音",
+        "兩次不在和一次要帶走"
+      ],
+      "connections": [
+        [
+          "創 35:24",
+          "拉結所生"
+        ],
+        [
+          "創 37:26–28",
+          "銀價"
+        ],
+        [
+          "創 43:18–23",
+          "住宿地點、管家的回答"
+        ]
+      ],
+      "debates": [
+        "兩幕合述或不同傳統",
+        "臨到我或針對我",
+        "未說明還銀動機"
+      ],
+      "applications": [
+        "暫託服務和接送",
+        "說清未確定條件"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/556749/1179241/main-image",
+          "title": "草編的驢用馱袋模型",
+          "credit": "The Met · 27.3.11 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/556749",
+          "reading": "看草莖交疊的方向，找出袋口的位置。這件墓葬模型讓人想像馱運時怎樣收放物品。經文沒有說兄弟用的是草袋，也沒有把袋裏的小銀囊當成馱袋。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 42:25–38 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 42:25–38 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+42&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 42:25–38 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/42.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Model Saddle Bag for a Donkey，27.3.11",
+          "url": "https://www.metmuseum.org/art/collection/search/556749"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 創 43:18–23，銀子的重量和管家的答覆",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+43&version=NET"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.42.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.42.CNV"
+        ]
+      },
+      "translationNote": "第 28 節《中文標準譯本》和《和合本修訂版》都寫「心都快跳出來了」，《新譯本》作「心裡驚慌」。再看第 36 節的 עָלַי（ʿālay，落在我身上、衝着我）。修訂版說「都臨到我身上了」，標準譯本正文是「都是衝著我來的」，旁註保留前一種讀法。新譯本說「每一件事都是針對我」。若讀成有人針對他，開頭那個「你們」的分量有多重？若讀成災禍都落在他身上，你又聽見怎樣的悲傷？[1]",
+      "followUp": [
+        "比較魯本和猶大作保的代價，核 43:21。"
+      ]
     }
   }
 }
