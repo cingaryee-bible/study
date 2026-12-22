@@ -1198,7 +1198,7 @@
       "day": 8,
       "range": "2:1–3",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 2:1–3",
       "focus": [
         "2:1–3"
@@ -1241,7 +1241,8 @@
       "arguments": [
         "完成由被動複數轉成主動單數。",
         "時間狀語轉為領受祝福的對象，2:3 的它和 1:27 的他同形。",
-        "沒有晚晨結語不決定時長。"
+        "沒有晚晨結語不決定時長。",
+        "出 16:29 兩種詞形把所賜的安息日與兩天的糧連起來，無須假定中文兩次用同一個字。"
       ],
       "connections": [
         [
@@ -1273,7 +1274,7 @@
           "file": "https://images.metmuseum.org/CRDImages/eg/web-large/DP350592.jpg",
           "title": "彩繪模型中，兩列樹圍着水池，池的一端是有柱的門廊",
           "credit": "木、顏料和銅，約公元前 1981–1975 年，1920 年出土於底比斯 Meketre 墓。大都會藝術博物館 20.3.13，公有領域。",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544256",
+          "url": "https://www.metmuseum.org/art/collection/search/544256",
           "reading": "這是埃及的墓葬模型。望着樹蔭和水池，我們容易想像一個人休息的地方。再讀創 2:1–3，上帝在這裏把哪一樣東西分別為聖？經文有沒有為這件事指定地點？",
           "license": "木、顏料和銅，約公元前 1981–1975 年，1920 年出土於底比斯 Meketre 墓。大都會藝術博物館 20.3.13，公有領域。"
         }
@@ -1318,6 +1319,11 @@
           "number": 8,
           "label": "Bible Hub · 創 2:2，完成的動詞形式",
           "url": "https://biblehub.com/text/genesis/2-2.htm"
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 出 16:29，安息日和兩天的糧",
+          "url": "https://biblehub.com/text/exodus/16-29.htm"
         }
       ],
       "translations": {
@@ -1863,12 +1869,13 @@
       "day": 12,
       "range": "3:1–7",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 3:1–7",
       "focus": [
         "2:16–17",
         "3:1",
-        "3:3–4"
+        "3:3–4",
+        "3:5–6"
       ],
       "themes": [
         "誡命與信任",
@@ -1916,7 +1923,8 @@
       ],
       "debates": [
         "不能由接觸禁令推定女人故意加話，也不知道丈夫從何時在場。",
-        "蛇的否定強度，不用共同意象判定借用方向。"
+        "蛇的否定強度，不用共同意象判定借用方向。",
+        "3:5 複數分詞可述說你們，也可修飾天上眾者。3:22 回應結果，未印證蛇所推測的動機。"
       ],
       "applications": [
         "場租電郵與街坊活動",
@@ -1927,7 +1935,7 @@
           "file": "https://images.metmuseum.org/CRDImages/eg/web-large/11.215.346.jpg",
           "title": "一片黃綠色的狹長葉形墜飾，上下有穿孔",
           "credit": "底比斯 Malqata 亞門霍特普三世王宮，約公元前 1386–1347 年，埃及釉陶，長 2.5 厘米。大都會藝術博物館 11.215.346，公有領域。",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/551403",
+          "url": "https://www.metmuseum.org/art/collection/search/551403",
           "reading": "這件飾物借用了葉的形狀，館藏名稱沒有指定樹種。創 3:7 倒說得很具體，連縫在一起的是甚麼樹的葉子也交代了。回到第 6 節，經文有沒有同樣交代吃的是甚麼果子？",
           "license": "底比斯 Malqata 亞門霍特普三世王宮，約公元前 1386–1347 年，埃及釉陶，長 2.5 厘米。大都會藝術博物館 11.215.346，公有領域。"
         }
@@ -1967,6 +1975,16 @@
           "number": 7,
           "label": "Alexander Heidel · The Gilgamesh Epic and Old Testament Parallels，第十一泥版 282–291 行，印刷頁 92（芝加哥大學頁內 Download PDF）",
           "url": "https://isac.uchicago.edu/publications/gilgamesh-epic-and-old-testament-parallels"
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · 創 3:5，像神與知道的語法關係",
+          "url": "https://biblehub.com/text/genesis/3-5.htm"
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 創 3:22，像我們中的一個",
+          "url": "https://biblehub.com/text/genesis/3-22.htm"
         }
       ],
       "translations": {
@@ -1983,7 +2001,7 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.3.CNV"
         ]
       },
-      "translationNote": "第 1 節三本都用「任何」表達蛇口中禁令的範圍。第 3 節《中文標準譯本》用「碰」，另兩本用「摸」，都用「免得」轉述警告。第 4 節《中文標準譯本》和《和合本修訂版》譯「不一定死」，《新譯本》譯「決不會死」。前者可聽成必死這件事未必可靠，後者聽來是保證不死。原文的否定詞在最前面，正面頂撞「必定死」整句。讀前兩本時，別把蛇的反駁讀成一句隨口的猜測。[3][4][5]",
+      "translationNote": "第 1 節三本都用「任何」表達蛇口中禁令的範圍。第 3 節《中文標準譯本》用「碰」，另兩本用「摸」，都用「免得」轉述警告。第 4 節《中文標準譯本》和《和合本修訂版》譯「不一定死」，《新譯本》譯「決不會死」。前者可聽成必死這件事未必可靠，後者聽來是保證不死。原文的否定詞在最前面，正面頂撞「必定死」整句。讀前兩本時，別把蛇的反駁讀成一句隨口的猜測。[3][4][5]到了第 6 節，和修說女人見「那棵樹」好作食物。《中文標準譯本》把「的果實」標為補出的字眼。試先看整棵樹，再看她伸手摘下的那一部分，就能體會為甚麼原文要到摘取時才明說果實。[3][4]",
       "followUp": [
         "與 ID 14、17 對讀 3:22，對照洪水專題有沒有重複史詩例子。"
       ]
