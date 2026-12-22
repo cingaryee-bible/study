@@ -4535,7 +4535,7 @@
       "day": 49,
       "range": "創世記 11:27–32、創世記 12:1–9、創世記 13:5–7、創世記 23:3–6",
       "kind": "歷史文化專題",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 11:27–32、12:1–9、13:5–7、23:3–6",
       "focus": [
         "12:5",
@@ -4576,6 +4576,12 @@
           "ʿimmāḵem",
           "創 23:4",
           "在你們中間"
+        ],
+        [
+          "נְשִׂיא אֱלֹהִים",
+          "nəśîʾ ʾĕlōhîm",
+          "創 23:6",
+          "鄰里洽談時的尊稱"
         ]
       ],
       "history": [
@@ -4587,7 +4593,8 @@
         "人名哈蘭和地名首字母不同",
         "同住的兩個主語是土地和兩家人",
         "水草屬推論",
-        "在你們中間重複兩次，借用墓穴與取得產業不同"
+        "在你們中間重複兩次，借用墓穴與取得產業不同",
+        "哈蘭以東的地圖問號與倫茲堡主張的烏爾法有別。外人也可獲得尊稱，須另查取得產業的經過。"
       ],
       "connections": [
         [
@@ -4604,7 +4611,7 @@
         ]
       ],
       "debates": [
-        "Rendsburg 與 Frolov 的位置和形成史解釋",
+        "地圖東面的問號、倫茲堡的北方烏爾法與弗羅洛夫的南方遷出傳統各有假設。",
         "不能斷定寄居者無權買地",
         "卡內什出處是推測，不能定族長年代"
       ],
@@ -4615,19 +4622,11 @@
       "images": [
         {
           "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-13441-020.jpg",
-          "title": "中間是較大的泥版，右邊的泥封內可見一片橢圓小版",
+          "title": "大泥版的正面和側面都有楔形文字，右邊的泥封內露出一塊橢圓小版",
           "credit": "The Met 1983.135.4a, b · 古亞述商貿時期，約公元前 20–19 世紀 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326712",
+          "url": "https://www.metmuseum.org/art/collection/search/326712",
           "reading": "館方記作很可能來自安納托利亞的居爾泰佩（古卡內什商站）。大版的邊沿都寫滿了，寫信人再用橢圓小版補上幾句，兩版共用一個泥封（1983.135.4c）。[10]",
           "license": "The Met 1983.135.4a, b · 古亞述商貿時期，約公元前 20–19 世紀 · 公有領域"
-        },
-        {
-          "file": "https://biblemapper.com/blog/wp-content/uploads/2022/08/WorldOfPatriarchs.jpg",
-          "title": "The World of the Patriarchs",
-          "credit": "Bible Mapper Atlas",
-          "url": "https://biblemapper.com/blog/index.php/2021/04/05/the-world-of-the-patriarchs/",
-          "reading": "地圖採北方說，東面的地名附問號，勿看作確定路線。",
-          "license": "僅連結原頁，無轉載"
         }
       ],
       "sources": [
@@ -4644,12 +4643,12 @@
         {
           "number": 3,
           "label": "Gary A. Rendsburg｜Ur Kasdim: Where is Abraham’s Birthplace?，特別參 Ḥarran is the Wrong Direction",
-          "url": "https://thetorah.com/article/ur-kasdim-where-is-abrahams-birthplace"
+          "url": "https://www.thetorah.com/article/ur-kasdim-where-is-abrahams-birthplace"
         },
         {
           "number": 4,
           "label": "Serge Frolov｜In Search of Abraham’s Birthplace: Between Urfa and Ur，南方吾珥與北方家鄉傳統",
-          "url": "https://thetorah.com/article/in-search-of-abrahams-birthplace-between-urfa-and-ur"
+          "url": "https://www.thetorah.com/article/in-search-of-abrahams-birthplace-between-urfa-and-ur"
         },
         {
           "number": 5,
@@ -4668,13 +4667,13 @@
         },
         {
           "number": 8,
-          "label": "USCCB｜創 23:3–4 註，當地居民和外人購地的處境",
-          "url": "https://bible.usccb.org/bible/genesis/23"
+          "label": "NET Bible｜創 23:4、6 註 6、13，寄居身分和「王子」的譯法",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+23&version=NET"
         },
         {
           "number": 9,
           "label": "Diana Edelman｜Abraham Negotiates to Buy the Cave of the Machpelah in the Promised Land，特別參註 2、18",
-          "url": "https://thetorah.com/article/abraham-negotiates-to-buy-the-cave-of-the-machpelah-in-the-promised-land"
+          "url": "https://www.thetorah.com/article/abraham-negotiates-to-buy-the-cave-of-the-machpelah-in-the-promised-land"
         },
         {
           "number": 10,
@@ -4696,9 +4695,9 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.23.CNV"
         ]
       },
-      "translationNote": "創 12:5《中文標準譯本》的「所得的人」，《和合本修訂版》和《新譯本》都用「人口」來表達。原文 הַנֶּפֶשׁ（hannep̄eš）形式上是單數，在這裏卻可以指一群人，三本都把人和財物分開列出。到了 23:4，《中文標準譯本》和《和合本修訂版》分說「是外人，是寄居的」，《新譯本》合成「寄居的外族人」。所求的地，《中文標準譯本》明說「地產」，《新譯本》說「作產業」，《和合本修訂版》只說「一塊墳地」。讀最後一本時，尤其值得把第 20 節一起讀。",
+      "translationNote": "創 12:5《中文標準譯本》的「所得的人」，《和合本修訂版》和《新譯本》都用「人口」來表達。原文 הַנֶּפֶשׁ（hannep̄eš）形式上是單數，在這裏卻可以指一群人，三本都把人和財物分開列出。到了 23:4，《中文標準譯本》和《和合本修訂版》分說「是外人，是寄居的」，《新譯本》合成「寄居的外族人」。所求的地，《中文標準譯本》明說「地產」，《新譯本》說「作產業」，《和合本修訂版》只說「一塊墳地」。讀最後一本時，尤其值得把第 20 節一起讀。再看第 6 節。標準譯本稱他為「尊貴的領袖」，另兩本用「尊貴的王子」。原文 נְשִׂיא אֱלֹהִים（nəśîʾ ʾĕlōhîm）帶有上帝的稱謂，或有加強語氣的作用。中文的「王子」容易讓人想到王室血統，這裏卻是鄰里對前來求地的人的尊稱。[8][9]",
       "followUp": [
-        "次輪對照創 13、23、26 章及第 48 日交接。ID 35、49、59、63 再用家書時各自檢查是否需換圖。"
+        "C 對讀 48–50；第 52 日留給承托與舉目，第 55 日家書改換觀察角度或另選實物。"
       ]
     },
     "30": {
