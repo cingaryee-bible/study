@@ -12259,6 +12259,128 @@
       "followUp": [
         "核 49:24 牧者與 49:5–7 示劍背景。"
       ]
+    },
+    "92": {
+      "id": 92,
+      "book": "創世記",
+      "day": 152,
+      "range": "49:1–28",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 49:1–28",
+      "focus": [
+        "49:5–10",
+        "49:18",
+        "49:22–28"
+      ],
+      "themes": [
+        "暴力與祝福",
+        "君王及豐盛",
+        "等候拯救"
+      ],
+      "words": [
+        [
+          "אָרוּר אַפָּם",
+          "ʾārûr ʾappām",
+          "創 49:7",
+          "他們的怒氣受咒詛"
+        ],
+        [
+          "יְהוּדָה … יוֹדוּךָ",
+          "yəhûḏāh … yôḏûḵā",
+          "創 49:8",
+          "猶大……他們要讚美你"
+        ],
+        [
+          "לִישׁוּעָתְךָ קִוִּיתִי",
+          "lîšûʿāṯəḵā qiwwîṯî",
+          "創 49:18",
+          "我等候你的救恩"
+        ]
+      ],
+      "history": [
+        "支派詩與家族記憶",
+        "海港、勞役和糧食"
+      ],
+      "arguments": [
+        "咒怒氣與散居的不同受詞",
+        "猶大與約瑟兩段及第 18 節轉向",
+        "十二子與支派"
+      ],
+      "connections": [
+        [
+          "創 34–35",
+          "暴力與沉默"
+        ],
+        [
+          "申 33:8–11",
+          "利未"
+        ],
+        [
+          "啟 5:5–6",
+          "獅子和羔羊"
+        ]
+      ],
+      "debates": [
+        "細羅三方向和古譯",
+        "樹枝或野驢",
+        "不能倒讀後來傳統"
+      ],
+      "applications": [
+        "歡送辭與被遺漏的人"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/327455/687569/main-image",
+          "title": "左為赤鐵礦圓筒印，右為現代滾印，可見牛人和獅人",
+          "credit": "The Met · 1991.368.1 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/327455",
+          "reading": "第 133 日看印如何辨認物主。這次看館方稱為牛人和獅人的複合形象，再看詩裏的獅子如何蹲伏。兩者用不同方法把人與動物連起來。印上的人物不能用來辨認各支派。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 49:1–28 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 49:1–28 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 49:1–28 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/49.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Cylinder seal and modern impression: worshiper and the sun god; king; bull-man and a lion-man，1991.368.1",
+          "url": "https://www.metmuseum.org/art/collection/search/327455"
+        },
+        {
+          "number": 5,
+          "label": "Swete 七十士譯本 · 創 49:10，為他存留的事物",
+          "url": "https://biblehub.com/sepd/genesis/49.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.49.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.49.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.49.CNV"
+        ]
+      },
+      "translationNote": "第 10 節三本正文都保留「細羅」。שִׁילֹה（šîlōh）可以按地名讀，難處是怎樣把地點和掌權的期限連起來。《和合本修訂版》旁註的「貢物」把字重新分讀成獻給他的禮物，跟下行萬民歸順相配。另一方向是問王權歸誰。《中文標準譯本》註「國度屬他的那一位」，修訂版註「那應得權杖者」，《新譯本》註「屬他的那位」。希臘古譯在這裏用複數，近於「為他存留的事物」，不能直接當成一個人的名字。各說都要解釋權杖與萬民，沒有一個音譯可以替讀者解決所有問題。[1][2][3][5]",
+      "followUp": [
+        "再與申 33 和全卷導論兄弟問題比讀。"
+      ]
     }
   }
 }
