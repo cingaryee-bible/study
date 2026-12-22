@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="69233fafb3e09abe">
+<meta name="journal-build" content="0ba2af4c96b48c78">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -877,11 +877,12 @@ function cell(d,short){
  return `<button class="slot ${now?'now':''}" data-a="date:${d}" aria-label="${d} ${l?.title||'沒有排程'}">${short?'<small>'+week[new Date(d).getUTCDay()]+'</small>':''}${+d.slice(-2)}<i class="${l&&!checked&&l.id===focus().id?'play':''}">${checked?icon('paw-stamp'):l&&l.id===focus().id?'▶':actual.length?'✓':l&&d<today?'補讀':now?'今日':l?'○':'·'}</i></button>`
 }
 function home(){
+ const weekday=new Date(today).getUTCDay()
  const l=focus(),due=at(today),late=missed(),start=state.start
  const label=!start?'設定開始日期':start>today?'尚未開始':due?'日曆 Day '+pad(due.day):'日程已結束'
- return `<div class="date spread"><div>${+today.slice(5,7)} 月 ${+today.slice(8)} 日 <small>星期${week[new Date().getDay()]}</small></div>${btn('schedule',label,'tag')}</div>${cover(l)}
+ return `<div class="date spread"><div>${+today.slice(5,7)} 月 ${+today.slice(8)} 日 <small>星期${week[weekday]}</small></div>${btn('schedule',label,'tag')}</div>${cover(l)}
  <div class="spread catch">${late.length?btn('late','尚有 '+late.length+' 篇待補讀　›'):start?btn('date:'+today,due?'今日安排 · '+due.name:'查看今日'):'<span class="muted">自由進度</span>'}${btn('schedule',start?'重設日期　›':'自訂讀經日程　›')}</div>
- <section class="paper cal">${row('<h2>'+icon('cal')+(+today.slice(5,7))+' 月讀經日曆</h2>',btn('calendar:'+today.slice(0,7),'查看月曆　›','sm'))}<div class="week">${Array.from({length:7},(_,i)=>cell(shift(today,i-6),true)).join('')}</div></section>
+ <section class="paper cal">${row('<h2>'+icon('cal')+(+today.slice(5,7))+' 月讀經日曆</h2>',btn('calendar:'+today.slice(0,7),'查看月曆　›','sm'))}<div class="week">${Array.from({length:7},(_,i)=>cell(shift(today,i-weekday),true)).join('')}</div></section>
  <section class="progress">${row('<h2>'+icon('paw')+'我的進度</h2>',btn('progress',(volume(l)?l.book+'　'+volProgress(volume(l)):isPsalmStudy(l)?'詩篇選讀　'+psalmDone()+' / '+psalmItems.length:l.book==='雅各書'?'雅各書　'+jamesDone()+' / 11':l.book==='馬可福音'?'馬可福音　'+markDone()+' / 41':l.gen?'創世記　'+count()+' / '+items.length:l.book+'　'+all.filter(x=>x.book===l.book&&done(x.id)).length+' / '+all.filter(x=>x.book===l.book).length),'muted'))}<div class="bar"><div style="width:${100*totalDone()/all.length}%"></div></div><div class="center">${btn('progress','全程 '+totalDone()+' / 1,460 日　 ·　 已讀完 '+finishedBooks()+' 卷','muted')}</div></section>
  <div class="shelf-links">${btn('bible',icon('books')+'創世記 · 95 段','btn')}${btn('mark',icon('books')+'馬可福音 · 41 篇','btn')}${btn('psalms',icon('books')+'詩篇選讀 · 59 篇','btn')}${btn('james',icon('books')+'雅各書 · 11 篇','btn')}${vols.map(v=>btn(v.slug,icon('books')+v.name+' · '+v.items.length+' 篇','btn')).join('')}${btn('route:0',icon('books')+'四年全程','btn')}</div><p class="small top">可選用 Google Drive 同步進度及筆記 · <a href="privacy.html">私隱說明</a></p>`
 }

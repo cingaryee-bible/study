@@ -4,6 +4,15 @@ const ctx=vm.createContext({document:mock,history:{},window:mock,localStorage:{s
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
+const savedToday=today
+const weekDates=['2026-12-27','2026-12-28','2026-12-29','2026-12-30','2026-12-31','2027-01-01','2027-01-02']
+for(const date of weekDates){
+ today=date
+ const slots=[...home().matchAll(/class="slot ([^"]*)" data-a="date:([^"]+)"/g)]
+ assert.deepEqual(slots.map(m=>m[2]),weekDates)
+ assert.deepEqual(slots.filter(m=>m[1]==='now').map(m=>m[2]),[date])
+}
+today=savedToday
 assert.equal(books.length,66);assert.equal(data.length,95)
 let chapters=Array(50).fill(0)
 for(const l of items){
