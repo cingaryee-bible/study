@@ -11287,10 +11287,10 @@
       "id": 78,
       "book": "創世記",
       "day": 138,
-      "range": "創世記 37:23–35、創世記 38:25–26、創世記 39:11–23、創世記 41:39–46",
+      "range": "創世記 37:23–35、創世記 38:25–26、創世記 39:11–23、創世記 40:14–15、23、創世記 41:39–46",
       "kind": "整合研讀",
-      "revision": 4,
-      "passage": "創 37:23–35、38:25–26、39:11–23、41:39–46",
+      "revision": 5,
+      "passage": "創 37:23–35、38:25–26、39:11–23、40:14–15、23、41:39–46",
       "focus": [
         "37:32–33",
         "38:25–26",
@@ -11306,7 +11306,7 @@
       "words": [
         [
           "הַכֶּר־נָא",
-          "hakkēr-nāʾ",
+          "hakker-nāʾ",
           "創 37:32、38:25",
           "請認一認"
         ],
@@ -11330,7 +11330,8 @@
       "arguments": [
         "辨認後兩人各補一句，推斷和認責方向相反",
         "39:21 和 40:14 同一恩慈，一已經驗，一仍在求",
-        "39:22、41:42 給與手，41:44 放大到全國"
+        "39:22、41:42 給與手，41:44 放大到全國",
+        "三譯在 39:21 和 40:14 用不同詞組，兩次停頓之後分見監獄長的信任和仍要人傳達的申訴"
       ],
       "connections": [
         [
@@ -11348,17 +11349,17 @@
         "王戒不能為約瑟定年"
       ],
       "applications": [
-        "場務夜更",
-        "確認工時和善後責任"
+        "照顧者也有自己的需要",
+        "聽清楚同房病人出院的請求"
       ],
       "images": [
         {
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/549200/1948177/main-image",
           "title": "橢圓形金印戒，正中刻有圖坦卡門的王名",
           "credit": "The Met · 22.9.3 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/549200",
+          "url": "https://www.metmuseum.org/art/collection/search/549200",
           "reading": "印面中央刻着王名，館方還從磨損看出它曾經常用來蓋印。想像一隻手蓋下另一個人的名字。這枚實物讓我們理解授權的分量，不能用來辨認故事中的法老。[6]",
-          "license": "公有領域"
+          "license": "The Met · 22.9.3 · 公有領域"
         }
       ],
       "sources": [
@@ -11391,6 +11392,16 @@
           "number": 6,
           "label": "The Met · Signet Ring with Tutankhamun’s Throne Name，22.9.3",
           "url": "https://www.metmuseum.org/art/collection/search/549200"
+        },
+        {
+          "number": 7,
+          "label": "Brown–Driver–Briggs · חֶסֶד，創 39:21 及兩處用例",
+          "url": "https://biblehub.com/hebrew/2617.htm"
+        },
+        {
+          "number": 8,
+          "label": "Gesenius’ Hebrew Grammar §29 · 停頓與元音變化",
+          "url": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/29"
         }
       ],
       "translations": {
