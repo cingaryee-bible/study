@@ -3772,6 +3772,277 @@
       "followUp": [
         "次輪對照巴別及亞伯蘭兩段中分散與萬族的讀法。"
       ]
+    },
+    "26": {
+      "id": 26,
+      "book": "創世記",
+      "day": 26,
+      "range": "11:1–9",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 11:1–9",
+      "focus": [
+        "11:4–5",
+        "11:7",
+        "12:2"
+      ],
+      "themes": [
+        "立名與散居",
+        "審判與遍滿全地",
+        "同心的目的"
+      ],
+      "words": [
+        [
+          "הָבָה",
+          "hāḇâ",
+          "創 11:3、4、7",
+          "來吧"
+        ],
+        [
+          "לָּנוּ",
+          "lānû",
+          "創 11:4",
+          "為我們自己"
+        ],
+        [
+          "פֶּן נָפוּץ",
+          "pen nāp̄ûṣ",
+          "創 11:4",
+          "免得我們分散"
+        ],
+        [
+          "שֵׁם",
+          "šēm",
+          "創 11:4",
+          "名"
+        ],
+        [
+          "בָּבֶל / בָּלַל",
+          "bāḇel / bālal",
+          "創 11:9",
+          "巴別與攪亂的雙關"
+        ]
+      ],
+      "history": [
+        "示拿的燒磚與瀝青",
+        "廟塔作比較，尼普爾銘文磚不能斷代巴別"
+      ],
+      "arguments": [
+        "三聲來和兩次為自己",
+        "向上建與下來看互相映照",
+        "分散從人極力避免的事變成上帝的行動，停建的是城",
+        "巴別和變亂借音敘事"
+      ],
+      "connections": [
+        [
+          "創 9:1、10:5",
+          "遍滿與語言分布"
+        ],
+        [
+          "創 12:1–3",
+          "得名的主動者與受益者"
+        ],
+        [
+          "徒 2:6–11",
+          "聽懂鄉談，沒有消除差異"
+        ],
+        [
+          "腓 2:1–11",
+          "同心、降卑與賜名"
+        ]
+      ],
+      "debates": [
+        "驕傲受審與分散成全創造目的",
+        "我們沒有明示聽眾",
+        "雙關不是語源"
+      ],
+      "applications": [
+        "教會合辦街坊飯聚",
+        "資源、名聲與街坊能否參與"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-15115-032.jpg",
+          "title": "一塊近方形的磚，中間有長方形的楔形文字銘文",
+          "credit": "The Met 59.41.87 · 烏爾第三王朝 · 約公元前 2094–2047 年 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324916",
+          "reading": "磚寬約 32 厘米，銘文長 17 厘米。建材也可以承載文字。這塊磚來自尼普爾，不能用來認定巴別塔的位置或年代。[5]",
+          "license": "The Met 59.41.87 · 烏爾第三王朝 · 約公元前 2094–2047 年 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 10:5、20、31，11:1–9，12:2 原文及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 11:1、3–9，造磚的疊音、勸請語氣和分散",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+11&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "USCCB｜創 11:1–9、4、9 註，驕傲、廟塔與城名",
+          "url": "https://bible.usccb.org/bible/genesis/11"
+        },
+        {
+          "number": 4,
+          "label": "John E. Anderson｜Commentary on Genesis 11:1–9，Working Preacher，2025 年 6 月 8 日",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/day-of-pentecost-3/commentary-on-genesis-111-9-3"
+        },
+        {
+          "number": 5,
+          "label": "The Met｜Inscribed brick，59.41.87，尼普爾",
+          "url": "https://www.metmuseum.org/art/collection/search/324916"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub｜創 11:4，兩次「為自己」及立名",
+          "url": "https://biblehub.com/text/genesis/11-4.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.12.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.11.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.12.CNV"
+        ]
+      },
+      "translationNote": "第 4 節《中文標準譯本》兩次譯出「為自己」，用「好」把立名和工程連起來。《和合本修訂版》《新譯本》在建城時省去第一個「為自己」，另起一句說明立名的心願。三本在 12:2 都保留「使你的名為大」。再看 11:5、7，《新譯本》的「下來」和「下去」讓人從兩個方向聽見同一個動詞。其餘兩本先用「降臨」，再用「下去」。",
+      "followUp": [
+        "次輪連讀 12:2、城市與名字，分辨主語。"
+      ]
+    },
+    "27": {
+      "id": 27,
+      "book": "創世記",
+      "day": 27,
+      "range": "11:10–26",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 11:10–26",
+      "focus": [
+        "11:10–12",
+        "11:26–27"
+      ],
+      "themes": [
+        "世代的連續與中斷",
+        "萬族中一家",
+        "有名與未具名的後代"
+      ],
+      "words": [
+        [
+          "תּוֹלְדֹת שֵׁם",
+          "tôləḏōṯ šēm",
+          "創 11:10",
+          "閃的後代、閃的譜系"
+        ],
+        [
+          "וַיּוֹלֶד",
+          "wayyōleḏ",
+          "創 11:10–11、26",
+          "他生了"
+        ]
+      ],
+      "history": [
+        "美索不達米亞滾印記身分、父名與神明",
+        "區別原物及現代印痕"
+      ],
+      "arguments": [
+        "兩節一代，與第五章相比缺少合計死亡句",
+        "兩個拿鶴、希伯兩支須按上下代辨認",
+        "三子重列後加上羅得，先報哈蘭去世"
+      ],
+      "connections": [
+        [
+          "路 3:34–38",
+          "該南與七十士譯本的排列"
+        ],
+        [
+          "創 5:30–32",
+          "三子並列的結尾"
+        ],
+        [
+          "創 10:25–30",
+          "約坍與法勒兩支"
+        ],
+        [
+          "創 12:3",
+          "一家和萬族"
+        ]
+      ],
+      "debates": [
+        "希臘傳統與希伯來文本的名單和年數",
+        "並列不保證出生次序"
+      ],
+      "applications": [
+        "相簿的稱謂與口述資料來源"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-15175-001.jpg",
+          "title": "右邊是帶紋瑪瑙滾印，左邊是現代印痕，兩位女神分立在銘文兩旁",
+          "credit": "The Met 47.115.1 · 美索不達米亞，相傳來自迪爾巴特 · 約公元前 17–16 世紀 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324031",
+          "reading": "古物是右邊高 2.9 厘米的滾印。左邊是今天用它滾壓出來的圖文。試在兩個人像中間找出三行文字。[5]",
+          "license": "The Met 47.115.1 · 美索不達米亞，相傳來自迪爾巴特 · 約公元前 17–16 世紀 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 5:30–32、10:21–30、11:10–27，原文及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "USCCB｜創 11:10–26、12、27 註，家譜結構、年數及該南",
+          "url": "https://bible.usccb.org/bible/genesis/11"
+        },
+        {
+          "number": 3,
+          "label": "Bible Hub｜創 11:26，生育動詞與三個受詞",
+          "url": "https://biblehub.com/text/genesis/11-26.htm"
+        },
+        {
+          "number": 4,
+          "label": "Nadav Sharon｜Antediluvian Knowledge，TheTorah.com，註 1，希伯來文本與希臘譯本的不同排列",
+          "url": "https://thetorah.com/article/antediluvian-knowledge"
+        },
+        {
+          "number": 5,
+          "label": "The Met｜Cylinder seal and modern impression: suppliant goddesses，47.115.1，印文釋讀",
+          "url": "https://www.metmuseum.org/art/collection/search/324031"
+        },
+        {
+          "number": 6,
+          "label": "《中文標準譯本》｜創 10:21–30，希伯兩支",
+          "url": "https://www.bible.com/zh-TW/bible/312/GEN.10.CSBT"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.11.CNV"
+        ]
+      },
+      "translationNote": "第 10、27 節《中文標準譯本》兩次用「譜系」，《和合本修訂版》和《新譯本》都用「後代」。三本保留了兩個段落相同的起筆。第 11 節原文 בָּנִים וּבָנוֹת（bānîm ûḇānôṯ）是兒子和女兒。《和合本修訂版》寫「生兒育女」，另兩本寫「生了其他的兒女」，讓人一讀就知道，除了上節點名的兒子，家中還有別的孩子。第 26、27 節《中文標準譯本》的「塔拉」就是其餘兩本的「他拉」。",
+      "followUp": [
+        "次輪連讀第 49、50 日，核親屬關係、譯名與離鄉的年歲。"
+      ]
     }
   }
 }
