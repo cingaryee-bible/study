@@ -4880,6 +4880,272 @@
       "followUp": [
         "接創 15 的盾牌與賞賜，留意來 7 不應倒填首次敘事。"
       ]
+    },
+    "34": {
+      "id": 34,
+      "book": "創世記",
+      "day": 54,
+      "range": "15",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 15:1–21",
+      "focus": [
+        "15:3–4",
+        "15:6–8",
+        "15:13"
+      ],
+      "themes": [
+        "信靠與追問",
+        "算為義",
+        "應許跨代"
+      ],
+      "words": [
+        [
+          "וְהֶאֱמִן",
+          "wəheʾĕmîn",
+          "創 15:6",
+          "他信靠"
+        ],
+        [
+          "וַיַּחְשְׁבֶהָ לּוֹ",
+          "wayyaḥšəvehā lô",
+          "創 15:6",
+          "他將這事算給他"
+        ],
+        [
+          "יָדֹעַ תֵּדַע",
+          "yādōaʿ tēdaʿ",
+          "創 15:13",
+          "你要確實知道"
+        ],
+        [
+          "יָרַשׁ",
+          "yāraš",
+          "創 15:3–4、7–8",
+          "承繼，取得"
+        ],
+        [
+          "מָגֵן",
+          "māgēn",
+          "創 15:1",
+          "盾牌，與 14:20 交出近音"
+        ]
+      ],
+      "history": [
+        "以利以謝承繼問題與巴比倫收養聲明的限度",
+        "立約劈牲"
+      ],
+      "arguments": [
+        "繼承人與得地以同一動詞連接",
+        "知道的問句由加強語氣的知道回答",
+        "賜地宣告與寄居並置"
+      ],
+      "connections": [
+        [
+          "耶 34:8–20",
+          "背約復奴與過牛犢，創 15 沒有相同咒語"
+        ],
+        [
+          "羅 4:1–12",
+          "保羅的算義、工資與割禮前後"
+        ]
+      ],
+      "debates": [
+        "15:6 省略主語的兩種理解及敘事線索",
+        "15:18 已賜地的宣告不等於即時取得"
+      ],
+      "applications": [
+        "陪伴等候領養者，拒以結果衡量信心"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/ME79_7_4.jpg",
+          "title": "長方泥版上密布楔形文字，下面另有幾行",
+          "credit": "The Met · 79.7.4 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321527",
+          "reading": "巴比倫，約公元前 546 年，泥版長 6.8 厘米。一項改變家人身分的安排，可以留下這樣一份小小的書面聲明。創 15:2–4 卻只讓我們聽到亞伯蘭對將來的推斷。這份後世檔案不能證明他已正式收養以利以謝。[6]",
+          "license": "The Met · 79.7.4 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 14:20、15:1–21、16:6，希伯來文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 15:2–6、10、13、16–18，繼承、句法和立約宣告",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+15&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Daniel A. Klein｜Who Counted Righteousness to Whom?，Jewish Bible Quarterly 36.1，論文摘要",
+          "url": "https://www.jewishbible.org/articles/who-counted-righteousness-to-whom/"
+        },
+        {
+          "number": 4,
+          "label": "《和合本修訂版》｜羅 4:1–12，恩典、工資與割禮",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ROM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 5,
+          "label": "《和合本修訂版》｜耶 34:8–20，重新奴役已獲釋放的人",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JER.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Cuneiform tablet: adoption declaration, Egibi archive，79.7.4",
+          "url": "https://www.metmuseum.org/art/collection/search/321527"
+        },
+        {
+          "number": 7,
+          "label": "NET Bible｜創 14:20 註，交出與盾牌的聲音呼應",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14&version=NET"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.15.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.15.CNV"
+        ]
+      },
+      "translationNote": "第 6 節三本都先寫「亞伯蘭信耶和華」，後半都再寫「耶和華」。這第二個名字把原文沒有明說的主語點明了。《中文標準譯本》和《新譯本》用「算為他的義」，《和合本修訂版》用「算他為義」。前兩本把「這件事」與「他的義」連起來，後者使人留意被評定的人。三本都保留「以此」，要往上一句找出所指。",
+      "followUp": [
+        "與 17 章割禮及出埃及記年數對讀，不自行推算世代。"
+      ]
+    },
+    "35": {
+      "id": 35,
+      "book": "創世記",
+      "day": 55,
+      "range": "16",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 16:1–16",
+      "focus": [
+        "16:3",
+        "16:6–9",
+        "16:12–13"
+      ],
+      "themes": [
+        "上主聽見與看見",
+        "人的權力與苦待",
+        "夏甲的後裔"
+      ],
+      "words": [
+        [
+          "וַתְּעַנֶּהָ",
+          "wattəʿannehā",
+          "創 16:6",
+          "她苦待她"
+        ],
+        [
+          "וְהִתְעַנִּי",
+          "wəhitʿannî",
+          "創 16:9",
+          "你要屈服"
+        ],
+        [
+          "אֵל רֳאִי",
+          "ʾēl rŏʾî",
+          "創 16:13",
+          "看見我的上帝／我所看見的上帝"
+        ],
+        [
+          "לְאִשָּׁה",
+          "ləʾiššâ",
+          "創 16:3",
+          "為妻，三譯本作妾"
+        ],
+        [
+          "יִשְׁמָעֵאל",
+          "yišmāʿēl",
+          "創 16:11",
+          "以實瑪利，神聽見"
+        ]
+      ],
+      "history": [
+        "古代家戶中婢女與妻的身分重疊",
+        "古亞述家書的收信人與女奴歸屬"
+      ],
+      "arguments": [
+        "苦待從 15:13 轉入 16:6、9",
+        "使者三次說話，沒有記下夏甲同意",
+        "母親聽命名，父親實際起名"
+      ],
+      "connections": [
+        [
+          "出 3:7–10",
+          "上主聽見、救出，與本篇要求回去的張力"
+        ]
+      ],
+      "debates": [
+        "看見的主客與見神存活的旁註",
+        "16:12 對立與方位",
+        "回去的命令不能施加給受虐者"
+      ],
+      "applications": [
+        "離家者的安全和私隱",
+        "轉告代禱前徵求同意"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-13441-020.jpg",
+          "title": "楔形文字大泥版旁，泥封內還有小版",
+          "credit": "The Met · 1983.135.4a, b · 約公元前 20–19 世紀 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326712",
+          "reading": "這是第 49 日見過的家書，很可能來自安納托利亞的卡內什。這次讀收信人的名字。庫南尼婭（Kunanniya）是寫信人的妻子，也是收信人之一。館方推測家人為女奴的歸屬起了爭議。誰能參與商議，誰成為商議的對象？這封信沒有記載夏甲一家的事。[4]",
+          "license": "The Met · 1983.135.4a, b · 約公元前 20–19 世紀 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 15:13、16:1–16、21:14–21，希伯來文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 16:2–6、9、11–13，家戶身分、命令與看見的對象",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+16&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Shai Held｜Hagar: An Egyptian Maidservant’s Suffering Is Seen by YHWH，尤見註 8、10–12、15",
+          "url": "https://www.thetorah.com/article/hagar-an-egyptian-maidservants-suffering-is-seen-by-yhwh"
+        },
+        {
+          "number": 4,
+          "label": "The Met｜Cuneiform tablet with a small second tablet: private letter，1983.135.4a, b",
+          "url": "https://www.metmuseum.org/art/collection/search/326712"
+        },
+        {
+          "number": 5,
+          "label": "《和合本修訂版》｜出 3:7–10，聽見和救出",
+          "url": "https://www.bible.com/zh-TW/bible/2625/EXO.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.16.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.16.CNV"
+        ]
+      },
+      "translationNote": "第 13 節，《中文標準譯本》譯「看顧的神」，夏甲驚歎自己竟見到看顧她的那位，旁註另有見後仍活着的讀法。《和合本修訂版》正文用「看見」，旁註「看顧」，問句先說祂看見我，再問我還能否看見祂。《新譯本》用「看顧人的神」，以反問肯定自己也看見了祂。「看顧」說出關懷，「看見」則讓讀者更容易聽出原文反覆用的同一個字根。[1][2]",
+      "followUp": [
+        "對讀 17:20 和創 21 兩次曠野場景及 25:18。其後避免再用 326712 作同一例證。"
+      ]
     }
   }
 }
