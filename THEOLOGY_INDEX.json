@@ -4352,9 +4352,10 @@
       "day": 28,
       "range": "創世記 6:5–12、創世記 8:20–22、創世記 9:8–17、創世記 11:1–9",
       "kind": "整合研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 6:5–12、8:20–22、9:8–17、11:1–9",
       "focus": [
+        "6:14–21",
         "8:1",
         "8:22",
         "9:9",
@@ -4384,6 +4385,24 @@
           "wəzāḵartî",
           "創 9:15",
           "我就會記念"
+        ],
+        [
+          "לְךָ",
+          "ləḵā",
+          "創 6:14、21",
+          "為你，和給牠們連讀"
+        ],
+        [
+          "לָּנוּ",
+          "lānû",
+          "創 11:4",
+          "為我們"
+        ],
+        [
+          "וְלָהֶם",
+          "wəlāhem",
+          "創 6:21",
+          "也給牠們"
         ]
       ],
       "history": [
@@ -4394,7 +4413,8 @@
         "6:5–6 和 8:21 人心與上帝心意的次序倒轉",
         "6:18 預告、8:21 心裏說、9:8–17 向一家說並以虹為記",
         "播種及後代同字異義",
-        "方舟盼望離開、巴別惟恐分散"
+        "方舟盼望離開、巴別惟恐分散",
+        "兩項工程都有為自己或為我們，6:21 的受益者與 8:15–19 及 11:8 的結果才顯出分野。保全生命不等於保全工程。"
       ],
       "connections": [
         [
@@ -4428,7 +4448,7 @@
           "file": "https://images.metmuseum.org/CRDImages/eg/web-large/DT11771.jpg",
           "title": "分層排列的田野和水道，夫婦在穀物和耕牛旁工作",
           "credit": "Charles K. Wilkinson 於 1922 年繪製的摹本 · The Met 30.4.2 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548354",
+          "url": "https://www.metmuseum.org/art/collection/search/548354",
           "reading": "原畫在埃及代爾麥地那的森內傑姆墓室（TT 1），約公元前 1300–1224 年。館方指出，夫婦二人在來世的田野收穀、撒種、拔亞麻。圖中豐收屬於埃及人對來世的想像。創 8:22 談的卻是腳下這片地還存留的日子，農夫仍要下田。[6]",
           "license": "Charles K. Wilkinson 於 1922 年繪製的摹本 · The Met 30.4.2 · 公有領域"
         }
@@ -4473,6 +4493,21 @@
           "number": 8,
           "label": "NET Bible｜創 11:3–4、8–9，工程的目的與結局",
           "url": "https://www.biblegateway.com/passage/?search=Genesis+11&version=NET"
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub｜創 6:14，造方舟的吩咐中「為你」",
+          "url": "https://biblehub.com/text/genesis/6-14.htm"
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub｜創 6:21，收聚糧食與句末兩個受益者",
+          "url": "https://biblehub.com/text/genesis/6-21.htm"
+        },
+        {
+          "number": 11,
+          "label": "Yung Suk Kim｜彼前 3:18–22，論洗禮與復活，Working Preacher",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/first-sunday-in-lent-2/commentary-on-1-peter-318-22-5"
         }
       ],
       "translations": {
@@ -4489,9 +4524,9 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.9.CNV"
         ]
       },
-      "translationNote": "創 8:22《中文標準譯本》用「稼穡」兩字，《和合本修訂版》寫「撒種、收割」，《新譯本》寫「播種、收割」。三本到 9:9 都譯「後裔」。中文清楚分出農時與世代，較難聽出原文重用同一名詞。若改追蹤另一條線，8:1 和 9:15《中文標準譯本》《和合本修訂版》都用「記念」，《新譯本》先用「顧念」，到立約時才用「記念」。",
+      "translationNote": "創 8:22《中文標準譯本》用「稼穡」兩字，《和合本修訂版》寫「撒種、收割」，《新譯本》寫「播種、收割」。三本到 9:9 都譯「後裔」。中文清楚分出農時與世代，較難聽出原文重用同一名詞。若改追蹤另一條線，8:1 和 9:15《中文標準譯本》《和合本修訂版》都用「記念」，《新譯本》先用「顧念」，到立約時才用「記念」。再把 6:14 和 11:4 並排。標準譯本和和修都說挪亞要「為自己」造方舟，新譯本直接說要做方舟。到 6:21，三本卻都清清楚楚寫出「你和牠們」。[9][10]",
       "followUp": [
-        "次輪重看萬族轉入一家的問題、記念的受詞與第 49 日銜接。"
+        "C 查 28→29、48→49 及四章三譯入口、彼前延伸閱讀。26 與 27 都談社區飯食，一談分辦，一談記述勞動，複閱相鄰場景。"
       ]
     },
     "29": {
