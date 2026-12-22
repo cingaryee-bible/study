@@ -17257,6 +17257,340 @@
           "url": "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV"
         }
       ]
+    },
+    "10086": {
+      "id": 10086,
+      "day": 87,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "11:1–11",
+      "passage": "可 11:1–11",
+      "focus": [
+        "11:3、9、11"
+      ],
+      "words": [
+        [
+          "περιβλεψάμενος",
+          "periblepsamenos",
+          "可 11:11",
+          "環視了"
+        ],
+        [
+          "ὁ ἐρχόμενος",
+          "ho erchomenos",
+          "可 11:9",
+          "那要來的"
+        ]
+      ],
+      "themes": [
+        "大衛的國度",
+        "歡呼與求救"
+      ],
+      "history": [
+        "王下 9 的鋪衣與亞 9 的戰馬各自照亮進城的一面"
+      ],
+      "arguments": [
+        "上一段，巴底買把自己的衣服丟下，起來，走到耶穌面前（10:50）"
+      ],
+      "connections": [
+        [
+          "撒迦利亞書 9:9–10",
+          "請把王所騎的牲畜和將被除去的軍備逐一列出來。這位王的宣告會傳到哪些人耳中？"
+        ],
+        [
+          "馬可福音 14:12–16",
+          "對照兩次差遣，其間的村口和城裏各有誰接待了門徒？"
+        ]
+      ],
+      "debates": [
+        "環視與天晚沒有交代失望或憤怒"
+      ],
+      "applications": [
+        "留意會眾的歌聲有沒有蓋過一個人的求救"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/387404/771090/main-image",
+          "title": "基督進入耶路撒冷｜杜勒，約 1508 年。大都會藝術博物館 19.73.176",
+          "collection": "https://www.metmuseum.org/art/collection/search/387404",
+          "rights": "The Met · Public Domain",
+          "note": "先找騎驢的人，再找為他預備道路的人。若要接着畫第 11 節，畫面裏的聲音、光線和人數會怎樣改變？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》· 馬可福音第 11 章及譯註",
+          "url": "https://wd.bible/bible/mrk.11.csbt"
+        },
+        {
+          "number": 2,
+          "label": "Bible Hub · 可 11:11 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/text/mark/11-11.htm"
+        },
+        {
+          "number": 3,
+          "label": "USCCB · 可 11:1–11 與預備晚餐的呼應",
+          "url": "https://bible.usccb.org/bible/mark/11"
+        },
+        {
+          "number": 4,
+          "label": "Ira Brent Driggers，Commentary on Mark 11:1–11 · Working Preacher，進城與君王",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/sunday-of-the-passion-palm-sunday-2/49620"
+        },
+        {
+          "number": 5,
+          "label": "《中文標準譯本》· 亞 9:9–10，和平的君王",
+          "url": "https://wd.bible/bible/zec.9.csbt"
+        },
+        {
+          "number": 6,
+          "label": "《中文標準譯本》· 詩 118:25–26，求救與祝福",
+          "url": "https://wd.bible/bible/psa.118.csbt"
+        },
+        {
+          "number": 7,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 8,
+          "label": "《中文標準譯本》可 11，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.11.CSBT"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版（神版）》可 11，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 10,
+          "label": "《新譯本》可 11，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.11.CNV"
+        }
+      ]
+    },
+    "10087": {
+      "id": 10087,
+      "day": 88,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "11:12–33",
+      "passage": "可 11:12–33",
+      "focus": [
+        "11:13、17、24–26"
+      ],
+      "words": [
+        [
+          "πᾶσιν τοῖς ἔθνεσιν",
+          "pasin tois ethnesin",
+          "可 11:17",
+          "為萬國"
+        ],
+        [
+          "ἐλάβετε",
+          "elabete",
+          "可 11:24",
+          "你們已領受"
+        ]
+      ],
+      "themes": [
+        "萬國禱告的殿",
+        "信靠與饒恕"
+      ],
+      "history": [
+        "兌換與祭牲服務朝聖者，賊窩之喻回指耶 7"
+      ],
+      "arguments": [
+        "「你們」先後出現在兩個地方"
+      ],
+      "connections": [
+        [
+          "耶利米書 7:1–11",
+          "先知站在殿門口，叫哪些人改變生活？哪幾項要求跟他們踏進殿門以前所做的事有關？"
+        ],
+        [
+          "以賽亞書 56:3–8",
+          "哪兩種人擔心自己沒有位置？上帝分別應許他們甚麼？"
+        ]
+      ],
+      "debates": [
+        "區分 11:24 的時態異文與翻譯，11:25 已有饒恕的吩咐"
+      ],
+      "applications": [
+        "欠薪者應補償，不拿饒恕向受害者施壓"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/405357/772862/main-image",
+          "title": "基督趕出聖殿裏兌換銀錢的人｜Maarten van Heemskerck、Dirck Volckertsz Coornhert，1548 年。大都會藝術博物館 1981.1099.1",
+          "collection": "https://www.metmuseum.org/art/collection/search/405357",
+          "rights": "The Met · Public Domain",
+          "note": "數一數看得見的桌子和動作。馬可把這一幕放在兩次看見無花果樹之間。若只留下殿裏的衝突，會讀漏哪一重問題？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》· 馬可福音第 11 章及譯註",
+          "url": "https://wd.bible/bible/mrk.11.csbt"
+        },
+        {
+          "number": 2,
+          "label": "Bible Hub · 可 11:17 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/text/mark/11-17.htm"
+        },
+        {
+          "number": 3,
+          "label": "USCCB · 可 11 章，無花果樹、抄本與權柄之爭",
+          "url": "https://bible.usccb.org/bible/mark/11"
+        },
+        {
+          "number": 4,
+          "label": "Gilberto A. Ruiz，Commentary on John 2:13–25 · Working Preacher，僅參照聖殿兌換背景",
+          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/cleansing-the-temple/commentary-on-john-213-25-2"
+        },
+        {
+          "number": 5,
+          "label": "USCCB · 賽 56:3–8，外族人與聖殿",
+          "url": "https://bible.usccb.org/bible/isaiah/56"
+        },
+        {
+          "number": 6,
+          "label": "《中文標準譯本》· 耶 7:1–11，殿門口的信息",
+          "url": "https://wd.bible/bible/jer.7.csbt"
+        },
+        {
+          "number": 7,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 8,
+          "label": "《中文標準譯本》可 11，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.11.CSBT"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版（神版）》可 11，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 10,
+          "label": "《新譯本》可 11，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.11.CNV"
+        }
+      ]
+    },
+    "10088": {
+      "id": 10088,
+      "day": 89,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "12:1–27",
+      "passage": "可 12:1–27",
+      "focus": [
+        "12:2、9、14、17、25"
+      ],
+      "words": [
+        [
+          "ἀπόδοτε",
+          "apodote",
+          "可 12:17",
+          "交還，付給所應得的"
+        ],
+        [
+          "τῷ καιρῷ",
+          "tō kairō",
+          "可 12:2",
+          "到了時候"
+        ]
+      ],
+      "themes": [
+        "受託與歸還",
+        "復活與神的大能"
+      ],
+      "history": [
+        "葡萄園租約、羅馬稅制與為亡兄弟留名的責任"
+      ],
+      "arguments": [
+        "先有園戶拒絕交出果子，再有人問是否應當把稅款給凱撒"
+      ],
+      "connections": [
+        [
+          "以賽亞書 5:1–7",
+          "比較兩個葡萄園故事，園主各自在等甚麼？以賽亞最後說出上帝盼望看見的果實是甚麼？"
+        ],
+        [
+          "出埃及記 3:4–10",
+          "上帝介紹自己之後，說祂看見、聽見了甚麼？祂準備採取甚麼行動？"
+        ]
+      ],
+      "debates": [
+        "接手園子者未具名，不能據此宣布取代整個民族"
+      ],
+      "applications": [
+        "辦理遺產時也容許自己停下來想念逝者"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/248037/1642430/main-image",
+          "title": "屋大維的銀幣（denarius）｜羅馬，約公元前 29–27 年。大都會藝術博物館 08.170.89",
+          "collection": "https://www.metmuseum.org/art/collection/search/248037",
+          "rights": "The Met · Public Domain",
+          "note": "試找出肖像和銘文。這枚銀幣早於耶穌傳道的年代，供觀察錢幣怎樣呈現權力，無法據此認定耶穌手上的錢是哪一枚。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》· 馬可福音第 12 章及譯註",
+          "url": "https://wd.bible/bible/mrk.12.csbt"
+        },
+        {
+          "number": 2,
+          "label": "Bible Hub · 可 12:17 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/text/mark/12-17.htm"
+        },
+        {
+          "number": 3,
+          "label": "USCCB · 賽 5 章，葡萄園之歌",
+          "url": "https://bible.usccb.org/bible/isaiah/5"
+        },
+        {
+          "number": 4,
+          "label": "N. Clayton Croy，Commentary on Mark 12:1–12 or Mark 12:13–17 · Working Preacher，園戶與稅款",
+          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/parable-of-the-tenants-or-taxes-to-caesar/commentary-on-mark-121-12-13-17"
+        },
+        {
+          "number": 5,
+          "label": "USCCB · 申 25:5–10，為亡兄弟留名的婚姻安排",
+          "url": "https://bible.usccb.org/bible/deuteronomy/25"
+        },
+        {
+          "number": 6,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 7,
+          "label": "《中文標準譯本》可 12，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.12.CSBT"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版（神版）》可 12，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 9,
+          "label": "《新譯本》可 12，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.12.CNV"
+        }
+      ]
     }
   }
 }
