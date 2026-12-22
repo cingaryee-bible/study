@@ -5391,6 +5391,133 @@
       "followUp": [
         "跟撒拉的笑、以撒出生與 25:12–18 族長家譜核對。"
       ]
+    },
+    "38": {
+      "id": 38,
+      "book": "創世記",
+      "day": 58,
+      "range": "創世記 12:1–3、17–20、創世記 14:18–24、創世記 16:5–13、創世記 17:18–21",
+      "kind": "整合研讀",
+      "revision": 4,
+      "passage": "創 12:1–3、17–20，14:18–24，16:5–13，17:18–21",
+      "focus": [
+        "12:2–3",
+        "14:19–20",
+        "17:20"
+      ],
+      "themes": [
+        "萬族蒙福",
+        "賜福與承約",
+        "權力和說話的位置"
+      ],
+      "words": [
+        [
+          "וֶהְיֵה בְּרָכָה",
+          "wehyēh bərāḵâ",
+          "創 12:2",
+          "要成為祝福"
+        ],
+        [
+          "מִבֵּית / בֵּית",
+          "mibbêt / bêt",
+          "創 12:1、15",
+          "某人的家"
+        ],
+        [
+          "לְגוֹי גָּדוֹל",
+          "ləgôy gādôl",
+          "創 12:2、17:20",
+          "成為大國"
+        ]
+      ],
+      "history": [
+        "宮廷、戰後分配、婢女的處境",
+        "古亞述商隊帳目記錄嚮導工錢和飼料"
+      ],
+      "arguments": [
+        "父家與法老的家相連，厚待並非自動等於祝福",
+        "14:20 與 16:6 交在手中，盟友和婢女所得待遇不同",
+        "以實瑪利也得大國應許，母親的苦先被聽見"
+      ],
+      "connections": [
+        [
+          "加 3:6–14",
+          "保羅將創 15:6 及萬族得福連到外邦人因信領受聖靈"
+        ]
+      ],
+      "debates": [
+        "創 12:2 命令形式和目的或結果",
+        "沒有根據把法老的受災推演成他詛咒族長"
+      ],
+      "applications": [
+        "網店出貨、隱藏勞動與實際選擇"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-13441-005.jpg",
+          "title": "密密寫滿楔形文字的商隊帳目泥版",
+          "credit": "The Met · 66.245.10 · 約公元前 20–19 世紀 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325851",
+          "reading": "這塊泥版很可能來自安納托利亞的卡內什。帳上有錫和布匹，還要算嚮導的衣物、工錢和驢的飼料。這是商隊的帳，不能當作族長的帳簿。回看創 14:24，假如只記亞伯蘭沒有取走財物，哪幾筆開支就會消失？[6]",
+          "license": "The Met · 66.245.10 · 約公元前 20–19 世紀 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 12:1–3、13–20，14:18–24，16:5–13，17:18–21",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 12:2–3，命令形式與目的、結果，萬族怎樣得福",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+12&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Justin Michael Reed｜Commentary on Genesis 12:1–4a，Working Preacher，從其他家族的角度讀蒙召",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/second-sunday-in-lent/commentary-on-genesis-121-4a-6"
+        },
+        {
+          "number": 4,
+          "label": "NET Bible｜創 16:6、9–13，手、苦待、聽見和看見",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+16&version=NET"
+        },
+        {
+          "number": 5,
+          "label": "《和合本修訂版》｜加 3:6–14，保羅並讀創 15 的信與萬族得福",
+          "url": "https://www.bible.com/zh-TW/bible/2625/GAL.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Cuneiform tablet: caravan account，66.245.10，商隊開支與結算",
+          "url": "https://www.metmuseum.org/art/collection/search/325851"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.12.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.14.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.16.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.17.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.12.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.14.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.16.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.17.CNV"
+        ]
+      },
+      "translationNote": "創 12:2，《和合本修訂版》用「你要使別人得福」，旁註直譯「你要成為福氣」。《新譯本》轉了語氣，「你也必使別人得福」。《中文標準譯本》用「你也必成為別人的祝福」，並註明「別人的」是補出的。三本都用「別人」帶讀者望向下一節的萬族。「要」讓人聽見呼召，「也必」則叫人留意誰能使這句話成真。[2]再讀 14:19 和 17:20，三本都讓人聽見，祭司為亞伯蘭祝福，上帝也賜福給以實瑪利。",
+      "followUp": [
+        "接 ID 39，留意來客祝福、工作分配和 18:18 再現萬族。"
+      ]
     }
   }
 }
