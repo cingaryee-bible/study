@@ -1199,7 +1199,7 @@
       "day": 8,
       "range": "2:1–3",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "passage": "創 2:1–3",
       "focus": [
         "2:1–3"
@@ -1248,7 +1248,7 @@
       "connections": [
         [
           "出 16:19–30",
-          "兩次留糧過夜的不同後果，第六天得到兩份糧。"
+          "摩西吩咐留糧，耶和華對摩西說話。兩次留糧結果有別。"
         ],
         [
           "出 20:8–11",
@@ -1325,6 +1325,11 @@
           "number": 9,
           "label": "Bible Hub · 出 16:29，安息日和兩天的糧",
           "url": "https://biblehub.com/text/exodus/16-29.htm"
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub · 出 16:28，耶和華向摩西說話",
+          "url": "https://biblehub.com/text/exodus/16-28.htm"
         }
       ],
       "translations": {
@@ -1349,7 +1354,7 @@
       "day": 9,
       "range": "創世記 1:1–31、創世記 2:1–3",
       "kind": "整合研讀",
-      "revision": 5,
+      "revision": 6,
       "passage": "創 1:1–2:3",
       "focus": [
         "1:25、29–31"
@@ -1416,7 +1421,7 @@
       "applications": [
         "替遲歸的人留飯",
         "由完成的事回看先領受的供應",
-        "從碗裏的食物回溯供養人的土地"
+        "留飯的人有沒有吃過"
       ],
       "images": [
         {
@@ -1671,7 +1676,7 @@
       "day": 11,
       "range": "2:18–25",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "passage": "創 2:18–25",
       "focus": [
         "2:18–20",
@@ -1846,6 +1851,11 @@
           "number": 13,
           "label": "C. John Collins · The Wayyiqtol as ‘Pluperfect’: When and Why，Tyndale Bulletin 46（1995），頁 136–139，尤見 139",
           "url": "https://www.tyndalebulletin.org/api/v1/articles/30401-the-_wayyiqtol_-as-pluperfect-when-and-why.pdf#page=23"
+        },
+        {
+          "number": 14,
+          "label": "Bible Hub · 創 2:24，離開的動詞形式",
+          "url": "https://biblehub.com/text/genesis/2-24.htm"
         }
       ],
       "translations": {
@@ -2013,12 +2023,12 @@
       "day": 13,
       "range": "3:8–19",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "passage": "創 3:8–19",
       "focus": [
-        "3:8–13",
-        "3:14–15",
-        "3:16–19"
+        "3:8–9",
+        "3:12–13",
+        "3:15–17"
       ],
       "themes": [
         "受騙與個人責任",
@@ -2069,7 +2079,8 @@
         "zeraʿ 可作集合名詞，單數代詞不獨自證明彌賽亞個人；正典與接收史另層處理。",
         "šûp̄ 兩次相同，三譯差別不能製造一強一弱兩個動詞。",
         "「他必管轄」是向女人描述第三人稱行動，不是向丈夫頒令。",
-        "ʿiṣṣāḇôn 連接生育與土地取食的辛勞，仍保留經驗差異。"
+        "ʿiṣṣāḇôn 連接生育與土地取食的辛勞，仍保留經驗差異。",
+        "3:16 兩個近音名詞要分辨，首個名詞再現於 3:17 和 5:29。"
       ],
       "connections": [
         [
@@ -2176,8 +2187,8 @@
         },
         {
           "number": 14,
-          "label": "《中文標準譯本》羅 16:20，神、撒但與你們的腳",
-          "url": "https://www.bible.com/zh-TW/bible/312/ROM.16.CSBT"
+          "label": "《中文標準譯本》羅 16:20，神、撒旦與你們的腳",
+          "url": "https://www.bible.com/bible/312/ROM.16.CSBT"
         },
         {
           "number": 15,
@@ -2201,8 +2212,8 @@
         },
         {
           "number": 19,
-          "label": "Pauline Paris Buisch · The Rest of Her Offspring，Novum Testamentum 60 (2018)",
-          "url": "https://doi.org/10.1163/15685365-12341614"
+          "label": "Pauline Paris Buisch · The Rest of Her Offspring，Novum Testamentum 60 (2018)，頁 386–401，doi 10.1163/15685365-12341614",
+          "url": "https://www.academia.edu/37708436/The_Rest_of_Her_Offspring_The_Relationship_between_Revelation_12_and_the_Targumic_Expansion_of_Genesis_3_15"
         },
         {
           "number": 20,
@@ -2218,6 +2229,16 @@
           "number": 22,
           "label": "The Met · Model Bakery and Brewery from the Tomb of Meketre，20.3.12",
           "url": "https://www.metmuseum.org/art/collection/search/544258"
+        },
+        {
+          "number": 23,
+          "label": "Bible Hub · 創 3:17，從土地取食的辛勞",
+          "url": "https://biblehub.com/text/genesis/3-17.htm"
+        },
+        {
+          "number": 24,
+          "label": "Bible Hub · 創 5:29，拉麥說起雙手的辛勞",
+          "url": "https://biblehub.com/text/genesis/5-29.htm"
         }
       ],
       "translations": {
