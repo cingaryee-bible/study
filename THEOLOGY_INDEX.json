@@ -12634,6 +12634,151 @@
       "followUp": [
         "總結對照 50:24–25 和出 13:19。"
       ]
+    },
+    "95": {
+      "id": 95,
+      "book": "創世記",
+      "kind": "書卷總結",
+      "range": "創世記 11:27–32、創世記 12:1–9、創世記 50:15–26、出埃及記 13:19",
+      "revision": 4,
+      "day": 155,
+      "passage": "創世記 11:27–32、創世記 12:1–9、創世記 50:15–26、出埃及記 13:19",
+      "focus": [
+        "11:30–32",
+        "12:5–7",
+        "50:24–26",
+        "出 13:19"
+      ],
+      "themes": [
+        "賜地與後裔",
+        "眷顧與群體記憶",
+        "萬族與一家"
+      ],
+      "words": [
+        [
+          "וַיִּקַּח",
+          "wayyiqqaḥ",
+          "創 11:31，12:5，出 13:19",
+          "他帶着"
+        ],
+        [
+          "לְזַרְעֲךָ",
+          "ləzarʿăḵā",
+          "創 12:7",
+          "給你的後裔"
+        ],
+        [
+          "פָּקֹד יִפְקֹד",
+          "pāqōḏ yip̄qōḏ",
+          "創 50:24–25，出 13:19",
+          "必定眷顧"
+        ]
+      ],
+      "history": [
+        "瓦赫木棺供物文字與口述遺命的媒介差異",
+        "示劍買地與安葬"
+      ],
+      "arguments": [
+        "三次帶着的主語與受詞",
+        "兩次起誓與領上去的主語",
+        "從和你們一起到和他一起"
+      ],
+      "connections": [
+        [
+          "創 47:19–26",
+          "埃及人得存活與失地"
+        ],
+        [
+          "創 37、42:21、50:17",
+          "遲來的聆聽"
+        ],
+        [
+          "出 1:1–8",
+          "家族名單與新王的遺忘"
+        ],
+        [
+          "書 24:32",
+          "示劍安葬回照創 12、33"
+        ]
+      ],
+      "debates": [
+        "11:31 出發主語的古譯差異及未交代的動機",
+        "應許的特定對象，拒絕套作個人保證"
+      ],
+      "applications": [
+        "搬屋時保留照片背後的姓名與照顧記憶"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545123/1081934/main-image",
+          "title": "瓦赫木棺局部，眼睛上方可見一行文字",
+          "credit": "The Met · 20.3.202a, b · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/545123",
+          "reading": "沿着上一段那雙眼睛往上看。據館方說明，木棺上緣和棺蓋的銘文記有供物禱文。瓦赫的木棺讓我們看見人可以怎樣把話寫在棺上。創 50:25–26 沒有記下任何棺上的字。約瑟那句話交給誰記住了？",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創世記 11、12、50，希伯來文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "H. E. Ryle · Cambridge Bible，創 11:31，遷移原因及古譯差異",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/11.htm"
+        },
+        {
+          "number": 3,
+          "label": "NET Bible · 創 12:7，後裔的語境義",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+12&version=NET"
+        },
+        {
+          "number": 4,
+          "label": "NET Bible · 創 50:24–25，眷顧與帶離埃及",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+50&version=NET"
+        },
+        {
+          "number": 5,
+          "label": "Open Scriptures · 出埃及記 13:19，希伯來文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Exod.xml"
+        },
+        {
+          "number": 6,
+          "label": "NET Bible · 出 13:19，鄭重起誓的句法",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+13&version=NET"
+        },
+        {
+          "number": 7,
+          "label": "The Met · Coffin of Wah，20.3.202a, b，棺緣與棺蓋銘文",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545123"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.12.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.50.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/EXO.13.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.50.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.11.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.12.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.50.CNV",
+          "https://www.bible.com/zh-TW/bible/40/EXO.13.CNV"
+        ]
+      },
+      "translationNote": "創 11:31《中文標準譯本》的「塔拉」就是《和合本修訂版》和《新譯本》的「他拉」。三本都把一家人一同出發的情景譯得很流暢，讀到 12:5，留心誰接替父親帶隊。50:24《和修版》用「必定看顧」，其餘兩本用「必定眷顧」，到 25 節三本同用「必定眷顧」。原文兩次完全一樣。《新譯本》在 25 節明說「應許之地」，把上一節的去處補了進來。再用上方出 13:19 的「譯本對照」看摩西的動作，《中文標準譯本》譯作「一起帶上」，《和修版》用「一起帶走」，《新譯本》用「同去」。這一次，多留意「一起」。",
+      "followUp": [
+        "第二輪獨立總審時對照導論三問、各段整合及示劍線索。"
+      ]
     }
   }
 }
