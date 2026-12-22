@@ -9630,12 +9630,12 @@
       "day": 115,
       "range": "33",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 33",
       "focus": [
         "33:4",
         "33:9–12",
-        "33:19–20"
+        "33:18–20"
       ],
       "themes": [
         "接納與補還",
@@ -9664,7 +9664,8 @@
       "arguments": [
         "兩次舉目和哭的複數",
         "創 27:36 拿走我的祝福與 33:11 請收下我的祝福",
-        "擁抱先於收禮，同哭未必同行"
+        "擁抱先於收禮，同哭未必同行",
+        "很多與一切作為推辭和堅持的理由，33:18 回聽伯特利的許願及示劍的下文。"
       ],
       "connections": [
         [
@@ -9686,7 +9687,8 @@
       ],
       "debates": [
         "點記或涉抄本文句，不能判定以掃動機",
-        "未交代是否赴約，禮物不等於轉讓祝福"
+        "未交代是否赴約，禮物不等於轉讓祝福",
+        "33:18 馬所拉讀法可作安然，希臘古譯作沙冷。"
       ],
       "applications": [
         "家人和解與院費安排",
@@ -9697,7 +9699,7 @@
           "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835809.jpg",
           "title": "兩個男子相向俯身，一人的手搭在另一人肩上，遠處有人觀看",
           "credit": "Dalziel 兄弟據 George Frederic Watts 原作刻製 · 1881 年 · 木口木刻 · The Met 26.99.1(21) · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/642876",
+          "url": "https://www.metmuseum.org/art/collection/search/642876",
           "reading": "畫家把前景幾乎全留給兩兄弟。留意後方的人要從哪裏才看得見他們。回到第 5–7 節，兩人相擁以後，其他人又用甚麼姿勢走近以掃？[6]",
           "license": "Dalziel 兄弟據 George Frederic Watts 原作刻製 · 1881 年 · 木口木刻 · The Met 26.99.1(21) · 公有領域"
         }
@@ -9705,7 +9707,7 @@
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 33 與創 27:35–36 的原文和詞形",
+          "label": "Open Scriptures｜創 27:35–36、28:21、33 的原文和詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -9720,8 +9722,8 @@
         },
         {
           "number": 4,
-          "label": "Oracc｜亞瑪拿書信 EA 286，耶路撒冷來函，開首致敬語",
-          "url": "https://oracc.museum.upenn.edu/aemw/amarna/P271088"
+          "label": "K. C. Hanson｜亞瑪拿書信 EA 286，耶路撒冷來函第 1–4 行，阿卡德語轉寫及英譯",
+          "url": "https://www.kchanson.com/ANCDOCS/meso/amarna286.html"
         },
         {
           "number": 5,
@@ -9736,7 +9738,12 @@
         {
           "number": 7,
           "label": "《中文標準譯本》｜創 45:14–15，伏在頸項上哭和親吻眾兄弟",
-          "url": "https://www.bible.com/zh-TW/bible/312/GEN.45.CSBT"
+          "url": "https://www.bible.com/bible/312/GEN.45.CSBT"
+        },
+        {
+          "number": 8,
+          "label": "《七十士譯本》｜創 33:18，Swete 編本，將沙冷讀作地名",
+          "url": "https://biblehub.com/sepd/genesis/33.htm"
         }
       ],
       "translations": {
