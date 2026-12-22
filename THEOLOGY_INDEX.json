@@ -426,7 +426,7 @@
       "day": 3,
       "range": "1:1–5",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 1:1–5",
       "focus": [
         "1:1–5"
@@ -437,18 +437,6 @@
         "光與時間"
       ],
       "words": [
-        [
-          "בְּרֵאשִׁית",
-          "bərēʾšît",
-          "創 1:1",
-          "起初，是否由下文限定"
-        ],
-        [
-          "בָּרָא",
-          "bārāʾ",
-          "創 1:1",
-          "祂創造"
-        ],
         [
           "רוּחַ אֱלֹהִים",
           "rûaḥ ʾĕlōhîm",
@@ -466,6 +454,18 @@
           "yôm ʾeḥād",
           "創 1:5",
           "一日"
+        ],
+        [
+          "בְּרֵאשִׁית",
+          "bərēʾšît",
+          "創 1:1",
+          "起初，是否由下文限定"
+        ],
+        [
+          "בָּרָא",
+          "bārāʾ",
+          "創 1:1",
+          "祂創造"
         ]
       ],
       "history": [
@@ -474,7 +474,8 @@
       "arguments": [
         "區分獨立句的兩種功能與時間從句。1:2 的語序交代背景。",
         "1:3 命令與結果相接。1:5 晝與日共用一詞。命名黑暗有別於評價黑暗。",
-        "41:38 的完整搭配和 8:1 的水上之風提供不同類別的證據。"
+        "41:38 的完整搭配和 8:1 的水上之風提供不同類別的證據。",
+        "1:4 的敘事動詞有明說的主語，1:18 的不定詞說明安放光體的目的。"
       ],
       "connections": [
         [
@@ -496,7 +497,7 @@
       ],
       "images": [
         {
-          "file": "docs/study/light.png",
+          "file": "light.png",
           "title": "杜雷以強烈黑白線條表現光在幽暗中展開",
           "credit": "Gustave Doré〈光的創造〉，公有領域。",
           "url": "https://commons.wikimedia.org/wiki/File:Creation_of_Light.png",
@@ -554,6 +555,21 @@
           "number": 10,
           "label": "《七十士譯本》創 1:1–5，希臘文開首和第一日",
           "url": "https://www.septuagint.bible/-/genesis-1"
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub · 創 1:4，上帝分開光暗",
+          "url": "https://biblehub.com/text/genesis/1-4.htm"
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 創 1:18，說明安放光體的目的",
+          "url": "https://biblehub.com/text/genesis/1-18.htm"
+        },
+        {
+          "number": 13,
+          "label": "《中文標準譯本》約 1:5 正文與旁註",
+          "url": "https://www.bible.com/bible/312/JHN.1.CSBT"
         }
       ],
       "translations": {
@@ -578,7 +594,7 @@
       "day": 4,
       "range": "1:6–13",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 1:6–13",
       "focus": [
         "1:6–8、11–12"
@@ -619,7 +635,8 @@
       ],
       "arguments": [
         "第 9 節只吩咐下面的水聚集。第三日的兩次好分別落在命名和生長之後。",
-        "土地從得名到成為動詞主語，種子出現在命令與結果中。"
+        "土地從得名到成為動詞主語，種子出現在命令與結果中。",
+        "1:11 的成就公式先於 1:12 的鋪敘。以地作主語與地上作處所，讀者聽到的重點不同。"
       ],
       "connections": [
         [
@@ -649,7 +666,7 @@
           "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP825614.jpg",
           "title": "圓形版畫中，帶翅膀的人物俯身伸手，下方兩人分坐在草木與波浪之間",
           "credit": "Jan Muller 據 Hendrick Goltzius 原作刻製，1589 年。大都會藝術博物館 53.601.338(9)，公有領域。",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/374002",
+          "url": "https://www.metmuseum.org/art/collection/search/374002",
           "reading": "留意兩個斜倚的人物，一邊有浪花，另一邊有葉子。畫家把海陸畫成人物。回到第 9–12 節，水和地各自怎樣回應上帝的話？",
           "license": "Jan Muller 據 Hendrick Goltzius 原作刻製，1589 年。大都會藝術博物館 53.601.338(9)，公有領域。"
         }
