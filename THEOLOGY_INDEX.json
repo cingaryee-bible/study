@@ -424,6 +424,293 @@
       "followUp": [
         "第二輪對讀 ID 7、8、9 的治理、歇工與飲食，留意 ID 38、95 的回應。"
       ]
+    },
+    "3": {
+      "id": 3,
+      "book": "創世記",
+      "day": 3,
+      "range": "1:1–5",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 1:1–5",
+      "focus": [
+        "1:1–5"
+      ],
+      "themes": [
+        "創造的話語與回應",
+        "夜的命名",
+        "光與時間"
+      ],
+      "words": [
+        [
+          "בְּרֵאשִׁית",
+          "bərēʾšît",
+          "創 1:1",
+          "起初，是否由下文限定"
+        ],
+        [
+          "בָּרָא",
+          "bārāʾ",
+          "創 1:1",
+          "祂創造"
+        ],
+        [
+          "רוּחַ אֱלֹהִים",
+          "rûaḥ ʾĕlōhîm",
+          "創 1:2",
+          "神的靈，或神的風"
+        ],
+        [
+          "יְהִי אוֹר וַיְהִי־אוֹר",
+          "yəhî ʾôr · wayhî ʾôr",
+          "創 1:3",
+          "要有光，就有了光"
+        ],
+        [
+          "יוֹם אֶחָד",
+          "yôm ʾeḥād",
+          "創 1:5",
+          "一日"
+        ]
+      ],
+      "history": [
+        "以古代近東上下水域的圖景定位光體。希臘文古譯將開首獨立成句。"
+      ],
+      "arguments": [
+        "區分獨立句的兩種功能與時間從句。1:2 的語序交代背景。",
+        "1:3 命令與結果相接。1:5 晝與日共用一詞。命名黑暗有別於評價黑暗。",
+        "41:38 的完整搭配和 8:1 的水上之風提供不同類別的證據。"
+      ],
+      "connections": [
+        [
+          "約 1:1–5、14",
+          "光、道與黑暗的回應，不視創世記的夜為道德之惡。"
+        ],
+        [
+          "詩 104:19–23",
+          "夜裏的走獸向神求食。"
+        ]
+      ],
+      "debates": [
+        "Holmstedt 讀為限定起始時段，NET 取獨立句。不能從一個動詞裁決物質起源。",
+        "風與靈、第一日的光和第四日的光體、日的長度"
+      ],
+      "applications": [
+        "醫院回程的陪伴",
+        "拒絕即時得答的保證，依約問候"
+      ],
+      "images": [
+        {
+          "file": "docs/study/light.png",
+          "title": "杜雷以強烈黑白線條表現光在幽暗中展開",
+          "credit": "Gustave Doré〈光的創造〉，公有領域。",
+          "url": "https://commons.wikimedia.org/wiki/File:Creation_of_Light.png",
+          "reading": "杜雷用雲層、斜射的光線和水面引導我們的視線。試遮住圖的上半部，只看水面，你還看得出光從哪裏來嗎？第 3 節實際交代了甚麼？",
+          "license": "Gustave Doré〈光的創造〉，公有領域。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《和合本修訂版》神版 · 創 1:1–2，兩處斷句旁註與「神的風」",
+          "url": "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 1:1–5，起首句、背景、風與靈、日的長度",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+1&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Joseph Scrivner · Commentary on Genesis 1:1—2:4a，古代近東的天地圖景及兩組三日",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/the-holy-trinity/commentary-on-genesis-11-31-21-4a"
+        },
+        {
+          "number": 4,
+          "label": "Robert D. Holmstedt · The Restrictive Syntax of Genesis i 1，Vetus Testamentum 58（2008），頁 64–66，例 17",
+          "url": "https://www.thehebrewcafe.com/articles/cook-holmstedt-articles/Holmstedt_GenesisRelative_VT2008.pdf#page=10"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 創 1:3 命令與敘事形式",
+          "url": "https://biblehub.com/text/genesis/1-3.htm"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 創 1:5 原文及英文譯本對照",
+          "url": "https://biblehub.com/text/genesis/1-5.htm"
+        },
+        {
+          "number": 7,
+          "label": "YouVersion · 《中文標準譯本》創世記第 1 章",
+          "url": "https://www.bible.com/bible/312/GEN.1.CSBT"
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · 創 1:2，רוּחַ 及分詞 מְרַחֶפֶת",
+          "url": "https://biblehub.com/text/genesis/1-2.htm"
+        },
+        {
+          "number": 9,
+          "label": "Open Scriptures · Westminster Leningrad Codex，創世記原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 10,
+          "label": "《七十士譯本》創 1:1–5，希臘文開首和第一日",
+          "url": "https://www.septuagint.bible/-/genesis-1"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.1.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.1.CNV"
+        ]
+      },
+      "translationNote": "第 1 節《中文標準譯本》寫「諸天和大地」，《和合本修訂版》和《新譯本》寫「天地」。三本正文都在這裏停句，第 2 節也都讀作「神的靈」。和修另列「神的風」及兩種接續下文的讀法。第 3 節三本都以「就有了光」回應命令。讀到第 5 節，三本又都把同一個 יוֹם 先譯作「晝」，再譯成「第一日」的「日」。中文分用兩個字，意思清楚了，卻比較難聽出那一聲重複。[1][5][6][7][9]",
+      "followUp": [
+        "第二輪與 ID 5 核對分光暗的主語，ID 22 和 41 章核對風與靈。"
+      ]
+    },
+    "4": {
+      "id": 4,
+      "book": "創世記",
+      "day": 4,
+      "range": "1:6–13",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 1:6–13",
+      "focus": [
+        "1:6–8、11–12"
+      ],
+      "themes": [
+        "分水與可居之地",
+        "尚未結果已看為好",
+        "土地參與生長"
+      ],
+      "words": [
+        [
+          "רָקִיעַ",
+          "rāqîaʿ",
+          "創 1:6",
+          "穹蒼"
+        ],
+        [
+          "תַּדְשֵׁא הָאָרֶץ דֶּשֶׁא",
+          "taḏšēʾ hāʾāreṣ dešeʾ",
+          "創 1:11",
+          "讓地長出植物"
+        ],
+        [
+          "זַרְעוֹ בוֹ",
+          "zarʿô ḇô",
+          "創 1:11–12",
+          "它的種子在其中"
+        ],
+        [
+          "וַתּוֹצֵא",
+          "wattôṣēʾ",
+          "創 1:12",
+          "地便生出"
+        ]
+      ],
+      "history": [
+        "古代天穹與上下水域。以希臘文古譯檢視評語的傳承，區分後世版畫與古代宇宙圖景。"
+      ],
+      "arguments": [
+        "第 9 節只吩咐下面的水聚集。第三日的兩次好分別落在命名和生長之後。",
+        "土地從得名到成為動詞主語，種子出現在命令與結果中。"
+      ],
+      "connections": [
+        [
+          "詩 148:4",
+          "上方的水也受邀讚美"
+        ],
+        [
+          "詩 104:10–18",
+          "滋養不同生物"
+        ],
+        [
+          "創 7:11、8:2",
+          "上下水域反向呼應分水。"
+        ]
+      ],
+      "debates": [
+        "穹頂與空間兩種理解。",
+        "希臘文 1:6 成就和 1:8 評語需分開比較，單處相同不足確定新譯本底本。",
+        "植物總稱與青草並列"
+      ],
+      "applications": [
+        "學校天台菜園",
+        "由孩子帶路說出疏通去水口的價值"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP825614.jpg",
+          "title": "圓形版畫中，帶翅膀的人物俯身伸手，下方兩人分坐在草木與波浪之間",
+          "credit": "Jan Muller 據 Hendrick Goltzius 原作刻製，1589 年。大都會藝術博物館 53.601.338(9)，公有領域。",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/374002",
+          "reading": "留意兩個斜倚的人物，一邊有浪花，另一邊有葉子。畫家把海陸畫成人物。回到第 9–12 節，水和地各自怎樣回應上帝的話？",
+          "license": "Jan Muller 據 Hendrick Goltzius 原作刻製，1589 年。大都會藝術博物館 53.601.338(9)，公有領域。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Joseph Scrivner · Commentary on Genesis 1:1—2:4a，水、穹蒼與可居之地",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/the-holy-trinity/commentary-on-genesis-11-31-21-4a"
+        },
+        {
+          "number": 2,
+          "label": "Bible Hub · 創 1:6 希伯來文逐詞及形態對照",
+          "url": "https://biblehub.com/text/genesis/1-6.htm"
+        },
+        {
+          "number": 3,
+          "label": "《七十士譯本》創 1:6–13，分水和三次「好」（本頁編節 8、10、13）",
+          "url": "https://www.septuagint.bible/-/genesis-1"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures · Westminster Leningrad Codex，創世記原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 創 1:6–11，天空的理解、乾地顯露及植物的分類",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+1&version=NET"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 創 1:11，使植物萌生的動詞和名詞",
+          "url": "https://biblehub.com/text/genesis/1-11.htm"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 創 1:12，地長出植物",
+          "url": "https://biblehub.com/text/genesis/1-12.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.1.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.1.CNV"
+        ]
+      },
+      "translationNote": "三本都譯「穹蒼」。《中文標準譯本》和《和合本修訂版》跟希伯來文一樣，到第 7 節分水後才說事情成了。《新譯本》在第 6 節命令之後就說「事就這樣成了」，位置和希臘文相同。可是第 8 節三本都沒有「好」，不可單憑一句的位置推斷整段的底本。第 11 節，《中文標準譯本》和《和合本修訂版》先說「植物」，再分述草木。《新譯本》把「青草」和蔬菜、樹木並列。讀到第 12 節，試按這兩種分法再數一次地長出的東西。[3][4][5]",
+      "followUp": [
+        "回讀 ID 6、9 和洪水各段，跟進食物、豐饒與水域。"
+      ]
     }
   }
 }
