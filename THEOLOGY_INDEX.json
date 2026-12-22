@@ -5021,7 +5021,7 @@
       "day": 52,
       "range": "13",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 13:1–18",
       "focus": [
         "13:8–9",
@@ -5065,12 +5065,17 @@
       "arguments": [
         "饑荒與富有同用 kāvēd",
         "地不能承載到兩次舉目",
-        "分開時仍稱弟兄，見地卻數不盡後裔"
+        "分開時仍稱弟兄，見地卻數不盡後裔",
+        "爭執雙方與在地居民有別，分居後仍稱弟兄。由舊壇至新壇，比較 12:7 與 13:15 的對象和期限。"
       ],
       "connections": [
         [
           "來 11:8–10",
           "後來以住帳棚談寄居，未將應許等同當場佔有"
+        ],
+        [
+          "創 4:9、14:12–16",
+          "分居以後，誰還過問弟兄的安危？"
         ]
       ],
       "debates": [
@@ -5082,18 +5087,18 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/an1981.53.jpg",
-          "title": "陶製公羊頭，眼睛旁仍看得見隆起的輪廓",
-          "credit": "The Met · 1981.53 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326655",
-          "reading": "美索不達米亞南部，約公元前 3500–3100 年，高 12.7 厘米。試看這件小陶塑如何突出羊眼與鼻吻。它留下了當地人觀看羊的方式，無從告訴我們迦南牧人有多少羊、要用多少地。[4]",
-          "license": "The Met · 1981.53 · 公有領域"
+          "file": "https://upload.wikimedia.org/wikipedia/commons/6/65/Wadi-Kelt-Dok-301801.jpg",
+          "title": "乾燥山坡下有一片片綠色田地，房舍散布其間，遠處山脊漸淡",
+          "credit": "Bukvoed 攝 · 2017 年 1 月 7 日 · Wikimedia Commons · CC BY-SA 3.0 · 原圖",
+          "url": "https://commons.wikimedia.org/wiki/File:Wadi-Kelt-Dok-301801.jpg",
+          "reading": "先看近處的田和房子，再望向山腳。照片讓我們看見哪裏有綠意，卻沒有說水從哪裏來、誰可以取用。這是耶利哥附近的近代景觀，無法據此定位羅得站立的地方。第 10 節又有哪些事，是站在高處也看不見的？[4]",
+          "license": "Bukvoed 攝 · 2017 年 1 月 7 日 · Wikimedia Commons · CC BY-SA 3.0 · 原圖"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 12:10、13:2–17、14:12–16，希伯來文與詞形",
+          "label": "Open Scriptures｜創 4:9、12:7–10、13:1–18、14:12–16，希伯來文與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -5108,8 +5113,8 @@
         },
         {
           "number": 4,
-          "label": "The Met｜Head of a ram，1981.53",
-          "url": "https://www.metmuseum.org/art/collection/search/326655"
+          "label": "Bukvoed｜Wadi-Kelt-Dok-301801，拍攝地、日期、作者及使用條款",
+          "url": "https://commons.wikimedia.org/wiki/File:Wadi-Kelt-Dok-301801.jpg"
         }
       ],
       "translations": {
@@ -5123,9 +5128,9 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.13.CNV"
         ]
       },
-      "translationNote": "第 8 節的 אַחִים（ʾaḥîm，弟兄），《中文標準譯本》和《和合本修訂版》譯作「一家人」，《新譯本》作「至親」。《中文標準譯本》另註「弟兄」。第 9 節這一本譯「與我分開」，另兩本譯「離開我」。讀到第 11 節，三本都寫「彼此分開」。叔姪各走一方，希伯來文還用「一人離開他的弟兄」這個說法，讓人聽到第 8 節的回聲。[1][2]",
+      "translationNote": "第 8 節的 אַחִים（ʾaḥîm，弟兄），《中文標準譯本》和《和合本修訂版》譯作「一家人」，《新譯本》作「至親」。《中文標準譯本》另註「弟兄」。第 9 節這一本譯「與我分開」，另兩本譯「離開我」。讀到第 11 節，三本都寫「彼此分開」。兩人各走一方，希伯來文還用「一人離開他的弟兄」這個說法，讓人聽到第 8 節的回聲。[1][2]",
       "followUp": [
-        "與 ID 33、創 19:27–29 對讀親屬稱呼及平原觀望。"
+        "C 對讀 13、14、19 章的親屬稱呼與知情差距，核地理照片及署名。"
       ]
     },
     "33": {
