@@ -711,6 +711,290 @@
       "followUp": [
         "回讀 ID 6、9 和洪水各段，跟進食物、豐饒與水域。"
       ]
+    },
+    "5": {
+      "id": 5,
+      "book": "創世記",
+      "day": 5,
+      "range": "1:14–19",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 1:14–19",
+      "focus": [
+        "1:14–18"
+      ],
+      "themes": [
+        "受造光體的管理",
+        "記號與共同敬拜"
+      ],
+      "words": [
+        [
+          "מְאֹרֹת",
+          "məʾōrōṯ",
+          "創 1:14",
+          "光體"
+        ],
+        [
+          "וּלְמוֹעֲדִים",
+          "ûləmôʿăḏîm",
+          "創 1:14",
+          "和指定的時候"
+        ],
+        [
+          "וְלִמְשֹׁל",
+          "wəlimšōl",
+          "創 1:18",
+          "並要管理"
+        ]
+      ],
+      "history": [
+        "古巴比倫赤鐵礦印章 1991.368.1，封泥、身分及沙瑪什的鋸子。",
+        "《埃努瑪・埃利什》第五泥版的月相與月份。"
+      ],
+      "arguments": [
+        "第 16 節星辰同受「造」支配。第 15、17 節重複照亮大地。",
+        "分光暗由第一日神的行動成為第四日光體的任務。與人的治理用不同動詞。"
+      ],
+      "connections": [
+        [
+          "詩 104:19–23",
+          "月亮標示節令，日落影響生物的作息。"
+        ],
+        [
+          "利 23:1–8",
+          "指定聚會日期有別於推算曆法。"
+        ],
+        [
+          "詩 148:3–5、11",
+          "太陽和君王同應邀讚美。"
+        ]
+      ],
+      "debates": [
+        "不提日月名稱可能抗衡敬拜天體，也符合按職責介紹的行文，無法確定針對哪一傳統。",
+        "季節、節令、節期的語義與限度。"
+      ],
+      "applications": [
+        "堂會周年聚會",
+        "還未獲邀參與決定的長者"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/ss1991_368_1.jpg",
+          "title": "左為赤鐵礦圓筒印章，右為現代滾印，可見獻禮者和多個站立的人物",
+          "credit": "大都會藝術博物館 1991.368.1，兩河流域或敘利亞，公有領域。",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/327455",
+          "reading": "找出兩個相向而立的人物。館方辨認出一人帶來有角的動物，另一位手中拿着鋸子。若不熟悉這個故事，你會想到這幅圖跟太陽有關嗎？",
+          "license": "大都會藝術博物館 1991.368.1，兩河流域或敘利亞，公有領域。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "NET Bible · 創 1:14–18，記號與節令、光體的稱呼與職責",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+1&version=NET"
+        },
+        {
+          "number": 2,
+          "label": "Bible Hub · 創 1:14 希伯來文逐詞及形態對照",
+          "url": "https://biblehub.com/text/genesis/1-14.htm"
+        },
+        {
+          "number": 3,
+          "label": "Sophus Helle 譯 · Enuma Elish，第五泥版 1–18 行，星辰、月份與月相",
+          "url": "https://epub.ub.uni-muenchen.de/133826/1/b-9781350297425.pdf#page=78"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures · Westminster Leningrad Codex，創世記原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 5,
+          "label": "大都會藝術博物館 · 1991.368.1，印章的用途與沙瑪什的鋸子",
+          "url": "https://www.metmuseum.org/art/collection/search/327455"
+        },
+        {
+          "number": 6,
+          "label": "Sacha Stern · What Is the Bible’s Calendar? 節期日期與曆法推算的分別",
+          "url": "https://thetorah.com/article/what-is-the-bibles-calendar"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 創 1:18，管理與分開",
+          "url": "https://biblehub.com/text/genesis/1-18.htm"
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · 詩 104:19，月亮與節令",
+          "url": "https://biblehub.com/text/psalms/104-19.htm"
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 利 23:2，耶和華的節期",
+          "url": "https://biblehub.com/text/leviticus/23-2.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.1.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.1.CNV"
+        ]
+      },
+      "translationNote": "第 14 節，《中文標準譯本》和《新譯本》用「節令」，《和合本修訂版》用「季節」，後者較容易令人想到四季。再看三次出現的 רָקִיעַ（rāqîaʿ）。前兩本在第 14、15、17 節都保留「穹蒼」，和修依次用「天上」「天空」「天空」。和修讀來自然，另外兩本則讓我們一眼認出，第二日分開水的穹蒼，到了第四日有了新的用途。[1][2][4]",
+      "followUp": [
+        "與 ID 3 和 7 對讀分開、管理的主語和用詞，發佈前複試館方解說。"
+      ]
+    },
+    "6": {
+      "id": 6,
+      "book": "創世記",
+      "day": 6,
+      "range": "1:20–25",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 1:20–25",
+      "focus": [
+        "1:20–22"
+      ],
+      "themes": [
+        "非人受造物先蒙福",
+        "巨獸的受造身分",
+        "共同的第六日"
+      ],
+      "words": [
+        [
+          "יִשְׁרְצוּ הַמַּיִם שֶׁרֶץ",
+          "yišrəṣû hammayim šereṣ",
+          "創 1:20",
+          "讓水中有成群的活物"
+        ],
+        [
+          "הַתַּנִּינִם הַגְּדֹלִים",
+          "hattannînim haggəḏōlîm",
+          "創 1:21",
+          "大海獸"
+        ],
+        [
+          "פְּרוּ וּרְבוּ",
+          "pərû ûrəḇû",
+          "創 1:22",
+          "要繁衍增多"
+        ],
+        [
+          "וַיִּבְרָא",
+          "wayyiḇrāʾ",
+          "創 1:21",
+          "祂就創造"
+        ],
+        [
+          "יִרֶב",
+          "yireḇ",
+          "創 1:22",
+          "讓鳥增多"
+        ]
+      ],
+      "history": [
+        "對讀巴比倫史詩第一泥版 129–150 行怪物整軍和先知的審判意象。"
+      ],
+      "arguments": [
+        "1:20 動詞與名詞呼應 1:11。1:21 再現創造動詞，巨獸作受詞。",
+        "1:22 由複數命令轉為第三人稱，分別指出繁衍之處。",
+        "第六日跨越兩篇，地上動物沒有另記祝福仍得供應。"
+      ],
+      "connections": [
+        [
+          "賽 27:1",
+          "敵對的海獸和刀"
+        ],
+        [
+          "詩 148:7–13",
+          "受召讚美的海獸與走獸"
+        ],
+        [
+          "伯 40:15–24",
+          "與約伯同受造，不以人的控制劃界。"
+        ]
+      ],
+      "debates": [
+        "巨獸或大魚，不能指定物種，也不能直接等同史詩怪物。",
+        "分類與現代物種的差距。"
+      ],
+      "applications": [
+        "屋苑修樹及夜班住戶",
+        "鳥類棲地與人的喜好"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP801687.jpg",
+          "title": "墨畫左邊有幾隻站在地上的大鳥，上方有鳥群，右邊水中有張口的生物",
+          "credit": "Jan Wierix，十六世紀中至十七世紀初，羊皮紙本棕墨畫。大都會藝術博物館 1996.49，公有領域。",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/337930",
+          "reading": "先看空中的鳥，再看左邊踏在地上的鳥。第 20 節寫牠們在哪裏飛，第 22 節又說牠們在哪裏增多？這幅畫替你留意到哪一個容易跳過的字？",
+          "license": "Jan Wierix，十六世紀中至十七世紀初，羊皮紙本棕墨畫。大都會藝術博物館 1996.49，公有領域。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "NET Bible · 創 1:18、20–25，群聚、巨獸、繁衍和地上活物的分類",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+1&version=NET"
+        },
+        {
+          "number": 2,
+          "label": "Bible Hub · 創 1:21 希伯來文逐詞及形態對照",
+          "url": "https://biblehub.com/text/genesis/1-21.htm"
+        },
+        {
+          "number": 3,
+          "label": "Open Scriptures · Westminster Leningrad Codex，創世記原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 創 1:20，水中的群聚與鳥飛",
+          "url": "https://biblehub.com/text/genesis/1-20.htm"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 創 1:22，複數命令與飛鳥的單數動詞",
+          "url": "https://biblehub.com/text/genesis/1-22.htm"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 賽 27:1，海中的巨獸",
+          "url": "https://biblehub.com/text/isaiah/27-1.htm"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 詩 148:7，海獸與深淵",
+          "url": "https://biblehub.com/text/psalms/148-7.htm"
+        },
+        {
+          "number": 8,
+          "label": "Sophus Helle 譯 · Enuma Elish，第一泥版 129–150 行，提阿瑪特整軍",
+          "url": "https://epub.ub.uni-muenchen.de/133826/1/b-9781350297425.pdf#page=48"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.1.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.1.CNV"
+        ]
+      },
+      "translationNote": "第 20 節，《中文標準譯本》的「成群」和《和合本修訂版》的「眾多」保留了群聚的畫面。《新譯本》用「滋長生物」，把焦點放在生命的增長。第 21 節，《和合本修訂版》和《新譯本》用「大魚」，讓人立即想到水裏的動物。《中文標準譯本》的「海中的巨獸」保留了那份陌生感，也較容易跟先知書的用語連起來。三本都把牠們列在這一節受造物的首位，沒有給牠們另立一個故事。[1][2][4][6]",
+      "followUp": [
+        "與 ID 7 核對賜福內容及人的責任，留待洪水後重訪動物與人。"
+      ]
     }
   }
 }
