@@ -4191,6 +4191,178 @@
       "followUp": [
         "次輪重看萬族轉入一家的問題、記念的受詞與第 49 日銜接。"
       ]
+    },
+    "29": {
+      "id": 29,
+      "book": "創世記",
+      "day": 49,
+      "range": "創世記 11:27–32、創世記 12:1–9、創世記 13:5–7、創世記 23:3–6",
+      "kind": "歷史文化專題",
+      "revision": 4,
+      "passage": "創 11:27–32、12:1–9、13:5–7、23:3–6",
+      "focus": [
+        "12:5",
+        "23:4–6"
+      ],
+      "themes": [
+        "土地應許與鄰里",
+        "寄居者的歸屬",
+        "家戶中有誰可以發言"
+      ],
+      "words": [
+        [
+          "לָשֶׁבֶת יַחְדָּו",
+          "lāšeḇeṯ yaḥdāw",
+          "創 13:6",
+          "住在一起"
+        ],
+        [
+          "גֵּר־וְתוֹשָׁב",
+          "gēr wəṯôšāḇ",
+          "創 23:4",
+          "住在當地的外來人"
+        ],
+        [
+          "אֲחֻזַּת קֶבֶר",
+          "ʾăḥuzzaṯ qeḇer",
+          "創 23:4",
+          "可擁有的墓地"
+        ],
+        [
+          "הָרָן / חָרָן",
+          "hārān / ḥārān",
+          "創 11:27、31",
+          "人名與地名哈蘭"
+        ],
+        [
+          "עִמָּכֶם",
+          "ʿimmāḵem",
+          "創 23:4",
+          "在你們中間"
+        ]
+      ],
+      "history": [
+        "南北吾珥及商旅路線",
+        "卡內什的古亞述商人、跨地家書與奴役",
+        "牲畜、資源與墓地轉讓"
+      ],
+      "arguments": [
+        "人名哈蘭和地名首字母不同",
+        "同住的兩個主語是土地和兩家人",
+        "水草屬推論",
+        "在你們中間重複兩次，借用墓穴與取得產業不同"
+      ],
+      "connections": [
+        [
+          "申 10:17–19",
+          "愛寄居者與出埃及記憶"
+        ],
+        [
+          "創 26:12–22",
+          "以撒才有明言的水井之爭"
+        ],
+        [
+          "創 17:5、23:17–20",
+          "改名及買地結果"
+        ]
+      ],
+      "debates": [
+        "Rendsburg 與 Frolov 的位置和形成史解釋",
+        "不能斷定寄居者無權買地",
+        "卡內什出處是推測，不能定族長年代"
+      ],
+      "applications": [
+        "短租家庭參與屋苑安排",
+        "聆聽流動住戶"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-13441-020.jpg",
+          "title": "中間是較大的泥版，右邊的泥封內可見一片橢圓小版",
+          "credit": "The Met 1983.135.4a, b · 古亞述商貿時期，約公元前 20–19 世紀 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326712",
+          "reading": "館方記作很可能來自安納托利亞的居爾泰佩（古卡內什商站）。大版的邊沿都寫滿了，寫信人再用橢圓小版補上幾句，兩版共用一個泥封（1983.135.4c）。[10]",
+          "license": "The Met 1983.135.4a, b · 古亞述商貿時期，約公元前 20–19 世紀 · 公有領域"
+        },
+        {
+          "file": "https://biblemapper.com/blog/wp-content/uploads/2022/08/WorldOfPatriarchs.jpg",
+          "title": "The World of the Patriarchs",
+          "credit": "Bible Mapper Atlas",
+          "url": "https://biblemapper.com/blog/index.php/2021/04/05/the-world-of-the-patriarchs/",
+          "reading": "地圖採北方說，東面的地名附問號，勿看作確定路線。",
+          "license": "僅連結原頁，無轉載"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 11:10–12:9、13:3–7、17:5、23:3–20，原文及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "Bible Mapper｜The World of the Patriarchs，留意地圖的虛線和問號",
+          "url": "https://biblemapper.com/blog/index.php/2021/04/05/the-world-of-the-patriarchs/"
+        },
+        {
+          "number": 3,
+          "label": "Gary A. Rendsburg｜Ur Kasdim: Where is Abraham’s Birthplace?，特別參 Ḥarran is the Wrong Direction",
+          "url": "https://thetorah.com/article/ur-kasdim-where-is-abrahams-birthplace"
+        },
+        {
+          "number": 4,
+          "label": "Serge Frolov｜In Search of Abraham’s Birthplace: Between Urfa and Ur，南方吾珥與北方家鄉傳統",
+          "url": "https://thetorah.com/article/in-search-of-abrahams-birthplace-between-urfa-and-ur"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜創 12:5、6、9，家戶、土地居民、南地",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+12&version=NET"
+        },
+        {
+          "number": 6,
+          "label": "NET Bible｜創 13:6–7，土地的承載與牧人的爭執",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+13&version=NET"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub｜創 23:4，寄居、產業與兩次「在你們中間」",
+          "url": "https://biblehub.com/text/genesis/23-4.htm"
+        },
+        {
+          "number": 8,
+          "label": "USCCB｜創 23:3–4 註，當地居民和外人購地的處境",
+          "url": "https://bible.usccb.org/bible/genesis/23"
+        },
+        {
+          "number": 9,
+          "label": "Diana Edelman｜Abraham Negotiates to Buy the Cave of the Machpelah in the Promised Land，特別參註 2、18",
+          "url": "https://thetorah.com/article/abraham-negotiates-to-buy-the-cave-of-the-machpelah-in-the-promised-land"
+        },
+        {
+          "number": 10,
+          "label": "The Met｜Cuneiform tablet with a small second tablet: private letter，1983.135.4a, b，收信人及附言",
+          "url": "https://www.metmuseum.org/art/collection/search/326712"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.12.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.23.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.12.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.23.CNV"
+        ]
+      },
+      "translationNote": "創 12:5《中文標準譯本》的「所得的人」，《和合本修訂版》和《新譯本》都用「人口」來表達。原文 הַנֶּפֶשׁ（hannep̄eš）形式上是單數，在這裏卻可以指一群人，三本都把人和財物分開列出。到了 23:4，《中文標準譯本》和《和合本修訂版》分說「是外人，是寄居的」，《新譯本》合成「寄居的外族人」。所求的地，《中文標準譯本》明說「地產」，《新譯本》說「作產業」，《和合本修訂版》只說「一塊墳地」。讀最後一本時，尤其值得把第 20 節一起讀。",
+      "followUp": [
+        "次輪對照創 13、23、26 章及第 48 日交接。ID 35、49、59、63 再用家書時各自檢查是否需換圖。"
+      ]
     }
   }
 }
