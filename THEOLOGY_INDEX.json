@@ -3402,7 +3402,7 @@
       "day": 23,
       "range": "9:1–17",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 9:1–17",
       "focus": [
         "9:5–6",
@@ -3427,6 +3427,12 @@
           "藉着人，或在那人身上"
         ],
         [
+          "כָּל־בָּשָׂר",
+          "kol-bāśār",
+          "創 6:12、7:21、9:11",
+          "凡有血肉的"
+        ],
+        [
           "קַשְׁתִּי",
           "qaštî",
           "創 9:13",
@@ -3440,7 +3446,9 @@
       "arguments": [
         "交在手裏與從手裏追討",
         "流、血、人倒序",
-        "與你擴及後裔、眾生和土地，應許不等於地方免災"
+        "與你擴及後裔、眾生和土地，應許不等於地方免災",
+        "分讀 6:5、12 的責任與 7:21、8:1 的死亡和存留",
+        "9:5 與 9:10 追討及立約都提及走獸"
       ],
       "connections": [
         [
@@ -3458,17 +3466,19 @@
       ],
       "debates": [
         "9:6 藉人或在其身上，van Wolde 與常見讀法",
-        "放下戰弓是聯想"
+        "放下戰弓是聯想",
+        "Lee 對 6:12 的廣義讀法與 6:5 人心的範圍",
+        "9:16 第一與第三人稱"
       ],
       "applications": [
-        "屋苑花園規劃與燕子棲息"
+        "致命工業意外、跟進責任與家屬私隱"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP828362.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/414784/779350/main-image",
           "title": "虹跨過冒煙的祭壇和跪着的挪亞一家，右方遠處有動物",
           "credit": "Crispijn de Passe the Elder · 1612 年雕版畫 · The Met 2012.136.714.8 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/414784",
+          "url": "https://www.metmuseum.org/art/collection/search/414784",
           "reading": "畫家把第八章的祭壇與第九章的虹放在一起。[7] 比較第 21 日的洪水圖。那時要在遠處找船，這次你要走近看，才發現哪些同在約中的生命？",
           "license": "Crispijn de Passe the Elder · 1612 年雕版畫 · The Met 2012.136.714.8 · 公有領域"
         }
@@ -3476,7 +3486,7 @@
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 9:1–17，對照 1:26–30、4:10、6:18 和 27:3",
+          "label": "Open Scriptures｜創 9:1–17，對照 1:26–30、4:10、6:12–19、7:21、8:1、17:7 和 27:3",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -3491,8 +3501,8 @@
         },
         {
           "number": 4,
-          "label": "Ellen van Wolde｜Nifʿal Verbs in the Book of Genesis and Their Contribution to Meaning（2021），頁 444–445，另一種句法解釋",
-          "url": "https://books.openbookpublishers.com/10.11647/obp.0250.15.pdf#page=16"
+          "label": "Ellen van Wolde｜Nifʿal Verbs in the Book of Genesis and Their Contribution to Meaning，頁 445，介詞與中間語態",
+          "url": "https://books.openbookpublishers.com/10.11647/obp.0250.15.pdf#page=17"
         },
         {
           "number": 5,
@@ -3513,6 +3523,16 @@
           "number": 8,
           "label": "Bible Hub｜創 9:13，「我的弓」的詞尾",
           "url": "https://biblehub.com/text/genesis/9-13.htm"
+        },
+        {
+          "number": 9,
+          "label": "Lydia Lee｜The Flood Narratives in Gen 6–9 and Darren Aronofsky’s Film Noah，Old Testament Essays 29/2（2016），頁 299，創 6:5 與 12",
+          "url": "https://scielo.org.za/scielo.php?pid=S1010-99192016000200004&script=sci_arttext"
+        },
+        {
+          "number": 10,
+          "label": "NET Bible｜創 6:12 譯註，凡有血肉的指人還是包括動物？",
+          "url": "https://classic.net.bible.org/passage.php?passage=Gen+6%3A5%2C6%2C11%2C12"
         }
       ],
       "translations": {
@@ -3526,9 +3546,10 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.9.CNV"
         ]
       },
-      "translationNote": "第 6 節《和合本修訂版》說「被人所流」，《新譯本》直接以「人」作主語。《中文標準譯本》說「他必被殺流血」，沒有點出執行者。不能據此斷定譯者接受哪一種語法分析。三本在第 13 節都譯「彩虹」，只有《中文標準譯本》明寫「我的彩虹」。第 16 節三本都保留上帝親口說「我」看見、記念。",
+      "translationNote": "第 6 節《和合本修訂版》說「被人所流」，《新譯本》直接以「人」作主語。《中文標準譯本》說「他必被殺流血」，沒有點出執行者。不能據此斷定譯者接受哪一種語法分析。三本在第 13 節都譯「彩虹」，只有《中文標準譯本》明寫「我的彩虹」。第 16 節上半是「我」看見，下半原文卻是「神」與眾生的約。修訂版留下人稱的轉換，另兩本順着說話的口吻譯成「我」，標準譯本另有旁註。無論怎樣處理，負責看見和記念的都是上帝。[1][2]",
       "followUp": [
-        "總審與第 21 日版畫、下段咒詛的說話者及後文亞伯拉罕之約對讀。"
+        "17:7 後裔和立約範圍",
+        "42:22 血被追討，未明說向誰追討"
       ]
     },
     "24": {
