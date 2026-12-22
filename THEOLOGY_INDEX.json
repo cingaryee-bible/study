@@ -13232,7 +13232,7 @@
       "day": 153,
       "range": "49:29–33、50:1–14",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 49:29–50:14",
       "focus": [
         "49:29–33",
@@ -13286,7 +13286,8 @@
       "debates": [
         "挖掘或買入",
         "禾場位置不確定",
-        "天數不能相加"
+        "天數不能相加",
+        "Ryle 將 50:12–13 接續 49:33 歸於祭司傳統，另按現存次序讀禾場與墓地。"
       ],
       "applications": [
         "兩地奔喪後的日常"
@@ -13296,9 +13297,9 @@
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/555733/1470572/main-image",
           "title": "運送傑胡提遺體的木船模型，帷蓋下有安放遺體的架子",
           "credit": "The Met · 32.1.124a · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555733",
+          "url": "https://www.metmuseum.org/art/collection/search/555733",
           "reading": "館方指出兩名女子在喪禮中分別扮演伊西斯和奈芙蒂斯。圖中的船帆已失。比較圖像與 50:7–9，兩邊各自突出哪些參與者？創世記寫有車馬，沒有說雅各乘這樣的船。[4]",
-          "license": "公有領域"
+          "license": "The Met · 32.1.124a · 公有領域"
         }
       ],
       "sources": [
@@ -13309,12 +13310,12 @@
         },
         {
           "number": 2,
-          "label": "NET Bible · 創 49:29–33、50:1–14 譯註",
+          "label": "NET Bible · 創 49:29–33，吩咐安葬與墓地",
           "url": "https://www.biblegateway.com/passage/?search=Genesis+49&version=NET"
         },
         {
           "number": 3,
-          "label": "H. E. Ryle · Cambridge Bible，創 49:29–33、50:1–14 逐節註釋",
+          "label": "H. E. Ryle · Cambridge Bible，創 49:29–33，雅各遺命",
           "url": "https://biblehub.com/commentaries/cambridge/genesis/49.htm"
         },
         {
@@ -13329,7 +13330,7 @@
         },
         {
           "number": 6,
-          "label": "H. E. Ryle · Cambridge Bible，創 50:1–14，掘墓及舉哀",
+          "label": "H. E. Ryle · Cambridge Bible，創 50:1–14，掘墓、舉哀與 12–13 節的來源問題",
           "url": "https://biblehub.com/commentaries/cambridge/genesis/50.htm"
         },
         {
