@@ -11419,6 +11419,233 @@
       "followUp": [
         "看 45:1–3 哭聲和再問父親。"
       ]
+    },
+    "85": {
+      "id": 85,
+      "book": "創世記",
+      "day": 145,
+      "range": "45:1–15",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 45:1–15",
+      "focus": [
+        "45:4–5",
+        "45:7–8",
+        "45:14–15"
+      ],
+      "themes": [
+        "護理與人責",
+        "相認與供養"
+      ],
+      "words": [
+        [
+          "מְכַרְתֶּם אֹתִי",
+          "məḵartem ʾōṯî",
+          "創 45:4–5",
+          "你們賣了我"
+        ],
+        [
+          "לְמִחְיָה שְׁלָחַנִי",
+          "ləmiḥyāh šəlāḥanî",
+          "創 45:5",
+          "為保存生命差我來"
+        ],
+        [
+          "וְאַחֲרֵי כֵן",
+          "wəʾaḥărê ḵēn",
+          "創 45:15",
+          "這以後"
+        ]
+      ],
+      "history": [
+        "王室稱謂和供糧年期",
+        "圖像的無聲與敘事省略"
+      ],
+      "arguments": [
+        "我父親與你們的父親",
+        "賣與差遣的主語",
+        "保命成為五年供養"
+      ],
+      "connections": [
+        [
+          "創 37:4、28",
+          "說話與被賣"
+        ],
+        [
+          "創 50:15–21",
+          "仍怕報復"
+        ]
+      ],
+      "debates": [
+        "餘民或大拯救",
+        "法老之父職銜未明",
+        "不得代受傷者解釋"
+      ],
+      "applications": [
+        "調職與主管責任"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/324572/2244442/main-image",
+          "title": "圓筒印和現代滾印，上下兩列人物",
+          "credit": "The Met · 56.157.1 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324572",
+          "reading": "第 142 日看上層共享飲料的人，今天看右邊整幅滾印。你能辨出誰面向誰，卻聽不見任何一句話。第 15 節恰好相反，讀者知道兄弟開口交談，卻不知道他們說了甚麼。這是宴飲圖像，沒有描繪約瑟相認。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 45:1–15 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 45:1–15 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+45&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 45:1–15 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/45.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Cylinder seal and modern impression: banquet scene with seated figures drinking a liquid through straws，56.157.1",
+          "url": "https://www.metmuseum.org/art/collection/search/324572"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.45.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.45.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.45.CNV"
+        ]
+      },
+      "translationNote": "第 5、7、8 節《中文標準譯本》用「派遣」，《和合本修訂版》用「差」，《新譯本》用「差派」。三本都讓第 8 節的否定落在「派遣」上，沒有改寫第 4 節的「賣」。第 7 節三本正文都突出拯救的規模。標準譯本旁註另作「使你們有眾多的倖存者活下來」。פְּלֵיטָה（pəlêṭāh）可着眼於逃脫，也可以指逃過災禍的人。讀下去，這群人包括誰？[1][3]",
+      "followUp": [
+        "50:20 核對謀算與此處差遣的分別。"
+      ]
+    },
+    "86": {
+      "id": 86,
+      "book": "創世記",
+      "day": 146,
+      "range": "45:16–28",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 45:16–28",
+      "focus": [
+        "45:22–24",
+        "45:26–28"
+      ],
+      "themes": [
+        "相信與看見",
+        "款待落實為動身條件"
+      ],
+      "words": [
+        [
+          "אַל־תִּרְגְּזוּ",
+          "ʾal-tirgəzû",
+          "創 45:24",
+          "不要激動不安"
+        ],
+        [
+          "וַיָּפָג לִבּוֹ",
+          "wayyāp̄āḡ libbô",
+          "創 45:26",
+          "他的心麻木了"
+        ],
+        [
+          "וַתְּחִי רוּחַ",
+          "wattəḥî rûaḥ",
+          "創 45:27",
+          "心神活過來"
+        ]
+      ],
+      "history": [
+        "馱運與車輛",
+        "王命及家屬遷徙"
+      ],
+      "arguments": [
+        "兩家聽見消息",
+        "心麻木與靈復甦",
+        "兩個消息只重述一個"
+      ],
+      "connections": [
+        [
+          "創 37:31–35",
+          "衣袍和車輛"
+        ],
+        [
+          "創 46:1–6",
+          "動身與攜帶財物"
+        ]
+      ],
+      "debates": [
+        "路上爭吵或害怕",
+        "未交代爭執理由"
+      ],
+      "applications": [
+        "無障礙接送"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/554340/1204962/main-image",
+          "title": "陶製小驢，四足站立",
+          "credit": "The Met · 12.181.273 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/554340",
+          "reading": "留意驢背上沒有畫出第 23 節那一長串行李。把兩隊驢馱的東西分開讀，再找出哪一樣安排是用來接載一家人。這件小像只能幫助想像牲口的形態。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 45:16–28 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 45:16–28 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+45&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 45:16–28 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/45.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Figurine, donkey，12.181.273",
+          "url": "https://www.metmuseum.org/art/collection/search/554340"
+        },
+        {
+          "number": 5,
+          "label": "Swete 七十士譯本 · 創 45:24，不要動怒",
+          "url": "https://biblehub.com/sepd/genesis/45.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.45.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.45.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.45.CNV"
+        ]
+      },
+      "translationNote": "第 24 節三本都譯「不要爭吵」。希臘古譯也用 μὴ ὀργίζεσθε（mē orgizesthe，不要動怒）。Ryle 聯想到 42:22 魯本向兄弟追究責任。NET 註釋則考慮「不要害怕」，想到他們日後再來埃及會否恐懼報復。兩種讀法都可在故事中找到理由，約瑟沒有明說。第 26 節《中文標準譯本》寫「心驚呆了」，《和合本修訂版》寫「心裏冰涼」，《新譯本》寫「心冷淡麻木」。讀到「因為不信他們」，才不會誤以為父親對兒子漠不關心。[2][3][5]",
+      "followUp": [
+        "區分 45:24 兄弟與 46:3 父親的懼怕。"
+      ]
     }
   }
 }
