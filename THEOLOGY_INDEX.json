@@ -8423,7 +8423,7 @@
       "day": 106,
       "range": "28:10–22",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 28:10–22",
       "focus": [
         "28:12–13",
@@ -8467,7 +8467,8 @@
       "arguments": [
         "先有地方後有城名",
         "梯子、站立者與柱子相連",
-        "離開父家認出上帝的家，禱求落在衣食"
+        "離開父家認出上帝的家，禱求落在衣食",
+        "巴別建塔怕分散與伯特利後裔伸展。31:13 回提許願，35:7 築壇，未述十分之一的交付。"
       ],
       "connections": [
         [
@@ -8481,25 +8482,25 @@
       ],
       "debates": [
         "28:13 梯上或身旁，希臘古譯和創 18:2",
-        "許願回應始於 21 下或 22，Agyenta 的語序論證"
+        "許願回應始於 21 下或 22，Leupold 的語序論證"
       ],
       "applications": [
-        "照顧者的衣食與出院歸期"
+        "遷址時的敬拜、禱告和對社區的承諾"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814815.jpg",
-          "title": "深色版畫的上半部有幾個身影，亮光集中在右上方",
-          "credit": "Rembrandt · 1655 年 · 蝕刻、雕刀及乾刻 · The Met · 17.31.11 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/392003",
-          "reading": "這張小版畫只有約十厘米高。先讓眼睛適應下半部的黑暗，再沿亮處找使者。畫家用明暗引導視線，經文用三聲「看哪」。哪一個細節是畫面替你決定了的？[7]",
-          "license": "Rembrandt · 1655 年 · 蝕刻、雕刀及乾刻 · The Met · 17.31.11 · 公有領域"
+          "file": "https://api.nga.gov/iiif/54ac5a08-bdc0-4ee9-9664-78cda3129fdc/full/!800,800/0/default.jpg",
+          "title": "下方一人斜臥，左邊有翅膀的身影向前俯身，右上方另一個身影背向觀者向上伸展",
+          "credit": "林布蘭 · 1655 年 · 蝕刻、雕刀及乾刻 · 美國國家美術館 · 1943.3.7210 · 公有領域",
+          "url": "https://www.nga.gov/artworks/10006-jacobs-ladder",
+          "reading": "這張版畫的畫面只有 10.6 厘米高。從下方躺着的人看起，再找出向下俯身和向上伸展的身影。改從第 12–13 節的三聲「看哪」讀起，經文先讓你看見甚麼？哪些細節要到第 13 節才揭開？[7]",
+          "license": "林布蘭 · 1655 年 · 蝕刻、雕刀及乾刻 · 美國國家美術館 · 1943.3.7210 · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 18、24、27–29、35，希伯來文及詞形",
+          "label": "Open Scriptures｜創 11、18、24、27–29、31、35，希伯來文及詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -8519,18 +8520,18 @@
         },
         {
           "number": 5,
-          "label": "Alfred Agyenta｜“To See Your Face Is Like Seeing the Face of God”，魯汶大學神學博士論文，2006，正文頁 122–123",
-          "url": "https://lirias.kuleuven.be/retrieve/e775bf18-edf3-4a4a-a10f-38111d42e177#page=165"
+          "label": "H. C. Leupold｜Exposition of Genesis，創 28:20–22，第 22 節句式與許願的分界",
+          "url": "https://ccel.org/ccel/l/leupold/genesis/cache/genesis.pdf#page=455"
         },
         {
           "number": 6,
           "label": "《和合本修訂版》｜申 16:21–22，祭壇旁的禁令",
-          "url": "https://www.bible.com/zh-TW/bible/2625/DEU.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/DEU.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         },
         {
           "number": 7,
-          "label": "The Met｜Rembrandt，Jacob’s Ladder，17.31.11",
-          "url": "https://www.metmuseum.org/art/collection/search/392003"
+          "label": "National Gallery of Art｜Rembrandt，Jacob’s Ladder，1943.3.7210",
+          "url": "https://www.nga.gov/artworks/10006-jacobs-ladder"
         }
       ],
       "translations": {
@@ -8555,7 +8556,7 @@
       "day": 107,
       "range": "29:1–30",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 29:1–30",
       "focus": [
         "29:17",
@@ -8611,15 +8612,15 @@
         "不把拉班的申辯視作普遍法例，也不推斷姊妹意願"
       ],
       "applications": [
-        "主管失勢後誰承擔加班"
+        "家族笑談中的代價，當事人參與決定婚期"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800566.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/347940/747701/main-image",
           "title": "樹下兩個身影相對，兩旁是牲畜，遠處還有牧人",
           "credit": "林布蘭畫派 · 1640–1649 年 · 棕墨、淡彩及白色水粉 · The Met · 06.1042.10 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/347940",
-          "reading": "前一幅是林布蘭的版畫，這幅館方歸入他的畫派。試用手遮住中間的人物，看看左右兩邊。若把牧人和牲畜都拿走，我們會怎樣誤讀拉結來到這裏的原因？[8]",
+          "url": "https://www.metmuseum.org/art/collection/search/347940",
+          "reading": "昨天看過林布蘭筆下的夢，今天這幅畫館方歸入他的畫派。請從牲畜和遠處的牧人看起，再找拉結。若只給畫面中央相遇的兩個人取景，我們會漏掉拉結當天來這裏做的哪一份工作？[8]",
           "license": "林布蘭畫派 · 1640–1649 年 · 棕墨、淡彩及白色水粉 · The Met · 06.1042.10 · 公有領域"
         }
       ],
@@ -8652,12 +8653,12 @@
         {
           "number": 6,
           "label": "《和合本修訂版》｜出 2:15–21，米甸井旁的衝突",
-          "url": "https://www.bible.com/zh-TW/bible/2625/EXO.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/EXO.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         },
         {
           "number": 7,
           "label": "《和合本修訂版》｜利 18:18，姊妹與競爭",
-          "url": "https://www.bible.com/zh-TW/bible/2625/LEV.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/LEV.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         },
         {
           "number": 8,
