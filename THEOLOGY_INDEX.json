@@ -15154,6 +15154,239 @@
           "url": "https://www.metmuseum.org/art/collection/search/432120"
         }
       ]
+    },
+    "10037": {
+      "id": 10037,
+      "day": 37,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "4:21–34",
+      "passage": "可 4:21–34",
+      "focus": [
+        "4:21、24、27–29"
+      ],
+      "words": [
+        [
+          "αὐτομάτη",
+          "automatē",
+          "可 4:28",
+          "自然而然地"
+        ],
+        [
+          "ἔρχεται ὁ λύχνος",
+          "erchetai ho lychnos",
+          "可 4:21",
+          "燈來了"
+        ],
+        [
+          "τί ἀκούετε",
+          "ti akouete",
+          "可 4:24",
+          "你們聽甚麼"
+        ]
+      ],
+      "themes": [
+        "聽道的責任",
+        "神國的生長"
+      ],
+      "history": [
+        "羅馬陶燈與量穀的斗須分辨，結 17 大樹與菜蔬的對照"
+      ],
+      "arguments": [
+        "第 21 節的 μόδιος（modios）是有容量的容器"
+      ],
+      "connections": [
+        [
+          "以西結書 17:22–24",
+          "在先知的異象裏，誰栽下嫩枝，使低矮的樹長高？再讀芥菜種的比喻，兩幅圖的飛鳥各自在哪裏找到安歇？"
+        ],
+        [
+          "哥林多前書 3:5–9",
+          "保羅用栽種和澆灌回應教會對領袖的比較。他把生長歸給誰？這怎樣改變我們對工人的評價？"
+        ]
+      ],
+      "debates": [
+        "量器的被動句沒有明列施事者，留心所聽限制財富式讀法"
+      ],
+      "applications": [
+        "答應查考的事訂日期，容讓對方自己決定何時再談"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/241671/2087204/main-image",
+          "title": "陶製油燈｜羅馬，公元一世紀上半葉。大都會藝術博物館 74.51.2118",
+          "collection": "https://www.metmuseum.org/art/collection/search/241671",
+          "rights": "The Met · Public Domain",
+          "note": "找找注油孔和燈芯伸出的位置。試把一盞點亮的燈想像在床下、斗底下和燈臺上，哪一處能照亮屋內的人？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》· 馬可福音第 4 章，含第 21 節量器註釋",
+          "url": "https://wd.bible/bible/mrk.4.csbt"
+        },
+        {
+          "number": 2,
+          "label": "USCCB · 馬可福音第 4 章經文與註釋",
+          "url": "https://bible.usccb.org/bible/mark/4"
+        },
+        {
+          "number": 3,
+          "label": "《中文標準譯本》· 以西結書第 17 章",
+          "url": "https://wd.bible/bible/ezk.17.csbt"
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 可 4:28 希臘文逐詞分析",
+          "url": "https://biblehub.com/text/mark/4-28.htm"
+        },
+        {
+          "number": 5,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 6,
+          "label": "《中文標準譯本》可 4，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.4.CSBT"
+        },
+        {
+          "number": 7,
+          "label": "《和合本修訂版（神版）》可 4，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 8,
+          "label": "《新譯本》可 4，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.4.CNV"
+        }
+      ]
+    },
+    "10038": {
+      "id": 10038,
+      "day": 38,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "4:35–41",
+      "passage": "可 4:35–41",
+      "focus": [
+        "4:38–41"
+      ],
+      "words": [
+        [
+          "ἐφοβήθησαν φόβον μέγαν",
+          "ephobēthēsan phobon megan",
+          "可 4:41",
+          "他們極其懼怕"
+        ],
+        [
+          "πεφίμωσο",
+          "pephimōso",
+          "可 4:39",
+          "靜下來"
+        ],
+        [
+          "οὔπω",
+          "oupō",
+          "可 4:40",
+          "還沒有"
+        ]
+      ],
+      "themes": [
+        "命令風海的權柄",
+        "跟隨中的懼怕"
+      ],
+      "history": [
+        "古船出土和定年不能證明乘客身分"
+      ],
+      "arguments": [
+        "上一次耶穌斥責污靈，會堂裏的人驚問這是甚麼（1:25–27）"
+      ],
+      "connections": [
+        [
+          "詩篇 107:23–32",
+          "找出詩中使風浪平息的那一位。詩人催促獲救者做甚麼？門徒此刻又停留在哪一個問題上？"
+        ],
+        [
+          "約拿書 1:4–16",
+          "另一個在風暴中睡着的人也被叫醒。比較兩人受命前往的方向、醒來後說的話，以及船上眾人末了敬畏誰。"
+        ]
+      ],
+      "debates": [
+        "與 1:25 的用語呼應不足以斷言風暴是鬼魔"
+      ],
+      "applications": [
+        "向主說出害怕，避免替別人的苦難訂下止息日期"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/432117/1537348/main-image",
+          "title": "風浪中安睡的基督｜Georg Pencz，1534–1535 年。大都會藝術博物館 1984.1102",
+          "collection": "https://www.metmuseum.org/art/collection/search/432117",
+          "rights": "The Met · Public Domain",
+          "note": "先找安睡的人，再看四周的動作。若把這一幕改畫成風止以後，你會怎樣畫出門徒仍然害怕的神情？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》· 馬可福音第 4 章及譯註",
+          "url": "https://wd.bible/bible/mrk.4.csbt"
+        },
+        {
+          "number": 2,
+          "label": "Yigal Allon Center · 加利利湖古船的發現與年代",
+          "url": "https://en.yigal-allon-centre.org.il/the-ancient-boat/"
+        },
+        {
+          "number": 3,
+          "label": "Bible Hub · 可 4:37 希臘文逐詞對照",
+          "url": "https://biblehub.com/text/mark/4-37.htm"
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 可 4:39 希臘文逐詞對照",
+          "url": "https://biblehub.com/text/mark/4-39.htm"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 可 4:41 希臘文逐詞對照",
+          "url": "https://biblehub.com/text/mark/4-41.htm"
+        },
+        {
+          "number": 6,
+          "label": "《中文標準譯本》· 詩篇 107 篇",
+          "url": "https://wd.bible/bible/psa.107.csbt"
+        },
+        {
+          "number": 7,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 8,
+          "label": "《中文標準譯本》可 4，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.4.CSBT"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版（神版）》可 4，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 10,
+          "label": "《新譯本》可 4，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.4.CNV"
+        },
+        {
+          "number": 11,
+          "label": "USCCB，NABRE｜可 4:39、41 註，與 1:25 對讀",
+          "url": "https://bible.usccb.org/bible/mark/4"
+        }
+      ]
     }
   }
 }
