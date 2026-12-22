@@ -7133,22 +7133,23 @@
       "id": 52,
       "book": "創世記",
       "day": 72,
-      "range": "創世記 18:1–8、17–25、創世記 19:1–11、創世記 21:14–21、創世記 24:57–61",
+      "range": "創世記 18:1–8、17–25、創世記 19:1–11、創世記 21:14–21、創世記 22:1–19、創世記 24:57–61",
       "kind": "整合研讀",
-      "revision": 4,
-      "passage": "創 18:1–8、17–25，19:1–11，21:14–21，24:57–61",
+      "revision": 5,
+      "passage": "創 18:1–8、17–25，19:1–11，21:14–21，22:1–19，24:57–61",
       "focus": [
         "18:19",
         "18:25",
         "19:9",
-        "21:14",
-        "24:59"
+        "21:17–18",
+        "22:12"
       ],
       "themes": [
         "揀選與全家行公義",
         "接待與保護",
         "逐出與送別",
-        "被聽見的人"
+        "被聽見的人",
+        "兩子的存活與試驗的界限"
       ],
       "words": [
         [
@@ -7162,6 +7163,12 @@
           "wayšalləḥehā / wayšalləḥû",
           "創 21:14、24:59",
           "他送她走／他們送走"
+        ],
+        [
+          "יָדֵךְ / יָדְךָ",
+          "yāḏēḵ / yāḏəḵā",
+          "創 21:18、22:12",
+          "你的手"
         ]
       ],
       "history": [
@@ -7172,7 +7179,9 @@
       "arguments": [
         "創 18 坐與站對照創 21 母子相隔和回到身邊",
         "亞伯拉罕對照城民，羅得既接待又提議犧牲女兒，兩次關門主客互換",
-        "相同送行動詞不含相同意願，分辨兩種離家"
+        "相同送行動詞不含相同意願，分辨兩種離家",
+        "兩次早起、從天呼喚和看見，母親扶持與父親停手，回應 18:25",
+        "24:58 回答 24:5 出發前的疑問"
       ],
       "connections": [
         [
@@ -7191,19 +7200,19 @@
       "debates": [
         "不能以待客淡化性暴力",
         "夏甲母子被逐的吩咐與應許有張力",
-        "莉百加被問及的是啟程"
+        "21:16 馬所拉本母親哭，七十士本孩子哭",
+        "22:1 試驗不可套在夏甲身上，也不可用來要求孩子承受傷害",
+        "24:58 離鄉、啟程時機及後來從婚事同意讀本段"
       ],
       "applications": [
-        "無障礙通道",
-        "散席後的公道",
-        "聆聽投訴"
+        "席間侍立與散席責任，無障礙通道與向受阻者道歉"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-33345-001.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/324572/2244442/main-image",
           "title": "左為淺色圓筒印章，右為現代滾印，上下兩層都有站着和坐着的人",
           "credit": "蘇美爾 · 美索不達米亞 · 約主前 2600–2350 年 · 石膏質雪花石 · The Met · 56.157.1 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324572",
+          "url": "https://www.metmuseum.org/art/collection/search/324572",
           "reading": "上次讀創 14，我們看過上層兩個用飲管的人。這次把視線移到下層，一個站着的人手持有嘴的器皿，面向舉杯而坐的人。這枚高約 3.6 厘米的印章同時容得下賓客與侍者。回看創 18:8，誰站着？別把印上的人直接認作亞伯拉罕一家。[8]",
           "license": "蘇美爾 · 美索不達米亞 · 約主前 2600–2350 年 · 石膏質雪花石 · The Met · 56.157.1 · 公有領域"
         }
@@ -7211,7 +7220,7 @@
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 18:1–8、17–25，19:1–11，21:14–21，24:57–61，希伯來文和詞形",
+          "label": "Open Scriptures｜創 18:1–8、17–25，19:1–11，21:9–21，22:1–19，24:5–8、50–61，希伯來文和詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -7221,8 +7230,8 @@
         },
         {
           "number": 3,
-          "label": "Brittany N. Melton｜An Invitation to a New Era of Biblical Theology: Towards an Old Testament Theology of Hospitality，Tyndale Bulletin 74（2023），尤其第 5.3 節",
-          "url": "https://www.tyndalebulletin.org/article/88884.pdf"
+          "label": "Brittany N. Melton｜An Invitation to a New Era of Biblical Theology: Towards an Old Testament Theology of Hospitality，Tyndale Bulletin 74（2023），頁 134 第 5.3 節引 Hamilton 比較兩章首句",
+          "url": "https://www.tyndalebulletin.org/article/88884.pdf#page=22"
         },
         {
           "number": 4,
@@ -7241,13 +7250,33 @@
         },
         {
           "number": 7,
-          "label": "Sarah Shectman｜Women in the Pentateuch，頁 85–86，莉百加何時獲問",
-          "url": "https://www.sbl-site.org/wp-content/uploads/2025/01/ShectmanWomen.pdf"
+          "label": "Judith Hauptman｜Rebecca the Patriarch，Jewish Theological Seminary（2022），婚姻、出發時間與離鄉的三種讀法",
+          "url": "https://www.jtsa.edu/torah/rebecca-the-patriarch/"
         },
         {
           "number": 8,
           "label": "The Met｜蘇美爾宴飲圓筒印章與現代滾印，56.157.1",
           "url": "https://www.metmuseum.org/art/collection/search/324572"
+        },
+        {
+          "number": 9,
+          "label": "Michael A. Lyons｜The Aqedah as ‘template’? Genesis 22 and 1 Kings 17–18，註 8–9 比較創 21、22 的早起、呼喚和看見",
+          "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/24534/Lyons_2021_JSoOT_Aqedah_as_template_CC.pdf?sequence=1#page=2"
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub｜創 21:18，對夏甲的命令與女性單數詞尾",
+          "url": "https://biblehub.com/text/genesis/21-18.htm"
+        },
+        {
+          "number": 11,
+          "label": "NET Bible｜創 22:12–13 註 25–31，伸手與舉目",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+22&version=NET"
+        },
+        {
+          "number": 12,
+          "label": "Swete 編《七十士譯本》｜創 21:16–17，哭的是孩子",
+          "url": "https://biblehub.com/sepd/genesis/21.htm"
         }
       ],
       "translations": {
@@ -7255,24 +7284,27 @@
           "https://www.bible.com/zh-TW/bible/312/GEN.18.CSBT",
           "https://www.bible.com/zh-TW/bible/312/GEN.19.CSBT",
           "https://www.bible.com/zh-TW/bible/312/GEN.21.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.22.CSBT",
           "https://www.bible.com/zh-TW/bible/312/GEN.24.CSBT"
         ],
         "RCUV": [
           "https://www.bible.com/zh-TW/bible/2625/GEN.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "https://www.bible.com/zh-TW/bible/2625/GEN.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "https://www.bible.com/zh-TW/bible/2625/GEN.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "https://www.bible.com/zh-TW/bible/2625/GEN.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/GEN.18.CNV",
           "https://www.bible.com/zh-TW/bible/40/GEN.19.CNV",
           "https://www.bible.com/zh-TW/bible/40/GEN.21.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.22.CNV",
           "https://www.bible.com/zh-TW/bible/40/GEN.24.CNV"
         ]
       },
-      "translationNote": "《中文標準譯本》在 18:19 寫「施行公義和公正」，第 25 節再次「施行公正」。《和合本修訂版》和《新譯本》先用「秉公行義」，後分別譯成「做公平的事」和「行公義」。再去看 19:9，三本都聽得見所多瑪人譏諷羅得當「審判官」。這個在城門口迎客的寄居者，一說「不要作惡」，連他有沒有資格分辨是非也被人質疑。再看兩次送行，標準譯本都用「送」，新譯本都用「打發」，和修一次用「送走」，一次用「送」。哪一趟出於當事人的意願，單看動詞未必知道。",
+      "translationNote": "《中文標準譯本》在 18:19 寫「施行公義和公正」，第 25 節再次「施行公正」。《和合本修訂版》和《新譯本》先用「秉公行義」，後分別譯成「做公平的事」和「行公義」。再去看 19:9，三本都聽得見所多瑪人譏諷羅得當「審判官」。這個在城門口迎客的寄居者，一說「不要作惡」，連他有沒有資格分辨是非也被人質疑。[4] 再讀 21:18，《中文標準譯本》的「用手扶持他」和《和合本修訂版》的「用你的手握住他」，都讓人看見母親的動作。《新譯本》在「扶起孩子」之後用「盡力保護他」，說出了這動作的用意。到 22:12，三本都用「下手」。讀《新譯本》時，若把上一章的「手」也記在心裏，就更容易聽見兩道吩咐怎樣彼此呼應。[10][11]",
       "followUp": [
-        "對讀 ID 33 圖下層、39–41、44、50；詩篇導論「七天」須明列導論另一天。"
+        "接 ID 51 兩子同葬父親，參 ID 44、46，返回第 102 日再聽莉百加。"
       ]
     },
     "53": {
