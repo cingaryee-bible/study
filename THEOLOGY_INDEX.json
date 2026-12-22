@@ -12728,20 +12728,23 @@
       "id": 95,
       "book": "創世記",
       "kind": "書卷總結",
-      "range": "創世記 11:27–32、創世記 12:1–9、創世記 50:15–26、出埃及記 13:19",
-      "revision": 4,
+      "range": "創世記 1:26–31、創世記 9:8–17、創世記 11:27–32、創世記 12:1–9、創世記 47:19–27、創世記 50:15–26、出埃及記 13:19",
+      "revision": 5,
       "day": 155,
-      "passage": "創世記 11:27–32、創世記 12:1–9、創世記 50:15–26、出埃及記 13:19",
+      "passage": "創 1:26–31，9:8–17，11:27–32，12:1–9，47:19–27，50:15–26，出 13:19",
       "focus": [
-        "11:30–32",
+        "1:29",
+        "11:31",
         "12:5–7",
-        "50:24–26",
-        "出 13:19"
+        "47:21–25",
+        "50:24–26"
       ],
       "themes": [
         "賜地與後裔",
         "眷顧與群體記憶",
-        "萬族與一家"
+        "萬族與一家",
+        "食物與受造世界",
+        "洪水後的約與家中受記號的人"
       ],
       "words": [
         [
@@ -12749,6 +12752,12 @@
           "wayyiqqaḥ",
           "創 11:31，12:5，出 13:19",
           "他帶着"
+        ],
+        [
+          "זֶרַע",
+          "zeraʿ",
+          "創 1:29，47:23–24",
+          "種子"
         ],
         [
           "לְזַרְעֲךָ",
@@ -12768,6 +12777,8 @@
         "示劍買地與安葬"
       ],
       "arguments": [
+        "1:29 給人的食物與 47:23–24 農戶同一份收成要養家也要留種",
+        "1:28 以人類為對象，47:27 以色列人繁衍和 47:26 相鄰，出 1:7–10 引起王室恐懼",
         "三次帶着的主語與受詞",
         "兩次起誓與領上去的主語",
         "從和你們一起到和他一起"
@@ -12788,29 +12799,34 @@
         [
           "書 24:32",
           "示劍安葬回照創 12、33"
+        ],
+        [
+          "出 13:19",
+          "第 170 日摩西攜骨，區別第 174 日整合"
         ]
       ],
       "debates": [
         "11:31 出發主語的古譯差異及未交代的動機",
-        "應許的特定對象，拒絕套作個人保證"
+        "應許的特定對象，拒絕套作個人保證",
+        "47:21 遷民或奴役，Ryle 及 Soller 分歧，47:23–26 得救、失地與賦稅並存"
       ],
       "applications": [
-        "搬屋時保留照片背後的姓名與照顧記憶"
+        "社區園圃留種、分配與交接，重讀第一日手帳"
       ],
       "images": [
         {
-          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545123/1081934/main-image",
-          "title": "瓦赫木棺局部，眼睛上方可見一行文字",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545123/1218876/main-image",
+          "title": "瓦赫木棺全貌，左方一雙眼睛，上緣的文字延伸到另一端",
           "credit": "The Met · 20.3.202a, b · 公有領域",
           "url": "https://www.metmuseum.org/art/collection/search/545123",
-          "reading": "沿着上一段那雙眼睛往上看。據館方說明，木棺上緣和棺蓋的銘文記有供物禱文。瓦赫的木棺讓我們看見人可以怎樣把話寫在棺上。創 50:25–26 沒有記下任何棺上的字。約瑟那句話交給誰記住了？",
+          "reading": "上一段看見一雙眼睛，這次退後一步，沿着上緣看那行字有多長。館方指出，木棺上緣和棺蓋都寫有供物文字。創 50:25–26 沒有記下約瑟棺上的字，卻留下了他要求活人記住的一句話。怎樣才知道他們記得？[7]",
           "license": "公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures · 創世記 11、12、50，希伯來文與詞形",
+          "label": "Open Scriptures · 創 1、4、6、8–9、11–12、17、21、33、42、47、50，希伯來文與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -12830,7 +12846,7 @@
         },
         {
           "number": 5,
-          "label": "Open Scriptures · 出埃及記 13:19，希伯來文與詞形",
+          "label": "Open Scriptures · 出 1:7、13:19，希伯來文與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Exod.xml"
         },
         {
@@ -12841,32 +12857,61 @@
         {
           "number": 7,
           "label": "The Met · Coffin of Wah，20.3.202a, b，棺緣與棺蓋銘文",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545123"
+          "url": "https://www.metmuseum.org/art/collection/search/545123"
+        },
+        {
+          "number": 8,
+          "label": "Swete 編《七十士譯本》 · 創 11:31，單數動詞「他帶他們出來」",
+          "url": "https://biblehub.com/sepd/genesis/11.htm"
+        },
+        {
+          "number": 9,
+          "label": "NET Bible · 創 47:21–25 註 36–40，遷往各城或成為奴僕",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+47&version=NET"
+        },
+        {
+          "number": 10,
+          "label": "H. E. Ryle · Cambridge Bible，創 47:19–27，異讀與地權",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/47.htm"
+        },
+        {
+          "number": 11,
+          "label": "Moshe Soller · Joseph and the Enslavement of the Egyptians，Jewish Bible Quarterly 47.1（2019），頁 39–44，對買人與徵收五分之一的另一解讀",
+          "url": "https://www.jewishbible.org/articles/joseph-and-the-enslavement-of-the-egyptians/"
         }
       ],
       "translations": {
         "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.1.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.9.CSBT",
           "https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT",
           "https://www.bible.com/zh-TW/bible/312/GEN.12.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.47.CSBT",
           "https://www.bible.com/zh-TW/bible/312/GEN.50.CSBT",
           "https://www.bible.com/zh-TW/bible/312/EXO.13.CSBT"
         ],
         "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "https://www.bible.com/zh-TW/bible/2625/GEN.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "https://www.bible.com/zh-TW/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.47.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "https://www.bible.com/zh-TW/bible/2625/GEN.50.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "https://www.bible.com/zh-TW/bible/2625/EXO.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.1.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.9.CNV",
           "https://www.bible.com/zh-TW/bible/40/GEN.11.CNV",
           "https://www.bible.com/zh-TW/bible/40/GEN.12.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.47.CNV",
           "https://www.bible.com/zh-TW/bible/40/GEN.50.CNV",
           "https://www.bible.com/zh-TW/bible/40/EXO.13.CNV"
         ]
       },
-      "translationNote": "創 11:31《中文標準譯本》的「塔拉」就是《和合本修訂版》和《新譯本》的「他拉」。三本都把一家人一同出發的情景譯得很流暢，讀到 12:5，留心誰接替父親帶隊。50:24《和修版》用「必定看顧」，其餘兩本用「必定眷顧」，到 25 節三本同用「必定眷顧」。原文兩次完全一樣。《新譯本》在 25 節明說「應許之地」，把上一節的去處補了進來。再用上方出 13:19 的「譯本對照」看摩西的動作，《中文標準譯本》譯作「一起帶上」，《和修版》用「一起帶走」，《新譯本》用「同去」。這一次，多留意「一起」。",
+      "translationNote": "創 1:29，三本都保留了「種子」。讀到 47:23，《中文標準譯本》和《和合本修訂版》仍說「種子」，《新譯本》說「穀種」，下一節才換回「種子」。回看 47:21，三本都在正文寫百姓成了奴隸或奴僕，在旁註才交代遷往城鎮的讀法。再聽百姓自己在第 25 節怎樣說。《中文標準譯本》和《新譯本》用「奴僕」，《和合本修訂版》用「奴隸」。即使按旁註讀第 21 節，仍要面對百姓怎樣稱呼自己。[9] 創 11:31《中文標準譯本》的「塔拉」就是《和合本修訂版》和《新譯本》的「他拉」。三本都用「一同」接上出發的動作，讀到 12:5，留心誰接替父親帶隊。50:24《和修版》用「必定看顧」，其餘兩本用「必定眷顧」，到 25 節三本同用「必定眷顧」。原文兩次完全一樣。《新譯本》在 25 節明說「應許之地」，把上一節的去處補了進來。再用上方出 13:19 的「譯本對照」看摩西的動作，《中文標準譯本》譯作「一起帶上」，《和修版》用「一起帶走」，《新譯本》用「同去」。這一次，多留意「一起」。",
       "followUp": [
-        "第二輪獨立總審時對照導論三問、各段整合及示劍線索。"
+        "對讀第 1 日兩組問題及第 156 日導論。第 170 日帶走骸骨，第 174 日另有兩欄手帳待接。"
       ]
     }
   }
