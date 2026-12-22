@@ -12981,7 +12981,7 @@
       "day": 151,
       "range": "48",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 48:1–22",
       "focus": [
         "48:13–16",
@@ -13038,7 +13038,8 @@
       "debates": [
         "交叉或有意安排、古譯祝福他們",
         "使者與單數祝福",
-        "示劍與刀弓事件不確定"
+        "示劍與刀弓事件不確定",
+        "48:21–22 由複數到單數，33 購地、34 希未人與兩子、48 亞摩利人與雅各，或為另傳。"
       ],
       "applications": [
         "長者決定權與視力"
@@ -13048,9 +13049,9 @@
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/326655/713253/main-image",
           "title": "公羊頭部的陶塑殘件",
           "credit": "The Met · 1981.53 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326655",
+          "url": "https://www.metmuseum.org/art/collection/search/326655",
           "reading": "第 149 日從羊群看牧地，今天把自己放在被牧養的一方。羊頭旁邊沒有牧人。試從第 15–16 節動詞找出雅各認為牧人一生做過甚麼。陶塑本身沒有交代雅各的信仰或它原來的完整用途。[4]",
-          "license": "公有領域"
+          "license": "The Met · 1981.53 · 公有領域"
         }
       ],
       "sources": [
@@ -13078,6 +13079,11 @@
           "number": 5,
           "label": "Swete 七十士譯本 · 創 48:14–15、22，交叉、祝福與示劍",
           "url": "https://biblehub.com/sepd/genesis/48.htm"
+        },
+        {
+          "number": 6,
+          "label": "Zev Farber · Jacob the Conqueror of Shechem，尤其註 16，兩段中的族稱與行動者",
+          "url": "https://thetorah.com/article/jacob-the-conqueror-of-shechem"
         }
       ],
       "translations": {
