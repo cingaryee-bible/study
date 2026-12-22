@@ -15387,6 +15387,232 @@
           "url": "https://bible.usccb.org/bible/mark/4"
         }
       ]
+    },
+    "10039": {
+      "id": 10039,
+      "day": 39,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "5:1–20",
+      "passage": "可 5:1–20",
+      "focus": [
+        "5:9、18–20"
+      ],
+      "words": [
+        [
+          "ἠλέησέν",
+          "ēleēsen",
+          "可 5:19",
+          "祂憐憫了你"
+        ],
+        [
+          "μετ’ αὐτοῦ ᾖ",
+          "met’ autou ē",
+          "可 5:18",
+          "可以和祂在一起"
+        ]
+      ],
+      "themes": [
+        "脫離轄制",
+        "回家述說憐憫"
+      ],
+      "history": [
+        "低加坡里指地區，羅馬軍事詞義不等於編制人數"
+      ],
+      "arguments": [
+        "污靈求留下來，求進入豬羣"
+      ],
+      "connections": [
+        [
+          "馬可福音 3:13–15",
+          "耶穌選立十二人，要他們與祂在一起，也要差遣他們。對照 5:18–20，那人領受的差事與十二人的有哪些相近和不同？"
+        ],
+        [
+          "詩篇 66:13–20",
+          "詩人邀請誰來聽？試着分辨他怎樣從共同敬拜轉到親身經歷。"
+        ]
+      ],
+      "debates": [
+        "區分地名異讀、當事人與污靈的聲音，不代豬主定罪"
+      ],
+      "applications": [
+        "由當事人決定故事向誰說，另同步第 38 日目錄的加利利海用語"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/322372/2116846/main-image",
+          "title": "墓穴封口石灰岩浮雕｜敘利亞帕爾米拉，約公元 200–273 年。大都會藝術博物館 01.25.6",
+          "collection": "https://www.metmuseum.org/art/collection/search/322372",
+          "rights": "The Met · Public Domain",
+          "note": "這件較晚期的墓葬浮雕來自敘利亞，不能用來復原故事現場。留意墓穴本來為誰預備，再讀 5:3、15、19，這個活着的人先後身處哪裏？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》· 馬可福音第 5 章及譯註",
+          "url": "https://wd.bible/bible/mrk.5.csbt"
+        },
+        {
+          "number": 2,
+          "label": "Bible Hub · 可 5:9 希臘文逐詞對照",
+          "url": "https://biblehub.com/text/mark/5-9.htm"
+        },
+        {
+          "number": 3,
+          "label": "Bible Hub · λεγιών 與羅馬軍事用語",
+          "url": "https://biblehub.com/greek/3003.htm"
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · Δεκάπολις 與十城地區",
+          "url": "https://biblehub.com/greek/1179.htm"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 可 5:19 希臘文逐詞對照",
+          "url": "https://biblehub.com/text/mark/5-19.htm"
+        },
+        {
+          "number": 6,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 7,
+          "label": "《中文標準譯本》可 5，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.5.CSBT"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版（神版）》可 5，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 9,
+          "label": "《新譯本》可 5，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.5.CNV"
+        },
+        {
+          "number": 10,
+          "label": "USCCB，NABRE｜可 5:1–20，地名異讀、羣與豬羣",
+          "url": "https://bible.usccb.org/bible/mark/5"
+        }
+      ]
+    },
+    "10040": {
+      "id": 10040,
+      "day": 40,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "5:21–43",
+      "passage": "可 5:21–43",
+      "focus": [
+        "5:23、28、34、36、41"
+      ],
+      "words": [
+        [
+          "σέσωκέν",
+          "sesōken",
+          "可 5:34",
+          "已經救了你"
+        ],
+        [
+          "παρακούσας",
+          "parakousas",
+          "可 5:36",
+          "聽見而不理會，或從旁聽見"
+        ]
+      ],
+      "themes": [
+        "從救治到起來",
+        "女兒與女兒"
+      ],
+      "history": [
+        "利 15 的接觸規定不證明家人驅逐，保留亞蘭語及馬可釋語"
+      ],
+      "arguments": [
+        "第 35 節用了兩次 ἔτι（eti，還）"
+      ],
+      "connections": [
+        [
+          "馬可福音 10:46–52",
+          "另一位呼求者也聽見信救了他的話。比較兩次停步，人群怎樣回應？耶穌怎樣讓當事人有機會說話？"
+        ],
+        [
+          "列王紀下 4:18–37",
+          "書念婦人怎樣向以利沙表達痛苦？比較兩個房間裏的人、動作和話語。"
+        ]
+      ],
+      "debates": [
+        "5:36 聽見與不理會須分清異文及語義"
+      ],
+      "applications": [
+        "讓人說完病史，不以療效量信心"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/376791/751614/main-image",
+          "title": "耶穌使葉魯的女兒起來｜Eduard Bendemann，1873 年。大都會藝術博物館 2007.432",
+          "collection": "https://www.metmuseum.org/art/collection/search/376791",
+          "rights": "The Met · Public Domain",
+          "note": "畫面停在女孩身邊。若要把這一天讀完整，還有哪一位女子的經歷要放在前往這個家的途中？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》· 馬可福音第 5 章及譯註",
+          "url": "https://wd.bible/bible/mrk.5.csbt"
+        },
+        {
+          "number": 2,
+          "label": "《中文標準譯本》· 利未記第 15 章",
+          "url": "https://wd.bible/bible/lev.15.csbt"
+        },
+        {
+          "number": 3,
+          "label": "USCCB · 利 11:1–15:33 祭司條例中的不潔類別",
+          "url": "https://bible.usccb.org/bible/leviticus/11"
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 可 5:23 希臘文逐詞對照",
+          "url": "https://biblehub.com/text/mark/5-23.htm"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 可 5:28 希臘文逐詞對照",
+          "url": "https://biblehub.com/text/mark/5-28.htm"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 可 5:34 希臘文逐詞對照",
+          "url": "https://biblehub.com/text/mark/5-34.htm"
+        },
+        {
+          "number": 7,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 8,
+          "label": "《中文標準譯本》可 5，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.5.CSBT"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版（神版）》可 5，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 10,
+          "label": "《新譯本》可 5，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.5.CNV"
+        }
+      ]
     }
   }
 }
