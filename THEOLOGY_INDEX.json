@@ -9523,6 +9523,166 @@
       "followUp": [
         "申 2、代上 1、俄巴底亞書對讀；分清以掃、以東、何利人。"
       ]
+    },
+    "70": {
+      "id": 70,
+      "book": "創世記",
+      "day": 119,
+      "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29",
+      "kind": "整合研讀",
+      "revision": 4,
+      "passage": "創 32:24–32、33:1–11、34:25–31、35:27–29",
+      "focus": [
+        "32:30",
+        "33:4–5",
+        "34:29–31",
+        "35:29"
+      ],
+      "themes": [
+        "手足同行與暴力",
+        "誰的家得保全",
+        "和睦與公義"
+      ],
+      "words": [
+        [
+          "וְהִכַּנִי ／ וְהִכּוּנִי",
+          "wəhikkanî ／ wəhikkûnî",
+          "創 32:11（希伯來文 32:12）、34:30",
+          "他擊打我／他們擊打我"
+        ],
+        [
+          "וַיִּקְבְּרוּ אֹתוֹ",
+          "wayyiqbərû ʾōṯô",
+          "創 25:9、35:29",
+          "他們埋葬了他"
+        ],
+        [
+          "טַף",
+          "ṭap̄",
+          "創 34:29",
+          "幼小的家屬"
+        ],
+        [
+          "εἰ δυνατόν",
+          "ei dynaton",
+          "羅 12:18",
+          "若是可行"
+        ]
+      ],
+      "history": [
+        "安葬父親的共同責任",
+        "被擄婦孺",
+        "中亞述王劍銘文與王權"
+      ],
+      "arguments": [
+        "兩次怕被擊打，主語由哥哥轉為眾人，受詞仍是我",
+        "雅各所怕與示劍婦孺經歷須分清殺害與擄掠",
+        "兩次合葬列名先後不同，兩兄弟同心也能行惡"
+      ],
+      "connections": [
+        [
+          "羅 12:17–21",
+          "盡力和睦的限制和放下私報"
+        ],
+        [
+          "雅 3:13–18",
+          "和平與正義，日程對讀"
+        ],
+        [
+          "創 25:9、27:41–45、37:4",
+          "兩代安葬與居喪殺弟計劃、下一代失語"
+        ]
+      ],
+      "debates": [
+        "不強求受害人相見",
+        "不將共同行動等同全然修好",
+        "不把殺害與擄掠寫成完全相同"
+      ],
+      "applications": [
+        "共用禮堂時段",
+        "協議以外的人承擔甚麼"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP239582.jpg",
+          "title": "一柄有弧度的青銅鐮形劍，劍身刻有銘文",
+          "credit": "中亞述時期 · 美索不達米亞北部 · 約公元前 1307–1275 年 · 青銅 · The Met 11.166.1 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322443",
+          "reading": "銘文列出亞述王阿達德尼拉里一世及他父親、祖父的名字。館方推想這件兵器可能用於儀式，象徵王權。它不能告訴我們示劍的刀劍是甚麼形狀。它讓人想到另一個問題，當家族將武力視為榮耀，誰的名字會被刻下來？[6]",
+          "license": "中亞述時期 · 美索不達米亞北部 · 約公元前 1307–1275 年 · 青銅 · The Met 11.166.1 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 25、27、32–35，動詞、人稱及語序",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "H. E. Ryle｜Cambridge Bible for Schools and Colleges，創 32:11，母親和孩子",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/32.htm"
+        },
+        {
+          "number": 3,
+          "label": "NET Bible｜創 33:5–11，稱呼與蒙接納",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+33&version=NET"
+        },
+        {
+          "number": 4,
+          "label": "NET Bible｜創 34:25–31，行動者和父子爭論",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+34&version=NET"
+        },
+        {
+          "number": 5,
+          "label": "Alison L. Joseph｜Who Is the Victim in the Dinah Story?，敘述立場與家族榮辱",
+          "url": "https://thetorah.com/article/who-is-the-victim-in-the-dinah-story"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Sickle sword，11.166.1，王名銘文與用途推測",
+          "url": "https://www.metmuseum.org/art/collection/search/322443"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub｜羅 12:18 希臘文，可能與責任的限度",
+          "url": "https://biblehub.com/text/romans/12-18.htm"
+        },
+        {
+          "number": 8,
+          "label": "David McCabe｜Commentary on Romans 12:9–21，Luther Seminary，對仇敵的善與伸冤",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-22/commentary-on-romans-129-21-6"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》｜雅 3:13–18，嫉妒與促進和平",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JAS.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.32.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.33.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.34.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.35.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.32.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.33.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.34.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.35.CNV"
+        ]
+      },
+      "translationNote": "33:5，《中文標準譯本》和《和合本修訂版》都有「施恩」，原文 חָנַן（ḥānan）說上帝厚待雅各。《新譯本》簡潔地說「賜給」。到了 34:29，《中文標準譯本》和《和合本修訂版》都列「孩童、婦女」，《新譯本》寫「孩子和婦女」。第 33 章的孩子是 יְלָדִים（yəlāḏîm），第 34 章換了集合名詞 טַף（ṭap̄），指一群幼小的家屬。中文的相似讓我們想到兩群孩子的命運，希伯來文則提醒我們，後一群人只在擄掠清單裏被集體提及。[1]",
+      "followUp": [
+        "總審時對照雅各書 120、126、130 日及創 37。"
+      ]
     }
   }
 }
