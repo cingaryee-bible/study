@@ -9361,7 +9361,7 @@
       "day": 113,
       "range": "32:1–21",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 32:1–21",
       "focus": [
         "32:2",
@@ -9400,7 +9400,8 @@
       "arguments": [
         "使者沒帶回哥哥原話，襲擊是雅各預想",
         "兩營是避險部署也是恩典的證據",
-        "四處面字收在或許，接納須由哥哥決定"
+        "四處面字收在或許，接納須由哥哥決定",
+        "使者回報的詞序與威脅推斷有別。20–21 節從盤算到禮物出發，哥哥尚未表態。"
       ],
       "connections": [
         [
@@ -9426,10 +9427,10 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-41767-001.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/324111/2329413/main-image",
           "title": "石碗殘片上公牛的身軀向右，頭朝向觀者",
           "credit": "美索不達米亞南部 · 約公元前 3300–2900 年 · 含綠泥石的滑石 · The Met 50.218 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324111",
+          "url": "https://www.metmuseum.org/art/collection/search/324111",
           "reading": "試沿着碗的弧線找找別的牛留下的部分。這是古代工匠刻畫行列的手法。雅各讓畜群之間留空位，又要每隊人重說一番話。站在路上，會怎樣一次又一次看見、聽見這份禮物？[5]",
           "license": "美索不達米亞南部 · 約公元前 3300–2900 年 · 含綠泥石的滑石 · The Met 50.218 · 公有領域"
         }
@@ -9463,7 +9464,7 @@
         {
           "number": 6,
           "label": "《中文標準譯本》｜創 22:15–18，海邊的沙",
-          "url": "https://www.bible.com/zh-TW/bible/312/GEN.22.CSBT"
+          "url": "https://www.bible.com/bible/312/GEN.22.CSBT"
         }
       ],
       "translations": {
@@ -9477,7 +9478,7 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.32.CNV"
         ]
       },
-      "translationNote": "第 11 節，《和合本修訂版》兩次說「脫離」，兩次說「手」。《中文標準譯本》和《新譯本》合併成「我哥哥以掃的手」。第 20 節，《和合本修訂版》用「給他面子」接「見他的面」，聽得見原文的重複，卻容易讓香港讀者只想到顧全體面。另兩本都說「與他和解」。至於最後一步，《中文標準譯本》作「接納」，《和合本修訂版》作「寬容」，《新譯本》正文作「原諒」，另註「接納」。肯讓弟弟抬起頭來相見，跟已經原諒昔日的事，中間可能還有多遠？",
+      "translationNote": "第 6 節，《中文標準譯本》和《和合本修訂版》先說以掃迎着雅各來，最後才報人數。《新譯本》先說「他帶著四百人」，再說「正迎著你來」。試把兩個次序各讀一次。哪個詞留在耳邊？哪一個字真的說了以掃要動武？第 11 節，《和合本修訂版》兩次說「脫離」，兩次說「手」。《中文標準譯本》和《新譯本》合併成「我哥哥以掃的手」。第 20 節，《和合本修訂版》用「給他面子」接「見他的面」，聽得見原文的重複，卻容易讓香港讀者只想到顧全體面。另兩本都說「與他和解」。至於最後一步，《中文標準譯本》作「接納」，《和合本修訂版》作「寬容」，《新譯本》正文作「原諒」，另註「接納」。肯讓弟弟抬起頭來相見，跟已經原諒昔日的事，中間可能還有多遠？",
       "followUp": [
         "對讀 ID 65–66、70 的面、稱呼及隊伍次序。"
       ]
@@ -9488,7 +9489,7 @@
       "day": 114,
       "range": "32:22–32",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 32:22–32",
       "focus": [
         "32:22",
@@ -9534,7 +9535,8 @@
       "arguments": [
         "勝不過與得勝同根，求問仍不獲告名",
         "由人到雅各認出神的面，餘下問題",
-        "名字成了族名，一人受傷進入一群人的飯桌"
+        "名字成了族名，一人受傷進入一群人的飯桌",
+        "動詞主語不等於首先出手者，25 節代詞由受傷者名字協助辨認。何 12:6 聽眾的回應。"
       ],
       "connections": [
         [
@@ -9557,15 +9559,14 @@
         "不可推斷傷勢或美化痛苦"
       ],
       "applications": [
-        "見證的主導權",
-        "聚會後無障礙出路"
+        "餐桌上的集體記憶，尊重受傷者當下選擇，不要求勝利見證"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP807858.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/338196/756884/main-image",
           "title": "兩人手臂交纏，一人背後伸出雙翼",
           "credit": "傳為 Giulio Benso 所作 · 1601–1668 年 · 棕墨及淡彩，底下可見黑色粉筆痕跡 · The Met 64.245 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/338196",
+          "url": "https://www.metmuseum.org/art/collection/search/338196",
           "reading": "若把雙翼遮去，只看兩人的手和腳，哪一個正在阻止另一個離開？這幅畫替對手添上創 32 沒有描寫的翅膀。讀何 12:4 時，先知又添上甚麼畫面？[6][7]",
           "license": "傳為 Giulio Benso 所作 · 1601–1668 年 · 棕墨及淡彩，底下可見黑色粉筆痕跡 · The Met 64.245 · 公有領域"
         }
@@ -9604,7 +9605,7 @@
         {
           "number": 7,
           "label": "《中文標準譯本》｜何 12:2–7，較力、懇求與回轉",
-          "url": "https://www.bible.com/zh-TW/bible/312/HOS.12.CSBT"
+          "url": "https://www.bible.com/bible/312/HOS.12.CSBT"
         }
       ],
       "translations": {
