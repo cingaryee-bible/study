@@ -1428,6 +1428,318 @@
       "followUp": [
         "全卷總審對照 ID 8、10 的安息與土地，保留 2:4 三譯本天、地次序差異。"
       ]
+    },
+    "10": {
+      "id": 10,
+      "book": "創世記",
+      "day": 10,
+      "range": "2:4–17",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 2:4–17",
+      "focus": [
+        "2:4",
+        "2:7",
+        "2:19"
+      ],
+      "themes": [
+        "創造與受託照料",
+        "生命和土地",
+        "供應與界線"
+      ],
+      "words": [
+        [
+          "הָאָדָם / הָאֲדָמָה",
+          "hāʾāḏām / hāʾăḏāmâ",
+          "創 2:5、7",
+          "那人與土地"
+        ],
+        [
+          "נֶפֶשׁ חַיָּה",
+          "nep̄eš ḥayyâ",
+          "創 2:7、19",
+          "有生命的活物"
+        ],
+        [
+          "אָכֹל תֹּאכֵל / מוֹת תָּמוּת",
+          "ʾāḵōl tōʾḵēl / môṯ tāmûṯ",
+          "創 2:16–17",
+          "儘管吃／必定死"
+        ],
+        [
+          "אֵד",
+          "ʾēḏ",
+          "創 2:6",
+          "霧氣或湧水"
+        ],
+        [
+          "נִשְׁמַת חַיִּים",
+          "nišmaṯ ḥayyîm",
+          "創 2:7",
+          "生命的氣息"
+        ]
+      ],
+      "history": [
+        "古埃及第十八王朝庭園圖 14.108 記牆長和肘，創 2:10–14 記河名及物產。",
+        "底格里斯和幼發拉底下游會合，上游不同源。"
+      ],
+      "arguments": [
+        "天地倒序過渡至地，兩次安置夾着樹木與河流。",
+        "人耕地也由地而來，氣息使整個人成為活物。",
+        "許可和警告都有同根動詞重複，強調語氣不決定死亡時點。"
+      ],
+      "connections": [
+        [
+          "詩 103:13–18",
+          "上帝記得人的塵土本相，憐憫有限的人。"
+        ],
+        [
+          "創 3:17–24",
+          "塵土與死亡，耕地及看守分給不同對象。"
+        ]
+      ],
+      "debates": [
+        "霧氣或湧水",
+        "四河不足定位伊甸",
+        "死亡定局與屬靈疏離",
+        "新譯本補明亞當，原文用帶冠詞的人。"
+      ],
+      "applications": [
+        "學校長假照料植物",
+        "交接經驗與先受照顧"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/eg/web-large/EG14.108.JPG",
+          "title": "木板左面以波紋表示水，右面有建築、樹木和圍牆",
+          "credit": "新王國第十八王朝，約公元前 1550–1300 年，木板敷灰彩繪。大都會藝術博物館 14.108，公有領域。",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544801",
+          "reading": "左面的波紋代表水，右面是樹和建築物。試把創 2:10–14 畫在另一張紙上。哪些地方可以寫上名稱？哪些距離只能留白？這是埃及的庭園圖，不能替我們補上伊甸的位置。",
+          "license": "新王國第十八王朝，約公元前 1550–1300 年，木板敷灰彩繪。大都會藝術博物館 14.108，公有領域。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "USCCB · 創 2:4–17 註，段落、四河、善惡與死亡",
+          "url": "https://bible.usccb.org/bible/genesis/2"
+        },
+        {
+          "number": 2,
+          "label": "Bible Hub · 創 2:7 希伯來文逐詞及形態對照",
+          "url": "https://biblehub.com/text/genesis/2-7.htm"
+        },
+        {
+          "number": 3,
+          "label": "Open Scriptures · Westminster Leningrad Codex，創世記原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 4,
+          "label": "NET Bible · 創 2:4–7、10、15–17，水源、活物與重複的動詞",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+2&version=NET"
+        },
+        {
+          "number": 5,
+          "label": "Yairah Amit · The Exposition of the Garden of Eden Story，註 2 談兩河源頭",
+          "url": "https://www.thetorah.com/article/the-exposition-of-the-garden-of-eden-story"
+        },
+        {
+          "number": 6,
+          "label": "The Met · Architectural Drawing of a Garden，14.108，圖上量度牆長的記號",
+          "url": "https://www.metmuseum.org/art/collection/search/544801"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.2.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.2.CNV"
+        ]
+      },
+      "translationNote": "第 4 節《中文標準譯本》和《和合本修訂版》都保留了天與地的倒序，《新譯本》兩次都說「天地」。第 7 節《中文標準譯本》正文作「有生命的人」，註腳列「有靈的活人」，《和合本修訂版》剛好倒過來。《新譯本》說「有生命的活人」，還寫明「名叫亞當」。希伯來文在這裏仍稱他為「那人」，沒有另加一句起名的話。到第 19 節，《新譯本》的「有生命的活物」尤其容易讓人聽出兩節的呼應。[2][3][4]",
+      "followUp": [
+        "對照 ID 12、14–16 再查許可與死亡、園內外勞動及生命樹。"
+      ]
+    },
+    "11": {
+      "id": 11,
+      "book": "創世記",
+      "day": 11,
+      "range": "2:18–25",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 2:18–25",
+      "focus": [
+        "2:18",
+        "2:20",
+        "2:23"
+      ],
+      "themes": [
+        "相稱的幫助",
+        "婚姻與親屬",
+        "單身與承諾"
+      ],
+      "words": [
+        [
+          "עֵזֶר כְּנֶגְדּוֹ",
+          "ʿēzer kəneḡdô",
+          "創 2:18、20",
+          "與他相稱的幫助者"
+        ],
+        [
+          "זֹאת הַפַּעַם",
+          "zōʾṯ happaʿam",
+          "創 2:23",
+          "這一次，終於是這一位"
+        ],
+        [
+          "אִשָּׁה / אִישׁ",
+          "ʾiššâ / ʾîš",
+          "創 2:23–24",
+          "女人與男人"
+        ],
+        [
+          "צֵלָע",
+          "ṣēlāʿ",
+          "創 2:21–22",
+          "肋骨、側邊"
+        ],
+        [
+          "בָּנָה",
+          "bānâ",
+          "創 2:22",
+          "建造"
+        ],
+        [
+          "דָּבַק / עָזַב",
+          "dāḇaq / ʿāzaḇ",
+          "創 2:24、得 1:14、16",
+          "連合與離開"
+        ]
+      ],
+      "history": [
+        "埃及新王國 15.2.1 夫妻坐像椅背的兩代供奉，與以色列婚俗分別處理。",
+        "莉百加離家和男子離開父母不可簡化為居住規則。"
+      ],
+      "arguments": [
+        "兩次帶到人面前，起名與認出骨肉有別。",
+        "這一位重複三次，男女諧音不等於語源。",
+        "詩中的肉與敘述者的一體呼應。"
+      ],
+      "connections": [
+        [
+          "詩 121:1–4",
+          "幫助本身不標示高低。"
+        ],
+        [
+          "得 1:14–17",
+          "連合、離開倒序出現在喪親後的抉擇。"
+        ],
+        [
+          "創 24:57–67、29:13–14",
+          "離家遠行與骨肉親屬用語。"
+        ],
+        [
+          "創 3:7、20",
+          "赤身的轉折與夏娃的名字。"
+        ]
+      ],
+      "debates": [
+        "肋骨或身側的一部分",
+        "稱為女人是否等同命名、能否推出權柄",
+        "幫助者與配偶的先後"
+      ],
+      "applications": [
+        "家人覆診分工",
+        "由當事人參與選路"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/eg/web-large/DT549.jpg",
+          "title": "尤尼與雷嫩努泰特並坐，女方左手拿着一串珠飾",
+          "credit": "約公元前 1299–1290 年，彩繪石灰岩，出自埃及中部 Amenhotep 墓。大都會藝術博物館 15.2.1，公有領域。",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544740",
+          "reading": "看看夫婦的坐姿。再讀創 2:23–24，哪幾位親人沒有在園裏出場，卻忽然在文中出現？",
+          "license": "約公元前 1299–1290 年，彩繪石灰岩，出自埃及中部 Amenhotep 墓。大都會藝術博物館 15.2.1，公有領域。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "USCCB · 創 2:18、23–25，幫助、語音與親屬關係",
+          "url": "https://bible.usccb.org/bible/genesis/2"
+        },
+        {
+          "number": 2,
+          "label": "Bible Hub · 創 2:18 希伯來文逐詞及形態對照",
+          "url": "https://biblehub.com/text/genesis/2-18.htm"
+        },
+        {
+          "number": 3,
+          "label": "YouVersion · 《中文標準譯本》創世記第 2 章",
+          "url": "https://www.bible.com/bible/312/GEN.2.CSBT"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures · Westminster Leningrad Codex，創世記原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 創 2:18–24，相稱、肋骨、稱呼和婚姻的語法",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+2&version=NET"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 詩 121:2，「我的幫助」",
+          "url": "https://biblehub.com/text/psalms/121-2.htm"
+        },
+        {
+          "number": 7,
+          "label": "The Met · Yuny and His Wife Renenutet，15.2.1，椅背的兩代供奉場面",
+          "url": "https://www.metmuseum.org/art/collection/search/544740"
+        },
+        {
+          "number": 8,
+          "label": "《中文標準譯本》創 24:57–67，離開家人的莉百加",
+          "url": "https://www.bible.com/zh-TW/bible/312/GEN.24.CSBT"
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 得 1:14，緊隨",
+          "url": "https://biblehub.com/text/ruth/1-14.htm"
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub · 得 1:16，離開",
+          "url": "https://biblehub.com/text/ruth/1-16.htm"
+        },
+        {
+          "number": 11,
+          "label": "《中文標準譯本》路得記 1:14–18，路得向婆婆說的話",
+          "url": "https://www.bible.com/zh-TW/bible/312/RUT.1.CSBT"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.2.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.2.CNV"
+        ]
+      },
+      "translationNote": "《中文標準譯本》兩次說「合適的幫助者」，《新譯本》兩次說「和他相配的幫手」。《和合本修訂版》譯作「配偶幫助他」，讀到第 18 節便聽見婚姻的方向。另兩本讓我們跟着故事等一等，看誰能與他相配。到第 23 節，《和合本修訂版》和《新譯本》都以「這是」起頭，《中文標準譯本》多了一個「才」字，把原文「這一次」的驚喜帶了出來。[2][3][4][5]",
+      "followUp": [
+        "總審對照 3:1–7、3:16、3:20 和後來族長家庭，勿把角色、獨處和婚姻混為一談。"
+      ]
     }
   }
 }
