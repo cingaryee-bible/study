@@ -2731,6 +2731,271 @@
       "followUp": [
         "全卷總審追蹤兄弟、名字與缺席者，對照猶大代弟和約瑟問父親。"
       ]
+    },
+    "18": {
+      "id": 18,
+      "book": "創世記",
+      "day": 18,
+      "range": "5",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 5",
+      "focus": [
+        "5:22–24",
+        "5:29"
+      ],
+      "themes": [
+        "創造的祝福",
+        "死亡與同行",
+        "家譜的選擇"
+      ],
+      "words": [
+        [
+          "אָדָם",
+          "ʾādām",
+          "創 5:1–3",
+          "人、亞當"
+        ],
+        [
+          "וַיִּתְהַלֵּךְ",
+          "wayyithallēḵ",
+          "創 5:22、24",
+          "他同行、行走"
+        ],
+        [
+          "יְנַחֲמֵנוּ",
+          "yənaḥămēnû",
+          "創 5:29",
+          "他會安慰我們"
+        ]
+      ],
+      "history": [
+        "《蘇美爾王表》1–39、40–94 以王權和洪水分期",
+        "古亞述信件與家譜記人的不同方式"
+      ],
+      "arguments": [
+        "人的名字由群體轉向父親，創造的樣式重現於生育",
+        "同行換掉兩處慣例，挪亞結語押後至 9:29",
+        "拉麥以諧音盼望勞苦得安慰"
+      ],
+      "connections": [
+        [
+          "來 11:4–6",
+          "希臘本蒙喜悅的措辭與信心，亞伯和以諾面對不同結局"
+        ],
+        [
+          "創 8:21、9:28–29",
+          "土地與家譜延後的回應"
+        ]
+      ],
+      "debates": [
+        "希臘本 230+700 與希伯來本 130+800 不可直接拼成年表",
+        "同行與取去的因果關係有譯者詮釋"
+      ],
+      "applications": [
+        "追思禮記憶、晚飯與鄰舍"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-13441-003.jpg",
+          "title": "古亞述商人寫給三兄弟的楔形文字泥版信",
+          "credit": "The Met 66.245.1 · 安納托利亞 · 約公元前二十至十九世紀 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325842",
+          "reading": "寄信人寫信談到與其中一位兄弟的兒子之間的糾紛，也打聽同行者的下落。[6] 若只剩父子名單，還會知道誰在掛念誰嗎？這封商旅家書用來比較文體，不能替亞當的家系定年。",
+          "license": "The Met 66.245.1 · 安納托利亞 · 約公元前二十至十九世紀 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 5 希伯來文及詞形，留意 1–3、22–24、29 節",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 5:1、5、22、24、29 譯註，家譜中的變化和起名的諧音",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+5&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "USCCB｜創 5 家譜、近東傳統與以諾的後來詮釋",
+          "url": "https://bible.usccb.org/bible/genesis/5"
+        },
+        {
+          "number": 4,
+          "label": "牛津大學 ETCSL｜《蘇美爾王表》英譯，行 1–39、40–94",
+          "url": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm"
+        },
+        {
+          "number": 5,
+          "label": "七十士譯本｜創 5:3–5、22–24 希臘文",
+          "url": "https://www.septuagint.bible/-/genesis-5"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜古亞述商人的家書，66.245.1，收信人與商隊的處境",
+          "url": "https://www.metmuseum.org/art/collection/search/325842"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.5.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.5.CNV"
+        ]
+      },
+      "translationNote": "創 5:24 的希伯來文先說以諾「不在」，再用 כִּי（kî，因為）交代上帝取去他。《中文標準譯本》保留這個懸念，旁註還說明「地上」是譯者補上的。《和合本修訂版》把接去放前面，順着因果來讀。《新譯本》在同行後加「所以」，進一步把同行讀成被取去的理由。原句明說的因果只解釋他為何不在。到第 29 節，三本都用「安慰」，這回說話的是一位父親。",
+      "followUp": [
+        "總審並讀 ID 16、17、22、24，核對拉麥的願望、死訊落點和亞伯。"
+      ]
+    },
+    "19": {
+      "id": 19,
+      "book": "創世記",
+      "day": 19,
+      "range": "6:1–12",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 6:1–12",
+      "focus": [
+        "6:6–7",
+        "6:11–12"
+      ],
+      "themes": [
+        "審判與哀痛",
+        "土地上的暴力",
+        "蒙恩與正直"
+      ],
+      "words": [
+        [
+          "בְּנֵי הָאֱלֹהִים",
+          "bənê hāʾĕlōhîm",
+          "創 6:2、4",
+          "神的眾子"
+        ],
+        [
+          "וַיִּנָּחֶם",
+          "wayyinnāḥem",
+          "創 6:6",
+          "他為所做的事感到懊悔"
+        ],
+        [
+          "חָמָס",
+          "ḥāmās",
+          "創 6:11、13",
+          "暴力、侵害他人的不義"
+        ],
+        [
+          "נְפִילִים",
+          "nəfîlîm",
+          "創 6:4",
+          "巨人，身分有爭議"
+        ],
+        [
+          "שׁחת",
+          "šḥt",
+          "創 6:12–13",
+          "敗壞與毀滅的共同詞根"
+        ]
+      ],
+      "history": [
+        "巴比倫洪水殘片兩面與史詩整體",
+        "以神聖身分理解君權的假說"
+      ],
+      "arguments": [
+        "三次觀看，兩顆心",
+        "有名者與上帝眼中的挪亞",
+        "敗壞道路與毀滅大地互相呼應"
+      ],
+      "connections": [
+        [
+          "伯 1:6",
+          "天上眾生的用詞依據"
+        ],
+        [
+          "民 13:33",
+          "報訊者眼中的巨人"
+        ],
+        [
+          "詩 11:4–7",
+          "鑒察與憎惡暴力"
+        ]
+      ],
+      "debates": [
+        "天上眾生、王權或家系說",
+        "一百二十年是壽限還是餘期",
+        "巨人與勇士的關係",
+        "上帝懊悔及凡有血肉者所指"
+      ],
+      "applications": [
+        "屋苑球場欺凌、投訴和受屈者的聲音"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-16190-011.jpg",
+          "title": "巴比倫洪水故事《阿特拉哈西斯》楔形文字泥版殘片",
+          "credit": "The Met 86.11.378a · 美索不達米亞 · 約公元前七至六世紀 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321999",
+          "reading": "據館方釋讀，正面記人聲喧鬧，背面已到故事結尾，倖存者在這一文本名叫 Ut-napishtim。[4] 圖中只有殘片一面。館藏題名、人物名字和整部史詩的內容要分開看。",
+          "license": "The Met 86.11.378a · 美索不達米亞 · 約公元前七至六世紀 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 6:1–13 原文與詞形，對讀 1:28、31 和 5:29",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 6:1–4、6、11–13 譯註，眾子、年限、巨人及血肉的範圍",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+6&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Bible Hub｜創 6:6 兩個動詞與「他的心」",
+          "url": "https://biblehub.com/text/genesis/6-6.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met｜86.11.378a，《阿特拉哈西斯》殘片正背面釋讀",
+          "url": "https://www.metmuseum.org/art/collection/search/321999"
+        },
+        {
+          "number": 5,
+          "label": "《中文標準譯本》伯 1:6，侍立的眾子",
+          "url": "https://www.bible.com/zh-TW/bible/312/JOB.1.CSBT"
+        },
+        {
+          "number": 6,
+          "label": "《中文標準譯本》民 13:31–33，報惡訊的探子",
+          "url": "https://www.bible.com/zh-TW/bible/312/NUM.13.CSBT"
+        },
+        {
+          "number": 7,
+          "label": "《中文標準譯本》創 11:10–17，洪水後的年歲",
+          "url": "https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.6.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.6.CNV"
+        ]
+      },
+      "translationNote": "第 6–7 節，《中文標準譯本》和《新譯本》用「後悔」，《和合本修訂版》用「感到遺憾」，三本都保留心中的憂傷。第 11 節的 ḥāmās，《中文標準譯本》譯「惡行」，《和合本修訂版》譯「暴力」，《新譯本》譯「強暴」。第一個涵義較廣，後兩個叫人直接想到受害者。第 12 節，《新譯本》以「全人類」解釋責任誰屬，另兩本的「一切有血肉的」「凡血肉之軀」保留了原文的範圍。讀到第 19 節，動物也在這個說法之內。這是否表示第 12 節也包括牠們？",
+      "followUp": [
+        "總審比較 ID 2、20–23 的洪水泥版角度，追查動物、強暴及審判的張力。"
+      ]
     }
   }
 }
