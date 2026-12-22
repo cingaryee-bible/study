@@ -1136,3 +1136,11 @@ B73（1fbfb2d）止，95 個 ID 全有第二輪修訂紀錄。按既定日序與
 同步 main 12b83dd 的星期日至星期六日曆及跨年測試。保留 1,460 組日序和識別碼。重測 320、390px 的卷首、重返前後、末段和第 156、170 日。Qt WebEngine 獨立測試資料從 fb0dffaaa96aca56 更新至 0ba2af4c96b48c78，在編輯筆記期間暫緩刷新，關閉後沿用 #read-95，模擬伺服器 503 重載後仍見新版總結、筆記、收藏、進度及固定和近期快取。測試器補舊引擎 at 和 replaceAll。release、全部 14 個 test/*.cjs、tools/review.cjs、差異檢查通過。
 
 接續　核對雙親和遠端版本，發佈 main，實查正式站版本及手帳入口，回填結果和釋放租約，停用原有排程。
+
+### 創世記第二輪全卷總審完成 · 2026-12-22T19:15:17.062Z
+
+發佈　[main 47d326e](https://github.com/cingaryee-bible/study/commit/47d326e5c5b9b82cc609b344ce9535370e425faf)，與驗收版 757d0bb 的 docs 完全相同。[GitHub Pages 第 24 次部署](https://github.com/cingaryee-bible/study/actions/runs/51146050154) 已成功。
+
+實開 https://study.cingaryee.com/version.json 讀到 0ba2af4c96b48c78。Chrome 首頁顯示創世記 95 段、全程 1,460 日及 12 月 20 至 26 日星期日至六。按「繼續研讀」開第 1 日舊相簿導論，逐項核三譯對照入口，重新載入後保留 #read-1。以 #read-95 直達第 155 日，見種子、買地及棺木的總結和出 1:7 來源。按「下一日」開第 156 日出埃及記導論。另從 open.html#read-10169 讀到第 170 日更正的敘事者引述及回指第 155 日。
+
+A、B、C 各 95／95，整合、重測、正式站核查完成。外站可讀限制見上項。已釋放工作租約，沒有待接續段落。此紀錄以 editorial-review 為準。

@@ -2,8 +2,8 @@
   "book": "創世記",
   "base": "7c163bbdbd98f390df793fa40390327f0efee7e9",
   "branch": "editorial-review",
-  "phase": "release",
-  "published": false,
+  "phase": "complete",
+  "published": true,
   "route": [
     [
       1,
@@ -2149,7 +2149,7 @@
       ]
     }
   ],
-  "next": "核對雙親和遠端版本，發佈 main，實查正式站版本及手帳入口，回填結果和釋放租約，停用原有排程。",
+  "next": null,
   "diagnosis": {
     "coverage": {
       "chapters": 50,
@@ -2319,16 +2319,7 @@
     ],
     "remaining": "其餘按 A1–A12 issues、repeat 及下列全卷清單逐項記錄取捨。未列優先不等於通過。"
   },
-  "lease": {
-    "id": "3da78c4c-6a05-47fa-9b46-5b2e0d779c16",
-    "started_at": "2026-12-22T15:36:05.502Z",
-    "expires_at": "2026-12-22T20:01:37.938Z",
-    "base": "27a51a0c1f8e63067081809c7c7e767d20c0d23b",
-    "scope": "原對話按用戶明確指示繼續，沿用同一工作租約，不另起排程",
-    "renewed_at": "2026-12-22T18:31:37.938Z",
-    "run": "99353799-7cc0-4ee5-b9b8-76a58f4cb5b3",
-    "renewal_base": "1fbfb2d04fd33d96c073bf3a71edfc6815f3ff74"
-  },
+  "lease": null,
   "cacheReview": {
     "base": "4574478b9a11c42c40ab888754d712f31011b44d",
     "build": "caceddb495d9d829",
@@ -2380,5 +2371,26 @@
     "note": "逐節連續核對創 1:1 至 50:26，共 1,533 節，82 段逐段研讀，另有導論、兩段專題、九段整合及全卷總結。A 12 批、B 73 批及兩批銜接、C 13 批各覆蓋 95 段。C 另回讀 14 段跨卷文章，當中第 170 日修正出 13:19。95 段共 751 項來源，506 個不同網址，對照神學索引及畫面。各批 badLinks 是檢索器未直接返回的歷史紀錄，另用原檔、原站索引、瀏覽器或個別開啟覆核，外站連通和全文權限仍視站方而定。",
     "checks": "同步 main 12b83dd 的星期日至星期六日曆及跨年測試。保留 1,460 組日序和識別碼。重測 320、390px 的卷首、重返前後、末段和第 156、170 日。Qt WebEngine 獨立測試資料從 fb0dffaaa96aca56 更新至 0ba2af4c96b48c78，在編輯筆記期間暫緩刷新，關閉後沿用 #read-95，模擬伺服器 503 重載後仍見新版總結、筆記、收藏、進度及固定和近期快取。測試器補舊引擎 at 和 replaceAll。release、全部 14 個 test/*.cjs、tools/review.cjs、差異檢查通過。",
     "pending": []
+  },
+  "publication": {
+    "main": "47d326e5c5b9b82cc609b344ce9535370e425faf",
+    "editorial": "757d0bb1347a0462e9e6cbdbb5acdaedad263858",
+    "previousMain": "12b83ddb0783d8147c2849d82b4f8b9ad302bf40",
+    "build": "0ba2af4c96b48c78",
+    "workflow": "https://github.com/cingaryee-bible/study/actions/runs/51146050154",
+    "result": "success",
+    "verified_at": "2026-12-22T19:15:17.062Z",
+    "detail": "實開 https://study.cingaryee.com/version.json 讀到 0ba2af4c96b48c78。Chrome 首頁顯示創世記 95 段、全程 1,460 日及 12 月 20 至 26 日星期日至六。按「繼續研讀」開第 1 日舊相簿導論，逐項核三譯對照入口，重新載入後保留 #read-1。以 #read-95 直達第 155 日，見種子、買地及棺木的總結和出 1:7 來源。按「下一日」開第 156 日出埃及記導論。另從 open.html#read-10169 讀到第 170 日更正的敘事者引述及回指第 155 日。"
+  },
+  "completed_at": "2026-12-22T19:15:17.062Z",
+  "unresolved": [],
+  "completed": {
+    "A": 95,
+    "B": 95,
+    "C": 95,
+    "bridgesRead": 14,
+    "tests": true,
+    "integration": true,
+    "live": true
   }
 }
