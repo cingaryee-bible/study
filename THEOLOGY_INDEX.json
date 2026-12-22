@@ -12244,10 +12244,10 @@
       "day": 150,
       "range": "47:13–31",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 47:13–31",
       "focus": [
-        "47:19–21",
+        "47:19–22",
         "47:23–26",
         "47:29–31"
       ],
@@ -12261,6 +12261,12 @@
           "heʿĕḇîr ʾōṯô leʿārîm",
           "創 47:21",
           "把百姓遷到各城"
+        ],
+        [
+          "חֹק",
+          "ḥōq",
+          "創 47:22、26",
+          "指定的份額、定例"
         ],
         [
           "הֶחֱיִתָנוּ",
@@ -12282,7 +12288,9 @@
       "arguments": [
         "兩次求生的提議者",
         "五分之一用途改變",
-        "百姓與父親求蒙恩"
+        "百姓與父親求蒙恩",
+        "份額與定例的方向不同",
+        "第 20 節省略人，23、25 節重提身分"
       ],
       "connections": [
         [
@@ -12296,23 +12304,28 @@
         [
           "創 41:34、45:7",
           "賦糧與存活"
+        ],
+        [
+          "出 1:7–14",
+          "生養增多與王權，保留不同對象和處境"
         ]
       ],
       "debates": [
         "奴役與遷城",
         "床與杖",
-        "不從救命推定所有措施皆獲肯定"
+        "不從救命推定所有措施皆獲肯定",
+        "佃農解釋與因債為奴的資源分配問題"
       ],
       "applications": [
         "水浸存貨與附帶條件"
       ],
       "images": [
         {
-          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545281/1467010/main-image",
-          "title": "底比斯梅克特拉墓糧倉模型，可見倉房及核算區",
-          "credit": "The Met · 20.3.11 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545281",
-          "reading": "第 137、139 日數過人手。今天沿着隔牆找存糧和記帳的空間。即使能把每袋糧的去向記得清清楚楚，模型仍不能告訴我們土地屬誰，更不能證實五分之一的比率。[4]",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544065/1151788/main-image",
+          "title": "彩繪石灰岩浮雕上的成熟大麥，麥穗向一旁彎下",
+          "credit": "The Met · 1985.328.24 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/544065",
+          "reading": "浮雕上的麥穗跟真麥穗一樣大。想像把收成分成五份，拿走一份，餘下四份又怎樣分？第 24 節說，除了要養活一家大小，還要留種再播。經文沒有指明是哪種穀物，這幅殘件原來用在哪裏也無從確定。[4]",
           "license": "公有領域"
         }
       ],
@@ -12334,13 +12347,28 @@
         },
         {
           "number": 4,
-          "label": "The Met · Model of a Granary with Scribes，20.3.11",
-          "url": "https://www.metmuseum.org/art/collection/search/545281"
+          "label": "The Met · Ripe barley，1985.328.24",
+          "url": "https://www.metmuseum.org/art/collection/search/544065"
         },
         {
           "number": 5,
           "label": "Swete 七十士譯本 · 創 47:21、31，奴役和杖頭",
           "url": "https://biblehub.com/sepd/genesis/47.htm"
+        },
+        {
+          "number": 6,
+          "label": "Moshe Soller · Joseph and the Enslavement of the Egyptians，頁 39–44",
+          "url": "https://www.jewishbible.org/articles/joseph-and-the-enslavement-of-the-egyptians/"
+        },
+        {
+          "number": 7,
+          "label": "David J. Fuller · Debt-Slavery Passages in the Tanakh（2016，據作者摘要）",
+          "url": "https://journals.sagepub.com/doi/10.1177/0146107916664052"
+        },
+        {
+          "number": 8,
+          "label": "Open Scriptures · 出 1:7–14 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Exod.xml"
         }
       ],
       "translations": {
@@ -12354,9 +12382,9 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.47.CNV"
         ]
       },
-      "translationNote": "第 21 節《中文標準譯本》和《和合本修訂版》用「奴隸」，《新譯本》用「奴僕」。三本旁註都讓人讀到遷往城鎮的另一文本。修訂版註明正文依撒瑪利亞五經和七十士譯本。希臘文 κατεδουλώσατο（katedoulōsato）明說使人受奴役。這個讀法銜接第 19、23、25 節的身分轉變。若按馬所拉文本，這裏另多了一項人口遷移的措施。採哪一種讀法，都要面對第 23 節約瑟明說為法老買了人和地。[1][2][3][5]",
+      "translationNote": "第 21 節《中文標準譯本》和《和合本修訂版》用「奴隸」，《新譯本》用「奴僕」。三本旁註都讓人讀到遷往城鎮的另一文本。修訂版註明正文依撒瑪利亞五經和七十士譯本。希臘文 κατεδουλώσατο（katedoulōsato）明說使人受奴役。[2][5] 第 25 節，百姓說自己會成為法老的僕人。《和合本修訂版》的「情願」讀出他們的意願，《中文標準譯本》的「必」和《新譯本》的「就」較着重往後的身分。希伯來文 וְהָיִינוּ（wəhāyînû，我們就要成為）接在求恩的話後。聽見百姓答應下來，仍要記得他們先前問過兩次，難道要在約瑟面前餓死嗎？[1]",
       "followUp": [
-        "對照出 1 的人口增長和王權，避免把兩批奴役簡單等同。"
+        "連第 145、149、151、155、156 日核對供養、產業、歸葬及生養的轉折。"
       ]
     },
     "91": {
