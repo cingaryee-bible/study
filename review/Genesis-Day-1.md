@@ -4,143 +4,93 @@
 
 「你從哪裏來？」要是有人請你替家裏的舊相簿寫第一頁，你會從哪一張相片開始？《創世記》要講以色列先祖的故事，第一頁卻連一個人名也沒有。
 
-### 從卷首讀到卷末
-
-今天先認識這卷書，文中的經節可留待日後逐段研讀。
-
-**創世記 1:1–5**　[中文標準譯本](https://www.bible.com/zh-TW/bible/312/GEN.1.CSBT) · [和合本修訂版](https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88) · [新譯本](https://www.bible.com/zh-TW/bible/40/GEN.1.CNV)
-
-**創世記 11:27–32**　[中文標準譯本](https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT) · [和合本修訂版](https://www.bible.com/zh-TW/bible/2625/GEN.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88) · [新譯本](https://www.bible.com/zh-TW/bible/40/GEN.11.CNV)
-
-**創世記 12:1–9**　[中文標準譯本](https://www.bible.com/zh-TW/bible/312/GEN.12.CSBT) · [和合本修訂版](https://www.bible.com/zh-TW/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88) · [新譯本](https://www.bible.com/zh-TW/bible/40/GEN.12.CNV)
-
-**創世記 37:1–4**　[中文標準譯本](https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT) · [和合本修訂版](https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88) · [新譯本](https://www.bible.com/zh-TW/bible/40/GEN.37.CNV)
-
-**創世記 50:22–26**　[中文標準譯本](https://www.bible.com/zh-TW/bible/312/GEN.50.CSBT) · [和合本修訂版](https://www.bible.com/zh-TW/bible/2625/GEN.50.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88) · [新譯本](https://www.bible.com/zh-TW/bible/40/GEN.50.CNV)
-
 ## 為甚麼一家人的故事要從天地開始？
 
-想像一下，你選了一張搬屋那天的合照。舊樓的鐵閘前，幾個孩子坐在木箱上。你認得最小的那個是外婆。至於她身旁那位姑娘，有人說是鄰居，有人說是跟外婆一起長大的表姊。相片背面只寫了「搬到九龍」。
+想像你找到一張搬屋那天的合照。舊樓的鐵閘前，幾個孩子坐在木箱上。最小的那個是外婆。相片背後只有四個字，「搬到九龍」。
 
-同一張相片，放在外婆的相簿裏，我們會問她那年幾歲。放在那條街的歷史展覽裏，我們也許會想知道，當年搬走了多少戶，留下來的人又怎樣生活。
+把這張相放進家裏的相簿，你也許會問，外婆那年幾歲？假如在一個介紹舊區的展覽看見它，你又會想知道，當年整條街有多少戶人家搬走？
 
-這四年的第一站選在《創世記》，就是想讓我們先看清這幅大圖。以色列的先祖還未出場，海裏、空中和地上已經滿有生命。日後讀到上帝對一家人的應許，還記得上帝曾向誰賜福嗎？
+這四年的旅程從《創世記》開始。一直到第十一章末段，我們才遇見亞伯拉罕一家。此前的篇幅，留給了天地、眾生和萬族。等到畫面慢慢收窄，只見一家人在路上，你還會惦記着誰？
 
-今天若想試讀一小段，可以翻到創 37:1–4。第 2 節開首說要記下誰的故事？下一個有名字、有年齡、正在工作的人又是誰？先把兩個名字記在心裏。
+## 試讀一小段 · 自選
 
-## 書名就在第一句裏
+可以先讀頭五節，聽聽上帝說的第一句話。第 3 日我們會回到這裏慢慢讀。
 
-《創世記》是摩西五經的第一卷。猶太傳統以開卷首詞 בְּרֵאשִׁית（bərēʾšît）為書名。三個中文譯本的正文都以「起初」開始。《和合本修訂版》的旁註還讓人試讀另一種斷句，把開頭讀成「……的時候」。到第 3 日讀創 1:1–5，可以聽聽兩種讀法在哪裏停頓。[〔1〕](https://bible.usccb.org/bible/genesis/0?bk=Genesis&ch=)[〔2〕](https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml)
+[創世記 1:1–5](https://www.bible.com/zh-TW/bible/312/GEN.1.CSBT)
 
-英文書名 Genesis 來自希臘文 γένεσις（genesis），有起源、誕生的意思。古希臘文《七十士譯本》在創 2:4 用了這個詞的另一個形式 γενέσεως（geneseōs），說到天地的來歷。中文書名裏的「創世」容易讓人想到第一章。沿着「來歷」再讀下去，連那些一眼看來很相似的家譜，也是全卷的重要部分。[〔1〕](https://bible.usccb.org/bible/genesis/0?bk=Genesis&ch=)[〔3〕](https://www.blueletterbible.org/lxx/gen/2/1/)[〔4〕](https://enterthebible.org/courses/genesis/lessons/introductory-issues-in-genesis/)
+## 兩個書名，兩種期待
 
-## 摩西、講故事的人與整理故事的人
+《創世記》是摩西五經的第一卷。猶太傳統用第一個希伯來詞 בְּרֵאשִׁית（bərēʾšît）作書名。翻開中文聖經，也能在第一行找到它，就是「起初」。[1][2]
 
-猶太教和基督教都有把五經歸於摩西的悠久傳統。五經本身也描寫摩西執筆。出 24:3–4 說他把剛向百姓宣告的話記下來。可是，那裏沒有列出他寫過的全部篇章，《創世記》本身也沒有署名。說明摩西在傳統中的地位，跟追查這五十章怎樣寫成，是兩個不同的問題。[〔5〕](https://bible.usccb.org/bible/thepentateuch/0)[〔6〕](https://www.bible.com/zh-TW/bible/312/EXO.24.CSBT)
-
-有一條研究線索，讀者自己也可以試試。創 12、20、26 章都有丈夫向外人稱妻子為妹妹的情節。前兩次是亞伯拉罕在改名前後的經歷，第三次換了兒子以撒。情節那麼相近，地方、人物和後果又有出入，該怎樣解釋？[〔5〕](https://bible.usccb.org/bible/thepentateuch/0)
-
-有學者把這些重複，連同用詞和敘事次序的差異，視為早期材料匯合的痕跡。經典的「文獻假說」嘗試從中分辨幾份原可各自閱讀的文獻。也有研究從較短的故事群出發，追問後人怎樣增補和連接它們。同一類情節反覆出現，還不足以讓我們判定有多少份文獻。若把三段放在一起讀，還會多問一句，父子兩代都這樣保護自己，代價由誰承擔？[〔4〕](https://enterthebible.org/courses/genesis/lessons/introductory-issues-in-genesis/)[〔7〕](https://oyc.yale.edu/religious-studies/rlst-145/lecture-5)[〔8〕](https://www.thetorah.com/article/genesis-exodus-and-the-composition-of-the-torah)
-
-《創世記》跟《出埃及記》又是甚麼時候連起來的？古典文獻假說把若干敘事線索從族長一路追到摩西。學者 Konrad Schmid 則提出，先祖的故事與出埃及的故事曾分別講述以色列的起源，到被擄歸回以後，才有祭司傳統的作者把兩者連起來。創 50:22–26 才交代了約瑟一家住在哪裏，出 1:1–7 又從一串名字講起。重提這一家人，可以幫聽眾接續上回的故事，也可以把兩段本來分開的故事接在一起。這些線索能讓人看見兩卷如何銜接，單憑它們卻很難確定何時成書。[〔7〕](https://oyc.yale.edu/religious-studies/rlst-145/lecture-5)[〔8〕](https://www.thetorah.com/article/genesis-exodus-and-the-composition-of-the-torah)
-
-## 家鄉成了長輩口中的地名
-
-先祖活在甚麼年代？以色列人又在甚麼年代寫下他們的故事？先祖生活的時代，跟故事寫成的時代，可能相隔好幾個世紀。古代近東的人名和生活習慣可供比較，現存資料卻不足以替亞伯拉罕排出一份有確切年份的生平表。[〔1〕](https://bible.usccb.org/bible/genesis/0?bk=Genesis&ch=)
-
-《新美國聖經》的導論把一個重要的編修階段放在公元前六至五世紀，約在猶大人被擄到巴比倫及其後波斯統治的時期。按這個看法，當時有些讀者已在故土以外生活，先祖的漂泊也就格外貼身。各段最初何時寫成、誰最先聽見，仍難以確定。[〔1〕](https://bible.usccb.org/bible/genesis/0?bk=Genesis&ch=)[〔4〕](https://enterthebible.org/courses/genesis/lessons/introductory-issues-in-genesis/)
-
-想想一個在異地長大的孩子。他聽長輩說，上帝把一片土地應許給先祖，可是家裏幾代人一直住在別處。當他聽見先祖也曾寄居，甚至要跟當地人商量一塊墓地的價錢，他會追問甚麼？流亡可以幫我們理解這份牽掛，單憑故事裏有人離鄉，卻不能斷定故事寫於被擄期間。
-
-## 一個地名，兩代人的路
-
-在地圖上找到兩河流域北部的哈蘭，再往南找地中海東岸的迦南。迦南的西南面就是埃及。不過，讀創 11 時要分清兩個「哈蘭」。創 11:27 的 הָרָן（Hārān）是羅得的父親。11:31 一節裏，先提到這位父親，然後又說一行人來到 חָרָן（Ḥārān）。兩個名字的希伯來文首字母不同，中文卻讀不出分別。看誰生了誰、誰在哪裏住下，就能認出來。[〔2〕](https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml)[〔9〕](https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT)
-
-亞伯蘭來到示劍時，敘事者先交代當地已有迦南人，接着才記下上帝要把這地賜給他後裔的話（12:6–7）。等到第 23 章，撒拉去世，亞伯拉罕要找一處葬地。經文花了好些篇幅記下銀子怎樣稱、誰在城門口聽見這宗買賣，連田界內的樹也算在內。為甚麼一段喪親的故事，要把買了甚麼交代得這麼仔細？[〔10〕](https://www.bible.com/zh-TW/bible/312/GEN.23.CSBT)
-
-有一件可供對照的實物。紐約大都會藝術博物館收藏了一塊只有 4.7 厘米長的古巴比倫泥版，記錄田地買賣，還留有圓筒印章的印痕。館方估計它製於公元前二十至十六世紀之間。這塊泥版來自兩河流域，跟希伯崙的買地故事相隔甚遠。它讓人看見交易可以怎樣留下憑據。回看創 23:16–20，經文沒有說有人在泥版上蓋印，卻寫到價銀是當眾議定的，土地也是當眾轉讓的。要讓日後的人知道這塊地屬誰，誰的記憶會很重要？[〔10〕](https://www.bible.com/zh-TW/bible/312/GEN.23.CSBT)[〔11〕](https://collectionapi.metmuseum.org/public/collection/v1/objects/321952)[〔20〕](https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_328.JPG)
-
-[對照地圖 · 從哈蘭到示劍](https://biblemapper.com/blog/index.php/2021/04/05/the-world-of-the-patriarchs/)
-
-圖中把吾珥放在北方。常見的南方說把它連到今伊拉克南部的古城吾珥，北方說則重視先祖家族與哈蘭一帶的親屬聯繫。古城的位置可以考證，這家人從哪一座城出發仍有爭議。可先找雙方都會談到的哈蘭。[〔12〕](https://biblemapper.com/blog/index.php/2021/04/05/the-world-of-the-patriarchs/)[〔13〕](https://thetorah.com/article/ur-kasdim-where-is-abrahams-birthplace)[〔14〕](https://thetorah.com/article/in-search-of-abrahams-birthplace-between-urfa-and-ur)
-
-![橢圓畫框中，左方一行人騎着牲口，前方的隊伍隱入山坡的暗處](../docs/study/abraham.jpg)
-
-先找穿紅衣的人，再沿着隊伍往右看。你能看清有多少人同行嗎？讀創 12:5 時，留意經文怎樣提到那些沒有留下名字的人。畫裏的意大利式山景出自畫家的想像。
-
-[〈亞伯拉罕一家動身前往迦南〉，約 1635 年，木板油畫。Agnes Etherington Art Centre 館藏 56-003.02b，館方署名 Leonard Bramer。](https://agnes.queensu.ca/explore/collections/object/abraham-and-his-family-departing-for-canaan/) · [圖片授權說明](https://commons.wikimedia.org/wiki/File:Leonard_Bramer_-_Abraham_and_His_Family_Departing_for_Canaan,_circa_1635.jpg)
+英文書名 Genesis 來自希臘文 γένεσις（genesis），有起源、誕生的意思。古希臘譯本在創 2:4 用這個詞說天地的來歷。這卷書也花了許多篇幅講人的來歷。下次翻到一長串人名，你也許會想起，這正是書名叫我們留意的事。[1][3]
 
 ## 全卷閱讀地圖
 
-手帳把五十章分四次讀。以下是四次停下和接續的地方。家譜也有自己的節奏，例如閃的家譜在 11:10 已經開始。讀到第 28 日停在 11:26，下一次回來，剛好可以接着認識名單末端的一家人。[〔4〕](https://enterthebible.org/courses/genesis/lessons/introductory-issues-in-genesis/)
+全卷五十章，手帳分四次讀。今天只要認得第一站。日後從別卷回來，可以重開這一頁，看看上一次停在哪裏。
 
 ### 1:1–11:26　第 1–28 日｜天地、人類與萬族
 
-第 2 日先借巴比倫的故事想想人為誰工作，第 3 日從第一句細讀。從園子到田間，再到洪水和城塔，看看人怎樣與別人共用這片地。第 29 日轉讀《馬可福音》。馬可也說到「開始」，這回他先讓誰的聲音響起？
+明天先聽一個古巴比倫的創造故事，想想人為誰工作。第 3 日從天地的起頭讀起，經過園子、田野，走到人聚居的城。第 29 日翻開《馬可福音》，聽另一個故事怎樣開始。
 
 ### 11:27–25:18　第 49–72 日｜亞伯拉罕與撒拉
 
-從寄居生活的專題接回家譜。應許一再提到後裔，撒拉和夏甲怎樣聽這些話？她們的兒子又各自經歷了甚麼？第 73 日轉讀《詩篇》。到了第 8 篇，聽人怎樣在星空下問自己的位置。第 81 日再跟隨耶穌走向耶路撒冷，聽門徒爭論誰居首位。
+從一串名字走進一戶人家，跟他們一起離鄉。第 73 日轉讀《詩篇》，在星空下想想人的位置。第 81 日回到《馬可福音》，留意門徒怎樣看誰居首位。
 
 ### 25:19–36:43　第 102–119 日｜以撒、莉百加與兩兄弟
 
-帶着「誰居首位」的問題回來，看看長子名分和父親的祝福怎樣牽動一家人。讀完以掃的後代，第 120 日先翻開《雅各書》，留意一個座位怎樣顯出人心裏的偏待。
+把「誰居首位」帶回一家人的飯桌，聽聽長子名分和祝福對他們有多重要。第 120 日讀《雅各書》，看看聚會裏一個座位怎樣顯出偏待。
 
 ### 37:1–50:26　第 131–155 日｜雅各一家與約瑟
 
-從聚會裏的座位回到家中一件衣服。這次誰得到優待？一家人的生計後來又怎樣牽動埃及人的生活？第 156 日進入《出埃及記》，請聽聽新一卷為何要再念一次這家人的名字。
+從聚會裏的座位回到家中一件衣服。這一次，誰得到優待？一家人的故事將把我們帶到埃及。第 156 日翻開《出埃及記》，聽聽哪些名字又出現了。
+
+## 這些故事是誰寫下來的？
+
+猶太教和基督教都有把五經歸於摩西的悠久傳統。《出埃及記》也記載摩西把上主向百姓說的話寫下來（出 24:3–4）。至於眼前這五十章，《創世記》本身沒有署名。[5][6]
+
+讀下去，你會碰上幾個很相似的故事，細節卻有出入。這些差別讓學者追問，故事經過多少人傳述、寫下和整理，才有了今天的面貌？學者對這個過程仍有不同看法。[4][7]
+
+## 家鄉成了長輩口中的地名
+
+請想像一個在異地長大的孩子。他從沒踏足長輩說的家鄉，卻常聽他們提起，上帝曾把一片土地應許給先祖。要是先祖自己也曾在別人的地方寄居，這孩子想多聽哪一段？
+
+有學者認為這卷書曾在公元前六至五世紀經過一次重要的整理。當時猶大人經歷被擄到巴比倫的巨變，許多人在故土以外生活。這是理解部分讀者處境的一條線索。先祖生活在更早的年代，現有資料很難替他們排出確切的年表，也難以確定最早聽故事的是誰。[1]
+
+## 一家人要走多遠？
+
+先在地圖上找三個地方。從兩河流域北部的哈蘭往西南走，來到地中海東岸的迦南。再往西南，就是埃及。日後遇見陌生的城名，可以先看看它靠近哪一處。[9]
+
+試想你帶着羊群來到有人居住的地方。帳棚可以拆下來帶走，水井卻帶不走。看見一口井，能立刻給羊喝水嗎？讀到井旁的故事，可以先聽聽當地的牧人怎樣說（創 26:19–22、29:1–8）。
+
+[哈蘭、迦南與埃及](https://biblemapper.com/blog/index.php/2021/04/05/the-world-of-the-patriarchs/)
+
+這幅示意圖把吾珥放在北方，地點仍有爭議。今天可以從哈蘭開始找路。[9][10][12]
+
+![橢圓畫框中，左方一行人騎着牲口，前方的隊伍隱入山坡的暗處](../docs/study/abraham.jpg)
+
+藝術詮釋　從穿紅衣的人往右看，隊伍一直走到暗處。你能看清有多少人同行嗎？這是畫家想像的風景。日後讀創 12:5，可以再看看經文怎樣提到同行的人。
+
+[〈亞伯拉罕一家動身前往迦南〉，約 1635 年，木板油畫。Agnes Etherington Art Centre 館藏 56-003.02b，館方署名 Leonard Bramer。Wikimedia Commons 圖檔列為其畫家圈子作品，標示公有領域。](https://agnes.queensu.ca/explore/collections/object/abraham-and-his-family-departing-for-canaan/) · [授權條款](https://commons.wikimedia.org/wiki/File:Leonard_Bramer_-_Abraham_and_His_Family_Departing_for_Canaan,_circa_1635.jpg)
 
 ## 從原文認出全書的線索
 
-### 天地的來歷，一家人的故事
+תּוֹלְדֹת（tôlədōt）　來歷、家系　創 2:4、11:27
 
-**תּוֹלְדֹת**　*tôlədōt*　創 2:4、11:27、25:19、37:2
+讀到天地的「來歷」，以後又讀到某人的「後代」，原來你已兩次遇見這個希伯來詞。這裏列出的是創 11:27 的寫法。下次讀到類似的開場白，可以在手帳畫一道分隔線，看看故事從這裏轉向誰。[2][4][11]
 
-這裏列的是 11:27 的寫法。這個名詞在幾處的拼法略有不同，後面都接着一個名字或稱呼。2:4 接的是天地，11:27 是塔拉（《和合本修訂版》和《新譯本》作他拉），25:19 是以撒，37:2 則是雅各。讀到 2:4 時，可以先看它怎樣接住上文的天地，再看下半節怎樣把次序倒過來，從地說到天。《中文標準譯本》把這個轉變保留下來。[〔2〕](https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml)[〔4〕](https://enterthebible.org/courses/genesis/lessons/introductory-issues-in-genesis/)[〔15〕](https://biblehub.com/text/genesis/11-27.htm)
+## 從家門口望出去
 
-試想像有人把 37:2 分成兩張紙條。第一張只寫到雅各的名字，第二張一開始就說約瑟十七歲。把兩張接起來，才會發現，講一個人的家史，可以從他的孩子此刻在做甚麼講起。於是，當第 38 章忽然把約瑟擱在一旁，改說他的哥哥猶大，你會覺得離題了嗎？再看一次第 37 章的題頭。[〔16〕](https://biblehub.com/text/genesis/37-2.htm)
+大地　田地能養活一家人。當家人彼此傷害，人的罪又怎樣傷及大地？讀完一場爭執，試多留意故事裏那片田。
 
-### 你要成為祝福
+立約　上帝立約時，誰在場？除了聽見祂說話的人，還有誰在祂的承諾之內？
 
-**וֶהְיֵה בְּרָכָה**　*wehyēh bərāḵāh*　創 12:2，參 1:22、28，12:3，48:20
+萬族　前十一章說到地上的萬族，接着我們會跟隨亞伯蘭（後來的亞伯拉罕）一家。上帝為甚麼揀選這一家人？祂對萬族的心意，跟這個選擇有甚麼關係？讀到他們蒙福，也看看那些住在他們身旁的人（創 12:1–3）。
 
-回到第一章，水裏的生物和飛鳥先蒙福，然後才輪到人。到了 12:2，同樣說到賜福，聽的人卻是亞伯蘭一個。前面幾句由上帝說祂要做甚麼，末句的動詞 הְיֵה（həyēh，成為）忽然轉為向一個「你」說的命令式，後面的名詞是「祝福」。[〔2〕](https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml)[〔17〕](https://biblehub.com/text/genesis/12-2.htm)
+## 一行家譜，一頓飯
 
-命令式也可以連着上文，表達先前那些行動要達到的目的或帶來的結果。這會影響我們怎樣聽這句話。亞伯蘭要怎樣回應？上帝又要藉着賜福給他，成就甚麼？兩個問題不妨並排留下。[〔18〕](https://www.biblegateway.com/passage/?search=Genesis+12&version=NET)
+家譜有時只花一行就寫完一代人，一頓飯卻可以寫上好幾節。《創世記》大部分篇幅都在講故事，連家譜也是故事的一部分。讀到一連串人名，試把聲音放慢，聽聽名單在哪裏停下來，讓誰先開口。讀到第 49 章的祝語，又可以試着把詩句兩行兩行讀出來。[4]
 
-## 三譯本對讀
-
-同一個 tôlədōt，中文要隨上下文轉換。創 2:4，《中文標準譯本》和《和合本修訂版》用「來歷」，《新譯本》用「起源」。11:27，三本依次用「譜系」、「後代」、「後代」。到 37:2，依次是「家系記事」、「事蹟」、「歷史」。哪一種說法讓你想到一張家譜？哪一種讓你準備聽一個故事？原文重複的聲音，讓我們聽見天地的來歷和雅各家的故事彼此呼應。[〔2〕](https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml)[〔4〕](https://enterthebible.org/courses/genesis/lessons/introductory-issues-in-genesis/)[〔15〕](https://biblehub.com/text/genesis/11-27.htm)[〔16〕](https://biblehub.com/text/genesis/37-2.htm)
-
-創 2:4　[中文標準譯本](https://www.bible.com/zh-TW/bible/312/GEN.2.CSBT) · [和合本修訂版](https://www.bible.com/zh-TW/bible/2625/GEN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88) · [新譯本](https://www.bible.com/zh-TW/bible/40/GEN.2.CNV)
-
-創 11:27　[中文標準譯本](https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT) · [和合本修訂版](https://www.bible.com/zh-TW/bible/2625/GEN.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88) · [新譯本](https://www.bible.com/zh-TW/bible/40/GEN.11.CNV)
-
-創 37:2　[中文標準譯本](https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT) · [和合本修訂版](https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88) · [新譯本](https://www.bible.com/zh-TW/bible/40/GEN.37.CNV)
-
-創 12:2–3　[中文標準譯本](https://www.bible.com/zh-TW/bible/312/GEN.12.CSBT) · [和合本修訂版](https://www.bible.com/zh-TW/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88) · [新譯本](https://www.bible.com/zh-TW/bible/40/GEN.12.CNV)
-
-## 「要」和「必」，讀起來有甚麼分別？
-
-讀創 12:2 末句。《和合本修訂版》說「你要使別人得福」，旁註保留「你要成為福氣」。《中文標準譯本》說「你也必成為別人的祝福」，並註明「別人的」是輔助詞語。《新譯本》說「你也必使別人得福」。把「要」讀出來，較容易聽見吩咐。讀到「必」，就容易把這句跟上帝剛才的應許連在一起。兩種譯法各自保留了原句的一面。[〔17〕](https://biblehub.com/text/genesis/12-2.htm)[〔18〕](https://www.biblegateway.com/passage/?search=Genesis+12&version=NET)
-
-還有一層意思可以留待日後再想。第 3 節三本都說地上萬族因亞伯蘭蒙福。這容易令人想到，福氣會透過他臨到別人。另有學者問，他會不會也成為人彼此祝福時舉的例子？創 48:20 就記下一句這樣的祝願，願上帝使人像以法蓮和瑪拿西一樣。那裏寫出了祝願的內容，12:3 卻沒有。這個例子讓我們知道古人可以怎樣用一個名字祝福別人，還不能憑它決定第 12 章只有一種讀法。[〔18〕](https://www.biblegateway.com/passage/?search=Genesis+12&version=NET)[〔19〕](https://www.bible.com/zh-TW/bible/312/GEN.48.CSBT)
-
-## 有三件事，值得一路追問
-
-人的罪怎樣傷及大地？　開卷時，上帝看所造的一切都非常好（1:31）。往後讀到田間有血、地上充滿暴力，可以回頭再讀一次「一切」。當人傷害自己的兄弟，除了家裏少了一個人，腳下的土地又怎樣牽涉其中（4:8–12，6:11–13）？
-
-上帝立約的時候，誰在場？　讀到「約」，可以先看看上帝鄭重承諾了甚麼，向誰承諾，又給人甚麼記號。第 9 章說到雲中的虹，連動物也在約中。第 17 章把我們帶進一個家，記號落在人的身體上。要是只記住挪亞和亞伯拉罕兩個名字，會漏掉誰（9:8–17，17:7–14）？
-
-上帝揀選一家，其他家庭怎麼辦？　從第 10 章各族各地的名單走到 12:3，萬族又出現了。往後每逢這家人說自己蒙福，也讓目光在帳棚外多停一會。寄居的人會遇見本地人，主人身邊有僕婢。若請他們來說這段相遇的經過，又會聽到甚麼？
-
-## 讀到熟悉的故事，先聽清楚誰在說話
-
-創造的敘述有反覆的節奏，家譜有時一行就過了一代，到了兄弟談判，幾句對話卻可以佔去大半頁。第 49 章還有詩一般的祝語。試把相鄰兩行讀出來，聽後一句怎樣加深、甚至改變前一句給你的印象。
-
-敘事者也會讓人先聽見一個說法，隔了許多章才補上一句。讀到 37:23–28，留意經文記下了誰的話。到了 42:21，再聽哥哥們回憶那一天。假如第一段沒有引述一個人的話，我們有多少把握說他當時一聲不響？
-
-讀到有人欺騙、偏愛或傷害別人，先分清楚人物怎樣為自己解釋，敘事者怎樣交代後果，上帝又說了甚麼。即使那個人領受了應許，也不能由此推斷上帝認同他每一個決定。
+有時你會很喜歡一個人物，轉眼又很難明白他為甚麼這樣待人。先聽他怎樣解釋，再看事情給別人帶來甚麼後果。上帝應許賜福給他，是否就認同他每一個決定？
 
 ## 帶着問題出發
 
@@ -150,74 +100,94 @@
 
 當上帝說過的話與眼前的生活相距很遠，人會怎樣等候，又會作出甚麼選擇？
 
-## 讀前預備 · 那一行相片說明
+## 讀前預備 · 照片背後的四個字
 
-區內的圖書館徵集舊照片。你把外婆搬屋的合照放到桌上，準備替相中人寫幾句介紹。寫到那位姑娘，你停了筆。把她寫成表姊，事情就說得通了。可是，假如她真是鄰居呢？
+回到想像中的那張照片。要是外婆坐在身旁，我會問她甚麼？我本想問新家有多大，她跟誰睡一張床。看見那排木箱，卻忽然很想問她，搬走之前，有沒有一個人，是她很想走過去道別的？
 
-城門口那些人為甚麼重要？他們聽過買賣雙方的話，日後可以說出自己親耳聽到的事。想到這裏，我也想把照片翻過來，看看背後那行字。那行字只告訴我一家人搬去了哪裏。至於搬屋那天，外婆自己怎樣想，相片上沒有寫。
-
-創 37:2 寫的是雅各的家史，一開口說的卻是十七歲的約瑟。這個轉折也提醒我，寫教會的周年特刊、整理屋邨的口述歷史，都可以試着從孩子那裏聽起。即使只是在家人群組裏說一句「那時大家都很高興搬走」，我有沒有先聽聽那個往後每天要轉兩程車回原校的孩子怎樣說？
-
-那張照片的說明，今天也許只能寫到「搬到九龍」。我可以為外婆有新居而感恩，也可以讓相中那位姑娘的故事暫時留白。當我還不知道她的名字，上帝所造、所看為好的世界，早已有她在其中。
+一張看了許多次的相片，今天才讓我想到這個問題。也許我從小就聽過挪亞和約瑟的故事，熟悉得連下一句都會背。這一次，我願意在熟悉的名字旁邊多停一會，看看同一頁裏，還有誰。
 
 ## 留一點時間默想
 
-如果由另一個人挑選相簿的第一張照片，他會選哪一張？他看重的事，跟我有甚麼不同？
+如果由家中另一個人挑選相簿的第一張照片，他會選哪一張？
 
-以上三條讀經問題，哪一條最叫我想追讀下去？我心裏是否已經替某個人物準備好答案？
+假如今天可以跟故事裏的一個人坐下來吃飯，我想多聽誰說說自己的經歷？
 
 ## 讀經前的禱告
 
-創造天地的主，還未翻開這卷書，我心裏已有許多熟悉的故事。求祢讓我聽得出一句話裏的猶疑，也留意一張名單裏容易讀漏的人。當我急着替別人說出他的感受，求祢提醒我先聽。願我在這些家庭的來歷中，漸漸認識祢怎樣看待地上的萬族。奉主耶穌的名祈禱，阿們。
+創造天地的主，我帶着聽過的故事，也帶着許多不知道的事來到祢面前。求祢讓我讀到熟悉的地方仍有好奇，遇到不明白的地方也願意停留。當我記住一家人的名字，求祢讓我也記得祢所愛的萬族。奉主耶穌的名祈禱，阿們。
 
 ## 今日實踐
 
-從三條問題中選一條，留在手帳的第一頁。在旁邊記下你想多認識的人。即使還不知道對方的名字，也可以寫「跟着亞伯蘭出發的人」。第 155 日讀全卷總結時，再看看哪一段經文令你改了主意。
+從「帶着問題出發」選一條，寫進手帳，旁邊記下一個你想多認識的人。還不知道名字，寫「跟着亞伯蘭出發的人」也可以。到第 155 日，我們會翻回這一頁。
 
-## 延伸閱讀
+<details>
+<summary>延伸研究 · 成書與三譯本對讀</summary>
+
+### 這五十章怎樣連起來？
+
+為甚麼同類的情節會出現好幾次？「文獻假說」把重複的情節、用詞和敘事次序放在一起看，嘗試辨認幾份原可各自閱讀的文獻。另一些學者更關心，原本各自流傳的故事怎樣經過增補，連成今日的五經。單看一個故事出現幾次，還分不出有多少份來源。[4][5][7][8]
+
+看看《創世記》和《出埃及記》的關係。有學者沿着同一條敘事線，從先祖一直讀到摩西。施密德（Konrad Schmid）則提出，先祖和出埃及的故事曾經各自講述以色列的起源，直到被擄歸回以後，才有祭司傳統的作者把兩者連起來。[8]
+
+讀到第 155、156 日交界時，可以把兩卷攤開。上一卷剛講完一家人在埃及的事，下一卷又念起這家人的名字。這樣寫能讓聽眾接續上回，也可以用來連接原本分開的故事。單憑這串名字，還不能替成書的年代下定論。
+
+### 三譯本對讀 · 創 2:4、11:27
+
+創 2:4，《中文標準譯本》和《和合本修訂版》說「來歷」，《新譯本》說「起源」。到了 11:27，第一本用「譜系」，後兩本用「後代」。中文讀來很自然，卻容易漏聽那句熟悉的開場白。原來天地和一家人都可以這樣介紹。[2][11]
+
+2:4　[CSBT](https://www.bible.com/zh-TW/bible/312/GEN.2.CSBT) · [RCUV](https://www.bible.com/zh-TW/bible/2625/GEN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88) · [CNV](https://www.bible.com/zh-TW/bible/40/GEN.2.CNV)
+
+11:27　[CSBT](https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT) · [RCUV](https://www.bible.com/zh-TW/bible/2625/GEN.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88) · [CNV](https://www.bible.com/zh-TW/bible/40/GEN.11.CNV)
+
+</details>
+
+<details>
+<summary>日後重溫的經文</summary>
+
+[創世記 11:27–32](https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT)
+
+[創世記 12:1–9](https://www.bible.com/zh-TW/bible/312/GEN.12.CSBT)
+
+[創世記 37:1–4](https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT)
+
+[創世記 50:22–26](https://www.bible.com/zh-TW/bible/312/GEN.50.CSBT)
+
+</details>
+
+<details>
+<summary>延伸閱讀</summary>
 
 [加拉太書 3:6–14](https://www.bible.com/zh-TW/bible/312/GAL.3.CSBT)
 
 等讀到創 12:1–3，可先記下亞伯蘭聽見的話，再讀保羅寫給加拉太眾教會的信。保羅談到外邦人、信和基督時，怎樣把萬族蒙福的應許帶進他那一代的爭論？
 
-## 註釋與參考資料
+</details>
+
+<details>
+<summary>註釋與參考資料</summary>
 
 1. [《新美國聖經》創世記導論｜書名、編修年代假說、族長史料的限制](https://bible.usccb.org/bible/genesis/0?bk=Genesis&ch=)
 
 2. [Open Scriptures Hebrew Bible｜創世記原文與詞形，按 Gen.章.節 定位](https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml)
 
-3. [《七十士譯本》創 2:4｜希臘文書名的線索](https://www.blueletterbible.org/lxx/gen/2/1/)
+3. [Swete 編《七十士譯本》創 2:4｜天地來歷與希臘文書名](https://biblehub.com/sepd/genesis/2.htm)
 
 4. [Luther Seminary · Enter the Bible｜創世記的家譜、材料來源和成書](https://enterthebible.org/courses/genesis/lessons/introductory-issues-in-genesis/)
 
 5. [《新美國聖經》五經導論｜摩西傳統、重複情節與文獻假說](https://bible.usccb.org/bible/thepentateuch/0)
 
-6. [《中文標準譯本》出 24:3–4｜摩西所記下的話](https://www.bible.com/zh-TW/bible/312/EXO.24.CSBT)
+6. [《中文標準譯本》出 24:3–4｜摩西所記下的話](https://www.bible.com/bible/312/EXO.24.CSBT)
 
 7. [Christine Hayes · 耶魯大學公開課第 5 講｜文獻假說與傳統的形成](https://oyc.yale.edu/religious-studies/rlst-145/lecture-5)
 
 8. [Konrad Schmid · Genesis, Exodus, and the Composition of the Torah｜兩種起源傳統的假說，另見註中不同意見](https://www.thetorah.com/article/genesis-exodus-and-the-composition-of-the-torah)
 
-9. [《中文標準譯本》創 11:27–32｜塔拉與兩個哈蘭](https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT)
+9. [Bible Mapper Atlas · The World of the Patriarchs｜採用北方說的示意圖](https://biblemapper.com/blog/index.php/2021/04/05/the-world-of-the-patriarchs/)
 
-10. [《中文標準譯本》創 23:3–20｜買地的對話與見證人](https://www.bible.com/zh-TW/bible/312/GEN.23.CSBT)
+10. [Gary A. Rendsburg · Ur Kasdim: Where Is Abraham’s Birthplace?｜吾珥的位置與北方說](https://thetorah.com/article/ur-kasdim-where-is-abrahams-birthplace)
 
-11. [The Met · 86.11.328｜留有圓筒印章印痕的田地買賣泥版，館藏記錄](https://collectionapi.metmuseum.org/public/collection/v1/objects/321952)
+11. [Bible Hub · 創 11:27｜家譜用語與人名](https://biblehub.com/text/genesis/11-27.htm)
 
-12. [Bible Mapper Atlas · The World of the Patriarchs｜採用北方說的示意圖](https://biblemapper.com/blog/index.php/2021/04/05/the-world-of-the-patriarchs/)
+12. [Serge Frolov · In Search of Abraham’s Birthplace: Between Urfa and Ur｜北方傳統與南方古城](https://thetorah.com/article/in-search-of-abrahams-birthplace-between-urfa-and-ur)
 
-13. [Gary A. Rendsburg · Ur Kasdim: Where Is Abraham’s Birthplace?｜北方說的地理理據](https://thetorah.com/article/ur-kasdim-where-is-abrahams-birthplace)
-
-14. [Serge Frolov · In Search of Abraham’s Birthplace: Between Urfa and Ur｜南方古城與北方傳統](https://thetorah.com/article/in-search-of-abrahams-birthplace-between-urfa-and-ur)
-
-15. [Bible Hub · 創 11:27｜家譜用語與人名](https://biblehub.com/text/genesis/11-27.htm)
-
-16. [Bible Hub · 創 37:2｜雅各與約瑟相接的兩個名字](https://biblehub.com/text/genesis/37-2.htm)
-
-17. [Bible Hub · 創 12:2｜第一人稱與命令式](https://biblehub.com/text/genesis/12-2.htm)
-
-18. [NET Bible · 創 12:1–3 翻譯註｜命令、目的與祝福的不同讀法](https://www.biblegateway.com/passage/?search=Genesis+12&version=NET)
-
-19. [《中文標準譯本》創 48:20｜用兩個名字為人祝福](https://www.bible.com/zh-TW/bible/312/GEN.48.CSBT)
-
-20. [The Met · 86.11.328｜田地買賣泥版照片](https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_328.JPG)
+</details>

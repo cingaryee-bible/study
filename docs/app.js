@@ -359,7 +359,7 @@ function booklist(){return eras.map((e,i)=>`<details class="unit paper" ${!i?'op
 const lesson=n=>deep(by(n))?data.find(l=>l.id===+n):by(n)
 const scripture=([name,path],id='312')=>link('https://www.bible.com/zh-TW/bible/'+id+'/'+path.replace('/','.')+(id==='312'?'.CSBT':id==='40'?'.CNV':'.'+encodeURIComponent('和合本2010 - 神版')),esc(name)+'　↗','primary')
 const paras=a=>a.map(p=>'<p>'+esc(p).replace(/\[(\d+)\]/g,(_,n)=>'<sup>'+btn('ref:'+n,'〔'+n+'〕')+'</sup>')+'</p>').join('')
-function section(t,s,kind='',i=''){return `<details class="${kind}" open><summary>${i?icon(i):''}${esc(t)}</summary>${s}</details>`}
+function section(t,s,kind='',i='',expanded=true){return `<details class="${kind}"${expanded?' open':''}><summary>${i?icon(i):''}${esc(t)}</summary>${s}</details>`}
 const prose=([h,...p])=>section(h,paras(p))
 function figure([file,alt,type,credit,url,prompt,cc]){
  const src=file.startsWith('https:')?file:'study/'+file
@@ -398,19 +398,35 @@ function article(){
  if(!deep(by(selected)))return readingCard(by(selected))
  const l=lesson(selected),isMark=l.book==='馬可福音',isJames=l.book==='雅各書',isPs=isPsalmStudy(l),vbook=volume(l),g=l.guide,intro=g||l.kind==='書卷導論'
  let out=`<article><div class="intro row">${icon('reading-cat')}<div class="stretch"><b>${l.name}</b><small>${studyNumber(by(selected))+' · '+l.kind}</small></div><small>${icon('clock')} 約 ${l.minutes} 分鐘</small></div><h1>${l.title}</h1>${paras([l.lead])}${l.family?familyTree(l.family):''}`
- if(g&&l.readings?.length)out+=section(l.day>365?'讀前經文':'從卷首讀到卷末',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join(''),'soft','books')
- if(g)out+=(txt('今天先認識這卷書，文中的經節可留待日後逐段研讀。','soft top'))+[g.opening,g.names,g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image)+section('全卷閱讀地圖',paras([g.outlineNote])+l.outline.map(([r,b,p])=>'<details open><summary>'+r+'　'+b+'</summary>'+paras([p])+'</details>').join(''))
+ const guided=!!(g?.sample&&g?.research&&l.readings?.length)
+ const passage=(r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))
+ if(g){
+  const outline=section('全卷閱讀地圖',paras([g.outlineNote])+l.outline.map(([r,b,p])=>'<details open><summary>'+r+'　'+b+'</summary>'+paras([p])+'</details>').join(''))
+  if(guided){
+   out+=prose(g.opening)+section('試讀一小段 · 自選',paras([g.sample])+passage(l.readings[0],0),'soft','books')+prose(g.names)+outline
+  }else{
+   if(l.readings?.length)out+=section(l.day>365?'讀前經文':'從卷首讀到卷末',l.readings.map(passage).join(''),'soft','books')
+   out+=txt('今天先認識這卷書，文中的經節可留待日後逐段研讀。','soft top')+prose(g.opening)+prose(g.names)
+  }
+  out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image)
+  if(!guided)out+=outline
+ }
  else out+=section(intro?'讀前經文':'先讀經文',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join('')+txt('YouVersion · 中文標準譯本，按章開啟。')+paras([l.observe])+(l.trail?'<ol>'+l.trail.map(t=>'<li>'+t+'</li>').join('')+'</ol>':''),'soft','books')+l.sections.map((a,i)=>prose(a)+(i?'':figure(l.image))).join('')
  if(l.mapNotes)out+=prose(l.mapNotes)
  out+=articleGuides(l.id)
  out+=section(g?'從原文認出全書的線索':'原文細讀',l.words.map(wordNote).join('')+(l.comparisons||[]).map(a=>'<div class="soft">'+a.map(([t,s])=>'<p><b>'+esc(t)+'</b>　'+esc(s)+'</p>').join('')+'</div>').join(''),'words','pencil')
- out+=translationComparison(l,vbook)
+ if(!guided)out+=translationComparison(l,vbook)
  if(g)out+=(g.pair?prose(g.pair):'')+prose(g.themes)+prose(g.cautions)+section('帶着問題出發',paras(g.explore))
  else out+=prose(l.study)+(l.parallel?section('經文對讀',scripture(l.parallel)+paras([l.parallel[2]])):'')
  if(g&&l.parallel)out+=section('經文對讀',scripture(l.parallel)+paras([l.parallel[2]]))
  if(l.recap)out+=prose(l.recap)
  out+=section((intro?'讀前預備':'整合靈修')+' · '+l.devotion[0],paras(l.devotion.slice(1)),'soft','paw')+section('留一點時間默想',paras(l.questions)+btn('edit:'+l.id,icon('journal')+('寫在手帳'),'btn'))+section(intro?'讀經前的禱告':'回應禱告',paras([l.prayer]),'soft','quiet')+section('今日實踐',paras([l.action]))
- out+=section('延伸閱讀',scripture(l.further)+paras([l.further[2]]))+section('註釋與參考資料','<ol class="ref">'+l.sources.map(s=>'<li>'+source(s)+'</li>').join('')+'</ol>')
+ if(guided){
+  const [heading,...notes]=g.research
+  out+=section('延伸研究 · 成書與三譯本對讀','<h3>'+esc(heading)+'</h3>'+paras(notes)+translationComparison(l,vbook),'research','books',false)
+  if(l.readings.length>1)out+=section('日後重溫的經文',l.readings.map((r,i)=>i?passage(r,i):'').join(''),'','',false)
+ }
+ out+=section('延伸閱讀',scripture(l.further)+paras([l.further[2]]),'','',!guided)+section('註釋與參考資料','<ol class="ref">'+l.sources.map(s=>'<li>'+source(s)+'</li>').join('')+'</ol>','','',!guided)
  if(!intro)out+=introLink(l,'重溫'+l.book+'導論')
  if(isPs){
   if(l.day===80&&l.recap)out+=section('回到詩篇第一篇，接着讀馬可福音',entry(psalmItems[1])+entry(all[l.day]))

@@ -46,6 +46,23 @@ for(const b of required){
  const s=article()
  for(const t of ['全卷閱讀地圖','三譯本對讀','讀經前的禱告','/312/','/2625/','/40/','註釋與參考資料',p.title])assert(s.includes(t),b+' '+t)
  assert(!/undefined|NaN|\\[object Object\\]|\\[[BIO]\\]/.test(s),b)
+ if(d.id===1||guide.sample||guide.research){
+  assert(guide.sample&&guide.research?.length>1&&p.readings.length,b+' 試讀與延伸研究')
+  const split=s.split('<details class="research"><summary>')
+  assert.equal(split.length,2,b+' 延伸研究應預設收起')
+  const [core,extra]=split
+  assert(core.indexOf('全卷閱讀地圖')<core.indexOf(guide.authorship[0])&&core.includes('全卷閱讀地圖'))
+  assert.equal(core.split('data-a="versions:').length-1,1,b+' 主文只放一個試讀入口')
+  for(const text of [guide.sample,...guide.explore,p.action,p.prayer])assert(core.includes(text),b+' 初讀缺項')
+  assert(extra.includes(guide.research[0])&&extra.includes('三譯本對讀 · '))
+  for(let i=0;i<p.readings.length;i++)assert((i?extra:core).includes('data-a="versions:'+i+'"'))
+  if(d.id===1){
+   assert(p.minutes>=15&&p.minutes<=20)
+   assert.equal(p.minutes,by(1).minutes)
+   assert.equal(p.readings.length,5)
+   assert(p.action.includes('第 155 日')&&extra.includes('日後重溫的經文'))
+  }
+ }
  const body=s.split('註釋與參考資料')[0].replace(/<[^>]*>/g,'')
  assert((body.match(/[一-龥]/g)||[]).length>=1800,b+' 導論過短，請按創世記覆核')
  for(const m of s.matchAll(/data-a="ref:(\\d+)"/g))assert(p.sources[+m[1]-1],b+' missing source '+m[1])
