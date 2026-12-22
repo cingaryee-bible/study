@@ -7071,6 +7071,152 @@
       "followUp": [
         "對照 ID 35、36、44 及 35:29、49:33 死亡用語。"
       ]
+    },
+    "52": {
+      "id": 52,
+      "book": "創世記",
+      "day": 72,
+      "range": "創世記 18:1–8、17–25、創世記 19:1–11、創世記 21:14–21、創世記 24:57–61",
+      "kind": "整合研讀",
+      "revision": 4,
+      "passage": "創 18:1–8、17–25，19:1–11，21:14–21，24:57–61",
+      "focus": [
+        "18:19",
+        "18:25",
+        "19:9",
+        "21:14",
+        "24:59"
+      ],
+      "themes": [
+        "揀選與全家行公義",
+        "接待與保護",
+        "逐出與送別",
+        "被聽見的人"
+      ],
+      "words": [
+        [
+          "צְדָקָה וּמִשְׁפָּט",
+          "ṣəḏāqāh ûmišpāṭ",
+          "創 18:19，參 18:25",
+          "公義與公正"
+        ],
+        [
+          "וַיְשַׁלְּחֶהָ / וַיְשַׁלְּחוּ",
+          "wayšalləḥehā / wayšalləḥû",
+          "創 21:14、24:59",
+          "他送她走／他們送走"
+        ]
+      ],
+      "history": [
+        "家戶分工與席間侍立",
+        "寄居者在城內的身分",
+        "皮袋、同行者與送行"
+      ],
+      "arguments": [
+        "創 18 坐與站對照創 21 母子相隔和回到身邊",
+        "亞伯拉罕對照城民，羅得既接待又提議犧牲女兒，兩次關門主客互換",
+        "相同送行動詞不含相同意願，分辨兩種離家"
+      ],
+      "connections": [
+        [
+          "彌 6:6–8",
+          "從牛犢到獻長子，先知要求行公正"
+        ],
+        [
+          "創 12:1–3",
+          "萬族與家戶"
+        ],
+        [
+          "詩 1–2",
+          "閱讀次序上由家庭行道轉向個人和列國"
+        ]
+      ],
+      "debates": [
+        "不能以待客淡化性暴力",
+        "夏甲母子被逐的吩咐與應許有張力",
+        "莉百加被問及的是啟程"
+      ],
+      "applications": [
+        "無障礙通道",
+        "散席後的公道",
+        "聆聽投訴"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-33345-001.jpg",
+          "title": "左為淺色圓筒印章，右為現代滾印，上下兩層都有站着和坐着的人",
+          "credit": "蘇美爾 · 美索不達米亞 · 約主前 2600–2350 年 · 石膏質雪花石 · The Met · 56.157.1 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324572",
+          "reading": "上次讀創 14，我們看過上層兩個用飲管的人。這次把視線移到下層，一個站着的人手持有嘴的器皿，面向舉杯而坐的人。這枚高約 3.6 厘米的印章同時容得下賓客與侍者。回看創 18:8，誰站着？別把印上的人直接認作亞伯拉罕一家。[8]",
+          "license": "蘇美爾 · 美索不達米亞 · 約主前 2600–2350 年 · 石膏質雪花石 · The Met · 56.157.1 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 18:1–8、17–25，19:1–11，21:14–21，24:57–61，希伯來文和詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 18:19–21、25，認識、遵行和呼聲",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+18&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Brittany N. Melton｜An Invitation to a New Era of Biblical Theology: Towards an Old Testament Theology of Hospitality，Tyndale Bulletin 74（2023），尤其第 5.3 節",
+          "url": "https://www.tyndalebulletin.org/article/88884.pdf"
+        },
+        {
+          "number": 4,
+          "label": "NET Bible｜創 19:5、8–9，威脅與審判",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+19&version=NET"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜創 21:14、16–17，母子的聲音與古譯",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+21&version=NET"
+        },
+        {
+          "number": 6,
+          "label": "Amanda Benckhuysen｜Commentary on Genesis 21:8–21（2020），Working Preacher，笑聲和繼承",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-12/commentary-on-genesis-218-21"
+        },
+        {
+          "number": 7,
+          "label": "Sarah Shectman｜Women in the Pentateuch，頁 85–86，莉百加何時獲問",
+          "url": "https://www.sbl-site.org/wp-content/uploads/2025/01/ShectmanWomen.pdf"
+        },
+        {
+          "number": 8,
+          "label": "The Met｜蘇美爾宴飲圓筒印章與現代滾印，56.157.1",
+          "url": "https://www.metmuseum.org/art/collection/search/324572"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.18.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.19.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.21.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.24.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.18.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.19.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.21.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.24.CNV"
+        ]
+      },
+      "translationNote": "《中文標準譯本》在 18:19 寫「施行公義和公正」，第 25 節再次「施行公正」。《和合本修訂版》和《新譯本》先用「秉公行義」，後分別譯成「做公平的事」和「行公義」。再去看 19:9，三本都聽得見所多瑪人譏諷羅得當「審判官」。這個在城門口迎客的寄居者，一說「不要作惡」，連他有沒有資格分辨是非也被人質疑。再看兩次送行，標準譯本都用「送」，新譯本都用「打發」，和修一次用「送走」，一次用「送」。哪一趟出於當事人的意願，單看動詞未必知道。",
+      "followUp": [
+        "對讀 ID 33 圖下層、39–41、44、50；詩篇導論「七天」須明列導論另一天。"
+      ]
     }
   }
 }
