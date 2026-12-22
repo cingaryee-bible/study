@@ -6686,7 +6686,7 @@
       },
       "translationNote": "第 12 節，《中文標準譯本》譯「今天就成全我」，讓人想到整樁差事。《和合本修訂版》用「讓我今日就遇見吧」，留下「遇見甚麼」的懸念。《新譯本》補出「好機會」。第 14 節三本都寫到女子主動給駱駝水喝。到第 21 節，三本又都保留了僕人心裏那個「是否」。他已聽到想聽的話，怎麼仍未肯定？",
       "followUp": [
-        "比讀 ID 59 前後另一場井旁相遇，勿混淆主動汲水者。"
+        "比讀 ID 58另一場井旁相遇，勿混淆主動汲水者。"
       ]
     },
     "49": {
@@ -6930,6 +6930,146 @@
       "translationNote": "第 57 節直譯是問「她的口」。《中文標準譯本》和《和合本修訂版》的旁註都提示這點，標準譯本與《新譯本》正文則寫「問問她的意思」。第 58 節，和修用「我去」，另兩本用「我願意去」。後者把作決定的意味說出來，和修保留原句的短促。三本問的都是是否與這人同行。眼前這人是僕人，以撒還在遠方。",
       "followUp": [
         "連讀 23:2、25:11、35:8，核哀傷及乳母線索。"
+      ]
+    },
+    "51": {
+      "id": 51,
+      "book": "創世記",
+      "day": 71,
+      "range": "25:1–18",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 25:1–18",
+      "focus": [
+        "25:5–6",
+        "25:8–9",
+        "25:17–18",
+        "16:12"
+      ],
+      "themes": [
+        "賜福與立約",
+        "喪葬與親屬",
+        "記念不同支系"
+      ],
+      "words": [
+        [
+          "וַיֵּאָסֶף אֶל־עַמָּיו",
+          "wayyēʾāsep̄ ʾel-ʿammāw",
+          "創 25:8、17",
+          "他被聚到自己的族人那裏"
+        ],
+        [
+          "וַיִּקְבְּרוּ",
+          "wayyiqbərû",
+          "創 25:9",
+          "他們安葬"
+        ],
+        [
+          "נָפָל",
+          "nāp̄āl",
+          "創 25:18",
+          "落下、安頓"
+        ],
+        [
+          "עַל־פְּנֵי",
+          "ʿal-pənê",
+          "創 25:18",
+          "在面前"
+        ],
+        [
+          "מַתָּנֹת",
+          "mattānōṯ",
+          "創 25:6",
+          "禮物"
+        ]
+      ],
+      "history": [
+        "米甸等族名與家譜",
+        "生前贈禮",
+        "村莊營寨與領袖"
+      ],
+      "arguments": [
+        "單數兒子和複數兒子們並置",
+        "死亡句式相同不等於合葬",
+        "撒拉墓地連夏甲井，十二族長接 17:20"
+      ],
+      "connections": [
+        [
+          "代上 1:28–34",
+          "以實瑪利、基土拉、以撒後裔的排序及妻妾稱呼"
+        ],
+        [
+          "創 35:27–29",
+          "以掃與雅各安葬以撒"
+        ],
+        [
+          "創 16:12",
+          "在面前與衝突語境"
+        ]
+      ],
+      "debates": [
+        "25:18 動詞轉單數及地理、敵意讀法",
+        "不可憑合葬事宜推斷已和解",
+        "基土拉婚期未定"
+      ],
+      "applications": [
+        "共同辦喪事",
+        "保留親屬表達意願"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-23657-001.jpg",
+          "title": "一塊下緣斜缺的泥版，表面密布成行的楔形文字",
+          "credit": "約主前 547 年 · 可能來自巴比倫 · The Met · 86.11.167 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321746",
+          "reading": "這件長 11.6 厘米的文件用對話形式談繼承。創 25:5–6 卻連一句當事人的話也沒有留下。若要知道兒子們有沒有同意，還欠哪一種資料？這是另一時空的文書，只供比較記錄方式，不能用來判定亞伯拉罕依照哪一套法例分家。[5]",
+          "license": "約主前 547 年 · 可能來自巴比倫 · The Met · 86.11.167 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 16:12、17:20、25:1–19、35:29 希伯來文及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 25:1、6、8–9、12、17–18，編排、死亡用語與邊境",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+25&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle｜Cambridge Bible for Schools and Colleges，創 25:1–3、8–12、18，族群與地理",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/25.htm"
+        },
+        {
+          "number": 4,
+          "label": "《七十士譯本》｜創 25:18，Swete 希臘文，兩次提到居住",
+          "url": "https://biblehub.com/sepd/genesis/25.htm"
+        },
+        {
+          "number": 5,
+          "label": "The Met｜Cuneiform tablet: dialogue document concerning succession and inheritance，86.11.167",
+          "url": "https://www.metmuseum.org/art/collection/search/321746"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.25.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.16.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.25.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.16.CNV"
+        ]
+      },
+      "translationNote": "創 25:18 前半用複數說他們居住，末句換成單數 נָפָל（nāp̄āl，落下）。《和合本修訂版》把「落下」留在旁註，正文作在眾弟兄「對面安頓下來」。《新譯本》指明以實瑪利住在「東面」，《中文標準譯本》寫他與兄弟「對立而居」。分歧還在 עַל־פְּנֵי（ʿal-pənê，在……面前）。同節剛用它說書珥和埃及的位置。創 16:12 卻先提彼此攻擊，和修也把「作對」放在那裏的正文，另註「對面」。",
+      "followUp": [
+        "對照 ID 35、36、44 及 35:29、49:33 死亡用語。"
       ]
     }
   }
