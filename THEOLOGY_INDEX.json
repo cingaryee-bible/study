@@ -5434,12 +5434,11 @@
       "day": 58,
       "range": "創世記 12:1–3、17–20、創世記 14:18–24、創世記 16:5–13、創世記 17:18–21",
       "kind": "整合研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 12:1–3、17–20，14:18–24，16:5–13，17:18–21",
       "focus": [
-        "12:2–3",
-        "14:19–20",
-        "17:20"
+        "12:3",
+        "16:5–6"
       ],
       "themes": [
         "萬族蒙福",
@@ -5448,14 +5447,20 @@
       ],
       "words": [
         [
-          "וֶהְיֵה בְּרָכָה",
-          "wehyēh bərāḵâ",
-          "創 12:2",
-          "要成為祝福"
+          "מְבָרְכֶיךָ / וּמְקַלֶּלְךָ",
+          "məḇārəḵeḵā / ūməqallelḵā",
+          "創 12:3",
+          "祝福你的人／那咒詛你的人"
         ],
         [
-          "מִבֵּית / בֵּית",
-          "mibbêt / bêt",
+          "וָאֵקַל",
+          "wāʾēqal",
+          "創 16:5",
+          "我在她眼中變得微不足道"
+        ],
+        [
+          "וּמִבֵּית / בֵּית",
+          "ūmibbêt / bêt",
           "創 12:1、15",
           "某人的家"
         ],
@@ -5472,6 +5477,7 @@
       ],
       "arguments": [
         "父家與法老的家相連，厚待並非自動等於祝福",
+        "16:4–6 從她眼中到你眼中，撒萊向丈夫問責，婢女卻承受苦待",
         "14:20 與 16:6 交在手中，盟友和婢女所得待遇不同",
         "以實瑪利也得大國應許，母親的苦先被聽見"
       ],
@@ -5482,18 +5488,18 @@
         ]
       ],
       "debates": [
-        "創 12:2 命令形式和目的或結果",
+        "12:3 馬所拉文本分詞一複一單，希臘文均複數，16:5 同根不足以判夏甲咒詛",
         "沒有根據把法老的受災推演成他詛咒族長"
       ],
       "applications": [
-        "網店出貨、隱藏勞動與實際選擇"
+        "家人協助出貨，墊支與分配盈餘須分開，放棄所得不能連別人的一份也放棄"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-13441-005.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/325851/1744569/main-image",
           "title": "密密寫滿楔形文字的商隊帳目泥版",
           "credit": "The Met · 66.245.10 · 約公元前 20–19 世紀 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325851",
+          "url": "https://www.metmuseum.org/art/collection/search/325851",
           "reading": "這塊泥版很可能來自安納托利亞的卡內什。帳上有錫和布匹，還要算嚮導的衣物、工錢和驢的飼料。這是商隊的帳，不能當作族長的帳簿。回看創 14:24，假如只記亞伯蘭沒有取走財物，哪幾筆開支就會消失？[6]",
           "license": "The Met · 66.245.10 · 約公元前 20–19 世紀 · 公有領域"
         }
@@ -5501,12 +5507,12 @@
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 12:1–3、13–20，14:18–24，16:5–13，17:18–21",
+          "label": "Open Scriptures｜創 12:1–3、13–20，14:18–24，16:4–13，17:18–21",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
           "number": 2,
-          "label": "NET Bible｜創 12:2–3，命令形式與目的、結果，萬族怎樣得福",
+          "label": "NET Bible｜創 12:3 註 10，分詞的數與兩個表示咒詛的動詞",
           "url": "https://www.biblegateway.com/passage/?search=Genesis+12&version=NET"
         },
         {
@@ -5516,7 +5522,7 @@
         },
         {
           "number": 4,
-          "label": "NET Bible｜創 16:6、9–13，手、苦待、聽見和看見",
+          "label": "NET Bible｜創 16:4–6、9–13，誰被輕看、誰有權處置、誰的苦被聽見",
           "url": "https://www.biblegateway.com/passage/?search=Genesis+16&version=NET"
         },
         {
@@ -5528,6 +5534,21 @@
           "number": 6,
           "label": "The Met｜Cuneiform tablet: caravan account，66.245.10，商隊開支與結算",
           "url": "https://www.metmuseum.org/art/collection/search/325851"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub｜創 12:3，兩個分詞與第一人稱動詞",
+          "url": "https://biblehub.com/text/genesis/12-3.htm"
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub｜創 16:5，撒萊的第一人稱與「在她眼中」",
+          "url": "https://biblehub.com/text/genesis/16-5.htm"
+        },
+        {
+          "number": 9,
+          "label": "Swete 編《七十士譯本》｜創 12:3，兩處複數分詞",
+          "url": "https://biblehub.com/sepd/genesis/12.htm"
         }
       ],
       "translations": {
@@ -5550,7 +5571,7 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.17.CNV"
         ]
       },
-      "translationNote": "創 12:2，《和合本修訂版》用「你要使別人得福」，旁註直譯「你要成為福氣」。《新譯本》轉了語氣，「你也必使別人得福」。《中文標準譯本》用「你也必成為別人的祝福」，並註明「別人的」是補出的。三本都用「別人」帶讀者望向下一節的萬族。「要」讓人聽見呼召，「也必」則叫人留意誰能使這句話成真。[2]再讀 14:19 和 17:20，三本都讓人聽見，祭司為亞伯蘭祝福，上帝也賜福給以實瑪利。",
+      "translationNote": "創 12:3，《中文標準譯本》說「祝福你的」，《和合本修訂版》說「為你祝福的」，《新譯本》說「給你祝福的」。三本接下來都用「他」回指祝福的人，中文讀不出希伯來文在這裏用複數。到了下半節，前兩本重複「詛咒」，第三本重複「咒詛」。中文讀起來很工整，原文卻換了動詞。[2][7] 翻到 16:5，同一個用來說人詛咒亞伯蘭的字根，這次三本分別譯作「輕視我」、「輕視我」、「輕看我」。試把撒萊下一句的「你我」換成人名。她求上主評斷的是哪兩個人？[4][8]",
       "followUp": [
         "接 ID 39，留意來客祝福、工作分配和 18:18 再現萬族。"
       ]
