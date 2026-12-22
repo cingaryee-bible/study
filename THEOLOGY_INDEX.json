@@ -11197,6 +11197,228 @@
       "followUp": [
         "ID 85 另選圖片或新視角，對照哭聲的聽眾。"
       ]
+    },
+    "83": {
+      "id": 83,
+      "book": "創世記",
+      "day": 143,
+      "range": "44:1–17",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 44:1–17",
+      "focus": [
+        "44:5–10",
+        "44:12–17"
+      ],
+      "themes": [
+        "罪疚與公義",
+        "試驗者的權力"
+      ],
+      "words": [
+        [
+          "נַחֵשׁ יְנַחֵשׁ",
+          "naḥēš yənaḥēš",
+          "創 44:5、15",
+          "確實會占卜"
+        ],
+        [
+          "מָצָא … נִמְצָא",
+          "māṣāʾ … nimṣāʾ",
+          "創 44:16",
+          "找出……被找到"
+        ],
+        [
+          "חָלִילָה",
+          "ḥālîlāh",
+          "創 44:7、17",
+          "萬萬不可"
+        ]
+      ],
+      "history": [
+        "杯占的解釋限度",
+        "稱量銀子與蛙形砝碼"
+      ],
+      "arguments": [
+        "宴席與搜袋同序",
+        "四個方案",
+        "找到罪和搜出杯的語態"
+      ],
+      "connections": [
+        [
+          "創 31:30–35",
+          "搜查與死亡誓言"
+        ],
+        [
+          "申 19:15–20",
+          "查證責任"
+        ]
+      ],
+      "debates": [
+        "約瑟是否慣行占卜",
+        "猶大沒有明指罪行"
+      ],
+      "applications": [
+        "校內物品遺失及往績"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/327369/715221/main-image",
+          "title": "蛙形石砝碼，頭部微微仰起",
+          "credit": "The Met · 1988.301 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/327369",
+          "reading": "館方根據喉下四行阿卡德文銘文，指出所標重量為十彌那。這個角度未能讀清銘文。用來想想 43:21 還銀時如何核對重量，並非埃及的量制證據。第 8 節提到的還款紀錄，又能證明甚麼？[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 44:1–17 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 44:1–17 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+44&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 44:1–17 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/44.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Weight in shape of frog，1988.301",
+          "url": "https://www.metmuseum.org/art/collection/search/327369"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.44.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.44.CNV"
+        ]
+      },
+      "translationNote": "管家在第 10 節先說照他們的話辦。《中文標準譯本》和《新譯本》接着加上「只是」，《和合本修訂版》另起一句，讓人自己聽出條件已改。原文直接說在誰那裏找到，誰就為奴。原先的死刑和其餘眾人為奴，都撤掉了。第 16 節的「找出了」與「找到」（標準譯本）、「查出」與「找到」（修訂版）、「查出」與「搜出」（新譯本），哪一組最容易叫人聽見同一個動詞？[1][2]",
+      "followUp": [
+        "追查上到父親那裏如何成為猶大的難題。"
+      ]
+    },
+    "84": {
+      "id": 84,
+      "book": "創世記",
+      "day": 144,
+      "range": "44:18–34",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 44:18–34",
+      "focus": [
+        "44:20–22",
+        "44:27–31",
+        "44:32–34"
+      ],
+      "themes": [
+        "轉變的行動",
+        "自由承擔和替代"
+      ],
+      "words": [
+        [
+          "וָמֵת",
+          "wāmēṯ",
+          "創 44:22",
+          "他就會死"
+        ],
+        [
+          "וְנַפְשׁוֹ קְשׁוּרָה בְנַפְשׁוֹ",
+          "wənap̄šô qəšûrāh ḇənap̄šô",
+          "創 44:30",
+          "他的性命繫着他的性命"
+        ],
+        [
+          "תַּחַת הַנַּעַר",
+          "taḥaṯ hannaʿar",
+          "創 44:33",
+          "代替那孩子"
+        ]
+      ],
+      "history": [
+        "權臣面前的自稱",
+        "商旅家信的傳話處境"
+      ],
+      "arguments": [
+        "回父親那裏的首尾問答",
+        "兩個他的性命",
+        "從一起留下到代替"
+      ],
+      "connections": [
+        [
+          "創 37:26–28",
+          "猶大的提案"
+        ],
+        [
+          "可 10:42–45",
+          "權力中的服侍，語境各異"
+        ]
+      ],
+      "debates": [
+        "22 節主語",
+        "重述不等於逐字紀錄",
+        "不指定別人犧牲"
+      ],
+      "applications": [
+        "醫院陪診和同意"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/325842/1744567/main-image",
+          "title": "古亞述商人致三位兄弟的楔形文字泥版信",
+          "credit": "The Met · 66.245.1 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325842",
+          "reading": "館方指出普祖爾亞述寫給三兄弟的信主要涉及他與姪兒的商業糾紛。泥版能把一位兄弟的說法傳給其他人。猶大在場替不在場的父親說話，我們又怎樣分辨兩把聲音？這封信和雅各家沒有直接關係。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 44:18–34 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 44:18–34 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+44&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 44:18–34 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/44.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Cuneiform tablet: private letter，66.245.1",
+          "url": "https://www.metmuseum.org/art/collection/search/325842"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.44.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.44.CNV"
+        ]
+      },
+      "translationNote": "第 22 節三本都把會死的那一位寫明是父親。第 30 節《中文標準譯本》和《和合本修訂版》先讓人跟猶大回家，說到沒有少年同行，才補上兩條性命相連。《新譯本》先說「我父親的命與這孩子的命，是相連在一起的」，然後才讓我們看見他回家的情景。原文在這裏暫停一下才解釋；新譯本讓讀者一開始就明白，為何不能少了這個孩子。[1][2]",
+      "followUp": [
+        "看 45:1–3 哭聲和再問父親。"
+      ]
     }
   }
 }
