@@ -6783,7 +6783,7 @@
       "day": 65,
       "range": "21:22–34",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 21:22–34",
       "focus": [
         "21:23–26",
@@ -6828,12 +6828,17 @@
       "arguments": [
         "兩個同在，兩處井無法等同",
         "起誓與七的雙關",
-        "兩次立約之間澄清誰挖井"
+        "兩次立約之間澄清誰挖井",
+        "王說這地，敘述者稱非利士地。知道誰挖井不等於知道誰奪井。"
       ],
       "connections": [
         [
           "摩 5:4–6",
           "後來先知警告不要以到訪別是巴取代尋求上主"
+        ],
+        [
+          "創 26:31–33",
+          "父子起誓、報水次序與別是巴兩次命名"
         ]
       ],
       "debates": [
@@ -6842,14 +6847,14 @@
         "見證不能推出完整業權"
       ],
       "applications": [
-        "合作墟市和代墊帳款"
+        "天台種植小組的共用水源和取匙安排"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/VS86_11_249A.JPG",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321825/695526/main-image",
           "title": "一小塊方形泥版上壓有數行楔形文字",
           "credit": "The Met · 86.11.249a · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321825",
+          "url": "https://www.metmuseum.org/art/collection/search/321825",
           "reading": "約公元前 2051 年，長約 2.8 厘米，可能來自美索不達米亞的德雷赫姆。泥版留下的是收取小山羊的紀錄。創 21 沒有提到書面收據，單記下收了幾隻母羊羔，也記不下為何要收。試替這份見證補上最要緊的一句。兩地的交易習慣不宜等同。[5]",
           "license": "The Met · 86.11.249a · 公有領域"
         }
@@ -6879,6 +6884,11 @@
           "number": 5,
           "label": "The Met｜Cuneiform tablet: receipt of a kid，86.11.249a",
           "url": "https://www.metmuseum.org/art/collection/search/321825"
+        },
+        {
+          "number": 6,
+          "label": "Shirly Ben-Dor Evian｜The Philistines: Ancient Records, Archaeological Remains, and Biblical Traditions，埃及文獻與族長敘事",
+          "url": "https://www.thetorah.com/article/the-philistines-ancient-records-archaeological-remains-and-biblical-traditions"
         }
       ],
       "translations": {
@@ -6894,7 +6904,7 @@
       },
       "translationNote": "第 23 節，《中文標準譯本》和《新譯本》把 תִּשְׁקֹר（tišqōr）譯作以「詭詐」相待，容易聽出上一章隱瞞婚姻的餘音。《和合本修訂版》用「虧待」，接着兩次說「忠誠」，使人留意往後的關係。第 30 節標準用「見證」，和修與新譯都用「證據」。三本同樣強調要從我手中收下，並說明井是我挖的。第 31 節的比爾-謝巴和別是巴是同一地名，和修旁註作「盟誓的井」。",
       "followUp": [
-        "與創 26 重讀井名、立約和譯名，檢查井的圖像重用。"
+        "C 對讀 20:13、21:23、26:31–33，分辨城名與井名。"
       ]
     },
     "46": {
