@@ -13717,6 +13717,155 @@
       "followUp": [
         "對讀第 1 日兩組問題及第 156 日導論。第 170 日帶走骸骨，第 174 日另有兩欄手帳待接。"
       ]
+    },
+    "10029": {
+      "id": 10029,
+      "book": "馬可福音",
+      "day": 29,
+      "range": "全卷",
+      "passage": "可 1:1–16:20",
+      "kind": "書卷導論",
+      "revision": 4,
+      "focus": [
+        "1:11",
+        "9:7"
+      ],
+      "words": [
+        [
+          "Κατὰ Μᾶρκον",
+          "Kata Markon",
+          "卷題",
+          "按馬可所記"
+        ],
+        [
+          "εὐαγγέλιον",
+          "euangelion",
+          "1:1、14–15",
+          "好消息"
+        ],
+        [
+          "σύ",
+          "sy",
+          "1:11",
+          "第二人稱單數"
+        ],
+        [
+          "ἀκούετε",
+          "akouete",
+          "9:7",
+          "向眾人發出聽的吩咐"
+        ]
+      ],
+      "themes": [
+        "耶穌的身分與聽眾的認識",
+        "上帝的國與權柄",
+        "跟隨者的期待"
+      ],
+      "history": [
+        "帕皮亞所傳長老的話經優西比烏保存。",
+        "公元 70 年毀殿為歷史參照，各耳板與以法大的解釋透露聽眾需要。"
+      ],
+      "arguments": [
+        "由引文無台詞的受話人入手，分開讀者所知與角色所知。",
+        "讓河邊的單數與山上的複數引導第 48、81、101 日重讀。"
+      ],
+      "connections": [
+        [
+          "創 11:4、26–27",
+          "巴別的立名與他拉家譜接卷首，手帳並讀。"
+        ],
+        [
+          "賽 40:1–5",
+          "先聽安慰的對象。"
+        ],
+        [
+          "可 9:33–37、創 25:19 以下",
+          "從爭大回到長幼之爭。"
+        ]
+      ],
+      "debates": [
+        "成書在戰前或戰後，羅馬與其他地點。",
+        "序幕止於 1:13 或 15。卷末異文見第 99、100 日。"
+      ],
+      "applications": [
+        "朗讀時留意話語指向誰，讓手帳保留初讀和重讀兩次發現。"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/387535/762731/main-image",
+          "title": "〈馬可寫福音書〉｜Giulio Bonasone 據 Perino del Vaga 原作刻製，1531–1576 年。大都會藝術博物館 1986.1180.208",
+          "collection": "https://www.metmuseum.org/art/collection/search/387535",
+          "rights": "The Met · Public Domain",
+          "note": "看看右下角，獅子的背上長了甚麼？這是十六世紀的畫家想像馬可執筆的情景。再看福音書第一行，文字把我們的目光引向誰？"
+        },
+        {
+          "title": "加利利海與沿岸村鎮",
+          "url": "https://biblemapper.com/blog/index.php/2021/08/02/jesus-ministry-along-the-sea-of-galilee/",
+          "role": "這幅現代示意圖綜合了幾卷福音書。先找迦百農，日後只沿着馬可提到的地方走。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Alfred Plummer，The Gospel According to St Mark，卷題異式（The title of the Gospel）",
+          "url": "https://biblicalstudies.gospelstudies.org.uk/pdf/e-books/plummer/mark-cgtc_plummer.pdf#page=106"
+        },
+        {
+          "number": 2,
+          "label": "USCCB，NABRE｜馬可福音第一章，經文與逐節註釋",
+          "url": "https://bible.usccb.org/bible/mark/1"
+        },
+        {
+          "number": 3,
+          "label": "Bible Hub｜可 1:1，卷首名詞、福音及異讀",
+          "url": "https://biblehub.com/text/mark/1-1.htm"
+        },
+        {
+          "number": 4,
+          "label": "Paul S. Berge，Kristofer Phan Coffman 修訂，Background of Mark，作者、成書時間、地點及語言",
+          "url": "https://enterthebible.org/courses/mark/lessons/background-of-mark/"
+        },
+        {
+          "number": 5,
+          "label": "優西比烏《教會史》卷三 39.15，所引帕皮亞的見證",
+          "url": "https://www.newadvent.org/fathers/250103.htm"
+        },
+        {
+          "number": 6,
+          "label": "《和合本修訂版（神版）》可 7，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 7,
+          "label": "Bible Mapper，Jesus’ Ministry along the Sea of Galilee，迦百農、漁業及船上教導",
+          "url": "https://biblemapper.com/blog/index.php/2021/08/02/jesus-ministry-along-the-sea-of-galilee/"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版（神版）》可 13，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 9,
+          "label": "《中文標準譯本》可 16:20 抄本註腳",
+          "url": "https://wd.bible/bible/mrk.16.csbt"
+        },
+        {
+          "number": 10,
+          "label": "Paul S. Berge，Kristofer Phan Coffman 修訂，Outline of Mark，第 1–3 部分",
+          "url": "https://enterthebible.org/courses/mark/lessons/outline-of-mark/"
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub｜可 1:11，天上的聲音與單數代詞",
+          "url": "https://biblehub.com/text/mark/1-11.htm"
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub｜可 9:7，指示代詞與複數命令",
+          "url": "https://biblehub.com/text/mark/9-7.htm"
+        }
+      ]
     }
   }
 }
