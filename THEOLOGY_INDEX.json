@@ -18560,6 +18560,239 @@
           "url": "https://www.bible.com/zh-TW/bible/40/MRK.15.CNV"
         }
       ]
+    },
+    "10098": {
+      "id": 10098,
+      "day": 99,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "16:1–8",
+      "passage": "可 16:1–8",
+      "focus": [
+        "16:4、6–8"
+      ],
+      "words": [
+        [
+          "ἠγέρθη",
+          "ēgerthē",
+          "可 16:6",
+          "祂已經復活了"
+        ],
+        [
+          "οὐδενὶ οὐδὲν",
+          "oudeni ouden",
+          "可 16:8",
+          "沒有對任何人說甚麼"
+        ]
+      ],
+      "themes": [
+        "復活與看見",
+        "懼怕與傳話"
+      ],
+      "history": [
+        "第四世紀希臘文抄本與後期串珠註釋抄本須分辨"
+      ],
+      "arguments": [
+        "她們先看見石頭已經滾開，又看見一個人坐着"
+      ],
+      "connections": [
+        [
+          "馬可福音 14:26–31",
+          "逐句找出牧人、羊群、加利利和彼得。哪一項應許在門徒失散以前已經說出，如今又由另一把聲音傳來？"
+        ],
+        [
+          "哥林多前書 15:3–8",
+          "保羅所領受又傳給別人的消息包含哪些事？他提起哪些看見復活基督的人？"
+        ]
+      ],
+      "debates": [
+        "最早可追溯文本的終點有別於原作者意圖，沉默時限未明"
+      ],
+      "applications": [
+        "重讀失敗之前已說出的加利利之約"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/645316/1355692/main-image",
+          "title": "來到墳墓的婦女｜Grégoire Huret，1664 年。大都會藝術博物館 53.600.4275",
+          "collection": "https://www.metmuseum.org/art/collection/search/645316",
+          "rights": "The Met · Public Domain",
+          "note": "看婦女的視線和手勢。馬可先寫她們在路上的問題，才寫她們進去後聽見的話。哪一個轉折最難用一張畫表達？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》· 馬可福音第 15 章及譯註",
+          "url": "https://wd.bible/bible/mrk.15.csbt"
+        },
+        {
+          "number": 2,
+          "label": "Jodi Magness，What Did Jesus’ Tomb Look Like? · BAR，2006 年 1–2 月，安葬背景",
+          "url": "https://library.biblicalarchaeology.org/article/what-did-jesus-tomb-look-like/"
+        },
+        {
+          "number": 3,
+          "label": "《中文標準譯本》· 馬可福音第 16 章及譯註",
+          "url": "https://wd.bible/bible/mrk.16.csbt"
+        },
+        {
+          "number": 4,
+          "label": "H. A. G. Houghton，Unfinished Business: The Ending of Mark in Two Catena Manuscripts · New Testament Studies 69 (2023)，35–42，結論",
+          "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/549D874ACAA4D63CAD6BC4137214F476"
+        },
+        {
+          "number": 5,
+          "label": "USCCB · 馬可福音第 16 章及註釋",
+          "url": "https://bible.usccb.org/bible/mark/16"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 可 16:6 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/text/mark/16-6.htm"
+        },
+        {
+          "number": 7,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 8,
+          "label": "《中文標準譯本》可 16，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.16.CSBT"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版（神版）》可 16，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 10,
+          "label": "《新譯本》可 16，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.16.CNV"
+        }
+      ]
+    },
+    "10099": {
+      "id": 10099,
+      "day": 100,
+      "book": "馬可福音",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "range": "16:9–20",
+      "passage": "可 16:9–20",
+      "focus": [
+        "16:9、14–18、20"
+      ],
+      "words": [
+        [
+          "κηρύξατε",
+          "kēryxate",
+          "可 16:15",
+          "你們要宣告"
+        ],
+        [
+          "συνεργοῦντος",
+          "synergountos",
+          "可 16:20",
+          "一同工作"
+        ],
+        [
+          "πάσῃ τῇ κτίσει",
+          "pasē tē ktisei",
+          "可 16:15",
+          "給一切受造的"
+        ]
+      ],
+      "themes": [
+        "傳信與不信",
+        "受洗與差遣",
+        "主同工"
+      ],
+      "history": [
+        "愛任紐引 16:19 見證第二世紀的傳讀，與後世抄本分辨"
+      ],
+      "arguments": [
+        "打開《和合本修訂版》，第 8 節後分列「短結語」與「長結語」，兩段都見到第 9 節"
+      ],
+      "connections": [
+        [
+          "使徒行傳 28:1–10",
+          "保羅在馬耳他為甚麼會遇上毒蛇？島上的人對他的判斷如何一再改變？分清偶然遇險和刻意試驗，對閱讀長結尾有甚麼幫助？"
+        ],
+        [
+          "哥林多前書 15:1–11",
+          "保羅列出復活的見證人後，怎樣說自己曾經逼迫教會，又怎樣說明今天能夠傳講的原因？"
+        ]
+      ],
+      "debates": [
+        "短結語及長結語各有起點，應許不構成試毒或考驗病人的命令"
+      ],
+      "applications": [
+        "讓未有轉機的人完整說出經歷，引用須先得同意"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/387801/766642/main-image",
+          "title": "基督升天｜杜勒，木刻，館方未標年代。大都會藝術博物館 31.54.38",
+          "collection": "https://www.metmuseum.org/art/collection/search/387801",
+          "rights": "The Met · Public Domain",
+          "note": "對照 16:19–20。若畫面在升天時便結束，讀者會錯過下一節哪兩個仍在行動的主語？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》· 馬可福音第 16 章及譯註",
+          "url": "https://wd.bible/bible/mrk.16.csbt"
+        },
+        {
+          "number": 2,
+          "label": "USCCB · 馬可福音第 16 章及註釋",
+          "url": "https://bible.usccb.org/bible/mark/16"
+        },
+        {
+          "number": 3,
+          "label": "H. A. G. Houghton，Unfinished Business: The Ending of Mark in Two Catena Manuscripts · New Testament Studies 69 (2023)，35–42，結論",
+          "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/549D874ACAA4D63CAD6BC4137214F476"
+        },
+        {
+          "number": 4,
+          "label": "愛任紐，《駁異端》3.10.5 · 引可 16:19 與詩 110:1",
+          "url": "https://www.newadvent.org/fathers/0103310.htm"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 可 16:15 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/text/mark/16-15.htm"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 可 16:20 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/text/mark/16-20.htm"
+        },
+        {
+          "number": 7,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 8,
+          "label": "《中文標準譯本》可 16，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.16.CSBT"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版（神版）》可 16，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 10,
+          "label": "《新譯本》可 16，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.16.CNV"
+        }
+      ]
     }
   }
 }
