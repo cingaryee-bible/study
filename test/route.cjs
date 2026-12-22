@@ -4,6 +4,18 @@ const ctx=vm.createContext({document:node,window:node,history:{},localStorage:{g
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
+// Rendering old offline data must ignore obsolete song metadata without changing the record.
+{
+ selected=2
+ const current=article()
+ const cached={...lesson(selected),song:['舊版資料','legacy-track','https://youtu.be/legacy-track','legacy-track']}
+ const before=JSON.stringify(cached)
+ data=src.map(row=>row.id===selected?cached:row)
+ assert.equal(lesson(selected),cached)
+ assert.equal(article(),current)
+ assert.equal(JSON.stringify(cached),before)
+ data=src
+}
 assert.equal(all.length,1460)
 assert.equal(new Set(all.map(l=>l.id)).size,1460)
 assert.equal(route.segments.length,98)
@@ -42,6 +54,13 @@ for(const [i,l] of all.entries()){
    assert.equal(lesson(l.id).title,l.title)
    assert(html.includes('三譯本對讀'))
    assert.equal(l.gen,l.no)
+   assert(html.includes('第 '+l.no+' 段 · '+l.kind))
+   const jump={28:29,29:28,52:53,53:52,70:71,71:70}[l.id]
+   if(jump){
+    const parallel=by(jump)
+    assert(html.includes('創世記第 '+parallel.no+' 段 · Day '+parallel.day+'　›'))
+    assert(html.includes('data-a="read:'+jump+'"'))
+   }
  }else if(!l.refs.length)assert(l.review||topics[l.title]||l.kind==="歷史文化專題"&&lesson(l.id).sections.length===2,l.name)
  for(const [,k,a,b,end] of l.refs){
   assert(html.includes('312/'+k.replace('/','.')+'.CSBT'),k)
