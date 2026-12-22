@@ -1450,3 +1450,37 @@ A、B、C 各 95／95，整合、重測、正式站核查完成。外站可讀�
 100（10099）　16:9、14–18、20。傳信與不信、受洗與差遣、主同工。愛任紐引 16:19 見證第二世紀的傳讀，與後世抄本分辨。短結語及長結語各有起點，應許不構成試毒或考驗病人的命令。讓未有轉機的人完整說出經歷，引用須先得同意。The Met 31.54.38。
 
 核 SBLGNT／MorphGNT、三譯本繁體正文、段落所引註釋與圖說。按和修神版核名。以原圖下載本測試嵌圖，另查原址及館頁。release、14 組測試、review、差異檢查，Chromium 320／390 像素章節、三譯、註釋、手帳、前後日、導論、版本更新與離線重開通過（cf916505778e1c4f）。馬可 40/41，全本 135/744。接續第 101 日（10100）可 馬可福音 1:9–15、馬可福音 8:27–38、馬可福音 9:2–10、馬可福音 15:33–41、馬可福音 16:1–8。未合併 main。
+
+### 馬可福音首輪 17 · 第 42、86、90 日用語補校 · 2026-12-22T22:38:08Z
+
+第 42 日重對可 6:21、37、41。兩席的賓客按和修神版列明，重核銀幣工價、擘餅與三譯，保留未完成時的閱讀效果。
+
+第 86 日重對可 10:46–52。按巴底買統一來源說明，並列兩位註釋作者。保留三譯版別、異名和跟隨動詞的時態限度。
+
+第 90 日重對可 12:42–44、三譯及館藏 99.35.447。校正圖說的「小文錢」，刪去重述換算的句子。
+
+本批三段的原文、比較、出處、配圖與前後文一併複核。以下補錄首輪各段參考文獻的署名與定位，編號對應段內 sources 及神學索引。
+
+第 38 日 [2]　[Yigal Alon Center，The Ancient Boat](https://en.yigal-allon-centre.org.il/the-ancient-boat/)。
+
+第 43 日 [3]　[Charles A. Gieschen，Why Was Jesus with the Wild Beasts (Mark 1:13)?，CTQ 73.1，頁 79–80](https://ctsfw.net/media/pdfs/ScaerReaserchNotes73-1.pdf#page=6)。
+
+第 44 日 [2]　[Elizabeth Webb，Commentary on Mark 7:1-8, 14-15, 21-23，Working Preacher](https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-22-2/commentary-on-mark-71-8-14-15-21-23-4)。
+
+第 45 日 [2]　[Elisabeth Johnson，Commentary on Mark 7:24-37，Working Preacher](https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-23-2/commentary-on-mark-724-37-3)。
+
+第 47 日 [3]　[George Ronald Watson、Andrew Lintott，crucifixion，Oxford Classical Dictionary 公開摘錄](https://academic.oup.com/edited-volume/61673/chapter-abstract/548754477)。
+
+第 47 日 [6]　[Paul S. Berge，Kristofer Phan Coffman 修訂，Outline of Mark，第 3 部分](https://enterthebible.org/courses/mark/lessons/outline-of-mark/)。
+
+第 82 日 [3]　[Courtney V. Buggs，Commentary on Mark 9:30-37，Working Preacher](https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25-2/commentary-on-mark-930-37-9)。
+
+第 82 日 [4]　[Philip Ruge-Jones，Commentary on Mark 9:38-50，Working Preacher](https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-26-2/commentary-on-mark-938-50-5)。
+
+第 83 日 [4]　[Matt Skinner，Commentary on Mark 10:2-16，Working Preacher](https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-27-2/commentary-on-mark-102-16-2)。
+
+第 84 日 [2]　[Elizabeth Shively，Commentary on Mark 10:17-31，Working Preacher](https://www.workingpreacher.org/commentaries/narrative-lectionary/rich-young-ruler/commentary-on-mark-1017-31-2)。
+
+第 85 日 [5]　[Matt Skinner，Commentary on Mark 10:35-45，Working Preacher](https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-29-2/commentary-on-mark-1035-45-2)。
+
+核 SBLGNT／MorphGNT、三譯本繁體正文、段落所引註釋與圖說。按和修神版核名。以原圖下載本測試嵌圖，另查原址及館頁。release、14 組測試、review、差異檢查，Chromium 320／390 像素章節、三譯、註釋、手帳、前後日、導論、版本更新與離線重開通過（79449a45d8681cbb）。馬可 40/41，全本 135/744。接續第 101 日（10100）可 馬可福音 1:9–15、馬可福音 8:27–38、馬可福音 9:2–10、馬可福音 15:33–41、馬可福音 16:1–8。未合併 main。
