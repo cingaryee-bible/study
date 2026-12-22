@@ -11646,6 +11646,131 @@
       "followUp": [
         "區分 45:24 兄弟與 46:3 父親的懼怕。"
       ]
+    },
+    "87": {
+      "id": 87,
+      "book": "創世記",
+      "kind": "整合研讀",
+      "range": "創世記 37:26–33、創世記 42:21–24、創世記 44:12–18、30–34、創世記 45:14–15",
+      "revision": 4,
+      "day": 147,
+      "passage": "創世記 37:26–33、創世記 42:21–24、創世記 44:12–18、30–34、創世記 45:14–15",
+      "focus": [
+        "37:29–30",
+        "42:21–23",
+        "44:30–34",
+        "45:14–15"
+      ],
+      "themes": [
+        "悔改與可見選擇",
+        "兄弟的責任"
+      ],
+      "words": [
+        [
+          "וַיִּקְרַע … וַיִּקְרְעוּ",
+          "wayyiqraʿ … wayyiqrəʿû",
+          "創 37:29、34，44:13",
+          "他撕裂……他們撕裂"
+        ],
+        [
+          "אֵינֶנּוּ אִתָּנוּ … אֵינֶנּוּ אִתִּי",
+          "ʾênennû ʾittānû … ʾênennû ʾittî",
+          "創 44:30、34",
+          "他不跟我們一起……他不跟我一起"
+        ],
+        [
+          "אִתּוֹ",
+          "ʾittô",
+          "創 45:15",
+          "跟他一起"
+        ]
+      ],
+      "history": [
+        "撕衣與哀悼",
+        "路糧和工場分工"
+      ],
+      "arguments": [
+        "兩次單數和一次複數撕衣",
+        "眾人、各人、眾人",
+        "從不在到跟我、跟他"
+      ],
+      "connections": [
+        [
+          "創 38:25–26",
+          "猶大承認責任"
+        ],
+        [
+          "路 3:8–14",
+          "職分與悔改果子"
+        ]
+      ],
+      "debates": [
+        "行動可見，不推斷所有人的內心"
+      ],
+      "applications": [
+        "小組作業漏名與補救"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544258/1178720/main-image",
+          "title": "底比斯梅克特拉墓的麵包房和啤酒工場模型",
+          "credit": "The Met · 20.3.12 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544258",
+          "reading": "第 135 日沿着間牆看分工，這次留意搗碎穀物和磨粉的人。一份路糧要經過幾雙手？37:25 兄弟坐下吃飯，到 45:23 約瑟為父親預備餅，誰終於也被計算在內？這是墓葬模型，不能代表這一家人的工場。[5]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 37、42、44、45 選段，撕衣、否定詞及人稱詞尾",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "H. E. Ryle · Cambridge Bible，創 44:13、30–34，撕衣和代替",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/44.htm"
+        },
+        {
+          "number": 3,
+          "label": "NET Bible · 創 42:21–23，痛苦、聆聽與傳譯",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+42&version=NET"
+        },
+        {
+          "number": 4,
+          "label": "H. E. Ryle · Cambridge Bible，創 45:15，事後交談",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/45.htm"
+        },
+        {
+          "number": 5,
+          "label": "The Met · Model Bakery and Brewery from the Tomb of Meketre，20.3.12",
+          "url": "https://www.metmuseum.org/art/collection/search/544258"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.42.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.44.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.45.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.45.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.37.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.42.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.44.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.45.CNV"
+        ]
+      },
+      "translationNote": "37:30《中文標準譯本》和《和合本修訂版》都說「不在了」，《新譯本》作「不見了」。到 44:34，三本分別作「沒有與我在一起」、「不和我一起」、「沒有與我同去」。前一幕在說找不到人，後一幕則預想若獨自回去會怎樣。原文兩次都用 אֵינֶנּוּ（ʾênennû），第二次多了「跟我」。到 45:15，三本都讓兄弟作說話的主語。那個一度不見了的人，現在跟他們一起說話。",
+      "followUp": [
+        "46:5 承接運送父親的主語，50:15–21 繼續聽兄弟的聲音。"
+      ]
     }
   }
 }
