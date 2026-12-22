@@ -29,7 +29,7 @@ assert.equal(markItems.length,41)
 const index=markLibrary(),pics=new Set()
 let verses=0
 for(const [j,d] of markItems.entries()){
- assert.equal(d.no,j+1);assert.equal(d.day,j<20?29+j:60+j)
+ assert.equal(d.no,j+1);assert.equal(d.day,j<20?29+j:61+j)
  assert(index.includes('read:'+d.id+'"'))
  const l=lesson(d.id);assert.equal(l.title,d.title);assert.equal(l.name,d.name)
  selected=d.id;const html=article()
@@ -40,7 +40,7 @@ for(const [j,d] of markItems.entries()){
  for(const [,,a,b] of d.refs)verses+=b-a+1
  pics.add(l.image[0])
  if(l.day===48)assert(html.includes('read:10080')&&html.includes('read:29"'))
- if(l.day===100)assert(html.includes('read:53"'))
+ if(l.day===101)assert(html.includes('read:53"'))
 }
 assert.equal(verses,678);assert.equal(pics.size,41)
 state.stars[10029]=true;state.done[1]=today;state.notes[1]={lines:['測試','','',''],time:5}
@@ -55,14 +55,14 @@ for(const id of [10029,10029,1,10119,10099]){
 console.log('PASS: 41 studies, 678 verse numbers, sources, dual routes, old/new scroll state and re-entry')
 location.hash='#james';routing(true)
 assert.equal(lib,4)
-assert.equal(jamesItems.length,11);assert.equal(jamesItems[0].day,119)
-assert.equal(jamesItems[10].day,129)
+assert.equal(jamesItems.length,11);assert.equal(jamesItems[0].day,120)
+assert.equal(jamesItems[10].day,130)
 assert.equal(jamesGroups.flatMap(([a,b])=>jamesItems.slice(a-1,b)).map(x=>x.id).join(),jamesItems.map(x=>x.id).join())
 const shelf=jamesLibrary()
 assert.equal(jamesItems.flatMap(x=>x.refs).reduce((sum,[,,a,b])=>sum+b-a+1,0),108)
 assert(validBook(src.filter(l=>l.book==='雅各書'),2));assert(!validBook(src.filter(l=>l.book==='雅各書').reverse(),2))
 const urls=new Set()
-for(const l of src.filter(l=>l.day<=154&&l.book!=='雅各書'&&!isPsalmStudy(l))){urls.add(l.image[0])}
+for(const l of src.filter(l=>l.day<=155&&l.book!=='雅各書'&&!isPsalmStudy(l))){urls.add(l.image[0])}
 for(const [i,d] of jamesItems.entries()){
  selected=d.id;const html=article(),l=lesson(selected)
  assert.equal(l.id,10119+i);assert.equal(l.title,d.title);assert(shelf.includes('read:'+selected+'"'))
@@ -79,21 +79,21 @@ state=validate(JSON.parse(JSON.stringify(state)))
 assert.equal(jamesDone(),1);assert(state.stars[10119]&&noteText(10119).includes('雅各書舊筆記'))
 scrollY=800;go('read',10119);assert.equal(scrollY,0)
 act('return');assert.equal(location.hash,'#james')
-act('read:10129');act('read:71');assert.equal(dayOf(selected),130)
+act('read:10129');act('read:71');assert.equal(dayOf(selected),131)
 console.log('PASS: 11 James studies, 108 verses, 3 translations, inline references, progress, previous notes, and return to Joseph')
 location.hash='#psalms';routing(true)
 assert.equal(lib,5)
 const psIndex=psalmLibrary(),psAll=all.filter(l=>l.book==='詩篇')
-assert.equal(psalmItems.length,58);assert.equal(psAll.length,130)
-assert.equal(psalmItems.slice(0,7).flatMap(l=>l.refs).reduce((n,[,,a,b])=>n+b-a+1,0),109)
-assert(validBook(src.filter(isPsalmStudy).slice(0,7),3))
-assert(!validBook(src.filter(isPsalmStudy).slice(0,7).reverse(),3))
+assert.equal(psalmItems.length,59);assert.equal(psAll.length,125)
+assert.equal(psalmItems.slice(0,8).flatMap(l=>l.refs).reduce((n,[,,a,b])=>n+b-a+1,0),109)
+assert(validBook(src.filter(isPsalmStudy).slice(0,8),3))
+assert(!validBook(src.filter(isPsalmStudy).slice(0,8).reverse(),3))
 assert(psAll.every(l=>psIndex.includes('read:'+l.id+'"')))
-assert(deep(all[173]));assert.equal(lesson(all[173].id).day,174)
+assert(deep(all[174]));assert.equal(lesson(all[174].id).day,175)
 assert(all.slice(0,365).every(d=>deep(d)&&lesson(d.id).sources.length>0))
-assert.equal(all.filter(deep).length,730)
+assert.equal(all.filter(deep).length,744)
 const finishedBefore=finishedBooks()
-for(const [i,d] of psalmItems.slice(0,7).entries()){
+for(const [i,d] of psalmItems.slice(1,8).entries()){
  const n=[1,2,8,19,29,33,104][i]
  scrollY=1900;act('read:'+d.id);assert.equal(scrollY,0)
  const html=article(),l=lesson(selected)
@@ -102,7 +102,7 @@ for(const [i,d] of psalmItems.slice(0,7).entries()){
  assert(!urls.has(l.image[0]))
  urls.add(l.image[0])
  for(let j=1;j<=l.sources.length;j++)assert(html.includes('data-a="ref:'+j+'"'))
- if(!i)assert(html.includes('read:52"'))
+ if(!i)assert(html.includes('read:20073"'))
  if(i===6)assert(html.includes('read:10080"')&&html.includes('七日回望'))
  state.done[d.id]=today
 }
@@ -112,5 +112,5 @@ state=validate(JSON.parse(JSON.stringify(state)))
 assert.equal(psalmDone(),7);assert(state.stars[10075]&&noteText(10075).includes('早前詩篇筆記'))
 act('psalms');assert.equal(location.hash,'#psalms')
 act('read:10079');act('read:10080');assert.equal(lesson(selected).book,'馬可福音')
-console.log('PASS: 730 consecutive full studies, first 7 Psalms and 109 verses, 130 Psalms days accessible, prior notes, partial completion, day 80')
+console.log('PASS: 744 consecutive full studies, first 7 Psalms and 109 verses, 125 Psalms days accessible, prior notes, partial completion, day 81')
 `,ctx)

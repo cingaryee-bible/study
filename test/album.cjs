@@ -17,8 +17,8 @@ assert(canon.every(b=>books.some(x=>x.name===b)&&mainReadings[b].length))
 assert(bookSeal('創世記').includes('全卷 · 01'))
 assert(bookSeal('詩篇').includes('全卷 · 19'))
 assert(bookSeal('啟示錄').includes('全卷 · 66'))
-assert.deepEqual(featured.map(b=>mainReadings[b].length),[82,38,127,10])
-assert(bag().includes('0 / 127 段'))
+assert.deepEqual(featured.map(b=>mainReadings[b].length),[82,38,121,10])
+assert(bag().includes('0 / 121 段'))
 assert.equal(rewards[12][0],'創世記')
 assert.equal(rewards[88][4],10031)
 for(let i=0;i<rewards.length;i++){
@@ -56,13 +56,13 @@ state=initial()
 const legacy=initial()
 delete legacy.collected
 legacy.prizes=[0,12,12];legacy.notes[1]={lines:['甲','','',''],time:1}
-for(const l of all.slice(0,154))legacy.done[l.id]=l.day<153?'2026-12-18':'2026-12-20'
+for(const l of all.slice(0,155))legacy.done[l.id]=l.day<153?'2026-12-18':'2026-12-20'
 delete legacy.done[10031]
 assert(merge(validate(legacy)))
 assert.equal(dateOf(12),'2026-12-20')
 assert.equal(albumCount(),2);assert(!got(87));assert(!got(80))
 complete(10031)
-assert(dialog.innerHTML.includes('郵票與護照章')&&dialog.innerHTML.includes('154 日紀念'))
+assert(dialog.innerHTML.includes('郵票與護照章')&&dialog.innerHTML.includes('155 日紀念'))
 assert(got(87));assert(got(80));assert.equal(albumCount(),3)
 assert.equal(new Set(state.prizes).size,state.prizes.length)
 assert(!got(bookId('詩篇')))

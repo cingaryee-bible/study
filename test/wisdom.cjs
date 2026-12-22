@@ -10,8 +10,8 @@ const ctx=vm.createContext({document:node,window:node,location,history:{pushStat
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
-const batch=all.slice(544,635)
-assert.equal(batch.length,91)
+const batch=all.slice(551,646)
+assert.equal(batch.length,95)
 const images=new Set(),titles=new Set()
 for(const d of batch){
  location.hash='#read-'+d.id;routing(true)
@@ -19,13 +19,13 @@ for(const d of batch){
  assert.equal(selected,d.id)
  assert.equal(l.title,d.title)
  assert.equal(l.words.length,2)
- assert.equal(l.questions.length,2)
+ assert.equal(l.questions.length,d.id>=20000?1:2)
  assert(l.sources.length>=6&&l.readings.length)
- for(const part of [l.image[0],esc(l.image[5]),'三譯本對讀','今日實踐','延伸閱讀','寫在手帳','lang="he"', '經文對讀','read:'+(d.id+1),'read:'+(d.id-1)])assert(html.includes(part),d.day+' '+part)
+ for(const part of [l.image[0],esc(l.image[5]),'三譯本對讀','今日實踐','延伸閱讀','寫在手帳','lang="he"', d.id>=20000?'全卷閱讀地圖':'經文對讀','read:'+all[d.day].id,'read:'+all[d.day-2].id])assert(html.includes(part),d.day+' '+part)
  for(const [j,[name,url]] of l.sources.entries()){
-  assert(url.startsWith('https://')&&html.includes('data-a="ref:'+(j+1)+'"'),d.day+' '+url)
+  assert(url.startsWith('https://')&&(html.includes('data-a="ref:'+(j+1)+'"')||d.id>=20000&&html.includes(esc(url))),d.day+' '+url)
  }
- for(const v of [...l.readings,l.parallel,l.further])assert(html.includes('312/'+v[1].replace('/','.')+'.CSBT'),d.day+' '+v)
+ for(const v of [...l.readings,l.parallel,l.further].filter(Boolean))assert(html.includes('312/'+v[1].replace('/','.')+'.CSBT'),d.day+' '+v)
  assert.equal(legIndex(ix),d.segment+2)
  assert.equal(ix,160+d.segment-35)
  assert(rewards[trailCompanion(l)][0].endsWith('旅伴'))
@@ -36,16 +36,16 @@ for(const d of batch){
  if(got(ix))assert(html.includes('gift:'+ix+'"'),d.day)
 }
 assert.equal(images.size,91)
-assert.equal(titles.size,91)
+assert.equal(titles.size,95)
 for(let k=37;k<44;k++)legPage(k)
 for(const v of vols.slice(11,16)){
  assert(bookFiles[v.pack][0]==='study/'+v.slug+'.json')
  assert(got(bookId(v.name)))
  act(v.slug);assert.equal(lib,v.lib)
 }
-assert(deep(all[635])&&!deep(all[730]))
+assert(deep(all[635])&&!deep(all[744]))
 assert(validate(JSON.parse(JSON.stringify(state))).prizes.includes(166))
-assert(itinerary().includes('Day 545–635'))
+assert(itinerary().includes('Day 552–646'))
 offline()
-console.log('PASS: 91 wisdom and kingdom articles, all references, images, links, five books and seven new stamps')
+console.log('PASS: 95 wisdom and kingdom articles, all references, images, links, five books and seven new stamps')
 `,ctx)

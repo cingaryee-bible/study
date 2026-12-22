@@ -20,25 +20,25 @@ for(const v of vols){
  for(const d of all.filter(l=>l.book===v.name))assert(list.includes('read:'+d.id+'"'),d.day)
  act('book:'+books.findIndex(x=>x.name===v.name));assert.equal(lib,v.lib)
 }
-const segmentSizes=[19,7,14,13,16,16,15]
+const segmentSizes=[19,7,14,13,16,17,15]
 for(const [j,count] of segmentSizes.entries()){
  const ix=legId(j+9)
  assert.equal(ix,95+j);assert.equal(legIndex(ix),j+9)
  assert.equal(needed(rewards[ix]).length,count)
 }
-for(const d of all.slice(154,254)){
+for(const d of all.slice(155,256)){
  scrollY=2040;act('read:'+d.id);assert.equal(scrollY,0)
  const html=article(),l=lesson(d.id)
  assert.equal(l.title,d.title)
- assert.equal(l.id,10000+d.day)
+ assert.equal(l.id,d.id)
  const code=volume(d)?.code||'PSA'
  assert(!/undefined|NaN|object Object/.test(html),d.day)
  for(const p of ['三譯本對讀','lang="'+(code==='HEB'?'grc':'he')+'"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳',l.image[0],'2625/'+code+'.','40/'+code+'.','312/'+code+'.'])assert(html.includes(p),d.day+' '+p)
  for(let n=1;n<=l.sources.length;n++)assert(html.includes('data-a="ref:'+n+'"'),d.day+' '+n)
  for(const r of l.readings)assert(html.includes('312/'+r[1].replace('/','.')+'.CSBT'),d.day)
  assert.equal(l.words.length,2)
- if(d.day===208||d.day===211)assert(articleGuides(d.id).includes(d.day===208?'約櫃':'以弗得'))
- if(d.day===254)assert(html.includes('read:10255'))
+ if(d.id===10208||d.id===10211)assert(articleGuides(d.id).includes(d.id===10208?'約櫃':'以弗得'))
+ if(d.id===10254)assert(html.includes('read:10255'))
  state.done[d.id]=today;unlock()
  assert.equal(got(legId(d.segment+1)),d.day===route.segments[d.segment].end)
 }
@@ -50,21 +50,21 @@ assert.equal(legLists.length,52)
 assert.equal(rewards[102][0],'曠野旅伴')
 assert.equal(legId(16),110)
 assert.equal(legId(24),118)
-for(const d of all.slice(0,154))state.done[d.id]=today
+for(const d of all.slice(0,155))state.done[d.id]=today
 unlock()
 const pictures=new Set()
-for(const d of all.slice(254,365)){
+for(const d of all.slice(256,370)){
  const k=d.segment+1,id=legId(k)
  assert.equal(legIndex(id),k)
  assert.equal(rewards[id][2],'leg')
- assert(!got(id)&&!got(118))
+ assert(!got(id)&&got(118)===(d.day>365))
  scrollY=2080;act('read:'+d.id);assert.equal(scrollY,0)
  const html=article(),l=lesson(d.id)
  assert.equal(l.title,d.title)
  assert.equal(l.day,d.day)
  assert(!/undefined|NaN|object Object/.test(html),d.day)
- assert(l.readings.length&&l.words.length===2&&l.trail.length===3)
- for(const p of ['三譯本對讀','lang="he"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳',l.image[0],'read:'+(d.id+1)])assert(html.includes(p),d.day+' '+p)
+ assert(l.readings.length&&l.words.length===2&&(l.guide||l.trail.length===3))
+ for(const p of ['三譯本對讀','lang="he"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳',l.image[0],'read:'+all[d.day].id])assert(html.includes(p),d.day+' '+p)
  for(let n=1;n<=l.sources.length;n++)assert(html.includes('data-a="ref:'+n+'"'),d.day+' '+n)
  for(const r of l.readings)assert(html.includes('312/'+r[1].replace('/','.')+'.CSBT'),d.day)
  pictures.add(l.image[0])
@@ -74,8 +74,8 @@ for(const d of all.slice(254,365)){
 assert.equal(pictures.size,111)
 for(const b of ['利未記','民數記','申命記','約書亞記'])assert(got(bookId(b)))
 assert(got(118)&&!got(bookId('詩篇')))
-assert(deep(all[365])&&deep(all[544])&&deep(all[635])&&!deep(all[730]))
+assert(deep(all[365])&&deep(all[544])&&deep(all[635])&&!deep(all[744]))
 legPage(24);offline()
 assert(validate(JSON.parse(JSON.stringify(state))).prizes.includes(118))
-console.log('PASS: 211 studies from Exodus, 30 offline packs, 52 journey stamps, linked sources, day 731 boundary and scroll')
+console.log('PASS: 215 studies from Exodus, 30 offline packs, 52 journey stamps, linked sources, day 745 boundary and scroll')
 `,ctx)

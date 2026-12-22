@@ -10,16 +10,16 @@ const ctx=vm.createContext({document:node,window:node,location,history:{pushStat
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
-const batch=all.slice(534,730)
-assert.equal(batch.length,196)
-assert.equal(src.length,730)
+const batch=all.slice(541,744)
+assert.equal(batch.length,203)
+assert.equal(src.length,744)
 assert.equal(bookFiles.length,30)
 assert.equal(bookLists.length,bookFiles.length)
 for(const [i,[file]] of bookFiles.entries()){
  const group=bookLists[i].map(d=>lesson(d.id))
  assert(validBook(group,i),file)
 }
-assert.deepEqual(psalmItems.slice(48).map(d=>d.day),Array.from({length:10},(_,i)=>654+i))
+assert.deepEqual(psalmItems.slice(49).map(d=>d.day),Array.from({length:10},(_,i)=>666+i))
 const pictures=new Set()
 for(const d of batch){
  location.hash='#read-'+d.id;routing(true)
@@ -27,17 +27,17 @@ for(const d of batch){
  assert.equal(selected,d.id)
  assert.equal(l.title,d.title)
  assert.equal(l.words.length,2)
- assert.equal(l.questions.length,2)
+ assert.equal(l.questions.length,d.id>=20000?1:2)
  assert(l.sources.length>=6&&l.readings.length,d.day)
- assert(l.sections.length>=2||l.guide,d.day)
- for(const part of [l.image[0],esc(l.image[5]),'三譯本對讀','今日實踐','延伸閱讀','寫在手帳','lang="'+(d.day<=544?'grc':'he')+'"','read:'+(d.id+1),'read:'+(d.id-1)])assert(html.includes(part),d.day+' '+part)
- if(d.day>=636){
+ assert(l.guide||l.sections.length>=2,d.day)
+ for(const part of [l.image[0],esc(l.image[5]),'三譯本對讀','今日實踐','延伸閱讀','寫在手帳','lang="'+(d.day<=551?'grc':'he')+'"','read:'+all[d.day].id,'read:'+all[d.day-2].id])assert(html.includes(part),d.day+' '+part)
+ if(d.day>=647){
   pictures.add(l.image[4])
   assert(l.compareNote.includes('《新譯本》')&&l.compareNote.includes('《和合本修訂版》')&&l.compareNote.includes('《中文標準譯本》'),d.day)
   for(const [j,[name,url]] of l.sources.entries()){
-   assert(url.startsWith('https://')&&html.includes('data-a="ref:'+(j+1)+'"'),d.day+' '+url)
+   assert(url.startsWith('https://')&&(html.includes('data-a="ref:'+(j+1)+'"')||d.id>=20000&&html.includes(esc(url))),d.day+' '+url)
   }
-  for(const v of [...l.readings,l.parallel,l.further])assert(html.includes('312/'+v[1].replace('/','.')+'.CSBT'),d.day+' '+v)
+  for(const v of [...l.readings,l.parallel,l.further].filter(Boolean))assert(html.includes('312/'+v[1].replace('/','.')+'.CSBT'),d.day+' '+v)
   assert.equal(legIndex(ix),d.segment+2)
   assert.equal(ix,184+d.segment-42)
   assert(rewards[trailCompanion(l)][0].endsWith('旅伴'))
@@ -55,12 +55,12 @@ for(const v of vols.slice(16)){
  act(v.slug);assert.equal(lib,v.lib)
 }
 assert(!got(191)&&!got(118))
-for(const d of all.slice(365,635))state.done[d.id]=today
+for(const d of all.slice(365,646))state.done[d.id]=today
 unlock()
 assert(got(191)&&!got(118))
 assert(validate(JSON.parse(JSON.stringify(state))).prizes.includes(191))
-assert(deep(all[729])&&!deep(all[730]))
-assert(itinerary().includes('Day 636–730'))
+assert(deep(all[743])&&!deep(all[744]))
+assert(itinerary().includes('Day 647–744'))
 offline()
-console.log('PASS: 196 articles, 95 distinct collections, 30 reading packs, second year completion and unaltered book stamps')
+console.log('PASS: 203 articles, 95 distinct collections, 30 reading packs, second year completion and unaltered book stamps')
 `,ctx)

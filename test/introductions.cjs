@@ -26,9 +26,9 @@ for(const l of data){
 for(const b of required){
  const d=all.find(l=>l.book===b), first=lesson(d.id)
  assert(first&&firstBooks.get(b)?.id===d.id,b+' missing first study')
- const numbered=first.kind==='書卷導論',p=numbered?first:first.preface
+ const p=first
  assert(p?.guide&&p.kind==='書卷導論'&&p.name===b+'導論',b+' 缺少書卷導論')
- assert.equal(Number(!!first.preface)+Number(numbered),1,b+' duplicate introduction')
+ assert(!first.preface,b+' duplicate introduction')
  assert(!seenTitles.has(p.title)&&p.title&&p.lead,b+' missing or repeated title')
  seenTitles.add(p.title)
  const guide=p.guide
@@ -40,24 +40,60 @@ for(const b of required){
  assert(p.image?.[4]?.startsWith('https:')&&p.image[5]&&p.devotion.length>=3&&p.questions.length&&p.prayer&&p.action&&p.further[2],b+' 圖片、默想或延伸閱讀')
  assert(p.sources.length>=6&&p.sources.every(s=>s[1].startsWith('https://')),b+' 缺少資料來源')
  assert((p.compareNote||p.comparePrompt)&&!p.song,b+' 譯本或詩歌')
- location.hash='#intro-'+d.day;routing(true)
+ location.hash='#read-'+d.id;routing(true)
  assert.equal(selected,d.id,b)
- assert.equal(inPreface,!numbered,b)
+ assert.equal(dayOf(selected),d.day,b)
  const s=article()
  for(const t of ['全卷閱讀地圖','三譯本對讀','讀經前的禱告','/312/','/2625/','/40/','註釋與參考資料',p.title])assert(s.includes(t),b+' '+t)
  assert(!/undefined|NaN|\\[object Object\\]|\\[[BIO]\\]/.test(s),b)
  const body=s.split('註釋與參考資料')[0].replace(/<[^>]*>/g,'')
  assert((body.match(/[一-龥]/g)||[]).length>=1800,b+' 導論過短，請按創世記覆核')
  for(const m of s.matchAll(/data-a="ref:(\\d+)"/g))assert(p.sources[+m[1]-1],b+' missing source '+m[1])
- if(!numbered){
-  assert(entry(d).includes('data-a="intro:'+d.id+'"'),b+' 目錄')
-  assert(!s.includes('data-a="complete:')&&s.includes('data-a="read:'+d.id+'"'),b+' 導論不得另計一天')
-  act('read:'+d.id);assert(!inPreface&&article().includes('data-a="intro:'+d.id+'"'),b+' 首篇入口')
- }
+ assert(s.includes('data-a="complete:'+d.id+'"')&&s.includes('data-a="edit:'+d.id+'"'))
+ assert(!s.includes('不另計日數'))
  checked.add(b)
 }
-assert.equal(checked.size,firstBooks.size)
+assert.equal(checked.size,25)
+assert.equal(firstBooks.size,66)
+assert.equal(all.filter(l=>l.kind==='書卷導論').length,66)
+for(const b of books){
+ const d=firstBooks.get(b.name)
+ assert.equal(d,all.find(l=>l.book===b.name))
+ assert.equal(d.refs.length,0)
+ assert.equal(all[d.day].book,d.book)
+ assert(all[d.day].refs.length||d.day===1&&all[1].kind==='歷史文化專題'&&all[2].refs.length)
+ selected=d.id
+ const html=article()
+ assert(html.includes('完成今日研讀')&&html.includes('read:'+all[d.day].id+'"'))
+ if(!deep(d))assert(d.prompt&&html.includes(d.prompt)&&html.includes('全卷閱讀次序'))
+ selected=all[d.day].id
+ assert(article().includes('重溫'+d.book+'導論'))
+}
+for(const [key,day] of Object.entries(route.legacyIntro)){
+ location.hash='#intro-'+key;routing(true);assert.equal(dayOf(selected),day)
+}
+assert.equal(paired.length,34)
+for(const d of paired){
+ const [left,right]=d.parts
+ assert(d.refs.reduce((n,r)=>n+r[3]-r[2]+1,0)<=32)
+ const old=initial()
+ old.done[left]=today;old.stars[right]=true
+ old.notes[left]={lines:['甲','','','']};old.notes[right]={lines:['乙','','','']}
+ const a=validate(old)
+ assert(!a.done[d.id]&&a.done[left]&&a.stars[d.id])
+ old.done[right]=today
+ const v=validate(old)
+ assert(v.done[d.id]&&v.notes[d.id].lines[0].includes('甲')&&v.notes[d.id].lines[0].includes('乙'))
+ assert.deepEqual(validate(v),v)
+ for(const id of d.parts){location.hash='#read-'+id;routing(true);assert.equal(selected,d.id)}
+}
+const old=initial()
+old.done[10073]=today;old.notes[10073]={lines:['保留的詩篇筆記','','','']}
+const migrated=validate(old)
+assert(!migrated.done[20073]&&migrated.done[10073]&&migrated.notes[10073].lines[0]==='保留的詩篇筆記')
+assert.equal(by(20073).day,73);assert.equal(by(10073).day,74)
+
 assert.equal(all.length,1460)
 assert.equal(focus().day,1);assert.equal(totalDone(),0)
-console.log('PASS: '+checked.size+' books, introductions, readings, notes, references, routes and unchanged progress')
+console.log('PASS: '+checked.size+' full studies, 66 numbered introductions, 34 paired days, readings, notes, references, routes and unchanged progress')
 `,ctx)

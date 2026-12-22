@@ -42,7 +42,7 @@ for(let i=131;i<rewards.length;i++){
  if((i>=160&&i<167)||(i>=184&&i<192)){assert.equal(rewards[i][2],"leg");continue}
  const r=rewards[i],ids=needed(r)
  state=initial()
- assert(ids.length&&ids.every(id=>i<160?dayOf(id)<=544:i>=192?dayOf(id)>=636&&dayOf(id)<=730:dayOf(id)>=545&&dayOf(id)<=635))
+ assert(ids.length&&ids.every(id=>i<160?dayOf(id)<=551:i>=192?dayOf(id)>=647&&dayOf(id)<=744:dayOf(id)>=552&&dayOf(id)<=646))
  assert(!got(i))
  knowledge(i)
  assert(dialog.innerHTML.includes('怎樣收藏')&&dialog.innerHTML.includes('館藏對照'))
@@ -65,11 +65,11 @@ for(let i=131;i<rewards.length;i++){
   assert(drawGift(i).includes(palDescriptions[r[2]]))
  }else assert(drawGift(i).includes('<path'))
 }
-for(const l of all.slice(223,635))assert(rewards[trailCompanion(l)]?.[4],l.day)
+for(const l of all.slice(224,646))assert(rewards[trailCompanion(l)]?.[4],l.day)
 state=initial()
 state.prizes=[2,102,130];state.collected[2]='2025-12-10'
 state.notes[1]={lines:['原有筆記','','',''],time:1,mode:0}
-for(const l of all.slice(0,544))state.done[l.id]='2026-03-09'
+for(const l of all.slice(0,551))state.done[l.id]='2026-03-09'
 const saved=JSON.stringify(state.done)
 const newly=unlock()
 assert.equal(newly.filter(i=>i>=131).length,29)
@@ -80,7 +80,7 @@ const restored=validate(JSON.parse(JSON.stringify(state)))
 assert.equal(restored.notes[1].lines[0],'原有筆記')
 assert.deepEqual(restored.prizes,state.prizes)
 assert.deepEqual(unlock(),[])
-for(const l of all.slice(544,635)){
+for(const l of all.slice(551,646)){
  assert(trailCompanion(l)>=167)
  state.done[l.id]='2026-04-01'
 }
@@ -90,7 +90,7 @@ assert(extra.every(i=>dateOf(i)==='2026-04-01'))
 assert(bag().includes('旅伴造型　24 / 30')&&bag().includes('歷史道具　48 / 60'))
 assert.equal(rewards[191][0],'第二年')
 const beforeYearEnd=state.prizes.slice()
-for(const l of all.slice(635,730)){
+for(const l of all.slice(646,744)){
  assert.equal(rewards[trailCompanion(l)][2],({'約伯記':'starcat','詩篇':'deercat','列王紀下':'oilcat','阿摩司書':'figcat','何西阿書':'lilycat','約拿書':'sailcat'})[l.book])
  state.done[l.id]='2026-06-01'
 }
