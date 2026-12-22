@@ -5146,6 +5146,251 @@
       "followUp": [
         "對讀 17:20 和創 21 兩次曠野場景及 25:18。其後避免再用 326712 作同一例證。"
       ]
+    },
+    "36": {
+      "id": 36,
+      "book": "創世記",
+      "day": 56,
+      "range": "17:1–14",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 17:1–14",
+      "focus": [
+        "17:11–14",
+        "9:13–16"
+      ],
+      "themes": [
+        "永約與守約",
+        "割禮與虹",
+        "家戶歸屬"
+      ],
+      "words": [
+        [
+          "וְאַתָּה",
+          "wəʾattâ",
+          "創 17:9",
+          "至於你"
+        ],
+        [
+          "לְאוֹת בְּרִית",
+          "ləʾôt bərît",
+          "創 17:11，參 9:13",
+          "作為約的記號"
+        ],
+        [
+          "אַב הֲמוֹן",
+          "ʾaḇ hămôn",
+          "創 17:5",
+          "眾多之父"
+        ]
+      ],
+      "history": [
+        "古巴比倫奴隸交易文書與家中買來的男丁",
+        "新生兒第八日與現有家戶"
+      ],
+      "arguments": [
+        "從走遍地到行在面前",
+        "獨立代詞與單複數轉換",
+        "記號、蒙福和承約名單不同"
+      ],
+      "connections": [
+        [
+          "羅 4:9–12",
+          "割禮記號與算義的先後"
+        ]
+      ],
+      "debates": [
+        "新名字的諧音不能代替詞源",
+        "剪除由誰執行未明",
+        "創 17:14 七十士譯本再提第八日，Thiessen 認為較早，仍有異議"
+      ],
+      "applications": [
+        "外傭休息日、全家福與拒絕邀請的自由"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_320.jpg",
+          "title": "一塊刻有楔形文字的古巴比倫泥版",
+          "credit": "The Met · 86.11.320 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321944",
+          "reading": "約公元前 1637 年，很可能來自美索不達米亞的西帕爾。這塊八厘米長的泥版留下三枚圓筒印章的印痕，記錄的交易涉及一個人的自由。它讓我們停在「用銀子買來」這幾個字上。泥版沒有提供亞伯拉罕家行割禮的證據。[6]",
+          "license": "The Met · 86.11.320 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 9:12–17、13:17、17:1–14，希伯來文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 17:1、5、9–14，行走、名字的諧音與剪除",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+17&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Rachel Adelman｜The Patriarchs and the Matriarchs，聖安德魯斯大學神學百科，族長的約與兩子",
+          "url": "https://www.saet.ac.uk/Judaism/PatriarchsandMatriarchs"
+        },
+        {
+          "number": 4,
+          "label": "七十士譯本｜創 17:14，Rahlfs 希臘文",
+          "url": "https://openscriptorium.org/rahlfs-lxx/genesis/17/14"
+        },
+        {
+          "number": 5,
+          "label": "Matthew Thiessen｜Ishmael, Isaac, and Covenantal Circumcision in Genesis 17，牛津大學出版社章節摘要",
+          "url": "https://academic.oup.com/book/5287/chapter-abstract/148013020"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Record of slave sale，86.11.320",
+          "url": "https://www.metmuseum.org/art/collection/search/321944"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.17.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.9.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.17.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.9.CNV"
+        ]
+      },
+      "translationNote": "創 9:13 和 17:11 用同一個希伯來語短句。《中文標準譯本》兩處用「標記」，《和合本修訂版》和《新譯本》兩處用「記號」。到了 17:13，前兩本說約在「肉體上」，《新譯本》用「刻在你們身上」。希伯來文說約要在你們的肉身上，「刻」是譯者把割禮留下痕跡的意思寫了出來。",
+      "followUp": [
+        "跟創 21:4 及第 57 日對看兩子的年齡，區分不同底本。"
+      ]
+    },
+    "37": {
+      "id": 37,
+      "book": "創世記",
+      "day": 57,
+      "range": "17:15–27",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 17:15–27",
+      "focus": [
+        "17:17–21"
+      ],
+      "themes": [
+        "撒拉領受祝福",
+        "兩個兒子與應許",
+        "聽見父親的代求"
+      ],
+      "words": [
+        [
+          "וַיִּצְחָק",
+          "wayyiṣḥāq",
+          "創 17:17",
+          "他笑了"
+        ],
+        [
+          "אֲבָל",
+          "ʾăḇāl",
+          "創 17:19",
+          "的確，這裏帶轉折語氣"
+        ],
+        [
+          "שְׁמַעְתִּיךָ",
+          "šəmaʿtîḵā",
+          "創 17:20",
+          "我已聽見你"
+        ],
+        [
+          "שָׂרַי、שָׂרָה",
+          "śāray、śārâ",
+          "創 17:15",
+          "撒萊、撒拉"
+        ],
+        [
+          "יִצְחָק",
+          "yiṣḥāq",
+          "創 17:19",
+          "以撒，呼應父親發笑"
+        ]
+      ],
+      "history": [
+        "家系、長子與承約者",
+        "埃及官員家像的大小與姓名"
+      ],
+      "arguments": [
+        "心裏問話先用新名",
+        "兩句與以撒立約包住以實瑪利所得的祝福",
+        "家譜列十二族長，誰先受割禮不能決定承約"
+      ],
+      "connections": [
+        [
+          "羅 4:9–12",
+          "保羅談父親的記號，創世記在此另有兩子的承約問題"
+        ]
+      ],
+      "debates": [
+        "笑的情緒不能完全確定",
+        "ʾăḇāl 的強調與轉折",
+        "聽見與應允"
+      ],
+      "applications": [
+        "升中放榜、比較和獨自被聆聽的機會"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/eg/web-large/DT242488.jpg",
+          "title": "尼卡雷坐在中央，身旁一人站立，一人跪着",
+          "credit": "The Met · 52.19 · 彩繪石灰岩 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/543901",
+          "reading": "約公元前 2420–2389 年或稍後，可能來自薩卡拉，高 57 厘米。尼卡雷的左邊跪着妻子 Khuennub，右邊站着女兒 Khuennebti。這是埃及一家的造像。先看大小，再把三個名字讀一遍。回到創 17，誰在畫面以外，卻一再被提名？[5]",
+          "license": "The Met · 52.19 · 彩繪石灰岩 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 16:11、17:15–27、21:1–6、25:12–16，希伯來文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 17:15–20、23，改名、發笑、聽見與全家男丁",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+17&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Brown–Driver–Briggs｜אֲבָל 詞條第 1 義，參創 17:19、42:21",
+          "url": "https://biblehub.com/strongs/hebrew/61.htm"
+        },
+        {
+          "number": 4,
+          "label": "Rachel Adelman｜The Patriarchs and the Matriarchs，聖安德魯斯大學神學百科，長幼與承約",
+          "url": "https://www.saet.ac.uk/Judaism/PatriarchsandMatriarchs"
+        },
+        {
+          "number": 5,
+          "label": "The Met｜Nikare with his Wife and Daughter，52.19",
+          "url": "https://www.metmuseum.org/art/collection/search/543901"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.17.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.17.CNV"
+        ]
+      },
+      "translationNote": "第 19 節，《中文標準譯本》和《和合本修訂版》以「不」開頭，《新譯本》卻用「真的」肯定撒拉會生子。第 20 節，三本分別用「聽允」、「聽見」、「應允」。「聽見」最容易聽出孩子名字的回聲，另兩本把隨後的賜福也放進這個動詞裏。回看第 18 節，父親求的是以實瑪利活在上帝面前，沒有明說要取消誰的將來。",
+      "followUp": [
+        "跟撒拉的笑、以撒出生與 25:12–18 族長家譜核對。"
+      ]
     }
   }
 }
