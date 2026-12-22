@@ -8,18 +8,12 @@
       "range": "全卷",
       "passage": "創 1:1–50:26",
       "kind": "書卷導論",
-      "revision": 6,
+      "revision": 7,
       "focus": [
-        "1:1–5",
         "2:4",
-        "11:27–32",
-        "12:1–9",
-        "23:3–20",
-        "25:19",
-        "37:1–4",
-        "42:21",
-        "48:20",
-        "50:22–26"
+        "11:27",
+        "37:2",
+        "12:2–3"
       ],
       "themes": [
         "創造的美善與暴力對土地的傷害",
@@ -30,34 +24,16 @@
       ],
       "words": [
         [
-          "בְּרֵאשִׁית",
-          "bərēʾšît",
-          "1:1",
-          "首詞作書名，和修旁註另列時間從句。"
-        ],
-        [
-          "γένεσις / γενέσεως",
-          "genesis / geneseōs",
-          "七十士譯本 2:4",
-          "希臘書名與天地的來歷。"
-        ],
-        [
           "תּוֹלְדֹת",
           "tôlədōt",
-          "2:4、11:27、25:19、37:2",
-          "採 11:27 拼法。不同語境引出天地、族譜和家史，題頭人物與下文焦點可分開。"
-        ],
-        [
-          "הָרָן / חָרָן",
-          "Hārān / Ḥārān",
-          "11:27、31",
-          "人名與地名首字母不同，中文同譯哈蘭。"
+          "創 2:4、11:27、25:19、37:2",
+          "天地的來歷，一家人的故事"
         ],
         [
           "וֶהְיֵה בְּרָכָה",
           "wehyēh bərāḵāh",
-          "12:2",
-          "陽性單數命令式承接第一人稱動詞，兼有目的或結果的理解。"
+          "創 12:2，參 1:22、28，12:3，48:20",
+          "你要成為祝福"
         ]
       ],
       "history": [
@@ -69,7 +45,8 @@
         "2:4 從天地轉為地天。三種中文譯法因語境而變，原文仍將天下與一家連起來。",
         "37:2 雅各家史轉入約瑟，使第 38 章的猶大仍在同一敘事範圍。37:23–28 沒有引語不等於沉默，42:21 補上回憶。",
         "1:22、28 的受福者先於族長出場。12:2–3 從一人再望向萬族。48:20 例示有人以別人的名字祝福，不足以決定 12:3 唯一意思。",
-        "人物行為與敘事評價分開。12、20、26 章的重複也讓人追問誰承受代價。"
+        "人物行為與敘事評價分開。12、20、26 章的重複也讓人追問誰承受代價。",
+        "11:27 家譜在 11:30 特寫撒萊沒有孩子，跟 37:2 雅各的家史由兒子講起並讀。"
       ],
       "connections": [
         [
@@ -103,7 +80,7 @@
       ],
       "debates": [
         "摩西傳統、文獻假說、傳統增補、Schmid 提出的兩種起源敘事何時相連。接縫不能直接確立年代。",
-        "吾珥南北定位，地圖採北方說，保留南方古城說。",
+        "倫茲堡從北方親族推論吾珥方位；弗羅洛夫辨北方傳統與南方古城的前史。圖採北方說。",
         "12:2 的命令形式及目的、結果。12:3 的蒙福與祝願範例不能單靠 48:20 定案。"
       ],
       "applications": [
@@ -115,7 +92,7 @@
       "images": [
         {
           "file": "docs/study/abraham.jpg",
-          "title": "〈亞伯拉罕一家動身前往迦南〉，約 1635 年，木板油畫。Agnes Etherington Art Centre 館藏 56-003.02b，館方署名 Leonard Bramer。",
+          "title": "〈亞伯拉罕一家動身前往迦南〉，約 1635 年，木板油畫。Agnes Etherington Art Centre 館藏 56-003.02b，館方署名 Leonard Bramer。Wikimedia Commons 圖檔列為其畫家圈子作品，標示公有領域。",
           "collection": "https://agnes.queensu.ca/explore/collections/object/abraham-and-his-family-departing-for-canaan/",
           "rights": "https://commons.wikimedia.org/wiki/File:Leonard_Bramer_-_Abraham_and_His_Family_Departing_for_Canaan,_circa_1635.jpg",
           "note": "原圖與本機圖構圖相符。館方署名，Commons 較保守地列為畫家圈子，公有領域標記見該頁。"
@@ -123,8 +100,8 @@
         {
           "title": "The Met 86.11.328，古巴比倫田地買賣泥版",
           "role": "外連實物對照，非內嵌",
-          "catalogue": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321952",
-          "photo": "https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_328.JPG"
+          "catalogue": "https://www.metmuseum.org/art/collection/search/321952",
+          "photo": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321952/715771/main-image"
         },
         {
           "title": "Bible Mapper 族長行程示意圖",
@@ -145,8 +122,8 @@
         },
         {
           "number": 3,
-          "label": "《七十士譯本》創 2:4｜希臘文書名的線索",
-          "url": "https://www.blueletterbible.org/lxx/gen/2/1/"
+          "label": "Swete 編《七十士譯本》創 2:4｜天地來歷與希臘文書名",
+          "url": "https://biblehub.com/sepd/genesis/2.htm"
         },
         {
           "number": 4,
@@ -161,7 +138,7 @@
         {
           "number": 6,
           "label": "《中文標準譯本》出 24:3–4｜摩西所記下的話",
-          "url": "https://www.bible.com/zh-TW/bible/312/EXO.24.CSBT"
+          "url": "https://www.bible.com/bible/312/EXO.24.CSBT"
         },
         {
           "number": 7,
@@ -181,12 +158,12 @@
         {
           "number": 10,
           "label": "《中文標準譯本》創 23:3–20｜買地的對話與見證人",
-          "url": "https://www.bible.com/zh-TW/bible/312/GEN.23.CSBT"
+          "url": "https://www.bible.com/bible/312/GEN.23.CSBT"
         },
         {
           "number": 11,
           "label": "The Met · 86.11.328｜留有圓筒印章印痕的田地買賣泥版，館藏記錄",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321952"
+          "url": "https://www.metmuseum.org/art/collection/search/321952"
         },
         {
           "number": 12,
@@ -226,12 +203,17 @@
         {
           "number": 19,
           "label": "《中文標準譯本》創 48:20｜用兩個名字為人祝福",
-          "url": "https://www.bible.com/zh-TW/bible/312/GEN.48.CSBT"
+          "url": "https://www.bible.com/bible/312/GEN.48.CSBT"
         },
         {
           "number": 20,
           "label": "The Met · 86.11.328｜田地買賣泥版照片",
-          "url": "https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_328.JPG"
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321952/715771/main-image"
+        },
+        {
+          "number": 21,
+          "label": "《新美國聖經》創 20:1–18 註｜三段妻子與妹妹的故事和材料來源的討論",
+          "url": "https://bible.usccb.org/bible/genesis/20"
         }
       ],
       "translations": {
@@ -268,8 +250,10 @@
         "day112": "長幼與手足",
         "day119": "未能說話的人",
         "day147": "哥哥們的補述",
-        "day155": "回應三問與舊相簿"
-      }
+        "day155": "先收大地與立約的主題，再回到手帳三問。第 155 日用家戶的食物、種子和後代延伸。",
+        "day2": "以人為誰工作進入古代背景，第 3 日細讀卷首。"
+      },
+      "translationNote": "同一個 tôlədōt，中文要隨上下文轉換。創 2:4，《中文標準譯本》和《和合本修訂版》用「來歷」，《新譯本》用「起源」。11:27，三本依次用「譜系」、「後代」、「後代」。到 37:2，依次是「家系記事」、「事蹟」、「歷史」。如果預期「後代」之後是一串人名，讀到 11:30 會有一點意外，敘述忽然停在一個沒有孩子的女人身上。到了 37:2，準備聽雅各「事蹟」的讀者又會遇見他的兒子。譯文照顧了每一段的內容，也讓我們較難一眼認出，天地和這兩家人的故事有相似的開頭。[2][4][15][16]"
     },
     "2": {
       "id": 2,
