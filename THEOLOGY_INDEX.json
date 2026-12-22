@@ -10974,6 +10974,229 @@
       "followUp": [
         "比較魯本和猶大作保的代價，核 43:21。"
       ]
+    },
+    "81": {
+      "id": 81,
+      "book": "創世記",
+      "day": 141,
+      "range": "43:1–14",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 43:1–14",
+      "focus": [
+        "43:8–10",
+        "43:12–14"
+      ],
+      "themes": [
+        "作保與承擔",
+        "禱告與可能喪子"
+      ],
+      "words": [
+        [
+          "אָנֹכִי אֶעֶרְבֶנּוּ",
+          "ʾānōḵî ʾeʿerḇennû",
+          "創 43:9",
+          "我親自為他作保"
+        ],
+        [
+          "וְהִצַּגְתִּיו לְפָנֶיךָ",
+          "wəhiṣṣagtîw ləp̄ānekā",
+          "創 43:9",
+          "使他站在你面前"
+        ],
+        [
+          "כַּאֲשֶׁר שָׁכֹלְתִּי שָׁכָלְתִּי",
+          "kaʾăšer šāḵōltî šāḵāltî",
+          "創 43:14",
+          "若要喪子，就喪了吧"
+        ]
+      ],
+      "history": [
+        "香料商旅與餽贈",
+        "墓葬食物組合"
+      ],
+      "arguments": [
+        "複數求生到單數擔保",
+        "見官與父親面前",
+        "兩次下埃及的貨物"
+      ],
+      "connections": [
+        [
+          "創 37:25",
+          "商隊三項貨品"
+        ],
+        [
+          "創 42:37、44:32–33",
+          "擔保的代價"
+        ]
+      ],
+      "debates": [
+        "終身擔罪及以命作保的界限",
+        "喪子重複未確定情緒"
+      ],
+      "applications": [
+        "接放學與責任交接"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545131/1220764/main-image",
+          "title": "橢圓形帶蓋貯物籃，內有食物和小碟",
+          "credit": "The Met · 36.3.57a, b · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545131",
+          "reading": "館方記下籃裏有麵包、椰棗、葡萄乾等。這是為死者預備的食物，並非迦南的行裝。試把維持一家生計的主糧和能送出去的少量土產分開想。第 2 節和第 11 節說吃完了甚麼，又有甚麼留下？[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 43:1–14 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 43:1–14 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+43&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 43:1–14 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/43.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Large Oval Storage Basket，36.3.57a, b",
+          "url": "https://www.metmuseum.org/art/collection/search/545131"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.43.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.43.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.43.CNV"
+        ]
+      },
+      "translationNote": "第 9 節《中文標準譯本》作「追討責任」，《和合本修訂版》作「要人」，《新譯本》作「追回他」。תְּבַקְשֶׁנּוּ（təḇaqšennû）詞尾有個「他」，後兩本使人聽見父親要的是兒子。標準譯本把擔保的責任說明，下一句又寫出「讓他站在你面前」。把兩句讀完，就知道猶大要交還的，不能折算成別的東西。[1][2]",
+      "followUp": [
+        "在 44:32 看重述怎樣延續對父親的責任。"
+      ]
+    },
+    "82": {
+      "id": 82,
+      "book": "創世記",
+      "day": 142,
+      "range": "43:15–34",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 43:15–34",
+      "focus": [
+        "43:23–24",
+        "43:29–31",
+        "43:32–34"
+      ],
+      "themes": [
+        "憐憫與等候",
+        "款待和身分界線"
+      ],
+      "words": [
+        [
+          "שָׁלוֹם לָכֶם",
+          "šālôm lāḵem",
+          "創 43:23",
+          "願你們平安"
+        ],
+        [
+          "נִכְמְרוּ רַחֲמָיו",
+          "niḵmərû raḥămāw",
+          "創 43:30",
+          "他的憐愛湧上來"
+        ],
+        [
+          "לְבַדּוֹ … לְבַדָּם",
+          "ləḇaddô … ləḇaddām",
+          "創 43:32",
+          "他獨自，他們另坐"
+        ]
+      ],
+      "history": [
+        "埃及飲食禁忌的敘事範圍",
+        "兩河宴飲滾印作對照"
+      ],
+      "arguments": [
+        "門口的恐懼由行動回應",
+        "14 節和 30 節憐憫呼應",
+        "三次分開仍共享食物"
+      ],
+      "connections": [
+        [
+          "創 37:3–4、25",
+          "厚待與吃飯"
+        ],
+        [
+          "創 42:24、28",
+          "哭泣與還銀的解釋"
+        ]
+      ],
+      "debates": [
+        "獨席原因不詳",
+        "五倍與多五倍",
+        "不可確定用意是試驗"
+      ],
+      "applications": [
+        "團年飯和失落",
+        "讓離席者有私隱"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/324572/2244442/main-image",
+          "title": "左為圓筒印，右為現代滾印，上層有持長飲管的人",
+          "credit": "The Met · 56.157.1 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324572",
+          "reading": "順着上層兩根飲管看，兩人如何共享飲料？再看第 34 節，食物怎樣從一席送往另一席？這是另一地區的宴飲圖像，不能拿來復原埃及的座次。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 43:15–34 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 43:15–34 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+43&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 43:15–34 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/43.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Cylinder seal and modern impression: banquet scene with seated figures drinking a liquid through straws，56.157.1",
+          "url": "https://www.metmuseum.org/art/collection/search/324572"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.43.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.43.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.43.CNV"
+        ]
+      },
+      "translationNote": "第 30 節原文先寫約瑟匆忙，才用「因為」交代他的感情。三本都先說感情，再寫動作。《中文標準譯本》用「升騰」，《和合本修訂版》用「激動」，《新譯本》用「激動起來」。試把「他急忙」放回句首，讀者先看見他突然走開，才明白為甚麼。第 34 節標準譯本正文作「是其他人的五倍」，旁註的「比其他人多五倍」與另兩本的說法相近。原文用「五手」表示倍數，焦點是席上人人看得見的厚待。[1][2][3]",
+      "followUp": [
+        "ID 85 另選圖片或新視角，對照哭聲的聽眾。"
+      ]
     }
   }
 }
