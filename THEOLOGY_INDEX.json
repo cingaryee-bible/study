@@ -12579,7 +12579,7 @@
       "day": 148,
       "range": "46:1–27",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 46:1–27",
       "focus": [
         "46:3–5",
@@ -12636,7 +12636,8 @@
       "debates": [
         "利亞支系小計",
         "名單傳統",
-        "個人和群體的歸回"
+        "個人和群體的歸回",
+        "希臘本 46:21 基拉是比拉之子，22 節拉結小計十八不等於十四加五，不強求抹平。"
       ],
       "applications": [
         "搬屋與隱形照顧者"
@@ -12644,11 +12645,11 @@
       "images": [
         {
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/325842/1744567/main-image",
-          "title": "卡內什商人家族的私人書信，楔形文字泥版",
+          "title": "或出自卡內什的商人家書，楔形文字泥版",
           "credit": "The Met · 66.245.1 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325842",
+          "url": "https://www.metmuseum.org/art/collection/search/325842",
           "reading": "第 144 日看誰替誰傳話，今天看親屬稱謂。寄信人、三位收信的兄弟和其中一人的兒子，都牽涉同一商號。關係網可以跨越地方。這是一封處理糾紛的信，不能當作遷移名冊，創 46 的家譜又如何記下分隔兩地的人？[4]",
-          "license": "公有領域"
+          "license": "The Met · 66.245.1 · 公有領域"
         }
       ],
       "sources": [
@@ -12674,8 +12675,13 @@
         },
         {
           "number": 5,
-          "label": "Swete 七十士譯本 · 創 46:20、26–27，約瑟後裔及七十五人",
+          "label": "Swete 七十士譯本 · 創 46:20–22、26–27，約瑟後裔及七十五人",
           "url": "https://biblehub.com/sepd/genesis/46.htm"
+        },
+        {
+          "number": 6,
+          "label": "Itamar Kislev · Jacob’s Descendants Who Go to Egypt: MT Versus LXX，便雅憫與約瑟兩支的不同記法",
+          "url": "https://thetorah.com/article/jacobs-descendants-who-go-to-egypt-mt-versus-lxx"
         }
       ],
       "translations": {
@@ -12700,12 +12706,12 @@
       "day": 149,
       "range": "46:28–34、47:1–12",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 46:28–47:12",
       "focus": [
         "46:32–34",
         "47:3–4",
-        "47:7–10"
+        "47:7–12"
       ],
       "themes": [
         "寄居與祝福",
@@ -12738,7 +12744,8 @@
       "arguments": [
         "相見與死亡的次序",
         "兒子和父親寄居",
-        "兩次祝福夾着少而苦"
+        "兩次祝福夾着少而苦",
+        "46:5 車上的孩子到 47:12 供糧及 47:24 埃及農家，按孩子或受扶養人口。"
       ],
       "connections": [
         [
@@ -12763,25 +12770,25 @@
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/326655/713253/main-image",
           "title": "公羊頭部陶塑，角沿耳側捲曲",
           "credit": "The Met · 1981.53 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326655",
+          "url": "https://www.metmuseum.org/art/collection/search/326655",
           "reading": "畫面只留下羊頭。要讓一群羊活下來，畫面以外還要有甚麼？回看 47:4，兄弟們如何解釋需要牧地。這件遠早於故事常見推定年代的陶塑，不能證明埃及人怎樣看待牧人。[4]",
-          "license": "公有領域"
+          "license": "The Met · 1981.53 · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures · 創 46:28–34、47:1–12 原文與詞形",
+          "label": "Open Scriptures · 創 46:5、28–34、47:1–12、24 原文與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
           "number": 2,
-          "label": "NET Bible · 創 46:28–34、47:1–12 譯註",
+          "label": "NET Bible · 創 46:28–34，引路和牧人",
           "url": "https://www.biblegateway.com/passage/?search=Genesis+46&version=NET"
         },
         {
           "number": 3,
-          "label": "H. E. Ryle · Cambridge Bible，創 46:28–34、47:1–12 逐節註釋",
+          "label": "H. E. Ryle · Cambridge Bible，創 46:28–34，歌珊與牧人",
           "url": "https://biblehub.com/commentaries/cambridge/genesis/46.htm"
         },
         {
@@ -12796,7 +12803,7 @@
         },
         {
           "number": 6,
-          "label": "H. E. Ryle · Cambridge Bible，創 47:7–12，祝福與蘭塞地",
+          "label": "H. E. Ryle · Cambridge Bible，創 47:7–12，祝福、蘭塞地和孩子",
           "url": "https://biblehub.com/commentaries/cambridge/genesis/47.htm"
         }
       ],
