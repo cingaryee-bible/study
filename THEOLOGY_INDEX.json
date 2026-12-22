@@ -1,1 +1,275 @@
-{"schema":1,"articles":{}}
+{
+  "schema": 1,
+  "articles": {
+    "1": {
+      "id": 1,
+      "book": "創世記",
+      "day": 1,
+      "range": "全卷",
+      "passage": "創 1:1–50:26",
+      "kind": "書卷導論",
+      "revision": 6,
+      "focus": [
+        "1:1–5",
+        "2:4",
+        "11:27–32",
+        "12:1–9",
+        "23:3–20",
+        "25:19",
+        "37:1–4",
+        "42:21",
+        "48:20",
+        "50:22–26"
+      ],
+      "themes": [
+        "創造的美善與暴力對土地的傷害",
+        "眾生之約與亞伯拉罕家中的約",
+        "揀選一家與萬族得福",
+        "寄居、後裔與未完全實現的應許",
+        "家族記憶與被略去的聲音"
+      ],
+      "words": [
+        [
+          "בְּרֵאשִׁית",
+          "bərēʾšît",
+          "1:1",
+          "首詞作書名，和修旁註另列時間從句。"
+        ],
+        [
+          "γένεσις / γενέσεως",
+          "genesis / geneseōs",
+          "七十士譯本 2:4",
+          "希臘書名與天地的來歷。"
+        ],
+        [
+          "תּוֹלְדֹת",
+          "tôlədōt",
+          "2:4、11:27、25:19、37:2",
+          "採 11:27 拼法。不同語境引出天地、族譜和家史，題頭人物與下文焦點可分開。"
+        ],
+        [
+          "הָרָן / חָרָן",
+          "Hārān / Ḥārān",
+          "11:27、31",
+          "人名與地名首字母不同，中文同譯哈蘭。"
+        ],
+        [
+          "וֶהְיֵה בְּרָכָה",
+          "wehyēh bərāḵāh",
+          "12:2",
+          "陽性單數命令式承接第一人稱動詞，兼有目的或結果的理解。"
+        ]
+      ],
+      "history": [
+        "區分先祖故事時代、傳述與編修。以公元前六至五世紀流亡及其後的讀者為可能處境。",
+        "哈蘭、示劍及希伯崙。12:6–7 的當地居民與土地應許並列。23:16–20 記價銀、地界、樹木與在場的人。",
+        "兩河流域田地買賣泥版可供比較留下交易憑證的方式，不能據以替族長定年或推定迦南採用同一制度。"
+      ],
+      "arguments": [
+        "2:4 從天地轉為地天。三種中文譯法因語境而變，原文仍將天下與一家連起來。",
+        "37:2 雅各家史轉入約瑟，使第 38 章的猶大仍在同一敘事範圍。37:23–28 沒有引語不等於沉默，42:21 補上回憶。",
+        "1:22、28 的受福者先於族長出場。12:2–3 從一人再望向萬族。48:20 例示有人以別人的名字祝福，不足以決定 12:3 唯一意思。",
+        "人物行為與敘事評價分開。12、20、26 章的重複也讓人追問誰承受代價。"
+      ],
+      "connections": [
+        [
+          "出 24:3–4",
+          "摩西記錄約的話，是五經內部的寫作見證，不能推出整卷親筆。"
+        ],
+        [
+          "可 1:1–4",
+          "第 29 日換卷。同以開始引入，馬可從先知的聲音與曠野展開，並非斷定直接引用。"
+        ],
+        [
+          "詩 8:3–8",
+          "第 73 日起進入詩篇，從創造敘事轉向天穹下的禱告。"
+        ],
+        [
+          "可 9:33–37、10:35–45",
+          "第 81 日恢復馬可。門徒爭大與創 25–27 的長幼之爭可並讀，不等同兩種權力。"
+        ],
+        [
+          "雅 2:1–9",
+          "第 120 日的書卷以聚會座位看偏待，第 131 日從創 37:3–4 看家庭偏愛。"
+        ],
+        [
+          "出 1:1–8",
+          "第 156 日轉卷。名字、埃及與新王的失憶，延續一家人的故事。"
+        ],
+        [
+          "加 3:6–14",
+          "保羅在基督與外邦信徒的處境重讀亞伯拉罕蒙福的應許。"
+        ]
+      ],
+      "debates": [
+        "摩西傳統、文獻假說、傳統增補、Schmid 提出的兩種起源敘事何時相連。接縫不能直接確立年代。",
+        "吾珥南北定位，地圖採北方說，保留南方古城說。",
+        "12:2 的命令形式及目的、結果。12:3 的蒙福與祝願範例不能單靠 48:20 定案。"
+      ],
+      "applications": [
+        "搬到九龍的家庭舊照",
+        "屋邨口述歷史及教會周年特刊",
+        "離開原區後孩子上學的路程",
+        "不替缺席者揣測感受，分清見證與推想"
+      ],
+      "images": [
+        {
+          "file": "docs/study/abraham.jpg",
+          "title": "〈亞伯拉罕一家動身前往迦南〉，約 1635 年，木板油畫。Agnes Etherington Art Centre 館藏 56-003.02b，館方署名 Leonard Bramer。",
+          "collection": "https://agnes.queensu.ca/explore/collections/object/abraham-and-his-family-departing-for-canaan/",
+          "rights": "https://commons.wikimedia.org/wiki/File:Leonard_Bramer_-_Abraham_and_His_Family_Departing_for_Canaan,_circa_1635.jpg",
+          "note": "原圖與本機圖構圖相符。館方署名，Commons 較保守地列為畫家圈子，公有領域標記見該頁。"
+        },
+        {
+          "title": "The Met 86.11.328，古巴比倫田地買賣泥版",
+          "role": "外連實物對照，非內嵌",
+          "catalogue": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321952",
+          "photo": "https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_328.JPG"
+        },
+        {
+          "title": "Bible Mapper 族長行程示意圖",
+          "role": "外連，北方定位",
+          "url": "https://biblemapper.com/blog/index.php/2021/04/05/the-world-of-the-patriarchs/"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《新美國聖經》創世記導論｜書名、編修年代假說、族長史料的限制",
+          "url": "https://bible.usccb.org/bible/genesis/0?bk=Genesis&ch="
+        },
+        {
+          "number": 2,
+          "label": "Open Scriptures Hebrew Bible｜創世記原文與詞形，按 Gen.章.節 定位",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 3,
+          "label": "《七十士譯本》創 2:4｜希臘文書名的線索",
+          "url": "https://www.blueletterbible.org/lxx/gen/2/1/"
+        },
+        {
+          "number": 4,
+          "label": "Luther Seminary · Enter the Bible｜創世記的家譜、材料來源和成書",
+          "url": "https://enterthebible.org/courses/genesis/lessons/introductory-issues-in-genesis/"
+        },
+        {
+          "number": 5,
+          "label": "《新美國聖經》五經導論｜摩西傳統、重複情節與文獻假說",
+          "url": "https://bible.usccb.org/bible/thepentateuch/0"
+        },
+        {
+          "number": 6,
+          "label": "《中文標準譯本》出 24:3–4｜摩西所記下的話",
+          "url": "https://www.bible.com/zh-TW/bible/312/EXO.24.CSBT"
+        },
+        {
+          "number": 7,
+          "label": "Christine Hayes · 耶魯大學公開課第 5 講｜文獻假說與傳統的形成",
+          "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-5"
+        },
+        {
+          "number": 8,
+          "label": "Konrad Schmid · Genesis, Exodus, and the Composition of the Torah｜兩種起源傳統的假說，另見註中不同意見",
+          "url": "https://www.thetorah.com/article/genesis-exodus-and-the-composition-of-the-torah"
+        },
+        {
+          "number": 9,
+          "label": "《中文標準譯本》創 11:27–32｜塔拉與兩個哈蘭",
+          "url": "https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT"
+        },
+        {
+          "number": 10,
+          "label": "《中文標準譯本》創 23:3–20｜買地的對話與見證人",
+          "url": "https://www.bible.com/zh-TW/bible/312/GEN.23.CSBT"
+        },
+        {
+          "number": 11,
+          "label": "The Met · 86.11.328｜留有圓筒印章印痕的田地買賣泥版，館藏記錄",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321952"
+        },
+        {
+          "number": 12,
+          "label": "Bible Mapper Atlas · The World of the Patriarchs｜採用北方說的示意圖",
+          "url": "https://biblemapper.com/blog/index.php/2021/04/05/the-world-of-the-patriarchs/"
+        },
+        {
+          "number": 13,
+          "label": "Gary A. Rendsburg · Ur Kasdim: Where Is Abraham’s Birthplace?｜北方說的地理理據",
+          "url": "https://thetorah.com/article/ur-kasdim-where-is-abrahams-birthplace"
+        },
+        {
+          "number": 14,
+          "label": "Serge Frolov · In Search of Abraham’s Birthplace: Between Urfa and Ur｜南方古城與北方傳統",
+          "url": "https://thetorah.com/article/in-search-of-abrahams-birthplace-between-urfa-and-ur"
+        },
+        {
+          "number": 15,
+          "label": "Bible Hub · 創 11:27｜家譜用語與人名",
+          "url": "https://biblehub.com/text/genesis/11-27.htm"
+        },
+        {
+          "number": 16,
+          "label": "Bible Hub · 創 37:2｜雅各與約瑟相接的兩個名字",
+          "url": "https://biblehub.com/text/genesis/37-2.htm"
+        },
+        {
+          "number": 17,
+          "label": "Bible Hub · 創 12:2｜第一人稱與命令式",
+          "url": "https://biblehub.com/text/genesis/12-2.htm"
+        },
+        {
+          "number": 18,
+          "label": "NET Bible · 創 12:1–3 翻譯註｜命令、目的與祝福的不同讀法",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+12&version=NET"
+        },
+        {
+          "number": 19,
+          "label": "《中文標準譯本》創 48:20｜用兩個名字為人祝福",
+          "url": "https://www.bible.com/zh-TW/bible/312/GEN.48.CSBT"
+        },
+        {
+          "number": 20,
+          "label": "The Met · 86.11.328｜田地買賣泥版照片",
+          "url": "https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_328.JPG"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.1.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.2.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.11.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.12.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.50.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.50.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.1.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.2.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.11.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.12.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.37.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.50.CNV"
+        ]
+      },
+      "followUp": {
+        "day9": "一家人的故事為何從天地開始",
+        "day17": "誰的沉默被聽見",
+        "day28": "萬族與工程",
+        "day58": "萬族及成為祝福",
+        "day112": "長幼與手足",
+        "day119": "未能說話的人",
+        "day147": "哥哥們的補述",
+        "day155": "回應三問與舊相簿"
+      }
+    }
+  }
+}
