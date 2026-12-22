@@ -8304,6 +8304,249 @@
       "followUp": [
         "總審核 31 章幾次回述工價，勿用財富為手段背書。"
       ]
+    },
+    "61": {
+      "id": 61,
+      "book": "創世記",
+      "day": 110,
+      "range": "31:1–21",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 31:1–21",
+      "focus": [
+        "31:9",
+        "31:14–16",
+        "31:19–20"
+      ],
+      "themes": [
+        "伯特利的同在與回程",
+        "誰有份於父家",
+        "隱瞞與知情"
+      ],
+      "words": [
+        [
+          "וַיַּצֵּל ／ הִצִּיל",
+          "wayyaṣṣēl ／ hiṣṣîl",
+          "創 31:9、16",
+          "他取走／他已取走"
+        ],
+        [
+          "וַתִּגְנֹב ／ וַיִּגְנֹב",
+          "wattiḡnōḇ ／ wayyiḡnōḇ",
+          "創 31:19–20",
+          "她偷了／他偷了"
+        ],
+        [
+          "תְּרָפִים",
+          "tərāp̄îm",
+          "創 31:19",
+          "家神像"
+        ]
+      ],
+      "history": [
+        "十四年勞力與聘禮",
+        "努斯 Gadd 51 家神交託的限度",
+        "後世烏魯克契約不可倒推"
+      ],
+      "arguments": [
+        "兩邊兄弟姊妹的父家觀",
+        "同一動詞，雅各說給我，妻子說歸我們和兒女",
+        "偷物與偷心並讀，讀者比雅各知道得多"
+      ],
+      "connections": [
+        [
+          "撒上 19:11–17",
+          "米甲以家神掩護逃走，拉結動機未交代"
+        ]
+      ],
+      "debates": [
+        "繼承、庇護均不能作確定動機",
+        "身價不等於確曾以銀付款"
+      ],
+      "applications": [
+        "搬家中仍可保留各人的聲音"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/ME1973_25_3.jpg",
+          "title": "烏魯克一塊刻有多行楔形文字的小泥版",
+          "credit": "烏魯克（今 Warka）· 約公元前 545 年 · 泥製 · The Met · 1973.25.3 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325269",
+          "reading": "館方將這塊不足五厘米寬的泥版歸為僱用契約。它來自另一個時代和地方。若我們只保存雅各與拉班談妥的工價，會不會以為十四年的工作只關乎這兩個男人？[6]",
+          "license": "烏魯克（今 Warka）· 約公元前 545 年 · 泥製 · The Met · 1973.25.3 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 31–32，希伯來文、亞蘭文及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 31，經文與譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+31&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle｜Cambridge Bible for Schools and Colleges，創 31:14–16，聘禮與家產",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/31.htm"
+        },
+        {
+          "number": 4,
+          "label": "Moshe Greenberg｜Another Look at Rachel’s Theft of the Teraphim，JBL 81（1962），頁 239–248，尤其對 Gadd 51 的討論（轉載）",
+          "url": "https://www.ldsscriptureteachings.org/wp-content/uploads/2020/07/Rachels-theft-of-the-Teraphim.pdf"
+        },
+        {
+          "number": 5,
+          "label": "《和合本修訂版》｜撒上 19:11–17，米甲與家中的神像",
+          "url": "https://www.bible.com/zh-TW/bible/2625/1SA.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Cuneiform tablet: hire contract，1973.25.3",
+          "url": "https://www.metmuseum.org/art/collection/search/325269"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.31.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.31.CNV"
+        ]
+      },
+      "translationNote": "第 15 節，《和合本修訂版》的「我們的銀錢」貼近 כַּסְפֵּנוּ（kaspēnû），《中文標準譯本》和《新譯本》都按前面說的「賣」譯成「我們的身價」。第 16 節，標準譯本和和修說「拿走」，新譯本卻由第 9 節的「奪來」改成「奪回來」。多一個「回」字，讀來更像姊妹取回本屬自己的東西。第 19 節三本都說「偷」，第 20 節依次用「欺瞞」、「瞞住」、「瞞著」。只有新譯本旁註把第二次「偷」也交還給讀者。",
+      "followUp": [
+        "總審對照 35 章外邦神與 44 章搜查，勿認定家神下落。"
+      ]
+    },
+    "62": {
+      "id": 62,
+      "book": "創世記",
+      "day": 111,
+      "range": "31:22–55",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 31:22–55",
+      "focus": [
+        "31:24",
+        "31:47–50",
+        "31:52–53"
+      ],
+      "themes": [
+        "上帝見證與限制權力",
+        "安危及互不侵犯",
+        "證據與追討"
+      ],
+      "words": [
+        [
+          "יְגַר שָׂהֲדוּתָא ／ גַּלְעֵד",
+          "yəḡar śāhăḏûṯāʾ ／ galʿēḏ",
+          "創 31:47–48",
+          "見證的石堆"
+        ],
+        [
+          "יִצֶף",
+          "yiṣep̄",
+          "創 31:49",
+          "願祂察看"
+        ],
+        [
+          "יִשְׁפְּטוּ",
+          "yišpəṭû",
+          "創 31:53",
+          "願他們判斷，希伯來文複數"
+        ]
+      ],
+      "history": [
+        "牲畜保管與損失",
+        "基列界線、雙語命名、共食立約"
+      ],
+      "arguments": [
+        "兩父摸索不見真相",
+        "證物與見證，失物查無不等於沒有",
+        "50 節保護女兒與 52 節兩家不越界加害",
+        "28 節吻別訴求到末節實現"
+      ],
+      "connections": [
+        [
+          "出 22:10–13",
+          "撕裂可舉證，毋倒推雅各受聘條文"
+        ],
+        [
+          "申 27:17–19",
+          "地界與弱者的保障"
+        ]
+      ],
+      "debates": [
+        "禁令範圍",
+        "立柱人與希臘古譯次序",
+        "判斷的複數與單數，父親的神異文"
+      ],
+      "applications": [
+        "長者自主與代管帳目"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP816389.jpg",
+          "title": "樹下有人彎身翻查行裝，箱子和器具散在腳邊",
+          "credit": "Giovanni Benedetto Castiglione · 約 1635–1640 年 · 蝕刻 · The Met · 17.50.17-50 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/335666",
+          "reading": "畫面擠滿人物。看看各人忙着察看甚麼，再回頭看那個沒有站起來的人在故事中怎樣改變了搜查的結果。畫家安排的旁觀者不能代替經文沒有提供的證人。[6]",
+          "license": "Giovanni Benedetto Castiglione · 約 1635–1640 年 · 蝕刻 · The Met · 17.50.17-50 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 31–32，希伯來文、亞蘭文及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 31，經文與譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+31&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "《和合本修訂版》｜出 22:10–13，受託照管牲畜的舉證及賠償",
+          "url": "https://www.bible.com/zh-TW/bible/2625/EXO.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 4,
+          "label": "Zev Farber｜Laban and Jacob’s Covenant at Gal-ed，並列兩種古代文本的 44–54 節",
+          "url": "https://www.thetorah.com/article/laban-and-jacobs-covenant-at-gal-ed"
+        },
+        {
+          "number": 5,
+          "label": "七十士譯本｜創 31:46、48、52–54，見證與判斷",
+          "url": "https://biblehub.com/sepd/genesis/31.htm"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Giovanni Benedetto Castiglione，Laban searching for idols among Jacob’s possessions，17.50.17-50",
+          "url": "https://www.metmuseum.org/art/collection/search/335666"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.31.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.31.CNV"
+        ]
+      },
+      "translationNote": "第 24 節，《中文標準譯本》和《和合本修訂版》用「說好說歹」保留「從好到壞」這兩端，《新譯本》用「不可與雅各說甚麼」概括全句。第 49 節，標準譯本的「遠離了對方的視線」配上「守望」，和修、新譯本分別說「離別」、「分離」，都用「鑒察」。讀到第 52 節，原文只在兩個承諾的末尾寫一次 לְרָעָה（lərāʿāh，為要加害）。標準譯本和和修把「害」分別放進雙方的承諾，新譯本留到最後才說。把兩句一起讀，才看清這道界線防的是甚麼。",
+      "followUp": [
+        "總審銜接中文 31:55 與底本 32:1，留意兩座石柱。"
+      ]
     }
   }
 }
