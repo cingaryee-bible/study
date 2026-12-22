@@ -12381,6 +12381,259 @@
       "followUp": [
         "再與申 33 和全卷導論兄弟問題比讀。"
       ]
+    },
+    "93": {
+      "id": 93,
+      "book": "創世記",
+      "day": 153,
+      "range": "49:29–33、50:1–14",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 49:29–50:14",
+      "focus": [
+        "49:29–33",
+        "50:2–5",
+        "50:10–14"
+      ],
+      "themes": [
+        "家族歸葬",
+        "異地的哀悼"
+      ],
+      "words": [
+        [
+          "שָׁמָּה … שָׁמָּה … וְשָׁמָּה",
+          "šāmmāh … šāmmāh … wəšāmmāh",
+          "創 49:31",
+          "在那裏……在那裏……也在那裏"
+        ],
+        [
+          "כָּרִיתִי לִי",
+          "kārîṯî lî",
+          "創 50:5",
+          "我為自己挖掘的"
+        ],
+        [
+          "וַיִּסְפְּדוּ שָׁם מִסְפֵּד",
+          "wayyispəḏû šām mispēḏ",
+          "創 50:10",
+          "他們在那裏大大舉哀"
+        ]
+      ],
+      "history": [
+        "墓地買賣",
+        "遺體處理與舉哀",
+        "喪船與陸上行列"
+      ],
+      "arguments": [
+        "三次在那裏及人稱轉換",
+        "轉述誓言加上返回",
+        "旁觀者到兒子再到全隊"
+      ],
+      "connections": [
+        [
+          "創 23",
+          "購地"
+        ],
+        [
+          "創 47:29–31、48:7",
+          "起誓和兩處安葬"
+        ]
+      ],
+      "debates": [
+        "挖掘或買入",
+        "禾場位置不確定",
+        "天數不能相加"
+      ],
+      "applications": [
+        "兩地奔喪後的日常"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/555733/1470572/main-image",
+          "title": "運送傑胡提遺體的木船模型，帷蓋下有安放遺體的架子",
+          "credit": "The Met · 32.1.124a · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555733",
+          "reading": "館方指出兩名女子在喪禮中分別扮演伊西斯和奈芙蒂斯。圖中的船帆已失。比較圖像與 50:7–9，兩邊各自突出哪些參與者？創世記寫有車馬，沒有說雅各乘這樣的船。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 49:29–33、50:1–14 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 49:29–33、50:1–14 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 49:29–33、50:1–14 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/49.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Model Sailing Boat Transporting a Mummy，32.1.124a",
+          "url": "https://www.metmuseum.org/art/collection/search/555733"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 創 50:1–14，防腐日數、禾場與地名",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+50&version=NET"
+        },
+        {
+          "number": 6,
+          "label": "H. E. Ryle · Cambridge Bible，創 50:1–14，掘墓及舉哀",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/50.htm"
+        },
+        {
+          "number": 7,
+          "label": "Swete 七十士譯本 · 創 50:5，挖掘",
+          "url": "https://biblehub.com/sepd/genesis/50.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.49.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.50.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.49.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.50.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.49.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.50.CNV"
+        ]
+      },
+      "translationNote": "50:10 的 בְּעֵבֶר הַיַּרְדֵּן（bəʿēḇer hayyardēn）要看從哪一面說。《中文標準譯本》作「約旦河對岸」，《和合本修訂版》作「約旦河東」，《新譯本》作「約旦河東岸」。後兩本選定了方向。NET 提醒亞達禾場所在仍有疑問，不能單憑「對岸」就畫出精確路線。第 11 節把地名和「埃及人的哀哭」連起來，是順着當地人那句話所作的語音聯想。[5][6]",
+      "followUp": [
+        "對照約瑟延後安葬。"
+      ]
+    },
+    "94": {
+      "id": 94,
+      "book": "創世記",
+      "day": 154,
+      "range": "50:15–26",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 50:15–26",
+      "focus": [
+        "50:15–17",
+        "50:19–21",
+        "50:23–26"
+      ],
+      "themes": [
+        "人的惡意與上帝保命",
+        "放下報復和代際承諾"
+      ],
+      "words": [
+        [
+          "הֲתַחַת אֱלֹהִים אָנִי",
+          "hăṯaḥaṯ ʾĕlōhîm ʾānî",
+          "創 50:19",
+          "我是在上帝的位置嗎"
+        ],
+        [
+          "חֲשַׁבְתֶּם … חֲשָׁבָהּ",
+          "ḥăšaḇtem … ḥăšāḇāh",
+          "創 50:20",
+          "你們圖謀……他籌劃這事"
+        ],
+        [
+          "וַיְדַבֵּר עַל־לִבָּם",
+          "wayḏabbēr ʿal-libbām",
+          "創 50:21",
+          "向他們的心說話"
+        ]
+      ],
+      "history": [
+        "膝上接納與收養疑問",
+        "防腐和棺木"
+      ],
+      "arguments": [
+        "兩次不要怕",
+        "同根不同主語和目的",
+        "上帝帶人、後人帶骸骨"
+      ],
+      "connections": [
+        [
+          "創 30:2、44:33",
+          "代替誰"
+        ],
+        [
+          "創 45:4–11",
+          "差遣和供養"
+        ],
+        [
+          "羅 12:17–21",
+          "不報復與餵養"
+        ]
+      ],
+      "debates": [
+        "父親口信未另證",
+        "沒有逐字宣告饒恕",
+        "不可強加復和"
+      ],
+      "applications": [
+        "學費與羞辱",
+        "不以感恩換取聆聽"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545123/1081934/main-image",
+          "title": "瓦赫木棺側面局部，黃色底上繪有一雙眼睛",
+          "credit": "The Met · 20.3.202a, b · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545123",
+          "reading": "館方指出眼睛繪在木棺左側靠近頭部的位置，上緣另有供物文字。這次先看眼睛，再讀 23 節約瑟生前看見甚麼。創世記沒有描寫他的棺木有這樣的圖案。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 50:15–26 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 50:15–26 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+50&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 50:15–26 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/50.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Coffin of Wah，20.3.202a, b",
+          "url": "https://www.metmuseum.org/art/collection/search/545123"
+        },
+        {
+          "number": 5,
+          "label": "Swete 七十士譯本 · 創 50:19–21，謀算與餵養",
+          "url": "https://biblehub.com/sepd/genesis/50.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.50.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.50.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.50.CNV"
+        ]
+      },
+      "translationNote": "第 20 節《和合本修訂版》兩次用「意思」，最容易聽出同一動詞重複。《中文標準譯本》先說「有意要害我」，再說「在其中有他的美意」，《新譯本》也用「有意」和「有美好的意思在其中」。三本都保留了「害我」。希臘古譯也重複同一個籌劃的動詞，末尾特別說到使許多人得到餵養，和下一節的承諾銜接。這些譯法都沒有把惡事本身稱為善。[1][2][5]",
+      "followUp": [
+        "總結對照 50:24–25 和出 13:19。"
+      ]
     }
   }
 }
