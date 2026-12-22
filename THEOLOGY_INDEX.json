@@ -9683,6 +9683,279 @@
       "followUp": [
         "總審時對照雅各書 120、126、130 日及創 37。"
       ]
+    },
+    "71": {
+      "id": 71,
+      "book": "創世記",
+      "day": 131,
+      "range": "37:1–11",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 37:1–11",
+      "focus": [
+        "37:3–4",
+        "37:7–8"
+      ],
+      "themes": [
+        "父親偏愛",
+        "兄弟失和",
+        "夢與管治"
+      ],
+      "words": [
+        [
+          "כְּתֹנֶת פַּסִּים",
+          "kətōnet passîm",
+          "創 37:3",
+          "特別的袍子，式樣未定"
+        ],
+        [
+          "לְשָׁלֹם",
+          "ləšālōm",
+          "創 37:4",
+          "和氣地，帶着平安"
+        ],
+        [
+          "הֲמָלֹךְ תִּמְלֹךְ",
+          "hămālōk timlōk",
+          "創 37:8",
+          "難道你真的要作王？"
+        ],
+        [
+          "תֹּלְדוֹת",
+          "tôlədôt",
+          "創 37:2",
+          "家系記事"
+        ],
+        [
+          "וְהִנֵּה",
+          "wəhinnēh",
+          "創 37:7",
+          "三次看哪"
+        ]
+      ],
+      "history": [
+        "王室衣着與家庭禮物的界限",
+        "家族牧養與報告"
+      ],
+      "arguments": [
+        "雅各家系開頭轉到約瑟",
+        "先恨後夢，重疊動詞出自解夢者",
+        "兩次下拜的對象改變，42:9 約瑟記起"
+      ],
+      "connections": [
+        [
+          "撒下 13:18–19",
+          "同名衣袍與公主身分"
+        ],
+        [
+          "雅 2:1–4",
+          "憑衣着安排座位與藉衣袍顯出偏愛"
+        ],
+        [
+          "雅 5:19–20",
+          "尋回迷路者，接第 130 日"
+        ]
+      ],
+      "debates": [
+        "衣長或彩色",
+        "母親與 35:19 時序",
+        "報告真偽及意圖未明"
+      ],
+      "applications": [
+        "學校代表選拔",
+        "追問分配權力"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814540.jpg",
+          "title": "約瑟說夢，眾人圍坐傾聽",
+          "credit": "The Met · 66.521.68 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/370643",
+          "reading": "看看少年攤開的雙手，再找一個把頭靠在手上的人。你會怎樣形容他的表情？畫家讓眾人同處一室，經文卻分次交代誰聽了夢。[7]",
+          "license": "The Met · 66.521.68 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 37:1–14，希伯來文本及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 37:2–4、8、10 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Swete 七十士譯本 · 創 37:3 衣袍的形容詞",
+          "url": "https://biblehub.com/sepd/genesis/37.htm"
+        },
+        {
+          "number": 4,
+          "label": "H. E. Ryle · Cambridge Bible，創 37:3–4、10，長袖說及母親的難題",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/37.htm"
+        },
+        {
+          "number": 5,
+          "label": "John Gee · Clothes and Cups，Given 一節，衣服名稱與古譯",
+          "url": "https://rsc.byu.edu/creation-sinai/clothes-cups"
+        },
+        {
+          "number": 6,
+          "label": "撒下 13:18 · 公主的衣服，希伯來文及詞形",
+          "url": "https://biblehub.com/text/2_samuel/13-18.htm"
+        },
+        {
+          "number": 7,
+          "label": "The Met · Rembrandt，Joseph Telling His Dreams，66.521.68",
+          "url": "https://www.metmuseum.org/art/collection/search/370643"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.37.CNV"
+        ]
+      },
+      "translationNote": "第 3 節《中文標準譯本》的「彩色的袍子」和《新譯本》的「彩色長衣」都讓讀者看見顏色。《和合本修訂版》正文取「長袍」，把「彩衣」留在古譯旁註。到第 4 節，前兩本都保留「不能」，對應希伯來文「沒有能力」的說法，修訂版用「不與他說友善的話」描寫實際表現。再聽第 7 節三次 וְהִנֵּה（wəhinnēh）。修訂版三次說「看哪」，標準譯本兩次，《新譯本》用「忽然」突出麥捆站起的一刻。試按三個停頓重讀，聽聽約瑟多想把哥哥們帶進夢裏。",
+      "followUp": [
+        "比讀第 120、130 日留白與 42:6–9 的禾捆、權力，查 44:20 晚年之子。"
+      ]
+    },
+    "72": {
+      "id": 72,
+      "book": "創世記",
+      "day": 132,
+      "range": "37:12–36",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 37:12–36",
+      "focus": [
+        "37:24–28",
+        "37:32–36"
+      ],
+      "themes": [
+        "手足責任",
+        "販賣與欺騙",
+        "哀痛"
+      ],
+      "words": [
+        [
+          "אֶת־אַחַי אָנֹכִי מְבַקֵּשׁ",
+          "ʾet-ʾaḥay ʾānōkî məbaqqēš",
+          "創 37:16",
+          "我在找我的兄弟"
+        ],
+        [
+          "וַיִּמְשְׁכוּ וַיַּעֲלוּ",
+          "wayyimšəkû wayyaʿălû",
+          "創 37:28",
+          "他們拉，把他提上來"
+        ],
+        [
+          "הַכֶּר־נָא",
+          "hakker-nāʾ",
+          "創 37:32",
+          "請認一認"
+        ]
+      ],
+      "history": [
+        "基列商旅往埃及",
+        "坑與蓄水",
+        "撕衣與麻布"
+      ],
+      "arguments": [
+        "找到弟兄卻只送回衣服",
+        "拉上來的主語未重述",
+        "父親複述兒子預備的死因，兩次撕衣"
+      ],
+      "connections": [
+        [
+          "申 24:7",
+          "律法嚴禁綁架及賣弟兄，並非推定先祖受此例審判"
+        ],
+        [
+          "創 38:25–26",
+          "第二次請認一認"
+        ],
+        [
+          "創 42:21、45:4",
+          "求情與追認責任"
+        ]
+      ],
+      "debates": [
+        "37:28 兄長或商人",
+        "米但與米甸、39:1 的以實瑪利人",
+        "雙重來源為假說"
+      ],
+      "applications": [
+        "屋苑群組裁剪截圖",
+        "更正及私隱",
+        "陪伴等候消息者"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814410.jpg",
+          "title": "雅各面前的衣袍與指向遠方的手",
+          "credit": "The Met · 1986.1180.1364 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/391540",
+          "reading": "一個人把衣服攤開，另一隻手卻指向畫外。順着手指望去，你能親眼看見那裏發生過甚麼嗎？留意畫家怎樣把無法查證的部分留在紙外。[6]",
+          "license": "The Met · 1986.1180.1364 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 37:12–36、38:25–26，希伯來文本及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 37:24–28 譯註、36 節經文校勘",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Marty Lockshin · Joseph Accuses His Brothers of Selling Him – But Did They? 摘要及註 13–16",
+          "url": "https://thetorah.com/article/joseph-accuses-his-brothers-of-selling-him-but-did-they"
+        },
+        {
+          "number": 4,
+          "label": "H. E. Ryle · Cambridge Bible，創 37 章前言，兩個來源的重構",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/37.htm"
+        },
+        {
+          "number": 5,
+          "label": "Swete 七十士譯本 · 創 37:36 商人的稱呼",
+          "url": "https://biblehub.com/sepd/genesis/37.htm"
+        },
+        {
+          "number": 6,
+          "label": "The Met · Rembrandt，Joseph’s Coat Brought to Jacob，1986.1180.1364",
+          "url": "https://www.metmuseum.org/art/collection/search/391540"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.37.CNV"
+        ]
+      },
+      "translationNote": "第 28 節《中文標準譯本》用「米甸商人經過的時候」交代時機，接着點名「哥哥們」。《新譯本》更寫明「約瑟的哥哥們」。《和合本修訂版》從「有些米甸的商人」接到「就把約瑟從坑裏拉上來」，很自然會讀成商人動手。三本都譯出銀子的數目是二十，卻會讓讀者看見不同的人在交易。問題出在動詞沒有再點名，並非三本各自讀到不同的人名。[1][2]",
+      "followUp": [
+        "回看 39:1、40:15、42:21、45:4，避免用後來的回望抹平本段異讀。"
+      ]
     }
   }
 }
