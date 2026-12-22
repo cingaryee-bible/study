@@ -3232,7 +3232,7 @@
       "day": 20,
       "range": "6:13–22",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 6:13–22",
       "focus": [
         "6:14–16",
@@ -3274,7 +3274,8 @@
       ],
       "arguments": [
         "兩個與你的指涉不同，9:8–10 才詳列對象",
-        "帶進與前來的主語交替，同為保全生命，儲糧延伸照料"
+        "帶進與前來的主語交替，同為保全生命，儲糧延伸照料",
+        "6:12、13、19 同一稱呼由敗壞、結局到保存。頂部一肘不能決定建築細節。"
       ],
       "connections": [
         [
@@ -3287,17 +3288,19 @@
         ]
       ],
       "debates": [
-        "歌斐樹種未定、肘的換算、頂部開口未詳"
+        "歌斐樹種未定、肘的換算、頂部開口未詳",
+        "ṣōhar 的屋頂與採光口解釋"
       ],
       "applications": [
-        "送飯服務、長者能否使用包裝"
+        "照顧動物的食物、時間及開支",
+        "事前商量照顧責任"
       ],
       "images": [
         {
           "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835634.jpg",
           "title": "木刻中有人舉杯，有人扶着斜放的木材，地上有斧頭",
           "credit": "Dalziel Brothers 據 George Frederic Watts 原作刻製 · 1881 年 · The Met 26.99.1(7) · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/641672",
+          "url": "https://www.metmuseum.org/art/collection/search/641672",
           "reading": "畫面中央的人低着頭，兩旁的人各有動作。[6] 經文交代了木材和尺寸，到第 22 節卻只點名誰照着做了？",
           "license": "Dalziel Brothers 據 George Frederic Watts 原作刻製 · 1881 年 · The Met 26.99.1(7) · 公有領域"
         }
@@ -3332,6 +3335,11 @@
           "number": 6,
           "label": "The Met｜Noah Building the Ark，26.99.1(7)，原作與版刻分工",
           "url": "https://www.metmuseum.org/art/collection/search/641672"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 創 6:19，帶進的對象與保全生命",
+          "url": "https://biblehub.com/text/genesis/6-19.htm"
         }
       ],
       "translations": {
@@ -3345,7 +3353,7 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.6.CNV"
         ]
       },
-      "translationNote": "גֹפֶר（ḡōp̄er）究竟是哪種木？《中文標準譯本》正文譯「松柏」，旁註列「歌斐」。《和合本修訂版》和《新譯本》保留音譯「歌斐」，樹種仍未能確定。長度方面，前兩本保留三百肘，《中文標準譯本》註明約 137.1 米，《新譯本》正文換算為 133 米。兩個數值採用的每肘長度不同。第 18 節後兩本都說「立約」，第一本的「確立我的約」則讀得出原文的「我的」。",
+      "translationNote": "גֹפֶר（ḡōp̄er）究竟是哪種木？《中文標準譯本》正文譯「松柏」，旁註列「歌斐」。《和合本修訂版》和《新譯本》保留音譯「歌斐」，樹種仍未能確定。長度方面，前兩本保留三百肘，《中文標準譯本》註明約 137.1 米，《新譯本》正文換算為 133 米。前者每肘按 45.7 厘米計算，後者由 133 米倒算，每肘約 44.3 厘米。兩者都保留了狹長的比例，相差的幾米來自換算。第 18 節後兩本都說「立約」，第一本的「確立我的約」則讀得出原文的「我的」。[2][3]",
       "followUp": [
         "第二輪核 6:18、9:8–17 與亞伯拉罕立約用語的異同。"
       ]
@@ -3356,12 +3364,13 @@
       "day": 21,
       "range": "7",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 7:1–24",
       "focus": [
         "7:2–3",
         "7:11",
-        "7:16"
+        "7:16",
+        "7:21–22"
       ],
       "themes": [
         "創造秩序逆轉",
@@ -3395,7 +3404,8 @@
       "arguments": [
         "數量與入舟方式是兩個問題",
         "比較兩次入舟、兩套時間敘述，保留張力",
-        "關門後仍要讀門外的消亡"
+        "關門後仍要讀門外的消亡",
+        "7:8–9 同時分潔淨與成對。7:21–22 明列人的位置，不能從死亡名單重構逐一罪責。"
       ],
       "connections": [
         [
@@ -3405,6 +3415,10 @@
         [
           "路 13:1–5",
           "拒絕比較死者罪責，向在場的人呼籲悔改"
+        ],
+        [
+          "創 6:12、19，9:11",
+          "死亡者的範圍可以確定，與誰敗壞道路分開。"
         ]
       ],
       "debates": [
@@ -3420,7 +3434,7 @@
           "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP828358.jpg",
           "title": "版畫中右邊有人攀上高地，左邊的人和動物被水淹沒，方舟在遠處",
           "credit": "Crispijn de Passe the Elder · 1612 年雕版畫 · The Met 2012.136.714.4 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/414788",
+          "url": "https://www.metmuseum.org/art/collection/search/414788",
           "reading": "先看畫面右邊相依的人，再找方舟。[5] 四百多年前的畫家把哪些經文一筆帶過的事放到近處？這是後世讀者的想像。",
           "license": "Crispijn de Passe the Elder · 1612 年雕版畫 · The Met 2012.136.714.4 · 公有領域"
         }
@@ -3455,6 +3469,21 @@
           "number": 6,
           "label": "《中文標準譯本》創 8，水退、方舟停下與獻祭",
           "url": "https://www.bible.com/zh-TW/bible/312/GEN.8.CSBT"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 創 7:21，凡有血肉與死亡的動詞",
+          "url": "https://biblehub.com/text/genesis/7-21.htm"
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · 創 7:22，乾地、鼻孔與氣息",
+          "url": "https://biblehub.com/text/genesis/7-22.htm"
+        },
+        {
+          "number": 9,
+          "label": "《中文標準譯本》路 13:1–5，耶穌兩度反問",
+          "url": "https://www.bible.com/bible/312/LUK.13.CSBT"
         }
       ],
       "translations": {
@@ -3468,7 +3497,7 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.7.CNV"
         ]
       },
-      "translationNote": "第 11 節三本同用「裂開」和「敞開」，到第 16 節卻讓我們站在不同位置看。《中文標準譯本》說「在挪亞後面關上了門」，跟着挪亞走進去。《和合本修訂版》說「把他關在方舟裏」，突出他身處其中。《新譯本》說「把方舟關起來」，整艘船進入視野。三本都由耶和華作主語。",
+      "translationNote": "第 11 節三本同用「裂開」和「敞開」，到第 16 節卻讓我們站在不同位置看。《中文標準譯本》說「在挪亞後面關上了門」，跟着挪亞走進去。《和合本修訂版》說「把他關在方舟裏」，突出他身處其中。《新譯本》說「把方舟關起來」，整艘船進入視野。三本都由耶和華作主語。 到第 21 節，《中文標準譯本》和《和合本修訂版》仍可看到「血肉」，《新譯本》改用「生命」。三本都把人放在名單末尾。在這串名字中，人與飛鳥走獸有甚麼共同之處？[3][7][8]",
       "followUp": [
         "總審接 8:1–4、20，對讀時間詞與祭物，留意第 28 日有否重複。"
       ]
