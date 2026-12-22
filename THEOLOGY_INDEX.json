@@ -4224,7 +4224,7 @@
       "day": 27,
       "range": "11:10–26",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 11:10–26",
       "focus": [
         "11:10–12",
@@ -4256,7 +4256,8 @@
       "arguments": [
         "兩節一代，與第五章相比缺少合計死亡句",
         "兩個拿鶴、希伯兩支須按上下代辨認",
-        "三子重列後加上羅得，先報哈蘭去世"
+        "三子重列後加上羅得，先報哈蘭去世",
+        "創 11:11–17 的死亡句在 NETS 所譯希臘文本反覆出現，文學觀察要交代底本。"
       ],
       "connections": [
         [
@@ -4274,6 +4275,10 @@
         [
           "創 12:3",
           "一家和萬族"
+        ],
+        [
+          "創 11:26、12:4",
+          "三子排列不能單獨證明亞伯蘭生年。"
         ]
       ],
       "debates": [
@@ -4281,14 +4286,14 @@
         "並列不保證出生次序"
       ],
       "applications": [
-        "相簿的稱謂與口述資料來源"
+        "從收檔者的分工重聽飯堂的由來，讓被集體稱呼略過的人說話。"
       ],
       "images": [
         {
           "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-15175-001.jpg",
           "title": "右邊是帶紋瑪瑙滾印，左邊是現代印痕，兩位女神分立在銘文兩旁",
           "credit": "The Met 47.115.1 · 美索不達米亞，相傳來自迪爾巴特 · 約公元前 17–16 世紀 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324031",
+          "url": "https://www.metmuseum.org/art/collection/search/324031",
           "reading": "古物是右邊高 2.9 厘米的滾印。左邊是今天用它滾壓出來的圖文。試在兩個人像中間找出三行文字。[5]",
           "license": "The Met 47.115.1 · 美索不達米亞，相傳來自迪爾巴特 · 約公元前 17–16 世紀 · 公有領域"
         }
@@ -4296,13 +4301,13 @@
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 5:30–32、10:21–30、11:10–27，原文及詞形",
+          "label": "Open Scriptures｜創 5:28–32、10:21–30、11:10–32、12:4，原文及詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
           "number": 2,
-          "label": "USCCB｜創 11:10–26、12、27 註，家譜結構、年數及該南",
-          "url": "https://bible.usccb.org/bible/genesis/11"
+          "label": "Robert J. V. Hiebert 英譯｜NETS《七十士譯本》創 11:10–17，PDF 第 12 頁，該南、年數與死亡句",
+          "url": "https://ccat.sas.upenn.edu/nets/edition/01-gen-nets.pdf#page=12"
         },
         {
           "number": 3,
@@ -4322,7 +4327,7 @@
         {
           "number": 6,
           "label": "《中文標準譯本》｜創 10:21–30，希伯兩支",
-          "url": "https://www.bible.com/zh-TW/bible/312/GEN.10.CSBT"
+          "url": "https://www.bible.com/bible/312/GEN.10.CSBT"
         }
       ],
       "translations": {
@@ -4338,7 +4343,7 @@
       },
       "translationNote": "第 10、27 節《中文標準譯本》兩次用「譜系」，《和合本修訂版》和《新譯本》都用「後代」。三本保留了兩個段落相同的起筆。第 11 節原文 בָּנִים וּבָנוֹת（bānîm ûḇānôṯ）是兒子和女兒。《和合本修訂版》寫「生兒育女」，另兩本寫「生了其他的兒女」，讓人一讀就知道，除了上節點名的兒子，家中還有別的孩子。第 26、27 節《中文標準譯本》的「塔拉」就是其餘兩本的「他拉」。",
       "followUp": [
-        "次輪連讀第 49、50 日，核親屬關係、譯名與離鄉的年歲。"
+        "C 對讀第 49 日兩個拿鶴及第 50 日離開哈蘭的次序與徒 7。"
       ]
     },
     "28": {
