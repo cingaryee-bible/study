@@ -9239,6 +9239,290 @@
       "followUp": [
         "保留內容提示。對讀 ID 68、創 39、49，勿以保護或祝福認可報復。"
       ]
+    },
+    "68": {
+      "id": 68,
+      "book": "創世記",
+      "day": 117,
+      "range": "35",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 35",
+      "focus": [
+        "35:8",
+        "35:14",
+        "35:18–20",
+        "35:22–26"
+      ],
+      "themes": [
+        "同在與歸回",
+        "賜名與立約",
+        "家族的哀哭",
+        "長子的責任"
+      ],
+      "words": [
+        [
+          "מַצֵּבָה",
+          "maṣṣēḇāh",
+          "創 35:14、20",
+          "立起來的柱石"
+        ],
+        [
+          "בֶּן־אוֹנִי ／ בִנְיָמִין",
+          "ben-ʾônî ／ ḇinyāmîn",
+          "創 35:18",
+          "便俄尼／便雅憫"
+        ]
+      ],
+      "history": [
+        "乳母、接生者及命名",
+        "奠祭與墓碑",
+        "按母親編排的家譜"
+      ],
+      "arguments": [
+        "由單數命令到全家上行",
+        "兩樹及兩柱分辨家族記憶",
+        "再得名後同節仍有以色列和雅各",
+        "聽見後列長子，留到 49 章發言"
+      ],
+      "connections": [
+        [
+          "代上 5:1–2",
+          "出生、名分與領袖分開"
+        ],
+        [
+          "創 17、28、32",
+          "更名與應許"
+        ],
+        [
+          "創 24:59、30:24、48:3–7",
+          "乳母、拉結與再敘往事"
+        ]
+      ],
+      "debates": [
+        "伯特利、賜名並行傳統",
+        "出生地總括不合便雅憫敘事",
+        "希臘古譯有看為惡，兩者均無辟拉反應"
+      ],
+      "applications": [
+        "家族相簿",
+        "照顧者姓名與共同追憶"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/gr/web-large/DP330006.jpg",
+          "title": "彩繪墓碑上仍可隱約看見兩旁有人扶着中間的產婦",
+          "credit": "希臘文化 · 希臘化時期早期 · 公元前四世紀末至前三世紀初 · 彩繪石灰岩 · The Met 04.17.1 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/247106",
+          "reading": "館方辨認出兩旁各有一人扶着產婦。這是另一個時代和文化紀念死者的方式。創世記沒有描述拉結墓碑的樣式，卻留下接生婆說過的話。那句話讓你聽見拉結哪一個舊願望？[7][8]",
+          "license": "希臘文化 · 希臘化時期早期 · 公元前四世紀末至前三世紀初 · 彩繪石灰岩 · The Met 04.17.1 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 35 希伯來文及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 35，經文與譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+35&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle｜Cambridge Bible for Schools and Colleges，創 35 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/35.htm"
+        },
+        {
+          "number": 4,
+          "label": "七十士譯本｜Swete 編，Bible Hub所列創 35:21 下半，對應中文 35:22 上半",
+          "url": "https://biblehub.com/sepd/genesis/35.htm"
+        },
+        {
+          "number": 5,
+          "label": "Shani Tzoref｜Did Reuben Lie with Bilhah?，創世記與歷代志的記述及後世詮釋",
+          "url": "https://thetorah.com/article/did-reuben-lie-with-bilhah-yes-no-we-dont-talk-about-it"
+        },
+        {
+          "number": 6,
+          "label": "《中文標準譯本》｜代上 5:1–2，長子名分和領袖分屬兩家",
+          "url": "https://www.bible.com/zh-TW/bible/312/1CH.5.CSBT"
+        },
+        {
+          "number": 7,
+          "label": "The Met｜Painted limestone funerary stele with a woman in childbirth，04.17.1",
+          "url": "https://www.metmuseum.org/art/collection/search/247106"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》｜創 30:22–24，拉結給約瑟起名時的盼望",
+          "url": "https://www.bible.com/zh-TW/bible/2625/GEN.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.35.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.35.CNV"
+        ]
+      },
+      "translationNote": "第 18 節，《中文標準譯本》說「靈魂快要出竅」，《和合本修訂版》說「還有一口氣」，《新譯本》說「正要斷氣」。בְּצֵאת נַפְשָׁהּ（bəṣēʾṯ nap̄šāh）描寫生命離去，緊接着說她將死。三本都讓人聽見她在生命最後一刻替孩子起名，單憑「出竅」一詞無法建立一套身體與靈魂的理論。第 20 節，《和合本修訂版》改用「碑」，《中文標準譯本》用「石柱」，《新譯本》用「柱子」。後兩本較容易看出第 14 節和這裏用的是同一個名詞。[1][2]",
+      "followUp": [
+        "創 48–49 核回溯及長子。勿以脫險判定屠殺正當。"
+      ]
+    },
+    "69": {
+      "id": 69,
+      "book": "創世記",
+      "day": 118,
+      "range": "36",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 36",
+      "focus": [
+        "36:8–9",
+        "36:24",
+        "36:31–32",
+        "36:39"
+      ],
+      "themes": [
+        "兩國與手足",
+        "鄰族的土地",
+        "王權與時間"
+      ],
+      "words": [
+        [
+          "עֵשָׂו הוּא אֱדוֹם ／ אֲבִי אֱדוֹם",
+          "ʿēśāw hûʾ ʾĕḏôm ／ ʾăḇî ʾĕḏôm",
+          "創 36:8–9、43",
+          "以掃就是以東／以東的始祖"
+        ],
+        [
+          "וַיִּמְלֹךְ תַּחְתָּיו",
+          "wayyimlōḵ taḥtāw",
+          "創 36:33–39",
+          "接替他作王"
+        ],
+        [
+          "הַיֵּמִם",
+          "hayyēmim",
+          "創 36:24",
+          "常譯溫泉，語義未定"
+        ],
+        [
+          "מֶלֶךְ",
+          "meleḵ",
+          "創 36:31",
+          "王"
+        ]
+      ],
+      "history": [
+        "畜牧生計與分居",
+        "宗族領袖、何利居民、八王序列",
+        "巴比倫王室工程銘文對照"
+      ],
+      "arguments": [
+        "提幔由家族讀到地域",
+        "搬往西珥與前文的回敘問題",
+        "王位七次交替無明言父子相傳",
+        "末王妻族與以掃妻名對讀"
+      ],
+      "connections": [
+        [
+          "申 2:4–12",
+          "尊重以東地界及何利人被逐"
+        ],
+        [
+          "代上 1:35–54",
+          "末王異名與死訊"
+        ],
+        [
+          "創 13、25、35",
+          "分地、兩國與君王"
+        ]
+      ],
+      "debates": [
+        "異名或不同來源的妻子名單",
+        "溫泉含義未定",
+        "哈達爾或哈達",
+        "王政回望和伊本以斯拉讀法"
+      ],
+      "applications": [
+        "香港舊區口述歷史",
+        "居住權與資源界線"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP360616.jpg",
+          "title": "一枚橫放的泥圓柱，表面密布楔形文字",
+          "credit": "新巴比倫 · 約公元前 604–562 年 · 美索不達米亞，或出自巴比倫 · The Met 86.11.60 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321676",
+          "reading": "尼布甲尼撒二世的銘文記錄修築巴比倫外城牆的工程，與以東王表屬不同地區、不同文類。回到第 32–39 節，哪位王除了名字和城邑，還有一場戰事留在名單上？[7]",
+          "license": "新巴比倫 · 約公元前 604–562 年 · 美索不達米亞，或出自巴比倫 · The Met 86.11.60 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 36 希伯來文及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 36，經文與譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle｜Cambridge Bible for Schools and Colleges，創 36 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/36.htm"
+        },
+        {
+          "number": 4,
+          "label": "Reuven Chaim Klein｜Did Esau Marry 3, 4, 5, or 6 Women?，猶太註釋家對不同名單的處理",
+          "url": "https://thetorah.com/article/did-esau-marry-3-4-5-or-6-women"
+        },
+        {
+          "number": 5,
+          "label": "Zev Farber｜Edomite Kings List: Is It Post-Mosaic?，36:31 的敘事時間和成書爭論",
+          "url": "https://thetorah.com/article/edomite-kings-list-is-it-post-mosaic"
+        },
+        {
+          "number": 6,
+          "label": "《和合本修訂版》｜代上 1:35–54，對讀末王的名字、城名及死訊",
+          "url": "https://www.bible.com/zh-TW/bible/2625/1CH.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 7,
+          "label": "The Met｜Nebuchadnezzar II，巴比倫外城牆工程銘文，86.11.60",
+          "url": "https://www.metmuseum.org/art/collection/search/321676"
+        },
+        {
+          "number": 8,
+          "label": "《中文標準譯本》｜申 2:4–12，兄弟的地界及何利人的遭遇",
+          "url": "https://www.bible.com/zh-TW/bible/312/DEU.2.CSBT"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.36.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.36.CNV"
+        ]
+      },
+      "translationNote": "第 24 節，三本都說亞拿在曠野發現「溫泉」。原文 הַיֵּמִם（hayyēmim）意思難定，拉丁古譯指熱水，敘利亞古譯只說水。三本一致仍有待解之處。第 39 節則相反，《中文標準譯本》和《和合本修訂版》作「哈達爾」，《新譯本》作「哈達」。《和合本修訂版》註腳提醒有古卷採後者。多數馬索拉抄本末字母是 ר，另有抄本作 ד。代上 1:50–51 也作「哈達」，還補上他的死訊。這裏的差別牽涉底本，別急着把兩個名字算成兩位王。[1][2][6]",
+      "followUp": [
+        "申 2、代上 1、俄巴底亞書對讀；分清以掃、以東、何利人。"
+      ]
     }
   }
 }
