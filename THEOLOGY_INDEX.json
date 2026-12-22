@@ -713,7 +713,7 @@
       "day": 5,
       "range": "1:14–19",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 1:14–19",
       "focus": [
         "1:14–18"
@@ -748,7 +748,8 @@
       ],
       "arguments": [
         "第 16 節星辰同受「造」支配。第 15、17 節重複照亮大地。",
-        "分光暗由第一日神的行動成為第四日光體的任務。與人的治理用不同動詞。"
+        "分光暗由第一日神的行動成為第四日光體的任務。與人的治理用不同動詞。",
+        "三譯同補又造了，星辰在原文受同一個造字支配。"
       ],
       "connections": [
         [
@@ -760,8 +761,8 @@
           "指定聚會日期有別於推算曆法。"
         ],
         [
-          "詩 148:3–5、11",
-          "太陽和君王同應邀讚美。"
+          "詩 148:3–13",
+          "兩段呼召及理由。從天上眾星到地上海獸、君王和老少。"
         ]
       ],
       "debates": [
@@ -769,15 +770,15 @@
         "季節、節令、節期的語義與限度。"
       ],
       "applications": [
-        "堂會周年聚會",
-        "還未獲邀參與決定的長者"
+        "堂慶如何記住義工，也一起向上帝說話",
+        "入夜與詩人同聲讚美"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/ss1991_368_1.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/327455/687569/main-image",
           "title": "左為赤鐵礦圓筒印章，右為現代滾印，可見獻禮者和多個站立的人物",
           "credit": "大都會藝術博物館 1991.368.1，兩河流域或敘利亞，公有領域。",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/327455",
+          "url": "https://www.metmuseum.org/art/collection/search/327455",
           "reading": "找出兩個相向而立的人物。館方辨認出一人帶來有角的動物，另一位手中拿着鋸子。若不熟悉這個故事，你會想到這幅圖跟太陽有關嗎？",
           "license": "大都會藝術博物館 1991.368.1，兩河流域或敘利亞，公有領域。"
         }
@@ -827,6 +828,21 @@
           "number": 9,
           "label": "Bible Hub · 利 23:2，耶和華的節期",
           "url": "https://biblehub.com/text/leviticus/23-2.htm"
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub · 創 1:16，一個動詞與眾星",
+          "url": "https://biblehub.com/text/genesis/1-16.htm"
+        },
+        {
+          "number": 11,
+          "label": "《中文標準譯本》詩 148，兩次呼召及其理由",
+          "url": "https://www.bible.com/zh-CN/bible/312/PSA.148.CSBT"
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 詩 148:13，讚美誰的名",
+          "url": "https://biblehub.com/text/psalms/148-13.htm"
         }
       ],
       "translations": {
@@ -842,7 +858,7 @@
       },
       "translationNote": "第 14 節，《中文標準譯本》和《新譯本》用「節令」，《和合本修訂版》用「季節」，後者較容易令人想到四季。再看三次出現的 רָקִיעַ（rāqîaʿ）。前兩本在第 14、15、17 節都保留「穹蒼」，和修依次用「天上」「天空」「天空」。和修讀來自然，另外兩本則讓我們一眼認出，第二日分開水的穹蒼，到了第四日有了新的用途。[1][2][4]",
       "followUp": [
-        "與 ID 3 和 7 對讀分開、管理的主語和用詞，發佈前複試館方解說。"
+        "與第 133 日共用一印，第 5 日看太陽神和受造日月，133 日看印信辨認。另查 ID 43、92 替代圖。"
       ]
     },
     "6": {
