@@ -9768,11 +9768,12 @@
       "day": 116,
       "range": "34",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 34",
       "focus": [
         "34:1–3",
-        "34:7",
+        "34:5–7",
+        "34:13",
         "34:25–27",
         "34:31"
       ],
@@ -9809,7 +9810,8 @@
       "arguments": [
         "想見人與被看見，雅各沉默與底拿沒有引語有別",
         "財物歸誰的逆轉",
-        "分開兩人殺戮和眾子掠奪，記得被擄婦孺"
+        "分開兩人殺戮和眾子掠奪，記得被擄婦孺",
+        "示劍對底拿說的話沒有引錄，向父親索婚卻有。34:5、13 與 27 同根單複數，35:5 免遭追趕須與 49:5–7 並讀。"
       ],
       "connections": [
         [
@@ -9832,7 +9834,8 @@
       "debates": [
         "凌辱的語義、強暴的情境判斷與同意不可混淆",
         "27 節複數不能推斷全城參與",
-        "Frankel 編修說為重構"
+        "Frankel 編修說為重構",
+        "第 26 節才交代底拿位置，區分編修重構與現存敘事的閱讀效果。"
       ],
       "applications": [
         "代禱私隱",
@@ -9840,10 +9843,10 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/VS86.11.464X.JPG",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321837/699818/main-image",
           "title": "一塊中間留有接縫、刻着楔形文字的泥版殘片",
           "credit": "美索不達米亞 · 約公元前五世紀末 · 泥版 · The Met 86.11.464a, b · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321837",
+          "url": "https://www.metmuseum.org/art/collection/search/321837",
           "reading": "館方未能確定這就是嫁妝協議。即使是，嫁妝和第 12 節男方向女家提出的聘金也有分別。這件異地材料提醒我們，記錄財物安排與聽見當事人的意願，相隔多遠？[3][7]",
           "license": "美索不達米亞 · 約公元前五世紀末 · 泥版 · The Met 86.11.464a, b · 公有領域"
         }
@@ -9851,7 +9854,7 @@
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 34 與創 27:35–36 的原文和詞形",
+          "label": "Open Scriptures｜創 17、27:35–36、34、35:5、49:5–7 的原文和詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -9871,7 +9874,7 @@
         },
         {
           "number": 5,
-          "label": "Alison L. Joseph｜Who Is the Victim in the Dinah Story?，家族視角及底拿的聲音",
+          "label": "Alison L. Joseph｜Who Is the Victim in the Dinah Story?，家族視角及底拿的聲音，參「Ambiguity of the Sex Act」及註 19",
           "url": "https://thetorah.com/article/who-is-the-victim-in-the-dinah-story"
         },
         {
@@ -9901,7 +9904,7 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.34.CNV"
         ]
       },
-      "translationNote": "第 2 節，《中文標準譯本》作「抓住她，與她同睡，玷辱了她」，《和合本修訂版》作「拉住她，與她同寢，玷辱了她」。《新譯本》直接用「強姦」說明它怎樣理解這連串動作。到第 27 節，原文「玷污」變為複數，沒有寫明主語。《中文標準譯本》補出「那城的人」，另外兩本用被動的「受」或「被」。前者讀來像是全城都犯了罪。回到第 2 節，敘述者點名行事的是誰？第 27 節的複數不足以證明城中每個人都參與了侵犯。[1][2]",
+      "translationNote": "第 2 節，《中文標準譯本》作「抓住她，與她同睡，玷辱了她」，《和合本修訂版》作「拉住她，與她同寢，玷辱了她」。《新譯本》直接用「強姦」說明它怎樣理解這連串動作。第 5 和 13 節說「玷污」都用單數，到第 27 節，同一動詞卻換成複數，沒有另寫主語。《中文標準譯本》補出「那城的人」，另外兩本用被動的「受」或「被」。前者讀來像是全城都犯了罪。回到第 2 節，敘述者點名行事的是誰？第 27 節的複數不足以證明城中每個人都參與了侵犯。[1][2]",
       "followUp": [
         "保留內容提示。對讀 ID 68、創 39、49，勿以保護或祝福認可報復。"
       ]
