@@ -13108,7 +13108,7 @@
       "day": 152,
       "range": "49:1–28",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 49:1–28",
       "focus": [
         "49:5–10",
@@ -13147,7 +13147,8 @@
       "arguments": [
         "咒怒氣與散居的不同受詞",
         "猶大與約瑟兩段及第 18 節轉向",
-        "十二子與支派"
+        "十二子與支派",
+        "但與斷案、迦得與襲擊的音響框住呼求。48:15 牧養我到 49:24 以色列的牧者。"
       ],
       "connections": [
         [
@@ -13166,7 +13167,8 @@
       "debates": [
         "細羅三方向和古譯",
         "樹枝或野驢",
-        "不能倒讀後來傳統"
+        "不能倒讀後來傳統",
+        "49:24 古希臘本無牧者，區分 49:10 原句、昆蘭解讀與啟 5。"
       ],
       "applications": [
         "歡送辭與被遺漏的人"
@@ -13176,15 +13178,15 @@
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/327455/687569/main-image",
           "title": "左為赤鐵礦圓筒印，右為現代滾印，可見牛人和獅人",
           "credit": "The Met · 1991.368.1 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/327455",
+          "url": "https://www.metmuseum.org/art/collection/search/327455",
           "reading": "第 133 日看印如何辨認物主。這次看館方稱為牛人和獅人的複合形象，再看詩裏的獅子如何蹲伏。兩者用不同方法把人與動物連起來。印上的人物不能用來辨認各支派。[4]",
-          "license": "公有領域"
+          "license": "The Met · 1991.368.1 · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures · 創 49:1–28 原文與詞形",
+          "label": "Open Scriptures · 創 30:6、48:15、49:1–28 原文與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -13204,7 +13206,7 @@
         },
         {
           "number": 5,
-          "label": "Swete 七十士譯本 · 創 49:10，為他存留的事物",
+          "label": "Swete 七十士譯本 · 創 49:10、24，存留之物及與希伯來文不同的末行",
           "url": "https://biblehub.com/sepd/genesis/49.htm"
         }
       ],
