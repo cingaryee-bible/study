@@ -18793,6 +18793,221 @@
           "url": "https://www.bible.com/zh-TW/bible/40/MRK.16.CNV"
         }
       ]
+    },
+    "10100": {
+      "id": 10100,
+      "day": 101,
+      "book": "馬可福音",
+      "kind": "書卷總結",
+      "revision": 3,
+      "range": "馬可福音 1:9–15、馬可福音 8:27–38、馬可福音 9:2–10、馬可福音 15:33–41、馬可福音 16:1–8",
+      "passage": "可 1:9–15、8:27–38、9:2–10、15:33–41、16:1–8",
+      "focus": [
+        "1:10–11、15",
+        "8:29、31–33",
+        "9:7",
+        "15:38–39",
+        "16:6–8"
+      ],
+      "words": [
+        [
+          "ἀκούετε",
+          "akouete",
+          "可 9:7",
+          "你們要聽"
+        ],
+        [
+          "ἐσχίσθη",
+          "eschisthē",
+          "可 15:38",
+          "裂開了"
+        ],
+        [
+          "ὄψεσθε",
+          "opsesthe",
+          "可 16:7",
+          "你們將看見"
+        ]
+      ],
+      "themes": [
+        "愛子與聆聽",
+        "神國與接待",
+        "跟隨與重聚"
+      ],
+      "history": [
+        "羅馬刑場的王號、孩子在門徒中間與中世紀巴黎聖像各有處境"
+      ],
+      "arguments": [
+        "約旦河的第二人稱變成山上的第三人稱與複數命令，殿幔裂開後讓百夫長的話接上卷首。",
+        "9:36 與 10:16 兩次抱起孩子，把接待的教導帶到門徒實際攔阻人的一刻。",
+        "14:62、16:7 同一將來式有不同聽眾。重讀 8:29、14:71、16:7，彼得從說話者成為收信者。"
+      ],
+      "connections": [
+        [
+          "馬可福音 10:35–45",
+          "把兩兄弟的請求，與耶穌說明自己來意的話分開讀。若要用一個動詞向人介紹這位王，你會選哪一個？"
+        ],
+        [
+          "馬可福音 4:35–41",
+          "這次再聽風浪平靜後的那句問話。若可以給當晚船上的門徒講一段後來的故事，你會選哪一段？"
+        ],
+        [
+          "創世記 25:19–34",
+          "第 102 日，創世記第 53 段。由門徒爭大轉到兩兄弟的長幼與長子名分，不把兩段人物等同。"
+        ]
+      ],
+      "debates": [
+        "分辨百夫長當時所知與讀者所聽，區分 16:8 與長結語的敘事"
+      ],
+      "applications": [
+        "分工時聽見被擋在外的人，重讀導論筆記，銜接創 25:19–34"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/466045/1637132/main-image",
+          "title": "被釘十字架的基督｜法國巴黎製，象牙圓雕，尚有彩繪痕跡，約 1260–1280 年。大都會藝術博物館 1978.521.3",
+          "collection": "https://www.metmuseum.org/art/collection/search/466045",
+          "rights": "The Met · Public Domain",
+          "note": "雕像雙臂及部分腿部已失。把這件後世的默想作品跟導論中馬可執筆的版畫並看。由卷首的稱呼走到十字架下，哪一把聲音令你重新理解這卷福音書？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》· 馬可福音第 1 章及譯註",
+          "url": "https://wd.bible/bible/mrk.1.csbt"
+        },
+        {
+          "number": 2,
+          "label": "《中文標準譯本》· 馬可福音第 9 章及譯註",
+          "url": "https://wd.bible/bible/mrk.9.csbt"
+        },
+        {
+          "number": 3,
+          "label": "《中文標準譯本》· 馬可福音第 8 章及譯註",
+          "url": "https://wd.bible/bible/mrk.8.csbt"
+        },
+        {
+          "number": 4,
+          "label": "USCCB · 馬可福音第 15 章及註釋",
+          "url": "https://bible.usccb.org/bible/mark/15"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 可 9:7 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/text/mark/9-7.htm"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 可 15:38 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/text/mark/15-38.htm"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 可 1:10 希臘文逐詞及形態對照",
+          "url": "https://biblehub.com/text/mark/1-10.htm"
+        },
+        {
+          "number": 8,
+          "label": "《中文標準譯本》· 馬可福音第 16 章及譯註",
+          "url": "https://wd.bible/bible/mrk.16.csbt"
+        },
+        {
+          "number": 9,
+          "label": "Paul S. Berge，Kristofer Phan Coffman 修訂，Outline of Mark · Enter the Bible，第 3 部分三組受難預告",
+          "url": "https://enterthebible.org/courses/mark/lessons/outline-of-mark/"
+        },
+        {
+          "number": 10,
+          "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+        },
+        {
+          "number": 11,
+          "label": "《中文標準譯本》可 1，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.1.CSBT"
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版（神版）》可 1，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 13,
+          "label": "《新譯本》可 1，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.1.CNV"
+        },
+        {
+          "number": 14,
+          "label": "《中文標準譯本》可 8，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.8.CSBT"
+        },
+        {
+          "number": 15,
+          "label": "《和合本修訂版（神版）》可 8，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 16,
+          "label": "《新譯本》可 8，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.8.CNV"
+        },
+        {
+          "number": 17,
+          "label": "《中文標準譯本》可 9，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.9.CSBT"
+        },
+        {
+          "number": 18,
+          "label": "《和合本修訂版（神版）》可 9，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 19,
+          "label": "《新譯本》可 9，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.9.CNV"
+        },
+        {
+          "number": 20,
+          "label": "《中文標準譯本》可 15，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.15.CSBT"
+        },
+        {
+          "number": 21,
+          "label": "《和合本修訂版（神版）》可 15，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 22,
+          "label": "《新譯本》可 15，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.15.CNV"
+        },
+        {
+          "number": 23,
+          "label": "《中文標準譯本》可 16，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.16.CSBT"
+        },
+        {
+          "number": 24,
+          "label": "《和合本修訂版（神版）》可 16，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 25,
+          "label": "《新譯本》可 16，正文與譯註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.16.CNV"
+        },
+        {
+          "number": 26,
+          "label": "《和合本修訂版》可 10:13–16，小孩與神國",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 27,
+          "label": "《和合本修訂版》可 14:62、71，兩次答話",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        }
+      ]
     }
   }
 }
