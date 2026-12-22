@@ -54,6 +54,13 @@ for(const [i,l] of all.entries()){
    assert.equal(lesson(l.id).title,l.title)
    assert(html.includes('三譯本對讀'))
    assert.equal(l.gen,l.no)
+   assert(html.includes('第 '+l.no+' 段 · '+l.kind))
+   const jump={28:29,29:28,52:53,53:52,70:71,71:70}[l.id]
+   if(jump){
+    const parallel=by(jump)
+    assert(html.includes('創世記第 '+parallel.no+' 段 · Day '+parallel.day+'　›'))
+    assert(html.includes('data-a="read:'+jump+'"'))
+   }
  }else if(!l.refs.length)assert(l.review||topics[l.title]||l.kind==="歷史文化專題"&&lesson(l.id).sections.length===2,l.name)
  for(const [,k,a,b,end] of l.refs){
   assert(html.includes('312/'+k.replace('/','.')+'.CSBT'),k)
