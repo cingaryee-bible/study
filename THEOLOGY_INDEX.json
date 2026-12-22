@@ -13364,7 +13364,7 @@
       "day": 154,
       "range": "50:15–26",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 50:15–26",
       "focus": [
         "50:15–17",
@@ -13402,7 +13402,8 @@
       "arguments": [
         "兩次不要怕",
         "同根不同主語和目的",
-        "上帝帶人、後人帶骸骨"
+        "上帝帶人、後人帶骸骨",
+        "27:41 懷恨是以掃內心所想，50:15 懷恨是哥哥擔心的可能。歸葬有遺命可查，口信未另錄。"
       ],
       "connections": [
         [
@@ -13421,7 +13422,8 @@
       "debates": [
         "父親口信未另證",
         "沒有逐字宣告饒恕",
-        "不可強加復和"
+        "不可強加復和",
+        "古希臘譯 50:19 屬上帝，希伯來文反問。Odell 從 45 讀饒恕，50 未記兄弟答話。"
       ],
       "applications": [
         "學費與羞辱",
@@ -13432,15 +13434,15 @@
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545123/1081934/main-image",
           "title": "瓦赫木棺側面局部，黃色底上繪有一雙眼睛",
           "credit": "The Met · 20.3.202a, b · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545123",
+          "url": "https://www.metmuseum.org/art/collection/search/545123",
           "reading": "館方指出眼睛繪在木棺左側靠近頭部的位置，上緣另有供物文字。這次先看眼睛，再讀 23 節約瑟生前看見甚麼。創世記沒有描寫他的棺木有這樣的圖案。[4]",
-          "license": "公有領域"
+          "license": "The Met · 20.3.202a, b · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures · 創 50:15–26 原文與詞形",
+          "label": "Open Scriptures · 創 27:41、30:2、44:33、50:15–26 原文與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -13462,6 +13464,11 @@
           "number": 5,
           "label": "Swete 七十士譯本 · 創 50:19–21，謀算與餵養",
           "url": "https://biblehub.com/sepd/genesis/50.htm"
+        },
+        {
+          "number": 6,
+          "label": "Margaret Odell · Commentary on Genesis 50:15–21，哥哥們的請求和約瑟的答覆，Working Preacher",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-24/commentary-on-genesis-5015-21-2"
         }
       ],
       "translations": {
@@ -13475,7 +13482,7 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.50.CNV"
         ]
       },
-      "translationNote": "第 20 節《和合本修訂版》兩次用「意思」，最容易聽出同一動詞重複。《中文標準譯本》先說「有意要害我」，再說「在其中有他的美意」，《新譯本》也用「有意」和「有美好的意思在其中」。三本都保留了「害我」。希臘古譯也重複同一個籌劃的動詞，末尾特別說到使許多人得到餵養，和下一節的承諾銜接。這些譯法都沒有把惡事本身稱為善。[1][2][5]",
+      "translationNote": "第 20 節《和合本修訂版》兩次用「意思」，最容易聽出同一動詞重複。《中文標準譯本》先說「有意要害我」，再說「在其中有他的美意」，《新譯本》也用「有意」和「有美好的意思在其中」。三本都保留了「害我」。希臘古譯也重複同一個籌劃的動詞，末尾特別說到使許多人得到餵養，和下一節的承諾銜接。這些譯法都沒有把惡事本身稱為善。[1][2][5] 再回到第 19 節，希伯來文反問自己豈能代替上帝，希臘古譯卻讀作「因為我屬上帝」（τοῦ γὰρ θεοῦ ἐγώ εἰμι）。前者說約瑟不肯坐上哪個位置，後者說他歸誰。兩者都接在「不要怕」之後。[1][5]",
       "followUp": [
         "總結對照 50:24–25 和出 13:19。"
       ]
