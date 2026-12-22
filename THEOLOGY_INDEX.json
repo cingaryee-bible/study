@@ -2563,6 +2563,174 @@
       "followUp": [
         "ID 17、18 對照兩個拉麥、亞伯的名字與求告，稍後檢查太 18 的釋經限度。"
       ]
+    },
+    "17": {
+      "id": 17,
+      "book": "創世記",
+      "day": 17,
+      "range": "創世記 2:15–25、創世記 3:8–24、創世記 4:1–16、23–26",
+      "kind": "整合研讀",
+      "revision": 4,
+      "passage": "創 2:15–25，3:8–24，4:1–16、23–26",
+      "focus": [
+        "2:15",
+        "3:24",
+        "4:9"
+      ],
+      "themes": [
+        "看守與責任",
+        "兄弟的名字與聲音",
+        "聽見與行動"
+      ],
+      "words": [
+        [
+          "וּלְשָׁמְרָהּ / לִשְׁמֹר",
+          "ûləšomrāh / lišmōr",
+          "創 2:15、3:24",
+          "為要看守"
+        ],
+        [
+          "הֲשֹׁמֵר אָחִי אָנֹכִי",
+          "hăšōmēr ʾāḥî ʾānōḵî",
+          "創 4:9",
+          "看守我兄弟的人，難道是我嗎？"
+        ],
+        [
+          "רֹעֵה צֹאן",
+          "rōʿēh ṣōʾn",
+          "創 4:2",
+          "牧羊的人"
+        ]
+      ],
+      "history": [
+        "烏爾第三王朝 Dugga 泥版帳目 11.217.3，羊隻交易與日期。",
+        "鄰人受託看管牲畜的律例，和帳目屬不同體裁。"
+      ],
+      "arguments": [
+        "兩次問所在，第一次所尋的人回答，第二次由血作證。",
+        "看守從兩處表示目的的動詞到分詞反問，牧羊另用一詞。",
+        "該隱和拉麥各有說出的名字，母親在下一個孩子出生時再次提及亞伯。"
+      ],
+      "connections": [
+        [
+          "出 22:10–13（希伯來文 22:9–12）",
+          "受託、無人目擊與交代的責任，不能據此斷該隱的案。"
+        ],
+        [
+          "約壹 3:11–18",
+          "從該隱到為有需要的弟兄付出財物。"
+        ],
+        [
+          "創 5:1–3",
+          "家譜續寫塞特的家系，回問導論中兄弟的聲音。"
+        ]
+      ],
+      "debates": [
+        "牧羊與看守的反諷是職業聯想，希伯來動詞不同。",
+        "不可把敘述省略當作人在場沒有說話。"
+      ],
+      "applications": [
+        "教會功課輔導班",
+        "帳目以外尚欠的答覆"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/an/web-large/ME11_217_3.jpg",
+          "title": "長方形泥版上有一行行楔形文字，中間有橫線分隔",
+          "credit": "兩河流域，約公元前 2039 年，泥製。大都會藝術博物館 11.217.3，公有領域。",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322447",
+          "reading": "這是一份可以結算的帳。請沿着一行文字由左至右看。若這一家的記錄只剩下羊群還有多少，第四章裏哪一件最要緊的事反而不會出現在帳上？",
+          "license": "兩河流域，約公元前 2039 年，泥製。大都會藝術博物館 11.217.3，公有領域。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "USCCB · 創 4:2、10–12、25–26，兄弟、土地與塞特",
+          "url": "https://bible.usccb.org/bible/genesis/4"
+        },
+        {
+          "number": 2,
+          "label": "Bible Hub · 創 4:9 希伯來文逐詞及形態對照",
+          "url": "https://biblehub.com/text/genesis/4-9.htm"
+        },
+        {
+          "number": 3,
+          "label": "Open Scriptures · Westminster Leningrad Codex，創世記原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 創 2:15，耕種和看守",
+          "url": "https://biblehub.com/text/genesis/2-15.htm"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 創 3:24，看守道路",
+          "url": "https://biblehub.com/text/genesis/3-24.htm"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 創 4:2，牧羊與耕地",
+          "url": "https://biblehub.com/text/genesis/4-2.htm"
+        },
+        {
+          "number": 7,
+          "label": "Cambridge Bible for Schools and Colleges · 創 4:9，「看守」與牧羊人的反諷",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/4.htm"
+        },
+        {
+          "number": 8,
+          "label": "NET Bible · 創 4:9–10，反問、否認與血的見證",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+4&version=NET"
+        },
+        {
+          "number": 9,
+          "label": "The Met · Cuneiform tablet: balanced account of Dugga，11.217.3，羊隻交易和紀日",
+          "url": "https://www.metmuseum.org/art/collection/search/322447"
+        },
+        {
+          "number": 10,
+          "label": "《中文標準譯本》出 22:10–13，受託照管牲畜的責任",
+          "url": "https://www.bible.com/zh-TW/bible/312/EXO.22.CSBT"
+        },
+        {
+          "number": 11,
+          "label": "Mechon Mamre · 出 22:9–12 希伯來文節號，對應中文 22:10–13",
+          "url": "https://mechon-mamre.org/p/pt/pt0222.htm"
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 創 3:9，問話中的「你」",
+          "url": "https://biblehub.com/text/genesis/3-9.htm"
+        },
+        {
+          "number": 13,
+          "label": "《中文標準譯本》約壹 3:11–18，該隱、弟兄和財物",
+          "url": "https://www.bible.com/zh-TW/bible/312/1JN.3.CSBT"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.2.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.3.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.4.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.2.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.3.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.4.CNV"
+        ]
+      },
+      "translationNote": "同一個希伯來動詞，順着園子、道路、兄弟三處讀，《中文標準譯本》依次是「看守、看守、看守」，《和合本修訂版》是「看管、把守、看守」，《新譯本》是「看守、把守、看守」。第一本容易讓人認出重複的字眼，後兩本用「把守」標出第二次有阻止通行的意思。三本到最後都用問句，同一份責任是否也適用於人，成了該隱的反問。[2][3][4][5]",
+      "followUp": [
+        "全卷總審追蹤兄弟、名字與缺席者，對照猶大代弟和約瑟問父親。"
+      ]
     }
   }
 }
