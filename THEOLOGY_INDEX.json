@@ -6643,7 +6643,7 @@
       "day": 64,
       "range": "21:1–21",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 21:1–21",
       "focus": [
         "21:6–10",
@@ -6688,29 +6688,35 @@
       "arguments": [
         "誰的兒子隨說話人而變",
         "兩個長大與一箭之遙",
-        "希伯來文不具名仍回響上帝聽見"
+        "希伯來文不具名仍回響上帝聽見",
+        "母親放聲哭，兩次明說少年被聽見，使者向母親說話。空水袋從父親交給母親到母親給兒子喝。"
       ],
       "connections": [
         [
           "加 4:21–31",
           "兩約比喻不能補寫第 9 節動作"
+        ],
+        [
+          "創 22:3、11",
+          "清早出發和從天呼喚，危險中的兩個兒子"
         ]
       ],
       "debates": [
         "嬉戲或嘲笑、希臘文補足對象並明寫孩子哭",
-        "第 14 節句法和年歲"
+        "第 14 節句法和年歲",
+        "Swete 21:11 有人名，NETS 英譯未見，不能籠統概括所有古譯。"
       ],
       "applications": [
-        "轉校後的孩子不只活在舊照裏"
+        "重用受助者舊訪問的決定權與成長，保留不公開的選擇"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/eg/web-large/DP350592.jpg",
-          "title": "木製庭園模型，兩旁樹木圍着長方形水池，後方是彩柱門廊",
-          "credit": "The Met · 20.3.13 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544256",
-          "reading": "約公元前 1981–1975 年，木、顏料和銅，1920 年出土於底比斯梅克特拉墓。庭園設計把水留在家門前。埃及人夏甲離開家戶時，帶得走的水只有一皮袋。模型展示的是富有人家的生活理想，並非夏甲的故居。[5]",
-          "license": "The Met · 20.3.13 · 公有領域"
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435962/796243/main-image",
+          "title": "赭色山坡前，夏甲俯身靠近孩子，遠處有一個白色身影",
+          "credit": "Camille Corot · 1835 年 · 布本油畫 · The Met · 38.64 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/435962",
+          "reading": "柯羅畫這片曠野，部分取材自他在法國鄉間的寫生。試找找畫面上兩段距離，夏甲離孩子多遠？白色的身影又離母子多遠？第 16 節用一箭之遙量度母子之間的距離，第 17 節只說使者從天上呼喚。畫家把母子放得很近，讀者卻要聽一位母親說為甚麼要走遠。[5]",
+          "license": "Camille Corot · 1835 年 · 布本油畫 · The Met · 38.64 · 公有領域"
         }
       ],
       "sources": [
@@ -6726,7 +6732,7 @@
         },
         {
           "number": 3,
-          "label": "《七十士譯本》｜創 21:9、11、16–17，希臘文",
+          "label": "Swete 版《七十士譯本》｜創 21:9、11、16–17 希臘文",
           "url": "https://biblehub.com/sepd/genesis/21.htm"
         },
         {
@@ -6736,8 +6742,23 @@
         },
         {
           "number": 5,
-          "label": "The Met｜Model of a Porch and Garden，底比斯，20.3.13",
-          "url": "https://www.metmuseum.org/art/collection/search/544256"
+          "label": "The Met｜Camille Corot，Hagar in the Wilderness，38.64",
+          "url": "https://www.metmuseum.org/art/collection/search/435962"
+        },
+        {
+          "number": 6,
+          "label": "Robert J. V. Hiebert 譯｜NETS，底本說明及創 21:9–17",
+          "url": "https://ccat.sas.upenn.edu/nets/edition/01-gen-nets.pdf#page=18"
+        },
+        {
+          "number": 7,
+          "label": "加 4:29｜希臘文，迫害及當時和如今的對照",
+          "url": "https://biblehub.com/text/galatians/4-29.htm"
+        },
+        {
+          "number": 8,
+          "label": "NET Bible｜加 4:21–31，兩個約和承受產業",
+          "url": "https://www.biblegateway.com/passage/?search=Galatians+4&version=NET"
         }
       ],
       "translations": {
@@ -6753,7 +6774,7 @@
       },
       "translationNote": "第 9 節，《中文標準譯本》寫「在一邊嘲笑」，《和合本修訂版》寫「戲笑」，《新譯本》寫「在嬉戲」。標準譯本旁註還有另一個畫面。希臘古譯寫明 παίζοντα μετὰ Ἰσαάκ（paizonta meta Isaak），跟以撒一起玩。第 16 節三本都跟希伯來文，放聲哭的是夏甲。希臘古譯這裏卻明寫孩子哭。到第 17 節，標準譯本說上帝聽見少年的「哭聲」，另兩本保留「聲音」。原文沒有把孩子發出的聲音寫得更具體。",
       "followUp": [
-        "連讀 16、17、21、22，母子遭遇及兩次從天而來的呼喚。"
+        "C 核兩子與兩次從天呼喚，19:14、21:9 說笑與加 4 迫害的層次。"
       ]
     },
     "45": {
