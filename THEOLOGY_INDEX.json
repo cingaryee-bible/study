@@ -13866,6 +13866,493 @@
           "url": "https://biblehub.com/text/mark/9-7.htm"
         }
       ]
+    },
+    "10030": {
+      "id": 10030,
+      "book": "馬可福音",
+      "day": 30,
+      "range": "1:1–13",
+      "passage": "可 1:1–13",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "focus": [
+        "1:1–13"
+      ],
+      "words": [
+        [
+          "ἐβαπτίσθη",
+          "ebaptisthē",
+          "可 1:9",
+          "他受了洗"
+        ],
+        [
+          "σχιζομένους",
+          "schizomenous",
+          "可 1:10",
+          "正在裂開"
+        ],
+        [
+          "ἐκβάλλει",
+          "ekballei",
+          "可 1:12",
+          "催促他出去"
+        ]
+      ],
+      "themes": [
+        "父稱耶穌為愛子",
+        "為主預備道路",
+        "聖靈催促與撒但試探"
+      ],
+      "history": [
+        "賽 40 安慰被擄者的聲音移到約旦河邊。",
+        "受洗者、施洗者與解鞋帶的身分落差。"
+      ],
+      "arguments": [
+        "從你面前到我以後，從將要施洗到受洗。",
+        "目擊者的主語不等於聽見聲音者的名單。"
+      ],
+      "connections": [
+        [
+          "出 23:20、瑪 3:1、賽 40:1–5",
+          "使者、道路與曠野的發言關係。"
+        ],
+        [
+          "可 9:7、15:38–39",
+          "稱子聲音的受眾與兩次裂開。"
+        ],
+        [
+          "來 4:14–16",
+          "大祭司受試探，使求助有根據。"
+        ]
+      ],
+      "debates": [
+        "可 1:1 有無神的兒子與開始的譯法分開。",
+        "野獸是威脅或受威脅，沒有動作足以裁決。"
+      ],
+      "applications": [
+        "不要求未走完困境的人作得勝見證。"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/338742/770333/main-image",
+          "title": "〈基督受洗〉｜Martin Schongauer，約 1470–1474 年，雕版畫。大都會藝術博物館 28.97.107",
+          "collection": "https://www.metmuseum.org/art/collection/search/338742",
+          "rights": "The Met · Public Domain",
+          "note": "畫面右邊有一位長着翅膀、拿着衣物的天使。馬可在哪裏才提及天使？先找那一節，再回頭看畫家把天使放在哪裏。畫中的安排不等於約旦河邊的目擊記錄。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》可 1，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.1.CSBT"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版（神版）》可 1，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》可 1，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.1.CNV"
+        },
+        {
+          "number": 4,
+          "label": "USCCB，NABRE｜馬可福音第一章，經文與逐節註釋",
+          "url": "https://bible.usccb.org/bible/mark/1"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub｜可 1:2，使者、代詞與先知名字的異讀",
+          "url": "https://biblehub.com/text/mark/1-2.htm"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub｜可 1:3，曠野、呼喊及預備主的道",
+          "url": "https://biblehub.com/text/mark/1-3.htm"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub｜可 1:1，開卷名詞和「神的兒子」異讀",
+          "url": "https://biblehub.com/text/mark/1-1.htm"
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub｜可 1:8，水與聖靈的對比",
+          "url": "https://biblehub.com/text/mark/1-8.htm"
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub｜可 1:9，被動動詞與施事者",
+          "url": "https://biblehub.com/text/mark/1-9.htm"
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub｜可 1:10，看見、裂開、上來與降下",
+          "url": "https://biblehub.com/text/mark/1-10.htm"
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub｜可 15:38，幔子裂開",
+          "url": "https://biblehub.com/text/mark/15-38.htm"
+        },
+        {
+          "number": 12,
+          "label": "David Schnasa Jacobsen，Working Preacher｜Commentary on Mark 1:9–15，A ripped, cosmic baptism",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/first-sunday-in-lent-2/commentary-on-mark-19-15-6"
+        },
+        {
+          "number": 13,
+          "label": "Bible Hub｜可 1:12，聖靈催促",
+          "url": "https://biblehub.com/text/mark/1-12.htm"
+        },
+        {
+          "number": 14,
+          "label": "C. Clifton Black，Working Preacher｜Commentary on Mark 1:9–15，曠野、試探及野獸的兩種可能",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/first-sunday-in-lent-2/commentary-on-mark-19-15-4"
+        },
+        {
+          "number": 15,
+          "label": "Bible Hub｜可 1:39，趕鬼的分詞",
+          "url": "https://biblehub.com/text/mark/1-39.htm"
+        },
+        {
+          "number": 16,
+          "label": "Bible Hub｜可 1:11，第二人稱與喜悅",
+          "url": "https://biblehub.com/text/mark/1-11.htm"
+        },
+        {
+          "number": 17,
+          "label": "Bible Hub｜可 1:13，試探、同在及伺候",
+          "url": "https://biblehub.com/text/mark/1-13.htm"
+        }
+      ]
+    },
+    "10031": {
+      "id": 10031,
+      "book": "馬可福音",
+      "day": 31,
+      "range": "1:14–28",
+      "passage": "可 1:14–28",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "focus": [
+        "1:14–28"
+      ],
+      "words": [
+        [
+          "πεπλήρωται ／ ἤγγικεν",
+          "peplērōtai ／ ēngiken",
+          "可 1:15",
+          "已經滿了 ／ 已經臨近"
+        ],
+        [
+          "ποιήσω ὑμᾶς γενέσθαι",
+          "poiēsō hymas genesthai",
+          "可 1:17",
+          "我要使你們成為"
+        ],
+        [
+          "κατ’ ἐξουσίαν",
+          "kat’ exousian",
+          "可 1:27",
+          "帶着權柄，憑着權柄"
+        ]
+      ],
+      "themes": [
+        "上帝的國臨近",
+        "呼召與家庭生計",
+        "權柄使受困者得釋放"
+      ],
+      "history": [
+        "Hakola 頁 31 從西庇太雇工論家庭經營，收入未詳。",
+        "安息日會堂內對教導的反應。"
+      ],
+      "arguments": [
+        "兩宣告先於兩命令。",
+        "兩次撇下的受詞換了，隨即所修飾的動作也換了。",
+        "稱認、驚訝、跟從三者有別。"
+      ],
+      "connections": [
+        [
+          "王上 19:19–21",
+          "比較工具與家人道別的篇幅。"
+        ],
+        [
+          "可 3:13–15、6:17–18",
+          "同在與差遣，約翰下監的延後解說。"
+        ],
+        [
+          "可 1:29",
+          "跟隨者的家成為下一幕。"
+        ]
+      ],
+      "debates": [
+        "1:27 權柄與教導或命令相連，標點與異讀分開。",
+        "雇工的存在不足以評估兩家財力。"
+      ],
+      "applications": [
+        "把事奉邀請的行政期限與基督的呼召分開，保留商量空間。"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/552467/1110583/main-image",
+          "title": "亞麻繩漁網｜埃及底比斯西岸代爾巴哈里，羅馬時期，可能屬公元一世紀。大都會藝術博物館 25.3.225",
+          "collection": "https://www.metmuseum.org/art/collection/search/552467",
+          "rights": "The Met · Public Domain",
+          "note": "照片裏的網捲成一束，幾條繩斜繞在外。這個樣子離撒網還差哪些工序？試把第 16、19 節的工作分開想。這件埃及出土的漁具只能供比較，看不出加利利漁夫的網目大小。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》可 1，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.1.CSBT"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版（神版）》可 1，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》可 1，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.1.CNV"
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub｜可 1:14，約翰被交出與耶穌宣告",
+          "url": "https://biblehub.com/text/mark/1-14.htm"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub｜可 1:15，兩個完成時與兩個命令",
+          "url": "https://biblehub.com/text/mark/1-15.htm"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub｜可 1:18，撇下網",
+          "url": "https://biblehub.com/text/mark/1-18.htm"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub｜可 1:20，立刻呼召、留下父親及雇工",
+          "url": "https://biblehub.com/text/mark/1-20.htm"
+        },
+        {
+          "number": 8,
+          "label": "Raimo Hakola，Jesus and Poverty in the Context of Imperial and Local Economies in First Century Galilee（2023），頁 30–31，家庭漁業與雇工",
+          "url": "https://helda.helsinki.fi/server/api/core/bitstreams/86188601-0f25-43f5-bb97-349e5383103a/content#page=17"
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub｜可 1:16，漁夫及撒網",
+          "url": "https://biblehub.com/text/mark/1-16.htm"
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub｜可 1:17，使你們成為",
+          "url": "https://biblehub.com/text/mark/1-17.htm"
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub｜可 1:22，教導者的權柄",
+          "url": "https://biblehub.com/text/mark/1-22.htm"
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub｜可 1:27，比較 Nestle 1904、Westcott–Hort 及較長異讀的斷句",
+          "url": "https://biblehub.com/text/mark/1-27.htm"
+        },
+        {
+          "number": 13,
+          "label": "Osvaldo Vena，Working Preacher｜Commentary on Mark 1:21–28，22、27 節的呼應",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/fourth-sunday-after-epiphany-2/commentary-on-mark-121-28-5"
+        },
+        {
+          "number": 14,
+          "label": "USCCB，NABRE｜馬可福音第一章，經文與逐節註釋",
+          "url": "https://bible.usccb.org/bible/mark/1"
+        },
+        {
+          "number": 15,
+          "label": "Bible Hub｜可 1:25，兩個命令",
+          "url": "https://biblehub.com/text/mark/1-25.htm"
+        }
+      ]
+    },
+    "10032": {
+      "id": 10032,
+      "book": "馬可福音",
+      "day": 32,
+      "range": "1:29–45",
+      "passage": "可 1:29–45",
+      "kind": "逐段研讀",
+      "revision": 2,
+      "focus": [
+        "1:29–45"
+      ],
+      "words": [
+        [
+          "διηκόνει",
+          "diēkonei",
+          "可 1:31",
+          "她服事"
+        ],
+        [
+          "ἐξῆλθον",
+          "exēlthon",
+          "可 1:38",
+          "我出來了"
+        ],
+        [
+          "σπλαγχνισθείς ／ ὀργισθείς",
+          "splanchnistheis ／ orgistheis",
+          "可 1:41",
+          "動了慈心 ／ 動了怒氣"
+        ]
+      ],
+      "themes": [
+        "被扶起者成為服事者",
+        "傳道的方向與名聲的代價",
+        "潔淨與重新進入群體"
+      ],
+      "history": [
+        "利 13–14 區別病類、祭司檢查、潔淨及分階段回營。",
+        "日落接安息日會堂，未明言人群的動機。"
+      ],
+      "arguments": [
+        "眾人都找你是一句報告，回去是讀者的補白。",
+        "同一宣講動詞換了主語，兩次置身曠野的主動程度不同。"
+      ],
+      "connections": [
+        [
+          "可 1:13、10:45",
+          "天使、婦人與人子的服事。"
+        ],
+        [
+          "利 14:1–9、王下 5:9–15",
+          "祭司檢查與乃縵盼望的手勢。"
+        ],
+        [
+          "可 2:1–2",
+          "不能公開進城與回到迦百農。"
+        ]
+      ],
+      "debates": [
+        "1:38 出門或交代使命。",
+        "1:40 跪下、1:41 憐憫或憤怒、1:43 嚴厲分開。"
+      ],
+      "applications": [
+        "不將婦人的服事當作病者義務。轉發消息前想想誰的行程會受影響。"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/371732/758309/main-image",
+          "title": "〈百盾版畫〉｜林布蘭，1648 年，蝕刻、雕版及乾刻。大都會藝術博物館 29.107.35",
+          "collection": "https://www.metmuseum.org/art/collection/search/371732",
+          "rights": "The Met · Public Domain",
+          "note": "館方指出，畫家把《馬太福音》十九章的幾幕放在一起。看看左邊抱孩子的人和右邊躺着的人。若改按馬可的時間分成日落、天未亮和消息傳開後三幅畫，哪一幅要先把人群移開？"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "《中文標準譯本》可 1，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.1.CSBT"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版（神版）》可 1，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》可 1，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.1.CNV"
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub｜可 1:31，扶起、退燒及服事",
+          "url": "https://biblehub.com/text/mark/1-31.htm"
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub｜可 1:13，天使伺候",
+          "url": "https://biblehub.com/text/mark/1-13.htm"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub｜可 10:45，人子來服事人",
+          "url": "https://biblehub.com/text/mark/10-45.htm"
+        },
+        {
+          "number": 7,
+          "label": "USCCB，NABRE｜馬可福音第一章，經文與逐節註釋",
+          "url": "https://bible.usccb.org/bible/mark/1"
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub｜可 1:35，清早出去",
+          "url": "https://biblehub.com/text/mark/1-35.htm"
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub｜可 1:38，出來的目的",
+          "url": "https://biblehub.com/text/mark/1-38.htm"
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub｜可 1:39，傳道與趕鬼",
+          "url": "https://biblehub.com/text/mark/1-39.htm"
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub｜可 1:40，若肯與能夠",
+          "url": "https://biblehub.com/text/mark/1-40.htm"
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub｜可 1:41，憐憫與觸摸",
+          "url": "https://biblehub.com/text/mark/1-41.htm"
+        },
+        {
+          "number": 13,
+          "label": "USCCB，NABRE｜利 13:1–14:57 註，病類的界限",
+          "url": "https://bible.usccb.org/bible/leviticus/13"
+        },
+        {
+          "number": 14,
+          "label": "USCCB，NABRE｜利 14:1–10，營外的檢查和進營次序",
+          "url": "https://bible.usccb.org/bible/leviticus/14"
+        },
+        {
+          "number": 15,
+          "label": "Bible Hub｜可 1:44，交給祭司察看與作證",
+          "url": "https://biblehub.com/text/mark/1-44.htm"
+        },
+        {
+          "number": 16,
+          "label": "Nathan C. Johnson，Anger Issues，New Testament Studies（2017），摘要，古拉丁文和希臘文見證的關係",
+          "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/anger-issues-mark-141-in-ephrem-the-syrian-the-old-latin-gospels-and-codex-bezae/2000B008216E68452F69AF345A0BFD21"
+        },
+        {
+          "number": 17,
+          "label": "NET Bible｜Mark 1:41，註 1，較難讀法與抄寫方向",
+          "url": "https://classic.net.bible.org/verse.php?book=Mar&chapter=1&tab=commentaries&verse=41"
+        },
+        {
+          "number": 18,
+          "label": "Bible Hub｜可 1:43，嚴厲叮囑與打發",
+          "url": "https://biblehub.com/text/mark/1-43.htm"
+        },
+        {
+          "number": 19,
+          "label": "Bible Hub｜可 1:45，傳揚與不能公開進城",
+          "url": "https://biblehub.com/text/mark/1-45.htm"
+        }
+      ]
     }
   }
 }
