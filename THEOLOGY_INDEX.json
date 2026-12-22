@@ -1279,6 +1279,155 @@
       "followUp": [
         "與 ID 2、9 和出埃及記各篇分工，查核安息與勞動的應用範圍。"
       ]
+    },
+    "9": {
+      "id": 9,
+      "book": "創世記",
+      "day": 9,
+      "range": "創世記 1:1–31、創世記 2:1–3",
+      "kind": "整合研讀",
+      "revision": 4,
+      "passage": "創 1:1–2:3",
+      "focus": [
+        "1:25、29–31"
+      ],
+      "themes": [
+        "整週的美善",
+        "人與動物同受供養",
+        "完成、歇工與賜福"
+      ],
+      "words": [
+        [
+          "הִנֵּה ／ וְהִנֵּה",
+          "hinnēh ／ wəhinnēh",
+          "創 1:29、31",
+          "看哪，請留意"
+        ],
+        [
+          "טוֹב מְאֹד",
+          "ṭôḇ məʾōḏ",
+          "創 1:31",
+          "非常好"
+        ],
+        [
+          "מְלָאכָה",
+          "məlāʾḵâ",
+          "創 2:2–3",
+          "工作"
+        ]
+      ],
+      "history": [
+        "埃及中王國彩繪木製耕田模型 36.5，犁開土下種，役牛與租用制度只作比較。"
+      ],
+      "arguments": [
+        "種子跨越第三、第六日，兩欄配對有其限度。",
+        "1:29 上帝向人說話，1:31 敘述者邀讀者觀看全局，動物的口糧在兩者之間。",
+        "工作完成後時間蒙福，會幕段落的受福者與先後次序有別。"
+      ],
+      "connections": [
+        [
+          "出 39:43、40:33",
+          "查看、一切、看哪的連用和完工動詞呼應創世記。"
+        ],
+        [
+          "出 31:1–17",
+          "造會幕的工匠與安息日吩咐相連。"
+        ],
+        [
+          "詩 104:27–35",
+          "供糧、氣息與喜樂，結尾仍有盼望改變之處。"
+        ]
+      ],
+      "debates": [
+        "文學呼應不證明兩段逐項對應或借用方向。",
+        "不由模型判定牛的產權。"
+      ],
+      "applications": [
+        "替遲歸的人留飯",
+        "由完成的事回看先領受的供應"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/eg/web-large/DT288335.jpg",
+          "title": "兩頭斑牛並排拉犁，農夫雙手扶着木犁",
+          "credit": "約公元前 1981–1885 年，彩繪木模型。大都會藝術博物館 36.5，公有領域。",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544255",
+          "reading": "沿着牛頸上的橫木找到犁尖。畫面沒有種子，也沒有下一頓飯。若從眼前這個動作追溯一頓飯的來歷，你會追到哪裏？",
+          "license": "約公元前 1981–1885 年，彩繪木模型。大都會藝術博物館 36.5，公有領域。"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Joseph Scrivner · Commentary on Genesis 1:1—2:4a，古代近東的天地圖景及兩組三日",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/the-holy-trinity/commentary-on-genesis-11-31-21-4a"
+        },
+        {
+          "number": 2,
+          "label": "Bible Hub · 創 1:31 希伯來文逐詞及形態對照",
+          "url": "https://biblehub.com/text/genesis/1-31.htm"
+        },
+        {
+          "number": 3,
+          "label": "USCCB · 創世記第 2 章，第七日的祝福",
+          "url": "https://bible.usccb.org/bible/genesis/2"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures · Westminster Leningrad Codex，創世記原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 創 1:29–31，指示讀者留意眼前事物的 הִנֵּה",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+1&version=NET"
+        },
+        {
+          "number": 6,
+          "label": "大都會藝術博物館 · Model of a Man Plowing，鉤形犁的用途與牛隻的來源",
+          "url": "https://www.metmuseum.org/art/collection/search/544255"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 創 1:29，看哪、種子與賜予",
+          "url": "https://biblehub.com/text/genesis/1-29.htm"
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · 出 39:43，摩西查看、看哪與祝福",
+          "url": "https://biblehub.com/text/exodus/39-43.htm"
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 出 40:33，完成工作",
+          "url": "https://biblehub.com/text/exodus/40-33.htm"
+        },
+        {
+          "number": 10,
+          "label": "《中文標準譯本》出埃及記第 39 章，查驗會幕物件",
+          "url": "https://www.bible.com/zh-TW/bible/312/EXO.39.CSBT"
+        },
+        {
+          "number": 11,
+          "label": "《中文標準譯本》出埃及記第 40 章，立起帳幕",
+          "url": "https://www.bible.com/zh-TW/bible/312/EXO.40.CSBT"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.1.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.1.CNV"
+        ]
+      },
+      "translationNote": "第 25 節三本都說「好」。到了第 29 節，三本都請人「看哪」。第 31 節《中文標準譯本》和《和合本修訂版》再說一次「看哪」，然後才說「都非常好」。《新譯本》直接說「都很好」。三本都從地上的動物轉到「一切」，也都加強了語氣。前兩本讓讀者在評語之前稍停，較容易聽出，剛才說「看哪」的是上帝，現在是敘述者。[2][4][5][7]",
+      "followUp": [
+        "全卷總審對照 ID 8、10 的安息與土地，保留 2:4 三譯本天、地次序差異。"
+      ]
     }
   }
 }
