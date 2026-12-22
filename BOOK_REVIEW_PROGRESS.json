@@ -2,7 +2,7 @@
   "book": "創世記",
   "base": "7c163bbdbd98f390df793fa40390327f0efee7e9",
   "branch": "editorial-review",
-  "phase": "B",
+  "phase": "C",
   "published": false,
   "route": [
     [
@@ -1802,12 +1802,12 @@
   "lease": {
     "id": "3da78c4c-6a05-47fa-9b46-5b2e0d779c16",
     "started_at": "2026-12-22T15:36:05.502Z",
-    "expires_at": "2026-12-22T19:28:57.613Z",
+    "expires_at": "2026-12-22T20:01:37.938Z",
     "base": "27a51a0c1f8e63067081809c7c7e767d20c0d23b",
     "scope": "原對話按用戶明確指示繼續，沿用同一工作租約，不另起排程",
-    "renewed_at": "2026-12-22T17:58:57.613Z",
+    "renewed_at": "2026-12-22T18:31:37.938Z",
     "run": "99353799-7cc0-4ee5-b9b8-76a58f4cb5b3",
-    "renewal_base": "9aba7248d5f40723db33bd168a566fdf93ffba27"
+    "renewal_base": "1fbfb2d04fd33d96c073bf3a71edfc6815f3ff74"
   },
   "cacheReview": {
     "base": "4574478b9a11c42c40ab888754d712f31011b44d",
@@ -1846,5 +1846,10 @@
       "build": "2cfdb2c7aa889d74",
       "result": "第 120 日明示導論在十一日之內，明天才開始逐段研讀。第 130 日回看手帳，把空位留到第 131 日讀完創 37:1–11。核第 119、126 日雅 3:18 的栽種意象，雅 2:3 和創 37:3–4 三譯的座位與衣服。限創世記轉場，未評定雅各書全卷。"
     }
-  ]
+  ],
+  "revisionCheckpoint": {
+    "head": "1fbfb2d04fd33d96c073bf3a71edfc6815f3ff74",
+    "count": 95,
+    "at": "2026-12-22T18:31:37.938Z"
+  }
 }
