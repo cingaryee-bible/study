@@ -8826,7 +8826,7 @@
       "day": 109,
       "range": "30:25–43",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 30:25–43",
       "focus": [
         "30:27",
@@ -8871,7 +8871,8 @@
         "辭行成為議價",
         "18 和 32–33 節工價的呼應",
         "比對 32、33、35、40 節清單",
-        "結果由花色說到強弱，與 31 章夢境並讀"
+        "結果由花色說到強弱，與 31 章夢境並讀",
+        "第 33 節單查毛色，不能評估第 41–42 節強弱分流。31:7–12 的控訴也須聽。"
       ],
       "connections": [
         [
@@ -8889,10 +8890,10 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/ME11_217_10.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/322454/689189/main-image",
           "title": "小泥版上以楔形符號分行記錄羊隻交收",
           "credit": "兩河流域 Drehem · 約公元前 2040 年 · 泥製 · The Met · 11.217.10 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322454",
+          "url": "https://www.metmuseum.org/art/collection/search/322454",
           "reading": "這張收據只有 3.1 × 2.7 厘米，厚 1.6 厘米，放在掌心還有餘地。館方辨認出綿羊和山羊的交收。它可以說明古人會留下牲畜記錄，卻不能替雅各和拉班證明誰先拿走哪一批羊。[6]",
           "license": "兩河流域 Drehem · 約公元前 2040 年 · 泥製 · The Met · 11.217.10 · 公有領域"
         }
@@ -8921,7 +8922,7 @@
         {
           "number": 5,
           "label": "《和合本修訂版》｜申 24:14–15，靠工錢過活的人",
-          "url": "https://www.bible.com/zh-TW/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         },
         {
           "number": 6,
@@ -8956,11 +8957,12 @@
       "day": 110,
       "range": "31:1–21",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 31:1–21",
       "focus": [
         "31:9",
         "31:14–16",
+        "31:18",
         "31:19–20"
       ],
       "themes": [
@@ -8996,7 +8998,8 @@
       "arguments": [
         "兩邊兄弟姊妹的父家觀",
         "同一動詞，雅各說給我，妻子說歸我們和兒女",
-        "偷物與偷心並讀，讀者比雅各知道得多"
+        "偷物與偷心並讀，讀者比雅各知道得多",
+        "31:18–19 區分敘事者的財物概述與偷取家神，35:4 不能指認失物。"
       ],
       "connections": [
         [
@@ -9013,18 +9016,18 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/ME1973_25_3.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/325269/691835/main-image",
           "title": "烏魯克一塊刻有多行楔形文字的小泥版",
           "credit": "烏魯克（今 Warka）· 約公元前 545 年 · 泥製 · The Met · 1973.25.3 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325269",
-          "reading": "館方將這塊不足五厘米寬的泥版歸為僱用契約。它來自另一個時代和地方。若我們只保存雅各與拉班談妥的工價，會不會以為十四年的工作只關乎這兩個男人？[6]",
+          "url": "https://www.metmuseum.org/art/collection/search/325269",
+          "reading": "看看這塊不足五厘米寬的僱用契約。對照雅各在 31:41 把二十年分成的兩筆賬，為兩個女兒服事十四年，為羊群服事六年。倘若只記下他和拉班議定的年期，兩個女兒在 14–16 節的哪一項申訴會消失？這份烏魯克文書只供比較記錄方式，不能用來判定雅各一家的權利。[6]",
           "license": "烏魯克（今 Warka）· 約公元前 545 年 · 泥製 · The Met · 1973.25.3 · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 31–32，希伯來文、亞蘭文及詞形",
+          "label": "Open Scriptures｜創 31–32、35:4，希伯來文、亞蘭文及詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -9045,7 +9048,7 @@
         {
           "number": 5,
           "label": "《和合本修訂版》｜撒上 19:11–17，米甲與家中的神像",
-          "url": "https://www.bible.com/zh-TW/bible/2625/1SA.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/1SA.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         },
         {
           "number": 6,
