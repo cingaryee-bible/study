@@ -5139,7 +5139,7 @@
       "day": 53,
       "range": "14",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 14:1–24",
       "focus": [
         "14:19–20",
@@ -5174,6 +5174,18 @@
           "wayyitten lô",
           "創 14:20",
           "他給了他"
+        ],
+        [
+          "וּבָרוּךְ",
+          "ûḇārûḵ",
+          "創 14:20",
+          "和，當受稱頌的"
+        ],
+        [
+          "מַעֲשֵׂר",
+          "maʿăśēr",
+          "創 14:20",
+          "十分之一"
         ]
       ],
       "history": [
@@ -5184,7 +5196,8 @@
       "arguments": [
         "擄走與奪回各兩次，弟兄呼應創 13:8",
         "兩王出迎間的祝福使分配問題成為誰使亞伯蘭富有的問題",
-        "誓言與三名盟友的份"
+        "誓言與三名盟友的份",
+        "祝詞第二句帶連詞，十分之一的給受雖未具名，祭司身分與慣用義支持亞伯蘭送出。來 7 明確方向並論祭司尊位。"
       ],
       "connections": [
         [
@@ -5202,10 +5215,10 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/an/web-large/DP-33345-001.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/324572/716827/main-image",
           "title": "左為圓筒印章，右為分上下兩層的現代滾印",
           "credit": "The Met · 56.157.1 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324572",
+          "url": "https://www.metmuseum.org/art/collection/search/324572",
           "reading": "美索不達米亞，約公元前 2600–2350 年，石膏質雪花石，約 3.6 厘米。找找坐着的人與容器之間細長的飲管。館方只說他們在喝液體。創 14:18 則點明是酒，卻沒有描述飲用的場面。兩者不可拼成一幅現場圖。[5]",
           "license": "The Met · 56.157.1 · 公有領域"
         }
@@ -5229,12 +5242,17 @@
         {
           "number": 4,
           "label": "《和合本修訂版》｜來 7:1–10，祝福與十分之一",
-          "url": "https://www.bible.com/zh-TW/bible/2625/HEB.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/HEB.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         },
         {
           "number": 5,
           "label": "The Met｜Cylinder seal and modern impression，56.157.1",
           "url": "https://www.metmuseum.org/art/collection/search/324572"
+        },
+        {
+          "number": 6,
+          "label": "Andreas J. Köstenberger、David A. Croteau｜A Study of Tithing in the Old and New Testaments，註 13 比較 Emerton 與 Smith 對給受雙方的判斷",
+          "url": "https://facultyshare.liberty.edu/files/40258627/fulltext.pdf"
         }
       ],
       "translations": {
@@ -5248,9 +5266,9 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.14.CNV"
         ]
       },
-      "translationNote": "第 19、22 節，《中文標準譯本》用「天地的主宰」，《和合本修訂版》用「天地的主」，《新譯本》用「創造天地的主」。前兩本突出主權，第三本把創造也說明了。第 20 節末句三本都補出亞伯蘭是送出十分之一的人，《新譯本》更把收受的「他」寫成「麥基洗德」。試找出譯者根據哪些線索作這個判斷。",
+      "translationNote": "第 19、22 節，《中文標準譯本》用「天地的主宰」，《和合本修訂版》用「天地的主」，《新譯本》用「創造天地的主」。前兩本突出主權，第三本把創造也說明了。第 20 節末句三本都補出亞伯蘭是送出十分之一的人，《新譯本》更把收受的「他」寫成「麥基洗德」。標準譯本還用「獻給」，其餘兩本用「給」。若先只讀「給」，你會從上文哪個稱謂想到奉獻？[1][6]",
       "followUp": [
-        "接創 15 的盾牌與賞賜，留意來 7 不應倒填首次敘事。"
+        "C 連讀第 52–54 日弟兄稱呼、交付與盾牌。保留樂手薪酬決定，與第 56、59 日分開。"
       ]
     },
     "34": {
