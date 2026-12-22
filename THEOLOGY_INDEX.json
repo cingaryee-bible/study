@@ -11771,6 +11771,252 @@
       "followUp": [
         "46:5 承接運送父親的主語，50:15–21 繼續聽兄弟的聲音。"
       ]
+    },
+    "88": {
+      "id": 88,
+      "book": "創世記",
+      "day": 148,
+      "range": "46:1–27",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 46:1–27",
+      "focus": [
+        "46:3–5",
+        "46:15–18",
+        "46:26–27"
+      ],
+      "themes": [
+        "應許與遷徙",
+        "家譜與同行者"
+      ],
+      "words": [
+        [
+          "אָנֹכִי אֵרֵד עִמְּךָ",
+          "ʾānōḵî ʾērēḏ ʿimməḵā",
+          "創 46:4",
+          "我會和你下去"
+        ],
+        [
+          "אַעַלְךָ גַם־עָלֹה",
+          "ʾaʿalḵā ḡam-ʿālōh",
+          "創 46:4",
+          "我也必帶你上來"
+        ],
+        [
+          "יֹצְאֵי יְרֵכוֹ",
+          "yōṣəʾê yərēḵô",
+          "創 46:26",
+          "從他而出的後代"
+        ]
+      ],
+      "history": [
+        "別是巴祭壇",
+        "家戶與泥版通信"
+      ],
+      "arguments": [
+        "以撒留下與雅各下去",
+        "帶上來與送終",
+        "分開三種點算"
+      ],
+      "connections": [
+        [
+          "出 1:1–7",
+          "七十人和繁衍"
+        ],
+        [
+          "徒 7:14",
+          "希臘古譯七十五"
+        ],
+        [
+          "創 50:12–13",
+          "歸葬"
+        ]
+      ],
+      "debates": [
+        "利亞支系小計",
+        "名單傳統",
+        "個人和群體的歸回"
+      ],
+      "applications": [
+        "搬屋與隱形照顧者"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/325842/1744567/main-image",
+          "title": "卡內什商人家族的私人書信，楔形文字泥版",
+          "credit": "The Met · 66.245.1 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325842",
+          "reading": "第 144 日看誰替誰傳話，今天看親屬稱謂。寄信人、三位收信的兄弟和其中一人的兒子，都牽涉同一商號。關係網可以跨越地方。這是一封處理糾紛的信，不能當作遷移名冊，創 46 的家譜又如何記下分隔兩地的人？[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 46:1–27 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 46:1–27 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+46&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 46:1–27 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/46.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Cuneiform tablet: private letter，66.245.1",
+          "url": "https://www.metmuseum.org/art/collection/search/325842"
+        },
+        {
+          "number": 5,
+          "label": "Swete 七十士譯本 · 創 46:20、26–27，約瑟後裔及七十五人",
+          "url": "https://biblehub.com/sepd/genesis/46.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.46.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.46.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.46.CNV"
+        ]
+      },
+      "translationNote": "第 4 節直譯是約瑟把手放在你的眼睛上。《中文標準譯本》和《和合本修訂版》都說「親手合上」，《新譯本》還加上「給你送終」，點明這個動作的時間。第 26 節標準譯本用「直系子孫」，另兩本說「從他生的」或「從雅各所生」。三本下一節同作七十。這裏要分清兩回事，怎樣譯血緣稱呼，和古代文本實際列了多少名字。[1][2][5]",
+      "followUp": [
+        "核出埃及記導論對人數和歸回的說明。"
+      ]
+    },
+    "89": {
+      "id": 89,
+      "book": "創世記",
+      "day": 149,
+      "range": "46:28–34、47:1–12",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 46:28–47:12",
+      "focus": [
+        "46:32–34",
+        "47:3–4",
+        "47:7–10"
+      ],
+      "themes": [
+        "寄居與祝福",
+        "受助者的主動"
+      ],
+      "words": [
+        [
+          "לָגוּר",
+          "lāḡûr",
+          "創 47:4",
+          "為要寄居"
+        ],
+        [
+          "מְגוּרַי",
+          "məḡûray",
+          "創 47:9",
+          "我的寄居歲月"
+        ],
+        [
+          "וַיְבָרֶךְ",
+          "wayḇāreḵ",
+          "創 47:7、10",
+          "他祝福"
+        ]
+      ],
+      "history": [
+        "牧人和王室牲畜",
+        "歌珊及蘭塞"
+      ],
+      "arguments": [
+        "相見與死亡的次序",
+        "兒子和父親寄居",
+        "兩次祝福夾着少而苦"
+      ],
+      "connections": [
+        [
+          "創 12:3、10–20",
+          "萬族及法老"
+        ],
+        [
+          "來 11:13–16",
+          "寄居與家鄉"
+        ]
+      ],
+      "debates": [
+        "引路與安排",
+        "祝福、致意或稱頌",
+        "族群概括的限制"
+      ],
+      "applications": [
+        "院舍長者的祝福和失眠"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/326655/713253/main-image",
+          "title": "公羊頭部陶塑，角沿耳側捲曲",
+          "credit": "The Met · 1981.53 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326655",
+          "reading": "畫面只留下羊頭。要讓一群羊活下來，畫面以外還要有甚麼？回看 47:4，兄弟們如何解釋需要牧地。這件遠早於故事常見推定年代的陶塑，不能證明埃及人怎樣看待牧人。[4]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 46:28–34、47:1–12 原文與詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 46:28–34、47:1–12 譯註",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+46&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "H. E. Ryle · Cambridge Bible，創 46:28–34、47:1–12 逐節註釋",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/46.htm"
+        },
+        {
+          "number": 4,
+          "label": "The Met · Head of a ram，1981.53",
+          "url": "https://www.metmuseum.org/art/collection/search/326655"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 創 47:1–12，寄居與祝福",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+47&version=NET"
+        },
+        {
+          "number": 6,
+          "label": "H. E. Ryle · Cambridge Bible，創 47:7–12，祝福與蘭塞地",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/47.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.46.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.47.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.46.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.47.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.46.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.47.CNV"
+        ]
+      },
+      "translationNote": "47:9《中文標準譯本》和《和合本修訂版》都說「在世寄居」，《新譯本》作「寄居在世」。三本在祖先的日子也重複「寄居」。修訂版說「又短又苦」，另兩本說「又少又苦」。希伯來文 מְעַט（məʿaṭ，少）回應法老問多少歲，隨後雅各才說他拿誰的年歲來比。三本在第 7、10 節都譯作祝福，沒有補上祝詞。[5][6]",
+      "followUp": [
+        "由按人口供糧轉到 47:13 饑荒。"
+      ]
     }
   }
 }
