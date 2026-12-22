@@ -10602,6 +10602,144 @@
       "followUp": [
         "比對 48 章兩子及 47 章政策。"
       ]
+    },
+    "78": {
+      "id": 78,
+      "book": "創世記",
+      "day": 138,
+      "range": "創世記 37:23–35、創世記 38:25–26、創世記 39:11–23、創世記 41:39–46",
+      "kind": "整合研讀",
+      "revision": 4,
+      "passage": "創 37:23–35、38:25–26、39:11–23、41:39–46",
+      "focus": [
+        "37:32–33",
+        "38:25–26",
+        "39:21–22",
+        "40:14",
+        "41:42–44"
+      ],
+      "themes": [
+        "同在和求助",
+        "辨認與自認責任",
+        "託付和授權"
+      ],
+      "words": [
+        [
+          "הַכֶּר־נָא",
+          "hakkēr-nāʾ",
+          "創 37:32、38:25",
+          "請認一認"
+        ],
+        [
+          "חָסֶד",
+          "ḥāseḏ",
+          "創 39:21、40:14",
+          "恩慈"
+        ],
+        [
+          "בְּיַד … עַל־יַד",
+          "bəyad … ʿal-yad",
+          "創 39:22、41:42",
+          "交在手裏，戴在手上"
+        ]
+      ],
+      "history": [
+        "王印及文書",
+        "監獄長委託人事"
+      ],
+      "arguments": [
+        "辨認後兩人各補一句，推斷和認責方向相反",
+        "39:21 和 40:14 同一恩慈，一已經驗，一仍在求",
+        "39:22、41:42 給與手，41:44 放大到全國"
+      ],
+      "connections": [
+        [
+          "創 42:7–8",
+          "從物件轉到認人"
+        ],
+        [
+          "羅 8:35–39",
+          "在患難中談基督的愛"
+        ]
+      ],
+      "debates": [
+        "辨認與承認的翻譯",
+        "不能以敘事全知視角推論現實指控",
+        "王戒不能為約瑟定年"
+      ],
+      "applications": [
+        "場務夜更",
+        "確認工時和善後責任"
+      ],
+      "images": [
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/549200/1948177/main-image",
+          "title": "橢圓形金印戒，正中刻有圖坦卡門的王名",
+          "credit": "The Met · 22.9.3 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/549200",
+          "reading": "印面中央刻着王名，館方還從磨損看出它曾經常用來蓋印。想像一隻手蓋下另一個人的名字。這枚實物讓我們理解授權的分量，不能用來辨認故事中的法老。[6]",
+          "license": "公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures · 創 37:32–33、38:25–26、39:12–23、40:14、41:42–44、42:7–8，原文及詞形",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible · 創 37:32–33 送袍和雅各的推斷",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "NET Bible · 創 38:25–26 辨認和猶大的責任",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+38&version=NET"
+        },
+        {
+          "number": 4,
+          "label": "NET Bible · 創 39:21–23 慈愛及囚犯的託管",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+39&version=NET"
+        },
+        {
+          "number": 5,
+          "label": "H. E. Ryle · Cambridge Bible，創 41:42，王戒與文書",
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/41.htm"
+        },
+        {
+          "number": 6,
+          "label": "The Met · Signet Ring with Tutankhamun’s Throne Name，22.9.3",
+          "url": "https://www.metmuseum.org/art/collection/search/549200"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.38.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.39.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.40.CSBT",
+          "https://www.bible.com/zh-TW/bible/312/GEN.41.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.37.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.38.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.39.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.40.CNV",
+          "https://www.bible.com/zh-TW/bible/40/GEN.41.CNV"
+        ]
+      },
+      "translationNote": "38:26《中文標準譯本》和《新譯本》都寫猶大「認出那些東西」，《和合本修訂版》寫他「承認」。前兩本讓人聽見 37:33 的回聲，後者把焦點放在他即將說出的話。再看 41:44，三本正文分別說「擅自行事」、「擅自辦事」、「隨意作事」。標準譯本旁註的「抬手抬腳」和修訂版旁註的「動手動腳」，讓我們重新看見第 42 節那隻戴戒指的手。法老說，整個埃及的人舉手動足都要得到這個人的許可。[1]",
+      "followUp": [
+        "留意 42:7–8 認出和裝作陌生。"
+      ]
     }
   }
 }
