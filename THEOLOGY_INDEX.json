@@ -11042,7 +11042,7 @@
       "day": 136,
       "range": "41:1–36",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 41:1–36",
       "focus": [
         "41:8–16",
@@ -11088,7 +11088,8 @@
       "arguments": [
         "夢的單複數",
         "21、31 節看不出的被動語態",
-        "32 節確定夢意，33 節意願式開始提議"
+        "32 節確定夢意，33 節意願式開始提議",
+        "41:16、44 同一介詞不同人稱，區分解夢來源和施政責任"
       ],
       "connections": [
         [
@@ -11106,15 +11107,15 @@
         "儲備比例不等於神諭"
       ],
       "applications": [
-        "教會送飯",
-        "決策前讓受影響者參與"
+        "家用減少時的膳食預算",
+        "把代為照顧的親人也算進去"
       ],
       "images": [
         {
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/364704/769123/main-image",
           "title": "約瑟跪在法老面前，眾人隔桌注視",
           "credit": "The Met · 31.31.29 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/364704",
+          "url": "https://www.metmuseum.org/art/collection/search/364704",
           "reading": "沿着桌邊看，誰坐着，誰站着，誰跪着？畫家用自己的時代想像這場會面。試讓跪着的人讀出第 33–36 節，你會怎樣聽他的語氣？[5]",
           "license": "The Met · 31.31.29 · 公有領域"
         }
@@ -11122,7 +11123,7 @@
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures · 創 41:1–36，希伯來文本及詞形",
+          "label": "Open Scriptures · 創 41:1–36、44，希伯來文本及詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -11168,7 +11169,7 @@
       "day": 137,
       "range": "41:37–57",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 41:37–57",
       "focus": [
         "41:42–45",
@@ -11208,7 +11209,8 @@
       "arguments": [
         "33、39 節同一描述",
         "兩名兒子的名字留下受苦和父家的記憶",
-        "有糧不等於有能力買糧"
+        "有糧不等於有能力買糧",
+        "海沙由 22:17、32:12 的後裔轉向糧食。41:44 的授權在 55 節求糧時有了具體後果"
       ],
       "connections": [
         [
@@ -11233,15 +11235,15 @@
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545281/1467010/main-image",
           "title": "梅克特拉墓的糧倉模型，有搬運者和書記",
           "credit": "The Met · 20.3.11 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545281",
-          "reading": "跟第 135 日的工場模型出自同一墓室。留意左邊房內四位書記，兩人用紙草卷，兩人用木板。想像第 49 節停止計量前有哪些工作。這是理解分工的實物，不能給約瑟定年。[5]",
+          "url": "https://www.metmuseum.org/art/collection/search/545281",
+          "reading": "跟第 135 日的工場模型出自同一墓室。留意負責記帳的四位書記，兩人用紙草卷，兩人用木板。想像第 49 節停止計量前有哪些工作。這是理解分工的實物，不能給約瑟定年。[5]",
           "license": "The Met · 20.3.11 · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures · 創 41:37–57，希伯來文本及詞形",
+          "label": "Open Scriptures · 創 32:11–12、41:33、37–57，希伯來文本及詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
