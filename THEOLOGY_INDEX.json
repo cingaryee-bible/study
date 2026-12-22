@@ -5277,12 +5277,13 @@
       "day": 54,
       "range": "15",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 15:1–21",
       "focus": [
         "15:3–4",
         "15:6–8",
-        "15:13"
+        "15:13",
+        "15:18"
       ],
       "themes": [
         "信靠與追問",
@@ -5319,6 +5320,12 @@
           "māgēn",
           "創 15:1",
           "盾牌，與 14:20 交出近音"
+        ],
+        [
+          "נָתַתִּי",
+          "nāṯattî",
+          "創 15:18",
+          "我已賜下，立約時的宣告"
         ]
       ],
       "history": [
@@ -5328,7 +5335,8 @@
       "arguments": [
         "繼承人與得地以同一動詞連接",
         "知道的問句由加強語氣的知道回答",
-        "賜地宣告與寄居並置"
+        "賜地宣告與寄居並置",
+        "15:6 與 8 之間應許的焦點從後裔轉為土地。15:18 的賜地宣告與等候並存。"
       ],
       "connections": [
         [
@@ -5338,6 +5346,10 @@
         [
           "羅 4:1–12",
           "保羅的算義、工資與割禮前後"
+        ],
+        [
+          "出 12:40–41",
+          "經文所計的居住時間與創 15:13、16 的四百年、第四代分列。"
         ]
       ],
       "debates": [
@@ -5352,7 +5364,7 @@
           "file": "https://images.metmuseum.org/CRDImages/an/web-large/ME79_7_4.jpg",
           "title": "長方泥版上密布楔形文字，下面另有幾行",
           "credit": "The Met · 79.7.4 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321527",
+          "url": "https://www.metmuseum.org/art/collection/search/321527",
           "reading": "巴比倫，約公元前 546 年，泥版長 6.8 厘米。一項改變家人身分的安排，可以留下這樣一份小小的書面聲明。創 15:2–4 卻只讓我們聽到亞伯蘭對將來的推斷。這份後世檔案不能證明他已正式收養以利以謝。[6]",
           "license": "The Met · 79.7.4 · 公有領域"
         }
@@ -5376,12 +5388,12 @@
         {
           "number": 4,
           "label": "《和合本修訂版》｜羅 4:1–12，恩典、工資與割禮",
-          "url": "https://www.bible.com/zh-TW/bible/2625/ROM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/ROM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         },
         {
           "number": 5,
           "label": "《和合本修訂版》｜耶 34:8–20，重新奴役已獲釋放的人",
-          "url": "https://www.bible.com/zh-TW/bible/2625/JER.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/JER.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         },
         {
           "number": 6,
@@ -5392,6 +5404,11 @@
           "number": 7,
           "label": "NET Bible｜創 14:20 註，交出與盾牌的聲音呼應",
           "url": "https://www.biblegateway.com/passage/?search=Genesis+14&version=NET"
+        },
+        {
+          "number": 8,
+          "label": "NET Bible｜出 12:40–41 及註 99，居住年日與世代的計算",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12&version=NET"
         }
       ],
       "translations": {
@@ -5407,7 +5424,7 @@
       },
       "translationNote": "第 6 節三本都先寫「亞伯蘭信耶和華」，後半都再寫「耶和華」。這第二個名字把原文沒有明說的主語點明了。《中文標準譯本》和《新譯本》用「算為他的義」，《和合本修訂版》用「算他為義」。前兩本把「這件事」與「他的義」連起來，後者使人留意被評定的人。三本都保留「以此」，要往上一句找出所指。",
       "followUp": [
-        "與 17 章割禮及出埃及記年數對讀，不自行推算世代。"
+        "C 對讀 14:20、15:1，15:13 與 16:6，以及羅 4:9–12 與創 17。"
       ]
     },
     "35": {
