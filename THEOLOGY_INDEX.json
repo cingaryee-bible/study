@@ -3243,6 +3243,273 @@
       "followUp": [
         "總審接 8:1–4、20，對讀時間詞與祭物，留意第 28 日有否重複。"
       ]
+    },
+    "22": {
+      "id": 22,
+      "book": "創世記",
+      "day": 22,
+      "range": "8",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 8:1–22",
+      "focus": [
+        "8:1",
+        "8:13–14",
+        "8:21"
+      ],
+      "themes": [
+        "上帝記念眾生",
+        "土地的延續與人心的惡"
+      ],
+      "words": [
+        [
+          "וַיִּזְכֹּר",
+          "wayyizkōr",
+          "創 8:1",
+          "他記念"
+        ],
+        [
+          "מָנוֹחַ",
+          "mānôaḥ",
+          "創 8:9",
+          "歇腳處"
+        ],
+        [
+          "וְהִנֵּה",
+          "wəhinnēh",
+          "創 8:11、13",
+          "看哪"
+        ],
+        [
+          "כִּי",
+          "kî",
+          "創 8:21",
+          "因果或讓步"
+        ]
+      ],
+      "history": [
+        "《吉爾伽美什史詩》鴿、燕、烏鴉的次序",
+        "埃及鳥浮雕不可定種或作挪亞物證"
+      ],
+      "arguments": [
+        "方舟已停而鴿子未有歇處",
+        "兩個看哪、兩次地乾、出舟吩咐各有位置",
+        "獻祭與承諾之間仍保留對人心的判斷"
+      ],
+      "connections": [
+        [
+          "出 2:23–25",
+          "聽見和記念先祖之約"
+        ],
+        [
+          "創 5:29、6:5–7",
+          "土地與內心判斷"
+        ]
+      ],
+      "debates": [
+        "亞拉臘山區不可定峰",
+        "8:21 因為或儘管，網上新譯本作註"
+      ],
+      "applications": [
+        "復康進度和家人期望"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-1992_86-EGDP041757.jpg",
+          "title": "淺色石灰岩上，一隻鳥的身影留在幾道斜線之間",
+          "credit": "第十八王朝 · 約公元前 1347–1330 年 · The Met 1992.86 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545029",
+          "reading": "館方只稱牠為鳥，現存顏料大多是近代所加。[5] 我們能從輪廓推斷多少？回到第 9 節，作者讓我們知道鴿子腳下缺了甚麼。",
+          "license": "第十八王朝 · 約公元前 1347–1330 年 · The Met 1992.86 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 8 希伯來文，並讀 5:29 和 6:5–7",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 8:1、4、11、13–14、21，記念、山區、看哪、土壤和讓步讀法",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+8&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Dennis Olson｜Flood and Promise，論上帝的記念與人心，Luther Seminary",
+          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/flood-and-promise/commentary-on-genesis-65-22-86-12-98-17"
+        },
+        {
+          "number": 4,
+          "label": "E. A. Speiser 英譯｜《吉爾伽美什史詩》洪水故事，放鳥與獻祭段，俄勒岡大學教材",
+          "url": "https://pages.uoregon.edu/sshoemak/102/texts/gilgamesh.htm"
+        },
+        {
+          "number": 5,
+          "label": "The Met｜Relief with a bird，1992.86，出土地和顏料說明",
+          "url": "https://www.metmuseum.org/art/collection/search/545029"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub｜創 8:13，兩次「乾了」的主語",
+          "url": "https://biblehub.com/text/genesis/8-13.htm"
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub｜創 8:14，換了動詞與主語",
+          "url": "https://biblehub.com/text/genesis/8-14.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.8.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.8.CNV"
+        ]
+      },
+      "translationNote": "第 1 節《中文標準譯本》《和合本修訂版》用「記念」，《新譯本》用「顧念」。第 14 節第一本說「完全乾了」，後兩本用「都乾了」。更值得停下來的是第 21 節的 כִּי（kî）。《中文標準譯本》用「儘管」帶出人心仍惡，《和合本修訂版》用「因為」。這裏連結的《新譯本》網頁把「因為人從小時開始心中所想的都是邪惡的」放在註記內，讀正文時容易錯過。",
+      "followUp": [
+        "總審對讀 5:29、6:5、9:15 和 ID 28，留意出舟的四個日期。"
+      ]
+    },
+    "23": {
+      "id": 23,
+      "book": "創世記",
+      "day": 23,
+      "range": "9:1–17",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "passage": "創 9:1–17",
+      "focus": [
+        "9:5–6",
+        "9:13–16"
+      ],
+      "themes": [
+        "形像與追討人命",
+        "立約與眾生",
+        "上帝看見記念"
+      ],
+      "words": [
+        [
+          "בְּנַפְשׁוֹ דָמוֹ",
+          "bənap̄šô dāmô",
+          "創 9:4",
+          "帶着牠的生命，就是牠的血"
+        ],
+        [
+          "בָּאָדָם",
+          "bāʾāḏām",
+          "創 9:6",
+          "藉着人，或在那人身上"
+        ],
+        [
+          "קַשְׁתִּי",
+          "qaštî",
+          "創 9:13",
+          "我的弓、我的虹"
+        ]
+      ],
+      "history": [
+        "狩獵放血與祭壇規範分屬不同場景",
+        "弓的兵器意象及十七世紀版畫"
+      ],
+      "arguments": [
+        "交在手裏與從手裏追討",
+        "流、血、人倒序",
+        "與你擴及後裔、眾生和土地，應許不等於地方免災"
+      ],
+      "connections": [
+        [
+          "利 17:10–14",
+          "後來的祭壇及獵物規範"
+        ],
+        [
+          "賽 54:7–10",
+          "以挪亞洪水的誓言安慰被離棄者"
+        ],
+        [
+          "創 4:10、6:18",
+          "弟兄與約"
+        ]
+      ],
+      "debates": [
+        "9:6 藉人或在其身上，van Wolde 與常見讀法",
+        "放下戰弓是聯想"
+      ],
+      "applications": [
+        "屋苑花園規劃與燕子棲息"
+      ],
+      "images": [
+        {
+          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP828362.jpg",
+          "title": "虹跨過冒煙的祭壇和跪着的挪亞一家，右方遠處有動物",
+          "credit": "Crispijn de Passe the Elder · 1612 年雕版畫 · The Met 2012.136.714.8 · 公有領域",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/414784",
+          "reading": "畫家把第八章的祭壇與第九章的虹放在一起。[7] 比較第 21 日的洪水圖。那時要在遠處找船，這次你要走近看，才發現哪些同在約中的生命？",
+          "license": "Crispijn de Passe the Elder · 1612 年雕版畫 · The Met 2012.136.714.8 · 公有領域"
+        }
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "label": "Open Scriptures｜創 9:1–17，對照 1:26–30、4:10、6:18 和 27:3",
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+        },
+        {
+          "number": 2,
+          "label": "NET Bible｜創 9:4–6、13，生命與血、追討、藉人與戰弓的爭議",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+9&version=NET"
+        },
+        {
+          "number": 3,
+          "label": "Bible Hub｜創 9:6，六個詞的排列、介詞及動詞形式",
+          "url": "https://biblehub.com/text/genesis/9-6.htm"
+        },
+        {
+          "number": 4,
+          "label": "Ellen van Wolde｜Nifʿal Verbs in the Book of Genesis and Their Contribution to Meaning（2021），頁 444–445，另一種句法解釋",
+          "url": "https://books.openbookpublishers.com/10.11647/obp.0250.15.pdf#page=16"
+        },
+        {
+          "number": 5,
+          "label": "《中文標準譯本》利 17:10–14，祭壇與狩獵的不同處境",
+          "url": "https://www.bible.com/zh-TW/bible/312/LEV.17.CSBT"
+        },
+        {
+          "number": 6,
+          "label": "Dennis Olson｜Flood and Promise，立約對象及承諾的限度，Luther Seminary",
+          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/flood-and-promise/commentary-on-genesis-65-22-86-12-98-17"
+        },
+        {
+          "number": 7,
+          "label": "The Met｜God enters into a covenant with Noah，2012.136.714.8，版畫與系列",
+          "url": "https://www.metmuseum.org/art/collection/search/414784"
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub｜創 9:13，「我的弓」的詞尾",
+          "url": "https://biblehub.com/text/genesis/9-13.htm"
+        }
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/GEN.9.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/GEN.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/GEN.9.CNV"
+        ]
+      },
+      "translationNote": "第 6 節《和合本修訂版》說「被人所流」，《新譯本》直接以「人」作主語。《中文標準譯本》說「他必被殺流血」，沒有點出執行者。不能據此斷定譯者接受哪一種語法分析。三本在第 13 節都譯「彩虹」，只有《中文標準譯本》明寫「我的彩虹」。第 16 節三本都保留上帝親口說「我」看見、記念。",
+      "followUp": [
+        "總審與第 21 日版畫、下段咒詛的說話者及後文亞伯拉罕之約對讀。"
+      ]
     }
   }
 }
