@@ -10775,7 +10775,7 @@
       "day": 134,
       "range": "39",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 39",
       "focus": [
         "39:7–12",
@@ -10849,7 +10849,8 @@
       "debates": [
         "沒有記錄答辯不等於記錄禁止",
         "怒氣對象未明",
-        "不可藉此質疑求助者或責備未能逃走者"
+        "不可藉此質疑求助者或責備未能逃走者",
+        "37:36 米但人或米甸人是文本問題，與 39:1 以實瑪利人仍有敘事差異"
       ],
       "applications": [
         "更表及權力",
@@ -10861,7 +10862,7 @@
           "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP818831.jpg",
           "title": "婦人拿着衣物跪在眾人面前",
           "credit": "The Met · 31.31.32 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/364707",
+          "url": "https://www.metmuseum.org/art/collection/search/364707",
           "reading": "看看衣物旁跪着的人，再看看身旁圍了多少人。畫家把指控放在眾目睽睽之下。回到經文，第 14 和 17 節其實分別說給誰聽？[5]",
           "license": "The Met · 31.31.32 · 公有領域"
         }
@@ -10869,7 +10870,7 @@
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures · 創 29:17、39:1–23、40:14–15，原文及詞形",
+          "label": "Open Scriptures · 創 29:17、37:28、36、38:1、39:1–23、40:14–15，原文及詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -10891,6 +10892,11 @@
           "number": 5,
           "label": "The Met · Lucas van Leyden，波提乏的妻子控告約瑟，31.31.32",
           "url": "https://www.metmuseum.org/art/collection/search/364707"
+        },
+        {
+          "number": 6,
+          "label": "NET Bible · 創 37:36 註 75，米但與米甸的拼寫及古譯",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET"
         }
       ],
       "translations": {
@@ -10904,7 +10910,7 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.39.CNV"
         ]
       },
-      "translationNote": "第 12、13 節的 בְּיָדָהּ（bəyādāh）在三本都是「她手中」或「她手裏」。第 15、18 節婦人改用 אֶצְלִי（ʾeṣlî），只說「在我這裏、在我身旁」。《和合本修訂版》先譯「我這裏」，再譯「我身邊」，《中文標準譯本》和《新譯本》兩次都用「我身邊」。再看第 17 節，修訂版說「希伯來僕人」，標準譯本說「希伯來奴僕」，《新譯本》說「希伯來奴隸」。第 1 節已交代他是被買來的，最後一種譯法把這層權力關係說得最明白。[1][3]",
+      "translationNote": "第 12、13 節的 בְּיָדָהּ（bəyādāh）三本都譯出「手」字，《新譯本》第 12 節更明說「婦人的手裡」。第 15、18 節婦人改用 אֶצְלִי（ʾeṣlî），只說「在我這裏、在我身旁」。《和合本修訂版》先譯「我這裏」，再譯「我身邊」，《中文標準譯本》和《新譯本》兩次都用「我身邊」。再看第 17 節，修訂版說「希伯來僕人」，標準譯本說「希伯來奴僕」，《新譯本》說「希伯來奴隸」。第 1 節已交代他是被買來的，最後一種譯法把這層權力關係說得最明白。[1][3]",
       "followUp": [
         "連讀 37–39 三件證物及 40 章的下一次求助，檢查受害者視角。"
       ]
@@ -10915,7 +10921,7 @@
       "day": 135,
       "range": "40",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 40",
       "focus": [
         "40:8",
@@ -10961,7 +10967,8 @@
       "arguments": [
         "39:9 與 40:1 得罪的對象",
         "杯遞到、餅被吃，抬頭加上從身上",
-        "記念與提起同根，沒記念再說忘記"
+        "記念與提起同根，沒記念再說忘記",
+        "40:11、21 只重現杯到法老掌中，20 節並提兩人，21、22 才分述結果"
       ],
       "connections": [
         [
@@ -10986,8 +10993,8 @@
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544258/1178720/main-image",
           "title": "梅克特拉墓出土的麵包房和啤酒工場模型",
           "credit": "The Met · 20.3.12 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544258",
-          "reading": "中間一道牆，分開使用相近穀物的兩個工場。這裏釀的是啤酒，司酒長夢見的卻是葡萄。用這座墓葬模型看食物製作的分工，勿把它當成夢境的實景。[4]",
+          "url": "https://www.metmuseum.org/art/collection/search/544258",
+          "reading": "從入口進去，先到釀啤酒的工場，再到內間的麵包房。兩處都有人舂穀、磨粉。模型讓我們看見故事裏沒有出場的工人。再看司酒長的夢，這次他親手擠進杯子裏的又是甚麼？[4]",
           "license": "The Met · 20.3.12 · 公有領域"
         }
       ],
