@@ -12045,7 +12045,7 @@
       "day": 144,
       "range": "44:18–34",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 44:18–34",
       "focus": [
         "44:20–22",
@@ -12083,7 +12083,8 @@
       "arguments": [
         "回父親那裏的首尾問答",
         "兩個他的性命",
-        "從一起留下到代替"
+        "從一起留下到代替",
+        "44:28 三譯補出野獸，原文重現 37:33 後半句動詞，聽者正是被判已死的人。"
       ],
       "connections": [
         [
@@ -12108,15 +12109,15 @@
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/325842/1744567/main-image",
           "title": "古亞述商人致三位兄弟的楔形文字泥版信",
           "credit": "The Met · 66.245.1 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325842",
+          "url": "https://www.metmuseum.org/art/collection/search/325842",
           "reading": "館方指出普祖爾亞述寫給三兄弟的信主要涉及他與姪兒的商業糾紛。泥版能把一位兄弟的說法傳給其他人。猶大在場替不在場的父親說話，我們又怎樣分辨兩把聲音？這封信和雅各家沒有直接關係。[4]",
-          "license": "公有領域"
+          "license": "The Met · 66.245.1 · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures · 創 44:18–34 原文與詞形",
+          "label": "Open Scriptures · 創 37:31–33、44:18–34、45:1–3 原文與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -12133,6 +12134,11 @@
           "number": 4,
           "label": "The Met · Cuneiform tablet: private letter，66.245.1",
           "url": "https://www.metmuseum.org/art/collection/search/325842"
+        },
+        {
+          "number": 5,
+          "label": "Everett Fox · Torah in Translation: Rendering the Story of Joseph in English，44:28 與 37:33 的重疊動詞",
+          "url": "https://www.thetorah.com/article/torah-in-translation-rendering-the-story-of-joseph-in-english"
         }
       ],
       "translations": {
