@@ -11564,7 +11564,7 @@
       "day": 140,
       "range": "42:25–38",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 42:25–38",
       "focus": [
         "42:27–28",
@@ -11602,7 +11602,8 @@
       "arguments": [
         "還銀被動式與發問",
         "看與怕近音",
-        "兩次不在和一次要帶走"
+        "兩次不在和一次要帶走",
+        "42:34 把買賣和通行兩種理解放回 15、20 節，42:37、43:9 比較交到手上與從手中追討"
       ],
       "connections": [
         [
@@ -11621,7 +11622,8 @@
       "debates": [
         "兩幕合述或不同傳統",
         "臨到我或針對我",
-        "未說明還銀動機"
+        "未說明還銀動機",
+        "סחר 重點在來往還是交易"
       ],
       "applications": [
         "暫託服務和接送",
@@ -11632,15 +11634,15 @@
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/556749/1179241/main-image",
           "title": "草編的驢用馱袋模型",
           "credit": "The Met · 27.3.11 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/556749",
+          "url": "https://www.metmuseum.org/art/collection/search/556749",
           "reading": "看草莖交疊的方向，找出袋口的位置。這件墓葬模型讓人想像馱運時怎樣收放物品。經文沒有說兄弟用的是草袋，也沒有把袋裏的小銀囊當成馱袋。[4]",
-          "license": "公有領域"
+          "license": "The Met · 27.3.11 · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures · 創 42:25–38 原文與詞形",
+          "label": "Open Scriptures · 創 42:25–38、43:9、21 原文與詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -11662,6 +11664,11 @@
           "number": 5,
           "label": "NET Bible · 創 43:18–23，銀子的重量和管家的答覆",
           "url": "https://www.biblegateway.com/passage/?search=Genesis+43&version=NET"
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · Strong 5503 及 NAS 詞彙索引，סחר，往來與經商，參創 42:34",
+          "url": "https://biblehub.com/hebrew/5503.htm"
         }
       ],
       "translations": {
