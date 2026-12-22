@@ -6366,12 +6366,13 @@
       "day": 62,
       "range": "19:15–38",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 19:15–38",
       "focus": [
         "19:16–17",
         "19:26–29",
-        "19:31"
+        "19:31",
+        "19:33–35"
       ],
       "themes": [
         "上主憐憫與記念",
@@ -6412,12 +6413,18 @@
       "arguments": [
         "憐恤羅得與記念亞伯拉罕並行",
         "瑣珥保存而羅得再次離開",
-        "角色倒轉不等於報應或報復"
+        "角色倒轉不等於報應或報復",
+        "不許回望是陽性單數，回望卻是妻子的動作。動機及如何聽見未述。",
+        "為義人留下全城與送出羅得有距離。彼後 2 對義人的重讀不能替交女兒的決定辯護。"
       ],
       "connections": [
         [
           "得 1:15–18",
           "讓摩押女子自己說出選擇"
+        ],
+        [
+          "彼後 2:4–10",
+          "義人、審判和搭救，與創世記敘事分層。"
         ]
       ],
       "debates": [
@@ -6430,18 +6437,18 @@
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP836664.jpg",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/428346/1356486/main-image",
           "title": "拱門旁，有翼的人物伸手牽引一家人離開",
           "credit": "Heinrich Aldegrever · The Met · 41.1.139 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/428346",
-          "reading": "德國版畫家《羅得的故事》組畫之一，紙幅只有 11.4 × 8 厘米。沿着手臂看誰拉着誰，再讀第 16 節。翅膀、衣飾和城樓屬畫家的想像，文字則花了篇幅逐一提到人的手。[5]",
+          "url": "https://www.metmuseum.org/art/collection/search/428346",
+          "reading": "德國版畫家《羅得的故事》組畫之一，紙幅只有 11.4 × 8 厘米。看畫面右下角，帶翅膀的人物握住一隻手腕。再看第 16 節，經文怎樣一次又一次說到「手」？翅膀、衣飾和城樓屬畫家的想像，文字則花了篇幅逐一提到人的手。[5]",
           "license": "Heinrich Aldegrever · The Met · 41.1.139 · 公有領域"
         }
       ],
       "sources": [
         {
           "number": 1,
-          "label": "Open Scriptures｜創 8:1、18:22、19:15–38，希伯來文及詞形",
+          "label": "Open Scriptures｜創 8:1、18:22–33、19:8–38，希伯來文及詞形",
           "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
         },
         {
@@ -6457,12 +6464,22 @@
         {
           "number": 4,
           "label": "Kirsi Cobb｜Did Lot Get His Just Desserts? JSOT（2022），摘要，討論報復與創傷重演",
-          "url": "https://www.researchgate.net/publication/365877834_Did_Lot_Get_His_Just_Desserts_Trauma_Revenge_and_Re-enactment_in_Genesis_1930-38"
+          "url": "https://journals.sagepub.com/doi/10.1177/03090892221116921"
         },
         {
           "number": 5,
           "label": "The Met｜Heinrich Aldegrever，Lot and His Family Fleeing from Sodom，41.1.139",
           "url": "https://www.metmuseum.org/art/collection/search/428346"
+        },
+        {
+          "number": 6,
+          "label": "彼後 2:7｜希臘文與詞形，δίκαιον Λώτ",
+          "url": "https://biblehub.com/text/2_peter/2-7.htm"
+        },
+        {
+          "number": 7,
+          "label": "NET Bible｜彼後 2:4–10，審判與搭救",
+          "url": "https://www.biblegateway.com/passage/?search=2+Peter+2&version=NET"
         }
       ],
       "translations": {
@@ -6478,7 +6495,7 @@
       },
       "translationNote": "第 16 節三本都把原因放在拉手之前，也都按同行的一家人譯成領或帶「他們」出來。《中文標準譯本》說「憐恤」，《和合本修訂版》說「憐憫」，《新譯本》說「寬容」。後者凸顯遲疑的人仍獲等候，前兩本讓人想到身陷險境的人需要援手。原文讓人先看見那些手，才聽見解釋。第 29 節三本都清楚保留了記念和救出所指的兩個名字。",
       "followUp": [
-        "總審連讀 8:1、18:22、19:29 的記念和代求，勿由族源推斷後人的品格。"
+        "C 接第 61 日的手、看與呼聲，連到 20 章亞比米勒的發問和路得記。"
       ]
     },
     "43": {
