@@ -4,6 +4,18 @@ const ctx=vm.createContext({document:node,window:node,history:{},localStorage:{g
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
+// Rendering old offline data must ignore obsolete song metadata without changing the record.
+{
+ selected=2
+ const current=article()
+ const cached={...lesson(selected),song:['舊版資料','legacy-track','https://youtu.be/legacy-track','legacy-track']}
+ const before=JSON.stringify(cached)
+ data=src.map(row=>row.id===selected?cached:row)
+ assert.equal(lesson(selected),cached)
+ assert.equal(article(),current)
+ assert.equal(JSON.stringify(cached),before)
+ data=src
+}
 assert.equal(all.length,1460)
 assert.equal(new Set(all.map(l=>l.id)).size,1460)
 assert.equal(route.segments.length,98)
