@@ -10816,7 +10816,7 @@
       "day": 139,
       "range": "42:1–24",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 42:1–24",
       "focus": [
         "42:7–9",
@@ -10845,6 +10845,12 @@
           "šāmaʿnû … šəmaʿtem … šōmēaʿ",
           "創 42:21–23",
           "我們聽、你們聽、他在聽"
+        ],
+        [
+          "דָּמוֹ … נִדְרָשׁ",
+          "dāmô … niḏrāš",
+          "創 42:22",
+          "他的血正在被追討"
         ]
       ],
       "history": [
@@ -10854,7 +10860,8 @@
       "arguments": [
         "同根動詞認出和裝陌生",
         "一人回去改為一人留下",
-        "苦楚重複，聽的主語轉換"
+        "苦楚重複，聽的主語轉換",
+        "傳譯交代兄長的誤會，9:5 的主動追討與 42:22 的被動分詞"
       ],
       "connections": [
         [
@@ -10868,19 +10875,21 @@
       ],
       "debates": [
         "試驗動機與選西緬未明",
-        "苦難與報應是人物判讀"
+        "苦難與報應是人物判讀",
+        "新譯本明說向我們追討，原文未指明對象"
       ],
       "applications": [
         "校園欺凌旁觀者",
-        "暫緩自辯"
+        "暫緩自辯",
+        "更正淡化欺凌的說法"
       ],
       "images": [
         {
-          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545281/1467010/main-image",
-          "title": "梅克特拉墓的糧倉模型，搬運和量糧的人各有位置",
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545281/1467011/main-image",
+          "title": "梅克特拉墓糧倉模型，隔牆兩邊的搬運者和書記",
           "credit": "The Met · 20.3.11 · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545281",
-          "reading": "第 137 日看書記，今天試數搬糧的人。館方辨認出六人搬運，另有九人負責量度和記帳。出入一袋糧可以牽涉多少人？再看第 6 節，故事把整個賣糧過程集中在誰身上？模型沒有標示傳譯的職位。[4]",
+          "url": "https://www.metmuseum.org/art/collection/search/545281",
+          "reading": "第 137 日看過這座糧倉。換一個角度，沿着搬糧者肩上的袋子，找找隔牆上的門口。館方數出六人搬運，另有九人量度和記錄。模型分開呈現這些工作，第 6 節卻把賣糧的權柄集中在一個人身上。下拜的人怎會想到，這個人也聽得懂他們私下的談話？[4]",
           "license": "公有領域"
         }
       ],
@@ -10904,6 +10913,11 @@
           "number": 4,
           "label": "The Met · Model of a Granary with Scribes，20.3.11",
           "url": "https://www.metmuseum.org/art/collection/search/545281"
+        },
+        {
+          "number": 5,
+          "label": "W. D. Reyburn、E. McG. Fry · A Handbook on Genesis，42:23，傳譯與兄長的誤會",
+          "url": "https://tips.translation.bible/story/translation-commentary-on-genesis-4223/"
         }
       ],
       "translations": {
@@ -10917,7 +10931,7 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.42.CNV"
         ]
       },
-      "translationNote": "第 21 節《中文標準譯本》兩次用「苦楚」，《和合本修訂版》和《新譯本》都從「痛苦」轉到「苦難」，前者讓人聽到原文重複，後兩者分出內心感受和眼前遭遇。第 23 節，修訂版的「在聽」保留了那個正在發生的動作，標準譯本的「能聽懂」和新譯本的「聽得明白」則解釋了傳譯在場為何重要。第 22 節三本分別稱長兄為魯本、呂便和流本。",
+      "translationNote": "第 21 節《中文標準譯本》兩次用「苦楚」，《和合本修訂版》和《新譯本》都從「痛苦」轉到「苦難」，前者讓人聽到原文重複，後兩者分出內心感受和眼前遭遇。第 22 節，魯本（修訂版作呂便，新譯本作流本）剛說完「你們」，《新譯本》隨即譯出「向我們追討」，把說話的人也包括在內。另兩本只說血債或血來追討，留下誰要負責的問題。第 23 節，修訂版的「在聽」保留動作，標準譯本的「能聽懂」和新譯本的「聽得明白」點出哥哥們低估了約瑟甚麼。[1][5]",
       "followUp": [
         "比對 44 章猶大由我們轉到我。"
       ]
@@ -11050,7 +11064,7 @@
       "day": 141,
       "range": "43:1–14",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "passage": "創 43:1–14",
       "focus": [
         "43:8–10",
@@ -11074,6 +11088,12 @@
           "使他站在你面前"
         ],
         [
+          "יִתֵּן לָכֶם רַחֲמִים לִפְנֵי הָאִישׁ",
+          "yittēn lāḵem raḥămîm lip̄nê hāʾîš",
+          "創 43:14",
+          "願祂使你們在那人面前蒙憐憫"
+        ],
+        [
           "כַּאֲשֶׁר שָׁכֹלְתִּי שָׁכָלְתִּי",
           "kaʾăšer šāḵōltî šāḵāltî",
           "創 43:14",
@@ -11087,7 +11107,9 @@
       "arguments": [
         "複數求生到單數擔保",
         "見官與父親面前",
-        "兩次下埃及的貨物"
+        "兩次下埃及的貨物",
+        "兩次給你們，向上帝祈求與盼望官員放人",
+        "未具名的兄弟接 42:24、43:23"
       ],
       "connections": [
         [
@@ -11104,14 +11126,15 @@
         "喪子重複未確定情緒"
       ],
       "applications": [
-        "接放學與責任交接"
+        "一家人的膳食與代禱私隱",
+        "作保的責任及限度"
       ],
       "images": [
         {
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545131/1220764/main-image",
           "title": "橢圓形帶蓋貯物籃，內有食物和小碟",
           "credit": "The Met · 36.3.57a, b · 公有領域",
-          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545131",
+          "url": "https://www.metmuseum.org/art/collection/search/545131",
           "reading": "館方記下籃裏有麵包、椰棗、葡萄乾等。這是為死者預備的食物，並非迦南的行裝。試把維持一家生計的主糧和能送出去的少量土產分開想。第 2 節和第 11 節說吃完了甚麼，又有甚麼留下？[4]",
           "license": "公有領域"
         }
@@ -11136,6 +11159,11 @@
           "number": 4,
           "label": "The Met · Large Oval Storage Basket，36.3.57a, b",
           "url": "https://www.metmuseum.org/art/collection/search/545131"
+        },
+        {
+          "number": 5,
+          "label": "W. D. Reyburn、E. McG. Fry · A Handbook on Genesis，43:14，為誰求憐憫",
+          "url": "https://tips.translation.bible/story/translation-commentary-on-genesis-4314/"
         }
       ],
       "translations": {
@@ -11149,9 +11177,10 @@
           "https://www.bible.com/zh-TW/bible/40/GEN.43.CNV"
         ]
       },
-      "translationNote": "第 9 節《中文標準譯本》作「追討責任」，《和合本修訂版》作「要人」，《新譯本》作「追回他」。תְּבַקְשֶׁנּוּ（təḇaqšennû）詞尾有個「他」，後兩本使人聽見父親要的是兒子。標準譯本把擔保的責任說明，下一句又寫出「讓他站在你面前」。把兩句讀完，就知道猶大要交還的，不能折算成別的東西。[1][2]",
+      "translationNote": "第 9 節《中文標準譯本》作「追討責任」，《和合本修訂版》作「要人」，《新譯本》作「追回他」。תְּבַקְשֶׁנּוּ（təḇaqšennû）詞尾有個「他」，後兩本使人聽見父親要的是兒子。標準譯本把擔保的責任說明，下一句又寫出「讓他站在你面前」。把兩句讀完，就知道猶大要交還的，不能折算成別的東西。[1][2] 第 14 節，標準譯本和修訂版保留「在那人面前蒙憐憫」，呼應前面反覆提到見那人的面。《新譯本》說「使那人憐憫你們」，直接指出父親盼望誰施憐憫。三本都把這個願望帶到上帝面前。[5]",
       "followUp": [
-        "在 44:32 看重述怎樣延續對父親的責任。"
+        "在 44:32 看重述怎樣延續對父親的責任。",
+        "43:14、15、30 見面、憐憫與實際放人的距離"
       ]
     },
     "82": {
