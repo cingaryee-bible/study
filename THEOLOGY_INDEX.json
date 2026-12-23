@@ -33644,6 +33644,283 @@
           "explanation": "原文用「站」這個動詞。《修訂版》譯出在重擔下撐得住的意思。另兩譯保留姿勢，讀來格外有趣，從早站到晚的百姓如今可以回去，坐着的摩西反而終於站得住。[1][2][3][4]"
         }
       ]
+    },
+    "10185": {
+      "id": 10185,
+      "book": "出埃及記",
+      "day": 186,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "19",
+      "focus": [
+        "19:4",
+        "19:13"
+      ],
+      "passage": "出 19:1–25",
+      "themes": [
+        "背負與歸屬",
+        "祭司的國度",
+        "聽見與界限"
+      ],
+      "history": [
+        "十九世紀法國乾刻版畫可對讀感官描寫，無從定位西奈。"
+      ],
+      "arguments": [
+        "先回顧帶領，再以條件句呼召守約。",
+        "神使百姓聽見祂與摩西交談，仍分別各人走近的位置。"
+      ],
+      "connections": [
+        [
+          "出 3:12",
+          "山前的全營回應當日給摩西的記號。"
+        ],
+        [
+          "申 32:9–12",
+          "詩歌展開鷹的動作。"
+        ],
+        [
+          "彼前 2:9–12",
+          "接用群體稱呼，轉談宣揚與行為。"
+        ]
+      ],
+      "debates": [
+        "角聲長鳴的時間與可到的位置有不同理解。",
+        "群體的祭司身分不取消特定祭司的職事。"
+      ],
+      "applications": [
+        "尊重探訪當下的體力與意願。"
+      ],
+      "words": [
+        [
+          "סְגֻלָּה",
+          "səgullāh",
+          "19:5",
+          "特別珍視的產業",
+          "名詞前面有 לִי，表明歸誰所有。神既擁有全地，又在萬民中說這一群特別歸祂。《修訂版》正文用「子民」說明指的是人，旁註保留「寶貴的產業」的比喻。[2][4][5]"
+        ],
+        [
+          "מַמְלֶכֶת כֹּהֲנִים",
+          "mamleḵeṯ kōhănîm",
+          "19:6",
+          "祭司的國度",
+          "「國度」用連屬形接複數的「祭司」。整句向雅各家說，下一句也以國民為單位。到了第 22、24 節，祭司在百姓當中仍有特定位置。稱呼整個群體，並沒有取消職事的分別。[4][5][8]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/830299/1906490/main-image",
+          "雷雨中的郊野",
+          "雷雨風景｜Charles Jacque，1848 年，乾刻版畫",
+          "The Met · 公有領域 · 館藏原頁",
+          "https://www.metmuseum.org/art/collection/search/830299",
+          "找找天空和水面的線條分別朝哪個方向。把第 16 至 19 節讀出聲，哪些變化要用耳朵才留意得到？"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 出 19 正文及旁註",
+          "https://www.bible.com/bible/312/EXO.19.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 19 正文及旁註",
+          "https://www.bible.com/bible/2625/EXO.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 出 19 正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/EXO.19.CNV",
+          "譯本對讀"
+        ],
+        [
+          "Westminster Leningrad Codex · 出 19",
+          "https://biblehub.com/wlc/exodus/19.htm",
+          "原文"
+        ],
+        [
+          "NET Bible · 出 19 譯註與經文註釋",
+          "https://www.biblegateway.com/passage/?search=Exodus+19&version=NET",
+          "研究及註釋"
+        ],
+        [
+          "The Met · Charles Jacque · Landscape with Thunderstorm · 21.31",
+          "https://www.metmuseum.org/art/collection/search/830299",
+          "館藏資料"
+        ],
+        [
+          "Diana Abernethy · Commentary on Exodus 19:2–8a，19:4 的鷹與帶領",
+          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-11/commentary-on-exodus-192-8a-3",
+          "研究文章"
+        ],
+        [
+          "Bible Hub · 出 19:6｜國度的連屬形",
+          "https://biblehub.com/text/exodus/19-6.htm",
+          "原文工具"
+        ]
+      ],
+      "translations": [
+        {
+          "ref": "19:4",
+          "question": "旅程的終點在哪裏？",
+          "phrases": [
+            "帶你們**來到我這裡**",
+            "帶你們**來歸我**",
+            "帶領你們**到我這裡來**"
+          ],
+          "explanation": "原句最後一詞 אֵלָי 是「到我這裏」。《中文標準譯本》和《新譯本》讀得出移動的方向。《修訂版》的「歸」把讀者帶向下一節，聽見來到這裏的人如今屬誰。[1][2][3][4]"
+        },
+        {
+          "ref": "19:13",
+          "question": "角聲拉長，百姓可以到哪裏？",
+          "phrases": [
+            "子民才可以**上山**",
+            "他們才可**到山腳來**",
+            "你們才可以**上到山上來**"
+          ],
+          "explanation": "原文有「上」的動詞。《中文標準譯本》和《新譯本》保留上山的方向。NET 譯註把長鳴理解為顯現結束的信號。《修訂版》寫山腳，與第 17 節實際站的位置相應。第 19 節只說聲音漸響，未明說就是准許上山的長鳴。[5][1][2][3][4]"
+        }
+      ]
+    },
+    "10186": {
+      "id": 10186,
+      "book": "出埃及記",
+      "day": 187,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "20:1–17",
+      "focus": [
+        "20:2",
+        "20:10"
+      ],
+      "passage": "出 20:1–17",
+      "themes": [
+        "拯救與誡命",
+        "安息的權力",
+        "鄰舍的家"
+      ],
+      "history": [
+        "努瓦永雕像以版辨認摩西，屬中世紀教堂的詮釋。"
+      ],
+      "arguments": [
+        "曾被領出的人有權決定別人何時歇息。",
+        "兩張名單同時呈現受保障的人和家主的權力。"
+      ],
+      "connections": [
+        [
+          "創 2:1–3",
+          "第七日的賜福與成聖。"
+        ],
+        [
+          "申 5:12–15",
+          "記念為奴，讓僕婢一同安息。"
+        ],
+        [
+          "出 24:12",
+          "先聽見話，再領石版。"
+        ]
+      ],
+      "debates": [
+        "世代刑罰不提供追查個別苦難的公式。",
+        "安息保障並未使古代奴役消失。"
+      ],
+      "applications": [
+        "由接收訊息的一方判斷能否真正休息。"
+      ],
+      "words": [
+        [
+          "הוֹצֵאתִיךָ",
+          "hôṣēʾṯîḵā",
+          "20:2",
+          "我曾把你領出來",
+          "使役式完成式，第一人稱單數的主語和第二人稱陽性單數的受詞都在這一個動詞裏。神先說自己為「你」做過甚麼，才說「你」要怎樣生活。[4][9]"
+        ],
+        [
+          "זָכוֹר",
+          "zāḵôr",
+          "20:8",
+          "當記念",
+          "獨立不定式在句首用作命令，後面說目的是使這日分別為聖。第 9 至 11 節用六天的工作和第七天全家的停工，讓記念變得看得見。[4][5]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/471850/1560331/main-image",
+          "手持兩塊法版的摩西石像",
+          "摩西與法版｜法國努瓦永，約 1170 年，石灰岩彩塑",
+          "The Met · 公有領域 · 館藏原頁",
+          "https://www.metmuseum.org/art/collection/search/471850",
+          "若把摩西胸前的兩塊版暫時遮住，只讀第 1 至 2 節，哪一位先開口？祂怎樣讓聽的人認出祂？"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 出 20 正文及旁註",
+          "https://www.bible.com/bible/312/EXO.20.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 20 正文及旁註",
+          "https://www.bible.com/bible/2625/EXO.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 出 20 正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/EXO.20.CNV",
+          "譯本對讀"
+        ],
+        [
+          "Westminster Leningrad Codex · 出 20",
+          "https://biblehub.com/wlc/exodus/20.htm",
+          "原文"
+        ],
+        [
+          "NET Bible · 出 20 譯註與經文註釋",
+          "https://www.biblegateway.com/passage/?search=Exodus+20&version=NET",
+          "研究及註釋"
+        ],
+        [
+          "The Met · Sculpture of Moses with Tablets of the Law · 65.268",
+          "https://www.metmuseum.org/art/collection/search/471850",
+          "館藏資料"
+        ],
+        [
+          "Vanessa Lovelace · Commentary on Exodus 20:1–4, 7–9, 12–20，兩份名單的階層角度",
+          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-27/commentary-on-exodus-201-4-7-9-12-20",
+          "研究文章"
+        ],
+        [
+          "神版《和合本修訂版》申 5:12–15，安息與為奴的回憶",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "Bible Hub · 出 20:2｜領你出來的主語、受詞",
+          "https://biblehub.com/text/exodus/20-2.htm",
+          "原文工具"
+        ]
+      ],
+      "translations": [
+        {
+          "ref": "20:2",
+          "question": "說話的這一位做過甚麼？",
+          "phrases": [
+            "從**為奴之家**領出來的那一位",
+            "曾將你從埃及地**為奴之家**領出來",
+            "從**為奴之家**領出來"
+          ],
+          "explanation": "《中文標準譯本》用「那一位」把拯救寫進說話者的身分。《修訂版》和《新譯本》用「曾」或「曾經」提醒人回望。三譯都把為奴之家留下來，聽者知道自己曾活在哪一種權力之下。[1][2][3][4]"
+        },
+        {
+          "ref": "20:10",
+          "question": "名單最末還有誰？",
+          "phrases": [
+            "你城裡的**寄居者**",
+            "你城裏**寄居的客旅**",
+            "住在你城裡的**寄居者**"
+          ],
+          "explanation": "《修訂版》的客旅容易讓人想到路過的人。《新譯本》點明「住在」，《中文標準譯本》也把寄居者放在城裏。原句用「在你的門內」劃出範圍，休息不能只算同住的家人。[1][2][3][4]"
+        }
+      ]
     }
   }
 }
