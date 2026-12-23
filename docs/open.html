@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="6386b037bd007d3d">
+<meta name="journal-build" content="bd363a0598fbfcde">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -219,6 +219,16 @@ article .study-meta{padding:14px 0 12px}
 #study-credit{margin:12px 0 0;padding:10px 12px;background:#edf1e8;border-radius:10px;color:#405847;font-size:max(.84375rem,.75em);line-height:1.65;letter-spacing:normal;text-wrap:pretty}
 @media(max-width:360px){article .study-meta .row{gap:6px}article .study-meta .row>.ico{width:46px;height:46px}}
 #study-credit span{display:inline-block;max-width:100%}
+
+.figure-open{display:block;width:100%;cursor:zoom-in;border-radius:14px}
+dialog.image-viewer{box-sizing:border-box;inset:0;margin:auto;width:100%;max-width:none;height:100dvh;max-height:100%;padding:var(--top) env(safe-area-inset-right,0px) var(--safe) env(safe-area-inset-left,0px);border:0;border-radius:0;background:#171815;overflow:hidden;color:#fff}
+.image-viewer[open]{display:flex;flex-direction:column}
+.viewer-bar{display:flex;align-items:center;justify-content:space-between;padding:6px 12px;flex:none}
+.viewer-bar button{min-height:44px;padding:0 16px;border-radius:24px;font-size:16px;color:white;background:#363833}
+.viewer-bar form button{color:#285843;background:var(--paper)}
+.viewer-pane{display:flex;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
+.viewer-pane img{margin:auto;width:100%;height:auto;max-height:100%;object-fit:contain;background:transparent;border-radius:0;flex:none}
+.viewer-pane.zoomed img{width:200%;max-height:none}
 </style>
 
 </head><body><svg width="0" height="0" id="symbols" aria-hidden="true" style="position:absolute"></svg>
@@ -1038,9 +1048,31 @@ function scripture([name,path],id='312',ref=name){
 const paras=a=>a.map(p=>'<p>'+esc(p).replace(/\[(\d+)\]/g,(_,n)=>'<sup>'+btn('ref:'+n,'〔'+n+'〕')+'</sup>')+'</p>').join('')
 function section(t,s,kind='',i='',expanded=true){return `<details class="${kind}"${expanded?' open':''}><summary>${i?icon(i):''}${esc(t)}</summary>${s}</details>`}
 const prose=([h,...p])=>section(h,paras(p))
+function showFigure(button){
+ const viewer=document.createElement('dialog')
+ viewer.className='image-viewer'
+ viewer.setAttribute('aria-label','圖片預覽')
+ viewer.innerHTML='<div class="viewer-bar"><button type="button" aria-pressed="false">放大</button><form method="dialog"><button autofocus>關閉 ✕</button></form></div><div class="viewer-pane"></div>'
+ const pane=viewer.querySelector('.viewer-pane'),zoom=viewer.querySelector('[aria-pressed]')
+ const image=button.querySelector('img').cloneNode()
+ image.removeAttribute('width')
+ image.removeAttribute('height')
+ pane.append(image)
+ zoom.onclick=()=>{
+  const large=pane.classList.toggle('zoomed')
+  zoom.setAttribute('aria-pressed',String(large))
+  zoom.textContent=large?'縮小':'放大'
+  pane.scrollLeft=(pane.scrollWidth-pane.clientWidth)/2
+  pane.scrollTop=(pane.scrollHeight-pane.clientHeight)/2
+ }
+ viewer.onclick=e=>{if(e.target===pane||e.target===viewer)viewer.close()}
+ viewer.onclose=()=>viewer.remove()
+ document.body.append(viewer)
+ viewer.showModal()
+}
 function figure([file,alt,type,credit,url,prompt,cc]){
  const src=file.startsWith('https:')?file:'study/'+file
- return `<figure><a href="${src}" target="_blank" rel="noopener"><img decoding="async" referrerpolicy="no-referrer" src="${src}" width="540" height="320" alt="${esc(alt)}"></a><figcaption><b>${esc(type)}</b>${txt(esc(prompt),'')}${link(url,esc(credit))}${cc?link(cc,'授權條款'):''}</figcaption></figure>`
+ return `<figure><button type="button" class="figure-open" data-a="view-image" aria-haspopup="dialog" aria-label="查看大圖：${esc(alt)}"><img decoding="async" referrerpolicy="no-referrer" src="${src}" width="540" height="320" alt="${esc(alt)}"></button><figcaption><b>${esc(type)}</b>${txt(esc(prompt),'')}${link(url,esc(credit))}${cc?link(cc,'授權條款'):''}</figcaption></figure>`
 }
 function source([s,url,category,pg]){
  let type=category||(/biblehub/.test(url)?'原文工具':/metmuseum|britishmuseum|art\.|museum/.test(url)?'館藏資料':/usccb|hkbs|bible.org|biblegateway/.test(url)?'經文及註釋':/map/.test(url)?'地圖':/thetorah/.test(url)?'研究文章':'參考資料')
@@ -2472,6 +2504,7 @@ function act(command){
 }
 function clicked(el){
  let command=el.dataset.a||el.dataset.fn.replace('spot','spot:')
+ if(command==='view-image')return showFigure(el)
  if(command==='study-credit'){
   const note=$('#study-credit')
   note.hidden=!note.hidden
@@ -2492,7 +2525,7 @@ function watchForRelease(){
   win:window,doc:document,worker:navigator.serviceWorker,session,
   version:$('meta[name="journal-build"]').content,
   ready:()=>loaded&&!!page,
-  canLeave:()=>!dialog.open&&!writing&&!waiting&&!cloudTimer&&
+  canLeave:()=>!dialog.open&&!$('.image-viewer[open]')&&!writing&&!waiting&&!cloudTimer&&
     !document.activeElement?.matches('input,textarea,select,[contenteditable]')&&
     !$('#search')?.value&&!$('#qnotes')?.value,
   prepare:()=>{

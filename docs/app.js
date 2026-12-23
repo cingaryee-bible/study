@@ -391,9 +391,31 @@ function scripture([name,path],id='312',ref=name){
 const paras=a=>a.map(p=>'<p>'+esc(p).replace(/\[(\d+)\]/g,(_,n)=>'<sup>'+btn('ref:'+n,'〔'+n+'〕')+'</sup>')+'</p>').join('')
 function section(t,s,kind='',i='',expanded=true){return `<details class="${kind}"${expanded?' open':''}><summary>${i?icon(i):''}${esc(t)}</summary>${s}</details>`}
 const prose=([h,...p])=>section(h,paras(p))
+function showFigure(button){
+ const viewer=document.createElement('dialog')
+ viewer.className='image-viewer'
+ viewer.setAttribute('aria-label','圖片預覽')
+ viewer.innerHTML='<div class="viewer-bar"><button type="button" aria-pressed="false">放大</button><form method="dialog"><button autofocus>關閉 ✕</button></form></div><div class="viewer-pane"></div>'
+ const pane=viewer.querySelector('.viewer-pane'),zoom=viewer.querySelector('[aria-pressed]')
+ const image=button.querySelector('img').cloneNode()
+ image.removeAttribute('width')
+ image.removeAttribute('height')
+ pane.append(image)
+ zoom.onclick=()=>{
+  const large=pane.classList.toggle('zoomed')
+  zoom.setAttribute('aria-pressed',String(large))
+  zoom.textContent=large?'縮小':'放大'
+  pane.scrollLeft=(pane.scrollWidth-pane.clientWidth)/2
+  pane.scrollTop=(pane.scrollHeight-pane.clientHeight)/2
+ }
+ viewer.onclick=e=>{if(e.target===pane||e.target===viewer)viewer.close()}
+ viewer.onclose=()=>viewer.remove()
+ document.body.append(viewer)
+ viewer.showModal()
+}
 function figure([file,alt,type,credit,url,prompt,cc]){
  const src=file.startsWith('https:')?file:'study/'+file
- return `<figure><a href="${src}" target="_blank" rel="noopener"><img decoding="async" referrerpolicy="no-referrer" src="${src}" width="540" height="320" alt="${esc(alt)}"></a><figcaption><b>${esc(type)}</b>${txt(esc(prompt),'')}${link(url,esc(credit))}${cc?link(cc,'授權條款'):''}</figcaption></figure>`
+ return `<figure><button type="button" class="figure-open" data-a="view-image" aria-haspopup="dialog" aria-label="查看大圖：${esc(alt)}"><img decoding="async" referrerpolicy="no-referrer" src="${src}" width="540" height="320" alt="${esc(alt)}"></button><figcaption><b>${esc(type)}</b>${txt(esc(prompt),'')}${link(url,esc(credit))}${cc?link(cc,'授權條款'):''}</figcaption></figure>`
 }
 function source([s,url,category,pg]){
  let type=category||(/biblehub/.test(url)?'原文工具':/metmuseum|britishmuseum|art\.|museum/.test(url)?'館藏資料':/usccb|hkbs|bible.org|biblegateway/.test(url)?'經文及註釋':/map/.test(url)?'地圖':/thetorah/.test(url)?'研究文章':'參考資料')
@@ -1825,6 +1847,7 @@ function act(command){
 }
 function clicked(el){
  let command=el.dataset.a||el.dataset.fn.replace('spot','spot:')
+ if(command==='view-image')return showFigure(el)
  if(command==='study-credit'){
   const note=$('#study-credit')
   note.hidden=!note.hidden
@@ -1845,7 +1868,7 @@ function watchForRelease(){
   win:window,doc:document,worker:navigator.serviceWorker,session,
   version:$('meta[name="journal-build"]').content,
   ready:()=>loaded&&!!page,
-  canLeave:()=>!dialog.open&&!writing&&!waiting&&!cloudTimer&&
+  canLeave:()=>!dialog.open&&!$('.image-viewer[open]')&&!writing&&!waiting&&!cloudTimer&&
     !document.activeElement?.matches('input,textarea,select,[contenteditable]')&&
     !$('#search')?.value&&!$('#qnotes')?.value,
   prepare:()=>{
