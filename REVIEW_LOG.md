@@ -1968,3 +1968,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 B28｜近親站遠和求主退後。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 B29｜第一卷收結時，誰仍在等候。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 B30｜第一聲「我的神」放在哪裏。見 BOOK_REVIEW_LOG.md。未發佈。
