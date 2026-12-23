@@ -15393,7 +15393,7 @@
       "day": 39,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 2,
+      "revision": 3,
       "range": "5:1–20",
       "passage": "可 5:1–20",
       "focus": [
@@ -15421,7 +15421,8 @@
         "低加坡里指地區，羅馬軍事詞義不等於編制人數"
       ],
       "arguments": [
-        "污靈求留下來，求進入豬羣"
+        "污靈求留下來，求進入豬羣",
+        "地區與湖岸定位分開，補看豬、懼怕和家人接待。"
       ],
       "connections": [
         [
@@ -15437,7 +15438,8 @@
         "區分地名異讀、當事人與污靈的聲音，不代豬主定罪"
       ],
       "applications": [
-        "由當事人決定故事向誰說，另同步第 38 日目錄的加利利海用語"
+        "誰還留着那把鎖匙？",
+        "為一個離家的人和仍在家中的人分別禱告。試把兩邊的需要各寫一句。若有一邊只剩自己的猜想，先把那一句改成問題。"
       ],
       "images": [
         {
@@ -15498,15 +15500,21 @@
           "number": 10,
           "label": "USCCB，NABRE｜可 5:1–20，地名異讀、羣與豬羣",
           "url": "https://bible.usccb.org/bible/mark/5"
+        },
+        {
+          "number": 11,
+          "label": "Encyclopedia of the Bible，Gerasa, Gerasenes，城址與異名",
+          "url": "https://search.biblegateway.com/resources/encyclopedia-of-the-bible/Gerasa-Gerasenes"
         }
-      ]
+      ],
+      "secondReview": "地區與湖岸定位分開，補看豬、懼怕和家人接待。"
     },
     "10040": {
       "id": 10040,
       "day": 40,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 2,
+      "revision": 3,
       "range": "5:21–43",
       "passage": "可 5:21–43",
       "focus": [
@@ -15534,7 +15542,8 @@
         "利 15 的接觸規定不證明家人驅逐，保留亞蘭語及馬可釋語"
       ],
       "arguments": [
-        "第 35 節用了兩次 ἔτι（eti，還）"
+        "第 35 節用了兩次 ἔτι（eti，還）",
+        "παρακούσας 的兩義與另一底本分查，兩次俯伏和觸摸對讀。"
       ],
       "connections": [
         [
@@ -15550,7 +15559,8 @@
         "5:36 聽見與不理會須分清異文及語義"
       ],
       "applications": [
-        "讓人說完病史，不以療效量信心"
+        "讓我把事情慢慢說完",
+        "若有合適的人，提出一件你做得到的事，例如陪他覆診或代買一餐飯，讓對方自在地接受或婉拒。"
       ],
       "images": [
         {
@@ -15611,15 +15621,26 @@
           "number": 10,
           "label": "《新譯本》可 5，正文與譯註",
           "url": "https://www.bible.com/zh-TW/bible/40/MRK.5.CNV"
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub，可 5:36，對照 Nestle 1904 與公認經文",
+          "url": "https://biblehub.com/text/mark/5-36.htm"
+        },
+        {
+          "number": 12,
+          "label": "Thayer’s Greek Lexicon，παρακούω，參可 5:36",
+          "url": "https://biblehub.com/greek/3878.htm"
         }
-      ]
+      ],
+      "secondReview": "παρακούσας 的兩義與另一底本分查，兩次俯伏和觸摸對讀。"
     },
     "10041": {
       "id": 10041,
       "day": 41,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 2,
+      "revision": 3,
       "range": "6:1–29",
       "passage": "可 6:1–29",
       "focus": [
@@ -15637,6 +15658,12 @@
           "ēporei",
           "可 6:20",
           "他感到困惑"
+        ],
+        [
+          "αὐτοῦ ／ αὐτῆς τῆς Ἡρῳδιάδος",
+          "autou ／ autēs tēs Hērōdiados",
+          "可 6:22",
+          "他的 ／ 希羅底自己的"
         ]
       ],
       "themes": [
@@ -15647,7 +15674,8 @@
         "寄宿禮節及希律的稱謂"
       ],
       "arguments": [
-        "第 18 節，約翰用「不合法」指出希律權力的界線"
+        "第 18 節，約翰用「不合法」指出希律權力的界線",
+        "核 6:22 女兒異文、處刑權和宴席層級，回接 1:14。"
       ],
       "connections": [
         [
@@ -15663,7 +15691,8 @@
         "20 節動詞及 22 節親屬關係有異讀，不從別處補名字"
       ],
       "applications": [
-        "有權收回承諾的人承擔改口代價"
+        "掌聲過後，還能收回一句話嗎？",
+        "檢視一個牽涉別人的承諾。若當時未問過對方，今天先聽他的處境，再由自己負責需要作出的調整。"
       ],
       "images": [
         {
@@ -15714,8 +15743,14 @@
           "number": 8,
           "label": "《新譯本》可 6，正文與譯註",
           "url": "https://www.bible.com/zh-TW/bible/40/MRK.6.CNV"
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub，可 6:22，Nestle、Westcott–Hort 及其他希臘文本的代詞差異",
+          "url": "https://biblehub.com/text/mark/6-22.htm"
         }
-      ]
+      ],
+      "secondReview": "核 6:22 女兒異文、處刑權和宴席層級，回接 1:14。"
     },
     "10042": {
       "id": 10042,
