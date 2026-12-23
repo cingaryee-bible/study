@@ -1938,3 +1938,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 B13｜導論分清正典五卷及手帳十四次進入。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 B14｜兩條路、王尋求庇護和孩童的口。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 B15｜聲音、甦動的山與等候的眾生。見 BOOK_REVIEW_LOG.md。未發佈。
