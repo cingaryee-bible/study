@@ -18457,13 +18457,19 @@
       "day": 98,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 2,
+      "revision": 3,
       "range": "15:21–47",
       "passage": "可 15:21–47",
       "focus": [
         "15:27–29、39–41、47"
       ],
       "words": [
+        [
+          "ἄλλους ἔσωσεν … ἑαυτὸν … σῶσαι",
+          "allous esōsen … heauton … sōsai",
+          "可 15:31",
+          "救了別人……救自己"
+        ],
         [
           "ἐθεώρουν",
           "etheōroun",
@@ -18486,7 +18492,8 @@
         "預備日入夜前請領遺體，分辨馬可的墓穴和太 27:60 的新墓"
       ],
       "arguments": [
-        "彼得在 14:54 遠遠地跟着耶穌，婦女在 15:40 遠遠地觀看"
+        "彼得在 14:54 遠遠地跟着耶穌，婦女在 15:40 遠遠地觀看",
+        "從救別人、幔裂及斷氣辨認十字架上的王。對讀 Nel、Davidsen 和 NABRE，區分百夫長所見、所信與讀者所知。"
       ],
       "connections": [
         [
@@ -18502,7 +18509,8 @@
         "15:28 在正文或附註，百夫長未被描述為見到殿內幔子"
       ],
       "applications": [
-        "陪伴喪親者，讓哀問有時間說出口"
+        "記得的人",
+        "若有合適的對象，記下一個需要多一點陪伴的日子。到時先問候，讓對方自由選擇談及或暫時不談往事。"
       ],
       "images": [
         {
@@ -18558,8 +18566,19 @@
           "number": 9,
           "label": "《新譯本》可 15，正文與譯註",
           "url": "https://www.bible.com/zh-TW/bible/40/MRK.15.CNV"
+        },
+        {
+          "number": 10,
+          "label": "Marius Nel，Mark’s distinctive emphasis on the temple’s torn curtain，In die Skriflig，論審判及天地相通",
+          "url": "https://www.scielo.org.za/j/ids/a/vL97cDsgrYKdzp6wZNk9kby/?lang=en"
+        },
+        {
+          "number": 11,
+          "label": "Ole Davidsen，The Centurion’s Confession，Aarhus University，2018，頁 8–13，人物所見與讀者所知",
+          "url": "https://pure.au.dk/ws/files/126889673/The_Centurion.ENG.PRINT.pdf"
         }
-      ]
+      ],
+      "secondReview": "從救別人、幔裂及斷氣辨認十字架上的王。對讀 Nel、Davidsen 和 NABRE，區分百夫長所見、所信與讀者所知。"
     },
     "10098": {
       "id": 10098,
