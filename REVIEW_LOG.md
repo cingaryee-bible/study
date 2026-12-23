@@ -1954,3 +1954,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 B21｜把第十八篇前後兩日重接。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 B22｜誰為王說話。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 B23｜回到殿中與字母排完以後。見 BOOK_REVIEW_LOG.md。未發佈。
