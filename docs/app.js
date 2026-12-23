@@ -511,12 +511,12 @@ function progress(){
  for(let l of all.filter(x=>done(x.id)))for(let [,,a,b,c] of l.refs){part+=(b-a+1)/c;if(l.gen)gen+=(b-a+1)/c;if(l.book==='馬可福音')mrk+=(b-a+1)/c;if(l.book==='雅各書')jas+=(b-a+1)/c;if(l.book==='詩篇')ps+=(b-a+1)/c}
  modal('我的進度',`${btn('bag','我的郵票與護照　'+albumCount()+' / 66 卷','btn wide gap')}<div class="soft stack top"><h2>創世記　${count()} / 95 段</h2><p>創世記經文　${(gen/50*100).toFixed(2)}%</p><h2>馬可福音　${markDone()} / 41 篇</h2><p>馬可福音經文　${(mrk/16*100).toFixed(2)}%</p><h2>詩篇選讀　${psalmDone()} / 59 篇</h2><p>全卷詩篇經文　${(ps/150*100).toFixed(2)}%</p><h2>雅各書　${jamesDone()} / 11 篇</h2><p>雅各書經文　${(jas/5*100).toFixed(2)}%</p>${vols.map(v=>'<h2>'+v.name+'　'+volProgress(v)+' 篇</h2>').join('')}<p>全程　${totalDone()} / 1,460 日</p><p>全本經文進度　${(part/1189*100).toFixed(3)}%</p></div>${txt('每章按已讀經節比例計算。導論、專題、整合及總結只計入篇數。','muted gap')}${btn('route:0','查看四年全程','primary wide')}`)
 }
-const prompts=['今日經文有甚麼發現？','有甚麼值得繼續思考？','我的禱告','自由筆記']
 const hasNote=n=>state.notes[n]?.lines.some(s=>s.trim())
 function journal(){
  return title('journal','我的手帳')+tabs('notesTab',['讀經筆記','收藏'],notetab)+btn('edit:'+focus().id,icon('pencil')+'Day '+pad(focus().day)+' · 寫筆記','primary wide')+'<input id="qnotes" type="search" class="top" aria-label="搜尋手帳" placeholder="搜尋篇名、經文或筆記"><div id="entries">'+entries('')+'</div>'+pair(btn('export','匯出筆記','btn'),btn('print','列印筆記','btn'))
 }
-const noteText=n=>(state.notes[n]?.lines||[]).map((s,i)=>s.trim()?prompts[i]+'\n'+s:'').filter(Boolean).join('\n\n')
+// Older backups use three guided fields followed by free text. Read all four without rewriting them on open.
+const noteText=n=>(state.notes[n]?.lines||[]).filter(s=>s.length).join('\n\n')
 function entries(q){
  const query=q.toLowerCase()
  const ls=all.filter(l=>(notetab===1?state.stars[l.id]:hasNote(l.id))&&[l.name,l.title,noteText(l.id)].join('').toLowerCase().includes(query))
@@ -526,11 +526,13 @@ function entries(q){
 let noteId=0
 function edit(n){
  noteId=n
- modal('Day '+pad(dayOf(n))+' · '+by(n).name,txt(by(n).title,'gap')+tabs('write',['引導式筆記','自由筆記'],state.notes[n]?.mode||0)+prompts.map((p,i)=>`<label class="prompt" ${(state.notes[n]?.mode===1)!==(i===3)?'hidden':''}>${p}<textarea rows="3" data-note="${i}" placeholder="寫下來…">${esc(state.notes[n]?.lines[i])}</textarea></label>`).join('')+`<p class="muted" id="saved">自動儲存在這部裝置</p>${pair(btn('save','儲存筆記','primary'),btn('notes','查看手帳','btn'))}`)
+ modal('Day '+pad(dayOf(n))+' · '+by(n).name,txt(by(n).title,'gap')+`<textarea rows="9" data-note="3" aria-label="自由筆記" placeholder="寫下來…"></textarea><p class="muted" id="saved">自動儲存在這部裝置</p>${pair(btn('save','儲存筆記','primary'),btn('notes','查看手帳','btn'))}`)
+ $('dialog textarea[data-note]').value=noteText(n)
 }
 function persistNote(){
- let prev=state.notes[noteId],lines=$$('.prompt textarea').map(e=>e.value)
- state.notes[noteId]={lines,time:Date.now(),mode:+$('.prompt').hidden}
+ const text=$('dialog textarea[data-note]').value
+ // Keep the v1 free-text slot for backups and sync with older devices.
+ if(text!==noteText(noteId))state.notes[noteId]={lines:['','','',text],time:Date.now(),mode:1}
  let ok=save();$('#saved').textContent=ok?'✓ 已儲存於本機':'儲存失敗，請複製筆記後再離開。';return ok
 }
 dialog.addEventListener('close',()=>{if(page==='notes'&&$('#entries'))$('#entries').innerHTML=entries($('#qnotes').value)})
@@ -662,7 +664,7 @@ function legPage(k){
  modal(s[0],legSeal(k)+txt(s[2]+' · '+(ls.length-left.length)+' / '+ls.length+' 日','center accent')+txt(s[1],'gap')+
  (got(i)?txt('已收藏　'+esc(dateOf(i)),'center gap'):txt('完成這段的所有研讀日便可蓋章，包括導論、專題和回顧。可隨時補讀。','muted gap'))+
  (next?btn('read:'+next.id,'接着讀　Day '+next.day,'primary wide top'):'')+
- (k===51?btn('edit:'+all[729].id,'寫下第二年回顧','btn wide top')+ls.filter(l=>!done(l.id)||hasNote(l.id)).map(entry).join(''):k===24?btn('edit:'+all[364].id,'寫下第一年回顧','btn wide top')+ls.filter(l=>!done(l.id)||hasNote(l.id)).map(entry).join(''):k===8?btn('edit:95','寫下旅程回顧','btn wide top')+firstLegs.slice(0,8).map(([name],j)=>btn('gift:'+(legBase+j),name,'line wide')).join(''):ls.map(l=>entry(l)+(hasNote(l.id)?txt(esc(noteText(l.id)),'notes soft'):'')).join('')))
+ (k===51?btn('edit:'+all[729].id,'寫下第二年回顧','btn wide top')+left.map(entry).join(''):k===24?btn('edit:'+all[364].id,'寫下第一年回顧','btn wide top')+left.map(entry).join(''):k===8?btn('edit:95','寫下旅程回顧','btn wide top')+firstLegs.slice(0,8).map(([name],j)=>btn('gift:'+(legBase+j),name,'line wide')).join(''):ls.map(entry).join('')))
 }
 const use=(n,x,y,s=1)=>`<use href="#${n}" transform="translate(${x} ${y}) scale(${s})"/>`
 const picture=(s,locked=false)=>`<svg viewBox="0 0 140 108" class="art${locked?' silhouette':''}" aria-hidden="true">${s}</svg>`
@@ -1800,9 +1802,8 @@ function act(command){
  case 'cat':cat=n;return go('bag',0,true)
  case 'learn':return knowledge(...arg.split('-').map(Number))
  case 'gift':return gift(n)
- case 'look':{let ls=unit(n),own=state.medals.includes(n);return modal(units[n][0],'<div class="'+(own?'':'unfilled')+'">'+unitMedal(n)+'</div>'+txt((own?'單元回顧':'完成以下各段可蓋章')+' · 創世記 '+units[n][1],'center')+ls.map(l=>entry(l)+(hasNote(l.id)?txt(esc(noteText(l.id)),'notes soft'):'')).join(''))}
+ case 'look':{let ls=unit(n),own=state.medals.includes(n);return modal(units[n][0],'<div class="'+(own?'':'unfilled')+'">'+unitMedal(n)+'</div>'+txt((own?'單元回顧':'完成以下各段可蓋章')+' · 創世記 '+units[n][1],'center')+ls.map(entry).join(''))}
  case 'notesTab':notetab=n===1?1:0;return draw()
- case 'write':$$('.prompt').forEach((x,i)=>x.hidden=(i===3)!==(n===1));$$('dialog .subnav button').forEach((b,i)=>b.classList.toggle('active',i===n));return
  case 'edit':return edit(n)
  case 'save':if(persistNote()){close();toast('已儲存筆記')}return
  case 'star':if(state.stars[n])delete state.stars[n];else state.stars[n]=true
