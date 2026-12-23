@@ -22025,6 +22025,490 @@
           "繁體正文及譯註"
         ]
       ]
+    },
+    "10179": {
+      "id": 10179,
+      "day": 180,
+      "book": "詩篇",
+      "kind": "詩歌研讀",
+      "revision": 3,
+      "range": "114",
+      "passage": "詩篇 114",
+      "focus": [
+        "同一首詩裏，需要水退，也需要水來。"
+      ],
+      "themes": [
+        "臨在與治理",
+        "拯救和供應"
+      ],
+      "words": [
+        [
+          "וַיָּנֹס",
+          "vayyanos",
+          "它就奔逃",
+          "詩 114:3",
+          "先是第三人稱，說海奔逃。第 5 節用 תָנוּס（tanus，你奔逃），變成第二人稱。一個動作講了兩次，讀者從旁觀一件往事，變成可以朝着海發問的人。[4][11][12]"
+        ],
+        [
+          "חוּלִי",
+          "ḥuli",
+          "你要震動",
+          "詩 114:7",
+          "陰性單數命令，向同樣是陰性單數的大地發出。第 5–6 節的問題沒有等來海和山的答覆。詩把說話的對象擴展到大地，吩咐它在雅各的上帝面前震動。[4][7][19]"
+        ],
+        [
+          "לְקָדְשׁוֹ",
+          "leqodsho",
+          "作他的聖所",
+          "詩 114:2",
+          "所屬詞尾對照譯本補出的稱呼。[6]"
+        ],
+        [
+          "הַהֹפְכִי",
+          "hahofekhi",
+          "使之轉變的那一位",
+          "詩 114:8",
+          "分詞接上文主的稱呼。[20]"
+        ]
+      ],
+      "history": [
+        "米示拿逾越節席間的誦讀界線，與原始場合分開。",
+        "透納小艇與海的奔逃，異於第 80 日找船和鯨魚。"
+      ],
+      "arguments": [
+        "平行的族名和兩個所屬詞尾。",
+        "海看見的對象留白，動詞轉作第二人稱。",
+        "命令大地，分詞描寫雅各的上帝。"
+      ],
+      "connections": [
+        [
+          "詩 77:16、113:1–5",
+          "看見與「他的」"
+        ],
+        [
+          "出 14、書 3–4",
+          "兩次水退，兩代述說"
+        ],
+        [
+          "出 19:3–6、18",
+          "雅各家及西奈山"
+        ],
+        [
+          "出 17、民 20",
+          "兩次磐石出水"
+        ]
+      ],
+      "debates": [
+        "聖所沒有交代建築形式。",
+        "受詞留白不等於蓄意猜謎，未點名山嶺。"
+      ],
+      "applications": [
+        "搬家後重新聆聽需要。"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437854/1685823/main-image",
+          "捕鯨船與浪濤中的鯨魚",
+          "捕鯨者｜J. M. W. Turner，約 1845 年，布本油畫",
+          "The Met · Catharine Lorillard Wolfe Collection, Wolfe Fund, 1896 · 96.29 · Public Domain",
+          "https://www.metmuseum.org/art/collection/search/437854",
+          "第 80 日我們找船和鯨魚。今天看看白色浪花旁東歪西倒的小艇。畫中誰像要逃命？讀詩篇 114:3，把「奔逃」交給海來演。這是十九世紀的捕鯨場面，和詩人的想像相隔很遠。"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本 · 詩篇 114",
+          "https://wd.bible/bible/psa.114.csbt",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 詩篇 114",
+          "https://www.bible.com/bible/2625/PSA.114.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "新譯本 · 詩篇 114",
+          "https://www.bible.com/zh-TW/bible/40/PSA.114.CNV",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "Westminster Leningrad Codex · 詩篇 114",
+          "https://biblehub.com/wlc/psalms/114.htm",
+          "希伯來文底本"
+        ],
+        [
+          "Mechon Mamre · תהלים 114",
+          "https://mechon-mamre.org/p/pt/pt26b4.htm",
+          "希伯來經節編號"
+        ],
+        [
+          "Bible Hub · 詩 114:2",
+          "https://biblehub.com/text/psalms/114-2.htm",
+          "原文詞形"
+        ],
+        [
+          "A. F. Kirkpatrick · Cambridge Bible for Schools and Colleges, Psalm 114",
+          "https://biblehub.com/commentaries/cambridge/psalms/114.htm",
+          "詩篇註釋",
+          "第 1–3、7–8 節，並行句、代詞、命令及分詞"
+        ],
+        [
+          "和合本修訂版（神版） · 出埃及記 19",
+          "https://www.bible.com/bible/2625/EXO.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 詩篇 113",
+          "https://www.bible.com/bible/2625/PSA.113.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "Mishnah Pesaḥim 10:6 · Sefaria",
+          "https://www.sefaria.org/Mishnah_Pesachim.10.6",
+          "猶太禮儀文獻",
+          "逾越節席間，誦讀讚美詩至何處的兩種意見"
+        ],
+        [
+          "Bible Hub · 詩 114:3",
+          "https://biblehub.com/text/psalms/114-3.htm",
+          "原文詞形"
+        ],
+        [
+          "Bible Hub · 詩 114:5",
+          "https://biblehub.com/text/psalms/114-5.htm",
+          "原文詞形"
+        ],
+        [
+          "和合本修訂版（神版） · 詩篇 77",
+          "https://www.bible.com/bible/2625/PSA.77.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "The Metropolitan Museum of Art · Whalers",
+          "https://www.metmuseum.org/art/collection/search/437854",
+          "館藏及原圖",
+          "96.29 · Public Domain"
+        ],
+        [
+          "NET Bible · Psalm 114",
+          "https://www.biblegateway.com/passage/?search=Psalm%20114&version=NET",
+          "翻譯及文本註",
+          "第 3–4、8 節，兩次過水、西奈山與磐石"
+        ],
+        [
+          "和合本修訂版（神版） · 出埃及記 14",
+          "https://www.bible.com/bible/2625/EXO.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 約書亞記 3",
+          "https://www.bible.com/bible/2625/JOS.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 約書亞記 4",
+          "https://www.bible.com/bible/2625/JOS.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "Bible Hub · 詩 114:7",
+          "https://biblehub.com/text/psalms/114-7.htm",
+          "原文詞形"
+        ],
+        [
+          "Bible Hub · 詩 114:8",
+          "https://biblehub.com/text/psalms/114-8.htm",
+          "原文詞形"
+        ],
+        [
+          "和合本修訂版（神版） · 出埃及記 17",
+          "https://www.bible.com/bible/2625/EXO.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 民數記 20",
+          "https://www.bible.com/bible/2625/NUM.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ]
+      ]
+    },
+    "10180": {
+      "id": 10180,
+      "day": 181,
+      "book": "詩篇",
+      "kind": "詩歌研讀",
+      "revision": 3,
+      "range": "136",
+      "passage": "詩篇 136",
+      "focus": [
+        "第 175 日慈愛會否用盡的提問，與二十六次答句。"
+      ],
+      "themes": [
+        "永存的慈愛",
+        "受壓者的拯救與戰爭",
+        "供應眾生"
+      ],
+      "words": [
+        [
+          "הוֹדוּ",
+          "hodu",
+          "你們要稱謝",
+          "詩 136:1",
+          "這個複數命令在第 1、2、3 節接連出現，直到第 26 節才再寫出來。第 4 節原文以「向那行……的」接續，中文補出稱謝，讓讀者聽出前一句的邀請還在繼續。[1][2][3][4][6][7][8]"
+        ],
+        [
+          "נֹתֵן",
+          "noten",
+          "賜下的那一位",
+          "詩 136:25",
+          "分詞讓我們從所做的事認出這一位。第 4 節以分詞寫祂行大奇事，這裏又用分詞寫祂給食物。把兩行對讀，一頓飯也值得全體唱出同一句回答。單憑分詞本身，不能推斷每個人此刻都已吃飽。[4][8][20]"
+        ],
+        [
+          "חַסְדּוֹ",
+          "ḥasdo",
+          "他的慈愛",
+          "詩 136:1–26",
+          "每節的答句。[4][6]"
+        ],
+        [
+          "וְנִעֵר",
+          "veniʿer",
+          "他抖落",
+          "詩 136:15",
+          "與出 14:27 同一動詞，受詞有別。[13][14]"
+        ],
+        [
+          "שֶׁבְּשִׁפְלֵנוּ",
+          "shebeshiflenu",
+          "那在我們卑微時……的",
+          "詩 136:23",
+          "第一人稱複數進入。[19]"
+        ],
+        [
+          "לְכָל־בָּשָׂר",
+          "lekhol-basar",
+          "給凡有血有肉的",
+          "詩 136:25",
+          "人類或包括動物。[16][20]"
+        ]
+      ],
+      "history": [
+        "拉 3 的唱和有歡呼與哭聲，不能指定唱足本詩。",
+        "底比斯墓葬食物籃與 Hatnefer，個人的份量。"
+      ],
+      "arguments": [
+        "稱謝命令四次，副歌二十六次。",
+        "光體三節、過海三節、曠野一節、列王及土地六節。",
+        "僕人以色列轉為我們，再到凡有血有肉的。"
+      ],
+      "connections": [
+        [
+          "創 1:16",
+          "三次答句"
+        ],
+        [
+          "出 12、14",
+          "長子與推落"
+        ],
+        [
+          "詩 135:10–12",
+          "兩王的篇幅"
+        ],
+        [
+          "詩 104、145",
+          "人的食物和其他生命"
+        ],
+        [
+          "詩 77:8、106:44–47",
+          "失眠與卑微"
+        ],
+        [
+          "出 16、詩 90:14",
+          "按食量收集，慈愛與飽足"
+        ]
+      ],
+      "debates": [
+        "讀者難以應唱的死亡，不能套用戰事。",
+        "卑微未明指被擄，血肉有寬窄兩讀。"
+      ],
+      "applications": [
+        "留意最後才可用膳的人。"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/571401/1302997/main-image",
+          "埃及墓葬出土的圓餅，表面有裂紋",
+          "底比斯出土的圓餅｜埃及新王國，約公元前 1491–1473 年",
+          "The Met · Rogers Fund, 1936 · 36.3.74 · Public Domain",
+          "https://www.metmuseum.org/art/collection/search/571401",
+          "畫面只有一個餅。館方記下它來自 Hatnefer 和 Ramose 的墓，原放在為 Hatnefer 預備的食物籃中。第 168 日我們問它是哪種餅，今天試從一個人的一份食物，想像詩人說的「凡有血有肉的」。"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本 · 詩篇 136",
+          "https://wd.bible/bible/psa.136.csbt",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 詩篇 136",
+          "https://www.bible.com/bible/2625/PSA.136.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "新譯本 · 詩篇 136",
+          "https://www.bible.com/zh-TW/bible/40/PSA.136.CNV",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "Westminster Leningrad Codex · 詩篇 136",
+          "https://biblehub.com/wlc/psalms/136.htm",
+          "希伯來文底本"
+        ],
+        [
+          "Mechon Mamre · תהלים 136",
+          "https://mechon-mamre.org/p/pt/pt26d6.htm",
+          "希伯來經節編號"
+        ],
+        [
+          "Bible Hub · 詩 136:1",
+          "https://biblehub.com/text/psalms/136-1.htm",
+          "原文詞形"
+        ],
+        [
+          "Bible Hub · 詩 136:26",
+          "https://biblehub.com/text/psalms/136-26.htm",
+          "原文詞形"
+        ],
+        [
+          "Bible Hub · 詩 136:4",
+          "https://biblehub.com/text/psalms/136-4.htm",
+          "原文詞形"
+        ],
+        [
+          "A. F. Kirkpatrick · Cambridge Bible for Schools and Colleges, Psalm 136",
+          "https://biblehub.com/commentaries/cambridge/psalms/136.htm",
+          "詩篇註釋",
+          "導言，唱和的可能形式及第 15、22–25 節"
+        ],
+        [
+          "和合本修訂版（神版） · 以斯拉記 3",
+          "https://www.bible.com/bible/2625/EZR.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 創世記 1",
+          "https://www.bible.com/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "Bible Hub · 詩 136:13",
+          "https://biblehub.com/text/psalms/136-13.htm",
+          "原文詞形"
+        ],
+        [
+          "Bible Hub · 詩 136:15",
+          "https://biblehub.com/text/psalms/136-15.htm",
+          "原文詞形"
+        ],
+        [
+          "Bible Hub · 出 14:27",
+          "https://biblehub.com/text/exodus/14-27.htm",
+          "原文詞形"
+        ],
+        [
+          "和合本修訂版（神版） · 出埃及記 14",
+          "https://www.bible.com/bible/2625/EXO.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "NET Bible · Psalm 136",
+          "https://www.biblegateway.com/passage/?search=Psalm%20136&version=NET",
+          "翻譯及文本註",
+          "第 1、13、15、23、25 節譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 出埃及記 12",
+          "https://www.bible.com/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 詩篇 135",
+          "https://www.bible.com/bible/2625/PSA.135.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "Bible Hub · 詩 136:23",
+          "https://biblehub.com/text/psalms/136-23.htm",
+          "原文詞形"
+        ],
+        [
+          "Bible Hub · 詩 136:25",
+          "https://biblehub.com/text/psalms/136-25.htm",
+          "原文詞形"
+        ],
+        [
+          "和合本修訂版（神版） · 詩篇 104",
+          "https://www.bible.com/bible/2625/PSA.104.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 詩篇 145",
+          "https://www.bible.com/bible/2625/PSA.145.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "The Metropolitan Museum of Art · Loaf of Bread",
+          "https://www.metmuseum.org/art/collection/search/571401",
+          "館藏及原圖",
+          "36.3.74 · Public Domain"
+        ],
+        [
+          "和合本修訂版（神版） · 出埃及記 16",
+          "https://www.bible.com/bible/2625/EXO.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 詩篇 77",
+          "https://www.bible.com/bible/2625/PSA.77.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 詩篇 90",
+          "https://www.bible.com/bible/2625/PSA.90.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ],
+        [
+          "和合本修訂版（神版） · 詩篇 106",
+          "https://www.bible.com/bible/2625/PSA.106.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀",
+          "繁體正文及譯註"
+        ]
+      ]
     }
   }
 }
