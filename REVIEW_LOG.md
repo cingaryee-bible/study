@@ -1948,3 +1948,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 B18｜受膏者出逃與兩張床。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 B19｜誰在歡喜，誰的籌算受阻，誰能留下。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 B20｜眼裏的瞳人與今生的分。見 BOOK_REVIEW_LOG.md。未發佈。
