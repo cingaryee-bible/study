@@ -1908,3 +1908,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 A08｜詩34–43、49、73及整合，近與遠。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 A09｜前四次進出詩集的八篇交接與圖像複核。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 A10｜餘下六篇交接及兩種閱讀路徑。見 BOOK_REVIEW_LOG.md。未發佈。
