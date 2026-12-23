@@ -662,13 +662,16 @@ function seal(name,top,bottom,color){
  const w=name.length
  return '<svg class="postmark" viewBox="0 0 148 134" aria-hidden="true" style="color:'+color+'"><g transform="rotate(-9 74 67)" text-anchor="middle" font-weight="750" fill="currentColor"><g stroke="currentColor" fill="none"><circle cx="74" cy="67" r="62" stroke-width="3"/><circle cx="74" cy="67" r="57" stroke-dasharray="5 2" stroke-width="1.5"/><path d="M19 54H129M19 80H129" stroke-width="2"/></g><g transform="translate(74 27)"><ellipse cy="5" rx="7" ry="4"/><circle cx="-8" r="2.6"/><circle cx="8" r="2.6"/><circle cx="-3" cy="-4" r="2.6"/><circle cx="3" cy="-4" r="2.6"/></g><text x="74" y="48" font-size="12">'+top+'</text><text x="74" y="74" font-size="'+Math.min(19,107/w)+'">'+name+'</text><text x="74" y="99" font-size="13">'+bottom+'</text><path d="M51 107H97" stroke="currentColor" stroke-width="2"/></g></svg>'
 }
+const hiddenSeal='<span class="hidden-seal"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg><span class="sr-text">尚未解鎖</span></span>'
 function bookSeal(b){
  const i=bookId(b),j=canon.indexOf(b)
- return seal(b,'全卷 · '+pad(j+1),got(i)?esc(dateOf(i)||'已收藏'):'待蓋章',got(i)?colors[(featured.includes(b)?featured.indexOf(b):j)%5]:'#887f73')
+ if(!got(i))return hiddenSeal
+ return seal(b,'全卷 · '+pad(j+1),esc(dateOf(i)||'已收藏'),colors[(featured.includes(b)?featured.indexOf(b):j)%5])
 }
 function legSeal(k){
  const i=legId(k)
- return seal(firstLegs[k][0],k===51?'第二年紀念':k===24?'365 日紀念':k===8?'155 日紀念':'旅程 · '+pad(k>24?k-1:k>8?k:k+1),got(i)?esc(dateOf(i)||'已收藏'):'待蓋章',got(i)?colors[k%5]:'#887f73')
+ if(!got(i))return hiddenSeal
+ return seal(firstLegs[k][0],k===51?'第二年紀念':k===24?'365 日紀念':k===8?'155 日紀念':'旅程 · '+pad(k>24?k-1:k>8?k:k+1),esc(dateOf(i)||'已收藏'),colors[k%5])
 }
 function stampPair(b){return '<div class="stampPair">'+postage(b)+bookSeal(b)+'</div>'}
 function stampPage(b){

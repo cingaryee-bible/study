@@ -284,3 +284,6 @@ dialog.behind-reward{opacity:0}
  .reward-info .muted+.reward-questions{margin-top:8px}
  .reward-questions:first-child{border-top:0;padding:0;margin:0}
 }
+
+.hidden-seal{display:grid;place-items:center;width:80%;max-width:130px;aspect-ratio:1;margin:10px auto;border-radius:50%;background:#deddd9;color:#77746d}
+.collect .hidden-seal{max-width:110px}
