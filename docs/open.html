@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="fb4fec593126777d">
+<meta name="journal-build" content="8836193046ad59a4">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -1284,7 +1284,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 
 // Unlock rules are independent of reading order and earlier chapters.
 const rewards=[
- ['星光印章',5,'star','讀到第四日，記下光體與時節的關係。'],
+ ['古巴比倫印紋',5,'star','讀到第四日，記下光體與時節的關係。'],
  ['庭園模型',8,'tree','細看樹蔭和水池的佈局。模型來自埃及，只供對照。'],
  ['園丁旅伴','u1','garden','樹苗與綠色領巾呼應修理、看守園子的工作。',8],
  ['洪水泥版',19,'tablet','跨文化閱讀時，先分辨兩個故事各自關注甚麼。'],
@@ -1355,10 +1355,12 @@ function needed(r){
 }
 const missing=r=>needed(r).filter(n=>!done(n)),got=i=>state.prizes.includes(i)
 const dateOf=i=>state.collected[i]||''
+// Keep retired slots in saved journals so later collection IDs never shift.
+const collectible=i=>i!==0&&i!==13
 function unlock(){
  const newItems=[]
- units.forEach((u,i)=>{if(!state.medals.includes(i)&&unit(i).every(l=>done(l.id)))state.medals.push(i)})
  rewards.forEach((r,i)=>{
+  if(!collectible(i))return
   const ids=needed(r)
   if(!ids.length||!ids.every(done))return
   if(!got(i)){state.prizes.push(i);newItems.push(i)}
@@ -1424,7 +1426,7 @@ const palArt=(kind,locked=false)=>'<img class="art pal pal-'+kind+(locked?' silh
 function drawGift(i){
  const [t,rule,kind]=rewards[i],styles='stroke="#433329" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"'
  if(rewards[i][4])return palArt(kind,!got(i))
- if(kind==='sky')return '<div class="starlit">'+palArt('guide')+'</div>'
+ if(!collectible(i))return icon('books')
  if(kind==='book')return stampPair(t)
  if(kind==='leg')return legSeal(legIndex(i))
  const motifs={
@@ -1488,7 +1490,7 @@ function drawGift(i){
  return picture(shapes[kind]||use(kind,70,94,1.65),kind!=='star'&&!got(i))
 }
 function nextGift(){
- const l=focus(),visible=rewards.map((r,i)=>i).filter(i=>!got(i)&&rewards[i][1]!=='secret')
+ const l=focus(),visible=rewards.map((r,i)=>i).filter(i=>collectible(i)&&!got(i))
  const candidates=visible.map(i=>{
   const remaining=missing(rewards[i]).map(dayOf)
   return {i,d:Math.max(...remaining),n:remaining.length,here:remaining.includes(l.day)}
@@ -1533,7 +1535,7 @@ const fieldNotes={
  ['金戒指',[10122],10122,'雅各書 2:1–4','JAS/2','一枚戒指怎樣替人選了座位？','兩位客人還沒有開口，招待者已經看見其中一人的金戒指和華美衣服。這件羅馬金戒指還鑲有玻璃製的皇帝肖像。雅各只寫金戒指，沒有提及圖案。','重讀招待者對兩人說的話。哪一個人獲邀坐好位？另一個人可以選甚麼？'],
  ['衣服與食物',[10122,10123],-2,'雅各書 2:14–17','JAS/2','這一次，誰真的需要衣服？','第 2 節有人按衣着安排座位，第 15 節有人連蔽體的衣服也欠缺。兩次都有人看見外表，雅各卻要聽接下來那一句話，還要看說話的人有沒有給對方所需。','館藏亞麻衣有兩處修補痕跡。一件衣服要穿得久，有哪些手工藏在布面之間？']
  ],
- star:[['星光印章',[5],5,'創世記 1:14–19','GEN/1','陽光也能刻在印章上嗎？','古巴比倫印紋裏有一位手持鋸子的神明，館方據此辨認出太陽神沙瑪什。創世記稱兩個發光體為大的光和小的光，把焦點放在上帝交給它們的工作。','一邊找印紋裏的鋸，一邊數數第 14–18 節提到光體的哪些用途。']],
+ star:[['古巴比倫印紋',[5],5,'創世記 1:14–19','GEN/1','陽光也能刻在印章上嗎？','古巴比倫印紋裏有一位手持鋸子的神明，館方據此辨認出太陽神沙瑪什。創世記稱兩個發光體為大的光和小的光，把焦點放在上帝交給它們的工作。','一邊找印紋裏的鋸，一邊數數第 14–18 節提到光體的哪些用途。']],
  tree:[['庭園模型',[8,10],8,'創世記 2:8–10','GEN/2','小小的模型也能盛水嗎？','這座埃及庭園模型的池底襯了銅，館方推測可以注水。樹幹和樹枝上還做了細小的紅果子。站到門廊的位置想像一下，眼前會先看見甚麼？','創世記說有河流出來滋潤園子。模型來自埃及墓葬，可幫助想像樹和水的距離，不能用來定位伊甸園。']],
  tablet:[['洪水泥版',[19],19,'創世記 6:5–13','GEN/6','把泥版翻過來，洪水的故事走到哪裏？','這塊巴比倫泥版正面寫到地上的喧鬧，背面已到了眾神應許不再降洪水的結尾。一件可以拿在手上的物件，讓人看見另一個群體怎樣講述洪水。','創 6:11–13 重複哪個詞來形容大地？兩個故事怎樣解釋洪水的起因？']],
  seal:[['宴飲印章',[33],33,'創世記 14:17–20','GEN/14','為何一枚小印章能印出長長一幅畫？','圓筒表面刻上圖案，沿濕泥滾一圈，整幅畫便展開了。古人可用它在封口的泥塊上留下記號，也可在交易泥版上表明身分。','上層的兩人用長管從同一器皿飲用。回到創 14:18，誰帶來餅和酒？這枚印章呈現另一場宴飲。']],
@@ -2261,14 +2263,14 @@ function knowledge(i,j=0,present=modal){
  const cross=j===1&&r[2]==='lake'?['列王紀下 1:7–8','2KI/1']:parallels[r[2]]
  const seeAlso=cross?scripture(cross):''
  const linked=ids.filter(id=>page!=='read'||id!==selected)
- present('研讀小知識', '<div class="field-guide"><div class="guide-head">'+drawGift(i)+'<div><h3>'+r[0]+'</h3><small>'+(got(i)?'已收藏　'+esc(dateOf(i)):'可先研讀 · 尚未收藏')+'</small></div></div>'+
+ present('研讀小知識', '<div class="field-guide"><div class="guide-head">'+drawGift(i)+'<div><h3>'+r[0]+'</h3><small>'+(!collectible(i)?'歷史文化':got(i)?'已收藏　'+esc(dateOf(i)):'可先研讀 · 尚未收藏')+'</small></div></div>'+
  pieces+'<h3 class="guide-q">'+question+'</h3>'+txt(body,'guide-copy')+
  '<div class="soft gap">'+txt(ask,'guide-copy')+'<div class="piece-list">'+scripture([passage,code])+seeAlso+'</div></div>'+
  '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+
  '<p class="muted"><b>插畫演繹</b>　'+design+'</p>'+
  (references.length?'<div class="piece-list">'+references.map(([title,url])=>link(url,esc(title)+' ↗','pill')).join('')+'</div>':'')+
  (linked.length?'<details><summary>相關研讀 · '+linked.length+' 篇</summary>'+linked.map(id=>entry(by(id))).join('')+'</details>':'')+
- (got(i)?'':'<details><summary>怎樣收藏？尚欠 '+left.length+' 篇</summary>'+txt('完成以下研讀後，圖鑑會自動上色。閱讀小知識不會變更你的進度。','muted')+left.map(n=>entry(by(n))).join('')+'</details>')+
+ (!collectible(i)||got(i)?'':'<details><summary>怎樣收藏？尚欠 '+left.length+' 篇</summary>'+txt('完成以下研讀後，圖鑑會自動上色。閱讀小知識不會變更你的進度。','muted')+left.map(n=>entry(by(n))).join('')+'</details>')+
  (page==='read'?btn('close',present===modal?'返回原文':'返回收藏','btn wide top'):'')+'</div>')
 }
 function guideShelf(){
@@ -2278,7 +2280,7 @@ function guideShelf(){
   return '<h2 class="top">'+(companion?'旅伴的衣着與行裝':'歷史道具與印章')+'</h2>'+list.map(i=>{
    const r=rewards[i],cards=notesFor(i)
    return '<div class="paper top guide-row">'+btn(asGuide(i),drawGift(i)+'<span class="sr-text">'+r[0]+'小知識</span>','guide-icon')+
-    '<div class="stretch"><b>'+r[0]+'</b>'+(got(i)?'<small>　✓ 已收藏</small>':'')+
+    '<div class="stretch"><b>'+r[0]+'</b>'+(collectible(i)&&got(i)?'<small>　✓ 已收藏</small>':'')+
     (companion?'<div class="piece-list">'+cards.map(([name],j)=>btn(asGuide(i,j),name,'pill')).join('')+'</div>':btn(asGuide(i),cards[0][5],'guide-link'))+'</div></div>'
   }).join('')
  }).join('')+'</div>'
@@ -2286,7 +2288,7 @@ function guideShelf(){
 
 function gift(i){
  const r=rewards[i]
- if(!r||r[1]==='secret'&&!got(i))return
+ if(!r||!collectible(i))return
  if(notesFor(i))return knowledge(i)
  if(r[2]==='book')return stampPage(r[0])
  if(r[2]==='leg')return legPage(legIndex(i))
@@ -2296,13 +2298,13 @@ const albumCount=()=>bookPrizes.filter(got).length
 function bag(){
  const menu=title('bag','我的背包')+tabs('cat',['全部','旅伴','道具','印章','小知識'],cat)
  if(cat===4)return menu+guideShelf()
- const ids=rewards.map((_,i)=>i).filter(i=>got(i)||rewards[i][1]!=='secret')
- const group=i=>rewards[i][4]?1:['star','sky'].includes(rewards[i][2])?3:2
+ const ids=rewards.map((_,i)=>i).filter(i=>collectible(i))
+ const group=i=>rewards[i][4]?1:2
  const grid=n=>{
   const list=ids.filter(i=>!['leg','book'].includes(rewards[i][2])&&group(i)===n).sort((a,b)=>Math.max(...needed(rewards[a]).map(dayOf))-Math.max(...needed(rewards[b]).map(dayOf)))
-  return '<h3 class="top collection-heading">'+['','旅伴造型','歷史道具','特別印章'][n]+'　'+list.filter(got).length+' / '+list.length+'</h3><div class="rewardgrid gap'+(n===1?' pal-grid':'')+'">'+list.map(i=>btn('gift:'+i,drawGift(i)+rewards[i][0]+'<small>'+(got(i)?'✓ 已收藏':'看小知識')+'</small>','collect paper '+(got(i)?'':'unfilled'))).join('')+'</div>'
+  return '<h3 class="top collection-heading">'+['','旅伴造型','歷史道具'][n]+'　'+list.filter(got).length+' / '+list.length+'</h3><div class="rewardgrid gap'+(n===1?' pal-grid':'')+'">'+list.map(i=>btn('gift:'+i,drawGift(i)+rewards[i][0]+'<small>'+(got(i)?'✓ 已收藏':'看小知識')+'</small>','collect paper '+(got(i)?'':'unfilled'))).join('')+'</div>'
  }
- let out=menu+row('<b>已收藏 '+(state.prizes.length+state.medals.length)+' 組</b>',btn('journey','前往旅程'))
+ let out=menu+row('<b>已收藏 '+state.prizes.filter(collectible).length+' 組</b>',btn('journey','前往旅程'))
  if(!cat||cat===1||cat===2)out+=btn('cat:4',icon('books')+'研讀小知識 · 未收藏也可閱讀','btn wide top')
  if(!cat||cat===3){
   out+='<section class="passport top">'+row('<h2>貓咪郵票與護照</h2>','<b>'+albumCount()+' / 66 卷</b>')+
@@ -2313,7 +2315,6 @@ function bag(){
  }
  if(!cat||cat===1)out+=grid(1)
  if(!cat||cat===2)out+=grid(2)
- if(!cat||cat===3)out+=grid(3)+'<h3 class="top">創世記單元印記　'+state.medals.length+' / '+units.length+'</h3><div class="rewardgrid gap">'+units.map(([name],i)=>btn('look:'+i,unitMedal(i)+name,'paper collect '+(state.medals.includes(i)?'':'unfilled'))).join('')+'</div>'
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
@@ -2374,10 +2375,6 @@ function journey(){
  let top=title('compass',mode?'亞伯蘭在迦南':'我的旅程')+tabs('mode',['研讀路線','經文地圖','全程'],mode)
  if(mode===0)return top+itinerary()
  return top+row('<strong>創世記 12:6–9</strong>','<span class="tag">Day 50 · 第 30 段</span>')+`<svg class="scene top${got(5)?'':' travel-locked'}" viewBox="0 0 366 425" aria-label="亞伯蘭的三個停留點">${art.scenes[station][0]}</svg><div class="paper top stack">${row('<b>第 '+(station+1)+' 站　'+art.spots[station]+'</b>','<small>'+art.refs[station]+'</small>')}${txt(art.questions[station],'')}${row('<div>'+[0,1,2].map(i=>btn('spot:'+i,i===station?'●':'○','pillSpot')).join('')+'</div>',btn('stop','停一停，細讀','primary'))}</div>`+txt('地點及路線示意 · 可按地圖上的站點','preview')
-}
-function unitMedal(i){
- const seal=units[i][0]
- return picture('<g transform="rotate(-8 70 54)" fill="none" stroke="#b66031"><circle cx="70" cy="54" r="47" stroke-width="3"/><circle cx="70" cy="54" r="42"/><path d="M34 44h72M34 66h72"/></g><g transform="rotate(-8 70 54)" text-anchor="middle" fill="#92411c" font-weight="700"><text x="70" y="36" font-size="11">GEN '+pad(i+1)+'</text><text x="70" y="60" font-size="13">'+seal+'</text><text x="70" y="81" font-size="11">旅程印記</text></g>')
 }
 // Progress is saved before presenting rewards. Closing or skipping never changes ownership.
 function revealRewards(ids){
@@ -2459,10 +2456,10 @@ function complete(n){
  if(done(n)){modal('取消完成標記？',txt('本篇會回到待讀清單，已解鎖的收藏、筆記和書籤會保留。')+btn('undo:'+n,'取消完成標記','btn wide top'));return}
  state.done[n]=today
  for(const old of by(n).parts||[])delete state.done[old]
- const firstUnit=by(n).gen&&!state.medals.includes(by(n).unit)
- const added=unlock(),l=by(n),end=firstUnit&&state.medals.includes(l.unit),next=all.find(x=>x.day>l.day&&!done(x.id))||pending()
+ const completedUnit=by(n).gen&&Number.isInteger(by(n).unit)&&unit(by(n).unit).every(x=>done(x.id))
+ const added=unlock(),l=by(n),end=completedUnit,next=all.find(x=>x.day>l.day&&!done(x.id))||pending()
  save();$('[data-a^="complete:"]').textContent='✓ 已完成 · 取消標記'
- modal(end?'完成單元 · '+units[l.unit][0]:'Day '+l.day+' 研讀完成',`<div class="center stamp">${icon('paw-stamp')}</div>${end?'<div class="soft sparkle">'+unitMedal(l.unit)+txt('創世記 '+units[l.unit][1]+'　·　'+unit(l.unit).length+' 段','accent')+txt('這段旅程有哪些發現，想留在手帳裏？','')+pair(btn('look:'+l.unit,'重溫單元'),btn('edit:'+n,'寫下回顧 ›'))+'</div>':''}${added.length&&next?btn('bag',icon('bag')+'查看背包','btn wide top'):''}${pair(btn('today','今日到此','btn'),next?btn('read:'+next.id,'Day '+next.day+'　'+next.name,'primary'):btn('bag','查看背包','primary'))}${added.map(i=>btn('gift:'+i,drawGift(i)+(rewards[i][2]==='book'?'郵票與護照章 · ':rewards[i][2]==='leg'?'旅程紀念章 · ':'新收藏 · ')+rewards[i][0],'paper collect wide top sparkle')).join('')}`)
+ modal(end?'完成單元 · '+units[l.unit][0]:'Day '+l.day+' 研讀完成',`<div class="center stamp">${icon('paw-stamp')}</div>${end?'<div class="soft sparkle">'+txt('創世記 '+units[l.unit][1]+'　·　'+unit(l.unit).length+' 段','accent')+txt('這段旅程有哪些發現，想留在手帳裏？','')+pair(btn('look:'+l.unit,'重溫單元'),btn('edit:'+n,'寫下回顧 ›'))+'</div>':''}${added.length&&next?btn('bag',icon('bag')+'查看背包','btn wide top'):''}${pair(btn('today','今日到此','btn'),next?btn('read:'+next.id,'Day '+next.day+'　'+next.name,'primary'):btn('bag','查看背包','primary'))}${added.map(i=>btn('gift:'+i,drawGift(i)+(rewards[i][2]==='book'?'郵票與護照章 · ':rewards[i][2]==='leg'?'旅程紀念章 · ':'新收藏 · ')+rewards[i][0],'paper collect wide top sparkle')).join('')}`)
  if(added.length&&dialog.open)revealRewards(added)
 }
 
@@ -2620,7 +2617,7 @@ function act(command){
  case 'cat':cat=n;return go('bag',0,true)
  case 'learn':return knowledge(...arg.split('-').map(Number))
  case 'gift':return gift(n)
- case 'look':{let ls=unit(n),own=state.medals.includes(n);return modal(units[n][0],'<div class="'+(own?'':'unfilled')+'">'+unitMedal(n)+'</div>'+txt((own?'單元回顧':'完成以下各段可蓋章')+' · 創世記 '+units[n][1],'center')+ls.map(entry).join(''))}
+ case 'look':return modal(units[n][0],txt('單元回顧 · 創世記 '+units[n][1],'center')+unit(n).map(entry).join(''))
  case 'notesTab':notetab=n===1?1:0;return draw()
  case 'edit':return edit(n)
  case 'save':if(persistNote()){close();toast('已儲存筆記')}return

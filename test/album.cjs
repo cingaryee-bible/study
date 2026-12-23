@@ -55,7 +55,7 @@ unlock();assert(got(82));assert(!got(bookId('詩篇')));assert.equal(albumCount(
 state=initial()
 const legacy=initial()
 delete legacy.collected
-legacy.prizes=[0,12,12];legacy.notes[1]={lines:['甲','','',''],time:1}
+legacy.medals=[1,2];legacy.prizes=[0,12,12,13];legacy.notes[1]={lines:['甲','','',''],time:1}
 for(const l of all.slice(0,155))legacy.done[l.id]=l.day<153?'2026-12-18':'2026-12-20'
 delete legacy.done[10031]
 assert(merge(validate(legacy)))
@@ -66,9 +66,12 @@ assert(dialog.innerHTML.includes('郵票與護照章')&&dialog.innerHTML.include
 assert(got(87));assert(got(80));assert.equal(albumCount(),3)
 assert.equal(new Set(state.prizes).size,state.prizes.length)
 assert(!got(bookId('詩篇')))
-assert(state.medals.length===10);assert(state.notes[1].lines[0]==='甲')
+assert.deepEqual(state.medals,[1,2]);assert(state.notes[1].lines[0]==='甲')
 assert.equal(state.prizes.length,32)
-assert(state.prizes.every(i=>dateOf(i)))
+assert(state.prizes.filter(collectible).every(i=>dateOf(i)))
+assert(bag().includes('已收藏 30 組'))
+assert(!/特別印章|創世記單元印記|星光印章|星空下的旅人/.test(bag()+nextGift()))
+assert(!/待蓋章|蓋章/.test((act('look:1'),dialog.innerHTML)))
 assert(unlock().length===0)
 for(const l of all)state.done[l.id]=today
 unlock()
@@ -94,7 +97,7 @@ for(const earned of [true,false]){
  for(const i of guides){
   const title=rewards[i][0]
   assert(shelf.includes(title))
-  gift(i);assert(dialog.innerHTML.includes('研讀小知識'))
+  act(asGuide(i));assert(dialog.innerHTML.includes('研讀小知識'))
   if(rewards[i][4]){
    assert.equal(drawGift(i).includes(' silhouette'),!earned)
    assert.equal(dialog.innerHTML.includes(' silhouette'),!earned)
@@ -103,7 +106,8 @@ for(const earned of [true,false]){
    page='bag';act(asGuide(i,part))
    let html=dialog.innerHTML
    for(const v of [title,passage,question,exhibits[key][0],exhibits[key][1],'插畫演繹',...(exhibits[key].length>2?[exhibits[key][2],exhibits[key][3]]:['The Met','https://www.metmuseum.org/'])])assert(html.includes(v),v)
-   assert.equal(html.includes('怎樣收藏'),!earned)
+   assert.equal(html.includes('怎樣收藏'),!earned&&i!==0)
+   if(i===0)assert(!html.includes('已收藏')&&!html.includes('尚未收藏'))
    assert(!/undefined|NaN|object Object/.test(html))
    for(const id of ids){
     selected=id;page='read'
@@ -117,7 +121,7 @@ for(const earned of [true,false]){
 }
 data=[]
 for(const i of guides){
- gift(i)
+ act(asGuide(i))
  assert(dialog.innerHTML.includes('研讀小知識')&&/館藏(版畫|實物)?對照/.test(dialog.innerHTML))
 }
 console.log('PASS: 104 field notes, linked from '+topicsByLesson.size+' studies, locked/unlocked and offline text, no personal state change')
