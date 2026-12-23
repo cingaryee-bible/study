@@ -161,7 +161,10 @@ function readingCard(l){
 }
 $('#symbols').innerHTML=art.defs
 const icon=n=>`<svg class="ico" aria-hidden="true"><use href="#${n}"/></svg>`
-const studyTitle=title=>`<h1>${title}</h1><small class="study-credit">${icon('books')}<span>本文由人工智能（AI）輔助文獻檢索、經文分析及資料整合，並附相關參考來源。</span></small>`
+const studyInfo=l=>`<div class="intro study-meta"><div class="row">${icon('reading-cat')}<div class="stretch"><b>${l.name}</b><small>${studyNumber(by(selected))+' · '+l.kind}</small></div>
+ <div class="study-time"><small>${icon('clock')} 約 ${l.minutes} 分鐘</small>
+ <button type="button" data-a="study-credit" aria-expanded="false" aria-controls="study-credit">AI 輔助撰寫 <span aria-hidden="true">i</span></button></div></div>
+ <div id="study-credit" hidden>本文由人工智能（AI）輔助文獻檢索、<span>經文分析及資料整合，並附相關參考來源。</span></div></div>`
 const pad=n=>String(n).padStart(2,'0')
 const esc=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
 const btn=(a,t,c='')=>`<button data-a="${a}" class="${c}">${t}</button>`
@@ -412,7 +415,7 @@ function translationComparison(l,vbook){
 function article(){
  if(!deep(by(selected)))return readingCard(by(selected))
  const l=lesson(selected),isMark=l.book==='馬可福音',isJames=l.book==='雅各書',isPs=isPsalmStudy(l),vbook=volume(l),g=l.guide,intro=g||l.kind==='書卷導論'
- let out=`<article><div class="intro row">${icon('reading-cat')}<div class="stretch"><b>${l.name}</b><small>${studyNumber(by(selected))+' · '+l.kind}</small></div><small>${icon('clock')} 約 ${l.minutes} 分鐘</small></div>${studyTitle(l.title)}${paras([l.lead])}${l.family?familyTree(l.family):''}`
+ let out=`<article>${studyInfo(l)}<h1>${l.title}</h1>${paras([l.lead])}${l.family?familyTree(l.family):''}`
  const guided=!!(g?.sample&&g?.research&&l.readings?.length)
  const passage=(r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))
  if(g){
@@ -1795,6 +1798,12 @@ function act(command){
 }
 function clicked(el){
  let command=el.dataset.a||el.dataset.fn.replace('spot','spot:')
+ if(command==='study-credit'){
+  const note=$('#study-credit')
+  note.hidden=!note.hidden
+  el.setAttribute('aria-expanded',String(!note.hidden))
+  return
+ }
  if(command.startsWith('read:')&&!lesson(command.split(':')[1])){modal('離線閱讀',txt('這一篇尚未儲存在本機，連線後請再試。'));return}
  act(command)
 }

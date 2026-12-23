@@ -203,5 +203,12 @@ article .compare .verse-group a.primary{display:flex;justify-content:flex-start;
  .verse-group table:before{content:'關鍵用詞（節錄）';font-size:.84em;color:var(--hint)}
 }
 
-article .study-credit{display:flex;align-items:flex-start;gap:.4em;margin:0 0 1em;font-size:max(.8125rem,.75em);line-height:1.6;color:var(--hint);letter-spacing:normal;text-wrap:balance}
-article .study-credit .ico{width:1.25em;height:1.25em;margin-top:.16em}
+article .study-meta{padding:14px 0 12px}
+.study-time{display:flex;flex-direction:column;align-items:flex-end;letter-spacing:normal}
+.study-time small{display:flex;align-items:center;gap:4px}
+.study-time button{display:flex;align-items:center;gap:5px;justify-content:flex-end;min-height:40px;margin:0 0 -6px;font-size:.8125rem;color:var(--green);font-weight:600}
+.study-time button span{font:700 12px/14px Georgia,serif;text-align:center;width:16px;height:16px;border:1px solid currentColor;border-radius:50%}
+.study-time button[aria-expanded=true] span{background:var(--green);border-color:var(--green);color:var(--paper)}
+#study-credit{margin:12px 0 0;padding:10px 12px;background:#edf1e8;border-radius:10px;color:#405847;font-size:max(.84375rem,.75em);line-height:1.65;letter-spacing:normal;text-wrap:pretty}
+@media(max-width:360px){article .study-meta .row{gap:6px}article .study-meta .row>.ico{width:46px;height:46px}}
+#study-credit span{display:inline-block;max-width:100%}
