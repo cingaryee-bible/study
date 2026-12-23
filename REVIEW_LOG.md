@@ -1974,3 +1974,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 B31｜榮耀、尊榮與一雙洗過的手。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 C01｜由禱告集的「他」到「我」和眾生。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 C02｜由失眠者的疑問到眾人的答句。見 BOOK_REVIEW_LOG.md。未發佈。
