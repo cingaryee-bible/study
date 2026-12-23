@@ -1900,3 +1900,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 A04｜六天二十二組，從尋求到求尋找。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 A05｜詩3–7、11–16，夜禱與申訴。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 A06｜詩17–18、20–26，誰的呼聲獲聽。見 BOOK_REVIEW_LOG.md。未發佈。
