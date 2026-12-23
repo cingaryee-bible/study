@@ -1936,3 +1936,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 B12｜詩119末行的問題接到申命記。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 B13｜導論分清正典五卷及手帳十四次進入。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 B14｜兩條路、王尋求庇護和孩童的口。見 BOOK_REVIEW_LOG.md。未發佈。
