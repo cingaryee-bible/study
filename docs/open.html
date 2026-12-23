@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="e8b3f7404c470bb1">
+<meta name="journal-build" content="3102764c0a76a5a7">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -209,6 +209,9 @@ article .compare .verse-group a.primary{display:flex;justify-content:flex-start;
  .verse-group td{padding-top:0}
  .verse-group table:before{content:'關鍵用詞（節錄）';font-size:.84em;color:var(--hint)}
 }
+
+article .study-credit{display:flex;align-items:flex-start;gap:.4em;margin:0 0 1em;font-size:max(.8125rem,.75em);line-height:1.6;color:var(--hint);letter-spacing:normal;text-wrap:balance}
+article .study-credit .ico{width:1.25em;height:1.25em;margin-top:.16em}
 </style>
 
 </head><body><svg width="0" height="0" id="symbols" aria-hidden="true" style="position:absolute"></svg>
@@ -798,6 +801,7 @@ function readingCard(l){
 }
 $('#symbols').innerHTML=art.defs
 const icon=n=>`<svg class="ico" aria-hidden="true"><use href="#${n}"/></svg>`
+const studyTitle=title=>`<h1>${title}</h1><small class="study-credit">${icon('books')}<span>本文由人工智能（AI）輔助文獻檢索、經文分析及資料整合，並附相關參考來源。</span></small>`
 const pad=n=>String(n).padStart(2,'0')
 const esc=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
 const btn=(a,t,c='')=>`<button data-a="${a}" class="${c}">${t}</button>`
@@ -1048,7 +1052,7 @@ function translationComparison(l,vbook){
 function article(){
  if(!deep(by(selected)))return readingCard(by(selected))
  const l=lesson(selected),isMark=l.book==='馬可福音',isJames=l.book==='雅各書',isPs=isPsalmStudy(l),vbook=volume(l),g=l.guide,intro=g||l.kind==='書卷導論'
- let out=`<article><div class="intro row">${icon('reading-cat')}<div class="stretch"><b>${l.name}</b><small>${studyNumber(by(selected))+' · '+l.kind}</small></div><small>${icon('clock')} 約 ${l.minutes} 分鐘</small></div><h1>${l.title}</h1>${paras([l.lead])}${l.family?familyTree(l.family):''}`
+ let out=`<article><div class="intro row">${icon('reading-cat')}<div class="stretch"><b>${l.name}</b><small>${studyNumber(by(selected))+' · '+l.kind}</small></div><small>${icon('clock')} 約 ${l.minutes} 分鐘</small></div>${studyTitle(l.title)}${paras([l.lead])}${l.family?familyTree(l.family):''}`
  const guided=!!(g?.sample&&g?.research&&l.readings?.length)
  const passage=(r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))
  if(g){
