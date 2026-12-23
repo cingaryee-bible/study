@@ -1910,3 +1910,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 A09｜前四次進出詩集的八篇交接與圖像複核。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 A10｜餘下六篇交接及兩種閱讀路徑。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 B01｜詩119的受苦者也在求公道。見 BOOK_REVIEW_LOG.md。未發佈。
