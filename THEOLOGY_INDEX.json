@@ -22591,6 +22591,112 @@
         ]
       ]
     },
+    "10119": {
+      "id": 10119,
+      "book": "雅各書",
+      "day": 120,
+      "range": "全卷",
+      "passage": "雅 1:1–5:20",
+      "kind": "書卷導論",
+      "revision": 5,
+      "focus": [
+        "1:1"
+      ],
+      "themes": [
+        "分散與同屬",
+        "智慧的辨認",
+        "信與群體禱告"
+      ],
+      "words": [
+        [
+          "ταῖς δώδεκα φυλαῖς",
+          "tais dōdeka phylais",
+          "雅 1:1",
+          "給十二個支派"
+        ]
+      ],
+      "history": [
+        "猶太散居處境與智慧勸說",
+        "三世紀初家書不作雅各書抄本"
+      ],
+      "arguments": [
+        "書信收件格重複冠詞，先整體後分散",
+        "從誰在說轉向誰能回應"
+      ],
+      "connections": [
+        "創25:28、37:3–4偏愛與雅2引座屬手帳對讀",
+        "119→126和平，131重開手帳",
+        "加1:19"
+      ],
+      "debates": [
+        "主兄弟親撰或代筆、後人署名",
+        "具體或象徵的收信群"
+      ],
+      "applications": [
+        "跨時區家人能否參與決定"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/251788/534366/main-image",
+          "棕色紙草上排滿希臘文墨跡，右邊有幾處破孔",
+          "希臘文紙草家書｜羅馬時期的埃及，公元三世紀初",
+          "大都會藝術博物館 25.8 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/251788",
+          "試沿着第一行墨跡從左讀到右。這封家書有一位指名的收信人。《雅各書》的第一行卻可以讓多少人認出自己？"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 雅 1:1",
+          "https://wd.bible/bible/jas.1.csbt",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 雅 1:1",
+          "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 雅 1:1",
+          "https://wd.bible/bible/jas.1.cnvt",
+          "譯本對讀"
+        ],
+        [
+          "Michael W. Holmes 編，SBLGNT · 雅 1:1",
+          "https://biblehub.com/sbl/james/1.htm",
+          "希臘文底本"
+        ],
+        [
+          "NET Bible 翻譯及文本註釋 · 雅 1:1",
+          "https://www.biblegateway.com/passage/?search=James+1&version=NET",
+          "釋經註釋"
+        ],
+        [
+          "USCCB，The Letter of James · 信首、文體及兩種定年",
+          "https://bible.usccb.org/bible/james/0"
+        ],
+        [
+          "James Boyce，Mary Hinkle Shore 修訂，Summary of James · 作者、智慧傳統及群體",
+          "https://enterthebible.org/courses/james/lessons/summary-of-james/"
+        ],
+        [
+          "Bible Hub，James 1:1 Greek Text Analysis · 人名與收信人的格位",
+          "https://biblehub.com/text/james/1-1.htm"
+        ],
+        [
+          "The Met，Papyrus letter in Greek · 25.8，收信人及購物清單",
+          "https://www.metmuseum.org/art/collection/search/251788"
+        ],
+        [
+          "《和合本修訂版》神版 · 加 1:18–19，保羅見雅各",
+          "https://www.bible.com/bible/2625/GAL.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》神版 · 創 37:1–4，衣服和說話",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ]
+      ]
+    },
     "10285": {
       "id": 10285,
       "day": 288,
