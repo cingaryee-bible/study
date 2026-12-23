@@ -1980,3 +1980,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 C03｜卷四開端的年日、寶座與聆聽。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 C04｜二十二組字母與最後一隻羊。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 C05｜王也需要投靠，窮人的意見誰肯聽。見 BOOK_REVIEW_LOG.md。未發佈。
