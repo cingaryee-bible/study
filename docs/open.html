@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="82ed6770957e0b1c">
+<meta name="journal-build" content="e8b3f7404c470bb1">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -191,6 +191,24 @@ header .account{flex:none;border-radius:22px}
 .intro-link small{display:block;color:#49655e;font-size:.84rem;font-weight:400}
 .intro-link .ico{width:1.65rem;height:1.65rem}
 .intro-link:hover,.intro-link:focus-visible{background:#dbeee7}
+
+.verse-group{container-type:inline-size;padding:6px 0 10px}
+.verse-group+.verse-group{border-top:1px dashed var(--line)}
+.verse-group h3 span,.verse-group h4{display:block;color:var(--green);font-size:.92em;margin:0 0 4px}
+.verse-group table{table-layout:fixed;border-collapse:collapse;width:100%;margin:12px 0 15px;background:var(--paper)}
+.verse-group th,.verse-group td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.verse-group th:first-child{width:46%}
+.verse-group thead th{font-size:.84em;background:var(--soft);color:var(--hint)}
+.verse-group tbody th{padding:0 4px}
+article .compare .verse-group a.primary{display:flex;justify-content:flex-start;width:100%;padding:6px 2px;min-height:44px;margin:0;white-space:normal;border:0;background:none;color:var(--green);font-size:.86em;text-decoration:underline;text-underline-offset:3px}
+.verse-group mark{background:#ffedb7;color:inherit;font-weight:700}
+@container (max-width: 15em){
+ .verse-group thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .verse-group table,.verse-group tbody,.verse-group tr,.verse-group td,.verse-group th:first-child{display:block;width:100%}
+ .verse-group tbody th{border:0}
+ .verse-group td{padding-top:0}
+ .verse-group table:before{content:'關鍵用詞（節錄）';font-size:.84em;color:var(--hint)}
+}
 </style>
 
 </head><body><svg width="0" height="0" id="symbols" aria-hidden="true" style="position:absolute"></svg>
@@ -1002,9 +1020,23 @@ function familyTree([heading,...notes]){
 }
 function translationComparison(l,vbook){
  const [code,abbr]=vbook?[vbook.code,vbook.abbr]:({'詩篇':['PSA','詩'],'雅各書':['JAS','雅'],'馬可福音':['MRK','可']})[l.book]||['GEN','創']
- const refs=l.compareRefs||[l.words[0][3].match(/\d+:\d+/)[0]]
  const prompt=l.compareNote||l.comparePrompt
  const versions=[['中文標準譯本','312'],['和合本修訂版','2625'],['新譯本','40']]
+ if(l.compareGroups?.length){
+  const groups=l.compareGroups.map(({ref,question,phrases,explanation})=>{
+   const path=code+'/'+ref.split(':')[0]
+   const rows=versions.map(([label,id],i)=>{
+    const phrase=esc(phrases[i]).replace(/\*\*([^*]+)\*\*/g,'<mark>$1</mark>')
+    return '<tr><th scope="row">'+scripture([label,path],id)+'</th><td>'+phrase+'</td></tr>'
+   }).join('')
+   return '<div class="verse-group"><h3><span>'+esc(abbr+' '+ref)+'</span>'+esc(question)+'</h3>'+
+    '<table><thead><tr><th scope="col">譯本</th><th scope="col">關鍵用詞（節錄）</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+    '<h4>細讀譯文</h4>'+paras([explanation])+'</div>'
+  })
+  return '<details class="compare grouped" open><summary>三譯本對讀 · '+esc(l.book)+'</summary>'+
+   txt('按譯本名稱可開啟全章。')+groups.join('')+(l.compareCitations?paras([l.compareCitations]):'')+'</details>'
+ }
+ const refs=l.compareRefs||[l.words[0][3].match(/\d+:\d+/)[0]]
  const links=refs.map(ref=>{
   const path=code+'/'+ref.split(':')[0]
   return (refs.length>1?'<h3 class="gap">'+abbr+' '+ref+'</h3>':'')+

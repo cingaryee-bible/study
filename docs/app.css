@@ -184,3 +184,21 @@ header .account{flex:none;border-radius:22px}
 .intro-link small{display:block;color:#49655e;font-size:.84rem;font-weight:400}
 .intro-link .ico{width:1.65rem;height:1.65rem}
 .intro-link:hover,.intro-link:focus-visible{background:#dbeee7}
+
+.verse-group{container-type:inline-size;padding:6px 0 10px}
+.verse-group+.verse-group{border-top:1px dashed var(--line)}
+.verse-group h3 span,.verse-group h4{display:block;color:var(--green);font-size:.92em;margin:0 0 4px}
+.verse-group table{table-layout:fixed;border-collapse:collapse;width:100%;margin:12px 0 15px;background:var(--paper)}
+.verse-group th,.verse-group td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.verse-group th:first-child{width:46%}
+.verse-group thead th{font-size:.84em;background:var(--soft);color:var(--hint)}
+.verse-group tbody th{padding:0 4px}
+article .compare .verse-group a.primary{display:flex;justify-content:flex-start;width:100%;padding:6px 2px;min-height:44px;margin:0;white-space:normal;border:0;background:none;color:var(--green);font-size:.86em;text-decoration:underline;text-underline-offset:3px}
+.verse-group mark{background:#ffedb7;color:inherit;font-weight:700}
+@container (max-width: 15em){
+ .verse-group thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .verse-group table,.verse-group tbody,.verse-group tr,.verse-group td,.verse-group th:first-child{display:block;width:100%}
+ .verse-group tbody th{border:0}
+ .verse-group td{padding-top:0}
+ .verse-group table:before{content:'關鍵用詞（節錄）';font-size:.84em;color:var(--hint)}
+}

@@ -383,9 +383,23 @@ function familyTree([heading,...notes]){
 }
 function translationComparison(l,vbook){
  const [code,abbr]=vbook?[vbook.code,vbook.abbr]:({'詩篇':['PSA','詩'],'雅各書':['JAS','雅'],'馬可福音':['MRK','可']})[l.book]||['GEN','創']
- const refs=l.compareRefs||[l.words[0][3].match(/\d+:\d+/)[0]]
  const prompt=l.compareNote||l.comparePrompt
  const versions=[['中文標準譯本','312'],['和合本修訂版','2625'],['新譯本','40']]
+ if(l.compareGroups?.length){
+  const groups=l.compareGroups.map(({ref,question,phrases,explanation})=>{
+   const path=code+'/'+ref.split(':')[0]
+   const rows=versions.map(([label,id],i)=>{
+    const phrase=esc(phrases[i]).replace(/\*\*([^*]+)\*\*/g,'<mark>$1</mark>')
+    return '<tr><th scope="row">'+scripture([label,path],id)+'</th><td>'+phrase+'</td></tr>'
+   }).join('')
+   return '<div class="verse-group"><h3><span>'+esc(abbr+' '+ref)+'</span>'+esc(question)+'</h3>'+
+    '<table><thead><tr><th scope="col">譯本</th><th scope="col">關鍵用詞（節錄）</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+    '<h4>細讀譯文</h4>'+paras([explanation])+'</div>'
+  })
+  return '<details class="compare grouped" open><summary>三譯本對讀 · '+esc(l.book)+'</summary>'+
+   txt('按譯本名稱可開啟全章。')+groups.join('')+(l.compareCitations?paras([l.compareCitations]):'')+'</details>'
+ }
+ const refs=l.compareRefs||[l.words[0][3].match(/\d+:\d+/)[0]]
  const links=refs.map(ref=>{
   const path=code+'/'+ref.split(':')[0]
   return (refs.length>1?'<h3 class="gap">'+abbr+' '+ref+'</h3>':'')+
