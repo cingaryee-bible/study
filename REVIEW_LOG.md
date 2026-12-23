@@ -1956,3 +1956,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 B22｜誰為王說話。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 B23｜回到殿中與字母排完以後。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 B24｜查驗、尋面和等候回音。見 BOOK_REVIEW_LOG.md。未發佈。
