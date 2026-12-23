@@ -2,7 +2,7 @@
   "book": "馬可福音",
   "base": "044ab70f0371146715bd4c5e5198b3fcd0f0999d",
   "branch": "editorial-review",
-  "phase": "C",
+  "phase": "complete",
   "route": [
     [
       29,
@@ -860,22 +860,26 @@
         "待整合及正式站驗收"
       ],
       "parent": "2fa602af0da435cd4ca85f6ad0834c672ff69894"
+    },
+    {
+      "label": "馬可二審 · 正式站驗收完成",
+      "summary": "全卷 A、B、C 各 41/41。main 由 fe1a69070088643ebb24c445c9b685385ec782b6 快進到 66b2da917a63533dbc2ab1706c0b7da6002b78e1。GitHub Pages [部署](https://github.com/cingaryee-bible/study/actions/runs/51232396656) 成功。正式站版本 b1a3dd255f1f998e 與測試版本一致。原有瀏覽器重新載入後，[導論](https://study.cingaryee.com/#read-10029) 顯示約 18 分鐘，進階研究預設收起。查核第 81 日隔 32 日的接續、第 98 日百夫長與死訊、第 101 日手帳第二行與第 102 日銜接，並從總結重溫導論成功。卷內無待辦。跨卷異名保留於 crossBookFollowup。這次提交只更新審稿紀錄。",
+      "issues": [],
+      "parent": "66b2da917a63533dbc2ab1706c0b7da6002b78e1"
     }
   ],
-  "published": false,
-  "unresolved": [
-    "待整合及正式站驗收"
-  ],
+  "published": true,
+  "unresolved": [],
   "completed": {
     "A": 41,
     "B": 41,
     "C": 41,
     "tests": true,
-    "integration": false,
-    "live": false,
+    "integration": true,
+    "live": true,
     "bridgesRead": 6
   },
-  "next": "整合至 main，核對正式站版本、導論、重返及結語，回填發佈紀錄。",
+  "next": null,
   "repetition": {
     "保留並發展": [
       "天裂與幔裂 30/98/101，河邊、山上、受審與刑場 29/48/81/96/98",
@@ -896,6 +900,19 @@
   "crossBookFollowup": [
     "第 28、49 日創世記「塔拉」與和修「他拉」異名，留待跨卷校訂。"
   ],
+  "publication": {
+    "main": "66b2da917a63533dbc2ab1706c0b7da6002b78e1",
+    "previous": "fe1a69070088643ebb24c445c9b685385ec782b6",
+    "build": "b1a3dd255f1f998e",
+    "workflow": "https://github.com/cingaryee-bible/study/actions/runs/51232396656",
+    "verifiedAt": "2026-12-23T02:54:59.248Z",
+    "urls": [
+      "https://study.cingaryee.com/#read-10029",
+      "https://study.cingaryee.com/#read-10080",
+      "https://study.cingaryee.com/#read-10097",
+      "https://study.cingaryee.com/#read-10100"
+    ]
+  },
   "previousBooks": {
     "Genesis": {
       "book": "創世記",
