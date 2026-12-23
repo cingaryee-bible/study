@@ -23559,6 +23559,252 @@
         ]
       ]
     },
+    "10128": {
+      "id": 10128,
+      "book": "雅各書",
+      "day": 129,
+      "range": "5:1–12",
+      "passage": "雅 5:1–12",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "focus": [
+        "5:4、6–7、11"
+      ],
+      "themes": [
+        "欠薪與公義",
+        "主來與忍耐",
+        "話語可靠"
+      ],
+      "words": [
+        [
+          "κράζει",
+          "krazei",
+          "雅 5:4",
+          "正在呼叫"
+        ],
+        [
+          "μακροθυμήσατε",
+          "makrothymēsate",
+          "雅 5:7",
+          "你們要耐心等候"
+        ]
+      ],
+      "history": [
+        "困苦雇工當日支薪",
+        "十六世紀飯廳委託畫"
+      ],
+      "arguments": [
+        "工錢先喊，工人冤聲已達",
+        "所以換稱，農夫等雨",
+        "兩次審判框起言語"
+      ],
+      "connections": [
+        "申24",
+        "伯3、42",
+        "太5",
+        "雅4:6、13"
+      ],
+      "debates": [
+        "5:6句讀與未明說的主語",
+        "不以約伯保證補償"
+      ],
+      "applications": [
+        "追款與批核權力差",
+        "受害者可求助"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435809/794356/main-image",
+          "左邊有人揮鐮，右邊有人在樹蔭下吃飯，一人靠樹躺下",
+          "收割者｜老彼得・布魯蓋爾，1565 年，木板油畫",
+          "大都會藝術博物館 19.164 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/435809",
+          "畫中有人工作，有人吃飯。我們看得見收成，能否看出誰已領到工錢？把目光從樹蔭移到遠方的田地，想想雅各要人聽見甚麼。"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 雅 5:1–12",
+          "https://wd.bible/bible/jas.5.csbt",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 雅 5:1–12",
+          "https://www.bible.com/zh-TW/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 雅 5:1–12",
+          "https://wd.bible/bible/jas.5.cnvt",
+          "譯本對讀"
+        ],
+        [
+          "Michael W. Holmes 編，SBLGNT · 雅 5:1–12",
+          "https://biblehub.com/sbl/james/5.htm",
+          "希臘文底本"
+        ],
+        [
+          "NET Bible 翻譯及文本註釋 · 雅 5:1–12",
+          "https://www.biblegateway.com/passage/?search=James+5&version=NET",
+          "釋經註釋"
+        ],
+        [
+          "Kelly Liebengood，Theology of Work Project · Oppression of Workers (James 5:1–6) · 財物的敗壞與工錢的控訴",
+          "https://www.theologyofwork.org/new-testament/general-epistles/james-faith-works/oppression-of-workers-james-51-6/",
+          "研讀註釋"
+        ],
+        [
+          "The Met · The Harvesters · 19.164",
+          "https://www.metmuseum.org/art/collection/search/435809",
+          "館藏資料"
+        ],
+        [
+          "《和合本修訂版》神版 · 申 24:14–15，日落前付工錢",
+          "https://www.bible.com/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》神版 · 伯 3:1–12，約伯的哀哭",
+          "https://www.bible.com/bible/2625/JOB.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》神版 · 伯 42:7–10，主向朋友說話",
+          "https://www.bible.com/zh-TW/bible/2625/JOB.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》神版 · 太 5:33–37，起誓",
+          "https://www.bible.com/bible/2625/MAT.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "James H. Ropes，ICC · James 5:6–7，問句主語及雨季",
+          "https://biblehub.com/commentaries/icc/james/5.htm"
+        ],
+        [
+          "W. E. Oesterley，Expositor’s Greek Testament · James 5:6，陳述句的理由",
+          "https://biblehub.com/commentaries/egt/james/5.htm"
+        ]
+      ]
+    },
+    "10129": {
+      "id": 10129,
+      "book": "雅各書",
+      "day": 130,
+      "range": "5:13–20",
+      "passage": "雅 5:13–20",
+      "kind": "逐段研讀",
+      "revision": 4,
+      "focus": [
+        "5:14–16、20"
+      ],
+      "themes": [
+        "醫治與赦免",
+        "群體的智慧",
+        "挽回與生命"
+      ],
+      "words": [
+        [
+          "ἀλλήλοις",
+          "allēlois",
+          "雅 5:16",
+          "彼此、互相"
+        ],
+        [
+          "σώσει",
+          "sōsei",
+          "雅 5:15",
+          "將要救助、拯救"
+        ]
+      ],
+      "history": [
+        "抹油的照料和信仰層面",
+        "油瓶不能證明禮儀"
+      ],
+      "arguments": [
+        "單數病者邀請轉複數禱告",
+        "兩次救的主語",
+        "兩個有人"
+      ],
+      "connections": [
+        "王上17–18",
+        "1真道、2座位、3智慧、5雨",
+        "第120問題與131長袍"
+      ],
+      "debates": [
+        "未康復不能反推缺信或罪",
+        "遮蓋所指",
+        "年數不硬合"
+      ],
+      "applications": [
+        "語音代禱尊重病人意願",
+        "守密不同於隱瞞傷害"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/249533/531233/main-image",
+          "綠色圓腹玻璃瓶，瓶肩有兩個小耳，玻璃細線環繞瓶身",
+          "雙耳玻璃油瓶｜羅馬，公元一至二世紀",
+          "大都會藝術博物館 17.194.292 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/249533",
+          "試沿着瓶身的玻璃線往上看，到瓶肩才看見提耳。這件羅馬盛油器讓我們看見當時的工藝，無從證實它曾用於探病。"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 雅 5:13–20",
+          "https://wd.bible/bible/jas.5.csbt",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 雅 5:13–20",
+          "https://www.bible.com/zh-TW/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 雅 5:13–20",
+          "https://wd.bible/bible/jas.5.cnvt",
+          "譯本對讀"
+        ],
+        [
+          "Michael W. Holmes 編，SBLGNT · 雅 5:13–20",
+          "https://biblehub.com/sbl/james/5.htm",
+          "希臘文底本"
+        ],
+        [
+          "NET Bible 翻譯及文本註釋 · 雅 5:13–20",
+          "https://www.biblegateway.com/passage/?search=James+5&version=NET",
+          "釋經註釋"
+        ],
+        [
+          "A.K.M. Adam · Commentary on James 5:13-20 · 群體的代求與病人",
+          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-26-2/commentary-on-james-513-20-2",
+          "研讀註釋"
+        ],
+        [
+          "The Met · Glass aryballos (oil bottle) · 17.194.292",
+          "https://www.metmuseum.org/art/collection/search/249533",
+          "館藏資料"
+        ],
+        [
+          "《和合本修訂版》神版 · 王上 17:1，以利亞的宣告",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》神版 · 王上 18:1、41–46，第三年與雨",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》神版 · 創 37:1–11，兄弟之間的話",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "James H. Ropes，ICC · James 5:14–20，抹油、起來與遮蓋",
+          "https://biblehub.com/commentaries/icc/james/5.htm"
+        ],
+        [
+          "Enter the Bible，James 5:13–20 · 禱告與智慧首尾相連",
+          "https://enterthebible.org/passage/james-513-20-the-power-of-prayer/"
+        ]
+      ]
+    },
     "10285": {
       "id": 10285,
       "day": 288,
