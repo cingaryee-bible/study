@@ -13007,21 +13007,8 @@
         ]
       },
       "translationNote": "第 21 節《中文標準譯本》和《和合本修訂版》用「奴隸」，《新譯本》用「奴僕」。三本旁註都讓人讀到遷往城鎮的另一文本。修訂版註明正文依撒瑪利亞五經和七十士譯本。希臘文 κατεδουλώσατο（katedoulōsato）明說使人受奴役。[2][5] 第 25 節，百姓說自己會成為法老的僕人。《和合本修訂版》的「情願」讀出他們的意願，《中文標準譯本》的「必」和《新譯本》的「就」較着重往後的身分。希伯來文 וְהָיִינוּ（wəhāyînû，我們就要成為）接在求恩的話後。聽見百姓答應下來，仍要記得
-... 131872 bytes omitted ...
-lgnt/blob/master/62-Mk-morphgnt.txt"
-        },
-        {
-          "number": 8,
-          "label": "《中文標準譯本》可 8，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/312/MRK.8.CSBT"
-        },
-        {
-          "number": 9,
-          "label": "《和合本修訂版（神版）》可 8，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        },
-        {
-          "number": 10,
+... 132361 bytes omitted ...
+        "number": 10,
           "label": "《新譯本》可 8，正文與譯註",
           "url": "https://www.bible.com/zh-TW/bible/40/MRK.8.CNV"
         }
@@ -20157,14 +20144,15 @@ lgnt/blob/master/62-Mk-morphgnt.txt"
       "range": "5:1–12",
       "passage": "雅 5:1–12",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "focus": [
         "5:4、6–7、11"
       ],
       "themes": [
         "欠薪與公義",
         "主來與忍耐",
-        "話語可靠"
+        "話語可靠",
+        "主來的迫切與漫長等候"
       ],
       "words": [
         [
@@ -20178,6 +20166,12 @@ lgnt/blob/master/62-Mk-morphgnt.txt"
           "makrothymēsate",
           "雅 5:7",
           "你們要耐心等候"
+        ],
+        [
+          "ὑπομονήν",
+          "hypomonēn",
+          "雅 5:11",
+          "堅忍、忍耐"
         ]
       ],
       "history": [
@@ -20187,7 +20181,8 @@ lgnt/blob/master/62-Mk-morphgnt.txt"
       "arguments": [
         "工錢先喊，工人冤聲已達",
         "所以換稱，農夫等雨",
-        "兩次審判框起言語"
+        "兩次審判框起言語",
+        "核Ropes與Oesterley的5:6分歧。補末世的積蓄、兩場雨與主近的張力，1:12接約伯，按伯42改誰聽吩咐。"
       ],
       "connections": [
         "申24",
@@ -20272,6 +20267,11 @@ lgnt/blob/master/62-Mk-morphgnt.txt"
         [
           "W. E. Oesterley，Expositor’s Greek Testament · James 5:6，陳述句的理由",
           "https://biblehub.com/commentaries/egt/james/5.htm"
+        ],
+        [
+          "Michael W. Holmes 編，SBLGNT · 雅 1:3–4、12，忍耐與有福",
+          "https://biblehub.com/sbl/james/1.htm",
+          "希臘文底本"
         ]
       ]
     },
