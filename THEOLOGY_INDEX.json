@@ -29986,6 +29986,155 @@
           "繁體正文及譯註"
         ]
       ]
+    },
+    "10155": {
+      "id": 10155,
+      "book": "出埃及記",
+      "day": 156,
+      "kind": "書卷導論",
+      "revision": 4,
+      "range": "全卷",
+      "focus": [
+        "1:1"
+      ],
+      "passage": "出 1:1–7 試讀，導覽全卷四十章",
+      "themes": [
+        "家戶和群體記憶",
+        "呼喊與聆聽",
+        "得自由後誰能休息",
+        "曠野中的同在"
+      ],
+      "history": [
+        "埃及王名銘刻的用途",
+        "出 12:25–27 過節傳述與預想聽眾",
+        "米倫普塔石碑只證迦南有以色列之名"
+      ],
+      "arguments": [
+        "十一名與已在埃及的約瑟",
+        "兩次來與一戶戶同行",
+        "以三次回看問題串起三程"
+      ],
+      "connections": [
+        [
+          "創 46:8–15、50:26",
+          "同一句開首把棺木前的讀者帶回抵埗之日"
+        ],
+        [
+          "詩 77",
+          "第175日轉聽失眠者追想過海"
+        ],
+        [
+          "來 3–4",
+          "第196日轉卷，聽與曠野"
+        ],
+        [
+          "利 1:1",
+          "第225日會幕前的聲音"
+        ]
+      ],
+      "debates": [
+        "摩西寫下特定言語及傳統歸名",
+        "連續敘事與施密德的接合說",
+        "事件、傳述與全卷定形分期"
+      ],
+      "applications": [
+        "搬家單上聯絡人與接待全家",
+        "三程各留一節回應同一問題"
+      ],
+      "words": [
+        [
+          "שְׁמוֹת",
+          "šəmôt",
+          "出 1:1",
+          "名字",
+          "這是複數，後面接着說明是誰的名字。從呂便一直讀到亞設，只有十一個。第 5 節才另提約瑟。他早已在埃及，怎會跟雅各一起來呢？原來一張名單也能講故事。[2][4]"
+        ],
+        [
+          "אִישׁ וּבֵיתוֹ",
+          "ʾîš ûḇêtô",
+          "出 1:1",
+          "各人和他的家人",
+          "這裏的「家」能和人一起上路。讀到呂便，可以稍停一下，把他身旁的家人也想進去。日後再碰到一個數目，試問問那次數的是名字、人口，還是一戶一戶的人家。[2]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545756/1173008/main-image",
+          "乳白色高腳杯的杯口向內微收，杯身中央一方銘文有數個橢圓框",
+          "埃及白蓮形石杯｜約公元前 1347–1330 年",
+          "The Met 22.9.1 · 洞石（埃及雪花石膏）· 公有領域",
+          "https://www.metmuseum.org/art/collection/search/545756",
+          "杯身左面兩個長框刻着太陽神阿頓的稱號，中間是阿蒙霍特普四世的王名和本名，右面是王后娜芙蒂蒂的名字。[10] 把視線移回第一章，這一次你讀到的是哪一家人的名字？"
+        ]
+      ],
+      "sources": [
+        [
+          "《新美國聖經》出埃及記導論 · 兩個書名與全卷安排",
+          "https://bible.usccb.org/bible/exodus/0"
+        ],
+        [
+          "Bible Hub · 出 1:1｜複數附屬形、分詞與句末完成式",
+          "https://biblehub.com/text/exodus/1-1.htm",
+          "原文工具"
+        ],
+        [
+          "《中文標準譯本》繁體 · 出 1 正文及旁註",
+          "https://www.bible.com/bible/312/EXO.1.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 1 正文及旁註",
+          "https://www.bible.com/bible/2625/EXO.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 出 1 正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/EXO.1.CNV",
+          "譯本對讀"
+        ],
+        [
+          "《新美國聖經》出 24:3–4 · 摩西寫下甚麼",
+          "https://bible.usccb.org/bible/exodus/24"
+        ],
+        [
+          "《新美國聖經》五經導論 · Who wrote the Pentateuch? 摩西傳統及成書問題",
+          "https://bible.usccb.org/bible/thepentateuch/0"
+        ],
+        [
+          "Richard W. Nysse · Introductory Issues in Exodus｜Composition history、出埃及年代與石碑",
+          "https://enterthebible.org/courses/exodus/lessons/introductory-issues-in-exodus/",
+          "書卷研究"
+        ],
+        [
+          "《和合本修訂版》出 12:25–27 · 兒女的提問",
+          "https://www.bible.com/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "The Met · Goblet Inscribed with the Names of King Amenhotep IV and Queen Nefertiti｜22.9.1，銘文位置與定年",
+          "https://www.metmuseum.org/art/collection/search/545756"
+        ],
+        [
+          "Bible Hub · 創 46:8｜兩份名單的開頭",
+          "https://biblehub.com/text/genesis/46-8.htm",
+          "原文工具"
+        ],
+        [
+          "Konrad Schmid · Genesis, Exodus, and the Composition of the Torah｜兩種起源傳統及異議",
+          "https://www.thetorah.com/article/genesis-exodus-and-the-composition-of-the-torah"
+        ]
+      ],
+      "translations": [
+        {
+          "ref": "1:1",
+          "question": "家人在哪裏跟着出場？",
+          "phrases": [
+            "**各帶家屬**與雅各一同來到埃及",
+            "**各帶着家眷**，和雅各一同來到埃及",
+            "**各人帶著家眷**和雅各一同來到埃及"
+          ],
+          "explanation": "希伯來文先說來到埃及的人，句末又說「他們來了」，第二次特意帶出各人和他的家人。三譯都把兩次「來」合在一起。《中文標準譯本》用一對破折號把同行的情景放在兒子和名字之間。《新譯本》另起一句才介紹名字。若讀到「各」稍停一下，就會聽出，一行人名背後有許多戶人家。[2][3][4][5]"
+        }
+      ]
     }
   }
 }
