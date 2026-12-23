@@ -1986,3 +1986,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 C06｜兩段王室詩之間的第十九篇。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 C07｜誰能作證，誰可以不說話。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 C08｜一聲嘆息與一行眼淚，回到約伯身旁。見 BOOK_REVIEW_LOG.md。未發佈。
