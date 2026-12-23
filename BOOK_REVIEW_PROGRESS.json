@@ -199,6 +199,12 @@
       "days": [],
       "notes": "發佈前在 GitHub 逐檔核對，發現 B1 至 C2 的 THEOLOGY_INDEX.json 在傳送時中段被截短。現從完整工作副本重存 1,182,530 bytes，Git blob 為 64135edc6877ec8b2e035e3465cde036b1006f17。206 筆 ID 不變，相對起始版本只更新雅各書 11 筆，其他 195 筆完全相同。回復本卷請使用 C3 或其後的完整版本。11 篇、108 節與第 119、131 日銜接、122 個來源位置、兩種手機寬度、離線重開、14 組測試及 review 已核。",
       "next": "逐檔核對 GitHub，限七個網站檔案上線並核查。"
+    },
+    {
+      "batch": "C4",
+      "days": [],
+      "notes": "雅各書 A、B、C 各 11/11。完整驗收版本 72df98bbfed354ff0c027d322d0fad1fbd3db797，正式分支 cd1b33b9d7f476236600dcb05aa6198ac6f36425，七個網站檔案逐一比對一致，沒有帶入其他書卷或編輯檔。GitHub Pages 51276593345 成功。正式站 version.json 已見 82ed6770957e0b1c。以瀏覽器重新載入，導論顯示約 17 分鐘、全卷地圖和新版正文。逐日走到第 131 日，反向翻頁、重溫導論、第 119 日再進第 120 日均正常。11 幅圖均在正式頁內載入。離線及筆記以隔離環境測試，未操作讀者的筆記、收藏和完成紀錄。",
+      "next": "雅各書第二輪全卷總審、整合及上線核查完成，無待修項目。全年統籌時可按 final 核對版本。"
     }
   ],
   "completed": {
@@ -242,7 +248,7 @@
       130
     ]
   },
-  "published": false,
+  "published": true,
   "unresolved": {},
   "previousBooks": {
     "Genesis": {
@@ -6550,7 +6556,7 @@
     }
   },
   "phase": "C",
-  "next": "逐檔核對 GitHub，限七個網站檔案上線並核查。",
+  "next": "雅各書第二輪全卷總審、整合及上線核查完成，無待修項目。全年統籌時可按 final 核對版本。",
   "repetition": {
     "原文與論證": [
       "完全 121忍耐→124信心→125言語，保留，補122律法。",
@@ -6575,5 +6581,103 @@
     "122、124、130分別為記住喪偶者的日子、實際送到手中、聆聽病者邀請。",
     "126、127、128、129依次為屋邨球場、教會奉獻、家庭舊信、稿費，保留123與124兩種送行。",
     "11件不同藏品，11種觀察。保留1、2、3章完全字族、重複祈求、4至5章轉稱，回應開卷與跨卷。"
-  ]
+  ],
+  "final": {
+    "10119": {
+      "day": 120,
+      "revision": 6,
+      "sourceCount": 12,
+      "fingerprint": "4708a97dd41a09408471d5fb1ab1f84c4719ee19e9561748fa484492fee6ca64"
+    },
+    "10120": {
+      "day": 121,
+      "revision": 4,
+      "sourceCount": 10,
+      "fingerprint": "ded4016614254a75abef6efdee48d718b0c3ed0407ac7da9eaada83d4fcbd6ca"
+    },
+    "10121": {
+      "day": 122,
+      "revision": 6,
+      "sourceCount": 11,
+      "fingerprint": "dd75852ab63440d84ce926d29efabdda8c99c8aa7eaa15f8e5598ad291cc498e"
+    },
+    "10122": {
+      "day": 123,
+      "revision": 5,
+      "sourceCount": 9,
+      "fingerprint": "b2cb9eeb897481fb2be843252f4db8f11d6340ee1b24d93012b7e30f62ea00a8"
+    },
+    "10123": {
+      "day": 124,
+      "revision": 5,
+      "sourceCount": 12,
+      "fingerprint": "7dbd69ac4874d37902235846b40f833c2646d551acb319fc4e14b9861fe2f4dc"
+    },
+    "10124": {
+      "day": 125,
+      "revision": 6,
+      "sourceCount": 9,
+      "fingerprint": "bfb3378a9897071ce081d4121317deada6c7d42b18adee0344c8503651b3a22b"
+    },
+    "10125": {
+      "day": 126,
+      "revision": 5,
+      "sourceCount": 11,
+      "fingerprint": "ccbcfac70ff16efcb4e280661d1a0e503bed5860463458bfcb15332357258fae"
+    },
+    "10126": {
+      "day": 127,
+      "revision": 4,
+      "sourceCount": 9,
+      "fingerprint": "67f95978eab08efc6c2ae1f105f9e0e80b80d87f39814e8f4bc2b127f5de6cc4"
+    },
+    "10127": {
+      "day": 128,
+      "revision": 5,
+      "sourceCount": 11,
+      "fingerprint": "e8c64341fd7cf5d1b152ba6cd0703bfad3d03f0e35f6eba851d64b897a60dcd3"
+    },
+    "10128": {
+      "day": 129,
+      "revision": 5,
+      "sourceCount": 14,
+      "fingerprint": "a2825031665f72f533c57d5b4f7095c89e1912865e7706ac18de146bc6d56a5b"
+    },
+    "10129": {
+      "day": 130,
+      "revision": 6,
+      "sourceCount": 14,
+      "fingerprint": "4f06a092b1cb1d62e57fb7a562d196e504801c9895fe31238476ac16c8d004f0"
+    }
+  },
+  "publication": {
+    "reviewSha": "72df98bbfed354ff0c027d322d0fad1fbd3db797",
+    "mainSha": "cd1b33b9d7f476236600dcb05aa6198ac6f36425",
+    "build": "82ed6770957e0b1c",
+    "workflowRun": 51276593345,
+    "conclusion": "success",
+    "site": "https://study.cingaryee.com/#read-10119",
+    "liveDays": [
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131
+    ],
+    "images": 11,
+    "tests": 14,
+    "mobileWidths": [
+      320,
+      390
+    ],
+    "verified": true
+  }
 }
