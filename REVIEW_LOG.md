@@ -1930,3 +1930,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 B09｜詩95為何仍有一個今天。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 B10｜詩119開首四組及第二日的利益。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 B11｜詩119的行動者與追趕者。見 BOOK_REVIEW_LOG.md。未發佈。
