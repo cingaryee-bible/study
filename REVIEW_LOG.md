@@ -1920,3 +1920,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 B04｜詩5–7、11–12的申訴與審判。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 B05｜手帳留白在何處接續。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 B06｜第七組整合，誰求上帝移開目光。見 BOOK_REVIEW_LOG.md。未發佈。
