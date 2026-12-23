@@ -1516,7 +1516,7 @@ function articleGuides(id){
  if(!list)return ''
  return '<aside class="lesson-guides"><b>'+icon('books')+'研讀小知識</b><div class="piece-list">'+list.map(([i,j,t])=>btn(asGuide(i,j),t,'pill')).join('')+'</div></aside>'
 }
-function knowledge(i,j=0){
+function knowledge(i,j=0,present=modal){
  const r=rewards[i],cards=notesFor(i)
  if(!cards?.[j])return
  const [part,ids,key,passage,code,question,body,ask,references=[]]=cards[j]
@@ -1542,7 +1542,7 @@ function knowledge(i,j=0){
  const cross=j===1&&r[2]==='lake'?['列王紀下 1:7–8','2KI/1']:parallels[r[2]]
  const seeAlso=cross?scripture(cross):''
  const linked=ids.filter(id=>page!=='read'||id!==selected)
- modal('研讀小知識', '<div class="field-guide"><div class="guide-head">'+drawGift(i)+'<div><h3>'+r[0]+'</h3><small>'+(got(i)?'已收藏　'+esc(dateOf(i)):'可先研讀 · 尚未收藏')+'</small></div></div>'+
+ present('研讀小知識', '<div class="field-guide"><div class="guide-head">'+drawGift(i)+'<div><h3>'+r[0]+'</h3><small>'+(got(i)?'已收藏　'+esc(dateOf(i)):'可先研讀 · 尚未收藏')+'</small></div></div>'+
  pieces+'<h3 class="guide-q">'+question+'</h3>'+txt(body,'guide-copy')+
  '<div class="soft gap">'+txt(ask,'guide-copy')+'<div class="piece-list">'+scripture([passage,code])+seeAlso+'</div></div>'+
  '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+
@@ -1550,7 +1550,7 @@ function knowledge(i,j=0){
  (references.length?'<div class="piece-list">'+references.map(([title,url])=>link(url,esc(title)+' ↗','pill')).join('')+'</div>':'')+
  (linked.length?'<details><summary>相關研讀 · '+linked.length+' 篇</summary>'+linked.map(id=>entry(by(id))).join('')+'</details>':'')+
  (got(i)?'':'<details><summary>怎樣收藏？尚欠 '+left.length+' 篇</summary>'+txt('完成以下研讀後，圖鑑會自動上色。閱讀小知識不會變更你的進度。','muted')+left.map(n=>entry(by(n))).join('')+'</details>')+
- (page==='read'?btn('close','返回原文','btn wide top'):'')+'</div>')
+ (page==='read'?btn('close',present===modal?'返回原文':'返回收藏','btn wide top'):'')+'</div>')
 }
 function guideShelf(){
  return '<div class="guide-shelf">'+txt('服飾、工具與日常生活 · 點選物件，對照經文、館藏實物和後世畫作。全部可隨時閱讀。','muted')+
@@ -1660,6 +1660,82 @@ function unitMedal(i){
  const seal=units[i][0]
  return picture('<g transform="rotate(-8 70 54)" fill="none" stroke="#b66031"><circle cx="70" cy="54" r="47" stroke-width="3"/><circle cx="70" cy="54" r="42"/><path d="M34 44h72M34 66h72"/></g><g transform="rotate(-8 70 54)" text-anchor="middle" fill="#92411c" font-weight="700"><text x="70" y="36" font-size="11">GEN '+pad(i+1)+'</text><text x="70" y="60" font-size="13">'+seal+'</text><text x="70" y="81" font-size="11">旅程印記</text></g>')
 }
+// Progress is saved before presenting rewards. Closing or skipping never changes ownership.
+function revealRewards(ids){
+ const box=document.createElement('dialog')
+ box.setAttribute('aria-labelledby','reward-title')
+ document.body.append(box)
+ let pos=0,detail=false,packing=false
+ dialog.classList.add('behind-reward')
+ const finish=()=>{dialog.classList.remove('behind-reward');box.close();box.remove();dialog.removeEventListener('close',finish)}
+ dialog.addEventListener('close',finish)
+ const reduced=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches
+ function card(replay=true){
+  detail=false
+  const i=ids[pos],r=rewards[i],kind=r[2],cards=notesFor(i)||[],many=ids.length>1
+  const postal=kind==='book'||kind==='leg'
+  const title=r[4]?'新旅伴加入':kind==='book'?'郵票與護照章':kind==='leg'?'旅程紀念章':'解鎖新收藏'
+  const action=pos+1<ids.length?'下一件':many?'全部收入背包':'收入背包'
+  box.className='reward-box'
+  box.innerHTML=`<div class="reward-card${replay&&!reduced()?' playing':''}">
+   <div class="reward-label">✦　${title}　✦${many?'<small>'+ (pos+1)+' / '+ids.length+'</small>':''}</div>
+   <div class="reward-stage${postal?' postal-stage':''}"><div class="reward-art">${drawGift(i)}</div><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i></div>
+   <h2 id="reward-title" tabindex="-1">${esc(r[0])}</h2>
+   <div class="reward-info">
+   ${r[4]||(!cards.length&&!postal&&r[3])?txt(esc(r[3]),'muted'):''}
+   ${cards.length?'<div class="reward-questions"><b>'+icon('books')+'研讀小知識</b>'+cards.map(([name,,,,,q],j)=>btn(asGuide(i,j),'<span>'+(cards.length>1?esc(name)+' · ':'')+esc(q)+'</span><span aria-hidden="true">›</span>')).join('')+'</div>':''}
+   </div><div class="reward-foot"><button class="wide primary" data-step="pack">${icon('bag')}${action}</button></div>
+   <button class="skip-reveal" data-step="skip">跳過動畫</button></div>`
+  if(!box.open)box.showModal()
+  box.scrollTop=0
+  box.querySelector('h2').focus({preventScroll:true})
+ }
+ function skip(){
+  const panel=box.querySelector('.playing')
+  if(panel){panel.classList.remove('playing');box.querySelector('h2').focus({preventScroll:true})}
+ }
+ function learn(j){
+  detail=true
+  knowledge(ids[pos],j,(title,body)=>{
+   box.className='reward-detail'
+   box.innerHTML='<div class="spread dhead"><h2 id="reward-title">'+title+'</h2><button data-step="back">返回收藏</button></div>'+body
+   box.scrollTop=0
+   box.querySelector('button').focus({preventScroll:true})
+  })
+ }
+ function pack(){
+  if(pos+1<ids.length){pos++;card();return}
+  if(reduced())return finish()
+  packing=true
+  const art=box.querySelector('.reward-art'),to=box.querySelector('.reward-foot .ico')
+  const a=art.getBoundingClientRect(),b=to.getBoundingClientRect()
+  const x=b.left+b.width/2-a.left-a.width/2,y=b.top+b.height/2-a.top-a.height/2
+  art.style.setProperty('--fly-x',x+'px');art.style.setProperty('--fly-y',y+'px')
+  art.classList.add('packing')
+  setTimeout(finish,520)
+ }
+ box.addEventListener('animationend',e=>{if(e.animationName==='rewardInfo')skip()})
+ box.addEventListener('cancel',e=>{
+  e.preventDefault()
+  if(detail)card(false)
+  else if(box.querySelector('.playing'))skip()
+  else finish()
+ })
+ box.addEventListener('click',e=>{
+  const target=e.target.closest('button')
+  if(!target||packing)return
+  const command=target.dataset.a||''
+  if(command==='view-image')return
+  e.stopPropagation()
+  if(command.startsWith('learn:'))return learn(Number(command.split('-')[1]))
+  if(target.dataset.step==='back'||command==='close')return card(false)
+  if(command){finish();return act(command)}
+  skip()
+  if(target.dataset.step==='pack')pack()
+ })
+ card()
+}
+
 function complete(n){
  if(done(n)){modal('取消完成標記？',txt('本篇會回到待讀清單，已解鎖的收藏、筆記和書籤會保留。')+btn('undo:'+n,'取消完成標記','btn wide top'));return}
  state.done[n]=today
@@ -1667,7 +1743,8 @@ function complete(n){
  const firstUnit=by(n).gen&&!state.medals.includes(by(n).unit)
  const added=unlock(),l=by(n),end=firstUnit&&state.medals.includes(l.unit),next=all.find(x=>x.day>l.day&&!done(x.id))||pending()
  save();$('[data-a^="complete:"]').textContent='✓ 已完成 · 取消標記'
- modal(end?'完成單元 · '+units[l.unit][0]:'Day '+l.day+' 研讀完成',`<div class="center stamp">${icon('paw-stamp')}</div>${end?'<div class="soft sparkle">'+unitMedal(l.unit)+txt('創世記 '+units[l.unit][1]+'　·　'+unit(l.unit).length+' 段','accent')+txt('這段旅程有哪些發現，想留在手帳裏？','')+pair(btn('look:'+l.unit,'重溫單元'),btn('edit:'+n,'寫下回顧 ›'))+'</div>':''}${added.map(i=>btn('gift:'+i,drawGift(i)+(rewards[i][2]==='book'?'郵票與護照章 · ':rewards[i][2]==='leg'?'旅程紀念章 · ':'新收藏 · ')+rewards[i][0],'paper collect wide top sparkle')).join('')}${pair(btn('today','今日到此','btn'),next?btn('read:'+next.id,'Day '+next.day+'　'+next.name,'primary'):btn('bag','查看背包','primary'))}`)
+ modal(end?'完成單元 · '+units[l.unit][0]:'Day '+l.day+' 研讀完成',`<div class="center stamp">${icon('paw-stamp')}</div>${end?'<div class="soft sparkle">'+unitMedal(l.unit)+txt('創世記 '+units[l.unit][1]+'　·　'+unit(l.unit).length+' 段','accent')+txt('這段旅程有哪些發現，想留在手帳裏？','')+pair(btn('look:'+l.unit,'重溫單元'),btn('edit:'+n,'寫下回顧 ›'))+'</div>':''}${added.length&&next?btn('bag',icon('bag')+'查看背包','btn wide top'):''}${pair(btn('today','今日到此','btn'),next?btn('read:'+next.id,'Day '+next.day+'　'+next.name,'primary'):btn('bag','查看背包','primary'))}${added.map(i=>btn('gift:'+i,drawGift(i)+(rewards[i][2]==='book'?'郵票與護照章 · ':rewards[i][2]==='leg'?'旅程紀念章 · ':'新收藏 · ')+rewards[i][0],'paper collect wide top sparkle')).join('')}`)
+ if(added.length&&dialog.open)revealRewards(added)
 }
 
 function settings(){

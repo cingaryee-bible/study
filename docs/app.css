@@ -222,3 +222,65 @@ dialog.image-viewer{box-sizing:border-box;inset:0;margin:auto;width:100%;max-wid
 .viewer-pane{display:flex;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
 .viewer-pane img{margin:auto;width:100%;height:auto;max-height:100%;object-fit:contain;background:transparent;border-radius:0;flex:none}
 .viewer-pane.zoomed img{width:200%;max-height:none}
+
+/* New collections */
+dialog.reward-box{width:min(calc(100% - 28px),370px);margin:auto;padding:0;border:0;border-radius:25px;max-height:90dvh;background:#fffdf6;box-shadow:0 18px 50px #161c1740}
+.reward-box::backdrop{background:#151d18b5}
+.reward-card{padding:24px 22px 0;text-align:center;position:relative;isolation:isolate}
+.reward-label{color:var(--amber);font-weight:700;letter-spacing:.08em;font-size:15px}
+.reward-label small{display:block;letter-spacing:.05em;margin-top:3px}
+.reward-stage{position:relative;width:clamp(108px,21dvh,154px);margin:18px auto 10px;background:radial-gradient(#ffedb5,#fff4d5 68%,#f7d589 69%,#fff6dd 70%);border-radius:50%}
+.reward-art{position:relative;z-index:1}
+.reward-stage .art{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.reward-stage i{position:absolute;color:#e9a936;font:26px serif;top:10%;left:-5%}
+.reward-stage i:nth-of-type(2){left:96%;top:68%}
+.reward-stage i:nth-of-type(3){left:91%;top:3%;font-size:17px}
+.reward-stage i:nth-of-type(4){left:0;top:81%;font-size:15px}
+.postal-stage{width:90%;background:none}
+.postal-stage .stampPair{background:transparent;padding:0;gap:8px}
+.reward-card h2{font:700 25px/1.4 "Noto Serif CJK TC",serif;letter-spacing:.05em;outline:none}
+.reward-info .muted{font-size:15px;margin-top:8px}
+.reward-questions{border-top:1px solid var(--line);padding-top:13px;margin-top:16px;text-align:left}
+.reward-questions b{display:flex;align-items:center;gap:7px;font-size:14px;color:var(--amber)}
+.reward-questions button{width:100%;text-align:left;justify-content:space-between;color:var(--green);font-size:16px;padding:6px 0;font-weight:650}
+.reward-questions button+button{border-top:1px dashed var(--line)}
+.reward-questions button span:last-child{font-size:22px}
+.reward-foot{position:sticky;bottom:0;background:#fffdf6;padding:14px 0 20px}
+.reward-foot button{min-height:50px}
+.reward-art.packing{z-index:4;animation:intoBag .48s ease-in both}
+.skip-reveal{display:none}
+@keyframes intoBag{40%{transform:translateY(-12px) rotate(8deg) scale(.78)}100%{transform:translate(var(--fly-x),var(--fly-y)) scale(.05);opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+.playing .skip-reveal{display:flex;position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:var(--hint);font-size:14px;z-index:3}
+.playing .reward-info,.playing .reward-foot{animation:rewardInfo .32s 1.38s both}
+.playing .reward-stage:not(.postal-stage) .reward-art{animation:uncover 1.4s both}
+.playing .reward-stage i{animation:glint .72s .65s both}
+.playing .postmark{animation:inkMark .68s .54s both}
+.playing h2{animation:rewardName .32s .91s both}
+@keyframes uncover{0%,30%,46%{filter:brightness(.18);transform:translateY(15%) rotate(-6deg) scale(1.12)}17%,39%{filter:brightness(.18);transform:translateY(15%) rotate(6deg) scale(1.12)}55%{filter:brightness(.18);transform:scale(.9)}70%{filter:brightness(1.1);transform:scale(1.26)}100%{filter:none;transform:none}}
+@keyframes glint{from{opacity:0;transform:scale(0)}55%{transform:scale(1.9)}to{opacity:1;transform:none}}
+@keyframes inkMark{0%{opacity:0;transform:rotate(22deg) scale(2)}55%{opacity:1;transform:rotate(-5deg) scale(.9)}75%{transform:scale(1.05)}100%{transform:none}}
+@keyframes rewardName{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes rewardInfo{0%{opacity:0;visibility:hidden;transform:translateY(8px)}1%{visibility:visible}100%{opacity:1;transform:none}}
+}
+@media(max-height:500px){.reward-card{padding-top:12px}.reward-stage{margin:6px auto;width:86px}.reward-stage.postal-stage{width:160px}.reward-foot{padding:6px 0}.reward-card h2{font-size:20px}.reward-questions{margin-top:7px;padding-top:6px}.reward-foot button{min-height:44px}}
+dialog.behind-reward{opacity:0}
+.behind-reward .stamp,.behind-reward .sparkle{animation-play-state:paused}
+.reward-questions button span:first-child{flex:1}
+.playing .reward-foot{pointer-events:none}
+.playing .reward-info{pointer-events:none}
+@media(max-height:500px) and (min-width:600px){
+ dialog.reward-box{width:min(94%,670px);max-width:94%;max-height:93dvh}
+ .reward-card{display:grid;grid-template-columns:38% minmax(0,1fr);column-gap:22px;align-items:center;padding:16px 22px 12px}
+ .reward-label,.reward-stage,.reward-card h2{grid-column:1}
+ .reward-label{align-self:end}
+ .reward-card h2{align-self:start}
+ .reward-stage{width:124px}
+ .reward-stage.postal-stage{width:100%}
+ .reward-info{grid-area:1/2/3/3}
+ .reward-foot,.playing .skip-reveal{grid-area:3/2/4/3;position:static;transform:none;padding:0;justify-self:center}
+ .reward-foot{width:100%;margin-top:8px}
+ .reward-info .muted{margin:0}
+ .reward-info .muted+.reward-questions{margin-top:8px}
+ .reward-questions:first-child{border-top:0;padding:0;margin:0}
+}
