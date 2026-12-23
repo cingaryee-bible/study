@@ -395,7 +395,8 @@
         "תַּקְשׁוּ"
       ],
       "image": "牧人與羊群｜Giovanni Benedetto Castiglione，1640 年代末，銅板油畫",
-      "sourceCount": 7
+      "sourceCount": 7,
+      "B": "重查第7節的願望與條件句、三譯的聽及聽從、原文、NET及Kirkpatrick，區別出17和民20兩次缺水，分開安居之地與來3–4對安息的再讀。改用無障礙出行回應。核2020.263.4。"
     },
     "10290": {
       "day": 293,
@@ -1123,11 +1124,19 @@
       ],
       "base": "2251158ea1d7ec5ff3a4042a21d2f7e72ad8375f",
       "summary": "從年日有限到長壽的應許"
+    },
+    {
+      "batch": "B09",
+      "days": [
+        292
+      ],
+      "base": "406968bca8fbc173ac64308e0f9f2e684e968e11",
+      "summary": "詩95為何仍有一個今天"
     }
   ],
   "completed": {
     "A": 59,
-    "B": 15,
+    "B": 16,
     "C": 0,
     "tests": false,
     "integration": false,
@@ -4453,7 +4462,7 @@
       }
     }
   },
-  "next": "B09 第292日，詩95的安息與今日。再處理詩119其餘五日。",
+  "next": "B10 第327–328日，字母詩開端、私利與所得。",
   "repetition": {
     "images": {
       "弓形豎琴": [

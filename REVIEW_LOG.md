@@ -1926,3 +1926,5 @@ ID 10179、10180。核對三譯正文及旁註、WLC、Mechon Mamre、詞形、K
 - 詩篇二審 B07｜兩張審判席與列國的歌。見 BOOK_REVIEW_LOG.md。未發佈。
 
 - 詩篇二審 B08｜從年日有限到長壽的應許。見 BOOK_REVIEW_LOG.md。未發佈。
+
+- 詩篇二審 B09｜詩95為何仍有一個今天。見 BOOK_REVIEW_LOG.md。未發佈。
