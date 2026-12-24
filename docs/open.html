@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="56833318e353a0eb">
+<meta name="journal-build" content="42e68769cfac23fb">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -1182,6 +1182,7 @@ function translationComparison(l,vbook){
  return '<details class="compare" open><summary>三譯本對讀 · '+abbr+' '+refs.join('、')+'</summary>'+
   paras([prompt+(l.compareCitations||'')])+txt('按譯本名稱可閱讀所列經節。預計時間包括讀經、研讀和回應。逐節比較三個譯本和延伸閱讀可另選時間細讀。','muted')+links+'</details>'
 }
+const religionNotice='<aside class="muted gap religion-note"><small><b>研究說明</b>　本文介紹古代宗教信仰與神話，旨在理解聖經所處的歷史文化背景。相關神祇的稱謂沿用歷史及學術用語，並不代表對其神性或信仰的認同。</small></aside>'
 function article(){
  if(!deep(by(selected)))return readingCard(by(selected))
  const l=lesson(selected),isMark=l.book==='馬可福音',isJames=l.book==='雅各書',isPs=isPsalmStudy(l),vbook=volume(l),g=l.guide,intro=g||l.kind==='書卷導論'
@@ -1199,7 +1200,7 @@ function article(){
   out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image)
   if(!guided)out+=outline
  }
- else out+=section(intro?'讀前經文':'先讀經文',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join('')+txt('YouVersion · 中文標準譯本（繁體）')+paras([l.observe])+(l.trail?'<ol>'+l.trail.map(t=>'<li>'+t+'</li>').join('')+'</ol>':''),'soft','books')+l.sections.map((a,i)=>prose(a)+(i?'':figure(l.image))).join('')
+ else out+=section(intro?'讀前經文':'先讀經文',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join('')+txt('YouVersion · 中文標準譯本（繁體）')+paras([l.observe])+(l.trail?'<ol>'+l.trail.map(t=>'<li>'+t+'</li>').join('')+'</ol>':''),'soft','books')+l.sections.map((a,i)=>prose(a)+(i?'':figure(l.image)+(l.religionNote?religionNotice:''))).join('')
  if(l.mapNotes)out+=prose(l.mapNotes)
  out+=articleGuides(l.id)
  out+=section(g?'從原文認出全書的線索':'原文細讀',l.words.map(wordNote).join('')+(l.comparisons||[]).map(a=>'<div class="soft">'+a.map(([t,s])=>'<p><b>'+esc(t)+'</b>　'+esc(s)+'</p>').join('')+'</div>').join(''),'words','pencil')
@@ -1541,7 +1542,7 @@ const fieldNotes={
  ['金戒指',[10122],10122,'雅各書 2:1–4','JAS/2','一枚戒指怎樣替人選了座位？','兩位客人還沒有開口，招待者已經看見其中一人的金戒指和華美衣服。這件羅馬金戒指還鑲有玻璃製的皇帝肖像。雅各只寫金戒指，沒有提及圖案。','重讀招待者對兩人說的話。哪一個人獲邀坐好位？另一個人可以選甚麼？'],
  ['衣服與食物',[10122,10123],-2,'雅各書 2:14–17','JAS/2','這一次，誰真的需要衣服？','第 2 節有人按衣着安排座位，第 15 節有人連蔽體的衣服也欠缺。兩次都有人看見外表，雅各卻要聽接下來那一句話，還要看說話的人有沒有給對方所需。','館藏亞麻衣有兩處修補痕跡。一件衣服要穿得久，有哪些手工藏在布面之間？']
  ],
- star:[['古巴比倫印紋',[5],5,'創世記 1:14–19','GEN/1','陽光也能刻在印章上嗎？','古巴比倫印紋裏有一位手持鋸子的神明，館方據此辨認出太陽神沙瑪什。創世記稱兩個發光體為大的光和小的光，把焦點放在上帝交給它們的工作。','一邊找印紋裏的鋸，一邊數數第 14–18 節提到光體的哪些用途。']],
+ star:[['古巴比倫印紋',[5],5,'創世記 1:14–19','GEN/1','這把鋸子跟日出有甚麼關係？','印紋裏，一個人帶着有角的動物來獻禮。大都會藝術博物館根據接受獻禮者右手的鋸子，辨認出他是古巴比倫人所敬拜的「太陽神」沙瑪什。按照古代兩河流域的神話，沙瑪什每天清晨用鋸子鋸開東方的山嶺。印紋上只見鋸子，沒有鋸山的場面。創世記一章 16–18 節說，日月是上帝所造的光體。詩篇一四八篇 3–5 節更邀請它們一同讚美創造主。','印紋中的人向誰獻禮？讀創 1:14–19，看看誰造了光體，又交給它們哪些工作。']],
  tree:[['庭園模型',[8,10],8,'創世記 2:8–10','GEN/2','小小的模型也能盛水嗎？','這座埃及庭園模型的池底襯了銅，館方推測可以注水。樹幹和樹枝上還做了細小的紅果子。站到門廊的位置想像一下，眼前會先看見甚麼？','創世記說有河流出來滋潤園子。模型來自埃及墓葬，可幫助想像樹和水的距離，不能用來定位伊甸園。']],
  tablet:[['洪水泥版',[19],19,'創世記 6:5–13','GEN/6','把泥版翻過來，洪水的故事走到哪裏？','這塊巴比倫泥版正面寫到地上的喧鬧，背面已到了眾神應許不再降洪水的結尾。一件可以拿在手上的物件，讓人看見另一個群體怎樣講述洪水。','創 6:11–13 重複哪個詞來形容大地？兩個故事怎樣解釋洪水的起因？']],
  seal:[['宴飲印章',[33],33,'創世記 14:17–20','GEN/14','為何一枚小印章能印出長長一幅畫？','圓筒表面刻上圖案，沿濕泥滾一圈，整幅畫便展開了。古人可用它在封口的泥塊上留下記號，也可在交易泥版上表明身分。','上層的兩人用長管從同一器皿飲用。回到創 14:18，誰帶來餅和酒？這枚印章呈現另一場宴飲。']],
@@ -1558,7 +1559,7 @@ const fieldNotes={
 const exhibits={
  "5": [
   "327455/687569",
-  "古巴比倫圓筒印章與現代滾印"
+  "古巴比倫圓筒印章與現代滾印 · 館方辨認出古巴比倫人所敬拜的「太陽神」沙瑪什"
  ],
  "8": [
   "544256/1467005",
@@ -2272,7 +2273,7 @@ function knowledge(i,j=0,present=modal){
  present('研讀小知識', '<div class="field-guide"><div class="guide-head">'+drawGift(i)+'<div><h3>'+r[0]+'</h3><small>'+(!collectible(i)?'歷史文化':got(i)?'已收藏　'+esc(dateOf(i)):'可先研讀 · 尚未收藏')+'</small></div></div>'+
  pieces+'<h3 class="guide-q">'+question+'</h3>'+txt(body,'guide-copy')+
  '<div class="soft gap">'+txt(ask,'guide-copy')+'<div class="piece-list">'+scripture([passage,code])+seeAlso+'</div></div>'+
- '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+
+ '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(r[2]==='star'?religionNotice:'')+
  '<p class="muted"><b>插畫演繹</b>　'+design+'</p>'+
  (references.length?'<div class="piece-list">'+references.map(([title,url])=>link(url,esc(title)+' ↗','pill')).join('')+'</div>':'')+
  (linked.length?'<details><summary>相關研讀 · '+linked.length+' 篇</summary>'+linked.map(id=>entry(by(id))).join('')+'</details>':'')+
