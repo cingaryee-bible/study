@@ -49008,6 +49008,327 @@
           "explanation": "原文用「怎樣……就怎樣」把兩個動作相連。三譯都先寫停下來，再寫動身。讀到第 34 節，請留意安營和起行各自提到甚麼記號或親屬關係。[1][5]"
         }
       ]
+    },
+    "10269": {
+      "id": 10269,
+      "day": 272,
+      "book": "民數記",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "3",
+      "focus": [
+        "3:12",
+        "3:28",
+        "3:47"
+      ],
+      "passage": "民 3:1–51",
+      "themes": [
+        "長子與利未人的歸屬",
+        "代替、贖銀與祭司職分"
+      ],
+      "history": [
+        "內圈三族與東邊的家庭。聖所的舍客勒作秤量標準。"
+      ],
+      "arguments": [
+        "先辨第一位長子拿答。滿月兩邊同數，為比較而設。",
+        "分項差 300，總數差 273。第 50 節只驗證後一筆。"
+      ],
+      "connections": [
+        "利 10:1–2、出 13:11–16 及民 8:14–19。",
+        "第 4 章的任職年齡另有目的，民 18:15–17 另核人畜贖回。"
+      ],
+      "debates": [
+        "3:28 正文與希臘個別抄本。不能把推擬抄誤當成已知經過。",
+        "46、48 節贖回的人和銀子。"
+      ],
+      "applications": [
+        "銀手鈪刻期與教會習慣的來歷，留意轉述者所知的限制。"
+      ],
+      "words": [
+        [
+          "תַּחַת",
+          "taḥaṯ",
+          "代替",
+          "民 3:12、41、45",
+          "第 12 節先說耶和華從以色列人中取了利未人，這個介詞接着引出他們代替的對象。第 41 節又說利未人的牲畜代替以色列人頭生的牲畜。到了第 46 節，要補交贖銀的數目卻只按人計算。[1][6][7]"
+        ],
+        [
+          "פְּדוּיֵי",
+          "pəḏûyê",
+          "贖回所涉及的人或贖價",
+          "民 3:46、48",
+          "第 46 節的詞形接着數目，可以從需要贖回的二百七十三人來讀，也可以先提出這批人的贖價。第 47 節才有「你要取」的動作。到了第 48 節，同一個詞緊接着要交給亞倫和兒子的銀子，贖價的意思就清楚了。[1][8][9]"
+        ]
+      ],
+      "images": [
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/A%C3%A4ron_met_het_hoofddeksel_voor_priesters_%28mitznefet%29%2C_RP-P-OB-44.901.jpg/960px-A%C3%A4ron_met_het_hoofddeksel_voor_priesters_%28mitznefet%29%2C_RP-P-OB-44.901.jpg",
+          "上方分圖畫出幾種頭飾和刻字的牌，下方兩人向身穿祭司服飾的人伸手",
+          "亞倫的祭司頭飾｜Jan Luyken，1700 年，蝕刻版畫",
+          "阿姆斯特丹國家博物館 RP-P-OB-44.901 · 公有領域，Wikimedia Commons。",
+          "https://commons.wikimedia.org/wiki/File%3AA%C3%A4ron_met_het_hoofddeksel_voor_priesters_%28mitznefet%29%2C_RP-P-OB-44.901.jpg",
+          "畫家用衣飾讓讀者認出亞倫。民 3:6–10 卻讓我們從動詞辨認誰負責甚麼。站在亞倫身旁的人，都能代他擔任祭司嗎？這是後世插圖，不能據此復原授聖職的現場。"
+        ]
+      ],
+      "sources": [
+        [
+          "Open Scriptures · Westminster Leningrad Codex，民數記希伯來文與詞形，按 Num.章.節 定位",
+          "https://github.com/openscriptures/morphhb/blob/master/wlc/Num.xml",
+          "希伯來文底本"
+        ],
+        [
+          "《和合本修訂版》神版 · 民數記 3 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 利 10:1–2，拿答和亞比戶",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "Eryl W. Davies · Numbers（New Century Bible Commentary），頁 33–35｜哥轄數字、各家職責、長子與舍客勒",
+          "https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century-bible-commentary_davies.pdf#page=104",
+          "學術註釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 13:11–16，長子與孩子的問題",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "Bible Hub · 民 3:12｜代替、頭胎與歸屬",
+          "https://biblehub.com/text/numbers/3-12.htm",
+          "原文工具"
+        ],
+        [
+          "NET Bible · 民 3 章譯註｜12、28 節，選取與看守",
+          "https://www.biblegateway.com/passage/?search=Numbers+3&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "Bible Hub · 民 3:46｜贖回用語的複數附屬形",
+          "https://biblehub.com/text/numbers/3-46.htm",
+          "原文工具"
+        ],
+        [
+          "Brown–Driver–Briggs · 贖價，參民 3:48",
+          "https://biblehub.com/hebrew/6302.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "《中文標準譯本》繁體 · 民數記 3 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/NUM.3.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 民數記 3 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/NUM.3.CNV",
+          "譯本對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:12",
+          "question": "誰由利未人代替？",
+          "phrases": [
+            "所有**頭生的長子**",
+            "所有**頭胎的長子**",
+            "所有**頭生的**，就是他們的**長子**"
+          ],
+          "explanation": "希伯來文 בְּכוֹר（bəḵôr，長子）後面又有 פֶּטֶר רֶחֶם（peṭer reḥem，開母腹的）。《和合本修訂版》用「頭胎」帶出母親生育的次序，《新譯本》分作兩部分說明。讀到第 40 節，還要加上年齡的規定。[2][6][10][11]"
+        },
+        {
+          "ref": "3:28",
+          "question": "哥轄這一支有多少人？",
+          "phrases": [
+            "八千六百人",
+            "八千六百名",
+            "八千六百人"
+          ],
+          "explanation": "三譯正文同數。《中文標準譯本》另註八千三百，《和合本修訂版》更指明這是《七十士譯本》一個抄本的讀數。這是傳抄下來的數字有別。不能把所有希臘抄本都算在同一邊。[1][2][4][10][11]"
+        },
+        {
+          "ref": "3:47",
+          "question": "每人應付多少贖銀？",
+          "phrases": [
+            "每人收取**五謝克爾**",
+            "每人當付**五舍客勒**",
+            "每人收取贖銀**五十七克**"
+          ],
+          "explanation": "《新譯本》直接換算成重量，旁註保留舍客勒與季拉的比例。《中文標準譯本》註明換算所用的重量。當時所量的是銀子，讀到「五」不宜想像成五枚銀幣。按本章的單位算，便能跟第 50 節核對。[2][4][10][11]"
+        }
+      ]
+    },
+    "10270": {
+      "id": 10270,
+      "day": 273,
+      "book": "民數記",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "4",
+      "focus": [
+        "4:6",
+        "4:15",
+        "4:20"
+      ],
+      "passage": "民 4:1–49",
+      "themes": [
+        "至聖之物與搬運者的存活",
+        "職權與分派責任"
+      ],
+      "history": [
+        "幔子原位和移動後的遮掩。以他瑪、兩族、器具及運送。"
+      ],
+      "arguments": [
+        "5–14 節主語為亞倫一家，15 節哥轄人接手。",
+        "18–19 節改向摩西和亞倫說，49 節由總數回到各人。"
+      ],
+      "connections": [
+        "出 25:14–15、26:31–34，民 3 的代替，7:6–9 的車與肩抬、8:24 的年齡。"
+      ],
+      "debates": [
+        "皮料物種未定，槓是否抽出。",
+        "4:20 拆卸與片刻。8:24 不先定學徒說。"
+      ],
+      "applications": [
+        "自修室鎖匙交接，先安排能負責的人。"
+      ],
+      "words": [
+        [
+          "וְאַחֲרֵי כֵן",
+          "wəʾaḥărê ḵēn",
+          "在這之後",
+          "民 4:15",
+          "先找「這」指甚麼。前半句的主語是亞倫和他的兒子，動作是完成遮蓋。後半句才轉到哥轄的子孫。「來」後面接着 לָשֵׂאת（lāśēʾṯ，為要抬）。准許他們來，已說明為了哪一件事。[7][8]"
+        ],
+        [
+          "וְחָיוּ",
+          "wəḥāyû",
+          "他們就能活下來",
+          "民 4:19",
+          "按原文次序意譯，分兩句讀。「你們要為他們這樣做」，接着就是「他們就能存活」。兩句的主語換了。至於怎樣做，後半節以 אִישׁ אִישׁ（ʾîš ʾîš，一個一個）說明要逐人指派。上帝要保住一族的性命，吩咐卻細到每一個人的擔子。[1][7][9]"
+        ]
+      ],
+      "images": [
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Bouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg/1280px-Bouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg",
+          "圖上幾層覆蓋物分別掀開，左方露出豎板，前景有長杆與零件",
+          "會幕外觀的想像圖｜Jan Luyken，1705 年，蝕刻版畫",
+          "阿姆斯特丹國家博物館 RP-P-1896-A-19368-2389 · 公有領域，Wikimedia Commons。",
+          "https://commons.wikimedia.org/wiki/File%3ABouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg",
+          "畫家揭開幾層布料，讓人同時看見外蓋和支架。若按 4:24–33 把兩類物件分開，哪一家負責幔子，哪一家負責豎板？這幅圖畫的是帳幕外觀，不能從中認定法櫃怎樣包裹。"
+        ]
+      ],
+      "sources": [
+        [
+          "Open Scriptures · Westminster Leningrad Codex，民數記希伯來文與詞形，按 Num.章.節 定位",
+          "https://github.com/openscriptures/morphhb/blob/master/wlc/Num.xml",
+          "希伯來文底本"
+        ],
+        [
+          "《和合本修訂版》神版 · 民數記 4 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 26:31–34，幔子、聖所與法櫃",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "Eryl W. Davies · Numbers（New Century Bible Commentary），頁 38–42｜任職年齡、遮蓋次序、槓與兩家的職責",
+          "https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century-bible-commentary_davies.pdf#page=109",
+          "學術註釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 25:14–15，槓留在環內",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "Bible Hub · 民 4:6｜放置槓的動詞",
+          "https://biblehub.com/text/numbers/4-6.htm",
+          "原文工具"
+        ],
+        [
+          "NET Bible · 民 4 章譯註｜6、15、18–19、32 節，皮料、動詞和分派",
+          "https://www.biblegateway.com/passage/?search=Numbers+4&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "Bible Hub · 民 4:15｜遮蓋完畢與抬物的目的",
+          "https://biblehub.com/text/numbers/4-15.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 民 4:19｜命令後的結果與逐人分工",
+          "https://biblehub.com/text/numbers/4-19.htm",
+          "原文工具"
+        ],
+        [
+          "《中文標準譯本》繁體 · 民數記 4 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/NUM.4.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 民數記 4 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/NUM.4.CNV",
+          "譯本對讀"
+        ],
+        [
+          "Bible Hub · 民 4:20｜觀看與不定詞",
+          "https://biblehub.com/text/numbers/4-20.htm",
+          "原文工具"
+        ],
+        [
+          "Brown–Driver–Briggs · בלע，Piʿel 第 1 義，民 4:20",
+          "https://biblehub.com/hebrew/1104.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Swete 編《七十士譯本》民 4:20，ἐξάπινα 與觀看聖物",
+          "https://biblehub.com/sepd/numbers/4.htm",
+          "古代譯本"
+        ],
+        [
+          "《和合本修訂版》神版 · 民 8:23–26，二十五歲與五十歲",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "4:6",
+          "question": "法櫃上蓋的是哪種皮料？",
+          "phrases": [
+            "**海獅皮**的頂罩",
+            "**精美皮料**",
+            "**海狗皮**罩"
+          ],
+          "explanation": "原文 תַּחַשׁ（taḥaš）所指仍有爭議。《中文標準譯本》旁註特別提醒字義不確定。三譯有兩本寫出動物名稱，指的動物卻不同。能夠按本章比較的是皮料放在哪一層，動物種類則不能靠這一節辨明。[2][7][10][11]"
+        },
+        {
+          "ref": "4:15",
+          "question": "哥轄人在哪一步才接手？",
+          "phrases": [
+            "遮蓋完畢，**之後**哥轄的子孫要進來抬",
+            "蓋好**之後**，哥轄的子孫**才**好來抬",
+            "遮蓋完了**以後**，哥轄的子孫就要來抬"
+          ],
+          "explanation": "《和合本修訂版》加上「才」，讀來尤其聽得出等待。另兩譯在下一句明說不可觸碰。遮蓋完成，改變的是可以開始搬運的時間，聖物仍不可直接觸摸。[2][8][10][11]"
+        },
+        {
+          "ref": "4:20",
+          "question": "禁止人進去看甚麼？",
+          "phrases": [
+            "**片刻**都不可進去看聖物",
+            "不可進去觀看**聖所的拆卸**",
+            "連**片刻**也不可進去觀看聖物"
+          ],
+          "explanation": "難處在 כְּבַלַּע（kəḇallaʿ）。《和合本修訂版》正文把這句放在拆卸聖所的過程中，旁註列出古希臘譯本的讀法。希伯來文詞典 BDB 以吞嚥的一瞬來說明「片刻」。一種讀法限定不得觀看的工序，另一種連匆匆一瞥也禁止。兩種讀法都要連着第 15、19 節讀。哥轄人要等祭司預備妥當，再按指派承擔工作。[2][12][13][14]"
+        }
+      ]
     }
   }
 }
