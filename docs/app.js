@@ -423,7 +423,7 @@ function article(){
    if(l.readings?.length)out+=section(l.day>365?'讀前經文':'從卷首讀到卷末',l.readings.map(passage).join(''),'soft','books')
    out+=txt('今天先認識這卷書，文中的經節可留待日後逐段研讀。','soft top')+prose(g.opening)+prose(g.names)
   }
-  out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image)
+  out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image)+(l.religionNote?religionNotice:'')
   if(!guided)out+=outline
  }
  else out+=section(intro?'讀前經文':'先讀經文',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join('')+txt('YouVersion · 中文標準譯本，按章開啟。')+paras([l.observe])+(l.trail?'<ol>'+l.trail.map(t=>'<li>'+t+'</li>').join('')+'</ol>':''),'soft','books')+l.sections.map((a,i)=>prose(a)+(i?'':figure(l.image)+(l.religionNote?religionNotice:''))).join('')
