@@ -77,7 +77,18 @@ for(const l of src.filter(l=>l.day<=155&&l.book!=='雅各書'&&!isPsalmStudy(l))
 for(const [i,d] of jamesItems.entries()){
  selected=d.id;const html=article(),l=lesson(selected)
  assert.equal(l.id,10119+i);assert.equal(l.title,d.title);assert(shelf.includes('read:'+selected+'"'))
- for(const s of ['三譯本對讀 · 雅 ','lang="grc"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','雅各書 · 全卷目錄',i?'整合靈修':'全卷閱讀地圖',l.image[0],'2625/JAS.','40/JAS.','312/JAS.',l.compareNote])assert(html.includes(s),l.no+' '+s)
+ for(const s of [l.compareGroups?.length?'三譯本對讀 · 雅各書</summary>':'三譯本對讀 · 雅 ','lang="grc"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','雅各書 · 全卷目錄',i?'整合靈修':'全卷閱讀地圖',l.image[0],'2625/JAS.','40/JAS.','312/JAS.'])assert(html.includes(s),l.no+' '+s)
+ if(l.compareGroups?.length){
+  const groups=html.split('<div class="verse-group">').slice(1)
+  assert.equal(groups.length,l.compareGroups.length)
+  l.compareGroups.forEach(({ref,question,phrases},i)=>{
+   const group=groups[i].split('</div>')[0]
+   assert(group.includes('<span>雅 '+ref+'</span>'+esc(question)))
+   assert.equal(group.split('<th scope="row">').length-1,3)
+   phrases.forEach((phrase,j)=>assert.equal(group.split('<td>')[j+1].split('</td>')[0],esc(phrase).replace('**','<mark>').replace('**','</mark>')))
+   assert(group.includes('細讀譯文'))
+  })
+ }else assert(html.includes(l.compareNote))
  assert(!html.includes('/MRK.')&&!urls.has(l.image[0]))
  urls.add(l.image[0])
  for(let j=1;j<=l.sources.length;j++)assert(html.includes('data-a="ref:'+j+'"'))

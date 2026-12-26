@@ -34189,7 +34189,7 @@
       "range": "全卷",
       "passage": "雅 1:1–5:20",
       "kind": "書卷導論",
-      "revision": 6,
+      "revision": 7,
       "focus": [
         "1:1"
       ],
@@ -34203,7 +34203,9 @@
           "ταῖς δώδεκα φυλαῖς",
           "tais dōdeka phylais",
           "雅 1:1",
-          "給十二個支派"
+          "給十二個支派",
+          "讀到這裏，收信人好像已經寫齊了。希臘文卻再用一次 ταῖς（tais），接下去說他們散居各處。試把這兩部分連起來讀。住得那麼遠的人，在這封信裏竟然有一個共同的稱呼。[4][8]",
+          "日後讀到 τις（tis，有人），可以在旁邊點一點。明天最先遇到的，是你們中間有一個人缺少智慧（1:5）。到最後一頁，雅各還會用這個字（5:19）。這麼長的一行收信人裏，他會特別想起誰？[4][12]"
         ]
       ],
       "history": [
@@ -34213,87 +34215,162 @@
       "arguments": [
         "書信收件格重複冠詞，先整體後分散",
         "從誰在說轉向誰能回應",
-        "核USCCB定年、代筆及Enter the Bible書信位置。地圖前只試讀1:1，從ταῖς轉到日後要找的τις，保留131日空位。"
+        "核USCCB定年、代筆及Enter the Bible書信位置。地圖前只試讀1:1，從ταῖς轉到日後要找的τις，保留131日空位。",
+        "僕人和散居的十二支派。"
       ],
       "connections": [
         "創25:28、37:3–4偏愛與雅2引座屬手帳對讀",
         "119→126和平，131重開手帳",
         "加1:19",
-        "1:5至5:19，散居的十二支派中一位未具名的人"
+        "1:5至5:19，散居的十二支派中一位未具名的人",
+        [
+          "創 25、34、37／雅 1–5／加 1",
+          "受信群、年代有不同理解。同心與智慧留給第 126 日，偏愛與長袍留給第 131 日。"
+        ]
       ],
       "debates": [
         "主兄弟親撰或代筆、後人署名",
         "具體或象徵的收信群"
       ],
       "applications": [
-        "跨時區家人能否參與決定"
+        "跨地生活的親友",
+        "雙行記下人和上帝所作，留名待重讀"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/251788/534366/main-image",
-          "棕色紙草上排滿希臘文墨跡，右邊有幾處破孔",
-          "希臘文紙草家書｜羅馬時期的埃及，公元三世紀初",
-          "大都會藝術博物館 25.8 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/251788",
-          "試沿着第一行墨跡從左讀到右。這封家書有一位指名的收信人。《雅各書》的第一行卻可以讓多少人認出自己？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/251788/534366/main-image",
+          "alt": "棕色紙草上排滿希臘文墨跡，右邊有幾處破孔",
+          "title": "希臘文紙草家書｜羅馬時期的埃及，公元三世紀初",
+          "credit": "大都會藝術博物館 25.8 · 公有領域",
+          "license": "大都會藝術博物館 25.8 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/251788",
+          "reading": "試沿着第一行墨跡從左讀到右。這封家書有一位指名的收信人。《雅各書》的第一行卻可以讓多少人認出自己？[9]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 雅 1:1",
-          "https://wd.bible/bible/jas.1.csbt",
-          "譯本對讀"
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 雅 1:1",
+          "url": "https://www.bible.com/bible/312/JAS.1.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 雅 1:1",
+          "url": "https://www.bible.com/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 雅 1:1",
+          "url": "https://www.bible.com/zh-TW/bible/40/JAS.1.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 1:1、5，收信人與其中一人",
+          "url": "https://biblehub.com/sbl/james/1.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible 翻譯及文本註釋 · 雅 1:1",
+          "url": "https://www.biblegateway.com/passage/?search=James+1&version=NET",
+          "details": [
+            "釋經註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "USCCB，The Letter of James · 信首、文體及兩種定年",
+          "url": "https://bible.usccb.org/bible/james/0",
+          "details": []
+        },
+        {
+          "number": 7,
+          "label": "James Boyce，Mary Hinkle Shore 修訂，Summary of James · 作者、智慧傳統及群體",
+          "url": "https://enterthebible.org/courses/james/lessons/summary-of-james/",
+          "details": []
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub，James 1:1 Greek Text Analysis · 人名與收信人的格位",
+          "url": "https://biblehub.com/text/james/1-1.htm",
+          "details": []
+        },
+        {
+          "number": 9,
+          "label": "The Met，Papyrus letter in Greek · 25.8，收信人及購物清單",
+          "url": "https://www.metmuseum.org/art/collection/search/251788",
+          "details": []
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》神版 · 加 1:18–19，保羅見雅各",
+          "url": "https://www.bible.com/bible/2625/GAL.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版》神版 · 創 37:1–4，衣服和說話",
+          "url": "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 12,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 5:13–14、19，τις 與讀者群體",
+          "url": "https://biblehub.com/sbl/james/5.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:1",
+          "question": "雅各先說自己屬於誰？",
+          "phrases": [
+            "神和主耶穌基督的**奴僕**",
+            "神和主耶穌基督的**僕人**",
+            "神和主耶穌基督的**僕人**"
+          ],
+          "explanation": "δοῦλος（doulos）在第一本譯作奴僕，身有所屬的意思更鮮明。信首沒有提家世或職位。[4][5]"
+        },
+        {
+          "ref": "1:1",
+          "question": "同一個稱呼可以寫給住在哪裏的人？",
+          "phrases": [
+            "**散居在各地**的十二個支派",
+            "**散居在各處**的十二個支派的人",
+            "**散居各地**的十二支派"
+          ],
+          "explanation": "三本都讓人先聽見分散，希臘文先寫十二個支派，才補上散居的處境。試想這樣的信可以在多少地方讀出來。[4][8]"
+        }
+      ],
+      "translationNote": "雅各怎樣介紹自己？δοῦλος（doulos）在《中文標準譯本》是「奴僕」，《和合本修訂版》和《新譯本》是「僕人」。前一個譯法較容易讓人聽出身有所屬。把這個稱呼連同前面兩個名字讀出來。雅各還沒有請讀者做甚麼，已經先把自己放在誰的權下？",
+      "canonicalReading": "僕人和散居的十二支派。",
+      "followUp": [
+        "第 130、131、196 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/JAS.1.CSBT"
         ],
-        [
-          "《和合本修訂版》神版 · 雅 1:1",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "《新譯本》繁體 · 雅 1:1",
-          "https://wd.bible/bible/jas.1.cnvt",
-          "譯本對讀"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 1:1、5，收信人與其中一人",
-          "https://biblehub.com/sbl/james/1.htm",
-          "希臘文底本"
-        ],
-        [
-          "NET Bible 翻譯及文本註釋 · 雅 1:1",
-          "https://www.biblegateway.com/passage/?search=James+1&version=NET",
-          "釋經註釋"
-        ],
-        [
-          "USCCB，The Letter of James · 信首、文體及兩種定年",
-          "https://bible.usccb.org/bible/james/0"
-        ],
-        [
-          "James Boyce，Mary Hinkle Shore 修訂，Summary of James · 作者、智慧傳統及群體",
-          "https://enterthebible.org/courses/james/lessons/summary-of-james/"
-        ],
-        [
-          "Bible Hub，James 1:1 Greek Text Analysis · 人名與收信人的格位",
-          "https://biblehub.com/text/james/1-1.htm"
-        ],
-        [
-          "The Met，Papyrus letter in Greek · 25.8，收信人及購物清單",
-          "https://www.metmuseum.org/art/collection/search/251788"
-        ],
-        [
-          "《和合本修訂版》神版 · 加 1:18–19，保羅見雅各",
-          "https://www.bible.com/bible/2625/GAL.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 創 37:1–4，衣服和說話",
-          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 5:13–14、19，τις 與讀者群體",
-          "https://biblehub.com/sbl/james/5.htm",
-          "希臘文底本"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/JAS.1.CNV"
         ]
-      ]
+      }
     },
     "10120": {
       "id": 10120,
@@ -34302,9 +34379,15 @@
       "range": "1:1–18",
       "passage": "雅 1:1–18",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "focus": [
-        "1:4–5、9–10"
+        "1:4",
+        "1:5",
+        "1:10",
+        "1:12",
+        "1:13",
+        "1:15",
+        "1:18"
       ],
       "themes": [
         "忍耐與求助",
@@ -34316,19 +34399,22 @@
           "τέλειοι",
           "teleioi",
           "雅 1:4",
-          "成熟、達到應有的樣子"
+          "成熟、達到應有的樣子",
+          "本節先說忍耐要發揮完全的功效，再用同一個形容詞的複數形容眾人。想到一個還會開口求智慧的群體，就較容易明白這種成熟仍容得下求助。[4]"
         ],
         [
           "πειρασμοῖς",
           "peirasmois",
           "雅 1:2",
-          "各種試煉"
+          "各種試煉",
+          "第 2 節有各樣的試煉，到了第 12 節，同一名詞變成單數 πειρασμόν（peirasmon）。雅各請我們看看一個在考驗中忍耐的人。緊接着的 πειραζόμενος（peirazomenos，受誘惑的人，13 節）跟這個名詞同根。轉折就在這裏。人遭遇考驗，究竟是誰想引他走上犯罪的路？第 14 節把矛頭指向他自己的私慾。[2][4][5]"
         ],
         [
           "λειπόμενοι ／ λείπεται",
           "leipomenoi ／ leipetai",
           "雅 1:4–5",
-          "有所缺欠"
+          "有所缺欠",
+          "前一個是複數分詞，說到眾人終能毫無欠缺。下一個動詞改成單數，因為雅各從「你們」中想到「若有一個人」。那一個人開口的時候，可以向厚賜眾人的上帝求。[4]"
         ]
       ],
       "history": [
@@ -34337,79 +34423,233 @@
       "arguments": [
         "缺欠由眾人轉到一人",
         "兩次生出更換主語和結果",
-        "從1:12名詞到13分詞讀試煉與誘惑，按Koester重讀初熟與整片田。"
+        "從1:12名詞到13分詞讀試煉與誘惑，按Koester重讀初熟與整片田。",
+        "一無所缺和可以求智慧放在一起讀。"
       ],
       "connections": [
         "賽40草花",
         "雅4:8",
-        "1:18→21"
+        "1:18→21",
+        [
+          "賽 40／彼前 1",
+          "草的花對田野的花。彼前延至神長存的道。"
+        ]
       ],
       "debates": [
         "富足者也是弟兄或反諷",
         "試煉與誘人犯罪"
       ],
       "applications": [
-        "重做設計前分辨名聲和同事承擔"
+        "反覆修改的作品",
+        "重看方向前求智慧"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/254968/1390594/main-image",
-          "橡葉和橡果沿着金冠的弧線排列，兩端留空",
-          "橡葉和橡果金冠｜羅馬，公元一至二世紀",
-          "大都會藝術博物館 57.59 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/254968",
-          "這件羅馬喪葬用的金冠把容易枯萎的葉子做成了金飾。館方也在羅馬時代的埃及木乃伊肖像上見到類似花冠。信裏沒有說冠冕用甚麼造。第 12 節說了甚麼，是再貴重的金器也給不了的？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/254968/1390594/main-image",
+          "alt": "橡葉和橡果沿着金冠的弧線排列，兩端留空",
+          "title": "橡葉和橡果金冠｜羅馬，公元一至二世紀",
+          "credit": "大都會藝術博物館 57.59 · 公有領域",
+          "license": "大都會藝術博物館 57.59 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/254968",
+          "reading": "這件羅馬喪葬用的金冠把容易枯萎的葉子做成了金飾。館方也在羅馬時代的埃及木乃伊肖像上見到類似花冠。信裏沒有說冠冕用甚麼造。第 12 節說了甚麼，是再貴重的金器也給不了的？[7]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 雅 1:1–18",
-          "https://wd.bible/bible/jas.1.csbt",
-          "譯本對讀"
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 雅 1:1–18",
+          "url": "https://www.bible.com/bible/312/JAS.1.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 雅 1:1–18",
+          "url": "https://www.bible.com/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 雅 1:1–18",
+          "url": "https://www.bible.com/zh-TW/bible/40/JAS.1.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 1:1–18",
+          "url": "https://biblehub.com/sbl/james/1.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible 翻譯及文本註釋 · 雅 1:1–18",
+          "url": "https://www.biblegateway.com/passage/?search=James+1&version=NET",
+          "details": [
+            "釋經註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Craig R. Koester · Commentary on James 1:17-27 · 恩賜與新生",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-22-2/commentary-on-james-117-27-2",
+          "details": [
+            "研讀註釋"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "The Met · Gold funerary wreath · 57.59",
+          "url": "https://www.metmuseum.org/art/collection/search/254968",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》神版 · 雅 4:8，心懷二意",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JAS.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》神版 · 賽 40:6–8，草花與上帝的話",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 10,
+          "label": "USCCB · 雅 1:18 初熟祭物與新造",
+          "url": "https://bible.usccb.org/bible/james/1",
+          "details": []
+        },
+        {
+          "number": 11,
+          "label": "WLC · 賽 40:6–8",
+          "url": "https://biblehub.com/wlc/isaiah/40.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "Swete 編《七十士譯本》· 賽 40:6–8",
+          "url": "https://biblehub.com/sepd/isaiah/40.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "《和合本修訂版》彼前 1:23–25",
+          "url": "https://www.bible.com/bible/2625/1PE.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "SBLGNT · 彼前 1:23–25",
+          "url": "https://biblehub.com/sbl/1_peter/1.htm",
+          "details": [
+            "原文對照"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:4",
+          "question": "忍耐要達到甚麼目的？",
+          "phrases": [
+            "好使你們**成熟、完備**",
+            "使你們能**又完全又完整**",
+            "使你們可以**完全**"
+          ],
+          "explanation": "和修保留「完全」重複出現。《新譯本》前半譯「堅持到底」，旁註保留功效。這是忍耐的目標。[4]"
+        },
+        {
+          "ref": "1:5",
+          "question": "向上帝求智慧，為甚麼可以開口？",
+          "phrases": [
+            "又**不責罵人**",
+            "又**不斥責人**",
+            "而且**不斥責人**"
+          ],
+          "explanation": "第 4 節說將來不再缺少，這裏說到現在缺少的人。兩處用同一動詞，上帝的性情使人可以坦然承認需要。[4]"
+        },
+        {
+          "ref": "1:10",
+          "question": "富人有甚麼可以誇耀？",
+          "phrases": [
+            "被**降卑而誇耀**",
+            "因被**降卑而誇耀**",
+            "不應該以**降卑為辱**"
+          ],
+          "explanation": "原文沿用第 9 節的命令。前兩本保留降卑和誇耀並列的意外，末一本從不以為恥來說。[4][5]"
+        },
+        {
+          "ref": "1:12",
+          "question": "誰能得着冠冕？",
+          "phrases": [
+            "**忍受試煉**的人",
+            "**忍受試煉**的人",
+            "能**忍受試煉**的人"
+          ],
+          "explanation": "三本都說「主」應許。標準本有異讀註，所列希臘底本的「應許」有動詞，沒有另寫「主」這個名詞。愛祂的人正是領受應許的人。[4][5]"
+        },
+        {
+          "ref": "1:13",
+          "question": "為甚麼下一句換了詞？",
+          "phrases": [
+            "人受**誘惑**的時候",
+            "人被**誘惑**",
+            "人被**試探**"
+          ],
+          "explanation": "第 12、13 節原文同根。雅各先談人承受的考驗，現在反駁人把犯罪的誘因推到上帝身上。[4]"
+        },
+        {
+          "ref": "1:15",
+          "question": "罪長大了會生出甚麼？",
+          "phrases": [
+            "就**生出死亡**",
+            "就**生出死來**",
+            "就**產生死亡**"
+          ],
+          "explanation": "希臘文在這裏和第 18 節用同一動詞。先記下這句的主語，再看誰能生出另一種結果。[4]"
+        },
+        {
+          "ref": "1:18",
+          "question": "第 18 節再說生育，誰給了我們生命？",
+          "phrases": [
+            "真理的**話語生了我們**",
+            "真理的**道生了我們**",
+            "真理的**道生了我們**"
+          ],
+          "explanation": "三本都把我們放在領受生命的位置。接下來的初熟果子又把這份生命放回上帝所造的萬物當中。[6][10]"
+        }
+      ],
+      "translationNote": "第 4 節的「完全」，《和合本修訂版》先用來形容忍耐的功用，後用來形容人。《中文標準譯本》後一次用「成熟」，《新譯本》把前一次譯為「堅持到底」，括註保留「有完全的功效」。讀到第 10 節，前兩本都讓富足的人因降卑「誇耀」，《新譯本》說「不應該以降卑為辱」。讀前兩本，那個近乎矛盾的命令格外刺耳。到第 12 節，三本都用「試煉」。第 13 節，《中文標準譯本》和《和合本修訂版》轉用「誘惑」，《新譯本》用「試探」。原文的聲音很近，中文分開來譯，幫我們聽出雅各不同意的是哪一種說法。",
+      "canonicalReading": "一無所缺和可以求智慧放在一起讀。",
+      "followUp": [
+        "第 199、964、1390 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/JAS.1.CSBT"
         ],
-        [
-          "《和合本修訂版》神版 · 雅 1:1–18",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "《新譯本》繁體 · 雅 1:1–18",
-          "https://wd.bible/bible/jas.1.cnvt",
-          "譯本對讀"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 1:1–18",
-          "https://biblehub.com/sbl/james/1.htm",
-          "希臘文底本"
-        ],
-        [
-          "NET Bible 翻譯及文本註釋 · 雅 1:1–18",
-          "https://www.biblegateway.com/passage/?search=James+1&version=NET",
-          "釋經註釋"
-        ],
-        [
-          "Craig R. Koester · Commentary on James 1:17-27 · 恩賜與新生",
-          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-22-2/commentary-on-james-117-27-2",
-          "研讀註釋"
-        ],
-        [
-          "The Met · Gold funerary wreath · 57.59",
-          "https://www.metmuseum.org/art/collection/search/254968",
-          "館藏資料"
-        ],
-        [
-          "《和合本修訂版》神版 · 雅 4:8，心懷二意",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 賽 40:6–8，草花與上帝的話",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "USCCB · 雅 1:18 初熟祭物與新造",
-          "https://bible.usccb.org/bible/james/1"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/JAS.1.CNV"
         ]
-      ]
+      }
     },
     "10121": {
       "id": 10121,
@@ -34418,9 +34658,15 @@
       "range": "1:19–27",
       "passage": "雅 1:19–27",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "focus": [
-        "1:22–25"
+        "1:19",
+        "1:21",
+        "1:22",
+        "1:24",
+        "1:25",
+        "1:26",
+        "1:27"
       ],
       "themes": [
         "真道與自由",
@@ -34431,13 +34677,15 @@
           "ποιηταὶ λόγου",
           "poiētai logou",
           "雅 1:22",
-          "實行這道的人"
+          "實行這道的人",
+          "原文用「成為」帶出兩種人，一種把話實行出來，一種只停在聽見。第 25 節再次出現表示實行者的名詞，這次和實際的工作連在一起。福氣也落在實行的過程中。[4][5]"
         ],
         [
           "παραμείνας",
           "parameinas",
           "雅 1:25",
-          "留下、持續下去"
+          "留下、持續下去",
+          "這個分詞與前面表示俯身細看的 παρακύψας（parakypsas）並列，形容同一個人。若只把兩種觀看分成粗心和留心，便解釋不了雅各為何還要加上這個動作。下一句用實行來說明怎樣才算留下。[4][5]"
         ]
       ],
       "history": [
@@ -34449,85 +34697,243 @@
         "自評轉為父的判斷",
         "自欺與不勒住舌頭，伏線見雅 3:2–3",
         "回應已生仍領受，從所看對象更換追道與律法，留給2:12回應。",
-        "校正慢慢動怒的命令在19節、原因在20節，刪重複的鏡子解釋。"
+        "校正慢慢動怒的命令在19節、原因在20節，刪重複的鏡子解釋。",
+        "看見自己與轉身就忘記。"
       ],
       "connections": [
         "申10:17–19",
         "雅2髒衣、3勒口、5呼聲",
-        "1:25與2:12相同的自由律法"
+        "1:25與2:12相同的自由律法",
+        [
+          "申 10／太 7",
+          "申命記還提到寄居者。磐石上的房子和鏡子有不同動作。"
+        ]
       ],
       "debates": [
         "聽人與聽道",
         "勿以怒氣之戒堵塞申訴"
       ],
       "applications": [
-        "記得喪偶朋友最難過的時段"
+        "照顧缺少家人支援的人",
+        "把分擔的時間留出來"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/248003/1764507/main-image",
-          "銀鏡背面有同心圓紋，下接短柄",
-          "銀鏡｜羅馬，公元一世紀",
-          "大都會藝術博物館 07.286.127 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/248003",
-          "照片這一面有幾圈細紋。館方記錄背面刻着重量和主人 Iris 的名字，正面略凸，當年應經過仔細拋光。名字可以刻在鏡背，人看過的那張臉卻留不在鏡面上。"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/248003/1764507/main-image",
+          "alt": "銀鏡背面有同心圓紋，下接短柄",
+          "title": "銀鏡｜羅馬，公元一世紀",
+          "credit": "大都會藝術博物館 07.286.127 · 公有領域",
+          "license": "大都會藝術博物館 07.286.127 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/248003",
+          "reading": "照片這一面有幾圈細紋。館方記錄背面刻着重量和主人 Iris 的名字，正面略凸，當年應經過仔細拋光。名字可以刻在鏡背，人看過的那張臉卻留不在鏡面上。[7]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 雅 1:19–27",
-          "https://wd.bible/bible/jas.1.csbt",
-          "譯本對讀"
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 雅 1:19–27",
+          "url": "https://www.bible.com/bible/312/JAS.1.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 雅 1:19–27",
+          "url": "https://www.bible.com/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 雅 1:19–27",
+          "url": "https://www.bible.com/zh-TW/bible/40/JAS.1.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 1:19–27",
+          "url": "https://biblehub.com/sbl/james/1.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible 翻譯及文本註釋 · 雅 1:19–27",
+          "url": "https://www.biblegateway.com/passage/?search=James+1&version=NET",
+          "details": [
+            "釋經註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Margaret Aymer · Commentary on James 1:17-27 · 聽、怒氣及行道",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-22-2/commentary-on-james-117-27-3",
+          "details": [
+            "研讀註釋"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "The Met · Silver mirror · 07.286.127",
+          "url": "https://www.metmuseum.org/art/collection/search/248003",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》神版 · 申 10:17–19，審判與供應",
+          "url": "https://www.bible.com/zh-TW/bible/2625/DEU.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》神版 · 雅 5:4，收割者的聲音",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》神版 · 雅 3:2–3，勒住全身與嚼環",
+          "url": "https://www.bible.com/bible/2625/JAS.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版》神版 · 雅 2:1–4、8–13，使人自由的律法與受審",
+          "url": "https://www.bible.com/bible/2625/JAS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "WLC · 申 10:17–19",
+          "url": "https://biblehub.com/wlc/deuteronomy/10.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Swete 編《七十士譯本》· 申 10:17–19",
+          "url": "https://biblehub.com/sepd/deuteronomy/10.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》太 7:24–27",
+          "url": "https://www.bible.com/bible/2625/MAT.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "SBLGNT · 太 7:24–27",
+          "url": "https://biblehub.com/sbl/matthew/7.htm",
+          "details": [
+            "原文對照"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:19",
+          "question": "三件事的速度有甚麼分別？",
+          "phrases": [
+            "**不急於發言**、不急於動怒",
+            "**慢慢地說**，慢慢地動怒",
+            "**慢慢地說**，慢一點動怒"
+          ],
+          "explanation": "希臘文兩次用同一個「慢」。標準本譯作「不急於」，提示人留意開口之前的態度。[4]"
+        },
+        {
+          "ref": "1:21",
+          "question": "人要怎樣回應已栽下的道？",
+          "phrases": [
+            "接受那**栽種在你們裡面**的話語",
+            "領受**所栽種的道**",
+            "領受**神栽種的道**"
+          ],
+          "explanation": "第一本點出栽在哪裏，末一本說明誰栽種。原文形容這道已栽下，命令卻是現在就要領受。[4][5]"
+        },
+        {
+          "ref": "1:22",
+          "question": "聽了以後要成為怎樣的人？",
+          "phrases": [
+            "這話語的**實行者**",
+            "作**行道的人**",
+            "作**行道的人**"
+          ],
+          "explanation": "標準本的「這」把讀者帶回上一節能夠救人的話語。只聽不行的人在欺騙誰？"
+        },
+        {
+          "ref": "1:24",
+          "question": "照鏡子的人忘了甚麼？",
+          "phrases": [
+            "立刻忘了自己是**什麼樣子**",
+            "立刻忘了自己的**相貌如何**",
+            "馬上就忘記自己的**樣子**"
+          ],
+          "explanation": "三本都說他已看過。忘掉的是自己本來的樣子，經文沒有說他臉上有甚麼污點。"
+        },
+        {
+          "ref": "1:25",
+          "question": "另一個人看過以後呢？",
+          "phrases": [
+            "並且**繼續持守**",
+            "並且**時常遵守**",
+            "並且**時常遵守**"
+          ],
+          "explanation": "第一本讓人聽到停留和持續的意思，另兩本點出遵行。下半節解釋人留下來做了甚麼。[4]"
+        },
+        {
+          "ref": "1:26",
+          "question": "這次自欺牽涉哪一個部位？",
+          "phrases": [
+            "不**克制**自己的舌頭",
+            "不**勒住**自己的舌頭",
+            "不**約束**他的舌頭"
+          ],
+          "explanation": "和修保留了駕馭馬匹的畫面。到第 125 日再聽「勒住」一詞。[10]"
+        },
+        {
+          "ref": "1:27",
+          "question": "看顧人和保守自己，如何連起來？",
+          "phrases": [
+            "**照顧**患難中的孤兒寡婦",
+            "**看顧**在患難中的孤兒寡婦",
+            "**照顧**患難中的孤兒寡婦"
+          ],
+          "explanation": "三本都用「並且」接出保守自己。兩個動作合起來回應誰有資格評價人的虔誠。[4][8]"
+        }
+      ],
+      "translationNote": "第 22 節，《和合本修訂版》和《新譯本》說「行道的人」，《中文標準譯本》說「這話語的實行者」。後者的「這」提醒我們回到第 21 節。到了第 25 節，前兩本用「時常遵守」，後者用「繼續持守」。對照鏡前那人一看完就離開，便聽得出持守有多重要。",
+      "canonicalReading": "看見自己與轉身就忘記。",
+      "followUp": [
+        "第 320、407、414 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/JAS.1.CSBT"
         ],
-        [
-          "《和合本修訂版》神版 · 雅 1:19–27",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "《新譯本》繁體 · 雅 1:19–27",
-          "https://wd.bible/bible/jas.1.cnvt",
-          "譯本對讀"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 1:19–27",
-          "https://biblehub.com/sbl/james/1.htm",
-          "希臘文底本"
-        ],
-        [
-          "NET Bible 翻譯及文本註釋 · 雅 1:19–27",
-          "https://www.biblegateway.com/passage/?search=James+1&version=NET",
-          "釋經註釋"
-        ],
-        [
-          "Margaret Aymer · Commentary on James 1:17-27 · 聽、怒氣及行道",
-          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-22-2/commentary-on-james-117-27-3",
-          "研讀註釋"
-        ],
-        [
-          "The Met · Silver mirror · 07.286.127",
-          "https://www.metmuseum.org/art/collection/search/248003",
-          "館藏資料"
-        ],
-        [
-          "《和合本修訂版》神版 · 申 10:17–19，審判與供應",
-          "https://www.bible.com/zh-TW/bible/2625/DEU.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 雅 5:4，收割者的聲音",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 雅 3:2–3，勒住全身與嚼環",
-          "https://www.bible.com/bible/2625/JAS.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版》神版 · 雅 2:1–4、8–13，使人自由的律法與受審",
-          "https://www.bible.com/bible/2625/JAS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/JAS.1.CNV"
         ]
-      ]
+      }
     },
     "10122": {
       "id": 10122,
@@ -34536,9 +34942,15 @@
       "range": "2:1–13",
       "passage": "雅 2:1–13",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "focus": [
-        "2:1、3–4"
+        "2:1",
+        "2:3",
+        "2:4",
+        "2:5",
+        "2:8",
+        "2:11",
+        "2:13"
       ],
       "themes": [
         "主的榮耀與偏待",
@@ -34549,13 +34961,15 @@
           "προσωπολημψίαις",
           "prosōpolēmpsiais",
           "雅 2:1",
-          "種種偏待人的做法"
+          "種種偏待人的做法",
+          "這是複數名詞。看重一個人，對他說話，指一個位置給他，連起來就看見了偏待的不同表現。信首只說雅各是主的僕人。來到這裏，他特別把「榮耀」和主耶穌基督連在一起。會堂裏的人正把敬意給了誰？[1][2][4]"
         ],
         [
           "ἔλεος",
           "eleos",
           "雅 2:13",
-          "憐憫"
+          "憐憫",
+          "這個字先是人沒有施行的憐憫，到了末句，憐憫成了主語，面對審判仍能誇勝。兩次放在一起，讓期待蒙憐憫的讀者重新想起剛才那位被請到腳邊的人。[4]"
         ]
       ],
       "history": [
@@ -34567,12 +34981,17 @@
         "兩個καλῶς",
         "裁判者受審",
         "區分2:1問句和禁令，保留2:3兩種吩咐，校正旅程提示，追尊名、自由與憐憫。",
-        "刪去經文並未交代的毀謗地點，校準看重的對象與圖說。"
+        "刪去經文並未交代的毀謗地點，校準看重的對象與圖說。",
+        "誰替人決定座位。"
       ],
       "connections": [
         "創25偏愛",
         "利19:15、18",
-        "1:12、25與2:5、12"
+        "1:12、25與2:5、12",
+        [
+          "創 25／出 20／利 19",
+          "Swete 的出 20 姦淫與殺人中間尚有偷盜。利 19:15 不偏待與第 18 節同讀。"
+        ]
       ],
       "debates": [
         "會堂場景不確定",
@@ -34580,63 +34999,220 @@
         "2:1 SBL反問與中譯禁令"
       ],
       "applications": [
-        "引座與問路的時間"
+        "聚會引座",
+        "讓來賓自由選位"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/256217/538393/main-image",
-          "金色橢圓框內有向右的側面人像，頭上戴着葉冠",
-          "鑲有奧古斯都玻璃肖像的金戒指｜羅馬，公元一世紀上半葉",
-          "大都會藝術博物館 1995.85.1 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/256217",
-          "相片正對着戒面，最容易看見的是玻璃製的皇帝側像。館方推測同類物件有些用作贈禮。雅各連戒指上的圖案也沒有說明，我們憑甚麼替來客猜出一位有權勢的朋友？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/256217/538393/main-image",
+          "alt": "金色橢圓框內有向右的側面人像，頭上戴着葉冠",
+          "title": "鑲有奧古斯都玻璃肖像的金戒指｜羅馬，公元一世紀上半葉",
+          "credit": "大都會藝術博物館 1995.85.1 · 公有領域",
+          "license": "大都會藝術博物館 1995.85.1 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/256217",
+          "reading": "相片正對着戒面，最容易看見的是玻璃製的皇帝側像。館方推測同類物件有些用作贈禮。雅各連戒指上的圖案也沒有說明，我們憑甚麼替來客猜出一位有權勢的朋友？[7]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 雅 2:1–13",
-          "https://wd.bible/bible/jas.2.csbt",
-          "譯本對讀"
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 雅 2:1–13",
+          "url": "https://www.bible.com/bible/312/JAS.2.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 雅 2:1–13",
+          "url": "https://www.bible.com/bible/2625/JAS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 雅 2:1–13",
+          "url": "https://www.bible.com/zh-TW/bible/40/JAS.2.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 2:1–13",
+          "url": "https://biblehub.com/sbl/james/2.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible 翻譯及文本註釋 · 雅 2:1–13",
+          "url": "https://www.biblegateway.com/passage/?search=James+2&version=NET",
+          "details": [
+            "釋經註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Margaret Aymer · Commentary on James 2:1-10 [11-13] 14-17 · 財勢、法庭與律法",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-23-2/commentary-on-james-21-10-11-13-14-17-3",
+          "details": [
+            "研讀註釋"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "The Met · Gold ring with cameo glass portrait of the Emperor Augustus · 1995.85.1",
+          "url": "https://www.metmuseum.org/art/collection/search/256217",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》神版 · 利 19:13–18，審判鄰舍和愛鄰舍",
+          "url": "https://www.bible.com/zh-TW/bible/2625/LEV.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 9,
+          "label": "Cambridge Bible for Schools and Colleges · 雅 2:4、8，審判官與王的律法",
+          "url": "https://biblehub.com/commentaries/cambridge/james/2.htm",
+          "details": [
+            "逐節註釋"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "WLC · 利 19:15、18",
+          "url": "https://biblehub.com/wlc/leviticus/19.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "Swete 編《七十士譯本》· 利 19:15、18",
+          "url": "https://biblehub.com/sepd/leviticus/19.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版》出 20:13–15",
+          "url": "https://www.bible.com/bible/2625/EXO.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "WLC · 出 20:13–15",
+          "url": "https://biblehub.com/wlc/exodus/20.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "Swete 編《七十士譯本》· 出 20:13–15",
+          "url": "https://biblehub.com/sepd/exodus/20.htm",
+          "details": [
+            "古代譯本"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:1",
+          "question": "信奉這位主，跟待人有甚麼關係？",
+          "phrases": [
+            "不要懷著**偏待人的心**",
+            "不可按着**外貌**待人",
+            "不應該憑**外貌**待人"
+          ],
+          "explanation": "三本都作禁令。所列希臘文編本句末有問號，也可以讀成反問，請會眾自己判斷兩者能否並存。這是編者的標點判斷。[4][5]"
+        },
+        {
+          "ref": "2:3",
+          "question": "金戒指的主人聽見怎樣的招呼？",
+          "phrases": [
+            "坐在這**好位子**上",
+            "請坐在**這裏**",
+            "請坐在這**好位**上"
+          ],
+          "explanation": "前後兩本明說位置好。和修的「請」跟下一句叫另一個人站着，語氣已經有別。第 8 節還會再碰見「好」。[4]"
+        },
+        {
+          "ref": "2:4",
+          "question": "甚麼人竟坐上了審判席？",
+          "phrases": [
+            "心懷惡念的**審判官**",
+            "用惡意**評斷人**",
+            "心懷惡意的**審判官**"
+          ],
+          "explanation": "和修說出會眾的行動，另兩本保留原文的名詞。後面說到公堂，這裏先讓人看見會眾作的判斷。[4][9]"
+        },
+        {
+          "ref": "2:5",
+          "question": "按甚麼標準說人貧窮？",
+          "phrases": [
+            "世上的那些**貧窮人**",
+            "世上的**貧窮人**",
+            "在世上被認為**貧窮的人**"
+          ],
+          "explanation": "《新譯本》特別讀出世人怎樣衡量人。再讀下半節，哪一方面的富足會被衣着遮住？[5]"
+        },
+        {
+          "ref": "2:8",
+          "question": "誰是我們要愛的人？",
+          "phrases": [
+            "要愛**鄰**如己",
+            "要愛**鄰**",
+            "要愛**人**如己"
+          ],
+          "explanation": "和修旁註也可譯「人」。三本都稱這律法為至尊，標準本另註「王的」。一個讀法着眼於它的地位，另一個會令人想起第 5 節的國。[9][11]"
+        },
+        {
+          "ref": "2:11",
+          "question": "這兩條禁令先提到哪一條？",
+          "phrases": [
+            "**不可通姦**",
+            "**不可姦淫**",
+            "**不可姦淫**"
+          ],
+          "explanation": "三本的句子都把兩條誡命連到同一位說話者身上。先找「也說」，再讀第 10 節提到的整個律法。"
+        },
+        {
+          "ref": "2:13",
+          "question": "末句誰成為主語？",
+          "phrases": [
+            "**憐憫**勝過審判",
+            "**憐憫**勝過審判",
+            "**憐憫**勝過審判"
+          ],
+          "explanation": "前半是人沒有向別人施行的憐憫。後半同一個名詞成了主語。把這句讀給剛才向人指座位的人聽。[4]"
+        }
+      ],
+      "translationNote": "三本在第 1 節都把偏待讀成禁令。SBL 希臘文新約卻在句末印了一個問號。把它讀成反問，意思近於「你們信奉榮耀的主，還能這樣偏待人嗎？」接下來那場對話，就要聽眾自己作答。第 3 節，《和合本修訂版》用「請坐在這裏」和「我腳凳旁」。《中文標準譯本》和《新譯本》分別說「好位子」和「好位」，另一處同作「腳凳下邊」。再讀第 4 節，和修寫「用惡意評斷人」，另外兩本把「審判官」這個名詞讀出來。聽到這稱謂，回頭再聽那聲「請」，就知道一句客氣話也能替人定身價。",
+      "canonicalReading": "誰替人決定座位。",
+      "followUp": [
+        "第 131、187、259、508 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/JAS.2.CSBT"
         ],
-        [
-          "《和合本修訂版》神版 · 雅 2:1–13",
-          "https://www.bible.com/bible/2625/JAS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/JAS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "《新譯本》繁體 · 雅 2:1–13",
-          "https://wd.bible/bible/jas.2.cnvt",
-          "譯本對讀"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 2:1–13",
-          "https://biblehub.com/sbl/james/2.htm",
-          "希臘文底本"
-        ],
-        [
-          "NET Bible 翻譯及文本註釋 · 雅 2:1–13",
-          "https://www.biblegateway.com/passage/?search=James+2&version=NET",
-          "釋經註釋"
-        ],
-        [
-          "Margaret Aymer · Commentary on James 2:1-10 [11-13] 14-17 · 財勢、法庭與律法",
-          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-23-2/commentary-on-james-21-10-11-13-14-17-3",
-          "研讀註釋"
-        ],
-        [
-          "The Met · Gold ring with cameo glass portrait of the Emperor Augustus · 1995.85.1",
-          "https://www.metmuseum.org/art/collection/search/256217",
-          "館藏資料"
-        ],
-        [
-          "《和合本修訂版》神版 · 利 19:13–18，審判鄰舍和愛鄰舍",
-          "https://www.bible.com/zh-TW/bible/2625/LEV.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "USCCB · 雅 2:4、8，評斷與至尊的律法",
-          "https://bible.usccb.org/bible/james/2"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/JAS.2.CNV"
         ]
-      ]
+      }
     },
     "10123": {
       "id": 10123,
@@ -34645,9 +35221,16 @@
       "range": "2:14–26",
       "passage": "雅 2:14–26",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "focus": [
-        "2:14、18、22"
+        "2:14",
+        "2:16",
+        "2:18",
+        "2:20",
+        "2:22",
+        "2:23",
+        "2:24",
+        "2:25"
       ],
       "themes": [
         "稱義與活的信心",
@@ -34658,13 +35241,15 @@
           "συνήργει",
           "synērgei",
           "雅 2:22",
-          "一同運作"
+          "一同運作",
+          "動詞的主語是信心，與它一同運作的是亞伯拉罕的行為。雅各先描寫信心怎樣參與行動，再把方向轉過來，說行動怎樣影響信心。[4]"
         ],
         [
           "ἐτελειώθη",
           "eteleiōthē",
           "雅 2:22",
-          "得以成全"
+          "得以成全",
+          "這個被動形式和 1:4 談成熟的形容詞同屬一個字族。若只說行為讓旁人知道他有信心，還少讀了這半句。信心本身在實踐中走向了它應有的樣子。[4][6]"
         ]
       ],
       "history": [
@@ -34676,12 +35261,17 @@
         "同問益處，救恩與身體所需",
         "信心同工且受成全",
         "按δῶτε辨全體責任，分開2:16問句與推論。按Carson與Moo檢驗兩讀，保留羅4張力與喇合送行。",
-        "把2:24原有的尖銳語氣放回兩讀之前，26節補明比喻兩半。"
+        "把2:24原有的尖銳語氣放回兩讀之前，26節補明比喻兩半。",
+        "話語能否供給今天所需。"
       ],
       "connections": [
         "創15亞伯蘭與22亞伯拉罕",
         "書2喇合",
-        "羅4:1–12"
+        "羅4:1–12",
+        [
+          "創 15、22／書 2／羅 3、4／加 5／來 11",
+          "希伯來文主動，古希臘譯文和兩處引文被動。保留稱義的解讀分歧。"
+        ]
       ],
       "debates": [
         "18節引號",
@@ -34690,77 +35280,280 @@
         "2:21、24、25在人面前或上帝審判中獲確認"
       ],
       "applications": [
-        "沿照顧者實際路程安排晚飯",
-        "不以傷害兒童證信"
+        "一份飯和一張車票",
+        "完成答應的援助"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/343139/764762/main-image",
-          "父親一手按胸，一手指向上方，孩子抱着一束柴",
-          "亞伯拉罕與以撒｜林布蘭，1645 年，蝕刻版畫",
-          "大都會藝術博物館 29.107.26 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/343139",
-          "林布蘭選了父子談論祭牲的一刻。看兒子的目光，再看父親的手。這是畫家想像的創 22:7–8。雅各把讀者帶到更後的哪一幕？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/343139/764762/main-image",
+          "alt": "父親一手按胸，一手指向上方，孩子抱着一束柴",
+          "title": "亞伯拉罕與以撒｜林布蘭，1645 年，蝕刻版畫",
+          "credit": "大都會藝術博物館 29.107.26 · 公有領域",
+          "license": "大都會藝術博物館 29.107.26 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/343139",
+          "reading": "林布蘭選了父子談論祭牲的一刻。看兒子的目光，再看父親的手。這是畫家想像的創 22:7–8。雅各把讀者帶到更後的哪一幕？[7]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 雅 2:14–26",
-          "https://wd.bible/bible/jas.2.csbt",
-          "譯本對讀"
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 雅 2:14–26",
+          "url": "https://www.bible.com/bible/312/JAS.2.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 雅 2:14–26",
+          "url": "https://www.bible.com/bible/2625/JAS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 雅 2:14–26",
+          "url": "https://www.bible.com/zh-TW/bible/40/JAS.2.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 2:14–26",
+          "url": "https://biblehub.com/sbl/james/2.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible 翻譯及文本註釋 · 雅 2:14–26",
+          "url": "https://www.biblegateway.com/passage/?search=James+2&version=NET",
+          "details": [
+            "釋經註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Enter the Bible · James 2:14-26 – Faith and Works · 假想辯論及信心的行動",
+          "url": "https://enterthebible.org/passage/james-214-26-faith-and-works/",
+          "details": [
+            "研讀註釋"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "The Met · Abraham and Isaac · 29.107.26",
+          "url": "https://www.metmuseum.org/art/collection/search/343139",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》神版 · 創 15:1–6 亞伯蘭",
+          "url": "https://www.bible.com/zh-TW/bible/2625/GEN.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》神版 · 創 22:7–13 以撒獲保全",
+          "url": "https://www.bible.com/zh-TW/bible/2625/GEN.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》神版 · 書 2:1–21 喇合接待和送行",
+          "url": "https://www.bible.com/bible/2625/JOS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版》神版 · 羅 4:1–12 工資和割禮",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ROM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 12,
+          "label": "D. A. Carson、Douglas J. Moo，An Introduction to the New Testament，第 2 版，PDF 第 634 頁，The Contribution of James，註 56–57 前的兩種解釋",
+          "url": "https://www.thetbs.org/study-materials/wp-content/uploads/2022/10/An_Introduction_to_the_New_Testament_D_A_Carson_Douglas_J_Moo-1.pdf#page=634",
+          "details": [
+            "新約導論"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "WLC · 創 15:6",
+          "url": "https://biblehub.com/wlc/genesis/15.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "Swete 編《七十士譯本》· 創 15:6",
+          "url": "https://biblehub.com/sepd/genesis/15.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "SBLGNT · 羅 4:3–12",
+          "url": "https://biblehub.com/sbl/romans/4.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版》羅 3:27–31",
+          "url": "https://www.bible.com/bible/2625/ROM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "SBLGNT · 羅 3:27–31",
+          "url": "https://biblehub.com/sbl/romans/3.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "《和合本修訂版》加 5:5–6",
+          "url": "https://www.bible.com/bible/2625/GAL.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "SBLGNT · 加 5:5–6",
+          "url": "https://biblehub.com/sbl/galatians/5.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "《和合本修訂版》來 11:17–19、31",
+          "url": "https://www.bible.com/bible/2625/HEB.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 21,
+          "label": "SBLGNT · 來 11:17–19、31",
+          "url": "https://biblehub.com/sbl/hebrews/11.htm",
+          "details": [
+            "原文對照"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:14",
+          "question": "雅各問的是怎樣的信？",
+          "phrases": [
+            "難道**這種信仰**能救他嗎",
+            "**這信心**能救他嗎",
+            "**這信心**能救他嗎"
+          ],
+          "explanation": "指示語把人帶回上一句的聲稱。第一本還把期待否定回答的語氣讀了出來。[4][5]"
+        },
+        {
+          "ref": "2:16",
+          "question": "話說完以後，誰沒有給？",
+          "phrases": [
+            "**卻不給**他們身體所需要的",
+            "**卻不給**他們身體所需要的",
+            "**卻不給**他們身體所需用的"
+          ],
+          "explanation": "三本這裏都沒有重寫主語。希臘文「給」是複數，說話的卻是其中一人。[4]"
+        },
+        {
+          "ref": "2:18",
+          "question": "「我有行為」之後，誰在說話？",
+          "phrases": [
+            "**我有行為。**」",
+            "**我有行為。**」",
+            "**我有行為**；"
+          ],
+          "explanation": "前兩本在這裏收起引號。《新譯本》用分號。不同標點影響讀者怎樣分配發言，原句沒有再次點出說話者。[5]"
+        },
+        {
+          "ref": "2:20",
+          "question": "缺少行為的信心在這裏怎樣形容？",
+          "phrases": [
+            "信仰是**無用的**",
+            "信心是**沒有用的**",
+            "信心是**沒有用的**"
+          ],
+          "explanation": "標準本旁註另有抄本作「死的」。正文的「無用」呼應開頭兩次問有甚麼益處。[4][5]"
+        },
+        {
+          "ref": "2:22",
+          "question": "信和行為有甚麼關係？",
+          "phrases": [
+            "和他的行為**相輔相成**",
+            "與他的行為**相輔並行**",
+            "與行為是**一致的**"
+          ],
+          "explanation": "「一致」讓人想到吻合，前兩本較容易聽出一起工作。下半節得以成全的是信心本身。[4]"
+        },
+        {
+          "ref": "2:23",
+          "question": "雅各怎樣接上創世記那一句？",
+          "phrases": [
+            "這就**應驗了**經上所說的",
+            "這正**應驗了**經上所說",
+            "這正**應驗了**經上所說的"
+          ],
+          "explanation": "創 15:6 是敘事中的評語。雅各從創 22 回看，說這信如何得到實踐。不能把前一句直接當成預告一宗獻祭的預言。[8][9]"
+        },
+        {
+          "ref": "2:24",
+          "question": "末句的限定詞在哪裏？",
+          "phrases": [
+            "**不僅**是本於信仰",
+            "不是**單**因着信",
+            "**不僅**是因著信心"
+          ],
+          "explanation": "留意原文末尾的「單」。重讀第 14 節，再對照羅 3:28 與 4:3，分別找出兩人正在反駁的說法。[4][15][17]"
+        },
+        {
+          "ref": "2:25",
+          "question": "喇合接待的是誰？",
+          "phrases": [
+            "接待了那些**使者**",
+            "接待**使者**",
+            "接待了**探子**"
+          ],
+          "explanation": "前兩本沿用雅各的稱呼，末一本點明他們的任務。喇合在標準本作拉合。回到書 2，再看她怎樣送走二人。[4][10]"
+        }
+      ],
+      "translationNote": "第 22 節，《和合本修訂版》用「相輔並行」，《中文標準譯本》用「相輔相成」，《新譯本》用「是一致的」。末一種譯法容易令人想到言行吻合。前兩種更容易聽出信心在行動中也出了一分力。再讀下半節，三本都把得以完全的那一方指明為信心。",
+      "canonicalReading": "話語能否供給今天所需。",
+      "followUp": [
+        "第 251、352、1178、1284–1285 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/JAS.2.CSBT"
         ],
-        [
-          "《和合本修訂版》神版 · 雅 2:14–26",
-          "https://www.bible.com/bible/2625/JAS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/JAS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "《新譯本》繁體 · 雅 2:14–26",
-          "https://wd.bible/bible/jas.2.cnvt",
-          "譯本對讀"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 2:14–26",
-          "https://biblehub.com/sbl/james/2.htm",
-          "希臘文底本"
-        ],
-        [
-          "NET Bible 翻譯及文本註釋 · 雅 2:14–26",
-          "https://www.biblegateway.com/passage/?search=James+2&version=NET",
-          "釋經註釋"
-        ],
-        [
-          "Enter the Bible · James 2:14-26 – Faith and Works · 假想辯論及信心的行動",
-          "https://enterthebible.org/passage/james-214-26-faith-and-works/",
-          "研讀註釋"
-        ],
-        [
-          "The Met · Abraham and Isaac · 29.107.26",
-          "https://www.metmuseum.org/art/collection/search/343139",
-          "館藏資料"
-        ],
-        [
-          "《和合本修訂版》神版 · 創 15:1–6 亞伯蘭",
-          "https://www.bible.com/zh-TW/bible/2625/GEN.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 創 22:7–13 以撒獲保全",
-          "https://www.bible.com/zh-TW/bible/2625/GEN.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 書 2:1–21 喇合接待和送行",
-          "https://www.bible.com/bible/2625/JOS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 羅 4:1–12 工資和割禮",
-          "https://www.bible.com/zh-TW/bible/2625/ROM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "D. A. Carson、Douglas J. Moo，An Introduction to the New Testament，第 2 版，The Contribution of James，註 56–57 前的兩種解釋",
-          "https://www.thetbs.org/study-materials/wp-content/uploads/2022/10/An_Introduction_to_the_New_Testament_D_A_Carson_Douglas_J_Moo-1.pdf#page=634",
-          "新約導論"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/JAS.2.CNV"
         ]
-      ]
+      }
     },
     "10124": {
       "id": 10124,
@@ -34769,9 +35562,14 @@
       "range": "3:1–12",
       "passage": "雅 3:1–12",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "focus": [
-        "3:1–3、6、9"
+        "3:1",
+        "3:2",
+        "3:3",
+        "3:6",
+        "3:8",
+        "3:9"
       ],
       "themes": [
         "教師受審",
@@ -34782,19 +35580,22 @@
           "χαλιναγωγῶν ／ χαλιναγωγῆσαι",
           "chalinagōgōn ／ chalinagōgēsai",
           "雅 1:26、3:2–3",
-          "勒住"
+          "勒住",
+          "同一個動詞，第一次是分詞，前面有否定詞，說那自以為虔誠的人沒有勒住舌頭。第二次是不定詞，接在「能夠」之後，說的是勒住全身。第 3 節接着用同根的名詞 χαλινούς（chalinous，嚼環）。再讀一次兩節結尾的「全身」，前一句是人的，後一句是馬的。嚼環放在嘴裏，馬的四條腿卻都跟着改了方向。[2][4][9]"
         ],
         [
           "φλογίζουσα ／ φλογιζομένη",
           "phlogizousa ／ phlogizomenē",
           "雅 3:6",
-          "燃點 ／ 被點燃"
+          "燃點 ／ 被點燃",
+          "先主動、後被動，兩個分詞說的都是舌頭。被它燒着的是「生命的輪子」。《中文標準譯本》把這個難懂的比喻譯作「人生的路程」，《新譯本》則寫出生命在運轉。承接前面的「全身」，火勢已從一個器官燒到整個人生。單憑輪子一詞，還讀不出一套關於輪迴的教導。[1][2][3][4]"
         ],
         [
           "ὁμοίωσιν",
           "homoiōsin",
           "雅 3:9",
-          "樣式、相似"
+          "樣式、相似",
+          "和修在這裏譯「形像」。跟創 1:26 對讀，先看人受託管理甚麼，再聽第 7 節一口氣列出走獸、飛禽、爬蟲和水族。能制伏動物的人，竟用自己制伏不了的舌頭，詛咒另一位同樣按上帝形像受造的人。[2][4][8] 第 7 日讀的創 1:26 把「形像」和「樣式」並列。對照希臘古譯，雅各這個字正好對應後者。第 23 日創 9:6 說到流人血的嚴重，用的卻是前者 εἰκών（eikōn，形像）。兩處都從受造追問人怎樣待人，流血和咒詛各有各的責任。[4][8][10][11][12][13]"
         ]
       ],
       "history": [
@@ -34806,77 +35607,219 @@
         "主被動分詞",
         "同一動詞從舌頭轉到全身，人的全身與馬的全身並讀",
         "核3:3–6嚼環、船與火的界限。從主與天父回到教師和聽眾的共同敬拜。",
-        "對準火頭和樹林的大小，9節按動作讀，避免把所有「我們」當成同一語法位置。"
+        "對準火頭和樹林的大小，9節按動作讀，避免把所有「我們」當成同一語法位置。",
+        "頌讚和咒詛出自同一張口。"
       ],
       "connections": [
         "創1:26–28與第7日",
         "雅1:26",
-        "詩141"
+        "詩141",
+        [
+          "創 1、9／雅 1",
+          "創 1:26 用樣式與形像，創 9:6 用形像。受造身分在咒詛時仍然成立。"
+        ]
       ],
       "debates": [
         "生命輪子和路程",
         "不能制伏仍要負責"
       ],
       "applications": [
-        "制止模仿口音的短片轉發",
-        "敬拜與教導中的族群笑話，台上與台下的責任"
+        "以綽號取笑人",
+        "在原來群組更正失實轉述"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/249231/530909/main-image",
-          "青銅嚼環兩側有長弧形金屬桿，中間垂下小環",
-          "青銅嚼環｜希臘，公元前四至三世紀",
-          "大都會藝術博物館 17.190.2075 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/249231",
-          "這類馬具見於希臘北部，用於騎乘，比雅各的年代早數百年。試沿着左右兩邊找到中間相扣的位置。騎手不必把手放到馬腳旁，怎樣叫整匹馬轉向？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/249231/530909/main-image",
+          "alt": "青銅嚼環兩側有長弧形金屬桿，中間垂下小環",
+          "title": "青銅嚼環｜希臘，公元前四至三世紀",
+          "credit": "大都會藝術博物館 17.190.2075 · 公有領域",
+          "license": "大都會藝術博物館 17.190.2075 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/249231",
+          "reading": "這類馬具見於希臘北部，用於騎乘，比雅各的年代早數百年。試沿着左右兩邊找到中間相扣的位置。騎手不必把手放到馬腳旁，怎樣叫整匹馬轉向？[7]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 雅 3:1–12",
-          "https://wd.bible/bible/jas.3.csbt",
-          "譯本對讀"
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 雅 3:1–12",
+          "url": "https://www.bible.com/bible/312/JAS.3.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 雅 3:1–12",
+          "url": "https://www.bible.com/bible/2625/JAS.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 雅 3:1–12",
+          "url": "https://www.bible.com/zh-TW/bible/40/JAS.3.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 3:1–12",
+          "url": "https://biblehub.com/sbl/james/3.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible 翻譯及文本註釋 · 雅 3:1–12",
+          "url": "https://www.biblegateway.com/passage/?search=James+3&version=NET",
+          "details": [
+            "釋經註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "James Boyce · Commentary on James 3:1-12 · 教師的自我指涉與自然比喻",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-24-2/commentary-on-james-31-12-4",
+          "details": [
+            "研讀註釋"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "The Met · Bronze bit · 17.190.2075",
+          "url": "https://www.metmuseum.org/art/collection/search/249231",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》神版 · 創 1:26–28，形像與管理",
+          "url": "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 9,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 1:4、26，完全與勒住",
+          "url": "https://biblehub.com/sbl/james/1.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "WLC · 創 1 全章希伯來文",
+          "url": "https://biblehub.com/wlc/genesis/1.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "Swete 編《七十士譯本》· 創 1:26–28",
+          "url": "https://biblehub.com/sepd/genesis/1.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版》創 9:5–6",
+          "url": "https://www.bible.com/bible/2625/GEN.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Swete 編《七十士譯本》· 創 9:6",
+          "url": "https://biblehub.com/sepd/genesis/9.htm",
+          "details": [
+            "古代譯本"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:1",
+          "question": "誰也在受審的人當中？",
+          "phrases": [
+            "**我們**做教師的",
+            "**我們**做教師的",
+            "**我們**作教師的"
+          ],
+          "explanation": "標準本把「做教師的」標為輔助詞。希臘文「要受」的詞尾是第一人稱複數。上半句對讀者說，後半句把寫信的人也包括在內。[4]"
+        },
+        {
+          "ref": "3:2",
+          "question": "誰也會有過失？",
+          "phrases": [
+            "我們**每一個人**",
+            "我們在許多事上**都有過失**",
+            "我們在許多的事上**都有過錯**"
+          ],
+          "explanation": "第一本突出人數，另兩本用「都」表達。人人會錯，並沒有減輕教導別人的責任。[4]"
+        },
+        {
+          "ref": "3:3",
+          "question": "上一節人的全身，怎樣接到馬的全身？",
+          "phrases": [
+            "把**嚼子**放在馬嘴裡",
+            "把**嚼環**放在馬嘴裏",
+            "把**嚼環**扣入馬嘴"
+          ],
+          "explanation": "和修上一節的「勒住」和馬具連起來，還可以回看第 122 日的 1:26，這次要勒住甚麼？[4][9]"
+        },
+        {
+          "ref": "3:6",
+          "question": "舌頭的火燒到哪裏？",
+          "phrases": [
+            "焚燒**人生的路程**",
+            "燒燬**生命的輪子**",
+            "把整個**生命在運轉中**焚燒起來"
+          ],
+          "explanation": "和修保留輪子的形象，另兩本說出它涉及人生的進程。再看句末，舌頭竟然也被點燃。[4][5]"
+        },
+        {
+          "ref": "3:8",
+          "question": "人可以馴服動物，卻不能做甚麼？",
+          "phrases": [
+            "沒有人能**制伏舌頭**",
+            "舌頭沒有人能**制伏**",
+            "沒有人能夠**制伏舌頭**"
+          ],
+          "explanation": "先把這句話跟第 2 節的「若有人」對讀，再讀第 10 節。兩處各給說話的人留下甚麼提醒？"
+        },
+        {
+          "ref": "3:9",
+          "question": "第二次用同一個器官做甚麼？",
+          "phrases": [
+            "又用**這舌頭**來詛咒",
+            "又用**舌頭**詛咒",
+            "又用**它**來咒詛"
+          ],
+          "explanation": "第三本保留原文重複的代詞，另兩本直接點出舌頭。回到上一句看它剛才用來做甚麼。[4]"
+        }
+      ],
+      "translationNote": "第 1 節三本都說「我們做教師的」或「我們作教師的」。《中文標準譯本》註明「做教師的」是輔助詞語。原文從「你們」轉為「我們」，誰包括在內，要從上句認出來。第 3 節，《中文標準譯本》稱馬嘴裏的用具為「嚼子」，另兩本稱為「嚼環」。若把第 2、3 節連起來讀，《和合本修訂版》的「勒住」已叫人想到馬具。到了第 9 節，希臘文兩次說「用它」，《新譯本》保留代詞，另外兩本把舌頭再說出來。這一次，我們還能把「我們」只留給教師嗎？",
+      "canonicalReading": "頌讚和咒詛出自同一張口。",
+      "followUp": [
+        "第 463 日重圖。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/JAS.3.CSBT"
         ],
-        [
-          "《和合本修訂版》神版 · 雅 3:1–12",
-          "https://www.bible.com/bible/2625/JAS.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/JAS.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "《新譯本》繁體 · 雅 3:1–12",
-          "https://wd.bible/bible/jas.3.cnvt",
-          "譯本對讀"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 3:1–12",
-          "https://biblehub.com/sbl/james/3.htm",
-          "希臘文底本"
-        ],
-        [
-          "NET Bible 翻譯及文本註釋 · 雅 3:1–12",
-          "https://www.biblegateway.com/passage/?search=James+3&version=NET",
-          "釋經註釋"
-        ],
-        [
-          "James Boyce · Commentary on James 3:1-12 · 教師的自我指涉與自然比喻",
-          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-24-2/commentary-on-james-31-12-4",
-          "研讀註釋"
-        ],
-        [
-          "The Met · Bronze bit · 17.190.2075",
-          "https://www.metmuseum.org/art/collection/search/249231",
-          "館藏資料"
-        ],
-        [
-          "《和合本修訂版》神版 · 創 1:26–28，形像與管理",
-          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 1:4、26，完全與勒住",
-          "https://biblehub.com/sbl/james/1.htm",
-          "希臘文底本"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/JAS.3.CNV"
         ]
-      ]
+      }
     },
     "10125": {
       "id": 10125,
@@ -34885,9 +35828,13 @@
       "range": "3:13–18",
       "passage": "雅 3:13–18",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "focus": [
-        "3:17–18"
+        "3:13",
+        "3:14",
+        "3:15",
+        "3:17",
+        "3:18"
       ],
       "themes": [
         "上頭的智慧",
@@ -34898,19 +35845,22 @@
           "εὐπειθής",
           "eupeithēs",
           "雅 3:17",
-          "願意聽取勸說"
+          "願意聽取勸說",
+          "這個形容詞可指願意聽取勸說。前面已有和平、溫良，接着還有滿有憐憫和美善的果子。願意因別人的理由而改變做法，是可以在眾人面前觀察得到的。第 17 節也說智慧首先是清潔的，並沒有叫人對每一個要求都說好。[4][5]"
         ],
         [
           "ἀδιάκριτος",
           "adiakritos",
           "雅 3:17",
-          "不偏私，或專一不二"
+          "不偏私，或專一不二",
+          "三個中譯本都朝公平待人的方向理解。回到 2:4，富人和窮人一進門，接待的人已把他們分了等級。這樣讀，「不偏私」就跟前面的憐憫緊緊相連。Ropes 卻提醒我們讀回 3:9–10，那張口一時頌讚，一時詛咒。他把這個詞理解為專一，不搖擺。前一種讀法問我們怎樣待兩個人，後一種追問我們自己可有兩副面孔。[1][2][3][4][10]"
         ],
         [
           "σπείρεται",
           "speiretai",
           "雅 3:18",
-          "被撒下、種下"
+          "被撒下、種下",
+          "句子的主語是正義的果實。明明說到收成，動詞卻把我們帶回撒種的一刻。接着的 τοῖς ποιοῦσιν εἰρήνην（tois poiousin eirēnēn，促進和平的人）用了與格。可以理解為這一群人受益，也有譯本把他們理解為撒種的人。前者突出了收成為誰而來，後者突出了誰在田裏勞動。[4][5] NET 則譯為在這群人中間，把讀者的目光帶到締造和平的人共同生活的地方。[5]"
         ]
       ],
       "history": [
@@ -34921,12 +35871,17 @@
         "心裏到群體的嫉妒",
         "和平重現，收成回到撒種",
         "比較3:17兩讀及17、18節果子，重看底拿的沉默，改用球場開放時間。",
-        "用2:18及3:13兩種命令形式取代重問顯出甚麼。"
+        "用2:18及3:13兩種命令形式取代重問顯出甚麼。",
+        "結甚麼果子才認得智慧。"
       ],
       "connections": [
         "第119日創34",
         "雅1求智慧、2不偏私、4爭執",
-        "太5"
+        "太5",
+        [
+          "創 34／雅 1／太 5",
+          "公義果子的播種者與受益者有不同解法。促進和平不等於共同排斥他人。"
+        ]
       ],
       "debates": [
         "與格受惠者或行動者",
@@ -34934,73 +35889,190 @@
         "3:17 不偏私或不搖擺"
       ],
       "applications": [
-        "屋邨球場開放時間與噪音，分清安靜和公義"
+        "屋邨球場開放時間",
+        "調整安排，兼顧不同住戶"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/340768/760920/main-image",
-          "手持枝條的人物伸手指向 PAX 字牌，腳下有人被綁縛",
-          "和平的寓意像｜Carlo Maratti，十七世紀，素描",
-          "大都會藝術博物館 66.53.3 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/340768",
-          "這是羅馬一座宮殿未實現的裝飾構圖。館方認出橄欖枝和寫着「和平」的字牌，也指出腳下被縛的人象徵戰爭。若把勝過對手畫成和平，跟雅各畫的農田有甚麼分別？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/340768/760920/main-image",
+          "alt": "手持枝條的人物伸手指向 PAX 字牌，腳下有人被綁縛",
+          "title": "和平的寓意像｜Carlo Maratti，十七世紀，素描",
+          "credit": "大都會藝術博物館 66.53.3 · 公有領域",
+          "license": "大都會藝術博物館 66.53.3 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/340768",
+          "reading": "這是羅馬阿爾蒂耶里宮一幅沒有實現的裝飾構圖。館方按當年的設計說明，指出拿着橄欖枝的是「和平」的化身，她指向一位舉着 PAX 字牌的天使，腳下被縛的人物象徵戰爭。這是十七世紀的寓意畫。雅各用甚麼形象表達和平？[7]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 雅 3:13–18",
-          "https://wd.bible/bible/jas.3.csbt",
-          "譯本對讀"
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 雅 3:13–18",
+          "url": "https://www.bible.com/bible/312/JAS.3.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 雅 3:13–18",
+          "url": "https://www.bible.com/bible/2625/JAS.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 雅 3:13–18",
+          "url": "https://www.bible.com/zh-TW/bible/40/JAS.3.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 3:13–18",
+          "url": "https://biblehub.com/sbl/james/3.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible 翻譯及文本註釋 · 雅 3:13–18",
+          "url": "https://www.biblegateway.com/passage/?search=James+3&version=NET",
+          "details": [
+            "釋經註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Kelsie Rodenbiker · Commentary on James 3:13—4:3, 7-8a · 兩種智慧與群體後果",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25-2/commentary-on-james-313-43-7-8a-2",
+          "details": [
+            "研讀註釋"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "The Met · Allegorical Figure of Peace · 66.53.3",
+          "url": "https://www.metmuseum.org/art/collection/search/340768",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》神版 · 雅 1:5、17、21，求智慧與領受",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》神版 · 太 5:5–9，溫柔、憐憫與和平",
+          "url": "https://www.bible.com/bible/2625/MAT.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 10,
+          "label": "James H. Ropes，ICC · 雅 3:17，ἀδιάκριτος 的兩種讀法及 3:9–10",
+          "url": "https://biblehub.com/commentaries/icc/james/3.htm",
+          "details": [
+            "學術註釋"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 2:18，顯給我看",
+          "url": "https://biblehub.com/sbl/james/2.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "SBLGNT · 太 5:5–9",
+          "url": "https://biblehub.com/sbl/matthew/5.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "《和合本修訂版》創 34:25–31",
+          "url": "https://www.bible.com/bible/2625/GEN.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:13",
+          "question": "人怎樣把智慧顯出來？",
+          "phrases": [
+            "以**智慧的溫柔**",
+            "在**智慧的溫柔**上",
+            "用**明智的溫柔**"
+          ],
+          "explanation": "三本都把溫柔跟智慧放在一起。想起第 122 日，這份溫柔在領受和向人表明的時候都要用上。[4][8]"
+        },
+        {
+          "ref": "3:14",
+          "question": "嫉妒旁邊的另一個詞是甚麼？",
+          "phrases": [
+            "嫉妒和**爭競**",
+            "嫉妒和**自私**",
+            "嫉妒和**自私**"
+          ],
+          "explanation": "標準本側重爭逐，另兩本側重人所求的私利。這兩個詞到第 16 節再次出現，影響已波及群體。[4][6]"
+        },
+        {
+          "ref": "3:15",
+          "question": "三個強烈的形容詞中，第二個怎樣讀？",
+          "phrases": [
+            "**屬血氣的**",
+            "**屬情慾的**",
+            "**屬血氣的**"
+          ],
+          "explanation": "三本前後都提到地上和鬼魔。這裏形容由嫉妒和爭競支配的智慧，沒有把不同意見本身說成邪惡。[4][5]"
+        },
+        {
+          "ref": "3:17",
+          "question": "和平與憐憫之間，還有甚麼？",
+          "phrases": [
+            "謙和的、**溫順的**",
+            "溫良、**柔順**",
+            "溫柔的，**謙遜的**"
+          ],
+          "explanation": "試把願意聽取勸說放進這一列形容詞。要讓自己的想法接受檢驗，跟一味順從有甚麼分別？[5]"
+        },
+        {
+          "ref": "3:18",
+          "question": "促進和平的人是撒種的人，還是得到收成的人？",
+          "phrases": [
+            "**由**那些締造和平的人",
+            "**為**促進和平的人",
+            "締造和平的人，**用和平**所培植"
+          ],
+          "explanation": "標準本用「由」，和修用「為」，新譯本讓人直接做培植的工作。三本都留下另一個和平，說明撒種的方式。[4][5]"
+        }
+      ],
+      "translationNote": "《和合本修訂版》說「為促進和平的人」，《中文標準譯本》說「由那些締造和平的人」，《新譯本》讓締造和平的人去培植義果。把「為」換成「由」，句中的人換了位置。不過，三本都保留了另一處「和平」，連撒種的方式也寫了出來。",
+      "canonicalReading": "結甚麼果子才認得智慧。",
+      "followUp": [
+        "第 406、479 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/JAS.3.CSBT"
         ],
-        [
-          "《和合本修訂版》神版 · 雅 3:13–18",
-          "https://www.bible.com/bible/2625/JAS.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/JAS.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "《新譯本》繁體 · 雅 3:13–18",
-          "https://wd.bible/bible/jas.3.cnvt",
-          "譯本對讀"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 3:13–18",
-          "https://biblehub.com/sbl/james/3.htm",
-          "希臘文底本"
-        ],
-        [
-          "NET Bible 翻譯及文本註釋 · 雅 3:13–18",
-          "https://www.biblegateway.com/passage/?search=James+3&version=NET",
-          "釋經註釋"
-        ],
-        [
-          "Kelsie Rodenbiker · Commentary on James 3:13—4:3, 7-8a · 兩種智慧與群體後果",
-          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25-2/commentary-on-james-313-43-7-8a-2",
-          "研讀註釋"
-        ],
-        [
-          "The Met · Allegorical Figure of Peace · 66.53.3",
-          "https://www.metmuseum.org/art/collection/search/340768",
-          "館藏資料"
-        ],
-        [
-          "《和合本修訂版》神版 · 雅 1:5、17、21，求智慧與領受",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 太 5:5–9，溫柔、憐憫與和平",
-          "https://www.bible.com/bible/2625/MAT.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "James H. Ropes，ICC · 雅 3:17，ἀδιάκριτος 的兩種讀法及 3:9–10",
-          "https://biblehub.com/commentaries/icc/james/3.htm",
-          "學術註釋"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 2:18，顯給我看",
-          "https://biblehub.com/sbl/james/2.htm",
-          "希臘文底本"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/JAS.3.CNV"
         ]
-      ]
+      }
     },
     "10126": {
       "id": 10126,
@@ -35009,9 +36081,14 @@
       "range": "4:1–10",
       "passage": "雅 4:1–10",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "focus": [
-        "4:5–6"
+        "4:1",
+        "4:3",
+        "4:5",
+        "4:6",
+        "4:8",
+        "4:10"
       ],
       "themes": [
         "忠誠與世俗",
@@ -35022,13 +36099,15 @@
           "μείζονα δὲ δίδωσιν χάριν",
           "meizona de didōsin charin",
           "雅 4:6",
-          "但祂賜下更大的恩典"
+          "但祂賜下更大的恩典",
+          "「更大」放在句首，直至聽完「但祂賜下」，才聽見所賜的是恩典。下一行又有「賜」和「恩典」。這一次連領受的人也說明了。當大家忙着爭誰應得更多，雅各請他們聽聽上帝把恩典給誰。[4][8]"
         ],
         [
           "ἐγγίσατε",
           "engisate",
           "雅 4:8",
-          "你們要親近"
+          "你們要親近",
+          "這是向眾人發出的命令，後面立即用同一個動詞說上帝會親近他們。平日我們把親近上帝想成一個人安靜的時刻，這裏卻是一群吵架的人一起聽見這句邀請。[4][5]"
         ]
       ],
       "history": [
@@ -35038,11 +36117,16 @@
       "arguments": [
         "享樂由起因到花費目的",
         "祂賜先於命令",
-        "把4:5指涉、語法和抄本分開，對讀1:2、4:9，重寫奉獻分配與共同悔改。"
+        "把4:5指涉、語法和抄本分開，對讀1:2、4:9，重寫奉獻分配與共同悔改。",
+        "祈求勝過誰，誰給更大恩典。"
       ],
       "connections": [
         "箴3:34",
-        "雅1二意、2朋友、3爭競"
+        "雅1二意、2朋友、3爭競",
+        [
+          "箴 3／雅 4／彼前 5",
+          "雅 4:5 沒有公認逐字出處。4:6 和彼前 5:5 用神，Swete 用主。"
+        ]
       ],
       "debates": [
         "4:5引文來源與靈的格位",
@@ -35051,65 +36135,200 @@
         "4:5 φθόνος與標準譯本補出的受詞"
       ],
       "applications": [
-        "奉獻預算中辨明想達成的目的",
-        "拒絕倒推未蒙允的原因",
-        "更正失實陳述，讓分配可重新商議"
+        "爭取公道和渴望別人當眾認輸",
+        "把結果和對方所受待遇分開帶進禱告"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/417673/1922117/main-image",
-          "人物手拿錢袋，腳旁有錢箱，下方刻着 Avaritia",
-          "貪婪｜Jacques Callot，約 1620 年，《七宗罪》系列版畫",
-          "大都會藝術博物館 57.650.390(8) · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/417673",
-          "卡洛把貪婪畫成一個專注於錢財的人。遮着圖下的字，還看得出這人的慾望嗎？雅各連爭奪的是甚麼也沒說，我們又可以從哪裏聽出來？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/417673/1922117/main-image",
+          "alt": "人物手拿錢袋，腳旁有錢箱，下方刻着 Avaritia",
+          "title": "貪婪｜Jacques Callot，約 1620 年，《七宗罪》系列版畫",
+          "credit": "大都會藝術博物館 57.650.390(8) · 公有領域",
+          "license": "大都會藝術博物館 57.650.390(8) · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/417673",
+          "reading": "卡洛把貪婪畫成一個專注於錢財的人。遮着圖下的字，還看得出這人的慾望嗎？雅各連爭奪的是甚麼也沒說，我們又可以從哪裏聽出來？[7]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 雅 4:1–10",
-          "https://wd.bible/bible/jas.4.csbt",
-          "譯本對讀"
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 雅 4:1–10",
+          "url": "https://www.bible.com/bible/312/JAS.4.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 雅 4:1–10",
+          "url": "https://www.bible.com/bible/2625/JAS.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 雅 4:1–10",
+          "url": "https://www.bible.com/zh-TW/bible/40/JAS.4.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 4:1–10",
+          "url": "https://biblehub.com/sbl/james/4.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible 翻譯及文本註釋 · 雅 4:1–10",
+          "url": "https://www.biblegateway.com/passage/?search=James+4&version=NET",
+          "details": [
+            "釋經註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Sandra Hack Polaski · Commentary on James 3:13—4:3, 7-8a · 爭奪中的祈求及智慧勸說",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25-2/commentary-on-james-313-18-41-3-7-8",
+          "details": [
+            "研讀註釋"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "The Met · L'Avarice (Greed), from \"Les Péchées Capitaux\" (The Deadly Sins) · 57.650.390(8)",
+          "url": "https://www.metmuseum.org/art/collection/search/417673",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》神版 · 箴 3:27–35，謙卑與鄰舍",
+          "url": "https://www.bible.com/zh-TW/bible/2625/PRO.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》神版 · 雅 1:2–8、27，喜樂、祈求與二意",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 10,
+          "label": "WLC · 箴 3:27–35",
+          "url": "https://biblehub.com/wlc/proverbs/3.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "Swete 編《七十士譯本》· 箴 3:34",
+          "url": "https://biblehub.com/sepd/proverbs/3.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版》彼前 5:1–6",
+          "url": "https://www.bible.com/bible/2625/1PE.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "SBLGNT · 彼前 5:1–6",
+          "url": "https://biblehub.com/sbl/1_peter/5.htm",
+          "details": [
+            "原文對照"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "4:1",
+          "question": "爭執在哪裏發生？",
+          "phrases": [
+            "身體各部分中**交戰的私慾**",
+            "肢體中**交戰着的私慾**",
+            "肢體中**好鬥的私慾**"
+          ],
+          "explanation": "開頭說「你們中間」，接着說人的肢體。雅各把眾人之間的事一直追問到每個人裏面。[4]"
+        },
+        {
+          "ref": "4:3",
+          "question": "祈求得到的東西要花在哪裏？",
+          "phrases": [
+            "花費在自己的**私慾**上",
+            "浪費在你們的**宴樂**中",
+            "耗費在你們的**私慾**上"
+          ],
+          "explanation": "和修在這裏換了字，其餘兩本保留第 1 節的用語。希臘文仍是同一個複數名詞。[4]"
+        },
+        {
+          "ref": "4:5",
+          "question": "三本正文怎樣交代誰愛誰？",
+          "phrases": [
+            "使**聖靈**住在我們裡面，他愛我們",
+            "神愛安置在我們裏面的**靈**",
+            "神愛他那安置在我們裡面的**靈**"
+          ],
+          "explanation": "標準本註明「我們」是補出來的。和修旁註仍把靈讀作愛的對象，新譯本旁註卻可以讓靈成為主語。這個分別不能只靠「住」的異讀解決。[4][5]"
+        },
+        {
+          "ref": "4:6",
+          "question": "接着的恩典怎樣形容？",
+          "phrases": [
+            "賜下**更大的恩典**",
+            "賜**更多的恩典**",
+            "所賜的**恩更大**"
+          ],
+          "explanation": "三本都以上帝為賜恩者。回到箴 3:34，看雅各引的話更接近哪一種措辭。[10][11]"
+        },
+        {
+          "ref": "4:8",
+          "question": "誰蒙召一同親近上帝？",
+          "phrases": [
+            "**心懷二意**的人哪",
+            "**心懷二意**的人哪",
+            "**三心兩意**的人哪"
+          ],
+          "explanation": "第 1 章說到一個搖擺的人，這裏直接向一群人說話。命令和上帝親近他們的應許都用了複數的「你們」。[4][9]"
+        },
+        {
+          "ref": "4:10",
+          "question": "人和主的動作怎樣相連？",
+          "phrases": [
+            "他就會**高舉**你們",
+            "他就使你們**高升**",
+            "他就使你們**高升**"
+          ],
+          "explanation": "人謙卑下來，主使人升高。第 1 章勸卑微的弟兄因高升而誇耀，這裏又說明高舉人的那一位是誰。[4][9]"
+        }
+      ],
+      "translationNote": "第 5 節，《和合本修訂版》正文和旁註都以上帝為愛的主體。《新譯本》正文相近，括註卻讓「靈」作主語。《中文標準譯本》明說「聖靈」，又註明「他愛我們」的「我們」是補出的。三本讀來都很通順，分別在於讀者聽見誰愛誰。第 6 節則一致把賜恩的主動權交給上帝。",
+      "canonicalReading": "祈求勝過誰，誰給更大恩典。",
+      "followUp": [
+        "第 410、588、1396 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/JAS.4.CSBT"
         ],
-        [
-          "《和合本修訂版》神版 · 雅 4:1–10",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/JAS.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "《新譯本》繁體 · 雅 4:1–10",
-          "https://wd.bible/bible/jas.4.cnvt",
-          "譯本對讀"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 4:1–10",
-          "https://biblehub.com/sbl/james/4.htm",
-          "希臘文底本"
-        ],
-        [
-          "NET Bible 翻譯及文本註釋 · 雅 4:1–10",
-          "https://www.biblegateway.com/passage/?search=James+4&version=NET",
-          "釋經註釋"
-        ],
-        [
-          "Sandra Hack Polaski · Commentary on James 3:13—4:3, 7-8a · 爭奪中的祈求及智慧勸說",
-          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25-2/commentary-on-james-313-18-41-3-7-8",
-          "研讀註釋"
-        ],
-        [
-          "The Met · L'Avarice (Greed), from \"Les Péchées Capitaux\" (The Deadly Sins) · 57.650.390(8)",
-          "https://www.metmuseum.org/art/collection/search/417673",
-          "館藏資料"
-        ],
-        [
-          "《和合本修訂版》神版 · 箴 3:27–35，謙卑與鄰舍",
-          "https://www.bible.com/zh-TW/bible/2625/PRO.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 雅 1:2–8、27，喜樂、祈求與二意",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/JAS.4.CNV"
         ]
-      ]
+      }
     },
     "10127": {
       "id": 10127,
@@ -35118,9 +36337,14 @@
       "range": "4:11–17",
       "passage": "雅 4:11–17",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "focus": [
-        "4:12、14–15"
+        "4:11",
+        "4:12",
+        "4:13",
+        "4:14",
+        "4:15",
+        "4:17"
       ],
       "themes": [
         "獨一審判者",
@@ -35131,13 +36355,15 @@
           "ἐὰν ὁ κύριος θελήσῃ",
           "ean ho kyrios thelēsē",
           "雅 4:15",
-          "主若願意"
+          "主若願意",
+          "這個條件之後，還是兩個以「我們」為主語的將來式。先是 ζήσομεν（zēsomen，我們將活着），再是 ποιήσομεν（poiēsomen，我們將做）。跟第 13 節的四個動詞相比，多了一個原先以為連提也不用提的前提，明天仍有生命。[4]"
         ],
         [
           "καταλαλεῖτε",
           "katalaleite",
           "雅 4:11",
-          "說人壞話、中傷"
+          "說人壞話、中傷",
+          "這裏的「彼此」使人聽出群體裏來回的攻擊。同一個動詞在短短一節裏反覆出現，最後受攻擊的竟連律法也包括在內。[4]"
         ]
       ],
       "history": [
@@ -35148,85 +36374,240 @@
         "四個將來式與活着",
         "不知轉到明知",
         "按三譯改觀察題，接1:22與1:9的實行、誇耀，以家書串連評斷與明天。",
-        "核4:17，οὖν實際在εἰδότι之後。"
+        "核4:17，οὖν實際在εἰδότι之後。",
+        "評斷人和誇口的明天。"
       ],
       "connections": [
         "利19",
         "箴27",
         "路12",
-        "雅5又一次注意"
+        "雅5又一次注意",
+        [
+          "利 19／箴 27／路 12",
+          "希臘網頁 28:16–17，對應中文 27:1–2。說主若願意不保證成功。"
+        ]
       ],
       "debates": [
         "舉報傷害不同於擅定人終局",
         "計劃與自誇"
       ],
       "applications": [
-        "舊信與家族傳言，有限的生命與今天的澄清"
+        "排期和漏署姓名",
+        "補回同工署名"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/251192/536196/main-image",
-          "橫桿一端有兩條長鏈和秤鈎，另一端細長",
-          "青銅桿秤｜羅馬，約公元二至四世紀",
-          "大都會藝術博物館 22.139.14 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/251192",
-          "握住短的一端，目光很容易沿着長桿移動。這件秤讓人想到商人如何量度貨物。第 13 節的商人計算了行程和時間，哪一樣最切身的事卻無法量度？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/251192/536196/main-image",
+          "alt": "橫桿一端有兩條長鏈和秤鈎，另一端細長",
+          "title": "青銅桿秤｜羅馬，約公元二至四世紀",
+          "credit": "大都會藝術博物館 22.139.14 · 公有領域",
+          "license": "大都會藝術博物館 22.139.14 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/251192",
+          "reading": "握住短的一端，目光很容易沿着長桿移動。這件秤讓人想到商人如何量度貨物。第 13 節的商人計算了行程和時間，哪一樣最切身的事卻無法量度？[7]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 雅 4:11–17",
-          "https://wd.bible/bible/jas.4.csbt",
-          "譯本對讀"
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 雅 4:11–17",
+          "url": "https://www.bible.com/bible/312/JAS.4.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 雅 4:11–17",
+          "url": "https://www.bible.com/bible/2625/JAS.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 雅 4:11–17",
+          "url": "https://www.bible.com/zh-TW/bible/40/JAS.4.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 4:11–17",
+          "url": "https://biblehub.com/sbl/james/4.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible 翻譯及文本註釋 · 雅 4:11–17",
+          "url": "https://www.biblegateway.com/passage/?search=James+4&version=NET",
+          "details": [
+            "釋經註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Kelly Liebengood，Theology of Work Project · Business Forecasting (James 4:13–17) · 計劃與自誇的分別",
+          "url": "https://www.theologyofwork.org/new-testament/general-epistles/james-faith-works/business-forecasting-james-413-17",
+          "details": [
+            "研讀註釋"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "The Met · Bronze steelyard · 22.139.14",
+          "url": "https://www.metmuseum.org/art/collection/search/251192",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》神版 · 利 19:15–18，公正審判、勸戒和愛",
+          "url": "https://www.bible.com/zh-TW/bible/2625/LEV.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》神版 · 箴 27:1–2，明天與自誇",
+          "url": "https://www.bible.com/bible/2625/PRO.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》神版 · 雅 5:1–6，欠薪",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 11,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 1:22–25，行道與實行律法",
+          "url": "https://biblehub.com/sbl/james/1.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "WLC · 箴 27:1–2",
+          "url": "https://biblehub.com/wlc/proverbs/27.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Swete 編《七十士譯本》· 箴 27:1–2，網站編為 28:16–17",
+          "url": "https://biblehub.com/sepd/proverbs/28.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》路 12:13–21",
+          "url": "https://www.bible.com/bible/2625/LUK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "SBLGNT · 路 12:13–21",
+          "url": "https://biblehub.com/sbl/luke/12.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "WLC · 利 19:15–18",
+          "url": "https://biblehub.com/wlc/leviticus/19.htm",
+          "details": [
+            "原文對照"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "4:11",
+          "question": "雅各叫人停止哪一類說話？",
+          "phrases": [
+            "不可彼此**誹謗**",
+            "不可彼此**詆毀**",
+            "不要互相**毀謗**"
+          ],
+          "explanation": "三本都說到彼此攻擊。對照利 19:16–17，傳人是非和當面指正有甚麼分別？[8][16]"
+        },
+        {
+          "ref": "4:12",
+          "question": "發問時怎樣稱呼受評斷的人？",
+          "phrases": [
+            "竟然評斷**鄰人**呢",
+            "竟敢評斷你的**鄰舍**",
+            "你這判斷**鄰舍**的"
+          ],
+          "explanation": "三本都由上一節的弟兄轉到鄰舍。再讀第 2 章的愛鄰誡命，原來評斷人的自己也在誡命之下。[4][8]"
+        },
+        {
+          "ref": "4:13",
+          "question": "行程的最後一項是甚麼？",
+          "phrases": [
+            "做生意**賺錢**",
+            "做買賣**賺錢**",
+            "作生意**賺錢**"
+          ],
+          "explanation": "原文四個將來式動詞用的都是「我們」。獲利和出門說得同樣有把握，兩者同樣由人決定嗎？[4][6]"
+        },
+        {
+          "ref": "4:14",
+          "question": "說到生命時，哪一本停下來發問？",
+          "phrases": [
+            "不知道明天是什麼、**生命是什麼**",
+            "你們的**生命是甚麼呢**",
+            "你們的**生命是甚麼呢**"
+          ],
+          "explanation": "標準本把兩件事接在「不知道」後面，另外兩本另起一句問話。接着的霧把整年縮短成片刻。[4][5]"
+        },
+        {
+          "ref": "4:15",
+          "question": "要做一件事，以甚麼為前提？",
+          "phrases": [
+            "我們就將**活著**",
+            "我們就能**活着**",
+            "我們就可以**活著**"
+          ],
+          "explanation": "三本都先說活着，然後才說做甚麼事。「主若願意」所涉及的比一盤生意更廣。[4]"
+        },
+        {
+          "ref": "4:17",
+          "question": "結尾從不知道轉到知道甚麼？",
+          "phrases": [
+            "知道該行**美善的事**",
+            "知道該**行善**",
+            "知道該行**善事**"
+          ],
+          "explanation": "標準本和和修都用「所以」接回上文。未知明天如何，並沒有解除人對已知之善的責任。[4]"
+        }
+      ],
+      "translationNote": "第 14 節，《和合本修訂版》和《新譯本》先說不知道明天如何，再問生命是甚麼。《中文標準譯本》把明天和生命都接在「不知道」後面。前兩本把聽眾留在問題前，後一本一口氣數出兩件不知道的事。第 15 節三本都在做事之前加上「活着」，信靠主的範圍比生意成敗更廣。",
+      "canonicalReading": "評斷人和誇口的明天。",
+      "followUp": [
+        "第 203、259、329、616 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/JAS.4.CSBT"
         ],
-        [
-          "《和合本修訂版》神版 · 雅 4:11–17",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/JAS.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "《新譯本》繁體 · 雅 4:11–17",
-          "https://wd.bible/bible/jas.4.cnvt",
-          "譯本對讀"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 4:11–17",
-          "https://biblehub.com/sbl/james/4.htm",
-          "希臘文底本"
-        ],
-        [
-          "NET Bible 翻譯及文本註釋 · 雅 4:11–17",
-          "https://www.biblegateway.com/passage/?search=James+4&version=NET",
-          "釋經註釋"
-        ],
-        [
-          "Kelly Liebengood，Theology of Work Project · Business Forecasting (James 4:13–17) · 計劃與自誇的分別",
-          "https://www.theologyofwork.org/new-testament/general-epistles/james-faith-works/business-forecasting-james-413-17",
-          "研讀註釋"
-        ],
-        [
-          "The Met · Bronze steelyard · 22.139.14",
-          "https://www.metmuseum.org/art/collection/search/251192",
-          "館藏資料"
-        ],
-        [
-          "《和合本修訂版》神版 · 利 19:15–18，公正審判、勸戒和愛",
-          "https://www.bible.com/zh-TW/bible/2625/LEV.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 箴 27:1–2，明天與自誇",
-          "https://www.bible.com/bible/2625/PRO.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 雅 5:1–6，欠薪",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 1:22–25，行道與實行律法",
-          "https://biblehub.com/sbl/james/1.htm",
-          "希臘文底本"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/JAS.4.CNV"
         ]
-      ]
+      }
     },
     "10128": {
       "id": 10128,
@@ -35235,9 +36616,14 @@
       "range": "5:1–12",
       "passage": "雅 5:1–12",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "focus": [
-        "5:4、6–7、11"
+        "5:4",
+        "5:6",
+        "5:7",
+        "5:8",
+        "5:11",
+        "5:12"
       ],
       "themes": [
         "欠薪與公義",
@@ -35250,19 +36636,22 @@
           "κράζει",
           "krazei",
           "雅 5:4",
-          "正在呼叫"
+          "正在呼叫",
+          "這個單數動詞的主語竟是工錢。接着書信才寫到收割者的呼聲，用複數描繪眾人的冤情。被主人扣在手裏的錢發出了聲音，田裏的人也有聲音，兩者都不能被賬簿蓋過。[4][5]"
         ],
         [
           "μακροθυμήσατε",
           "makrothymēsate",
           "雅 5:7",
-          "你們要耐心等候"
+          "你們要耐心等候",
+          "這道命令向弟兄姊妹發出。接着描述農夫等候時，又用了同一個動詞。把第 7 節的「所以」接回第 4 節，讀者之所以能等，與主已經聽見有關。[4][5]"
         ],
         [
           "ὑπομονήν",
           "hypomonēn",
           "雅 5:11",
-          "堅忍、忍耐"
+          "堅忍、忍耐",
+          "第 7 節用農夫說明耐心等候，到了約伯，雅各換回開卷的名詞（1:3–4）。還記得 1:12 那位忍受試煉的有福之人嗎？第 11 節又把「有福」和「忍耐」放在一起。兩種用詞意思相近，讀到這裏，當初那位沒有名字的人有了一張可以辨認的臉。先聽約伯怎樣哭，再想想忍耐聽來像甚麼聲音。[4][9][12][14]"
         ]
       ],
       "history": [
@@ -35274,98 +36663,258 @@
         "所以換稱，農夫等雨",
         "兩次審判框起言語",
         "核Ropes與Oesterley的5:6分歧。補末世的積蓄、兩場雨與主近的張力，1:12接約伯，按伯42改誰聽吩咐。",
-        "交代農時的地區，區分重複的門口意象與警告對象。"
+        "交代農時的地區，區分重複的門口意象與警告對象。",
+        "聽見工價和收割者的兩重呼聲。"
       ],
       "connections": [
         "申24",
         "伯3、42",
         "太5",
-        "雅4:6、13"
+        "雅4:6、13",
+        [
+          "創 30／申 24／伯 3、42／太 5",
+          "申 24 不讓日落，雅 5 已蒙聽見。約伯代求與希臘文本補語。起誓禁令的不同結語。"
+        ]
       ],
       "debates": [
         "5:6句讀與未明說的主語",
         "不以約伯保證補償"
       ],
       "applications": [
-        "追款與批核權力差",
-        "受害者可求助"
+        "自由工作者追稿費",
+        "核實應付的款項和到期日"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435809/794356/main-image",
-          "左邊有人揮鐮，右邊有人在樹蔭下吃飯，一人靠樹躺下",
-          "收割者｜老彼得・布魯蓋爾，1565 年，木板油畫",
-          "大都會藝術博物館 19.164 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/435809",
-          "畫中有人工作，有人吃飯。我們看得見收成，能否看出誰已領到工錢？把目光從樹蔭移到遠方的田地，想想雅各要人聽見甚麼。"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435809/794356/main-image",
+          "alt": "左邊有人揮鐮，右邊有人在樹蔭下吃飯，一人靠樹躺下",
+          "title": "收割者｜老彼得・布魯蓋爾，1565 年，木板油畫",
+          "credit": "大都會藝術博物館 19.164 · 公有領域",
+          "license": "大都會藝術博物館 19.164 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/435809",
+          "reading": "畫中有人工作，有人吃飯。我們看得見收成，能否看出誰已領到工錢？把目光從樹蔭移到遠方的田地，想想雅各要人聽見甚麼。[7]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 雅 5:1–12",
-          "https://wd.bible/bible/jas.5.csbt",
-          "譯本對讀"
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 雅 5:1–12",
+          "url": "https://www.bible.com/bible/312/JAS.5.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 雅 5:1–12",
+          "url": "https://www.bible.com/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 雅 5:1–12",
+          "url": "https://www.bible.com/zh-TW/bible/40/JAS.5.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 5:1–12",
+          "url": "https://biblehub.com/sbl/james/5.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible 翻譯及文本註釋 · 雅 5:1–12",
+          "url": "https://www.biblegateway.com/passage/?search=James+5&version=NET",
+          "details": [
+            "釋經註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Kelly Liebengood，Theology of Work Project · Oppression of Workers (James 5:1–6) · 財物的敗壞與工錢的控訴",
+          "url": "https://www.theologyofwork.org/new-testament/general-epistles/james-faith-works/oppression-of-workers-james-51-6/",
+          "details": [
+            "研讀註釋"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "The Met · The Harvesters · 19.164",
+          "url": "https://www.metmuseum.org/art/collection/search/435809",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》神版 · 申 24:14–15，日落前付工錢",
+          "url": "https://www.bible.com/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》神版 · 伯 3:1–12，約伯的哀哭",
+          "url": "https://www.bible.com/bible/2625/JOB.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》神版 · 伯 42:7–10，主向朋友說話",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JOB.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版》神版 · 太 5:33–37，起誓",
+          "url": "https://www.bible.com/bible/2625/MAT.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 12,
+          "label": "James H. Ropes，ICC · James 5:6–7，問句主語及雨季",
+          "url": "https://biblehub.com/commentaries/icc/james/5.htm",
+          "details": []
+        },
+        {
+          "number": 13,
+          "label": "W. E. Oesterley，Expositor’s Greek Testament · James 5:6，陳述句的理由",
+          "url": "https://biblehub.com/commentaries/egt/james/5.htm",
+          "details": []
+        },
+        {
+          "number": 14,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 1:3–4、12，忍耐與有福",
+          "url": "https://biblehub.com/sbl/james/1.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "WLC · 申 24:14–15",
+          "url": "https://biblehub.com/wlc/deuteronomy/24.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "Swete 編《七十士譯本》· 申 24:14–15",
+          "url": "https://biblehub.com/sepd/deuteronomy/24.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "SBLGNT · 太 5:33–37",
+          "url": "https://biblehub.com/sbl/matthew/5.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "WLC · 伯 42:7–10",
+          "url": "https://biblehub.com/wlc/job/42.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "Swete 編《七十士譯本》· 伯 42:7–10",
+          "url": "https://biblehub.com/sepd/job/42.htm",
+          "details": [
+            "古代譯本"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "5:4",
+          "question": "工錢的聲音離我們有多遠？",
+          "phrases": [
+            "工錢**正在呼叫**",
+            "工錢**在喊冤**",
+            "工資**必為他們呼冤**"
+          ],
+          "explanation": "前兩本讀來像正在發生，末一本強調必定呼冤。原文用現在式，接着又說收割者的呼聲已到主耳中。[4]"
+        },
+        {
+          "ref": "5:6",
+          "question": "譯者讓這節停在誰身上？",
+          "phrases": [
+            "他**沒有抗拒**你們",
+            "他**沒有抵抗**你們",
+            "他並**沒有反抗**"
+          ],
+          "explanation": "三本都作陳述句。SBL 希臘文編本用問號。讀作反問時，還要判斷句中沒有寫出的主語指誰。[4][12][13]"
+        },
+        {
+          "ref": "5:7",
+          "question": "忍耐的吩咐給了誰？",
+          "phrases": [
+            "所以**弟兄們**",
+            "所以**弟兄們**",
+            "所以，**弟兄們**"
+          ],
+          "explanation": "三本都有「所以」，接着卻換了稱呼。農夫等雨的比喻，並沒有給富人延後付款的理由。"
+        },
+        {
+          "ref": "5:8",
+          "question": "要等到誰來？",
+          "phrases": [
+            "**主的來臨**已經近了",
+            "**主來的日子**近了",
+            "**主再來的日子**近了"
+          ],
+          "explanation": "原文 παρουσία（parousia）指來臨。後兩本明說日子，末一本再加一個「再」字。下一節把審判者寫在門口。[4]"
+        },
+        {
+          "ref": "5:11",
+          "question": "關於約伯，聽過甚麼，又看見甚麼？",
+          "phrases": [
+            "主**所賜給他**",
+            "主**給他的結局**",
+            "主**賜給他的結局**"
+          ],
+          "explanation": "原文簡短地說「主的結局」，標準本註明所補的話。三本都理解為主給約伯的結局。末句強調主的憐憫，沒有列出受苦者必得的補償。[4][5][10]"
+        },
+        {
+          "ref": "5:12",
+          "question": "除了指着天地起誓，還禁止甚麼？",
+          "phrases": [
+            "任何別的**誓言**",
+            "**任何誓**都不可起",
+            "**任何的誓**都當禁絕"
+          ],
+          "explanation": "禁令的範圍很廣。讀到底，雅各用審判作提醒。跟馬太記述耶穌論起誓的結尾有甚麼分別？[11][17]"
+        }
+      ],
+      "translationNote": "第 4 節，《中文標準譯本》說工錢「正在呼叫」，《和合本修訂版》說「在喊冤」，《新譯本》明說「必為他們呼冤」。讀前兩本，比較容易聽見眼前的聲音。接着三本都說工人的呼聲已經傳到萬軍之主耳中。工人還在等，主卻已經聽見了。第 8 節再看他們等候誰。《中文標準譯本》寫「主的來臨」，《和合本修訂版》寫「主來的日子」，《新譯本》多一個「再」字。原文 παρουσία（parousia）說的是來臨。讀到下一節的門口，時間的問題便成了要迎見誰的問題。",
+      "canonicalReading": "聽見工價和收割者的兩重呼聲。",
+      "followUp": [
+        "第 130、340、408、650、694 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/JAS.5.CSBT"
         ],
-        [
-          "《和合本修訂版》神版 · 雅 5:1–12",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "《新譯本》繁體 · 雅 5:1–12",
-          "https://wd.bible/bible/jas.5.cnvt",
-          "譯本對讀"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 5:1–12",
-          "https://biblehub.com/sbl/james/5.htm",
-          "希臘文底本"
-        ],
-        [
-          "NET Bible 翻譯及文本註釋 · 雅 5:1–12",
-          "https://www.biblegateway.com/passage/?search=James+5&version=NET",
-          "釋經註釋"
-        ],
-        [
-          "Kelly Liebengood，Theology of Work Project · Oppression of Workers (James 5:1–6) · 財物的敗壞與工錢的控訴",
-          "https://www.theologyofwork.org/new-testament/general-epistles/james-faith-works/oppression-of-workers-james-51-6/",
-          "研讀註釋"
-        ],
-        [
-          "The Met · The Harvesters · 19.164",
-          "https://www.metmuseum.org/art/collection/search/435809",
-          "館藏資料"
-        ],
-        [
-          "《和合本修訂版》神版 · 申 24:14–15，日落前付工錢",
-          "https://www.bible.com/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 伯 3:1–12，約伯的哀哭",
-          "https://www.bible.com/bible/2625/JOB.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 伯 42:7–10，主向朋友說話",
-          "https://www.bible.com/zh-TW/bible/2625/JOB.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 太 5:33–37，起誓",
-          "https://www.bible.com/bible/2625/MAT.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "James H. Ropes，ICC · James 5:6–7，問句主語及雨季",
-          "https://biblehub.com/commentaries/icc/james/5.htm"
-        ],
-        [
-          "W. E. Oesterley，Expositor’s Greek Testament · James 5:6，陳述句的理由",
-          "https://biblehub.com/commentaries/egt/james/5.htm"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 1:3–4、12，忍耐與有福",
-          "https://biblehub.com/sbl/james/1.htm",
-          "希臘文底本"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/JAS.5.CNV"
         ]
-      ]
+      }
     },
     "10129": {
       "id": 10129,
@@ -77780,7 +79329,7 @@
       1,
       365
     ],
-    "readThrough": 119,
+    "readThrough": 129,
     "key": "read 是本輪實讀的文章。revisit 只按日程定位，未作結論。空白論點表示未讀至相關段落。",
     "themes": [
       {
@@ -77941,9 +79490,15 @@
             "id": 10099,
             "book": "馬可福音",
             "range": "16:9–20"
+          },
+          {
+            "day": 121,
+            "id": 10120,
+            "book": "雅各書",
+            "range": "1:1–18"
           }
         ],
-        "claim": "受造秩序、賜糧、蒙福之日。創 1:1–2:3 尚未說新創造。兩段創造敘事的焦點各異。創 6:12 重提觀看，地上滿了暴力。啟 22 把生命樹放在城中。水域重疊和露出乾地呼應創 1。地上仍會失收，8:22 是時節的延續。土地出產、風海聽命由馬可用來講國度及發問，未作創造敘事的逐項重演。詩 8 星空下的人受託管理，詩 19 諸天傳揚，詩 29 眾水之上有王，詩 33 創造和列國的籌算前後同讀。詩 104 氣息歸還與地面更新，馬可引創 1、2 談一體，談復活時卻拒絕從原有婚嫁直接推算。天地震動與話語存留，天裂和幔裂分辨畫面和解釋。可 16 長結語宣講所及的「一切受造的」與中文的人群譯法，未在這裏展開更新宇宙的論述。",
+        "claim": "受造秩序、賜糧、蒙福之日。創 1:1–2:3 尚未說新創造。兩段創造敘事的焦點各異。創 6:12 重提觀看，地上滿了暴力。啟 22 把生命樹放在城中。水域重疊和露出乾地呼應創 1。地上仍會失收，8:22 是時節的延續。土地出產、風海聽命由馬可用來講國度及發問，未作創造敘事的逐項重演。詩 8 星空下的人受託管理，詩 19 諸天傳揚，詩 29 眾水之上有王，詩 33 創造和列國的籌算前後同讀。詩 104 氣息歸還與地面更新，馬可引創 1、2 談一體，談復活時卻拒絕從原有婚嫁直接推算。天地震動與話語存留，天裂和幔裂分辨畫面和解釋。可 16 長結語宣講所及的「一切受造的」與中文的人群譯法，未在這裏展開更新宇宙的論述。雅 1:18 以受造物初熟的果子說明神藉真道所生的「我們」。不把第 17 節光體每一細節都說成引創 1。",
         "revisit": [
           {
             "day": 197,
@@ -77992,6 +79547,12 @@
             "id": 11244,
             "book": "哥林多前書",
             "range": "15:1–28"
+          },
+          {
+            "day": 1390,
+            "id": 11390,
+            "book": "彼得前書",
+            "range": "1:13–25"
           },
           {
             "day": 1457,
@@ -78250,16 +79811,16 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
-          }
-        ],
-        "claim": "創 1:26–31 將地、動物、人分清。男女受託並領受供應。塵土和氣息、幫助者和骨肉，先於工作成效。創 5:1–3 以人類受造引到塞特家系，語序倒轉。動物與人都要活，9:6 以形像申論人的血。關係稱謂和匿名者有各自的行動與聲音，不可由症狀推定道德或屬靈狀態。母親能代女兒求助，另一人由耶穌單獨接觸，不把障礙解作不信的表徵。家中被帶走、被購得或被交付的人各有處境。夏甲說出自己所看見的、提出稱呼。女兒的沉默、父親的不知情、以撒未有述說和女子可以不肯。不同情境都不能把沉默當作同意。利百加自己的回答和兩位兒子的名字不可省。詩 8 在月亮星宿與群畜之間說人戴冠冕，造物主的名包圍全詩。日夜間人和野獸各有作息。從起初的兩人讀到申命記的家戶。錢幣上有像，耶穌沒有把創 1 直接引進答案。寡婦、沒有留下姓名的女人和後來具名的婦女，各有自己的行動。守候、跟隨與失散不能用距離衡量。小孩被抱起，牧羊者有自己的工作，家譜按生母列明。留意誰沒有發言機會。從家中女兒的份、名字、看見與被看見，讀沒有留下原話的底拿、辟拉和沒有名字的婦孺。",
-        "revisit": [
+          },
           {
             "day": 125,
             "id": 10124,
             "book": "雅各書",
             "range": "3:1–12"
-          },
+          }
+        ],
+        "claim": "創 1:26–31 將地、動物、人分清。男女受託並領受供應。塵土和氣息、幫助者和骨肉，先於工作成效。創 5:1–3 以人類受造引到塞特家系，語序倒轉。動物與人都要活，9:6 以形像申論人的血。關係稱謂和匿名者有各自的行動與聲音，不可由症狀推定道德或屬靈狀態。母親能代女兒求助，另一人由耶穌單獨接觸，不把障礙解作不信的表徵。家中被帶走、被購得或被交付的人各有處境。夏甲說出自己所看見的、提出稱呼。女兒的沉默、父親的不知情、以撒未有述說和女子可以不肯。不同情境都不能把沉默當作同意。利百加自己的回答和兩位兒子的名字不可省。詩 8 在月亮星宿與群畜之間說人戴冠冕，造物主的名包圍全詩。日夜間人和野獸各有作息。從起初的兩人讀到申命記的家戶。錢幣上有像，耶穌沒有把創 1 直接引進答案。寡婦、沒有留下姓名的女人和後來具名的婦女，各有自己的行動。守候、跟隨與失散不能用距離衡量。小孩被抱起，牧羊者有自己的工作，家譜按生母列明。留意誰沒有發言機會。從家中女兒的份、名字、看見與被看見，讀沒有留下原話的底拿、辟拉和沒有名字的婦孺。雅 3:9 談仍受咒詛的人。古希臘譯本創 1:26 的「樣式」與創 9:6 的「形像」須分辨。",
+        "revisit": [
           {
             "day": 133,
             "id": 73,
@@ -78679,16 +80240,40 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
+          },
+          {
+            "day": 121,
+            "id": 10120,
+            "book": "雅各書",
+            "range": "1:1–18"
+          },
+          {
+            "day": 123,
+            "id": 10122,
+            "book": "雅各書",
+            "range": "2:1–13"
+          },
+          {
+            "day": 127,
+            "id": 10126,
+            "book": "雅各書",
+            "range": "4:1–10"
+          },
+          {
+            "day": 128,
+            "id": 10127,
+            "book": "雅各書",
+            "range": "4:11–17"
+          },
+          {
+            "day": 129,
+            "id": 10128,
+            "book": "雅各書",
+            "range": "5:1–12"
           }
         ],
-        "claim": "導論提出土地受傷，創 7 的水反照分水。蛇扭轉許可。創 3 直接咒詛蛇和地，創 4 直接指該隱。穿衣與逐出、追究與保護並讀。6:8–9 的先後不足以證明因果。死亡名單和罪責判斷分開。8:21 依然提到惡。9:25 是挪亞發言。語言多樣不等同受咒。從權柄到赦罪，再讀 3:30 的指控與賽 6 的審判，未把聽不懂直接定作褻瀆。悔改也向掌權者發出。人心發出惡，門徒仍可能心硬。法老全家受災和撒萊的虐待各追問責任，受祝福沒有豁免傷害鄰舍的後果。本來為城求情的人被基拉耳王反問。羅得被拉出不解消女兒面對的傷害，憐恤、記念、審判分辨。詩 1 的審判使人追問道路的盡頭，詩 19 的僕人求赦免自己尚未察覺的過犯。詩末罪人之願仍留難題。絆倒、捨財、無花果、收租各有受眾。從樹和園戶不可推出對整個民族的定罪。侵吞與長禱告、同杯與失信、兩次雞叫後的淚、空墓特別點名彼得。失敗沒有被刪去。報信、受責與同工，受召後仍有自保、偏愛與欺騙。受騙者也可能欺騙別人，不能把苦難當作報應證明。偷取、隱瞞與欺詐重現。以掃未收禮先擁抱，示劍一役後沒有人追趕也不等於行為獲肯定。",
+        "claim": "導論提出土地受傷，創 7 的水反照分水。蛇扭轉許可。創 3 直接咒詛蛇和地，創 4 直接指該隱。穿衣與逐出、追究與保護並讀。6:8–9 的先後不足以證明因果。死亡名單和罪責判斷分開。8:21 依然提到惡。9:25 是挪亞發言。語言多樣不等同受咒。從權柄到赦罪，再讀 3:30 的指控與賽 6 的審判，未把聽不懂直接定作褻瀆。悔改也向掌權者發出。人心發出惡，門徒仍可能心硬。法老全家受災和撒萊的虐待各追問責任，受祝福沒有豁免傷害鄰舍的後果。本來為城求情的人被基拉耳王反問。羅得被拉出不解消女兒面對的傷害，憐恤、記念、審判分辨。詩 1 的審判使人追問道路的盡頭，詩 19 的僕人求赦免自己尚未察覺的過犯。詩末罪人之願仍留難題。絆倒、捨財、無花果、收租各有受眾。從樹和園戶不可推出對整個民族的定罪。侵吞與長禱告、同杯與失信、兩次雞叫後的淚、空墓特別點名彼得。失敗沒有被刪去。報信、受責與同工，受召後仍有自保、偏愛與欺騙。受騙者也可能欺騙別人，不能把苦難當作報應證明。偷取、隱瞞與欺詐重現。以掃未收禮先擁抱，示劍一役後沒有人追趕也不等於行為獲肯定。慾望生出罪，神用真道生了我們。雅 4:6 的恩典與 5 章的審判都面向具體關係。",
         "revisit": [
-          {
-            "day": 122,
-            "id": 10121,
-            "book": "雅各書",
-            "range": "1:19–27"
-          },
           {
             "day": 131,
             "id": 71,
@@ -78756,6 +80341,12 @@
             "range": "28:1–10"
           },
           {
+            "day": 588,
+            "id": 10579,
+            "book": "箴言",
+            "range": "3"
+          },
+          {
             "day": 674,
             "id": 10662,
             "book": "詩篇",
@@ -78790,6 +80381,12 @@
             "id": 11114,
             "book": "路加福音",
             "range": "13:1–21"
+          },
+          {
+            "day": 1396,
+            "id": 11397,
+            "book": "彼得前書",
+            "range": "5"
           },
           {
             "day": 1399,
@@ -79078,16 +80675,28 @@
             "id": 69,
             "book": "創世記",
             "range": "36"
-          }
-        ],
-        "claim": "由立約對象發問。出 31 的安息日記號有特定群體。父親對挪亞的期盼和巴比倫神話結尾都須與上帝後來親口立約分開。創 6:18 初提約，8:21 內心決定，9:8–17 向一家說話，及於眾生。先聽向後裔的賜地應許，再辨本人如何取得墓地。地、後裔與上帝親自作他們的上帝。立約記號、承約人和賜福範圍需分辨。三次提年歲、日期，記下兩人各自發笑。將軍非各與王所求的誓、上帝指着自己所起的誓、僕人可免責的誓各有不同對象。應許之地只買下一塊墓地。家人祝願後裔得城門，祖先誓言與祝詞的聲音有別。詩 2 與大衛之約的父子稱呼並看。詩 33 的盾牌與亞伯蘭所聽的話互照。利 2 的鹽與供物要分辨。出 2–3 記念與先祖的約，馬可用荊棘篇回答撒都該人，保留關係和信守應許兩種論證。馬可在立約的血中加上「我的」，較短讀法沒有「新」。耶 31、路 22 和林前 11 的說法各讀。加利利的約定在失散以前。席間立約之血、別是巴互不加害、承接先祖應許與個人許願，說話者、約的雙方與所承諾之事各不同。石堆立約限制加害，數點家產與後裔，再次起名連着土地與君王。創 17 的割禮記號可被濫用。",
-        "revisit": [
+          },
+          {
+            "day": 121,
+            "id": 10120,
+            "book": "雅各書",
+            "range": "1:1–18"
+          },
+          {
+            "day": 123,
+            "id": 10122,
+            "book": "雅各書",
+            "range": "2:1–13"
+          },
           {
             "day": 124,
             "id": 10123,
             "book": "雅各書",
             "range": "2:14–26"
-          },
+          }
+        ],
+        "claim": "由立約對象發問。出 31 的安息日記號有特定群體。父親對挪亞的期盼和巴比倫神話結尾都須與上帝後來親口立約分開。創 6:18 初提約，8:21 內心決定，9:8–17 向一家說話，及於眾生。先聽向後裔的賜地應許，再辨本人如何取得墓地。地、後裔與上帝親自作他們的上帝。立約記號、承約人和賜福範圍需分辨。三次提年歲、日期，記下兩人各自發笑。將軍非各與王所求的誓、上帝指着自己所起的誓、僕人可免責的誓各有不同對象。應許之地只買下一塊墓地。家人祝願後裔得城門，祖先誓言與祝詞的聲音有別。詩 2 與大衛之約的父子稱呼並看。詩 33 的盾牌與亞伯蘭所聽的話互照。利 2 的鹽與供物要分辨。出 2–3 記念與先祖的約，馬可用荊棘篇回答撒都該人，保留關係和信守應許兩種論證。馬可在立約的血中加上「我的」，較短讀法沒有「新」。耶 31、路 22 和林前 11 的說法各讀。加利利的約定在失散以前。席間立約之血、別是巴互不加害、承接先祖應許與個人許願，說話者、約的雙方與所承諾之事各不同。石堆立約限制加害，數點家產與後裔，再次起名連着土地與君王。創 17 的割禮記號可被濫用。同讀雅 1:12、2:5 給愛神者的應許。雅 2:23 回讀亞伯拉罕，記下與羅 4 不同的論證步驟。",
+        "revisit": [
           {
             "day": 151,
             "id": 91,
@@ -79519,9 +81128,21 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
+          },
+          {
+            "day": 120,
+            "id": 10119,
+            "book": "雅各書",
+            "range": "全卷"
+          },
+          {
+            "day": 123,
+            "id": 10122,
+            "book": "雅各書",
+            "range": "2:1–13"
           }
         ],
-        "claim": "創造敘事的受福者包括水族、飛鳥、人和第七日。揀選一家是後續問題。名單限定塞特家系，賜名和賜福卻包括男女。分清列國和單支家譜。創 11:26 暫停後，以旁白和人物所知的差距銜接可 1，保留萬族問題。以西結的飛鳥與芥菜樹蔭可對讀。低加坡里的傳揚未明引列國表。推羅婦人從先後次序說到同桌的碎屑。轉回創 12，分辨一家蒙召與萬族得福。誰受災、誰祝福、誰有家譜。加 3:8「因你」與創 12:3 貼近，「萬國」另比創 18:18、22:18。第 17 章分開賜福以實瑪利與指名以撒。蒙揀選與家中公義，兩個兒子同為後裔和賜給以撒的應許。萬國蒙福與萬國彼此祝福保留不同語態。以撒受祝福，接着以實瑪利十二位族長逐一具名。詩 2 列國可被賜作基業，詩 33 蒙揀選的民屬於上帝。亞 9 的王向列國講和平，賽 56 殿中萬國包括親自前來敬拜的外族人。向萬民作見證、四方召集選民和福音所到之處記念一位女人，三者不可混成一份時間表。福音所向、兩族、揀選先於善惡、祝詞裏的主從關係、萬族得福及拉班獲益分開。羅 9 合讀創 25 和瑪 1。從以掃失去祝福到拒收又收下禮物，以東的後代與王表仍佔整章。不可從隊伍或名字次序單獨推定揀選。",
+        "claim": "創造敘事的受福者包括水族、飛鳥、人和第七日。揀選一家是後續問題。名單限定塞特家系，賜名和賜福卻包括男女。分清列國和單支家譜。創 11:26 暫停後，以旁白和人物所知的差距銜接可 1，保留萬族問題。以西結的飛鳥與芥菜樹蔭可對讀。低加坡里的傳揚未明引列國表。推羅婦人從先後次序說到同桌的碎屑。轉回創 12，分辨一家蒙召與萬族得福。誰受災、誰祝福、誰有家譜。加 3:8「因你」與創 12:3 貼近，「萬國」另比創 18:18、22:18。第 17 章分開賜福以實瑪利與指名以撒。蒙揀選與家中公義，兩個兒子同為後裔和賜給以撒的應許。萬國蒙福與萬國彼此祝福保留不同語態。以撒受祝福，接着以實瑪利十二位族長逐一具名。詩 2 列國可被賜作基業，詩 33 蒙揀選的民屬於上帝。亞 9 的王向列國講和平，賽 56 殿中萬國包括親自前來敬拜的外族人。向萬民作見證、四方召集選民和福音所到之處記念一位女人，三者不可混成一份時間表。福音所向、兩族、揀選先於善惡、祝詞裏的主從關係、萬族得福及拉班獲益分開。羅 9 合讀創 25 和瑪 1。從以掃失去祝福到拒收又收下禮物，以東的後代與王表仍佔整章。不可從隊伍或名字次序單獨推定揀選。信首十二支派的涵義有不同看法。雅 2:5 反問神揀選誰，讓人重新看被羞辱的窮人。",
         "revisit": [
           {
             "day": 151,
@@ -80239,9 +81860,15 @@
             "id": 69,
             "book": "創世記",
             "range": "36"
+          },
+          {
+            "day": 120,
+            "id": 10119,
+            "book": "雅各書",
+            "range": "全卷"
           }
         ],
-        "claim": "受造的地、寄居的先祖與被擄後可能的讀者分層。從土而出、歸土、離園、地接血、不能安身、雙手求安慰，先讀清不同原因。土地再有出產，已有居民的迦南要在第 49–50 日再讀。賽 40 安慰經歷被擄的人，結 17 由被帶去到親自栽種。結 12 的行裝屬被擄預告。創 23 的外人需協商墓地，來 11 延至天上的家鄉。抵達時地上早有居民。寄居、分地和得地進度各異，不能把後來讀法或買地手續移到初到之日。寄居者在城門受排擠，在水井爭執中立約，在墓地交接中取得產業。勿把希伯崙和示劍兩次買地混作一宗。送別、驅離和回來安葬有不同主動權。十四次詩篇選讀要分清王朝、被擄和歸回的聲音。為福音撇下田地和家，得來的群體也有迫害。殿門口受欺壓的寄居者與在殿中喜樂的外族人分讀。田產留給誰，逃離猶太的對象，四方召聚所指。迫害中的忍耐不排除離開危險。寄居與作客、井水和結盟、肥土與甘露的兩種譯法、夢見腳下之地、父家與異鄉。回鄉路上的兩座父家、不可過界加害的石堆、購買田地、墓地、本地居民的更替和過境付費。",
+        "claim": "受造的地、寄居的先祖與被擄後可能的讀者分層。從土而出、歸土、離園、地接血、不能安身、雙手求安慰，先讀清不同原因。土地再有出產，已有居民的迦南要在第 49–50 日再讀。賽 40 安慰經歷被擄的人，結 17 由被帶去到親自栽種。結 12 的行裝屬被擄預告。創 23 的外人需協商墓地，來 11 延至天上的家鄉。抵達時地上早有居民。寄居、分地和得地進度各異，不能把後來讀法或買地手續移到初到之日。寄居者在城門受排擠，在水井爭執中立約，在墓地交接中取得產業。勿把希伯崙和示劍兩次買地混作一宗。送別、驅離和回來安葬有不同主動權。十四次詩篇選讀要分清王朝、被擄和歸回的聲音。為福音撇下田地和家，得來的群體也有迫害。殿門口受欺壓的寄居者與在殿中喜樂的外族人分讀。田產留給誰，逃離猶太的對象，四方召聚所指。迫害中的忍耐不排除離開危險。寄居與作客、井水和結盟、肥土與甘露的兩種譯法、夢見腳下之地、父家與異鄉。回鄉路上的兩座父家、不可過界加害的石堆、購買田地、墓地、本地居民的更替和過境付費。雅 1:1 的散居沒有交代某次遷徙的年份，不把受信者劃入單一流徙事件。",
         "revisit": [
           {
             "day": 151,
@@ -80668,10 +82295,13 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
-          }
-        ],
-        "claim": "創 2:3 是上帝使日子成聖。出、申才向人頒下守日要求。創 3:16 的第三人稱和 4:7 的第二人稱不可互換。出 22 受託照管的律例不能替該隱開脫。追討血、護衛人命與人類行刑權須分清。父輩的過錯不能充作孩子的證據。利 14 分辨復原與進營。摘麥、聖餅及安息日行善涉及不同規定。利 15 的禮儀狀態、利 18 與申 25 的家庭處境、古人傳統與誡命各別。分開食物類別和飯前潔淨。不替同行者捐出報酬。家中的權力和割禮日期分別查核。回去的吩咐沒有給旁觀者處置受傷者的權力。款待不得以犧牲家人為代價。知道責任後須行動，誓約有責任人和範圍，敬畏不能作傷害的許可。創 18 的道路與詩 1 的兩條路交接。書 1 給領袖、申 6 給家戶、申 17 給君王的要求分別閱讀。鹽與祭物、休書與一體、誡命與窮人、抵押的衣裳和婚姻留名各有對象。區分條件、吩咐、爭論和當代應用。申 6 的三項和可 12 的四項，利 19 的鄰舍和寄居者。申 15 的窮人與申 19 的證據責任。父親分產、列祖與西奈、獻柱與禁令、娶姊妹、當日付薪均按各文本所處時間與受眾讀。受託人舉證、供養父母、飲食記憶、婚聘和暴力、潔淨及鄰邦地界。保羅引兩處經文規勸教會。",
-        "revisit": [
+          },
+          {
+            "day": 122,
+            "id": 10121,
+            "book": "雅各書",
+            "range": "1:19–27"
+          },
           {
             "day": 123,
             "id": 10122,
@@ -80679,17 +82309,20 @@
             "range": "2:1–13"
           },
           {
-            "day": 126,
-            "id": 10125,
+            "day": 128,
+            "id": 10127,
             "book": "雅各書",
-            "range": "3:13–18"
+            "range": "4:11–17"
           },
           {
             "day": 129,
             "id": 10128,
             "book": "雅各書",
             "range": "5:1–12"
-          },
+          }
+        ],
+        "claim": "創 2:3 是上帝使日子成聖。出、申才向人頒下守日要求。創 3:16 的第三人稱和 4:7 的第二人稱不可互換。出 22 受託照管的律例不能替該隱開脫。追討血、護衛人命與人類行刑權須分清。父輩的過錯不能充作孩子的證據。利 14 分辨復原與進營。摘麥、聖餅及安息日行善涉及不同規定。利 15 的禮儀狀態、利 18 與申 25 的家庭處境、古人傳統與誡命各別。分開食物類別和飯前潔淨。不替同行者捐出報酬。家中的權力和割禮日期分別查核。回去的吩咐沒有給旁觀者處置受傷者的權力。款待不得以犧牲家人為代價。知道責任後須行動，誓約有責任人和範圍，敬畏不能作傷害的許可。創 18 的道路與詩 1 的兩條路交接。書 1 給領袖、申 6 給家戶、申 17 給君王的要求分別閱讀。鹽與祭物、休書與一體、誡命與窮人、抵押的衣裳和婚姻留名各有對象。區分條件、吩咐、爭論和當代應用。申 6 的三項和可 12 的四項，利 19 的鄰舍和寄居者。申 15 的窮人與申 19 的證據責任。父親分產、列祖與西奈、獻柱與禁令、娶姊妹、當日付薪均按各文本所處時間與受眾讀。受託人舉證、供養父母、飲食記憶、婚聘和暴力、潔淨及鄰邦地界。保羅引兩處經文規勸教會。雅 2 連同利 19:15、18 讀愛鄰與審判。4:11 的論斷與 5:4 的追討工價不能互相抵銷。",
+        "revisit": [
           {
             "day": 169,
             "id": 10168,
@@ -80787,6 +82420,12 @@
             "range": "6"
           },
           {
+            "day": 320,
+            "id": 10316,
+            "book": "申命記",
+            "range": "10"
+          },
+          {
             "day": 322,
             "id": 10318,
             "book": "申命記",
@@ -80875,6 +82514,12 @@
             "id": 10382,
             "book": "士師記",
             "range": "19"
+          },
+          {
+            "day": 408,
+            "id": 10402,
+            "book": "馬太福音",
+            "range": "5:33–48"
           },
           {
             "day": 441,
@@ -81949,9 +83594,15 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
+          },
+          {
+            "day": 123,
+            "id": 10122,
+            "book": "雅各書",
+            "range": "2:1–13"
           }
         ],
-        "claim": "光體與人受命管理，動詞、對象有別。古代君王作背景。向女人描述支配、拉麥自行誇說報復與任意娶妻，三者都未獲授權。創 6 的君王說仍為假說。寧錄、巴別工程和王國須分開。可 1 好消息由旁白轉到耶穌宣講。國近的宣告先於回應。神國的奧祕、撒種、收成和鳥蔭按語境辨別。希律黨人身分有待細辨。兩席的命令與交付各有後果。王權記憶和彼得實際所言分開。法老、撒冷王及所多瑪王的發言不同。創 17:16 君王出於撒拉或孩子，分列希伯來代詞和希臘中性代詞。先知的代求和外族君王的責問並存。要求起誓的人同樣要面對井被奪的爭議。上帝立王、把尊榮賜人、坐在眾水以上。戰馬無法保證得救。啟 2:27 的治理沿希臘本用詞。神國帶着能力來臨，孩子和富人，大衛之子與受苦的人子。求位者先受服事，凱撒所能要求的有限。誰坐在右邊，誰被授權。希律、彼拉多的責任及士兵嘲弄王號，王的救贖放回人子交命。右邊、抱孩童、爭先和兄弟的長幼，另看王對寄居者的權力。父親不能立兩人互作主人。長幼和主僕稱呼翻轉，應許的君王與以東諸王先後，名單沒有明言繼承方式。亞述儀式劍只作對照。",
+        "claim": "光體與人受命管理，動詞、對象有別。古代君王作背景。向女人描述支配、拉麥自行誇說報復與任意娶妻，三者都未獲授權。創 6 的君王說仍為假說。寧錄、巴別工程和王國須分開。可 1 好消息由旁白轉到耶穌宣講。國近的宣告先於回應。神國的奧祕、撒種、收成和鳥蔭按語境辨別。希律黨人身分有待細辨。兩席的命令與交付各有後果。王權記憶和彼得實際所言分開。法老、撒冷王及所多瑪王的發言不同。創 17:16 君王出於撒拉或孩子，分列希伯來代詞和希臘中性代詞。先知的代求和外族君王的責問並存。要求起誓的人同樣要面對井被奪的爭議。上帝立王、把尊榮賜人、坐在眾水以上。戰馬無法保證得救。啟 2:27 的治理沿希臘本用詞。神國帶着能力來臨，孩子和富人，大衛之子與受苦的人子。求位者先受服事，凱撒所能要求的有限。誰坐在右邊，誰被授權。希律、彼拉多的責任及士兵嘲弄王號，王的救贖放回人子交命。右邊、抱孩童、爭先和兄弟的長幼，另看王對寄居者的權力。父親不能立兩人互作主人。長幼和主僕稱呼翻轉，應許的君王與以東諸王先後，名單沒有明言繼承方式。亞述儀式劍只作對照。雅 2:5 的承受國度與聚會中的窮人有關。第 8 節「君王的律法」所指須看愛鄰的引文。",
         "revisit": [
           {
             "day": 178,
@@ -82336,10 +83987,13 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
-          }
-        ],
-        "claim": "上帝聽見血的呼聲，也觀看敗壞的地。約壹從捨命談到財物。此時還未研讀先知書。賽 54 安慰錫安，結 18 問父子罪責，瑪 3 潔淨審判，賽 40 安慰耶路撒冷。賽 42 先看僕人，賽 58 禁食和工人，賽 6 命令與希臘譯本不同，珥 3 是列國受審。約翰責備希律。民 27 是領袖交接，賽 29 有直接引文，賽 35、耶 5、結 12 分辨語詞與處境。牧人爭執、盟友份額和夏甲苦楚顯出不同人能作決定的餘地。留待 18:19 讀公義。耶 29、結 16 和詩 105 以不同處境談全城、窮人和寄居者。不能以代禱取代追究責任。創 18:19 和詩 33:5 同序並列公義和公正，一處託付家人實行，一處說耶和華所喜愛。彌 6:8 在追述拯救後強調行義。聽祂呼應摩西，蟲火回到賽 66，亞 9 論和平，賽 56、耶 7 同置。葡萄園之歌問公義，園戶比喻問拒絕。寡婦、窮人、逃難者和偽證的對象。制度和個別行為分辨，不能把責任轉到猶太民族。瑪拉基對兩族的話，失權者的聲音，正直作證、剋扣與工錢呼喊各有語境。何 12 從角力、哭泣轉向慈愛、公平和天平。伸冤和濟敵並列，保留不由受害者決定的事。",
-        "revisit": [
+          },
+          {
+            "day": 122,
+            "id": 10121,
+            "book": "雅各書",
+            "range": "1:19–27"
+          },
           {
             "day": 123,
             "id": 10122,
@@ -82347,17 +84001,20 @@
             "range": "2:1–13"
           },
           {
-            "day": 126,
-            "id": 10125,
+            "day": 124,
+            "id": 10123,
             "book": "雅各書",
-            "range": "3:13–18"
+            "range": "2:14–26"
           },
           {
             "day": 129,
             "id": 10128,
             "book": "雅各書",
             "range": "5:1–12"
-          },
+          }
+        ],
+        "claim": "上帝聽見血的呼聲，也觀看敗壞的地。約壹從捨命談到財物。此時還未研讀先知書。賽 54 安慰錫安，結 18 問父子罪責，瑪 3 潔淨審判，賽 40 安慰耶路撒冷。賽 42 先看僕人，賽 58 禁食和工人，賽 6 命令與希臘譯本不同，珥 3 是列國受審。約翰責備希律。民 27 是領袖交接，賽 29 有直接引文，賽 35、耶 5、結 12 分辨語詞與處境。牧人爭執、盟友份額和夏甲苦楚顯出不同人能作決定的餘地。留待 18:19 讀公義。耶 29、結 16 和詩 105 以不同處境談全城、窮人和寄居者。不能以代禱取代追究責任。創 18:19 和詩 33:5 同序並列公義和公正，一處託付家人實行，一處說耶和華所喜愛。彌 6:8 在追述拯救後強調行義。聽祂呼應摩西，蟲火回到賽 66，亞 9 論和平，賽 56、耶 7 同置。葡萄園之歌問公義，園戶比喻問拒絕。寡婦、窮人、逃難者和偽證的對象。制度和個別行為分辨，不能把責任轉到猶太民族。瑪拉基對兩族的話，失權者的聲音，正直作證、剋扣與工錢呼喊各有語境。何 12 從角力、哭泣轉向慈愛、公平和天平。伸冤和濟敵並列，保留不由受害者決定的事。從探望、座位、吃穿到欠薪。申 24 工人可以呼求，雅 5 連工價也在呼叫。忍耐的勸告須辨收信人。",
+        "revisit": [
           {
             "day": 178,
             "id": 10177,
@@ -82365,10 +84022,22 @@
             "range": "105"
           },
           {
+            "day": 259,
+            "id": 10257,
+            "book": "利未記",
+            "range": "19"
+          },
+          {
             "day": 300,
             "id": 10297,
             "book": "民數記",
             "range": "27"
+          },
+          {
+            "day": 320,
+            "id": 10316,
+            "book": "申命記",
+            "range": "10"
           },
           {
             "day": 325,
@@ -82813,10 +84482,7 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
-          }
-        ],
-        "claim": "死亡警告、知善惡、歸土、樹受阻及家譜死訊逐步相連。來 11 不以死法衡量信心。死者並非可據以比較罪責。家譜不同版本的死亡句改變敘事節奏。受試探和風暴不等同失去眷顧。逃離捆綁與能夠回家須分清。死訊傳來的時序、先知被殺、約伯無法察覺經過、安葬撒拉的協商各有其聲音。年老無子和衰老後聽見應許，保留當事人的疑問。不可對其他家庭預定日期。有人從災難存活仍要面對傷害。失去親人、哀哭、辦理安葬和付足價可以同時存在。一同安葬與和好須分辨。詩 1、73 的順利和失腳互問，不能憑收成與饑荒判斷人的品行。眾生歸塵、父親為孩子求助、迫害與跟隨、杯和洗、病者自己表達所求及復活後未知的事。冬天的禱告、客西馬尼的憂傷、哀歌的呼求、安葬的目光及墓前害怕。復活消息不抹去哀傷。母親的何必、生命的重量、失落與威脅、失寵與不育不由旁人判決。得勝者跛行，無言者遭遇、奶媽與母親的安葬、父親墓前的兩子。哀傷不是祝福的反面。",
-        "revisit": [
+          },
           {
             "day": 121,
             "id": 10120,
@@ -82824,11 +84490,38 @@
             "range": "1:1–18"
           },
           {
+            "day": 125,
+            "id": 10124,
+            "book": "雅各書",
+            "range": "3:1–12"
+          },
+          {
             "day": 126,
             "id": 10125,
             "book": "雅各書",
             "range": "3:13–18"
           },
+          {
+            "day": 127,
+            "id": 10126,
+            "book": "雅各書",
+            "range": "4:1–10"
+          },
+          {
+            "day": 128,
+            "id": 10127,
+            "book": "雅各書",
+            "range": "4:11–17"
+          },
+          {
+            "day": 129,
+            "id": 10128,
+            "book": "雅各書",
+            "range": "5:1–12"
+          }
+        ],
+        "claim": "死亡警告、知善惡、歸土、樹受阻及家譜死訊逐步相連。來 11 不以死法衡量信心。死者並非可據以比較罪責。家譜不同版本的死亡句改變敘事節奏。受試探和風暴不等同失去眷顧。逃離捆綁與能夠回家須分清。死訊傳來的時序、先知被殺、約伯無法察覺經過、安葬撒拉的協商各有其聲音。年老無子和衰老後聽見應許，保留當事人的疑問。不可對其他家庭預定日期。有人從災難存活仍要面對傷害。失去親人、哀哭、辦理安葬和付足價可以同時存在。一同安葬與和好須分辨。詩 1、73 的順利和失腳互問，不能憑收成與饑荒判斷人的品行。眾生歸塵、父親為孩子求助、迫害與跟隨、杯和洗、病者自己表達所求及復活後未知的事。冬天的禱告、客西馬尼的憂傷、哀歌的呼求、安葬的目光及墓前害怕。復活消息不抹去哀傷。母親的何必、生命的重量、失落與威脅、失寵與不育不由旁人判決。得勝者跛行，無言者遭遇、奶媽與母親的安葬、父親墓前的兩子。哀傷不是祝福的反面。雅 1 求智慧，雅 3 要看生活結出甚麼。雅 5 談約伯的堅忍，保留他在伯 3 的哀訴。",
+        "revisit": [
           {
             "day": 151,
             "id": 91,
@@ -82872,6 +84565,12 @@
             "range": "1"
           },
           {
+            "day": 406,
+            "id": 10400,
+            "book": "馬太福音",
+            "range": "5:1–16"
+          },
+          {
             "day": 417,
             "id": 10411,
             "book": "撒母耳記上",
@@ -82908,6 +84607,24 @@
             "range": "28:1–10"
           },
           {
+            "day": 588,
+            "id": 10579,
+            "book": "箴言",
+            "range": "3"
+          },
+          {
+            "day": 616,
+            "id": 10606,
+            "book": "箴言",
+            "range": "27"
+          },
+          {
+            "day": 650,
+            "id": 10638,
+            "book": "約伯記",
+            "range": "3"
+          },
+          {
             "day": 655,
             "id": 10643,
             "book": "約伯記",
@@ -82920,6 +84637,12 @@
             "range": "73"
           },
           {
+            "day": 694,
+            "id": 10682,
+            "book": "約伯記",
+            "range": "42"
+          },
+          {
             "day": 699,
             "id": 10686,
             "book": "列王紀下",
@@ -82930,6 +84653,12 @@
             "id": 10726,
             "book": "約拿書",
             "range": "1"
+          },
+          {
+            "day": 964,
+            "id": 10950,
+            "book": "以賽亞書",
+            "range": "40"
           },
           {
             "day": 1114,
@@ -83290,9 +85019,33 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
+          },
+          {
+            "day": 121,
+            "id": 10120,
+            "book": "雅各書",
+            "range": "1:1–18"
+          },
+          {
+            "day": 122,
+            "id": 10121,
+            "book": "雅各書",
+            "range": "1:19–27"
+          },
+          {
+            "day": 125,
+            "id": 10124,
+            "book": "雅各書",
+            "range": "3:1–12"
+          },
+          {
+            "day": 127,
+            "id": 10126,
+            "book": "雅各書",
+            "range": "4:1–10"
           }
         ],
-        "claim": "詩 148 的天上與地上同聲讚美。第 3 日等候禱告屬應用。給孩子起名後轉向求告。詩 11 和創 6 都有所看見的暴力，基於此為戰亂代禱是今日應用。感恩不排除哀悼。挪亞獻祭後，敘述者寫上帝心裏的話。馬可未寫清早禱告內容。詩 107、拿 1 與門徒的不同反應，詩 66 親自述說。禱告與安靜，嘴唇和心，詩 107 的稱謝與門徒疑問並讀。初次築壇、回到舊壇、詢問、夏甲稱呼和父親代求寫出不同回應。為城求情、為受牽連者代求、寄居地求告與井旁的請求分開。稱謝上帝和請求家人決定都要讀完。家人祝詞、代求、詩集以教導開啟、群體禱告、受造世界的聲音、七次雷聲與新歌。保留未獲安慰的哀求。詩 104 的首尾自勉，父親求助，兩次呼喊，和散那與萬國禱告的殿。把移山放回客西馬尼的祈求旁。長禱告需要察看家產去向，冬天遇險可求，阿爸父的呼喊和詩 22 開頭不可代為消解。祈求、冒稱蒙助、失聲哀哭、立石和許願、稱謝後仍有所求。兩隊是部署也是感恩的見證。求救、與上帝面對面、立柱和哀哭前後相連，晚期飲食條例另辨。",
+        "claim": "詩 148 的天上與地上同聲讚美。第 3 日等候禱告屬應用。給孩子起名後轉向求告。詩 11 和創 6 都有所看見的暴力，基於此為戰亂代禱是今日應用。感恩不排除哀悼。挪亞獻祭後，敘述者寫上帝心裏的話。馬可未寫清早禱告內容。詩 107、拿 1 與門徒的不同反應，詩 66 親自述說。禱告與安靜，嘴唇和心，詩 107 的稱謝與門徒疑問並讀。初次築壇、回到舊壇、詢問、夏甲稱呼和父親代求寫出不同回應。為城求情、為受牽連者代求、寄居地求告與井旁的請求分開。稱謝上帝和請求家人決定都要讀完。家人祝詞、代求、詩集以教導開啟、群體禱告、受造世界的聲音、七次雷聲與新歌。保留未獲安慰的哀求。詩 104 的首尾自勉，父親求助，兩次呼喊，和散那與萬國禱告的殿。把移山放回客西馬尼的祈求旁。長禱告需要察看家產去向，冬天遇險可求，阿爸父的呼喊和詩 22 開頭不可代為消解。祈求、冒稱蒙助、失聲哀哭、立石和許願、稱謝後仍有所求。兩隊是部署也是感恩的見證。求救、與上帝面對面、立柱和哀哭前後相連，晚期飲食條例另辨。求智慧、勒住舌頭、頌讚和妄求同屬一封信。結尾留意禱告的主語。",
         "revisit": [
           {
             "day": 130,
@@ -83980,10 +85733,34 @@
             "id": 63,
             "book": "創世記",
             "range": "創世記 25:27–34、創世記 27:32–38、創世記 28:16–22、創世記 29:21–30、創世記 31:14–16、30、44–52"
+          },
+          {
+            "day": 120,
+            "id": 10119,
+            "book": "雅各書",
+            "range": "全卷"
+          },
+          {
+            "day": 123,
+            "id": 10122,
+            "book": "雅各書",
+            "range": "2:1–13"
+          },
+          {
+            "day": 129,
+            "id": 10128,
+            "book": "雅各書",
+            "range": "5:1–12"
           }
         ],
-        "claim": "約 1:1–5、14 呼應創造開首，道已存在並成肉身。羔羊的血、新約的中保、為我們捨命各有語境。腓 2 賜名是主題比較，彼前 3 明說相應，可 1 則合用引文。愛子受洗與試探，人子赦罪且作安息日的主。門徒問風海聽誰，低加坡里的人親口傳揚。兩聲女兒、兩次分餅與渡海、誰在潔淨食物、外邦婦人和彼得的話，按敘事各有分量。來 7 王兼祭司的比較、加 3 基督與外邦人得福、路 1 天使對馬利亞的話各有對象。沒有顧惜自己的兒子是保羅的措辭。井旁求水在約 4 轉到生命的恩賜，不能由婚事推演。徒 4 引詩 2:1–2，太 21 引詩 8:2。可 4 止風與詩 29 有權柄的主題關係，未認定引用。來 1 引詩 104 對照使者與兒子。可 9 到 12 從聽祂到拒絕兒子，相鄰兩個請求照見跟隨。權柄與不知道那時辰、安葬前受膏、遞餅、交出自己，從我是到這人，復活的是被釘的那一位。同工、捨命與復活。約 1:51 談使者在人子身上來往，保留創 28 離鄉者的應許。各耳板爭論中耶穌論及供養父母，勿把兩個女兒當作違背誡命的例子。",
+        "claim": "約 1:1–5、14 呼應創造開首，道已存在並成肉身。羔羊的血、新約的中保、為我們捨命各有語境。腓 2 賜名是主題比較，彼前 3 明說相應，可 1 則合用引文。愛子受洗與試探，人子赦罪且作安息日的主。門徒問風海聽誰，低加坡里的人親口傳揚。兩聲女兒、兩次分餅與渡海、誰在潔淨食物、外邦婦人和彼得的話，按敘事各有分量。來 7 王兼祭司的比較、加 3 基督與外邦人得福、路 1 天使對馬利亞的話各有對象。沒有顧惜自己的兒子是保羅的措辭。井旁求水在約 4 轉到生命的恩賜，不能由婚事推演。徒 4 引詩 2:1–2，太 21 引詩 8:2。可 4 止風與詩 29 有權柄的主題關係，未認定引用。來 1 引詩 104 對照使者與兒子。可 9 到 12 從聽祂到拒絕兒子，相鄰兩個請求照見跟隨。權柄與不知道那時辰、安葬前受膏、遞餅、交出自己，從我是到這人，復活的是被釘的那一位。同工、捨命與復活。約 1:51 談使者在人子身上來往，保留創 28 離鄉者的應許。各耳板爭論中耶穌論及供養父母，勿把兩個女兒當作違背誡命的例子。從僕人的上款、榮耀的主，到等候主來，注意不同位置的聽者。",
         "revisit": [
+          {
+            "day": 130,
+            "id": 10129,
+            "book": "雅各書",
+            "range": "5:13–20"
+          },
           {
             "day": 197,
             "id": 10196,
@@ -84592,10 +86369,22 @@
             "id": 10100,
             "book": "馬可福音",
             "range": "馬可福音 1:9–15、馬可福音 8:27–38、馬可福音 9:2–10、馬可福音 15:33–41、馬可福音 16:1–8"
+          },
+          {
+            "day": 127,
+            "id": 10126,
+            "book": "雅各書",
+            "range": "4:1–10"
           }
         ],
-        "claim": "創 1:2 風與靈按搭配、處境考慮。1:26 的複數不足以單獨證明三一。創 6:3 我的靈與罕見動詞連用，三譯正文皆用住，尚不足以建立內住的整套教義。創 8:1 風與水退有關。約旦河與五旬節各待正文。聖靈催促和撒但試探不同。褻瀆警告要讀 3:30 的控告。加 3:14 明說因信領受聖靈，屬保羅申論外邦人得福的語境。加 4 的按聖靈生與徒 11 同得恩賜。彼得重述的同行者與聖靈吩咐分開查。徒 4:31 的聖靈充滿與放膽講道。詩 33:6 口中的氣先按詩句平行處理，與詩 104:29–30 另比。詩 104 的牠們的氣和你的靈同詞異詞尾。先辨賜生命和地面更新，再考察聖靈論。大衛被聖靈感動、受審時賜話、羅 8 和加 4 呼叫阿爸父，主語逐段辨明。聖靈在約旦河降下並催往曠野，長結語列方言等記號，沒有為所有人列一張必備清單。",
+        "claim": "創 1:2 風與靈按搭配、處境考慮。1:26 的複數不足以單獨證明三一。創 6:3 我的靈與罕見動詞連用，三譯正文皆用住，尚不足以建立內住的整套教義。創 8:1 風與水退有關。約旦河與五旬節各待正文。聖靈催促和撒但試探不同。褻瀆警告要讀 3:30 的控告。加 3:14 明說因信領受聖靈，屬保羅申論外邦人得福的語境。加 4 的按聖靈生與徒 11 同得恩賜。彼得重述的同行者與聖靈吩咐分開查。徒 4:31 的聖靈充滿與放膽講道。詩 33:6 口中的氣先按詩句平行處理，與詩 104:29–30 另比。詩 104 的牠們的氣和你的靈同詞異詞尾。先辨賜生命和地面更新，再考察聖靈論。大衛被聖靈感動、受審時賜話、羅 8 和加 4 呼叫阿爸父，主語逐段辨明。聖靈在約旦河降下並催往曠野，長結語列方言等記號，沒有為所有人列一張必備清單。雅 4:5 的靈可作主語或賓語。另有文本異讀，這一節不能單獨決定「靈」所指。",
         "revisit": [
+          {
+            "day": 130,
+            "id": 10129,
+            "book": "雅各書",
+            "range": "5:13–20"
+          },
           {
             "day": 137,
             "id": 77,
@@ -84675,7 +86464,7 @@
             "range": "8:1–17"
           }
         ],
-        "question": "對讀賽 42:1、可 1:10–13、太 3–4 和徒 2，天上宣告的對象和聖靈的行動有何差別？"
+        "question": "再核行文與譯註，勿將不同書卷每個 pneuma 自動解作聖靈。"
       },
       {
         "theme": "信心、行為與成聖",
@@ -85027,15 +86816,6 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
-          }
-        ],
-        "claim": "出 16 的信靠表現在按指定的日子保存、拾取和歇工。來 11 以信並論亞伯與以諾，約壹以捨命為愛的準繩。挪亞蒙恩及為義並列。來 11:7 說挪亞信而預備。洪水後存活不能倒推各人信心。回應呼召與回答期限分開。「他們」的信心未數人頭。初受與結果的時間不同。不能以康復量度信心。父母的供養、婦人的話、數字以外的領悟和跟從自己承擔的代價分開。創 15:6 希臘本被動語態和三處直接引用。羅 4 工價與記號，加 3 外邦人，雅 2 信心與行動。信與追問、發笑都留在原有次序。來 6 以起誓勉勵，來 11 談應許與復活，雅 2 談信心同行為。僕人蒙引導仍須分辨。領受引導仍讓當事人回答，喜愛教導與拒絕嘲弄，辨明隱藏的過犯與求攔阻。等候和善用本領並存。不信中的求助、接過一杯水、變賣與跟隨、路上得醫治和信靠中的饒恕。不能用病程衡量信心。寡婦的生活費、警醒所授的權柄、記念美事、睡着、否認、再被召。人的信心不能靠金額或膽量衡量。信與受洗，受責仍蒙差遣，蒙選與行為，信心祝福與拒絕，許願及驗收的界限。求福、祈求時的恐懼、接納和履行責任。雅各家人同心行動並非必然行義。",
-        "revisit": [
-          {
-            "day": 120,
-            "id": 10119,
-            "book": "雅各書",
-            "range": "全卷"
           },
           {
             "day": 121,
@@ -85066,13 +86846,10 @@
             "id": 10125,
             "book": "雅各書",
             "range": "3:13–18"
-          },
-          {
-            "day": 129,
-            "id": 10128,
-            "book": "雅各書",
-            "range": "5:1–12"
-          },
+          }
+        ],
+        "claim": "出 16 的信靠表現在按指定的日子保存、拾取和歇工。來 11 以信並論亞伯與以諾，約壹以捨命為愛的準繩。挪亞蒙恩及為義並列。來 11:7 說挪亞信而預備。洪水後存活不能倒推各人信心。回應呼召與回答期限分開。「他們」的信心未數人頭。初受與結果的時間不同。不能以康復量度信心。父母的供養、婦人的話、數字以外的領悟和跟從自己承擔的代價分開。創 15:6 希臘本被動語態和三處直接引用。羅 4 工價與記號，加 3 外邦人，雅 2 信心與行動。信與追問、發笑都留在原有次序。來 6 以起誓勉勵，來 11 談應許與復活，雅 2 談信心同行為。僕人蒙引導仍須分辨。領受引導仍讓當事人回答，喜愛教導與拒絕嘲弄，辨明隱藏的過犯與求攔阻。等候和善用本領並存。不信中的求助、接過一杯水、變賣與跟隨、路上得醫治和信靠中的饒恕。不能用病程衡量信心。寡婦的生活費、警醒所授的權柄、記念美事、睡着、否認、再被召。人的信心不能靠金額或膽量衡量。信與受洗，受責仍蒙差遣，蒙選與行為，信心祝福與拒絕，許願及驗收的界限。求福、祈求時的恐懼、接納和履行責任。雅各家人同心行動並非必然行義。雅 2 引創 15:6，再看創 22 和喇合。羅 4 論工價、割禮，來 11 看憑信，加 5:6 談藉愛起作用的信。分辨不同的問題和稱義的爭議。",
+        "revisit": [
           {
             "day": 203,
             "id": 10202,
@@ -85128,6 +86905,12 @@
             "range": "1"
           },
           {
+            "day": 352,
+            "id": 10347,
+            "book": "約書亞記",
+            "range": "2"
+          },
+          {
             "day": 494,
             "id": 10487,
             "book": "馬太福音",
@@ -85150,6 +86933,18 @@
             "id": 11175,
             "book": "加拉太書",
             "range": "3:1–14"
+          },
+          {
+            "day": 1178,
+            "id": 11179,
+            "book": "加拉太書",
+            "range": "5:1–15"
+          },
+          {
+            "day": 1284,
+            "id": 11286,
+            "book": "羅馬書",
+            "range": "3:21–31"
           },
           {
             "day": 1285,
@@ -85474,10 +87269,7 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
-          }
-        ],
-        "claim": "雅 3:7–10 以受造樣式約束頌讚與咒詛。使命尚待展開。路得對婆婆的承諾、羅馬信徒受勸、彼得問饒恕、約壹指向有需要的弟兄，各有不同對象。徒 2 各人聽懂，回應不同。彼前 3 直接對受洗者說話。同席、家人、同在和奉差遣。保羅的栽種針對分黨，並非重講馬可的比喻。奉差者仍需接待，招待的人也要吃飯。群體的安排可能阻止人履行孝敬父母的責任。羅 4:9–12 談未受割禮的信徒，與創 17 古代家戶內的男丁、加 3:8 的萬國各自分讀。為城求平安留意控訴者，不把款待當作取得回報的途徑。彼得向質疑者重述出行。詩中的會眾、受威嚇後聚集的信徒與新歌中的我們各有語境。聚會和饑荒不混作一事。圈外奉名行事、孩子、家人與僕役。能使用禱告之地和決定分工的人應回看權力。愛鄰舍、向萬民作證、福音與記念、同桌和同杯、婦女的服事與受託傳話。領受報信到傳講，接待小孩，群體記住少有話語的人，聽工人的呼聲。家人的分配與身體記憶，轉向雅各書中散居會眾的說話、行動與和平。",
-        "revisit": [
+          },
           {
             "day": 120,
             "id": 10119,
@@ -85497,6 +87289,12 @@
             "range": "2:1–13"
           },
           {
+            "day": 124,
+            "id": 10123,
+            "book": "雅各書",
+            "range": "2:14–26"
+          },
+          {
             "day": 125,
             "id": 10124,
             "book": "雅各書",
@@ -85509,10 +87307,37 @@
             "range": "3:13–18"
           },
           {
+            "day": 127,
+            "id": 10126,
+            "book": "雅各書",
+            "range": "4:1–10"
+          },
+          {
+            "day": 128,
+            "id": 10127,
+            "book": "雅各書",
+            "range": "4:11–17"
+          },
+          {
             "day": 129,
             "id": 10128,
             "book": "雅各書",
             "range": "5:1–12"
+          }
+        ],
+        "claim": "雅 3:7–10 以受造樣式約束頌讚與咒詛。使命尚待展開。路得對婆婆的承諾、羅馬信徒受勸、彼得問饒恕、約壹指向有需要的弟兄，各有不同對象。徒 2 各人聽懂，回應不同。彼前 3 直接對受洗者說話。同席、家人、同在和奉差遣。保羅的栽種針對分黨，並非重講馬可的比喻。奉差者仍需接待，招待的人也要吃飯。群體的安排可能阻止人履行孝敬父母的責任。羅 4:9–12 談未受割禮的信徒，與創 17 古代家戶內的男丁、加 3:8 的萬國各自分讀。為城求平安留意控訴者，不把款待當作取得回報的途徑。彼得向質疑者重述出行。詩中的會眾、受威嚇後聚集的信徒與新歌中的我們各有語境。聚會和饑荒不混作一事。圈外奉名行事、孩子、家人與僕役。能使用禱告之地和決定分工的人應回看權力。愛鄰舍、向萬民作證、福音與記念、同桌和同杯、婦女的服事與受託傳話。領受報信到傳講，接待小孩，群體記住少有話語的人，聽工人的呼聲。家人的分配與身體記憶，轉向雅各書中散居會眾的說話、行動與和平。信寫給散在各處的人，從引座到衣食、從教師到收割者，群體中有不同的人在聆聽。",
+        "revisit": [
+          {
+            "day": 130,
+            "id": 10129,
+            "book": "雅各書",
+            "range": "5:13–20"
+          },
+          {
+            "day": 131,
+            "id": 71,
+            "book": "創世記",
+            "range": "37:1–11"
           },
           {
             "day": 175,
@@ -85807,10 +87632,34 @@
             "id": 10100,
             "book": "馬可福音",
             "range": "馬可福音 1:9–15、馬可福音 8:27–38、馬可福音 9:2–10、馬可福音 15:33–41、馬可福音 16:1–8"
+          },
+          {
+            "day": 121,
+            "id": 10120,
+            "book": "雅各書",
+            "range": "1:1–18"
+          },
+          {
+            "day": 123,
+            "id": 10122,
+            "book": "雅各書",
+            "range": "2:1–13"
+          },
+          {
+            "day": 129,
+            "id": 10128,
+            "book": "雅各書",
+            "range": "5:1–12"
           }
         ],
-        "claim": "世代延續、以諾被取去、城中生命樹是不同圖像。不可用家譜異例代替復活教導。農時延續有大地存留的時間範圍。彼前 3 的盼望連於基督復活。日子將到和收割的語境不同。珥 3 列國審判可聽作回聲，非直接應驗。可 8:38 人子來臨的判斷與 9:1 看見國度帶能力臨到相連，留待跨段復核。路 17 將羅得的妻子放在人子顯現的警告，沒有代她說出動機。來 11 談復活的可能。來 2 的將來世界與尚未看見，林前 15 的萬物順服與死亡之終，啟 2 寫給教會的應許。地面得更新、山上下來暫不宣講、今世與來世、從摩西答復活。上帝與死者的關係和使人復活之論證要分清。區分但以理書與聖殿危機，保留這世代的難處。主餐中的將來、審問中的雲、空墓的盼望和抄本範圍有別。比對見證的順序。教會早期引用與最初成書分查，不拿危險試驗或未及受洗的個案判人結局。",
+        "claim": "世代延續、以諾被取去、城中生命樹是不同圖像。不可用家譜異例代替復活教導。農時延續有大地存留的時間範圍。彼前 3 的盼望連於基督復活。日子將到和收割的語境不同。珥 3 列國審判可聽作回聲，非直接應驗。可 8:38 人子來臨的判斷與 9:1 看見國度帶能力臨到相連，留待跨段復核。路 17 將羅得的妻子放在人子顯現的警告，沒有代她說出動機。來 11 談復活的可能。來 2 的將來世界與尚未看見，林前 15 的萬物順服與死亡之終，啟 2 寫給教會的應許。地面得更新、山上下來暫不宣講、今世與來世、從摩西答復活。上帝與死者的關係和使人復活之論證要分清。區分但以理書與聖殿危機，保留這世代的難處。主餐中的將來、審問中的雲、空墓的盼望和抄本範圍有別。比對見證的順序。教會早期引用與最初成書分查，不拿危險試驗或未及受洗的個案判人結局。生命冠冕、承受國度、主來與審判者近在門前各有勸勉對象。不可用來要求人容忍欠薪。",
         "revisit": [
+          {
+            "day": 130,
+            "id": 10129,
+            "book": "雅各書",
+            "range": "5:13–20"
+          },
           {
             "day": 199,
             "id": 10198,
@@ -86661,6 +88510,66 @@
         "passages": "創 25、27、32–37／申 32／箴 25／羅 12／雅 3",
         "relation": "明引、沿用與主題過渡",
         "scope": "保羅先論伸冤再引餵敵，箴言希臘頁在 27:7–8，至頭上為止。和平勸勉不要求受傷者接觸侵害者。"
+      },
+      {
+        "id": 10119,
+        "passages": "創 25、34、37／雅 1–5／加 1",
+        "relation": "閱讀編排與作者問題",
+        "scope": "受信群、年代有不同理解。同心與智慧留給第 126 日，偏愛與長袍留給第 131 日。"
+      },
+      {
+        "id": 10120,
+        "passages": "賽 40／彼前 1",
+        "relation": "經文呼應與較長引文",
+        "scope": "草的花對田野的花。彼前延至神長存的道。"
+      },
+      {
+        "id": 10121,
+        "passages": "申 10／太 7",
+        "relation": "倫理呼應與比喻對讀",
+        "scope": "申命記還提到寄居者。磐石上的房子和鏡子有不同動作。"
+      },
+      {
+        "id": 10122,
+        "passages": "創 25／出 20／利 19",
+        "relation": "手帳對讀、明引與列舉",
+        "scope": "Swete 的出 20 姦淫與殺人中間尚有偷盜。利 19:15 不偏待與第 18 節同讀。"
+      },
+      {
+        "id": 10123,
+        "passages": "創 15、22／書 2／羅 3、4／加 5／來 11",
+        "relation": "明引和不同論證",
+        "scope": "希伯來文主動，古希臘譯文和兩處引文被動。保留稱義的解讀分歧。"
+      },
+      {
+        "id": 10124,
+        "passages": "創 1、9／雅 1",
+        "relation": "創造語彙及書內重拾",
+        "scope": "創 1:26 用樣式與形像，創 9:6 用形像。受造身分在咒詛時仍然成立。"
+      },
+      {
+        "id": 10125,
+        "passages": "創 34／雅 1／太 5",
+        "relation": "讀者回顧、主題呼應",
+        "scope": "公義果子的播種者與受益者有不同解法。促進和平不等於共同排斥他人。"
+      },
+      {
+        "id": 10126,
+        "passages": "箴 3／雅 4／彼前 5",
+        "relation": "未明來源與可辨認的引文",
+        "scope": "雅 4:5 沒有公認逐字出處。4:6 和彼前 5:5 用神，Swete 用主。"
+      },
+      {
+        "id": 10127,
+        "passages": "利 19／箴 27／路 12",
+        "relation": "法律、智慧勸戒和比喻的關聯",
+        "scope": "希臘網頁 28:16–17，對應中文 27:1–2。說主若願意不保證成功。"
+      },
+      {
+        "id": 10128,
+        "passages": "創 30／申 24／伯 3、42／太 5",
+        "relation": "薪酬主題、律法回聲、舉例和教導平行",
+        "scope": "申 24 不讓日落，雅 5 已蒙聽見。約伯代求與希臘文本補語。起誓禁令的不同結語。"
       }
     ]
   }
