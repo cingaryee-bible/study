@@ -25,7 +25,7 @@ for(const d of batch){
  for(const [j,[name,url]] of l.sources.entries()){
   assert(url.startsWith('https://')&&(html.includes('data-a="ref:'+(j+1)+'"')||d.id>=20000&&html.includes(esc(url))),d.day+' '+url)
  }
- for(const v of [...l.readings,l.parallel,l.further].filter(Boolean))assert(html.includes('312/'+v[1].replace('/','.')+'.CSBT'),d.day+' '+v)
+ for(const v of [...l.readings,l.parallel,l.further].filter(Boolean))assert(html.includes(scripture(v)),d.day+' '+v)
  assert.equal(legIndex(ix),d.segment+2)
  assert.equal(ix,160+d.segment-35)
  assert(rewards[trailCompanion(l)][0].endsWith('旅伴'))

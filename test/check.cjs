@@ -28,21 +28,22 @@ for(const l of items){
 assert.equal(chapters.reduce((x,y)=>x+y),1533)
 state.start=shift(today,-5)
 assert.equal(missed().length,5)
-state.done[5]=today;assert.deepEqual(unlock(),[0]);delete state.done[5];assert.deepEqual(unlock(),[]);assert(got(0))
+state.done[5]=today;assert.deepEqual(unlock(),[]);assert(!got(0));delete state.done[5]
+state.done[8]=today;assert.deepEqual(unlock(),[1]);delete state.done[8];assert.deepEqual(unlock(),[]);assert(got(1))
 state.done[2]=today;state.done[3]=today;state.skip=[2,3];assert.equal(at(shift(state.start,1)).id,4)
 for(const l of [...items].reverse()){state.done[l.id]=today;unlock()}
-assert(rewards.slice(0,14).every((_,i)=>got(i)))
-assert.equal(albumCount(),1);assert.equal(state.medals.length,10)
+assert(rewards.slice(0,14).every((_,i)=>got(i)===(i!==0&&i!==13)))
+assert.equal(albumCount(),1);assert.equal(state.medals.length,0)
 assert(nextGift().includes('尚欠'))
 for(const l of all)state.done[l.id]=today
 unlock()
-assert.equal(state.prizes.length,rewards.length)
+assert.equal(state.prizes.length,rewards.length-2)
 assert.equal(nextGift(),'')
 for(let i=0;i<rewards.length;i++)assert(!/undefined/.test(drawGift(i)))
 state.notes[1]={lines:['甲','','',''],time:1}
 const v=validate(JSON.parse(JSON.stringify(state)));v.notes[1].lines[0]='乙'
 assert(merge(v));assert(state.notes[1].lines[0].includes('甲')&&state.notes[1].lines[0].includes('乙'))
-assert(home().includes('95 / 95'));assert(library().includes('創世記'));assert(journey().includes('我的旅程'));assert(bag().includes('星空下的旅人'))
+assert(home().includes('95 / 95'));assert(library().includes('創世記'));assert(journey().includes('我的旅程'));assert(!/星空下的旅人|特別印章|創世記單元印記/.test(bag()))
 assert(!journal().includes('閱讀紀錄'))
 assert.equal((journal().match(/data-a="notesTab:/g)||[]).length,2)
 assert(entries('甲').includes('edit:1'))

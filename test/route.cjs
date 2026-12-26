@@ -25,12 +25,30 @@ for(const [j,s] of route.segments.entries()){
  assert(all.slice(s.start-1,s.end).every(x=>x.segment===j))
  if(![22,47].includes(j))assert.equal(Math.floor((s.start-1)/365),Math.floor((s.end-1)/365))
 }
+// Test verse precision independently of the link builder, including chapter-only links.
+const lastVerse=new Map(all.flatMap(d=>d.refs.map(r=>[r[1],r[4]])))
+function checkPassage(html,path,ref,versions,day){
+ const m=ref.match(/:([0-9–、-]+)$/)
+ const verses=m?m[1].replaceAll('–','-').replaceAll('、',','):ref==='腓利門書 15–17'?'15-17':''
+ const suffix=verses&&verses!=='1-'+lastVerse.get(path)?'.'+encodeURIComponent(verses):''
+ for(const id of versions){
+  const end=id==='312'?'CSBT':id==='40'?'CNV':encodeURIComponent('和合本2010 - 神版')
+  assert(html.includes('bible/'+id+'/'+path.replace('/','.')+suffix+'.'+end+'"'),'verse link Day '+day+' '+ref+' '+id)
+ }
+}
 let chapters=new Map(),total=0
 for(const [i,l] of all.entries()){
  selected=l.id
  assert.equal(l.day,i+1)
  assert.equal(dayOf(l.id),i+1)
  const html=article()
+ const study=lesson(l.id)
+ for(const [label,path] of [...study.readings,study.parallel,study.further].filter(Boolean)){
+  if(label==='創世記 1:31–2:3'){
+   checkPassage(html,'GEN/1','1:31',['312'],l.day)
+   checkPassage(html,'GEN/2','2:1–3',['312'],l.day)
+  }else checkPassage(html,path,label,['312'],l.day)
+ }
  assert(!/回應詩歌|聽歌詞，回到經文|youtube|youtu[.]be|<iframe|id="player"/i.test(html),'music on day '+l.day)
  assert(!/undefined|NaN|\\[object Object\\]/.test(html),'render '+l.day)
  assert(html.includes('禱告')&&html.includes('完成今日研讀'))
@@ -48,6 +66,9 @@ for(const [i,l] of all.entries()){
    assert(comp.includes(ref),'comparison label '+l.day)
    for(const v of ['312','2625','40'])assert(comp.includes('bible/'+v+'/'+code+'.'+ref.split(':')[0]+'.'),'comparison link '+l.day+' '+ref)
   }
+  for(const ref of full.compareGroups?.map(g=>g.ref)||refs){
+   checkPassage(comp,code+'/'+ref.split(':')[0],ref,['312','2625','40'],l.day)
+  }
   if(i&&![155,175,553].includes(l.day))assert.notEqual(full.image[0],lesson(all[i-1].id).image[0],'repeat image '+l.day)
  }
  if(l.gen){
@@ -63,7 +84,7 @@ for(const [i,l] of all.entries()){
    }
  }else if(!l.refs.length)assert(l.review||topics[l.title]||l.kind==="歷史文化專題"&&lesson(l.id).sections.length===2,l.name)
  for(const [,k,a,b,end] of l.refs){
-  assert(html.includes('312/'+k.replace('/','.')+'.CSBT'),k)
+  checkPassage(html,k,'chapter:'+(a===b?a:a+'-'+b),['312'],l.day)
   assert.equal((chapters.get(k)?.b||0)+1,a,k)
   assert(a<=b&&b<=end);chapters.set(k,{b,end});total+=b-a+1
  }
