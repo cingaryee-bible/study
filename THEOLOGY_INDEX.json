@@ -64291,7 +64291,7 @@
       "book": "約書亞記",
       "day": 360,
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "range": "11、12",
       "focus": [
         "11:20",
@@ -64310,11 +64310,13 @@
       "arguments": [
         "明日與許多日子",
         "建築、戰利品和人",
-        "三十一只計河西"
+        "三十一只計河西",
+        "拆開誤黏的兩段，加入 Bechar 與 Collins 的研究，辨別遺址、書 11 和士 4。以戰馬和土地重寫靈修。"
       ],
       "connections": [
         "書 1、9、10、13–17",
-        "申 3"
+        "申 3",
+        "士 4:2、23–24"
       ],
       "debates": [
         "使心硬的目的",
@@ -64322,7 +64324,7 @@
         "王敗與居民未離"
       ],
       "applications": [
-        "結案與安頓的分別"
+        "戰後土地、牲畜與生計"
       ],
       "words": [
         [
@@ -64424,6 +64426,16 @@
           "Enter the Bible · 分地記載中的未得之地",
           "https://enterthebible.org/passage/joshua-13-21-distribution-of-the-land/",
           "研究及註釋"
+        ],
+        [
+          "Shlomit Bechar · Hazor’s Standing Stones: What Do They Commemorate?，夏瑣遺址與兩則敘事",
+          "https://thetorah.com/article/hazors-standing-stones-what-do-they-commemorate",
+          "考古研究"
+        ],
+        [
+          "John J. Collins · A Short Introduction to the Hebrew Bible，Joshua，頁 124–125，夏瑣與征服地點",
+          "https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-Joshua.pdf#page=10",
+          "歷史研究"
         ]
       ],
       "compareGroups": [
@@ -64457,7 +64469,8 @@
           ],
           "explanation": "《中文標準譯本》的提爾撒，就是《和合本修訂版》的得撒。希伯來文先寫得撒王，跟着一個 אֶחָד（ʾeḥāḏ，一）。下一次出現「一」已經在總數三十一裏。第 6 節河東的兩位王沒有算進去。[6][7][8][9][13]"
         }
-      ]
+      ],
+      "secondReview": "拆開誤黏的兩段，加入 Bechar 與 Collins 的研究，辨別遺址、書 11 和士 4。以戰馬和土地重寫靈修。"
     },
     "10356": {
       "id": 10356,
@@ -64617,7 +64630,7 @@
       "book": "約書亞記",
       "day": 362,
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "15",
       "focus": [
         "15:18",
@@ -64636,7 +64649,8 @@
       ],
       "arguments": [
         "北界到家中的泉",
-        "父女兩次請求"
+        "父女兩次請求",
+        "分清北界與押撒的水泉，讀低地、山區、曠野及「女子們」這個地理比喻。補全 15:19 短語。"
       ],
       "connections": [
         "書 7、12、14",
@@ -64698,7 +64712,7 @@
           "經文與旁註"
         ],
         [
-          "NET Bible · Joshua 15，註 19、20、23，代詞、禮物及城數",
+          "NET Bible · Joshua 15，15:18–19、32–33、45，代詞、禮物、城數與附屬聚落",
           "https://www.biblegateway.com/passage/?search=Joshua%2015&version=NET",
           "翻譯與研讀註釋"
         ],
@@ -64736,13 +64750,14 @@
           "ref": "15:19",
           "question": "父親給的是地，還是把人安置在某地？",
           "phrases": [
-            "把**南地**",
+            "把**南地**給了我",
             "把**我安置**在尼革夫地",
             "把**南地**給了我"
           ],
           "explanation": "《中文標準譯本》和《新譯本》突出所得的地。《和合本修訂版》讓我們聽見動詞末尾的「我」，她本人要在那裏過日子。回看 7、9 節的水泉，這時會多想到一個問題，住在地界之內的人到哪裏取水？[1][2][3][4][7]"
         }
-      ]
+      ],
+      "secondReview": "分清北界與押撒的水泉，讀低地、山區、曠野及「女子們」這個地理比喻。補全 15:19 短語。"
     },
     "10358": {
       "id": 10358,
@@ -65058,7 +65073,7 @@
       "book": "約書亞記",
       "day": 365,
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "range": "19",
       "focus": [
         "19:9",
@@ -65078,7 +65093,8 @@
       ],
       "arguments": [
         "第二至七籤",
-        "第 49、51 節兩次完成"
+        "第 49、51 節兩次完成",
+        "以伊弗他‧伊勒谷、約旦河和夏瑣讀第三至六籤，改第 363 日回指與跨年次序。"
       ],
       "connections": [
         "書 14–15、17–18、21、24",
@@ -65198,7 +65214,8 @@
           ],
           "explanation": "原文說到他曾求取的城。把前後兩句一起讀，耶和華的指示、約書亞自己的意願、以色列人把城給他的行動，都留在這個交代裏。[1][2][3][4]"
         }
-      ]
+      ],
+      "secondReview": "以伊弗他‧伊勒谷、約旦河和夏瑣讀第三至六籤，改第 363 日回指與跨年次序。"
     },
     "10361": {
       "id": 10361,
