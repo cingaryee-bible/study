@@ -41244,6 +41244,389 @@
           "explanation": "《新譯本》把這一次的長久效力寫了出來。再看「自己」兩字。前半節是其他大祭司要先為自己的罪獻祭，後半節卻是耶穌將自己獻上。4:15 已說祂沒有犯罪，所以「把這事成全了」不能解作祂也替自己的罪獻了一次祭。[1][2][3][4][6][12]"
         }
       ]
+    },
+    "10243": {
+      "id": 10243,
+      "book": "希伯來書",
+      "day": 245,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "8",
+      "focus": [
+        "8:5",
+        "8:8",
+        "8:9"
+      ],
+      "passage": "來 8:1–13",
+      "themes": [
+        "天上事奉",
+        "新約中保",
+        "認識與赦免"
+      ],
+      "history": [
+        "燈臺樣式與山上指示，拉結哭泣與流散者歸回。",
+        "書信習字板和教師紅筆。"
+      ],
+      "arguments": [
+        "由事奉到更美之約再到應許。",
+        "以色列家和猶大家先聽見，指責與赦免並存。",
+        "從新字推論首約變舊。"
+      ],
+      "connections": [
+        [
+          "出 25:31–40",
+          "樣式和影子。"
+        ],
+        [
+          "耶 31:27–37、希臘本 38:32",
+          "丈夫與不理會。"
+        ],
+        [
+          "來 10:16–17",
+          "再次引述。"
+        ]
+      ],
+      "debates": [
+        "8:8 代詞格異讀。",
+        "首約變舊不指民族消失，不能單憑接近定年。"
+      ],
+      "applications": [
+        "保留應許的對象，用卡背說出曾經失信之人的故事。"
+      ],
+      "words": [
+        [
+          "μεσίτης",
+          "mesitēs",
+          "中保",
+          "來 8:6",
+          "7:22 關心誰為這約作保。這裏換了名詞，先講耶穌在聖所的事奉，再說祂在上帝與立約的子民之間作中保。若問立約雙方怎樣相屬，請看第 10 節「我要作他們的神」之後，還有誰要作誰的子民。[2][4][6]"
+        ],
+        [
+          "οὐ μὴ μνησθῶ",
+          "ou mē mnēsthō",
+          "我絕不再記得",
+          "來 8:12",
+          "兩個否定詞跟這個動詞連用，表達斷然的否定。上半句剛說寬恕，下半句的「不再記得」便有了着落。上帝知道他們的過犯，卻應許不再追究。在 10:16–17，講員會又一次把寫在心上和不再記得放在一起。[4][11][14]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544319/1213731/main-image",
+          "古埃及學徒抄寫書信的木板，黑字之間有紅色改筆",
+          "抄寫範信的木板｜埃及，約公元前 1981–1802 年，木、石膏底料及顏料",
+          "The Met · 28.9.4 · Edward S. Harkness 捐贈，1928 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/544319",
+          "館方把紅字辨認為教師的批改。這是另一個時代的習字板，借來想像書寫。來 8:10 最令人意外的，會是書寫的地方，還是親自動筆的那一位？"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 來 8 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.8.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 8 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.8.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 8 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.8.CNV",
+          "譯本對讀"
+        ],
+        [
+          "SBL Greek New Testament（Michael W. Holmes 編）與 MorphGNT 詞形標註 · ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+          "原文與詞形"
+        ],
+        [
+          "NET Bible 譯者 · 來 8 翻譯及經文註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+8&version=NET",
+          "翻譯及文本研究"
+        ],
+        [
+          "NABRE 編者 · 來 8 經文及節註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+8&version=NABRE",
+          "釋經註釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 詩 110:1、4",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.110.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 25:31–40",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.25.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "H. B. Swete 編 · 出 25:40 原句",
+          "https://biblehub.com/sepd/exodus/25.htm",
+          "古希臘譯本"
+        ],
+        [
+          "《和合本修訂版》神版 · 耶 31:15–17、27–37",
+          "https://www.bible.com/zh-TW/bible/2625/JER.31.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "A. Rahlfs 編 · 耶 38:31–34，對應希伯來文本 31:31–34",
+          "https://openscriptorium.org/rahlfs-lxx/jeremiah-lxx/38",
+          "古希臘譯本"
+        ],
+        [
+          "Bible Hub · 耶 31:32，動詞及人稱",
+          "https://biblehub.com/text/jeremiah/31-32.htm",
+          "希伯來文"
+        ],
+        [
+          "John Paul Heil · Hebrews: Chiastic Structures and Audience Response，頁 205–209，律法、子民和兩個約",
+          "https://www.sbl-site.org/wp-content/uploads/2024/12/cbqms46.pdf#page=219",
+          "CBQMS 46"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 10:16–17",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.10.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "The Metropolitan Museum of Art · Writing board，28.9.4",
+          "https://www.metmuseum.org/art/collection/search/544319",
+          "館藏及圖像"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:5",
+          "question": "地上所見，怎樣讓人認識天上的事？",
+          "phrases": [
+            "**模型和影子**",
+            "**樣式和影像**",
+            "**副本和影像**"
+          ],
+          "explanation": "原文是 ὑποδείγματι καὶ σκιᾷ（hypodeigmati kai skia）。「副本」凸顯有所依據，「影子」提醒人仍有分別。NET 譯註特別提醒，第一個詞也有指示、展示的作用。回到出 25:40，誰吩咐摩西謹慎照樣式造呢？若沒有地上這座會幕，我們又怎麼知道講員所說的事奉是甚麼意思？[1][2][3][4][5][8]"
+        },
+        {
+          "ref": "8:8",
+          "question": "上帝指責誰？",
+          "phrases": [
+            "因為神**指責說**",
+            "所以神**指責他們說**",
+            "可是神**指責他們**"
+          ],
+          "explanation": "《中文標準譯本》沒有明寫指責的對象。SBL 希臘文本作 αὐτούς（autous，他們），直接受指責的是人。另有古抄本作 αὐτοῖς（autois），也可能連着「說」，即向他們說。不能單憑中文反推譯者選了哪份抄本。讀第 7–9 節，前約有其限制，百姓也確實沒有守約，兩點都在段落裏。[1][2][3][4][5]"
+        },
+        {
+          "ref": "8:9",
+          "question": "為何翻回耶 31:32，找不到「不理他們」？",
+          "phrases": [
+            "我就**不理他們**",
+            "所以我也**不理他們**",
+            "我就**不理會他們**"
+          ],
+          "explanation": "耶 31:32 的希伯來文 בָּעַלְתִּי（bāʿaltî），《和合本修訂版》譯「我雖作他們的丈夫」。古希臘譯本在耶 38:32 卻有 ἠμέλησα αὐτῶν（ēmelēsa autōn，我沒有理會他們）。來 8:9 這幾個字跟希臘譯本相同。這分別早於三個中文譯本，不能據此說講員自己把丈夫改成了不理會。[1][2][3][4][6][10][11][12]"
+        }
+      ]
+    },
+    "10244": {
+      "id": 10244,
+      "book": "希伯來書",
+      "day": 246,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "9:1–14",
+      "focus": [
+        "9:4",
+        "9:11",
+        "9:14"
+      ],
+      "passage": "來 9:1–14",
+      "themes": [
+        "敬拜與良心",
+        "潔淨與事奉",
+        "永遠的救贖"
+      ],
+      "history": [
+        "供餅的行或堆，香壇與香爐，法櫃前與櫃中。",
+        "紅母牛灰另屬民 19。"
+      ],
+      "arguments": [
+        "第一層出入與第二層限制。",
+        "尚且到何況。",
+        "第九節敬拜的人到十四節我們事奉。"
+      ],
+      "connections": [
+        [
+          "出 30:6、利 16:11–17",
+          "幔子與香。"
+        ],
+        [
+          "出 16:34、民 17:10、王上 8:9",
+          "器具的位置仍有差異。"
+        ],
+        [
+          "來 6:1",
+          "致死的行為。"
+        ]
+      ],
+      "debates": [
+        "永遠的靈兩說，已來或將來、我們或你們異文。",
+        "禮儀不潔與道德過失分開。"
+      ],
+      "applications": [
+        "群組公開傷害需要更正，不強迫對方即時和解。"
+      ],
+      "words": [
+        [
+          "θυμιατήριον",
+          "thymiatērion",
+          "燒香的器具，這裏譯作香壇",
+          "來 9:4",
+          "這個字說到燒香所用的器具。若想到利 16:12，讀者也許會想到手提的香爐。這裏卻列在包金的約櫃旁，三譯都理解為金香壇。另要留意句法。第 2 節說「在其中」，第 4 節用「有」。後者容許從禮儀上的關聯去想，卻不足以證明講員心中的位置跟出 30 章完全一樣。[4][6][10][15]"
+        ],
+        [
+          "λατρεύειν",
+          "latreuein",
+          "敬拜，事奉",
+          "來 9:14",
+          "第 9 節稱那個人為「敬拜的人」，到第 14 節，同一個動詞用在表示目的的短語裏。講員一直沒有忘記那個站在外面的人。現在，他的良心得潔淨，為要事奉永生的上帝。回頭看第 1 節，從哪一個關於敬拜的問題起步，走到這裏？[2][4][16]"
+        ]
+      ],
+      "images": [
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tafel_der_Toonbroden%2C_RP-P-OB-44.154.jpg/960px-Tafel_der_Toonbroden%2C_RP-P-OB-44.154.jpg",
+          "後世版畫中的供桌，桌上分兩疊放餅，一人在旁伸手整理",
+          "《陳設餅桌》｜佚名，據 Jan Luyken 版畫，1683–1762 年，紙本蝕刻",
+          "Rijksmuseum · RP-P-OB-44.154 · 公有領域，圖源 Wikimedia Commons",
+          "https://commons.wikimedia.org/wiki/File%3ATafel_der_Toonbroden%2C_RP-P-OB-44.154.jpg",
+          "畫家把供餅疊起來。翻到利 24:6 的旁註，找找他選擇了哪一種讀法。來 9:2 只交代供桌在哪裏，沒有說餅要怎樣排列。"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 來 9 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.9.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 9 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.9.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 9 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.9.CNV",
+          "譯本對讀"
+        ],
+        [
+          "SBL Greek New Testament（Michael W. Holmes 編）與 MorphGNT 詞形標註 · ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+          "原文與詞形"
+        ],
+        [
+          "NET Bible 譯者 · 來 9 翻譯及經文註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+9&version=NET",
+          "翻譯及文本研究"
+        ],
+        [
+          "NABRE 編者 · 來 9 經文及節註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+9&version=NABRE",
+          "釋經註釋"
+        ],
+        [
+          "Rijksmuseum · Tafel der Toonbroden，RP-P-OB-44.154，館藏轉載及圖檔",
+          "https://commons.wikimedia.org/wiki/File%3ATafel_der_Toonbroden%2C_RP-P-OB-44.154.jpg",
+          "館藏及圖像"
+        ],
+        [
+          "《和合本修訂版》神版 · 利 24:5–9",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.24.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 30:6–8",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.30.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 利 16:11–17、34",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.16.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 25:16–22",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.25.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 16:33–34",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.16.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 民 17:10",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.17.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 王上 8:9",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.8.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "John Paul Heil · Hebrews: Chiastic Structures and Audience Response，頁 215–224，香壇、約櫃與敬拜者",
+          "https://www.sbl-site.org/wp-content/uploads/2024/12/cbqms46.pdf#page=229",
+          "CBQMS 46"
+        ],
+        [
+          "John Paul Heil · Hebrews: Chiastic Structures and Audience Response，頁 232–234，永遠的靈及敬拜",
+          "https://www.sbl-site.org/wp-content/uploads/2024/12/cbqms46.pdf#page=246",
+          "CBQMS 46"
+        ],
+        [
+          "《和合本修訂版》神版 · 民 19:2、9、11–19",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.19.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 6:1",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.6.RCUV",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "9:4",
+          "question": "三譯怎樣把香壇和至聖所連在一起？",
+          "phrases": [
+            "**裡面有**金香壇",
+            "**有**金香壇",
+            "**裡面有**金香壇"
+          ],
+          "explanation": "原文 ἔχουσα（echousa，有）接續上節的帳幕。《中文標準譯本》和《新譯本》把讀者帶到裏面。《和合本修訂版》只寫「有」。這分別值得記下。再往下讀到約櫃，原文才換成「在其中」。兩處的空間感有多明確，可以分開衡量。[1][2][3][4][5]"
+        },
+        {
+          "ref": "9:11",
+          "question": "美好的事在甚麼時候來？",
+          "phrases": [
+            "**已經發生**的美善之事",
+            "**已實現**的美事",
+            "**已經實現**的美好事物"
+          ],
+          "explanation": "《中文標準譯本》旁註另有「將要來臨的」讀法。三譯正文和 SBL 希臘文本都讀作已經發生。要知道甚麼已經實現，請連着讀下節基督已進入、已取得的事。讀到第 28 節，仍有等候祂的人。[1][2][3][4][6]"
+        },
+        {
+          "ref": "9:14",
+          "question": "「永遠的靈」是指誰？",
+          "phrases": [
+            "藉著**永恆的聖靈**",
+            "藉着**永遠的靈**",
+            "藉著**永遠的靈**"
+          ],
+          "explanation": "《中文標準譯本》正文指明是聖靈，旁註交代原文沒有「聖」字。第 8 節提過聖靈，Heil 也讀成聖靈幫助基督獻上自己。NABRE 註釋則聯想到 7:16，理解為復活基督不能毀壞的生命。原句不容易單憑字面定案。兩種讀法下，獻上自己的都是基督，接受這獻上的是上帝。[1][2][3][4][6][16]"
+        }
+      ]
     }
   }
 }
