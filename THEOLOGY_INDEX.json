@@ -21253,24 +21253,30 @@
       "day": 81,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "9:1–29",
       "passage": "可 9:1–29",
       "focus": [
-        "9:7、24、29"
+        "9:1",
+        "9:7",
+        "9:22",
+        "9:24",
+        "9:29"
       ],
       "words": [
-        [
-          "βοήθει",
-          "boēthei",
-          "可 9:24",
-          "求你幫助"
-        ],
         [
           "ἀκούετε αὐτοῦ",
           "akouete autou",
           "可 9:7",
-          "你們要聽從祂"
+          "你們要聽從祂",
+          "ἀκούετε 在這裏是第二人稱複數命令，三人同聽。[10]這次稱愛子用第三人稱，跟 1:11 直接向兒子說話不同。想起 8:32，彼得最難聽下去的是愛子說的哪一件事？[5]"
+        ],
+        [
+          "βοήθει",
+          "boēthei",
+          "可 9:24",
+          "求你幫助",
+          "第 22 節用 βοήθησον（boēthēson），第 24 節換成 βοήθει，兩個都是第二人稱單數命令式，在這裏用來向耶穌懇求。[10]父親剛才求耶穌幫助「我們」，這一刻連自己的不信也帶來求助。原文把「我信」和「不信」放在同一聲呼喊裏，讀者不必替父親刪去其中一半。[1][4][5]"
         ]
       ],
       "themes": [
@@ -21284,7 +21290,8 @@
         "9:1 說到有人未死以前會看見神的國帶着權能來到",
         "承詩 2、29 與可 8:38，對照 NET、NABRE 的國度解讀，撤去門徒心理推斷。",
         "9:6 單數指彼得，和修作棚。明示剛讀完詩篇選讀。",
-        "分句交代彼得與三人。"
+        "分句交代彼得與三人。",
+        "聽愛子，父親也求幫助。"
       ],
       "connections": [
         [
@@ -21294,14 +21301,18 @@
         [
           "詩篇 13:1–6",
           "詩人怎樣把「要到幾時」和信靠放在同一首祈禱詩裏？"
+        ],
+        [
+          "詩 2、29／出 24／申 18／可 8–9／路 9",
+          "申 18 的聽從可作呼應，路加交代談話內容。"
         ]
       ],
       "debates": [
         "9:1 顯榮與榮耀來臨的讀法，9:29 禁食異讀"
       ],
       "applications": [
-        "整句禱告都可以留下",
-        "留兩分鐘，寫一句仍有矛盾的禱告。若今天有人向你訴苦，讓他把話說完，毋須替他補上一句樂觀的結語。"
+        "對家人病情沒有把握",
+        "用一句話容納信和不信"
       ],
       "images": [
         {
@@ -21316,74 +21327,223 @@
         {
           "number": 1,
           "label": "《中文標準譯本》 · 馬可福音第 9 章，正文及註腳",
-          "url": "https://wd.bible/bible/mrk.9.csbt"
+          "url": "https://wd.bible/bible/mrk.9.csbt",
+          "details": []
         },
         {
           "number": 2,
           "label": "USCCB · 馬可福音第 9 章，經文與註釋",
-          "url": "https://bible.usccb.org/bible/mark/9"
+          "url": "https://bible.usccb.org/bible/mark/9",
+          "details": []
         },
         {
           "number": 3,
           "label": "《中文標準譯本》 · 出埃及記 24:12–18",
-          "url": "https://wd.bible/bible/exo.24.csbt"
+          "url": "https://wd.bible/bible/exo.24.csbt",
+          "details": []
         },
         {
           "number": 4,
           "label": "Bible Hub · 可 9:24 希臘文逐詞及形態對照",
-          "url": "https://biblehub.com/interlinear/mark/9-24.htm"
+          "url": "https://biblehub.com/interlinear/mark/9-24.htm",
+          "details": []
         },
         {
           "number": 5,
           "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
-          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 6,
           "label": "《中文標準譯本》可 9，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/312/MRK.9.CSBT"
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.9.CSBT",
+          "details": []
         },
         {
           "number": 7,
           "label": "《和合本修訂版（神版）》可 9，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
         },
         {
           "number": 8,
           "label": "《新譯本》可 9，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/40/MRK.9.CNV"
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.9.CNV",
+          "details": []
         },
         {
           "number": 9,
           "label": "NET Bible｜可 9:1 註 4，國度臨到的不同理解",
-          "url": "https://classic.net.bible.org/verse.php?book=Mar&chapter=9&tab=commentaries&theme=wiki&verse=1"
+          "url": "https://classic.net.bible.org/verse.php?book=Mar&chapter=9&tab=commentaries&theme=wiki&verse=1",
+          "details": []
+        },
+        {
+          "number": 10,
+          "label": "SBLGNT · 可 9 全章希臘文",
+          "url": "https://biblehub.com/sbl/mark/9.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版》太 17:1–13",
+          "url": "https://www.bible.com/bible/2625/MAT.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版》路 9:28–36",
+          "url": "https://www.bible.com/bible/2625/LUK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "SBLGNT · 路 9:28–36",
+          "url": "https://biblehub.com/sbl/luke/9.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》申 18:15–19",
+          "url": "https://www.bible.com/bible/2625/DEU.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "Swete 編《七十士譯本》· 申 18:15",
+          "url": "https://biblehub.com/sepd/deuteronomy/18.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版》可 8:27–38",
+          "url": "https://www.bible.com/bible/2625/MRK.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "《和合本修訂版》詩 13:1–6",
+          "url": "https://www.bible.com/bible/2625/PSA.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
         }
       ],
-      "secondReview": "分句交代彼得與三人。"
+      "secondReview": "分句交代彼得與三人。",
+      "compareGroups": [
+        {
+          "ref": "9:1",
+          "question": "這些人會看見甚麼？",
+          "phrases": [
+            "神的國帶著**權能**來臨",
+            "神的國帶着**能力**臨到",
+            "神的國帶著**能力**降臨"
+          ],
+          "explanation": "ἐληλυθυῖαν 是完成分詞，修飾上帝的國。他們會看見國已帶着能力臨到。單憑這個形式還不能決定指哪一件事。[2][9][10]"
+        },
+        {
+          "ref": "9:7",
+          "question": "這次聲音向誰發出？",
+          "phrases": [
+            "你們當**聽從**他",
+            "你們要**聽從**他",
+            "你們要**聽**他"
+          ],
+          "explanation": "三本都保留複數，標準譯本和和修把回應的意思說明。跟約旦河邊的「你」對讀，這次話是向門徒說的。[5][10][14][15]"
+        },
+        {
+          "ref": "9:22",
+          "question": "父親第一次為誰求助？",
+          "phrases": [
+            "幫助**我們**",
+            "幫助**我們**",
+            "幫助**我們**"
+          ],
+          "explanation": "兒子有難，父親把自己也放在懇求之中。讀到下一次的單數，看看他怎樣說明自己也需要幫助。[1][10]"
+        },
+        {
+          "ref": "9:24",
+          "question": "父親也把甚麼帶到耶穌面前？",
+          "phrases": [
+            "我的**不信之處**",
+            "我的**不信**",
+            "我的**信心不夠**"
+          ],
+          "explanation": "和修讓「信」和「不信」相遇。新譯本用程度表達掙扎。原文既保留相信的動詞，也保留不信的名詞。[4][10]"
+        },
+        {
+          "ref": "9:29",
+          "question": "門徒得到甚麼回答？",
+          "phrases": [
+            "禱告**和禁食**",
+            "非用**禱告**",
+            "非用**禱告**"
+          ],
+          "explanation": "標準譯本正文較長，註明有古抄本沒有「和禁食」。和修把禁食列在旁註，新譯本與這裏所列的 SBL 希臘文同取短讀。分歧涉及抄本文字。[1][7][8][10]"
+        }
+      ],
+      "translationNote": "第 24 節，《和合本修訂版》把信與不信並排，《中文標準譯本》讓父親指出不信之處，《新譯本》說「信心不夠」。第 29 節，《中文標準譯本》正文有禁食，和修把禁食放到註腳，《新譯本》正文只提禱告。請分辨兩個問題。前一處是怎樣表達父親的掙扎，後一處是抄本的文字有差異。[6][7][8]",
+      "canonicalReading": "聽愛子，父親也求幫助。",
+      "followUp": [
+        "第 101、193、1094 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/MRK.9.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/MRK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/MRK.9.CNV"
+        ]
+      }
     },
     "10081": {
       "id": 10081,
       "day": 82,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "9:30–50",
       "passage": "可 9:30–50",
       "focus": [
-        "9:37、41、49–50"
+        "9:37",
+        "9:41",
+        "9:42–43",
+        "9:49",
+        "9:50"
       ],
       "words": [
         [
           "δέξηται",
           "dexētai",
           "可 9:37",
-          "接待、接納"
+          "接待、接納",
+          "第一個「接待」的對象是這樣的孩子中的一個。同一個動詞在一節裏用不同詞形接連出現，從孩子說到耶穌，再說到差遣祂的那位。試用手指沿着每一個受詞讀過去。原來身分最卑微的那位，和最受尊崇的那位如此接近。[5][6]"
         ],
         [
           "χριστοῦ ἐστε",
           "Christou este",
           "可 9:41",
-          "你們屬基督"
+          "你們屬基督",
+          "表示所屬的基督一詞放在動詞之前。第 38 節約翰說那個人不跟從我們，這裏卻要這群人認清自己屬誰。[6]"
         ]
       ],
       "themes": [
@@ -21396,7 +21556,8 @@
       "arguments": [
         "先把第 35 節的兩個「眾人」圈起來",
         "火、祭物與和睦分辨語境與異讀。",
-        "9:38 為看見，約翰與留在山下的門徒不可混同。換用群體界線的應用。"
+        "9:38 為看見，約翰與留在山下的門徒不可混同。換用群體界線的應用。",
+        "門徒也要領受別人的服事。"
       ],
       "connections": [
         [
@@ -21406,14 +21567,18 @@
         [
           "雅各書 2:1–9",
           "從一張好座位和一個腳凳，怎樣看出群體心裏早已排好的次序？"
+        ],
+        [
+          "民 11／賽 66／利 2／可 9／雅 2／約 13",
+          "不按字面傷害身體。古卷長短與火的含意分列。"
         ]
       ],
       "debates": [
         "44、46 節重複與 49 節祭物異文，警告不用於傷害身體"
       ],
       "applications": [
-        "名單上沒有這個名字",
-        "記下一次你從自己圈子以外的人領受的幫助。若有合適機會，向他道謝，說清楚你記得他所做的哪一件事。"
+        "兩組人同區服務",
+        "接過幫助並致謝"
       ],
       "images": [
         {
@@ -21428,85 +21593,252 @@
         {
           "number": 1,
           "label": "《中文標準譯本》 · 馬可福音第 9 章，正文及註腳",
-          "url": "https://wd.bible/bible/mrk.9.csbt"
+          "url": "https://wd.bible/bible/mrk.9.csbt",
+          "details": []
         },
         {
           "number": 2,
           "label": "USCCB · 馬可福音第 9 章，經文與註釋",
-          "url": "https://bible.usccb.org/bible/mark/9"
+          "url": "https://bible.usccb.org/bible/mark/9",
+          "details": []
         },
         {
           "number": 3,
           "label": "Working Preacher · 可 9:30–37，孩子與地位",
-          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25-2/commentary-on-mark-930-37-9"
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25-2/commentary-on-mark-930-37-9",
+          "details": []
         },
         {
           "number": 4,
           "label": "Working Preacher · 可 9:38–50，絆倒、火與和睦",
-          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-26-2/commentary-on-mark-938-50-5"
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-26-2/commentary-on-mark-938-50-5",
+          "details": []
         },
         {
           "number": 5,
           "label": "Bible Hub · 可 9:37 希臘文逐詞及形態對照",
-          "url": "https://biblehub.com/interlinear/mark/9-37.htm"
+          "url": "https://biblehub.com/interlinear/mark/9-37.htm",
+          "details": []
         },
         {
           "number": 6,
           "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
-          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 7,
           "label": "《中文標準譯本》可 9，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/312/MRK.9.CSBT"
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.9.CSBT",
+          "details": []
         },
         {
           "number": 8,
           "label": "《和合本修訂版（神版）》可 9，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
         },
         {
           "number": 9,
           "label": "《新譯本》可 9，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/40/MRK.9.CNV"
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.9.CNV",
+          "details": []
         },
         {
           "number": 10,
           "label": "SIL Translator’s Notes，Mark 9:49，祭物用鹽和苦難的比喻，TIPs 收錄",
-          "url": "https://tips.translation.bible/tip_verse/mark-949/"
+          "url": "https://tips.translation.bible/tip_verse/mark-949/",
+          "details": []
+        },
+        {
+          "number": 11,
+          "label": "SBLGNT · 可 9 全章希臘文",
+          "url": "https://biblehub.com/sbl/mark/9.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版》賽 66:22–24",
+          "url": "https://www.bible.com/bible/2625/ISA.66.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Swete 編《七十士譯本》· 賽 66:24",
+          "url": "https://biblehub.com/sepd/isaiah/66.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》利 2:13",
+          "url": "https://www.bible.com/bible/2625/LEV.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "Swete 編《七十士譯本》· 利 2:13",
+          "url": "https://biblehub.com/sepd/leviticus/2.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版》太 18:1–5",
+          "url": "https://www.bible.com/bible/2625/MAT.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "《和合本修訂版》路 9:46–50",
+          "url": "https://www.bible.com/bible/2625/LUK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "《和合本修訂版》民 11:24–30",
+          "url": "https://www.bible.com/bible/2625/NUM.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "《和合本修訂版》雅 2:1–9",
+          "url": "https://www.bible.com/bible/2625/JAS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "《和合本修訂版》約 13:1–17",
+          "url": "https://www.bible.com/bible/2625/JHN.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
         }
       ],
-      "secondReview": "9:38 為看見，約翰與留在山下的門徒不可混同。換用群體界線的應用。"
+      "secondReview": "9:38 為看見，約翰與留在山下的門徒不可混同。換用群體界線的應用。",
+      "compareGroups": [
+        {
+          "ref": "9:37",
+          "question": "接納一個孩子，也是接納誰？",
+          "phrases": [
+            "**接受**這樣一個小孩子",
+            "**接納**一個像這小孩子的",
+            "**接待**一個這樣的小孩子"
+          ],
+          "explanation": "沿着這個動詞讀下去，受詞由孩子轉到耶穌，再指向差遣祂的那一位。第 38 節卻有一個人被攔住了。[5][11]"
+        },
+        {
+          "ref": "9:41",
+          "question": "給水的人怎樣看這群門徒？",
+          "phrases": [
+            "你們**屬於基督**",
+            "你們是**屬基督**",
+            "有屬基督的**名分**"
+          ],
+          "explanation": "新譯本把名分說出來，標準譯本在「奉我的名」旁註明「我的」是補詞。回看約翰口中的「我們」，這群人自己屬誰？[7][11]"
+        },
+        {
+          "ref": "9:42–43",
+          "question": "危險從誰轉到誰？",
+          "phrases": [
+            "手使你**絆倒**",
+            "手使你**跌倒**",
+            "手使你**犯罪**"
+          ],
+          "explanation": "第 42 節論使小子跌倒，下一句說自己的手也會使自己跌倒。新譯本說明這比喻指向的後果。這是嚴厲的警告，不能按字面傷害身體。[4][11]"
+        },
+        {
+          "ref": "9:49",
+          "question": "這裏說誰要被醃？",
+          "phrases": [
+            "**每個人**都將被火醃成鹹的",
+            "**每個人**必被火像鹽一般醃起來",
+            "**每一個人**必被火當鹽來醃"
+          ],
+          "explanation": "三本正文都說人。抄本是否另有祭物一句，和火象徵甚麼是兩個問題。先看旁註，再比較利 2:13。[7][8][9][10][11][15]"
+        },
+        {
+          "ref": "9:50",
+          "question": "鹽要留在哪裏？",
+          "phrases": [
+            "你們**裡面**要有鹽",
+            "你們**中間**要有鹽",
+            "你們自己**裡面**應當有鹽"
+          ],
+          "explanation": "和修讓人直接想到群體關係。希臘文的「你們」是複數，緊接的一句又提到「彼此」，把讀者帶回屋裏那場爭論。[4][11]"
+        }
+      ],
+      "translationNote": "第 37 節同一個動詞，《中文標準譯本》作「接受」，《和合本修訂版》作「接納」，《新譯本》作「接待」。第 41 節，和修直接說「屬基督」，《新譯本》寫出「名分」，《中文標準譯本》提醒讀者「我的」是補語。先看給水的人怎樣認出門徒，再讀門徒憑甚麼拒絕別人。[7][8][9]",
+      "canonicalReading": "門徒也要領受別人的服事。",
+      "followUp": [
+        "第 123、227、995、1330 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/MRK.9.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/MRK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/MRK.9.CNV"
+        ]
+      }
     },
     "10082": {
       "id": 10082,
       "day": 83,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "range": "10:1–16",
       "passage": "可 10:1–16",
       "focus": [
-        "10:3–5、11–14"
+        "10:3–4",
+        "10:5",
+        "10:7–8",
+        "10:11–12",
+        "10:14–15"
       ],
       "words": [
         [
           "σκληροκαρδίαν",
           "sklērokardian",
           "可 10:5",
-          "心裏剛硬"
+          "心裏剛硬",
+          "緊接這個名詞的 ὑμῶν 是複數，意思是「你們的」。耶穌對着前來試探祂的人說這句話。若把它抽出來，替每一個曾經歷離婚的人下判斷，就把當日的對話對象換掉了。[5][7]"
         ],
         [
           "ἐπ’ αὐτήν",
           "ep’ autēn",
           "可 10:11",
-          "對她，得罪她"
+          "對她，得罪她",
+          "三譯本都讓這個陰性單數代詞指向遭休棄的妻子。第 12 節換作妻子是採取行動的一方，句末沒有把同一短語再寫一次。兩句要求相應，寫法卻有分別。[7]"
         ],
         [
           "ὡς παιδίον",
           "hōs paidion",
           "可 10:15",
-          "像小孩子"
+          "像小孩子",
+          "希臘文省去比較句裏的動詞。「孩子」是中性名詞，主格、受格寫法相同。若想起 9:37，可以問，會否是像接納一個孩子那樣接納神的國？不過，第 14 節才說神的國屬於這樣的人，第 16 節又讓孩子親自領受祝福。按這個近處的線索，Whitacre 和三個中譯本所取的讀法較自然，成年人要像孩子那樣領受。至於孩子多麼天真或順服，馬可一句也沒有形容。[7][8][9][10][11]"
         ]
       ],
       "themes": [
@@ -21518,7 +21850,8 @@
       ],
       "arguments": [
         "把 9:38–39 和 10:13–14 接起來讀",
-        "並讀兩處接納和孩子的兩種句法，重查社署服務。"
+        "並讀兩處接納和孩子的兩種句法，重查社署服務。",
+        "休書與受虧負的妻子。"
       ],
       "connections": [
         [
@@ -21528,14 +21861,18 @@
         [
           "哥林多前書 7:10–16",
           "保羅如何區分主的吩咐和他要處理的新處境？若不信的一方決意離開，他怎樣回應？"
+        ],
+        [
+          "創 1–2／申 24／太 19／林前 7",
+          "創 2 希臘本明說二人。保羅論混合信仰家庭。"
         ]
       ],
       "debates": [
         "休妻另娶的責備不能直接套在為安全離開的人身上"
       ],
       "applications": [
-        "先讓她說完",
-        "把一句常用來勸人的話，改寫成容許對方自己回答的問題。今天只在手帳練習，毋須向任何人追問私事。"
+        "婚姻中的危險",
+        "優先安全和可用援助"
       ],
       "images": [
         {
@@ -21550,84 +21887,235 @@
         {
           "number": 1,
           "label": "《中文標準譯本》 · 馬可福音第 10 章，正文及註腳",
-          "url": "https://wd.bible/bible/mrk.10.csbt"
+          "url": "https://wd.bible/bible/mrk.10.csbt",
+          "details": []
         },
         {
           "number": 2,
           "label": "《中文標準譯本》 · 申命記 24:1–4",
-          "url": "https://wd.bible/bible/deu.24.csbt"
+          "url": "https://wd.bible/bible/deu.24.csbt",
+          "details": []
         },
         {
           "number": 3,
           "label": "USCCB · 馬可福音第 10 章，經文與註釋",
-          "url": "https://bible.usccb.org/bible/mark/10"
+          "url": "https://bible.usccb.org/bible/mark/10",
+          "details": []
         },
         {
           "number": 4,
           "label": "Working Preacher · 可 10:2–16，婚姻與家庭的社會處境",
-          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-27-2/commentary-on-mark-102-16-2"
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-27-2/commentary-on-mark-102-16-2",
+          "details": []
         },
         {
           "number": 5,
           "label": "Bible Hub · 可 10:5 希臘文逐詞及形態對照",
-          "url": "https://biblehub.com/interlinear/mark/10-5.htm"
+          "url": "https://biblehub.com/interlinear/mark/10-5.htm",
+          "details": []
         },
         {
           "number": 6,
           "label": "香港社會福利署 · 保護家庭及兒童服務",
-          "url": "https://www.swd.gov.hk/tc/pubsvc/family/cat_familyandc/familyandc/index.html"
+          "url": "https://www.swd.gov.hk/tc/pubsvc/family/cat_familyandc/familyandc/index.html",
+          "details": []
         },
         {
           "number": 7,
           "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
-          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 8,
           "label": "《中文標準譯本》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT"
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT",
+          "details": []
         },
         {
           "number": 9,
           "label": "《和合本修訂版（神版）》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
         },
         {
           "number": 10,
           "label": "《新譯本》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV"
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV",
+          "details": []
         },
         {
           "number": 11,
           "label": "Rodney A. Whitacre，Learning Greek Passage by Passage，Mark 10:15，ὡς παιδίον 的句法",
-          "url": "https://whitacregreek.com/learning-greek-passage-by-passage/lgpxp.pdf#page=169"
+          "url": "https://whitacregreek.com/learning-greek-passage-by-passage/lgpxp.pdf#page=169",
+          "details": []
+        },
+        {
+          "number": 12,
+          "label": "SBLGNT · 可 10 全章希臘文",
+          "url": "https://biblehub.com/sbl/mark/10.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Swete 編《七十士譯本》· 創 1:27",
+          "url": "https://biblehub.com/sepd/genesis/1.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "WLC · 創 2:24",
+          "url": "https://biblehub.com/wlc/genesis/2.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "Swete 編《七十士譯本》· 創 2:24",
+          "url": "https://biblehub.com/sepd/genesis/2.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版》太 19:3–12",
+          "url": "https://www.bible.com/bible/2625/MAT.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "《和合本修訂版》林前 7:10–16",
+          "url": "https://www.bible.com/bible/2625/1CO.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "《和合本修訂版》申 24:1–4",
+          "url": "https://www.bible.com/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "SBLGNT · 可 9 全章希臘文",
+          "url": "https://biblehub.com/sbl/mark/9.htm",
+          "details": [
+            "原文對照"
+          ]
         }
       ],
-      "secondReview": "並讀兩處接納和孩子的兩種句法，重查社署服務。"
+      "secondReview": "並讀兩處接納和孩子的兩種句法，重查社署服務。",
+      "compareGroups": [
+        {
+          "ref": "10:3–4",
+          "question": "耶穌的問題和對方的回答用詞相同嗎？",
+          "phrases": [
+            "摩西**准許**人寫一份休書",
+            "摩西**准許**寫了休書",
+            "摩西**准許**"
+          ],
+          "explanation": "三本上一句都用「吩咐」，答話卻都用「准許」。讀申 24 到第 4 節，才見那宗案例最末的禁令。[2][12][18]"
+        },
+        {
+          "ref": "10:5",
+          "question": "耶穌向誰說心硬？",
+          "phrases": [
+            "**你們的**心裡剛硬",
+            "**你們的**心硬",
+            "**你們的**心硬"
+          ],
+          "explanation": "原文是複數，直指眼前發問的人。不能把這個判斷一概套到每個經歷婚姻破裂的人身上。[5][12]"
+        },
+        {
+          "ref": "10:7–8",
+          "question": "耶穌重述創世記時，哪個數目出現了兩次？",
+          "phrases": [
+            "**兩個人**就成為一體",
+            "**二人**成為一體",
+            "**二人**成為一體了"
+          ],
+          "explanation": "三本正文都明說二人。標準譯本及和修註明有抄本沒有上節「與妻子結合」一語，仍有兩人成為一體的話。[8][9][12][15]"
+        },
+        {
+          "ref": "10:11–12",
+          "question": "第 11 節說明誰受了虧負？",
+          "phrases": [
+            "**觸犯妻子**",
+            "**辜負他的妻子**",
+            "**得罪了妻子**"
+          ],
+          "explanation": "三本都把「對她」理解為對遭休棄的妻子。第 12 節妻子成了主動的一方，句末沒有重複那個介詞短語。[4][12]"
+        },
+        {
+          "ref": "10:14–15",
+          "question": "耶穌吩咐門徒停止甚麼？",
+          "phrases": [
+            "不要**阻止**他們",
+            "不要**阻止**他們",
+            "不要**禁止**他們"
+          ],
+          "explanation": "重讀可 9:39 的命令，兩次門徒都要停止攔人。這一次耶穌還要他們學習怎樣接受神的國。[11][12][19]"
+        }
+      ],
+      "translationNote": "三譯本都把摩西的吩咐和人的回答「准許」分開。第 11 節，《中文標準譯本》寫「觸犯妻子」，《和合本修訂版》寫「辜負他的妻子」，《新譯本》寫「得罪了妻子」。若只讀到犯姦淫便停下，誰會再次從討論中消失？[8][9][10]",
+      "canonicalReading": "休書與受虧負的妻子。",
+      "followUp": [
+        "第 340、501、1232 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV"
+        ]
+      }
     },
     "10083": {
       "id": 10083,
       "day": 84,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "range": "10:17–31",
       "passage": "可 10:17–31",
       "focus": [
-        "10:21、24、27、30"
+        "10:19",
+        "10:21",
+        "10:24",
+        "10:27",
+        "10:30"
       ],
       "words": [
         [
           "ἐμβλέψας",
           "emblepsas",
           "可 10:21",
-          "注視着"
+          "注視着",
+          "這個分詞引出耶穌對那人的愛和隨後的呼召。第 27 節，同一個詞形再次出現，這次耶穌看着驚訝的門徒，告訴他們，人辦不到的事，上帝能成就。第一次祂面對一個人，第二次祂面對一群同樣需要恩典的人。[6][7][8]"
         ],
         [
           "μετὰ διωγμῶν",
           "meta diōgmōn",
           "可 10:30",
-          "連同迫害"
+          "連同迫害",
+          "這個介詞短語緊接今世所得的一長列人與物，然後才轉到來世的永生。迫害在句子裏沒有等到百倍福氣結束才出現。[8]"
         ]
       ],
       "themes": [
@@ -21639,7 +22127,8 @@
       ],
       "arguments": [
         "把第 29 節撇下的，跟第 30 節所得的，逐項連線",
-        "兩張家人清單接回首末顛倒，刪門徒坐着的推想。"
+        "兩張家人清單接回首末顛倒，刪門徒坐着的推想。",
+        "先被愛，才聽見艱難的要求。"
       ],
       "connections": [
         [
@@ -21649,14 +22138,18 @@
         [
           "馬可福音 3:31–35",
           "耶穌環顧身邊的人，稱誰為家人？一個為福音離開原有生活圈的人，可以在我們中間得到甚麼實際照顧？"
+        ],
+        [
+          "詩 128／申 15／太 19／路 18",
+          "馬可延至離去才揭露財產，沒有年齡官職。"
         ]
       ],
       "debates": [
         "10:24 長短讀法及今世所得伴隨迫害，拒絕財富保證"
       ],
       "applications": [
-        "一筆早就該付的錢",
-        "查看本週有沒有一筆已到期卻未付給別人的款項，今天處理。若沒有，挑一項可以與有需要的人分享的資源，先問對方是否用得着。"
+        "付清工錢與自願分享",
+        "分開檢查兩項"
       ],
       "images": [
         {
@@ -21671,84 +22164,194 @@
         {
           "number": 1,
           "label": "《中文標準譯本》 · 馬可福音第 10 章，正文及註腳",
-          "url": "https://wd.bible/bible/mrk.10.csbt"
+          "url": "https://wd.bible/bible/mrk.10.csbt",
+          "details": []
         },
         {
           "number": 2,
           "label": "Working Preacher · 可 10:17–31，財富與跟隨的代價",
-          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/rich-young-ruler/commentary-on-mark-1017-31-2"
+          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/rich-young-ruler/commentary-on-mark-1017-31-2",
+          "details": []
         },
         {
           "number": 3,
           "label": "USCCB · 馬可福音第 10 章，經文與註釋",
-          "url": "https://bible.usccb.org/bible/mark/10"
+          "url": "https://bible.usccb.org/bible/mark/10",
+          "details": []
         },
         {
           "number": 4,
           "label": "《中文標準譯本》 · 詩篇 128 篇",
-          "url": "https://wd.bible/bible/psa.128.csbt"
+          "url": "https://wd.bible/bible/psa.128.csbt",
+          "details": []
         },
         {
           "number": 5,
           "label": "《中文標準譯本》 · 申命記 15:7–11",
-          "url": "https://wd.bible/bible/deu.15.csbt"
+          "url": "https://wd.bible/bible/deu.15.csbt",
+          "details": []
         },
         {
           "number": 6,
           "label": "Bible Hub · 可 10:21 希臘文逐詞及形態對照",
-          "url": "https://biblehub.com/interlinear/mark/10-21.htm"
+          "url": "https://biblehub.com/interlinear/mark/10-21.htm",
+          "details": []
         },
         {
           "number": 7,
           "label": "Bible Hub · 可 10:27 希臘文逐詞及形態對照",
-          "url": "https://biblehub.com/interlinear/mark/10-27.htm"
+          "url": "https://biblehub.com/interlinear/mark/10-27.htm",
+          "details": []
         },
         {
           "number": 8,
           "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
-          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 9,
           "label": "《中文標準譯本》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT"
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT",
+          "details": []
         },
         {
           "number": 10,
           "label": "《和合本修訂版（神版）》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
         },
         {
           "number": 11,
           "label": "《新譯本》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV"
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV",
+          "details": []
+        },
+        {
+          "number": 12,
+          "label": "SBLGNT · 可 10 全章希臘文",
+          "url": "https://biblehub.com/sbl/mark/10.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "《和合本修訂版》太 19:16–22",
+          "url": "https://www.bible.com/bible/2625/MAT.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》路 18:18–23",
+          "url": "https://www.bible.com/bible/2625/LUK.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
         }
       ],
-      "secondReview": "兩張家人清單接回首末顛倒，刪門徒坐着的推想。"
+      "secondReview": "兩張家人清單接回首末顛倒，刪門徒坐着的推想。",
+      "compareGroups": [
+        {
+          "ref": "10:19",
+          "question": "哪道誡命提醒人顧及別人的權益？",
+          "phrases": [
+            "不可**虧負人**",
+            "不可**虧負人**",
+            "不可**欺詐**"
+          ],
+          "explanation": "新譯本讓人想到用詭計取利，另兩本的措辭也能包括扣住所欠的。第 21 節卻說到這人自己擁有的財產。[9][10][11][12]"
+        },
+        {
+          "ref": "10:21",
+          "question": "耶穌先怎樣看這個人？",
+          "phrases": [
+            "**注視著**他，就愛他",
+            "**看着**他，就愛他",
+            "**看著**他，就愛他"
+          ],
+          "explanation": "標準譯本把專注的目光寫得分明。三本都把愛放在吩咐之前。第 27 節同一個動詞再現，這次對着門徒。[6][7][12]"
+        },
+        {
+          "ref": "10:24",
+          "question": "這一句明說哪些人進神的國很難嗎？",
+          "phrases": [
+            "進入神的國是**多麼困難**",
+            "要進神的國是**何等的難**",
+            "要進神的國，是**多麼困難**"
+          ],
+          "explanation": "三本把限定為依靠錢財者的讀法放在旁註。正文承接第 23 節富人的難處，到第 26 節門徒卻問誰能得救。[9][10][11][12]"
+        },
+        {
+          "ref": "10:27",
+          "question": "耶穌怎樣回答門徒？",
+          "phrases": [
+            "在神，凡事都**可能**",
+            "在神凡事都**能**",
+            "在神凡事都**能**"
+          ],
+          "explanation": "沿着上一句讀，這裏的「凡事」包括人無法自救的困局，沒有應承人用奉獻換取更大的財富。[2][12]"
+        },
+        {
+          "ref": "10:30",
+          "question": "迫害在甚麼時候出現？",
+          "phrases": [
+            "**也會**有逼迫",
+            "**並且**要受迫害",
+            "**同時**要受迫害"
+          ],
+          "explanation": "三本都把這一句放在「來世」之前。讀到今世的家人和田地，就得把同時承受的代價也讀進去。[12]"
+        }
+      ],
+      "translationNote": "第 21 節，《中文標準譯本》寫「注視」，《和合本修訂版》和《新譯本》分別用「看着」和「看著」。讀到第 24 節，三本都在註腳提到有抄本加上倚靠錢財的人。若跟正文先讀較短的句子，耶穌說進神的國難，已撇下一切的門徒也得聽進去。[9][10][11]",
+      "canonicalReading": "先被愛，才聽見艱難的要求。",
+      "followUp": [
+        "第 502、1123 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV"
+        ]
+      }
     },
     "10084": {
       "id": 10084,
       "day": 85,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "10:32–45",
       "passage": "可 10:32–45",
       "focus": [
-        "10:38、43–45"
+        "10:38",
+        "10:43",
+        "10:44",
+        "10:45"
       ],
       "words": [
         [
           "λύτρον",
           "lytron",
           "可 10:45",
-          "贖價、使人獲釋的代價"
+          "贖價、使人獲釋的代價",
+          "這個名詞可指為釋放奴隸而付的代價。上一節的「僕人」原文指奴僕，現在耶穌說人子交出自己的生命，使許多人得釋放。這個比喻所說明的是誰付上甚麼、誰因而受惠。經文沒有指明由誰收取贖價。[5][6][7][9]"
         ],
         [
           "διάκονος ／ δοῦλος",
           "diakonos ／ doulos",
           "可 10:43–44",
-          "服事的人與奴僕"
+          "服事的人與奴僕",
+          "第一句是你們的用人，第二句把範圍擴成眾人的僕人。後一個字帶有受人支配的身分。爭着坐在上位的人，若真要居首，會發現每個人都在自己的服務範圍之內。[9]"
         ]
       ],
       "themes": [
@@ -21761,7 +22364,8 @@
       "arguments": [
         "第 35 節，兩兄弟想先取得耶穌答允，才說出所求",
         "對讀贖價、代替和權勢，標出 Skinner 不贊成直接套入賽 53 的理由。",
-        "從 10:44 奴僕銜接巴底買，避免重問開首。"
+        "從 10:44 奴僕銜接巴底買，避免重問開首。",
+        "服事眾人的主親自付贖價。"
       ],
       "connections": [
         [
@@ -21771,14 +22375,18 @@
         [
           "馬可福音 14:32–42",
           "曾說能喝那杯的雅各和約翰也在園中。當耶穌禱告時，他們能否完成祂交託的事？"
+        ],
+        [
+          "賽 53／太 20／可 10、14、15",
+          "希臘古譯有多人，無贖價一詞。左右留待刑場。"
         ]
       ],
       "debates": [
         "贖價沒有指定收款者，受苦不換取高位"
       ],
       "applications": [
-        "誰可以改動這份合約？",
-        "找出一項你有權訂立的規矩。若只有一方遲到要付代價，請把另一方應負的責任也寫出來，交給受影響的人一起商量。"
+        "長期陪診",
+        "學會一項手續"
       ],
       "images": [
         {
@@ -21793,89 +22401,207 @@
         {
           "number": 1,
           "label": "《中文標準譯本》 · 馬可福音第 10 章，正文及註腳",
-          "url": "https://wd.bible/bible/mrk.10.csbt"
+          "url": "https://wd.bible/bible/mrk.10.csbt",
+          "details": []
         },
         {
           "number": 2,
           "label": "《中文標準譯本》 · 馬可福音第 9 章，正文及註腳",
-          "url": "https://wd.bible/bible/mrk.9.csbt"
+          "url": "https://wd.bible/bible/mrk.9.csbt",
+          "details": []
         },
         {
           "number": 3,
           "label": "USCCB · 馬可福音第 10 章，經文與註釋",
-          "url": "https://bible.usccb.org/bible/mark/10"
+          "url": "https://bible.usccb.org/bible/mark/10",
+          "details": []
         },
         {
           "number": 4,
           "label": "《中文標準譯本》 · 馬可福音第 14 章，正文及註腳",
-          "url": "https://wd.bible/bible/mrk.14.csbt"
+          "url": "https://wd.bible/bible/mrk.14.csbt",
+          "details": []
         },
         {
           "number": 5,
           "label": "Working Preacher · 可 10:35–45，權勢、服事與釋放",
-          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-29-2/commentary-on-mark-1035-45-2"
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-29-2/commentary-on-mark-1035-45-2",
+          "details": []
         },
         {
           "number": 6,
           "label": "Bible Hub · 可 10:45 希臘文逐詞及形態對照",
-          "url": "https://biblehub.com/interlinear/mark/10-45.htm"
+          "url": "https://biblehub.com/interlinear/mark/10-45.htm",
+          "details": []
         },
         {
           "number": 7,
           "label": "Bible Hub · λύτρον，贖價的字義",
-          "url": "https://biblehub.com/greek/3083.htm"
+          "url": "https://biblehub.com/greek/3083.htm",
+          "details": []
         },
         {
           "number": 8,
           "label": "《中文標準譯本》 · 馬可福音第 15 章，正文及註腳",
-          "url": "https://wd.bible/bible/mrk.15.csbt"
+          "url": "https://wd.bible/bible/mrk.15.csbt",
+          "details": []
         },
         {
           "number": 9,
           "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
-          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 10,
           "label": "《中文標準譯本》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT"
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT",
+          "details": []
         },
         {
           "number": 11,
           "label": "《和合本修訂版（神版）》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
         },
         {
           "number": 12,
           "label": "《新譯本》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV"
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV",
+          "details": []
+        },
+        {
+          "number": 13,
+          "label": "SBLGNT · 可 10 全章希臘文",
+          "url": "https://biblehub.com/sbl/mark/10.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》太 20:20–28",
+          "url": "https://www.bible.com/bible/2625/MAT.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "《和合本修訂版》賽 53:10–12",
+          "url": "https://www.bible.com/bible/2625/ISA.53.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "WLC · 賽 53:10–12",
+          "url": "https://biblehub.com/wlc/isaiah/53.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "Swete 編《七十士譯本》· 賽 53:10–12",
+          "url": "https://biblehub.com/sepd/isaiah/53.htm",
+          "details": [
+            "古代譯本"
+          ]
         }
       ],
-      "secondReview": "從 10:44 奴僕銜接巴底買，避免重問開首。"
+      "secondReview": "從 10:44 奴僕銜接巴底買，避免重問開首。",
+      "compareGroups": [
+        {
+          "ref": "10:38",
+          "question": "耶穌用甚麼與杯並列？",
+          "phrases": [
+            "我所受的**洗禮**",
+            "我所受的**洗**",
+            "我受的**洗**"
+          ],
+          "explanation": "兩個問句都從耶穌自己要經過的事說起。回看第 33–34 節再讀，這裏的洗和杯都指向苦難。[3][4][13]"
+        },
+        {
+          "ref": "10:43",
+          "question": "想為大的人要服事誰？",
+          "phrases": [
+            "你們的**僕人**",
+            "你們的**用人**",
+            "你們的**僕役**"
+          ],
+          "explanation": "這句用 διάκονος。三本都保留「你們的」，耶穌正跟十二人說話，另外十人也在其中。[5][13]"
+        },
+        {
+          "ref": "10:44",
+          "question": "下一句的範圍有多大？",
+          "phrases": [
+            "**大家**的奴僕",
+            "**眾人**的僕人",
+            "**大家**的奴僕"
+          ],
+          "explanation": "原文換成 δοῦλος，標準譯本和新譯本把奴僕的身分直接譯出來。想居首的人要服事的對象也擴大了。[9][13]"
+        },
+        {
+          "ref": "10:45",
+          "question": "人子把甚麼給了許多人？",
+          "phrases": [
+            "替許多人做**救贖的代價**",
+            "捨命作多人的**贖價**",
+            "作許多人的**贖價**"
+          ],
+          "explanation": "標準譯本把名詞展開。三本都先說到人子的生命，這份代價由祂親自付出，經文沒有點名收款者。[5][6][7][13]"
+        }
+      ],
+      "translationNote": "第 43、44 節，《和合本修訂版》從「用人」說到「僕人」，《中文標準譯本》從「僕人」說到「奴僕」，《新譯本》則由「僕役」到「奴僕」。第 45 節《和合本修訂版》和《新譯本》都用「贖價」，《中文標準譯本》展開為「救贖的代價」。先讓「眾人的」三字落在耳裏，再聽誰為多人交出性命。[10][11][12]",
+      "canonicalReading": "服事眾人的主親自付贖價。",
+      "followUp": [
+        "第 95、98、504 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV"
+        ]
+      }
     },
     "10085": {
       "id": 10085,
       "day": 86,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "10:46–52",
       "passage": "可 10:46–52",
       "focus": [
-        "10:46、49、51–52"
+        "10:46",
+        "10:47",
+        "10:49",
+        "10:51",
+        "10:52"
       ],
       "words": [
         [
           "ἠκολούθει",
           "ēkolouthei",
           "可 10:52",
-          "他跟隨着"
+          "他跟隨着",
+          "這是「跟隨」的未完成過去時，讓讀者看見一個正在進行的動作。上一個動詞交代他立刻看見，下一個畫面卻可以延續下去。他在路上跟着耶穌。單憑這個時態，不能推斷他此後一生的去向。[2][6]"
         ],
         [
           "φωνήσατε … φωνοῦσι … φωνεῖ",
           "phōnēsate … phōnousi … phōnei",
           "可 10:49",
-          "你們叫、他們叫、祂叫"
+          "你們叫、他們叫、祂叫",
+          "耶穌發出複數命令，敘述者說人們叫盲人，傳話的人又把主語換成耶穌。原先要他閉嘴的一片人聲，如今傳來他最需要聽見的召喚。[6]"
         ]
       ],
       "themes": [
@@ -21887,7 +22613,8 @@
       ],
       "arguments": [
         "第 46 節是 παρὰ τὴν ὁδόν（para tēn hodon），坐在路旁",
-        "對讀兩次重見光明的去向，保留發言者未具名，應用改問議程由誰決定。"
+        "對讀兩次重見光明的去向，保留發言者未具名，應用改問議程由誰決定。",
+        "呼喊在看見之前，跟隨在路上。"
       ],
       "connections": [
         [
@@ -21897,14 +22624,18 @@
         [
           "馬可福音 5:25–34",
           "耶穌也對那位婦人提到她的信。她在甚麼時候把自己的經歷說出來？"
+        ],
+        [
+          "出 22／賽 35／可 5、8、10／太 20／路 18",
+          "不從衣服推全副身家，不以病程論信心。"
         ]
       ],
       "debates": [
         "三次呼喚不證明責備與傳話者逐一相同"
       ],
       "applications": [
-        "散會前的最後一項",
-        "翻看下一次要表決的事項。若有受影響的人還未能表達意見，提議在決定前預留時間，讓他們選擇合適的方式參與。"
+        "反覆覆診與感恩見證",
+        "可重用舊禱詞"
       ],
       "images": [
         {
@@ -21919,74 +22650,198 @@
         {
           "number": 1,
           "label": "《中文標準譯本》· 馬可福音第 10 章及譯註",
-          "url": "https://wd.bible/bible/mrk.10.csbt"
+          "url": "https://wd.bible/bible/mrk.10.csbt",
+          "details": []
         },
         {
           "number": 2,
           "label": "Bible Hub · 可 10:52 希臘文逐詞及形態對照",
-          "url": "https://biblehub.com/text/mark/10-52.htm"
+          "url": "https://biblehub.com/text/mark/10-52.htm",
+          "details": []
         },
         {
           "number": 3,
           "label": "Sung Soo Hong，Commentary on Mark 10:46–52 · Working Preacher，巴底買與大衛之子",
-          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-30-2/commentary-on-mark-1046-52-6"
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-30-2/commentary-on-mark-1046-52-6",
+          "details": []
         },
         {
           "number": 4,
           "label": "《中文標準譯本》· 出 22:26–27，抵押的衣裳",
-          "url": "https://wd.bible/bible/exo.22.csbt"
+          "url": "https://wd.bible/bible/exo.22.csbt",
+          "details": []
         },
         {
           "number": 5,
           "label": "Luis Menéndez-Antuña，Commentary on Mark 10:46–52 · Working Preacher，衣服的用途",
-          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-30-2/commentary-on-mark-1046-52-5"
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-30-2/commentary-on-mark-1046-52-5",
+          "details": []
         },
         {
           "number": 6,
           "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
-          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 7,
           "label": "《中文標準譯本》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT"
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT",
+          "details": []
         },
         {
           "number": 8,
           "label": "《和合本修訂版（神版）》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
         },
         {
           "number": 9,
           "label": "《新譯本》可 10，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV"
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV",
+          "details": []
+        },
+        {
+          "number": 10,
+          "label": "SBLGNT · 可 10 全章希臘文",
+          "url": "https://biblehub.com/sbl/mark/10.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版》太 20:29–34",
+          "url": "https://www.bible.com/bible/2625/MAT.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版》路 18:35–43",
+          "url": "https://www.bible.com/bible/2625/LUK.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "《和合本修訂版》可 5:34",
+          "url": "https://www.bible.com/bible/2625/MRK.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》賽 35:3–10",
+          "url": "https://www.bible.com/bible/2625/ISA.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
         }
       ],
-      "secondReview": "對讀兩次重見光明的去向，保留發言者未具名，應用改問議程由誰決定。"
+      "secondReview": "對讀兩次重見光明的去向，保留發言者未具名，應用改問議程由誰決定。",
+      "compareGroups": [
+        {
+          "ref": "10:46",
+          "question": "這個人有名字嗎？",
+          "phrases": [
+            "提邁的兒子**巴提邁**",
+            "底買的兒子**巴底買**",
+            "名叫**巴底買**"
+          ],
+          "explanation": "三本都先交代父親的名字。標準譯本音譯不同，指的仍是同一人。[7][8][9][10]"
+        },
+        {
+          "ref": "10:47",
+          "question": "他呼喊時提到誰？",
+          "phrases": [
+            "大衛的**後裔**",
+            "大衛**之子**",
+            "大衛的**子孫**"
+          ],
+          "explanation": "原文用「兒子」稱呼耶穌。後裔和子孫點出世代的距離，和修保留了稱號的形式。到 11:10 再聽人怎樣說大衛的國。[3][10]"
+        },
+        {
+          "ref": "10:49",
+          "question": "人群現在傳來甚麼話？",
+          "phrases": [
+            "他**叫**你呢",
+            "他在**叫**你啦",
+            "他**叫**你了"
+          ],
+          "explanation": "同一個動詞在一節裏出現三次。最後一次，巴底買聽見了誰要他過來。[10]"
+        },
+        {
+          "ref": "10:51",
+          "question": "這次誰要親自回答耶穌？",
+          "phrases": [
+            "要我為**你**做什麼呢",
+            "要我為**你**做甚麼",
+            "要我為**你**作甚麼呢"
+          ],
+          "explanation": "第 36 節「你們」在這裏換成單數。相似的問句，讓兩兄弟和巴底買都能說出所求。[10]"
+        },
+        {
+          "ref": "10:52",
+          "question": "耶穌怎樣說他的信？",
+          "phrases": [
+            "你的信**救了你**",
+            "你的信**救了你**",
+            "你的信使你**痊愈**了"
+          ],
+          "explanation": "新譯本把身體得醫治說得直接。前兩本的「救」也在下一句有了具體內容。回看 5:34，兩個人都聽到主提起他們的信。[2][10][13]"
+        }
+      ],
+      "translationNote": "《和合本修訂版》和《新譯本》作底買的兒子巴底買，《中文標準譯本》作提邁的兒子巴提邁。第 52 節，《和合本修訂版》和《中文標準譯本》用「救了你」，《新譯本》明說痊癒。這跟 5:34 婦人聽到的話相同。讀下半節，這一次獲准離開的人選了哪個方向？[7][8][9]",
+      "canonicalReading": "呼喊在看見之前，跟隨在路上。",
+      "followUp": [
+        "第 504、1123 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/MRK.10.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/MRK.10.CNV"
+        ]
+      }
     },
     "10086": {
       "id": 10086,
       "day": 87,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "range": "11:1–11",
       "passage": "可 11:1–11",
       "focus": [
-        "11:3、9、11"
+        "11:2",
+        "11:3",
+        "11:9",
+        "11:11"
       ],
       "words": [
         [
           "περιβλεψάμενος",
           "periblepsamenos",
           "可 11:11",
-          "環視了"
+          "環視了",
+          "這個分詞交代耶穌離開前做的事。緊接的一個詞是「一切」。馬可讓我們看見祂看得多廣，卻沒有在這裏寫下祂的評語。若要知道這次環視的分量，就要繼續讀下去。[2][7]"
         ],
         [
           "ὁ ἐρχόμενος",
           "ho erchomenos",
           "可 11:9",
-          "那要來的"
+          "那要來的",
+          "冠詞配合現在分詞，指眾人口中奉主名來的那一位。第 10 節又有同一分詞，變作陰性 ἐρχομένη，跟「國」相配。兩聲祝福分別落在一個人和一個國度上。[7]"
         ]
       ],
       "themes": [
@@ -21998,7 +22853,8 @@
       ],
       "arguments": [
         "上一段，巴底買把自己的衣服丟下，起來，走到耶穌面前（10:50）",
-        "分辨駒子的字義與撒迦利亞書的線索，接詩 118 入殿。"
+        "分辨駒子的字義與撒迦利亞書的線索，接詩 118 入殿。",
+        "從求救到歡迎王進入聖殿。"
       ],
       "connections": [
         [
@@ -22008,14 +22864,18 @@
         [
           "馬可福音 14:12–16",
           "對照兩次差遣，其間的村口和城裏各有誰接待了門徒？"
+        ],
+        [
+          "王下 9／亞 9／詩 118／太 21／約 12",
+          "馬可一匹，馬太兩匹。亞 9 詩行可指同一頭。"
         ]
       ],
       "debates": [
         "環視與天晚沒有交代失望或憤怒"
       ],
       "applications": [
-        "唱歌時，我究竟在求甚麼？",
-        "重讀詩篇 118:25–26。用自己的話寫下一個求救的禱告和一句祝福，各自指向一件真實的事。"
+        "爭執與求勝",
+        "寫求救與祝福各一句"
       ],
       "images": [
         {
@@ -22030,84 +22890,243 @@
         {
           "number": 1,
           "label": "《中文標準譯本》· 馬可福音第 11 章及譯註",
-          "url": "https://wd.bible/bible/mrk.11.csbt"
+          "url": "https://wd.bible/bible/mrk.11.csbt",
+          "details": []
         },
         {
           "number": 2,
           "label": "Bible Hub · 可 11:11 希臘文逐詞及形態對照",
-          "url": "https://biblehub.com/text/mark/11-11.htm"
+          "url": "https://biblehub.com/text/mark/11-11.htm",
+          "details": []
         },
         {
           "number": 3,
-          "label": "USCCB · 可 11:1–11 與預備晚餐的呼應",
-          "url": "https://bible.usccb.org/bible/mark/11"
+          "label": "《中文標準譯本》可 14:12–16，兩個門徒預備晚餐",
+          "url": "https://wd.bible/bible/mrk.14.csbt",
+          "details": [
+            "經文對讀"
+          ]
         },
         {
           "number": 4,
           "label": "Ira Brent Driggers，Commentary on Mark 11:1–11 · Working Preacher，進城與君王",
-          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/sunday-of-the-passion-palm-sunday-2/49620"
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/sunday-of-the-passion-palm-sunday-2/49620",
+          "details": []
         },
         {
           "number": 5,
           "label": "《中文標準譯本》· 亞 9:9–10，和平的君王",
-          "url": "https://wd.bible/bible/zec.9.csbt"
+          "url": "https://wd.bible/bible/zec.9.csbt",
+          "details": []
         },
         {
           "number": 6,
           "label": "《中文標準譯本》· 詩 118:25–26，求救與祝福",
-          "url": "https://wd.bible/bible/psa.118.csbt"
+          "url": "https://wd.bible/bible/psa.118.csbt",
+          "details": []
         },
         {
           "number": 7,
           "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
-          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 8,
           "label": "《中文標準譯本》可 11，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/312/MRK.11.CSBT"
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.11.CSBT",
+          "details": []
         },
         {
           "number": 9,
           "label": "《和合本修訂版（神版）》可 11，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
         },
         {
           "number": 10,
           "label": "《新譯本》可 11，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/40/MRK.11.CNV"
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.11.CNV",
+          "details": []
         },
         {
           "number": 11,
           "label": "Thayer，πῶλος 詞條，第 1、2 義及新約用例",
-          "url": "https://biblehub.com/greek/4454.htm"
+          "url": "https://biblehub.com/greek/4454.htm",
+          "details": []
+        },
+        {
+          "number": 12,
+          "label": "SBLGNT · 可 11 全章希臘文",
+          "url": "https://biblehub.com/sbl/mark/11.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "《和合本修訂版》亞 9:9–10",
+          "url": "https://www.bible.com/bible/2625/ZEC.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "WLC · 亞 9:9–10",
+          "url": "https://biblehub.com/wlc/zechariah/9.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "Swete 編《七十士譯本》· 亞 9:9–10",
+          "url": "https://biblehub.com/sepd/zechariah/9.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版》太 21:1–9",
+          "url": "https://www.bible.com/bible/2625/MAT.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "《和合本修訂版》約 12:12–16",
+          "url": "https://www.bible.com/bible/2625/JHN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "《和合本修訂版》詩 118:19–27（希臘篇號 117）",
+          "url": "https://www.bible.com/bible/2625/PSA.118.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "WLC · 詩 118:19–27（希臘篇號 117）",
+          "url": "https://biblehub.com/wlc/psalms/118.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "Swete 編《七十士譯本》· 詩 118:19–27（希臘篇號 117）",
+          "url": "https://biblehub.com/sepd/psalms/118.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 21,
+          "label": "《和合本修訂版》王下 9:13",
+          "url": "https://www.bible.com/bible/2625/2KI.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
         }
       ],
-      "secondReview": "分辨駒子的字義與撒迦利亞書的線索，接詩 118 入殿。"
+      "secondReview": "分辨駒子的字義與撒迦利亞書的線索，接詩 118 入殿。",
+      "compareGroups": [
+        {
+          "ref": "11:2",
+          "question": "兩個門徒會看見甚麼？",
+          "phrases": [
+            "一頭**驢駒**",
+            "一匹**驢駒**",
+            "一頭**小驢**"
+          ],
+          "explanation": "三本都把幼畜譯成驢。看亞 9:9 的圖畫，再數數馬可寫了幾頭。[5][11][12]"
+        },
+        {
+          "ref": "11:3",
+          "question": "村口的人會聽到甚麼理由？",
+          "phrases": [
+            "主**需要**牠",
+            "主**要用**牠",
+            "主**需要**牠"
+          ],
+          "explanation": "標準譯本註明也可理解為牠的主人有需要。三本都接着說會把牠送回，不能由此推斷牠原本屬誰。[8][9][10][12]"
+        },
+        {
+          "ref": "11:9",
+          "question": "眾人先祝福誰？",
+          "phrases": [
+            "奉主名**而來的那一位**",
+            "奉主名**來的**",
+            "奉主名**來的**"
+          ],
+          "explanation": "標準譯本明說「那一位」。把這句和詩 118:26 前半並排，下一節才是群眾對大衛國度的祝福。[12][18][20]"
+        },
+        {
+          "ref": "11:11",
+          "question": "耶穌怎樣看聖殿？",
+          "phrases": [
+            "**環視**周圍的一切",
+            "**看了**周圍的一切",
+            "**察看**了一切"
+          ],
+          "explanation": "三本都說到一切。新譯本用「因為」連起時候已晚和出城，沒有透露祂看過以後的心情。[2][12]"
+        }
+      ],
+      "translationNote": "第 11 節，《中文標準譯本》寫「環視周圍的一切」，《和合本修訂版》寫「看了周圍的一切」。《新譯本》用「察看了一切」，又加上「因為」，把天色與離開的決定連起來。天晚是敘述者給的線索。若說祂因失望而離開，還欠經文的支持。[8][9][10]",
+      "canonicalReading": "從求救到歡迎王進入聖殿。",
+      "followUp": [
+        "第 505、1019、1070、1276 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/MRK.11.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/MRK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/MRK.11.CNV"
+        ]
+      }
     },
     "10087": {
       "id": 10087,
       "day": 88,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "range": "11:12–33",
       "passage": "可 11:12–33",
       "focus": [
-        "11:13、17、24–26"
+        "11:13",
+        "11:17",
+        "11:24",
+        "11:25–26",
+        "11:32"
       ],
       "words": [
         [
           "πᾶσιν τοῖς ἔθνεσιν",
           "pasin tois ethnesin",
           "可 11:17",
-          "為萬國"
+          "為萬國",
+          "這組複數與格詞語指出禱告的殿是為誰而設。「所有」修飾列國。把這幾個字遮住再讀，聖殿仍是禱告的殿，讀者卻容易忘記以賽亞提到那些擔心被隔絕在外的人。[2][5][7]"
         ],
         [
           "ἐλάβετε",
           "elabete",
           "可 11:24",
-          "你們已領受"
+          "你們已領受",
+          "λαμβάνω 的不定過去時直說語氣，主語是正在祈求的「你們」。接下來的 ἔσται 卻是將來時。耶穌把領受說得如此肯定，兩個動詞的時態卻沒有為成就所求定下日期。[7][11]"
         ]
       ],
       "themes": [
@@ -22119,7 +23138,8 @@
       ],
       "arguments": [
         "「你們」先後出現在兩個地方",
-        "分辨殿的用途和審判、兩次懼怕的受詞。"
+        "分辨殿的用途和審判、兩次懼怕的受詞。",
+        "殿中萬國與路上禱告者。"
       ],
       "connections": [
         [
@@ -22129,14 +23149,18 @@
         [
           "以賽亞書 56:3–8",
           "哪兩種人擔心自己沒有位置？上帝分別應許他們甚麼？"
+        ],
+        [
+          "賽 56／耶 7／太 21／約 2",
+          "不捏造攤販騙局，不以禱告歸責病人。"
         ]
       ],
       "debates": [
         "區分 11:24 的時態異文與翻譯，11:25 已有饒恕的吩咐"
       ],
       "applications": [
-        "禱告結束之後",
-        "看看你常去的聚會，為外地僱員代禱時，有沒有一段時間也讓他們按自己的語言和心願帶領禱告？下次預備聚會，可以預先邀請有意參與的人一起選經文、訂時間。"
+        "聚會共用場地",
+        "檢查清場時間"
       ],
       "images": [
         {
@@ -22151,79 +23175,264 @@
         {
           "number": 1,
           "label": "《中文標準譯本》· 馬可福音第 11 章及譯註",
-          "url": "https://wd.bible/bible/mrk.11.csbt"
+          "url": "https://wd.bible/bible/mrk.11.csbt",
+          "details": []
         },
         {
           "number": 2,
           "label": "Bible Hub · 可 11:17 希臘文逐詞及形態對照",
-          "url": "https://biblehub.com/text/mark/11-17.htm"
+          "url": "https://biblehub.com/text/mark/11-17.htm",
+          "details": []
         },
         {
           "number": 3,
-          "label": "USCCB · 可 11 章，無花果樹、抄本與權柄之爭",
-          "url": "https://bible.usccb.org/bible/mark/11"
+          "label": "NET Bible · 可 11 章，無花果樹、抄本及權柄之爭",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+11&version=NET",
+          "details": [
+            "經文對讀"
+          ]
         },
         {
           "number": 4,
           "label": "Gilberto A. Ruiz，Commentary on John 2:13–25 · Working Preacher，僅參照聖殿兌換背景",
-          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/cleansing-the-temple/commentary-on-john-213-25-2"
+          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/cleansing-the-temple/commentary-on-john-213-25-2",
+          "details": []
         },
         {
           "number": 5,
           "label": "USCCB · 賽 56:3–8，外族人與聖殿",
-          "url": "https://bible.usccb.org/bible/isaiah/56"
+          "url": "https://bible.usccb.org/bible/isaiah/56",
+          "details": []
         },
         {
           "number": 6,
           "label": "《中文標準譯本》· 耶 7:1–11，殿門口的信息",
-          "url": "https://wd.bible/bible/jer.7.csbt"
+          "url": "https://wd.bible/bible/jer.7.csbt",
+          "details": []
         },
         {
           "number": 7,
           "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
-          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 8,
           "label": "《中文標準譯本》可 11，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/312/MRK.11.CSBT"
+          "url": "https://www.bible.com/zh-TW/bible/312/MRK.11.CSBT",
+          "details": []
         },
         {
           "number": 9,
           "label": "《和合本修訂版（神版）》可 11，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
         },
         {
           "number": 10,
           "label": "《新譯本》可 11，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/40/MRK.11.CNV"
+          "url": "https://www.bible.com/zh-TW/bible/40/MRK.11.CNV",
+          "details": []
+        },
+        {
+          "number": 11,
+          "label": "SBLGNT · 可 11 全章希臘文",
+          "url": "https://biblehub.com/sbl/mark/11.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版》賽 56:3–8",
+          "url": "https://www.bible.com/bible/2625/ISA.56.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "WLC · 賽 56:3–8",
+          "url": "https://biblehub.com/wlc/isaiah/56.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "Swete 編《七十士譯本》· 賽 56:3–8",
+          "url": "https://biblehub.com/sepd/isaiah/56.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "《和合本修訂版》耶 7:1–15",
+          "url": "https://www.bible.com/bible/2625/JER.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "WLC · 耶 7:1–15",
+          "url": "https://biblehub.com/wlc/jeremiah/7.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "Swete 編《七十士譯本》· 耶 7:1–15",
+          "url": "https://biblehub.com/sepd/jeremiah/7.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "《和合本修訂版》太 21:12–22",
+          "url": "https://www.bible.com/bible/2625/MAT.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "《和合本修訂版》約 2:13–22",
+          "url": "https://www.bible.com/bible/2625/JHN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "《和合本修訂版》耶 8:13",
+          "url": "https://www.bible.com/bible/2625/JER.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 21,
+          "label": "《和合本修訂版》可 13:1–2",
+          "url": "https://www.bible.com/bible/2625/MRK.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 22,
+          "label": "《和合本修訂版》可 14:36",
+          "url": "https://www.bible.com/bible/2625/MRK.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
         }
       ],
-      "secondReview": "分辨殿的用途和審判、兩次懼怕的受詞。"
+      "secondReview": "分辨殿的用途和審判、兩次懼怕的受詞。",
+      "compareGroups": [
+        {
+          "ref": "11:13",
+          "question": "這是甚麼季節？",
+          "phrases": [
+            "不是**結無花果**的季節",
+            "不是**無花果**的季節",
+            "不是**收無花果**的時候"
+          ],
+          "explanation": "標準譯本說結，新譯本說收。希臘文只說無花果的時候，和修留下相同的空間。三本都叫讀者留意時候未到。[3][11]"
+        },
+        {
+          "ref": "11:17",
+          "question": "這殿是給誰禱告的？",
+          "phrases": [
+            "將被稱為**萬國**禱告的殿",
+            "要稱為**萬國**禱告的殿",
+            "要稱為**萬國**禱告的殿"
+          ],
+          "explanation": "三本都保留了「萬國」。讀賽 56:6–7，留意誰在禱告，誰帶他們來。[11][12][14]"
+        },
+        {
+          "ref": "11:24",
+          "question": "耶穌要門徒怎樣相信？",
+          "phrases": [
+            "相信**已經得著了**",
+            "信你們**已經得着了**",
+            "相信**能夠得到**"
+          ],
+          "explanation": "標準譯本把將要得到的異讀列在旁註。新譯本強調把握，單看譯法無從確定所採用的抄本。[3][8][11]"
+        },
+        {
+          "ref": "11:25–26",
+          "question": "三本正文共有哪項吩咐？",
+          "phrases": [
+            "就要**饒恕他**",
+            "就該**饒恕他**",
+            "就該**饒恕他**"
+          ],
+          "explanation": "標準譯本列出第 26 節並註明有古抄本沒有。和修及新譯本把這節放入旁註。第 25 節三本都有這項吩咐。[8][9][10][11]"
+        },
+        {
+          "ref": "11:32",
+          "question": "跟第 18 節相比，領袖怕誰？",
+          "phrases": [
+            "他們怕**民眾**",
+            "卻又怕**眾人**",
+            "他們害怕**群眾**"
+          ],
+          "explanation": "第 18 節怕的是耶穌，這裏換了對象。領袖說不知道之前，已經在盤算眾人的反應。[11]"
+        }
+      ],
+      "translationNote": "第 24 節，《中文標準譯本》作「已經得著了」，並註明有抄本用將來的說法。《和合本修訂版》也有「已經得着了」。《新譯本》說「相信能夠得到，就必得到」，把重音放在把握上。單憑這句譯文，不能反推譯者選了哪一份抄本。[8][9][10]",
+      "canonicalReading": "殿中萬國與路上禱告者。",
+      "followUp": [
+        "第 91、95、505、853、987、1214 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/zh-TW/bible/312/MRK.11.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/MRK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/MRK.11.CNV"
+        ]
+      }
     },
     "10088": {
       "id": 10088,
       "day": 89,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "range": "12:1–27",
       "passage": "可 12:1–27",
       "focus": [
-        "12:2、9、14、17、25"
+        "12:2",
+        "12:9",
+        "12:14",
+        "12:17",
+        "12:25",
+        "12:26"
       ],
       "words": [
         [
           "ἀπόδοτε",
           "apodote",
           "可 12:17",
-          "交還，付給所應得的"
+          "交還，付給所應得的",
+          "這是向多人發出的命令。希臘文只寫出一次這個動詞，卻同時帶着向凱撒和向上帝的兩個要求。耶穌讓他們說出銀幣的歸屬，卻沒有拿出第二件物品，告訴他們上帝只可得哪一部分。[2][6]"
         ],
         [
           "τῷ καιρῷ",
           "tō kairō",
           "可 12:2",
-          "到了時候"
+          "到了時候",
+          "與格交代園主派僕人的時機。11:13 用同一個名詞說還不到無花果的季節。這次時候到了，攔阻園主收取果子的是人。[6]"
         ]
       ],
       "themes": [
@@ -22235,7 +23444,8 @@
       ],
       "arguments": [
         "先有園戶拒絕交出果子，再有人問是否應當把稅款給凱撒",
-        "核 Macdonald 立約說，補愛子、稅款與復活論證。"
+        "核 Macdonald 立約說，補愛子、稅款與復活論證。",
+        "園戶、稅款及復活的三次交鋒。"
       ],
       "connections": [
         [
@@ -22245,14 +23455,18 @@
         [
           "出埃及記 3:4–10",
           "上帝介紹自己之後，說祂看見、聽見了甚麼？祂準備採取甚麼行動？"
+        ],
+        [
+          "賽 5／詩 118／申 25／出 2–3／太 22／路 20",
+          "關係延續和守約兩種讀法。Macdonald 據摘要。"
         ]
       ],
       "debates": [
         "接手園子者未具名，不能據此宣布取代整個民族"
       ],
       "applications": [
-        "一個人的名字",
-        "翻到出 3:6–8，在三位先祖的名字後面抄下上帝說自己要做的事。若你正思念一個人，可以把他的名字和你仍然想問的話一起帶到上帝面前。"
+        "親人離世後的手續",
+        "到荊棘旁重讀名字和行動"
       ],
       "images": [
         {
@@ -22267,55 +23481,275 @@
         {
           "number": 1,
           "label": "《中文標準譯本》· 馬可福音第 12 章及譯註",
-          "url": "https://wd.bible/bible/mrk.12.csbt"
+          "url": "https://wd.bible/bible/mrk.12.csbt",
+          "details": []
         },
         {
           "number": 2,
           "label": "Bible Hub · 可 12:17 希臘文逐詞及形態對照",
-          "url": "https://biblehub.com/text/mark/12-17.htm"
+          "url": "https://biblehub.com/text/mark/12-17.htm",
+          "details": []
         },
         {
           "number": 3,
-          "label": "USCCB · 賽 5 章，葡萄園之歌",
-          "url": "https://bible.usccb.org/bible/isaiah/5"
+          "label": "《和合本修訂版》賽 5:1–7，葡萄園之歌",
+          "url": "https://www.bible.com/bible/2625/ISA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
         },
         {
           "number": 4,
           "label": "N. Clayton Croy，Commentary on Mark 12:1–12 or Mark 12:13–17 · Working Preacher，園戶與稅款",
-          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/parable-of-the-tenants-or-taxes-to-caesar/commentary-on-mark-121-12-13-17"
+          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/parable-of-the-tenants-or-taxes-to-caesar/commentary-on-mark-121-12-13-17",
+          "details": []
         },
         {
           "number": 5,
           "label": "USCCB · 申 25:5–10，為亡兄弟留名的婚姻安排",
-          "url": "https://bible.usccb.org/bible/deuteronomy/25"
+          "url": "https://bible.usccb.org/bible/deuteronomy/25",
+          "details": []
         },
         {
           "number": 6,
           "label": "MorphGNT · SBL 希臘文新約，馬可福音原文與詞形",
-          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt"
+          "url": "https://github.com/morphgnt/sblgnt/blob/master/62-Mk-morphgnt.txt",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 7,
           "label": "《中文標準譯本》可 12，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/312/MRK.12.CSBT"
+          "url": "https://www.bible.com/bible/312/MRK.12.CSBT",
+          "details": []
         },
         {
           "number": 8,
           "label": "《和合本修訂版（神版）》可 12，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "url": "https://www.bible.com/zh-TW/bible/2625/MRK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
         },
         {
           "number": 9,
           "label": "《新譯本》可 12，正文與譯註",
-          "url": "https://www.bible.com/zh-TW/bible/40/MRK.12.CNV"
+          "url": "https://www.bible.com/bible/40/MRK.12.CNV",
+          "details": []
         },
         {
           "number": 10,
           "label": "A. D. Macdonald，Resurrection in Mark 12: Refining the Covenant Hypothesis，JSNT 41，2019，頁 433–457，參摘要兩類解釋",
-          "url": "https://journals.sagepub.com/doi/full/10.1177/0142064X19832193"
+          "url": "https://journals.sagepub.com/doi/full/10.1177/0142064X19832193",
+          "details": []
+        },
+        {
+          "number": 11,
+          "label": "SBLGNT · 可 12 全章希臘文",
+          "url": "https://biblehub.com/sbl/mark/12.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "WLC · 賽 5:1–7",
+          "url": "https://biblehub.com/wlc/isaiah/5.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Swete 編《七十士譯本》· 賽 5:1–7",
+          "url": "https://biblehub.com/sepd/isaiah/5.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》詩 118:19–26（希臘篇號 117）",
+          "url": "https://www.bible.com/bible/2625/PSA.118.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "WLC · 詩 118:19–26（希臘篇號 117）",
+          "url": "https://biblehub.com/wlc/psalms/118.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "Swete 編《七十士譯本》· 詩 118:19–26（希臘篇號 117）",
+          "url": "https://biblehub.com/sepd/psalms/118.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "《和合本修訂版》申 25:5–10",
+          "url": "https://www.bible.com/bible/2625/DEU.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "WLC · 申 25:5–10",
+          "url": "https://biblehub.com/wlc/deuteronomy/25.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "Swete 編《七十士譯本》· 申 25:5–10",
+          "url": "https://biblehub.com/sepd/deuteronomy/25.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "《和合本修訂版》出 2:23–25",
+          "url": "https://www.bible.com/bible/2625/EXO.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 21,
+          "label": "《和合本修訂版》出 3:6–8",
+          "url": "https://www.bible.com/bible/2625/EXO.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 22,
+          "label": "WLC · 出 3:6–8",
+          "url": "https://biblehub.com/wlc/exodus/3.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 23,
+          "label": "Swete 編《七十士譯本》· 出 3:6–8",
+          "url": "https://biblehub.com/sepd/exodus/3.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 24,
+          "label": "《和合本修訂版》太 22:23–33",
+          "url": "https://www.bible.com/bible/2625/MAT.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 25,
+          "label": "SBLGNT · 太 22:23–33",
+          "url": "https://biblehub.com/sbl/matthew/22.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 26,
+          "label": "《和合本修訂版》路 20:34–38",
+          "url": "https://www.bible.com/bible/2625/LUK.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
         }
       ],
-      "secondReview": "核 Macdonald 立約說，補愛子、稅款與復活論證。"
+      "secondReview": "核 Macdonald 立約說，補愛子、稅款與復活論證。",
+      "compareGroups": [
+        {
+          "ref": "12:2",
+          "question": "園主在甚麼時候派人來？",
+          "phrases": [
+            "**收獲**的",
+            "到了**時候**",
+            "到了**時候**"
+          ],
+          "explanation": "標準譯本用旁註說明收成一語是補充。回看 11:13 同一個希臘名詞，無花果的時候尚未到，收取葡萄的時候卻到了。[7][11]"
+        },
+        {
+          "ref": "12:9",
+          "question": "別人會怎樣接手園子？",
+          "phrases": [
+            "**交給**別人",
+            "**轉給**別人",
+            "**租給**別人"
+          ],
+          "explanation": "新譯本把開頭的租約帶回結尾。原文用「給」，接手者沒有被點名。[4][11]"
+        },
+        {
+          "ref": "12:14",
+          "question": "提問者要耶穌作甚麼判斷？",
+          "phrases": [
+            "向凱撒納稅，**可以不可以**",
+            "納稅給凱撒**合不合法**",
+            "納稅給凱撒**可以不可以**"
+          ],
+          "explanation": "和修突出是否合乎規定。原文的動詞有准許的意思，所問也涉及如何在上帝面前看待羅馬的徵稅。[4][11]"
+        },
+        {
+          "ref": "12:17",
+          "question": "耶穌的回答多了誰？",
+          "phrases": [
+            "神的**歸給**神",
+            "神的**歸**神",
+            "神的**應當歸給**神"
+          ],
+          "explanation": "新譯本把命令的語氣譯出來。原文用一個命令帶着兩項要求，沒有列明凱撒可得多少。[2][11]"
+        },
+        {
+          "ref": "12:25",
+          "question": "復活的人在哪一方面像天使？",
+          "phrases": [
+            "既**不娶也不嫁**",
+            "也**不娶也不嫁**",
+            "也**不娶，也不嫁**"
+          ],
+          "explanation": "先讀本句提到的婚嫁，不要由這句比喻推論人死後變成天使。[11]"
+        },
+        {
+          "ref": "12:26",
+          "question": "三本都寫了哪一個希臘原句省去的字？",
+          "phrases": [
+            "我**是**亞伯拉罕的神",
+            "我**是**亞伯拉罕的神",
+            "我**是**亞伯拉罕的神"
+          ],
+          "explanation": "中文用「是」連接兩端，馬可希臘文可直接把兩端並排。回到出 3:6–8 聽完上帝的自稱和應許，才能繼續追問它與復活的關係。[10][11][21][22][23]"
+        }
+      ],
+      "translationNote": "第 9 節，《中文標準譯本》說「交給別人」，《和合本修訂版》說「轉給別人」，《新譯本》說「租給別人」。希臘文 δώσει 是「會給」，「租」把第 1 節的租約帶回結尾。三本都留下同一個空白，接手的人是誰？[7][8][9]",
+      "canonicalReading": "園戶、稅款及復活的三次交鋒。",
+      "followUp": [
+        "第 90、158–159、341、507–509、749、1070、1139 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/MRK.12.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/MRK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/bible/40/MRK.12.CNV"
+        ]
+      }
     },
     "10089": {
       "id": 10089,
@@ -26214,12 +27648,16 @@
       "day": 80,
       "book": "詩篇",
       "kind": "詩歌研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "104",
       "passage": "詩篇 104",
       "focus": [
-        "日夜和水怎樣容納不同生命？",
-        "誰在等候上帝張手？"
+        "104:4",
+        "104:8",
+        "104:14",
+        "104:26",
+        "104:29",
+        "104:30"
       ],
       "themes": [
         "創造的智慧",
@@ -26230,30 +27668,30 @@
       "words": [
         [
           "יַעֲלוּ הָרִים יֵרְדוּ בְקָעוֹת",
-          "yaʿalu harim, yeredu veqaʿot",
-          "山升谷沉，或水越山下谷",
+          "yaʿălû hārîm, yērəḏû ḇəqāʿôṯ",
           "詩 104:8",
+          "山升谷沉，或水越山下谷",
           "兩個動詞都是複數，山和谷各放在動詞後面。可以讀成山谷本身在升降。也可以讓第 7 節奔逃的水繼續做主語，把山谷讀作沿途經過的地方。Kirkpatrick 取前一讀法，把山谷顯露當作插入的一幕，接着再看水退到指定的地方。[5][6][15]"
         ],
         [
           "עֲבֹדָה",
-          "ʿavodah",
-          "勞作、服事",
+          "ʿăḇōḏāh",
           "詩 104:14、23",
+          "勞作、服事",
           "第 14 節 לַעֲבֹדַת הָאָדָם（laʿavodat haʾadam）可理解為供人使用，也可想到人耕作。《和合本修訂版》正文和旁註分別保留這兩個角度。第 23 節再見這個名詞，已是人出門勞碌。把兩節接起來，讀者就能看見人怎樣一面耕作，一面領受地裏的出產。[2][6][16][17]"
         ],
         [
           "לְשַׂחֶק־בּוֹ",
-          "lesaḥeq bo",
-          "在其中玩耍，或與牠玩耍",
+          "ləśaḥeq-bô",
           "詩 104:26",
+          "在其中玩耍，或與牠玩耍",
           "最後的代詞可以指海，也可以指力威亞探。若指海，海獸在其中玩耍。若指海獸，便是上帝與牠玩耍。第 25 節剛寫海有多廣，第 26 節先讓船隻在那裏來往，接着看海獸在同一處活動，讀來尤其自然。[6][18]"
         ],
         [
           "רוּחָם ／ רוּחֲךָ",
-          "ruḥam ／ ruḥakha",
-          "牠們的氣／你的靈",
+          "rûḥām ／ rûḥăḵā",
           "詩 104:29–30",
+          "牠們的氣／你的靈",
           "兩個詞的詞尾，先指牠們，後指你。前一句上帝收回，生命就歸回塵土。後一句上帝差遣，生命就受造。第 33 篇用這個名詞寫上帝口中的氣。來到這裏，請在兩節之間停一停，讓死亡和新生各有分量。[4][19][20][21]"
         ]
       ],
@@ -26265,7 +27703,8 @@
         "衣裳與深水、樓閣與泉源。水退也成了海中住處。",
         "人的飯桌與鳥巢，日落與交更。",
         "牠們的氣和你的靈。願祂喜樂與我要歡喜。最後回到自己的心。",
-        "讀回77篇的問題留在七日回望，研讀收束於吩咐自己的心並轉入可9。"
+        "讀回77篇的問題留在七日回望，研讀收束於吩咐自己的心並轉入可9。",
+        "日夜分工，眾生按時得食。"
       ],
       "connections": [
         [
@@ -26295,6 +27734,10 @@
         [
           "詩 77:1–6",
           "第 175 日夜間記念"
+        ],
+        [
+          "創 1／詩 33、104／來 1",
+          "風和使者語序、山水移動與氣息的詞尾。"
         ]
       ],
       "debates": [
@@ -26302,168 +27745,353 @@
         "第 30 節沒有承諾同一生命立即復還。第 35 節對人的重話不可抹去或私自執行。"
       ],
       "applications": [
-        "回訪第 73、74 日手帳，重看夜班與休息。"
+        "夜更和補眠",
+        "安排安靜時段"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437854/1685823/main-image",
-          "左下方一頭鯨魚浮出海面，帆船和小艇隱沒在浪花中",
-          "捕鯨者｜J. M. W. Turner，約 1845 年，布本油畫",
-          "The Met · Catharine Lorillard Wolfe Collection, Wolfe Fund, 1896 · 96.29 · Public Domain",
-          "https://www.metmuseum.org/art/collection/search/437854",
-          "先找中間偏左的白帆，再看左下方的鯨魚。透納畫的是十九世紀捕鯨場面。詩 104:26 也讓船和海獸同場，卻沒有說人追捕牠。這幅畫也不能替力威亞探鑑定物種。"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437854/1685823/main-image",
+          "title": "捕鯨者｜J. M. W. Turner，約 1845 年，布本油畫",
+          "alt": "左下方一頭鯨魚浮出海面，帆船和小艇隱沒在浪花中",
+          "credit": "The Met · Catharine Lorillard Wolfe Collection, Wolfe Fund, 1896 · 96.29 · Public Domain",
+          "license": "The Met · Catharine Lorillard Wolfe Collection, Wolfe Fund, 1896 · 96.29 · Public Domain",
+          "link": "https://www.metmuseum.org/art/collection/search/437854",
+          "reading": "先找中間偏左的白帆，再看左下方的鯨魚。透納畫的是十九世紀捕鯨場面。詩 104:26 也讓船和海獸同場，卻沒有說人追捕牠。這幅畫也不能替力威亞探鑑定物種。"
+        }
       ],
       "sources": [
-        [
-          "中文標準譯本 · 詩篇 104",
-          "https://wd.bible/bible/psa.104.csbt",
-          "經文對讀",
-          "繁體正文及譯註"
+        {
+          "number": 1,
+          "label": "中文標準譯本 · 詩篇 104",
+          "url": "https://wd.bible/bible/psa.104.csbt",
+          "details": [
+            "經文對讀",
+            "繁體正文及譯註"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "和合本修訂版（神版） · 詩篇 104",
+          "url": "https://www.bible.com/bible/2625/PSA.104.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀",
+            "繁體正文及譯註"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "新譯本 · 詩篇 104",
+          "url": "https://www.bible.com/zh-TW/bible/40/PSA.104.CNV",
+          "details": [
+            "經文對讀",
+            "繁體正文及譯註"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Westminster Leningrad Codex · 詩篇 104",
+          "url": "https://biblehub.com/wlc/psalms/104.htm",
+          "details": [
+            "希伯來文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "Mechon Mamre · תהלים 104",
+          "url": "https://mechon-mamre.org/p/pt/pt26a4.htm",
+          "details": [
+            "希伯來經節編號"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "A. F. Kirkpatrick · Cambridge Bible for Schools and Colleges, Psalm 104",
+          "url": "https://biblehub.com/commentaries/cambridge/psalms/104.htm",
+          "details": [
+            "詩篇註釋",
+            "第 8、14–18、26、29–35 節"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "和合本修訂版（神版） · 創世記 1",
+          "url": "https://www.bible.com/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀",
+            "繁體正文及譯註"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "The Metropolitan Museum of Art · Whalers",
+          "url": "https://www.metmuseum.org/art/collection/search/437854",
+          "details": [
+            "館藏及原圖",
+            "96.29 · Public Domain"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 詩 104:18",
+          "url": "https://biblehub.com/text/psalms/104-18.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "Jeehoon Brian Kim · YHWH as Gardener in the Old Testament with Special Reference to Psalm 104",
+          "url": "https://www.twu.ca/sites/default/files/258262_pdf_da6da0ec-6c33-11e3-b354-ab3e2e1ba5b1_kim_j.pdf#page=78",
+          "details": [
+            "古代詩歌對讀",
+            "Trinity Western University 碩士論文，2013。詩 104:20–23 與 Hymn to Aten 第 27–45 行對照表。"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "Bernd U. Schipper · Egyptian Backgrounds to the Psalms",
+          "url": "https://academic.oup.com/edited-volume/35006/chapter-abstract/298739466?login=false",
+          "details": [
+            "研究史",
+            "The Oxford Handbook of the Psalms，第 4 章公開摘要。詩 104 與阿頓頌歌的比較問題。"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 詩 104:24",
+          "url": "https://biblehub.com/text/psalms/104-24.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "和合本修訂版（神版） · 詩篇 74",
+          "url": "https://www.bible.com/bible/2625/PSA.74.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀",
+            "繁體正文及譯註"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "NET Bible · Psalm 104",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm%20104&version=NET",
+          "details": [
+            "翻譯及文本註",
+            "第 26–27、31、35 節，海獸與眾生的範圍"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "Bible Hub · 詩 104:8",
+          "url": "https://biblehub.com/text/psalms/104-8.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "Bible Hub · 詩 104:14",
+          "url": "https://biblehub.com/text/psalms/104-14.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "Bible Hub · 詩 104:23",
+          "url": "https://biblehub.com/text/psalms/104-23.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "Bible Hub · 詩 104:26",
+          "url": "https://biblehub.com/text/psalms/104-26.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "Bible Hub · 詩 104:29",
+          "url": "https://biblehub.com/text/psalms/104-29.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "Bible Hub · 詩 104:30",
+          "url": "https://biblehub.com/text/psalms/104-30.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 21,
+          "label": "和合本修訂版（神版） · 詩篇 33",
+          "url": "https://www.bible.com/bible/2625/PSA.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀",
+            "繁體正文及譯註"
+          ]
+        },
+        {
+          "number": 22,
+          "label": "Bible Hub · 詩 104:31",
+          "url": "https://biblehub.com/text/psalms/104-31.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 23,
+          "label": "Bible Hub · 詩 104:34",
+          "url": "https://biblehub.com/text/psalms/104-34.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 24,
+          "label": "Bible Hub · 詩 104:35",
+          "url": "https://biblehub.com/text/psalms/104-35.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 25,
+          "label": "Bible Hub · 詩 104:1",
+          "url": "https://biblehub.com/text/psalms/104-1.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 26,
+          "label": "和合本修訂版（神版） · 馬可福音 9",
+          "url": "https://www.bible.com/bible/2625/MRK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀",
+            "繁體正文及譯註"
+          ]
+        },
+        {
+          "number": 27,
+          "label": "和合本修訂版（神版） · 詩篇 77",
+          "url": "https://www.bible.com/bible/2625/PSA.77.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀",
+            "繁體正文及譯註"
+          ]
+        },
+        {
+          "number": 28,
+          "label": "Swete 編《七十士譯本》· 詩 103，網站按中文第 104 篇索引",
+          "url": "https://biblehub.com/sepd/psalms/104.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 29,
+          "label": "《和合本修訂版》來 1:5–8",
+          "url": "https://www.bible.com/bible/2625/HEB.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 30,
+          "label": "SBLGNT · 來 1:5–8",
+          "url": "https://biblehub.com/sbl/hebrews/1.htm",
+          "details": [
+            "原文對照"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "104:4",
+          "question": "誰受差遣？",
+          "phrases": [
+            "以**風**作自己的使者",
+            "以**風**為使者",
+            "用**風**作你的使者"
+          ],
+          "explanation": "三本都從雲和風讀下來。希伯來文的詞序也容許把使者放在前面。來 1:7 把這一句放在天使與兒子的比較之中。[4][6][28][29][30]"
+        },
+        {
+          "ref": "104:8",
+          "question": "誰在移動？",
+          "phrases": [
+            "**眾水**向上漫過群山",
+            "**諸山**上升",
+            "**眾水**流經群山"
+          ],
+          "explanation": "標準譯本和新譯本沿用上節的水作主語。和修讓山上升、谷下沉。標準譯本也在旁註列出這一讀法。[1][4][6][15]"
+        },
+        {
+          "ref": "104:14",
+          "question": "人怎樣得到食物？",
+          "phrases": [
+            "長出來**供人需用**",
+            "生長，**供給人用**",
+            "**為了人的需用**使蔬菜生長"
+          ],
+          "explanation": "和修另註人耕種的讀法。重讀第 23 節，看看供應與人的勞動怎樣一起出現在這首詩裏。[2][6][16][17]"
+        },
+        {
+          "ref": "104:26",
+          "question": "船旁的生命叫甚麼？",
+          "phrases": [
+            "**利維坦**在裡面玩耍",
+            "你所造的**力威亞探**",
+            "你所造的**大魚**"
+          ],
+          "explanation": "和修旁註說明是音譯。三本都讓牠在海裏活動。對讀詩 74:14，上帝在那首詩裏對牠做甚麼？[2][6][13][14][18]"
+        },
+        {
+          "ref": "104:29",
+          "question": "被收回的是誰的氣？",
+          "phrases": [
+            "牠們的**氣息**",
+            "牠們的**氣**",
+            "牠們的**氣息**"
+          ],
+          "explanation": "三本都寫「牠們的」。動詞先說上帝收回，再說活物死亡、歸回塵土。留意下一節名詞的詞尾怎樣改變。[4][19]"
+        },
+        {
+          "ref": "104:30",
+          "question": "這一次是誰的氣？",
+          "phrases": [
+            "發出你的**氣息**",
+            "差遣你的**靈**",
+            "發出你的**靈**"
+          ],
+          "explanation": "兩節都用 רוּחַ。標準譯本保留相同的譯詞，另註「靈」。和修和新譯本在這裏換詞，讓人注意賜生命的上帝。先讀地面得更新的描述，再談更遠的盼望。[1][4][20][21]"
+        }
+      ],
+      "translationNote": "第 8 節《和合本修訂版》讓山升谷沉，《新譯本》和《中文標準譯本》讓眾水流經山谷，後者另註山谷升降。第 26 節《和合本修訂版》寫「力威亞探」，旁註說這是音譯，指一種海獸。《中文標準譯本》稱「利維坦」，《新譯本》用「大魚」。三本都讓牠在海中活動。第 29–30 節《中文標準譯本》兩次用「氣息」，第 30 節旁註「靈」。《和合本修訂版》從「氣」轉到「靈」，《新譯本》從「氣息」轉到「靈」。前一種譯法讓人聽見重複，後兩種則突出了賜生命的那一位。",
+      "canonicalReading": "日夜分工，眾生按時得食。",
+      "followUp": [
+        "第 198 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://wd.bible/bible/psa.104.csbt"
         ],
-        [
-          "和合本修訂版（神版） · 詩篇 104",
-          "https://www.bible.com/bible/2625/PSA.104.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀",
-          "繁體正文及譯註"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/PSA.104.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "新譯本 · 詩篇 104",
-          "https://www.bible.com/zh-TW/bible/40/PSA.104.CNV",
-          "經文對讀",
-          "繁體正文及譯註"
-        ],
-        [
-          "Westminster Leningrad Codex · 詩篇 104",
-          "https://biblehub.com/wlc/psalms/104.htm",
-          "希伯來文底本"
-        ],
-        [
-          "Mechon Mamre · תהלים 104",
-          "https://mechon-mamre.org/p/pt/pt26a4.htm",
-          "希伯來經節編號"
-        ],
-        [
-          "A. F. Kirkpatrick · Cambridge Bible for Schools and Colleges, Psalm 104",
-          "https://biblehub.com/commentaries/cambridge/psalms/104.htm",
-          "詩篇註釋",
-          "第 8、14–18、26、29–35 節"
-        ],
-        [
-          "和合本修訂版（神版） · 創世記 1",
-          "https://www.bible.com/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀",
-          "繁體正文及譯註"
-        ],
-        [
-          "The Metropolitan Museum of Art · Whalers",
-          "https://www.metmuseum.org/art/collection/search/437854",
-          "館藏及原圖",
-          "96.29 · Public Domain"
-        ],
-        [
-          "Bible Hub · 詩 104:18",
-          "https://biblehub.com/text/psalms/104-18.htm",
-          "原文詞形"
-        ],
-        [
-          "Jeehoon Brian Kim · YHWH as Gardener in the Old Testament with Special Reference to Psalm 104",
-          "https://www.twu.ca/sites/default/files/258262_pdf_da6da0ec-6c33-11e3-b354-ab3e2e1ba5b1_kim_j.pdf#page=78",
-          "古代詩歌對讀",
-          "Trinity Western University 碩士論文，2013。詩 104:20–23 與 Hymn to Aten 第 27–45 行對照表。"
-        ],
-        [
-          "Bernd U. Schipper · Egyptian Backgrounds to the Psalms",
-          "https://academic.oup.com/edited-volume/35006/chapter-abstract/298739466?login=false",
-          "研究史",
-          "The Oxford Handbook of the Psalms，第 4 章公開摘要。詩 104 與阿頓頌歌的比較問題。"
-        ],
-        [
-          "Bible Hub · 詩 104:24",
-          "https://biblehub.com/text/psalms/104-24.htm",
-          "原文詞形"
-        ],
-        [
-          "和合本修訂版（神版） · 詩篇 74",
-          "https://www.bible.com/bible/2625/PSA.74.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀",
-          "繁體正文及譯註"
-        ],
-        [
-          "NET Bible · Psalm 104",
-          "https://www.biblegateway.com/passage/?search=Psalm%20104&version=NET",
-          "翻譯及文本註",
-          "第 26–27、31、35 節，海獸與眾生的範圍"
-        ],
-        [
-          "Bible Hub · 詩 104:8",
-          "https://biblehub.com/text/psalms/104-8.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 詩 104:14",
-          "https://biblehub.com/text/psalms/104-14.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 詩 104:23",
-          "https://biblehub.com/text/psalms/104-23.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 詩 104:26",
-          "https://biblehub.com/text/psalms/104-26.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 詩 104:29",
-          "https://biblehub.com/text/psalms/104-29.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 詩 104:30",
-          "https://biblehub.com/text/psalms/104-30.htm",
-          "原文詞形"
-        ],
-        [
-          "和合本修訂版（神版） · 詩篇 33",
-          "https://www.bible.com/bible/2625/PSA.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀",
-          "繁體正文及譯註"
-        ],
-        [
-          "Bible Hub · 詩 104:31",
-          "https://biblehub.com/text/psalms/104-31.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 詩 104:34",
-          "https://biblehub.com/text/psalms/104-34.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 詩 104:35",
-          "https://biblehub.com/text/psalms/104-35.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 詩 104:1",
-          "https://biblehub.com/text/psalms/104-1.htm",
-          "原文詞形"
-        ],
-        [
-          "和合本修訂版（神版） · 馬可福音 9",
-          "https://www.bible.com/bible/2625/MRK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀",
-          "繁體正文及譯註"
-        ],
-        [
-          "和合本修訂版（神版） · 詩篇 77",
-          "https://www.bible.com/bible/2625/PSA.77.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀",
-          "繁體正文及譯註"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/PSA.104.CNV"
         ]
-      ]
+      }
     },
     "10174": {
       "id": 10174,
@@ -71763,7 +73391,7 @@
       1,
       365
     ],
-    "readThrough": 79,
+    "readThrough": 89,
     "key": "read 是本輪實讀的文章。revisit 只按日程定位，未作結論。空白論點表示未讀至相關段落。",
     "themes": [
       {
@@ -71888,10 +73516,7 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
-          }
-        ],
-        "claim": "受造秩序、賜糧、蒙福之日。創 1:1–2:3 尚未說新創造。兩段創造敘事的焦點各異。創 6:12 重提觀看，地上滿了暴力。啟 22 把生命樹放在城中。水域重疊和露出乾地呼應創 1。地上仍會失收，8:22 是時節的延續。土地出產、風海聽命由馬可用來講國度及發問，未作創造敘事的逐項重演。詩 8 星空下的人受託管理，詩 19 諸天傳揚，詩 29 眾水之上有王，詩 33 創造和列國的籌算前後同讀。",
-        "revisit": [
+          },
           {
             "day": 80,
             "id": 10079,
@@ -71899,10 +73524,37 @@
             "range": "104"
           },
           {
+            "day": 83,
+            "id": 10082,
+            "book": "馬可福音",
+            "range": "10:1–16"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
+          }
+        ],
+        "claim": "受造秩序、賜糧、蒙福之日。創 1:1–2:3 尚未說新創造。兩段創造敘事的焦點各異。創 6:12 重提觀看，地上滿了暴力。啟 22 把生命樹放在城中。水域重疊和露出乾地呼應創 1。地上仍會失收，8:22 是時節的延續。土地出產、風海聽命由馬可用來講國度及發問，未作創造敘事的逐項重演。詩 8 星空下的人受託管理，詩 19 諸天傳揚，詩 29 眾水之上有王，詩 33 創造和列國的籌算前後同讀。詩 104 氣息歸還與地面更新，馬可引創 1、2 談一體，談復活時卻拒絕從原有婚嫁直接推算。",
+        "revisit": [
+          {
             "day": 197,
             "id": 10196,
             "book": "希伯來書",
             "range": "1:1–4"
+          },
+          {
+            "day": 501,
+            "id": 10494,
+            "book": "馬太福音",
+            "range": "19:1–15"
+          },
+          {
+            "day": 509,
+            "id": 10502,
+            "book": "馬太福音",
+            "range": "22:23–46"
           },
           {
             "day": 1062,
@@ -72077,9 +73729,27 @@
             "id": 10075,
             "book": "詩篇",
             "range": "8"
+          },
+          {
+            "day": 80,
+            "id": 10079,
+            "book": "詩篇",
+            "range": "104"
+          },
+          {
+            "day": 83,
+            "id": 10082,
+            "book": "馬可福音",
+            "range": "10:1–16"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
           }
         ],
-        "claim": "創 1:26–31 將地、動物、人分清。男女受託並領受供應。塵土和氣息、幫助者和骨肉，先於工作成效。創 5:1–3 以人類受造引到塞特家系，語序倒轉。動物與人都要活，9:6 以形像申論人的血。關係稱謂和匿名者有各自的行動與聲音，不可由症狀推定道德或屬靈狀態。母親能代女兒求助，另一人由耶穌單獨接觸，不把障礙解作不信的表徵。家中被帶走、被購得或被交付的人各有處境。夏甲說出自己所看見的、提出稱呼。女兒的沉默、父親的不知情、以撒未有述說和女子可以不肯。不同情境都不能把沉默當作同意。利百加自己的回答和兩位兒子的名字不可省。詩 8 在月亮星宿與群畜之間說人戴冠冕，造物主的名包圍全詩。",
+        "claim": "創 1:26–31 將地、動物、人分清。男女受託並領受供應。塵土和氣息、幫助者和骨肉，先於工作成效。創 5:1–3 以人類受造引到塞特家系，語序倒轉。動物與人都要活，9:6 以形像申論人的血。關係稱謂和匿名者有各自的行動與聲音，不可由症狀推定道德或屬靈狀態。母親能代女兒求助，另一人由耶穌單獨接觸，不把障礙解作不信的表徵。家中被帶走、被購得或被交付的人各有處境。夏甲說出自己所看見的、提出稱呼。女兒的沉默、父親的不知情、以撒未有述說和女子可以不肯。不同情境都不能把沉默當作同意。利百加自己的回答和兩位兒子的名字不可省。詩 8 在月亮星宿與群畜之間說人戴冠冕，造物主的名包圍全詩。日夜間人和野獸各有作息。從起初的兩人讀到申命記的家戶。錢幣上有像，耶穌沒有把創 1 直接引進答案。",
         "revisit": [
           {
             "day": 102,
@@ -72112,6 +73782,18 @@
             "range": "2:1–9"
           },
           {
+            "day": 340,
+            "id": 10336,
+            "book": "申命記",
+            "range": "24"
+          },
+          {
+            "day": 341,
+            "id": 10337,
+            "book": "申命記",
+            "range": "25"
+          },
+          {
             "day": 388,
             "id": 10382,
             "book": "士師記",
@@ -72122,6 +73804,12 @@
             "id": 10387,
             "book": "路得記",
             "range": "1"
+          },
+          {
+            "day": 508,
+            "id": 10501,
+            "book": "馬太福音",
+            "range": "22:1–22"
           }
         ],
         "question": "重核雅 3:9 用口待人與來 2 引詩 8 的關係。"
@@ -72308,10 +73996,46 @@
             "id": 10076,
             "book": "詩篇",
             "range": "19"
+          },
+          {
+            "day": 80,
+            "id": 10079,
+            "book": "詩篇",
+            "range": "104"
+          },
+          {
+            "day": 82,
+            "id": 10081,
+            "book": "馬可福音",
+            "range": "9:30–50"
+          },
+          {
+            "day": 84,
+            "id": 10083,
+            "book": "馬可福音",
+            "range": "10:17–31"
+          },
+          {
+            "day": 88,
+            "id": 10087,
+            "book": "馬可福音",
+            "range": "11:12–33"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
           }
         ],
-        "claim": "導論提出土地受傷，創 7 的水反照分水。蛇扭轉許可。創 3 直接咒詛蛇和地，創 4 直接指該隱。穿衣與逐出、追究與保護並讀。6:8–9 的先後不足以證明因果。死亡名單和罪責判斷分開。8:21 依然提到惡。9:25 是挪亞發言。語言多樣不等同受咒。從權柄到赦罪，再讀 3:30 的指控與賽 6 的審判，未把聽不懂直接定作褻瀆。悔改也向掌權者發出。人心發出惡，門徒仍可能心硬。法老全家受災和撒萊的虐待各追問責任，受祝福沒有豁免傷害鄰舍的後果。本來為城求情的人被基拉耳王反問。羅得被拉出不解消女兒面對的傷害，憐恤、記念、審判分辨。詩 1 的審判使人追問道路的盡頭，詩 19 的僕人求赦免自己尚未察覺的過犯。",
+        "claim": "導論提出土地受傷，創 7 的水反照分水。蛇扭轉許可。創 3 直接咒詛蛇和地，創 4 直接指該隱。穿衣與逐出、追究與保護並讀。6:8–9 的先後不足以證明因果。死亡名單和罪責判斷分開。8:21 依然提到惡。9:25 是挪亞發言。語言多樣不等同受咒。從權柄到赦罪，再讀 3:30 的指控與賽 6 的審判，未把聽不懂直接定作褻瀆。悔改也向掌權者發出。人心發出惡，門徒仍可能心硬。法老全家受災和撒萊的虐待各追問責任，受祝福沒有豁免傷害鄰舍的後果。本來為城求情的人被基拉耳王反問。羅得被拉出不解消女兒面對的傷害，憐恤、記念、審判分辨。詩 1 的審判使人追問道路的盡頭，詩 19 的僕人求赦免自己尚未察覺的過犯。詩末罪人之願仍留難題。絆倒、捨財、無花果、收租各有受眾。從樹和園戶不可推出對整個民族的定罪。",
         "revisit": [
+          {
+            "day": 91,
+            "id": 10090,
+            "book": "馬可福音",
+            "range": "13:1–23"
+          },
           {
             "day": 97,
             "id": 10096,
@@ -72343,6 +74067,12 @@
             "range": "13:1–23"
           },
           {
+            "day": 507,
+            "id": 10500,
+            "book": "馬太福音",
+            "range": "21:33–46"
+          },
+          {
             "day": 532,
             "id": 10525,
             "book": "詩篇",
@@ -72371,6 +74101,12 @@
             "id": 10909,
             "book": "以西結書",
             "range": "18"
+          },
+          {
+            "day": 995,
+            "id": 10986,
+            "book": "以賽亞書",
+            "range": "66"
           },
           {
             "day": 1114,
@@ -72551,9 +74287,21 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
+          },
+          {
+            "day": 82,
+            "id": 10081,
+            "book": "馬可福音",
+            "range": "9:30–50"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
           }
         ],
-        "claim": "由立約對象發問。出 31 的安息日記號有特定群體。父親對挪亞的期盼和巴比倫神話結尾都須與上帝後來親口立約分開。創 6:18 初提約，8:21 內心決定，9:8–17 向一家說話，及於眾生。先聽向後裔的賜地應許，再辨本人如何取得墓地。地、後裔與上帝親自作他們的上帝。立約記號、承約人和賜福範圍需分辨。三次提年歲、日期，記下兩人各自發笑。將軍非各與王所求的誓、上帝指着自己所起的誓、僕人可免責的誓各有不同對象。應許之地只買下一塊墓地。家人祝願後裔得城門，祖先誓言與祝詞的聲音有別。詩 2 與大衛之約的父子稱呼並看。詩 33 的盾牌與亞伯蘭所聽的話互照。",
+        "claim": "由立約對象發問。出 31 的安息日記號有特定群體。父親對挪亞的期盼和巴比倫神話結尾都須與上帝後來親口立約分開。創 6:18 初提約，8:21 內心決定，9:8–17 向一家說話，及於眾生。先聽向後裔的賜地應許，再辨本人如何取得墓地。地、後裔與上帝親自作他們的上帝。立約記號、承約人和賜福範圍需分辨。三次提年歲、日期，記下兩人各自發笑。將軍非各與王所求的誓、上帝指着自己所起的誓、僕人可免責的誓各有不同對象。應許之地只買下一塊墓地。家人祝願後裔得城門，祖先誓言與祝詞的聲音有別。詩 2 與大衛之約的父子稱呼並看。詩 33 的盾牌與亞伯蘭所聽的話互照。利 2 的鹽與供物要分辨。出 2–3 記念與先祖的約，馬可用荊棘篇回答撒都該人，保留關係和信守應許兩種論證。",
         "revisit": [
           {
             "day": 102,
@@ -72586,6 +74334,18 @@
             "range": "49:29–33、50:1–14"
           },
           {
+            "day": 158,
+            "id": 10157,
+            "book": "出埃及記",
+            "range": "2"
+          },
+          {
+            "day": 159,
+            "id": 10158,
+            "book": "出埃及記",
+            "range": "3"
+          },
+          {
             "day": 207,
             "id": 10206,
             "book": "希伯來書",
@@ -72596,6 +74356,12 @@
             "id": 10214,
             "book": "出埃及記",
             "range": "31"
+          },
+          {
+            "day": 227,
+            "id": 10225,
+            "book": "利未記",
+            "range": "2"
           },
           {
             "day": 249,
@@ -72620,6 +74386,12 @@
             "id": 10477,
             "book": "撒母耳記下",
             "range": "7:1–17"
+          },
+          {
+            "day": 509,
+            "id": 10502,
+            "book": "馬太福音",
+            "range": "22:23–46"
           },
           {
             "day": 553,
@@ -72830,9 +74602,21 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
+          },
+          {
+            "day": 87,
+            "id": 10086,
+            "book": "馬可福音",
+            "range": "11:1–11"
+          },
+          {
+            "day": 88,
+            "id": 10087,
+            "book": "馬可福音",
+            "range": "11:12–33"
           }
         ],
-        "claim": "創造敘事的受福者包括水族、飛鳥、人和第七日。揀選一家是後續問題。名單限定塞特家系，賜名和賜福卻包括男女。分清列國和單支家譜。創 11:26 暫停後，以旁白和人物所知的差距銜接可 1，保留萬族問題。以西結的飛鳥與芥菜樹蔭可對讀。低加坡里的傳揚未明引列國表。推羅婦人從先後次序說到同桌的碎屑。轉回創 12，分辨一家蒙召與萬族得福。誰受災、誰祝福、誰有家譜。加 3:8「因你」與創 12:3 貼近，「萬國」另比創 18:18、22:18。第 17 章分開賜福以實瑪利與指名以撒。蒙揀選與家中公義，兩個兒子同為後裔和賜給以撒的應許。萬國蒙福與萬國彼此祝福保留不同語態。以撒受祝福，接着以實瑪利十二位族長逐一具名。詩 2 列國可被賜作基業，詩 33 蒙揀選的民屬於上帝。",
+        "claim": "創造敘事的受福者包括水族、飛鳥、人和第七日。揀選一家是後續問題。名單限定塞特家系，賜名和賜福卻包括男女。分清列國和單支家譜。創 11:26 暫停後，以旁白和人物所知的差距銜接可 1，保留萬族問題。以西結的飛鳥與芥菜樹蔭可對讀。低加坡里的傳揚未明引列國表。推羅婦人從先後次序說到同桌的碎屑。轉回創 12，分辨一家蒙召與萬族得福。誰受災、誰祝福、誰有家譜。加 3:8「因你」與創 12:3 貼近，「萬國」另比創 18:18、22:18。第 17 章分開賜福以實瑪利與指名以撒。蒙揀選與家中公義，兩個兒子同為後裔和賜給以撒的應許。萬國蒙福與萬國彼此祝福保留不同語態。以撒受祝福，接着以實瑪利十二位族長逐一具名。詩 2 列國可被賜作基業，詩 33 蒙揀選的民屬於上帝。亞 9 的王向列國講和平，賽 56 殿中萬國包括親自前來敬拜的外族人。",
         "revisit": [
           {
             "day": 102,
@@ -72853,6 +74637,12 @@
             "range": "15:21–39"
           },
           {
+            "day": 505,
+            "id": 10498,
+            "book": "馬太福音",
+            "range": "21:1–22"
+          },
+          {
             "day": 553,
             "id": 10545,
             "book": "歷代志上",
@@ -72863,6 +74653,18 @@
             "id": 10908,
             "book": "以西結書",
             "range": "17"
+          },
+          {
+            "day": 987,
+            "id": 10976,
+            "book": "以賽亞書",
+            "range": "56"
+          },
+          {
+            "day": 1019,
+            "id": 31010,
+            "book": "撒迦利亞書",
+            "range": "9、10"
           },
           {
             "day": 1156,
@@ -72995,9 +74797,27 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
+          },
+          {
+            "day": 81,
+            "id": 10080,
+            "book": "馬可福音",
+            "range": "9:1–29"
+          },
+          {
+            "day": 85,
+            "id": 10084,
+            "book": "馬可福音",
+            "range": "10:32–45"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
           }
         ],
-        "claim": "申 5 的昔日奴役與出 16 的糧，從制訂作息者與受供應者兩面看歇工。方舟和蒲草箱同詞，記念的對象有別。可 1:2 的使者措辭見出 23:20。出 23 的使者與施洗約翰按人稱讀，申 5 以曾為奴說明誰能休息。下埃及的家得財，埃及人夏甲反被苦待。創 15 的四百年、出 12 的居地和年數，按希伯來本與不同希臘傳本分查。被拉進門、帶出城和母子在曠野得水各有情境。以後對讀不先定為出埃及預表。彌 6 的行公義放回出埃及的回顧。軍力無法保證得救，在詩 33 延伸到饑荒中的存活。",
+        "claim": "申 5 的昔日奴役與出 16 的糧，從制訂作息者與受供應者兩面看歇工。方舟和蒲草箱同詞，記念的對象有別。可 1:2 的使者措辭見出 23:20。出 23 的使者與施洗約翰按人稱讀，申 5 以曾為奴說明誰能休息。下埃及的家得財，埃及人夏甲反被苦待。創 15 的四百年、出 12 的居地和年數，按希伯來本與不同希臘傳本分查。被拉進門、帶出城和母子在曠野得水各有情境。以後對讀不先定為出埃及預表。彌 6 的行公義放回出埃及的回顧。軍力無法保證得救，在詩 33 延伸到饑荒中的存活。路加山上所談的離去，馬可的贖價和荊棘中下來救人的上帝，要照不同上下文理解。",
         "revisit": [
           {
             "day": 157,
@@ -73010,6 +74830,12 @@
             "id": 10157,
             "book": "出埃及記",
             "range": "2"
+          },
+          {
+            "day": 159,
+            "id": 10158,
+            "book": "出埃及記",
+            "range": "3"
           },
           {
             "day": 169,
@@ -73070,6 +74896,12 @@
             "id": 10770,
             "book": "彌迦書",
             "range": "6"
+          },
+          {
+            "day": 1094,
+            "id": 11094,
+            "book": "路加福音",
+            "range": "9:1–36"
           },
           {
             "day": 1162,
@@ -73268,9 +75100,21 @@
             "id": 20073,
             "book": "詩篇",
             "range": "全卷"
+          },
+          {
+            "day": 84,
+            "id": 10083,
+            "book": "馬可福音",
+            "range": "10:17–31"
+          },
+          {
+            "day": 88,
+            "id": 10087,
+            "book": "馬可福音",
+            "range": "11:12–33"
           }
         ],
-        "claim": "受造的地、寄居的先祖與被擄後可能的讀者分層。從土而出、歸土、離園、地接血、不能安身、雙手求安慰，先讀清不同原因。土地再有出產，已有居民的迦南要在第 49–50 日再讀。賽 40 安慰經歷被擄的人，結 17 由被帶去到親自栽種。結 12 的行裝屬被擄預告。創 23 的外人需協商墓地，來 11 延至天上的家鄉。抵達時地上早有居民。寄居、分地和得地進度各異，不能把後來讀法或買地手續移到初到之日。寄居者在城門受排擠，在水井爭執中立約，在墓地交接中取得產業。勿把希伯崙和示劍兩次買地混作一宗。送別、驅離和回來安葬有不同主動權。十四次詩篇選讀要分清王朝、被擄和歸回的聲音。",
+        "claim": "受造的地、寄居的先祖與被擄後可能的讀者分層。從土而出、歸土、離園、地接血、不能安身、雙手求安慰，先讀清不同原因。土地再有出產，已有居民的迦南要在第 49–50 日再讀。賽 40 安慰經歷被擄的人，結 17 由被帶去到親自栽種。結 12 的行裝屬被擄預告。創 23 的外人需協商墓地，來 11 延至天上的家鄉。抵達時地上早有居民。寄居、分地和得地進度各異，不能把後來讀法或買地手續移到初到之日。寄居者在城門受排擠，在水井爭執中立約，在墓地交接中取得產業。勿把希伯崙和示劍兩次買地混作一宗。送別、驅離和回來安葬有不同主動權。十四次詩篇選讀要分清王朝、被擄和歸回的聲音。為福音撇下田地和家，得來的群體也有迫害。殿門口受欺壓的寄居者與在殿中喜樂的外族人分讀。",
         "revisit": [
           {
             "day": 103,
@@ -73345,6 +75189,12 @@
             "range": "1"
           },
           {
+            "day": 853,
+            "id": 10839,
+            "book": "耶利米書",
+            "range": "7"
+          },
+          {
             "day": 922,
             "id": 10908,
             "book": "以西結書",
@@ -73355,6 +75205,12 @@
             "id": 10950,
             "book": "以賽亞書",
             "range": "40"
+          },
+          {
+            "day": 987,
+            "id": 10976,
+            "book": "以賽亞書",
+            "range": "56"
           },
           {
             "day": 1162,
@@ -73535,9 +75391,39 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
+          },
+          {
+            "day": 82,
+            "id": 10081,
+            "book": "馬可福音",
+            "range": "9:30–50"
+          },
+          {
+            "day": 83,
+            "id": 10082,
+            "book": "馬可福音",
+            "range": "10:1–16"
+          },
+          {
+            "day": 84,
+            "id": 10083,
+            "book": "馬可福音",
+            "range": "10:17–31"
+          },
+          {
+            "day": 86,
+            "id": 10085,
+            "book": "馬可福音",
+            "range": "10:46–52"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
           }
         ],
-        "claim": "創 2:3 是上帝使日子成聖。出、申才向人頒下守日要求。創 3:16 的第三人稱和 4:7 的第二人稱不可互換。出 22 受託照管的律例不能替該隱開脫。追討血、護衛人命與人類行刑權須分清。父輩的過錯不能充作孩子的證據。利 14 分辨復原與進營。摘麥、聖餅及安息日行善涉及不同規定。利 15 的禮儀狀態、利 18 與申 25 的家庭處境、古人傳統與誡命各別。分開食物類別和飯前潔淨。不替同行者捐出報酬。家中的權力和割禮日期分別查核。回去的吩咐沒有給旁觀者處置受傷者的權力。款待不得以犧牲家人為代價。知道責任後須行動，誓約有責任人和範圍，敬畏不能作傷害的許可。創 18 的道路與詩 1 的兩條路交接。書 1 給領袖、申 6 給家戶、申 17 給君王的要求分別閱讀。",
+        "claim": "創 2:3 是上帝使日子成聖。出、申才向人頒下守日要求。創 3:16 的第三人稱和 4:7 的第二人稱不可互換。出 22 受託照管的律例不能替該隱開脫。追討血、護衛人命與人類行刑權須分清。父輩的過錯不能充作孩子的證據。利 14 分辨復原與進營。摘麥、聖餅及安息日行善涉及不同規定。利 15 的禮儀狀態、利 18 與申 25 的家庭處境、古人傳統與誡命各別。分開食物類別和飯前潔淨。不替同行者捐出報酬。家中的權力和割禮日期分別查核。回去的吩咐沒有給旁觀者處置受傷者的權力。款待不得以犧牲家人為代價。知道責任後須行動，誓約有責任人和範圍，敬畏不能作傷害的許可。創 18 的道路與詩 1 的兩條路交接。書 1 給領袖、申 6 給家戶、申 17 給君王的要求分別閱讀。鹽與祭物、休書與一體、誡命與窮人、抵押的衣裳和婚姻留名各有對象。區分條件、吩咐、爭論和當代應用。",
         "revisit": [
           {
             "day": 169,
@@ -73556,6 +75442,12 @@
             "id": 10214,
             "book": "出埃及記",
             "range": "31"
+          },
+          {
+            "day": 227,
+            "id": 10225,
+            "book": "利未記",
+            "range": "2"
           },
           {
             "day": 236,
@@ -73636,6 +75528,12 @@
             "range": "23"
           },
           {
+            "day": 340,
+            "id": 10336,
+            "book": "申命記",
+            "range": "24"
+          },
+          {
             "day": 341,
             "id": 10337,
             "book": "申命記",
@@ -73688,6 +75586,12 @@
             "id": 10909,
             "book": "以西結書",
             "range": "18"
+          },
+          {
+            "day": 1232,
+            "id": 11234,
+            "book": "哥林多前書",
+            "range": "7:1–24"
           },
           {
             "day": 1285,
@@ -73796,15 +75700,51 @@
             "id": 10076,
             "book": "詩篇",
             "range": "19"
+          },
+          {
+            "day": 82,
+            "id": 10081,
+            "book": "馬可福音",
+            "range": "9:30–50"
+          },
+          {
+            "day": 85,
+            "id": 10084,
+            "book": "馬可福音",
+            "range": "10:32–45"
+          },
+          {
+            "day": 88,
+            "id": 10087,
+            "book": "馬可福音",
+            "range": "11:12–33"
           }
         ],
-        "claim": "皮衣未敘述獻祭。兩份供物同名，利 2 有穀物，來 11 從信心重讀。太 18 談饒恕，同數字對照報復。創 7 明說留種，創 8 才有獻祭，敘事未述利未程序。祭司察看、人子赦罪、祭司交餅各自處理。可 2:26 保留年代困難。各耳板關於原可供養父母的禮物，不能據以概括獻祭。麥基洗德的祝福和十分之一，分辨希伯來敘事、希臘本列名與來 7 的祭司論證。切開牲畜另參耶 34。燔祭與公綿羊代替兒子。第 12 節先喝止，第 13 節看見羊，誓言另說明聽從的意義。彌 6 談獻長子不構成對創 22 的註釋。來 5 把詩 2:7 與 110:4 並列來談大祭司的任命。",
+        "claim": "皮衣未敘述獻祭。兩份供物同名，利 2 有穀物，來 11 從信心重讀。太 18 談饒恕，同數字對照報復。創 7 明說留種，創 8 才有獻祭，敘事未述利未程序。祭司察看、人子赦罪、祭司交餅各自處理。可 2:26 保留年代困難。各耳板關於原可供養父母的禮物，不能據以概括獻祭。麥基洗德的祝福和十分之一，分辨希伯來敘事、希臘本列名與來 7 的祭司論證。切開牲畜另參耶 34。燔祭與公綿羊代替兒子。第 12 節先喝止，第 13 節看見羊，誓言另說明聽從的意義。彌 6 談獻長子不構成對創 22 的註釋。來 5 把詩 2:7 與 110:4 並列來談大祭司的任命。把供物用鹽與人人被火醃並讀。賽 53 承擔罪與贖價可能呼應，沒有指名收取贖價者。禱告時饒恕，不用來替犯錯者免責。",
         "revisit": [
+          {
+            "day": 95,
+            "id": 10094,
+            "book": "馬可福音",
+            "range": "14:32–52"
+          },
+          {
+            "day": 98,
+            "id": 10097,
+            "book": "馬可福音",
+            "range": "15:21–47"
+          },
           {
             "day": 205,
             "id": 10204,
             "book": "希伯來書",
             "range": "5:1–10"
+          },
+          {
+            "day": 227,
+            "id": 10225,
+            "book": "利未記",
+            "range": "2"
           },
           {
             "day": 230,
@@ -73921,6 +75861,12 @@
             "range": "34、35"
           },
           {
+            "day": 995,
+            "id": 10986,
+            "book": "以賽亞書",
+            "range": "66"
+          },
+          {
             "day": 1065,
             "id": 11065,
             "book": "詩篇",
@@ -74027,10 +75973,13 @@
             "id": 10077,
             "book": "詩篇",
             "range": "29"
-          }
-        ],
-        "claim": "創 1:31–2:3 與出 39:32、43 和 40:33 共享語序，但祝福的時點和受者不同。守通往樹的路與在施恩座兩端展翅各有場景。亞述王宮守衛像不能還原基路伯。創 9:27 帳棚主語有爭議。瑪 3 主入殿，可 1 組合引文並未引入全段場景。諸天與幔子裂開屬同卷呼應。挪伯餅的規定另讀利 24。海面上的經過可與約伯的話並讀。單憑「是我」不能斷定直接引用神名。示劍的顯現和築壇、回到舊壇、帳棚門口的顯現各按場景讀。上帝與在曠野長大的兒子同在，外族君王也見證上帝與父親同在。代下 3:1 另述建殿地點。詩集的應答形式未能證實特定儀式。太 21 問殿中孩子的讚美，詩 29 有天上宮殿與地上敬拜兩種讀法。",
-        "revisit": [
+          },
+          {
+            "day": 81,
+            "id": 10080,
+            "book": "馬可福音",
+            "range": "9:1–29"
+          },
           {
             "day": 87,
             "id": 10086,
@@ -74042,6 +75991,21 @@
             "id": 10087,
             "book": "馬可福音",
             "range": "11:12–33"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
+          }
+        ],
+        "claim": "創 1:31–2:3 與出 39:32、43 和 40:33 共享語序，但祝福的時點和受者不同。守通往樹的路與在施恩座兩端展翅各有場景。亞述王宮守衛像不能還原基路伯。創 9:27 帳棚主語有爭議。瑪 3 主入殿，可 1 組合引文並未引入全段場景。諸天與幔子裂開屬同卷呼應。挪伯餅的規定另讀利 24。海面上的經過可與約伯的話並讀。單憑「是我」不能斷定直接引用神名。示劍的顯現和築壇、回到舊壇、帳棚門口的顯現各按場景讀。上帝與在曠野長大的兒子同在，外族君王也見證上帝與父親同在。代下 3:1 另述建殿地點。詩集的應答形式未能證實特定儀式。太 21 問殿中孩子的讚美，詩 29 有天上宮殿與地上敬拜兩種讀法。雲彩中的聲音、進殿察看、行動與先知引語，詩 118 殿中的祝福與房角石。馬可和約翰的次序分讀。",
+        "revisit": [
+          {
+            "day": 91,
+            "id": 10090,
+            "book": "馬可福音",
+            "range": "13:1–23"
           },
           {
             "day": 98,
@@ -74114,6 +76078,18 @@
             "id": 10795,
             "book": "歷代志下",
             "range": "3、4"
+          },
+          {
+            "day": 1070,
+            "id": 11070,
+            "book": "詩篇",
+            "range": "118"
+          },
+          {
+            "day": 1214,
+            "id": 11216,
+            "book": "約翰福音",
+            "range": "2:13–25"
           }
         ],
         "question": "核對雲彩充滿與進入限制，勿逐件配對。"
@@ -74276,15 +76252,18 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
-          }
-        ],
-        "claim": "光體與人受命管理，動詞、對象有別。古代君王作背景。向女人描述支配、拉麥自行誇說報復與任意娶妻，三者都未獲授權。創 6 的君王說仍為假說。寧錄、巴別工程和王國須分開。可 1 好消息由旁白轉到耶穌宣講。國近的宣告先於回應。神國的奧祕、撒種、收成和鳥蔭按語境辨別。希律黨人身分有待細辨。兩席的命令與交付各有後果。王權記憶和彼得實際所言分開。法老、撒冷王及所多瑪王的發言不同。創 17:16 君王出於撒拉或孩子，分列希伯來代詞和希臘中性代詞。先知的代求和外族君王的責問並存。要求起誓的人同樣要面對井被奪的爭議。上帝立王、把尊榮賜人、坐在眾水以上。戰馬無法保證得救。啟 2:27 的治理沿希臘本用詞。",
-        "revisit": [
+          },
           {
             "day": 81,
             "id": 10080,
             "book": "馬可福音",
             "range": "9:1–29"
+          },
+          {
+            "day": 82,
+            "id": 10081,
+            "book": "馬可福音",
+            "range": "9:30–50"
           },
           {
             "day": 83,
@@ -74311,16 +76290,37 @@
             "range": "10:46–52"
           },
           {
+            "day": 87,
+            "id": 10086,
+            "book": "馬可福音",
+            "range": "11:1–11"
+          },
+          {
             "day": 89,
             "id": 10088,
             "book": "馬可福音",
             "range": "12:1–27"
+          }
+        ],
+        "claim": "光體與人受命管理，動詞、對象有別。古代君王作背景。向女人描述支配、拉麥自行誇說報復與任意娶妻，三者都未獲授權。創 6 的君王說仍為假說。寧錄、巴別工程和王國須分開。可 1 好消息由旁白轉到耶穌宣講。國近的宣告先於回應。神國的奧祕、撒種、收成和鳥蔭按語境辨別。希律黨人身分有待細辨。兩席的命令與交付各有後果。王權記憶和彼得實際所言分開。法老、撒冷王及所多瑪王的發言不同。創 17:16 君王出於撒拉或孩子，分列希伯來代詞和希臘中性代詞。先知的代求和外族君王的責問並存。要求起誓的人同樣要面對井被奪的爭議。上帝立王、把尊榮賜人、坐在眾水以上。戰馬無法保證得救。啟 2:27 的治理沿希臘本用詞。神國帶着能力來臨，孩子和富人，大衛之子與受苦的人子。求位者先受服事，凱撒所能要求的有限。",
+        "revisit": [
+          {
+            "day": 90,
+            "id": 10089,
+            "book": "馬可福音",
+            "range": "12:28–44"
           },
           {
             "day": 97,
             "id": 10096,
             "book": "馬可福音",
             "range": "15:1–20"
+          },
+          {
+            "day": 98,
+            "id": 10097,
+            "book": "馬可福音",
+            "range": "15:21–47"
           },
           {
             "day": 103,
@@ -74369,6 +76369,12 @@
             "id": 10489,
             "book": "馬太福音",
             "range": "16:13–28"
+          },
+          {
+            "day": 508,
+            "id": 10501,
+            "book": "馬太福音",
+            "range": "22:1–22"
           },
           {
             "day": 1423,
@@ -74537,9 +76543,45 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
+          },
+          {
+            "day": 81,
+            "id": 10080,
+            "book": "馬可福音",
+            "range": "9:1–29"
+          },
+          {
+            "day": 82,
+            "id": 10081,
+            "book": "馬可福音",
+            "range": "9:30–50"
+          },
+          {
+            "day": 86,
+            "id": 10085,
+            "book": "馬可福音",
+            "range": "10:46–52"
+          },
+          {
+            "day": 87,
+            "id": 10086,
+            "book": "馬可福音",
+            "range": "11:1–11"
+          },
+          {
+            "day": 88,
+            "id": 10087,
+            "book": "馬可福音",
+            "range": "11:12–33"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
           }
         ],
-        "claim": "上帝聽見血的呼聲，也觀看敗壞的地。約壹從捨命談到財物。此時還未研讀先知書。賽 54 安慰錫安，結 18 問父子罪責，瑪 3 潔淨審判，賽 40 安慰耶路撒冷。賽 42 先看僕人，賽 58 禁食和工人，賽 6 命令與希臘譯本不同，珥 3 是列國受審。約翰責備希律。民 27 是領袖交接，賽 29 有直接引文，賽 35、耶 5、結 12 分辨語詞與處境。牧人爭執、盟友份額和夏甲苦楚顯出不同人能作決定的餘地。留待 18:19 讀公義。耶 29、結 16 和詩 105 以不同處境談全城、窮人和寄居者。不能以代禱取代追究責任。創 18:19 和詩 33:5 同序並列公義和公正，一處託付家人實行，一處說耶和華所喜愛。彌 6:8 在追述拯救後強調行義。",
+        "claim": "上帝聽見血的呼聲，也觀看敗壞的地。約壹從捨命談到財物。此時還未研讀先知書。賽 54 安慰錫安，結 18 問父子罪責，瑪 3 潔淨審判，賽 40 安慰耶路撒冷。賽 42 先看僕人，賽 58 禁食和工人，賽 6 命令與希臘譯本不同，珥 3 是列國受審。約翰責備希律。民 27 是領袖交接，賽 29 有直接引文，賽 35、耶 5、結 12 分辨語詞與處境。牧人爭執、盟友份額和夏甲苦楚顯出不同人能作決定的餘地。留待 18:19 讀公義。耶 29、結 16 和詩 105 以不同處境談全城、窮人和寄居者。不能以代禱取代追究責任。創 18:19 和詩 33:5 同序並列公義和公正，一處託付家人實行，一處說耶和華所喜愛。彌 6:8 在追述拯救後強調行義。聽祂呼應摩西，蟲火回到賽 66，亞 9 論和平，賽 56、耶 7 同置。葡萄園之歌問公義，園戶比喻問拒絕。",
         "revisit": [
           {
             "day": 123,
@@ -74590,6 +76632,12 @@
             "range": "15:21–39"
           },
           {
+            "day": 749,
+            "id": 10734,
+            "book": "以賽亞書",
+            "range": "5"
+          },
+          {
             "day": 750,
             "id": 10735,
             "book": "以賽亞書",
@@ -74600,6 +76648,12 @@
             "id": 10770,
             "book": "彌迦書",
             "range": "6"
+          },
+          {
+            "day": 853,
+            "id": 10839,
+            "book": "耶利米書",
+            "range": "7"
           },
           {
             "day": 879,
@@ -74632,10 +76686,28 @@
             "range": "42"
           },
           {
+            "day": 987,
+            "id": 10976,
+            "book": "以賽亞書",
+            "range": "56"
+          },
+          {
             "day": 989,
             "id": 10978,
             "book": "以賽亞書",
             "range": "58"
+          },
+          {
+            "day": 995,
+            "id": 10986,
+            "book": "以賽亞書",
+            "range": "66"
+          },
+          {
+            "day": 1019,
+            "id": 31010,
+            "book": "撒迦利亞書",
+            "range": "9、10"
           },
           {
             "day": 1056,
@@ -74810,10 +76882,52 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
+          },
+          {
+            "day": 80,
+            "id": 10079,
+            "book": "詩篇",
+            "range": "104"
+          },
+          {
+            "day": 81,
+            "id": 10080,
+            "book": "馬可福音",
+            "range": "9:1–29"
+          },
+          {
+            "day": 84,
+            "id": 10083,
+            "book": "馬可福音",
+            "range": "10:17–31"
+          },
+          {
+            "day": 85,
+            "id": 10084,
+            "book": "馬可福音",
+            "range": "10:32–45"
+          },
+          {
+            "day": 86,
+            "id": 10085,
+            "book": "馬可福音",
+            "range": "10:46–52"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
           }
         ],
-        "claim": "死亡警告、知善惡、歸土、樹受阻及家譜死訊逐步相連。來 11 不以死法衡量信心。死者並非可據以比較罪責。家譜不同版本的死亡句改變敘事節奏。受試探和風暴不等同失去眷顧。逃離捆綁與能夠回家須分清。死訊傳來的時序、先知被殺、約伯無法察覺經過、安葬撒拉的協商各有其聲音。年老無子和衰老後聽見應許，保留當事人的疑問。不可對其他家庭預定日期。有人從災難存活仍要面對傷害。失去親人、哀哭、辦理安葬和付足價可以同時存在。一同安葬與和好須分辨。詩 1、73 的順利和失腳互問，不能憑收成與饑荒判斷人的品行。",
+        "claim": "死亡警告、知善惡、歸土、樹受阻及家譜死訊逐步相連。來 11 不以死法衡量信心。死者並非可據以比較罪責。家譜不同版本的死亡句改變敘事節奏。受試探和風暴不等同失去眷顧。逃離捆綁與能夠回家須分清。死訊傳來的時序、先知被殺、約伯無法察覺經過、安葬撒拉的協商各有其聲音。年老無子和衰老後聽見應許，保留當事人的疑問。不可對其他家庭預定日期。有人從災難存活仍要面對傷害。失去親人、哀哭、辦理安葬和付足價可以同時存在。一同安葬與和好須分辨。詩 1、73 的順利和失腳互問，不能憑收成與饑荒判斷人的品行。眾生歸塵、父親為孩子求助、迫害與跟隨、杯和洗、病者自己表達所求及復活後未知的事。",
         "revisit": [
+          {
+            "day": 95,
+            "id": 10094,
+            "book": "馬可福音",
+            "range": "14:32–52"
+          },
           {
             "day": 97,
             "id": 10096,
@@ -74903,6 +77017,12 @@
             "id": 11114,
             "book": "路加福音",
             "range": "13:1–21"
+          },
+          {
+            "day": 1242,
+            "id": 11244,
+            "book": "哥林多前書",
+            "range": "15:1–28"
           },
           {
             "day": 1285,
@@ -75119,15 +77239,45 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
-          }
-        ],
-        "claim": "詩 148 的天上與地上同聲讚美。第 3 日等候禱告屬應用。給孩子起名後轉向求告。詩 11 和創 6 都有所看見的暴力，基於此為戰亂代禱是今日應用。感恩不排除哀悼。挪亞獻祭後，敘述者寫上帝心裏的話。馬可未寫清早禱告內容。詩 107、拿 1 與門徒的不同反應，詩 66 親自述說。禱告與安靜，嘴唇和心，詩 107 的稱謝與門徒疑問並讀。初次築壇、回到舊壇、詢問、夏甲稱呼和父親代求寫出不同回應。為城求情、為受牽連者代求、寄居地求告與井旁的請求分開。稱謝上帝和請求家人決定都要讀完。家人祝詞、代求、詩集以教導開啟、群體禱告、受造世界的聲音、七次雷聲與新歌。保留未獲安慰的哀求。",
-        "revisit": [
+          },
           {
             "day": 80,
             "id": 10079,
             "book": "詩篇",
             "range": "104"
+          },
+          {
+            "day": 81,
+            "id": 10080,
+            "book": "馬可福音",
+            "range": "9:1–29"
+          },
+          {
+            "day": 86,
+            "id": 10085,
+            "book": "馬可福音",
+            "range": "10:46–52"
+          },
+          {
+            "day": 87,
+            "id": 10086,
+            "book": "馬可福音",
+            "range": "11:1–11"
+          },
+          {
+            "day": 88,
+            "id": 10087,
+            "book": "馬可福音",
+            "range": "11:12–33"
+          }
+        ],
+        "claim": "詩 148 的天上與地上同聲讚美。第 3 日等候禱告屬應用。給孩子起名後轉向求告。詩 11 和創 6 都有所看見的暴力，基於此為戰亂代禱是今日應用。感恩不排除哀悼。挪亞獻祭後，敘述者寫上帝心裏的話。馬可未寫清早禱告內容。詩 107、拿 1 與門徒的不同反應，詩 66 親自述說。禱告與安靜，嘴唇和心，詩 107 的稱謝與門徒疑問並讀。初次築壇、回到舊壇、詢問、夏甲稱呼和父親代求寫出不同回應。為城求情、為受牽連者代求、寄居地求告與井旁的請求分開。稱謝上帝和請求家人決定都要讀完。家人祝詞、代求、詩集以教導開啟、群體禱告、受造世界的聲音、七次雷聲與新歌。保留未獲安慰的哀求。詩 104 的首尾自勉，父親求助，兩次呼喊，和散那與萬國禱告的殿。把移山放回客西馬尼的祈求旁。",
+        "revisit": [
+          {
+            "day": 95,
+            "id": 10094,
+            "book": "馬可福音",
+            "range": "14:32–52"
           },
           {
             "day": 175,
@@ -75170,6 +77320,12 @@
             "id": 11062,
             "book": "詩篇",
             "range": "107"
+          },
+          {
+            "day": 1070,
+            "id": 11070,
+            "book": "詩篇",
+            "range": "118"
           },
           {
             "day": 1130,
@@ -75278,15 +77434,18 @@
             "id": 10075,
             "book": "詩篇",
             "range": "8"
-          }
-        ],
-        "claim": "先有蛇與女人雙方後裔的敵意。啟 12 的古蛇、男孩子與群體及羅 16 的腳下得勝是後來重讀，猶太譯述是接收史。卷題、福音起頭、天上聲音與彼得稱認有不同聽眾。天上、污靈和門徒的聲音不同，認出身分未必跟隨。牧人供應、海上臨在和耳朵開通可與以色列經書對讀。認信須聽受苦預告。按希伯來書的祭司論和路 1 的應許呼應分讀。三位來客不作逐一對號。詩 2 的王與聖僕耶穌，詩 8 的世人與來 2 受苦者。考察使徒和書信怎樣引用，沒有從「人之子」直接推作稱號。",
-        "revisit": [
+          },
           {
             "day": 81,
             "id": 10080,
             "book": "馬可福音",
             "range": "9:1–29"
+          },
+          {
+            "day": 85,
+            "id": 10084,
+            "book": "馬可福音",
+            "range": "10:32–45"
           },
           {
             "day": 86,
@@ -75295,10 +77454,37 @@
             "range": "10:46–52"
           },
           {
+            "day": 87,
+            "id": 10086,
+            "book": "馬可福音",
+            "range": "11:1–11"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
+          }
+        ],
+        "claim": "先有蛇與女人雙方後裔的敵意。啟 12 的古蛇、男孩子與群體及羅 16 的腳下得勝是後來重讀，猶太譯述是接收史。卷題、福音起頭、天上聲音與彼得稱認有不同聽眾。天上、污靈和門徒的聲音不同，認出身分未必跟隨。牧人供應、海上臨在和耳朵開通可與以色列經書對讀。認信須聽受苦預告。按希伯來書的祭司論和路 1 的應許呼應分讀。三位來客不作逐一對號。詩 2 的王與聖僕耶穌，詩 8 的世人與來 2 受苦者。考察使徒和書信怎樣引用，沒有從「人之子」直接推作稱號。山上聽見愛子，大衛之子與國度，愛子被殺。誰在稱呼、哪裏由敘事者解明要分辨。",
+        "revisit": [
+          {
+            "day": 90,
+            "id": 10089,
+            "book": "馬可福音",
+            "range": "12:28–44"
+          },
+          {
             "day": 98,
             "id": 10097,
             "book": "馬可福音",
             "range": "15:21–47"
+          },
+          {
+            "day": 101,
+            "id": 10100,
+            "book": "馬可福音",
+            "range": "馬可福音 1:9–15、馬可福音 8:27–38、馬可福音 9:2–10、馬可福音 15:33–41、馬可福音 16:1–8"
           },
           {
             "day": 198,
@@ -75335,6 +77521,12 @@
             "id": 10443,
             "book": "撒母耳記上",
             "range": "16"
+          },
+          {
+            "day": 505,
+            "id": 10498,
+            "book": "馬太福音",
+            "range": "21:1–22"
           },
           {
             "day": 1065,
@@ -75563,16 +77755,52 @@
             "id": 10077,
             "book": "詩篇",
             "range": "29"
-          }
-        ],
-        "claim": "約 1:1–5、14 呼應創造開首，道已存在並成肉身。羔羊的血、新約的中保、為我們捨命各有語境。腓 2 賜名是主題比較，彼前 3 明說相應，可 1 則合用引文。愛子受洗與試探，人子赦罪且作安息日的主。門徒問風海聽誰，低加坡里的人親口傳揚。兩聲女兒、兩次分餅與渡海、誰在潔淨食物、外邦婦人和彼得的話，按敘事各有分量。來 7 王兼祭司的比較、加 3 基督與外邦人得福、路 1 天使對馬利亞的話各有對象。沒有顧惜自己的兒子是保羅的措辭。井旁求水在約 4 轉到生命的恩賜，不能由婚事推演。徒 4 引詩 2:1–2，太 21 引詩 8:2。可 4 止風與詩 29 有權柄的主題關係，未認定引用。",
-        "revisit": [
+          },
+          {
+            "day": 80,
+            "id": 10079,
+            "book": "詩篇",
+            "range": "104"
+          },
           {
             "day": 81,
             "id": 10080,
             "book": "馬可福音",
             "range": "9:1–29"
           },
+          {
+            "day": 85,
+            "id": 10084,
+            "book": "馬可福音",
+            "range": "10:32–45"
+          },
+          {
+            "day": 86,
+            "id": 10085,
+            "book": "馬可福音",
+            "range": "10:46–52"
+          },
+          {
+            "day": 87,
+            "id": 10086,
+            "book": "馬可福音",
+            "range": "11:1–11"
+          },
+          {
+            "day": 88,
+            "id": 10087,
+            "book": "馬可福音",
+            "range": "11:12–33"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
+          }
+        ],
+        "claim": "約 1:1–5、14 呼應創造開首，道已存在並成肉身。羔羊的血、新約的中保、為我們捨命各有語境。腓 2 賜名是主題比較，彼前 3 明說相應，可 1 則合用引文。愛子受洗與試探，人子赦罪且作安息日的主。門徒問風海聽誰，低加坡里的人親口傳揚。兩聲女兒、兩次分餅與渡海、誰在潔淨食物、外邦婦人和彼得的話，按敘事各有分量。來 7 王兼祭司的比較、加 3 基督與外邦人得福、路 1 天使對馬利亞的話各有對象。沒有顧惜自己的兒子是保羅的措辭。井旁求水在約 4 轉到生命的恩賜，不能由婚事推演。徒 4 引詩 2:1–2，太 21 引詩 8:2。可 4 止風與詩 29 有權柄的主題關係，未認定引用。來 1 引詩 104 對照使者與兒子。可 9 到 12 從聽祂到拒絕兒子，相鄰兩個請求照見跟隨。",
+        "revisit": [
           {
             "day": 98,
             "id": 10097,
@@ -75590,6 +77818,12 @@
             "id": 10196,
             "book": "希伯來書",
             "range": "1:1–4"
+          },
+          {
+            "day": 198,
+            "id": 10197,
+            "book": "希伯來書",
+            "range": "1:5–14"
           },
           {
             "day": 199,
@@ -75650,6 +77884,12 @@
             "id": 10489,
             "book": "馬太福音",
             "range": "16:13–28"
+          },
+          {
+            "day": 504,
+            "id": 10497,
+            "book": "馬太福音",
+            "range": "20:17–34"
           },
           {
             "day": 505,
@@ -75824,10 +78064,7 @@
             "id": 10075,
             "book": "詩篇",
             "range": "8"
-          }
-        ],
-        "claim": "來 12:24、約壹 3:16 從灑血和捨命談耶穌，創 3 的皮衣沒有明說是十字架預表。復活敘事仍待主讀。彼前 3 談洗禮以基督復活為據。可 8 先記下稱認後的爭議。裂開的幔子為後讀線索。新郎被帶走、商議除掉和出賣的預敘，未先定比喻每項意思。施洗約翰之死與彼拉多留待比較。人子受難與復活分辨三天後和第三天。羅 4 回述能使死人活過來的上帝。加 3 說基督承擔詛咒，各有進路。來 11 談上帝能使人復活，羅 8:32–34 卻指基督已死而復活，慎分事件和呼應。徒 13:33–34 的宣講、來 2:9 的受死得榮與林前 15:25–28 死亡作最後仇敵，論證分列。",
-        "revisit": [
+          },
           {
             "day": 81,
             "id": 10080,
@@ -75846,6 +78083,15 @@
             "book": "馬可福音",
             "range": "10:32–45"
           },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
+          }
+        ],
+        "claim": "來 12:24、約壹 3:16 從灑血和捨命談耶穌，創 3 的皮衣沒有明說是十字架預表。復活敘事仍待主讀。彼前 3 談洗禮以基督復活為據。可 8 先記下稱認後的爭議。裂開的幔子為後讀線索。新郎被帶走、商議除掉和出賣的預敘，未先定比喻每項意思。施洗約翰之死與彼拉多留待比較。人子受難與復活分辨三天後和第三天。羅 4 回述能使死人活過來的上帝。加 3 說基督承擔詛咒，各有進路。來 11 談上帝能使人復活，羅 8:32–34 卻指基督已死而復活，慎分事件和呼應。徒 13:33–34 的宣講、來 2:9 的受死得榮與林前 15:25–28 死亡作最後仇敵，論證分列。三次預告逐步具體，捨命和被交付各有主語。園戶的盤算與被棄的石頭相對，勿把比喻逐字搬成事件。",
+        "revisit": [
           {
             "day": 94,
             "id": 10093,
@@ -75911,6 +78157,12 @@
             "id": 10489,
             "book": "馬太福音",
             "range": "16:13–28"
+          },
+          {
+            "day": 507,
+            "id": 10500,
+            "book": "馬太福音",
+            "range": "21:33–46"
           },
           {
             "day": 1174,
@@ -76031,16 +78283,16 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
-          }
-        ],
-        "claim": "創 1:2 風與靈按搭配、處境考慮。1:26 的複數不足以單獨證明三一。創 6:3 我的靈與罕見動詞連用，三譯正文皆用住，尚不足以建立內住的整套教義。創 8:1 風與水退有關。約旦河與五旬節各待正文。聖靈催促和撒但試探不同。褻瀆警告要讀 3:30 的控告。加 3:14 明說因信領受聖靈，屬保羅申論外邦人得福的語境。加 4 的按聖靈生與徒 11 同得恩賜。彼得重述的同行者與聖靈吩咐分開查。徒 4:31 的聖靈充滿與放膽講道。詩 33:6 口中的氣先按詩句平行處理，與詩 104:29–30 另比。",
-        "revisit": [
+          },
           {
             "day": 80,
             "id": 10079,
             "book": "詩篇",
             "range": "104"
-          },
+          }
+        ],
+        "claim": "創 1:2 風與靈按搭配、處境考慮。1:26 的複數不足以單獨證明三一。創 6:3 我的靈與罕見動詞連用，三譯正文皆用住，尚不足以建立內住的整套教義。創 8:1 風與水退有關。約旦河與五旬節各待正文。聖靈催促和撒但試探不同。褻瀆警告要讀 3:30 的控告。加 3:14 明說因信領受聖靈，屬保羅申論外邦人得福的語境。加 4 的按聖靈生與徒 11 同得恩賜。彼得重述的同行者與聖靈吩咐分開查。徒 4:31 的聖靈充滿與放膽講道。詩 33:6 口中的氣先按詩句平行處理，與詩 104:29–30 另比。詩 104 的牠們的氣和你的靈同詞異詞尾。先辨賜生命和地面更新，再考察聖靈論。",
+        "revisit": [
           {
             "day": 137,
             "id": 77,
@@ -76100,6 +78352,12 @@
             "id": 11178,
             "book": "加拉太書",
             "range": "4:21–31"
+          },
+          {
+            "day": 1239,
+            "id": 11241,
+            "book": "哥林多前書",
+            "range": "12"
           }
         ],
         "question": "對讀賽 42:1、可 1:10–13、太 3–4 和徒 2，天上宣告的對象和聖靈的行動有何差別？"
@@ -76292,15 +78550,45 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
-          }
-        ],
-        "claim": "出 16 的信靠表現在按指定的日子保存、拾取和歇工。來 11 以信並論亞伯與以諾，約壹以捨命為愛的準繩。挪亞蒙恩及為義並列。來 11:7 說挪亞信而預備。洪水後存活不能倒推各人信心。回應呼召與回答期限分開。「他們」的信心未數人頭。初受與結果的時間不同。不能以康復量度信心。父母的供養、婦人的話、數字以外的領悟和跟從自己承擔的代價分開。創 15:6 希臘本被動語態和三處直接引用。羅 4 工價與記號，加 3 外邦人，雅 2 信心與行動。信與追問、發笑都留在原有次序。來 6 以起誓勉勵，來 11 談應許與復活，雅 2 談信心同行為。僕人蒙引導仍須分辨。領受引導仍讓當事人回答，喜愛教導與拒絕嘲弄，辨明隱藏的過犯與求攔阻。等候和善用本領並存。",
-        "revisit": [
+          },
+          {
+            "day": 81,
+            "id": 10080,
+            "book": "馬可福音",
+            "range": "9:1–29"
+          },
+          {
+            "day": 82,
+            "id": 10081,
+            "book": "馬可福音",
+            "range": "9:30–50"
+          },
+          {
+            "day": 84,
+            "id": 10083,
+            "book": "馬可福音",
+            "range": "10:17–31"
+          },
           {
             "day": 86,
             "id": 10085,
             "book": "馬可福音",
             "range": "10:46–52"
+          },
+          {
+            "day": 88,
+            "id": 10087,
+            "book": "馬可福音",
+            "range": "11:12–33"
+          }
+        ],
+        "claim": "出 16 的信靠表現在按指定的日子保存、拾取和歇工。來 11 以信並論亞伯與以諾，約壹以捨命為愛的準繩。挪亞蒙恩及為義並列。來 11:7 說挪亞信而預備。洪水後存活不能倒推各人信心。回應呼召與回答期限分開。「他們」的信心未數人頭。初受與結果的時間不同。不能以康復量度信心。父母的供養、婦人的話、數字以外的領悟和跟從自己承擔的代價分開。創 15:6 希臘本被動語態和三處直接引用。羅 4 工價與記號，加 3 外邦人，雅 2 信心與行動。信與追問、發笑都留在原有次序。來 6 以起誓勉勵，來 11 談應許與復活，雅 2 談信心同行為。僕人蒙引導仍須分辨。領受引導仍讓當事人回答，喜愛教導與拒絕嘲弄，辨明隱藏的過犯與求攔阻。等候和善用本領並存。不信中的求助、接過一杯水、變賣與跟隨、路上得醫治和信靠中的饒恕。不能用病程衡量信心。",
+        "revisit": [
+          {
+            "day": 95,
+            "id": 10094,
+            "book": "馬可福音",
+            "range": "14:32–52"
           },
           {
             "day": 120,
@@ -76313,6 +78601,12 @@
             "id": 10121,
             "book": "雅各書",
             "range": "1:19–27"
+          },
+          {
+            "day": 123,
+            "id": 10122,
+            "book": "雅各書",
+            "range": "2:1–13"
           },
           {
             "day": 124,
@@ -76565,10 +78859,46 @@
             "id": 10078,
             "book": "詩篇",
             "range": "33"
+          },
+          {
+            "day": 82,
+            "id": 10081,
+            "book": "馬可福音",
+            "range": "9:30–50"
+          },
+          {
+            "day": 83,
+            "id": 10082,
+            "book": "馬可福音",
+            "range": "10:1–16"
+          },
+          {
+            "day": 84,
+            "id": 10083,
+            "book": "馬可福音",
+            "range": "10:17–31"
+          },
+          {
+            "day": 85,
+            "id": 10084,
+            "book": "馬可福音",
+            "range": "10:32–45"
+          },
+          {
+            "day": 88,
+            "id": 10087,
+            "book": "馬可福音",
+            "range": "11:12–33"
           }
         ],
-        "claim": "雅 3:7–10 以受造樣式約束頌讚與咒詛。使命尚待展開。路得對婆婆的承諾、羅馬信徒受勸、彼得問饒恕、約壹指向有需要的弟兄，各有不同對象。徒 2 各人聽懂，回應不同。彼前 3 直接對受洗者說話。同席、家人、同在和奉差遣。保羅的栽種針對分黨，並非重講馬可的比喻。奉差者仍需接待，招待的人也要吃飯。群體的安排可能阻止人履行孝敬父母的責任。羅 4:9–12 談未受割禮的信徒，與創 17 古代家戶內的男丁、加 3:8 的萬國各自分讀。為城求平安留意控訴者，不把款待當作取得回報的途徑。彼得向質疑者重述出行。詩中的會眾、受威嚇後聚集的信徒與新歌中的我們各有語境。聚會和饑荒不混作一事。",
+        "claim": "雅 3:7–10 以受造樣式約束頌讚與咒詛。使命尚待展開。路得對婆婆的承諾、羅馬信徒受勸、彼得問饒恕、約壹指向有需要的弟兄，各有不同對象。徒 2 各人聽懂，回應不同。彼前 3 直接對受洗者說話。同席、家人、同在和奉差遣。保羅的栽種針對分黨，並非重講馬可的比喻。奉差者仍需接待，招待的人也要吃飯。群體的安排可能阻止人履行孝敬父母的責任。羅 4:9–12 談未受割禮的信徒，與創 17 古代家戶內的男丁、加 3:8 的萬國各自分讀。為城求平安留意控訴者，不把款待當作取得回報的途徑。彼得向質疑者重述出行。詩中的會眾、受威嚇後聚集的信徒與新歌中的我們各有語境。聚會和饑荒不混作一事。圈外奉名行事、孩子、家人與僕役。能使用禱告之地和決定分工的人應回看權力。",
         "revisit": [
+          {
+            "day": 90,
+            "id": 10089,
+            "book": "馬可福音",
+            "range": "12:28–44"
+          },
           {
             "day": 120,
             "id": 10119,
@@ -76630,6 +78960,12 @@
             "range": "18:15–35"
           },
           {
+            "day": 987,
+            "id": 10976,
+            "book": "以賽亞書",
+            "range": "56"
+          },
+          {
             "day": 1156,
             "id": 11156,
             "book": "使徒行傳",
@@ -76682,6 +79018,12 @@
             "id": 11302,
             "book": "羅馬書",
             "range": "16"
+          },
+          {
+            "day": 1330,
+            "id": 11332,
+            "book": "約翰福音",
+            "range": "13:1–20"
           },
           {
             "day": 1394,
@@ -76766,16 +79108,34 @@
             "id": 10075,
             "book": "詩篇",
             "range": "8"
-          }
-        ],
-        "claim": "世代延續、以諾被取去、城中生命樹是不同圖像。不可用家譜異例代替復活教導。農時延續有大地存留的時間範圍。彼前 3 的盼望連於基督復活。日子將到和收割的語境不同。珥 3 列國審判可聽作回聲，非直接應驗。可 8:38 人子來臨的判斷與 9:1 看見國度帶能力臨到相連，留待跨段復核。路 17 將羅得的妻子放在人子顯現的警告，沒有代她說出動機。來 11 談復活的可能。來 2 的將來世界與尚未看見，林前 15 的萬物順服與死亡之終，啟 2 寫給教會的應許。",
-        "revisit": [
+          },
+          {
+            "day": 80,
+            "id": 10079,
+            "book": "詩篇",
+            "range": "104"
+          },
           {
             "day": 81,
             "id": 10080,
             "book": "馬可福音",
             "range": "9:1–29"
           },
+          {
+            "day": 84,
+            "id": 10083,
+            "book": "馬可福音",
+            "range": "10:17–31"
+          },
+          {
+            "day": 89,
+            "id": 10088,
+            "book": "馬可福音",
+            "range": "12:1–27"
+          }
+        ],
+        "claim": "世代延續、以諾被取去、城中生命樹是不同圖像。不可用家譜異例代替復活教導。農時延續有大地存留的時間範圍。彼前 3 的盼望連於基督復活。日子將到和收割的語境不同。珥 3 列國審判可聽作回聲，非直接應驗。可 8:38 人子來臨的判斷與 9:1 看見國度帶能力臨到相連，留待跨段復核。路 17 將羅得的妻子放在人子顯現的警告，沒有代她說出動機。來 11 談復活的可能。來 2 的將來世界與尚未看見，林前 15 的萬物順服與死亡之終，啟 2 寫給教會的應許。地面得更新、山上下來暫不宣講、今世與來世、從摩西答復活。上帝與死者的關係和使人復活之論證要分清。",
+        "revisit": [
           {
             "day": 91,
             "id": 10090,
@@ -76831,6 +79191,12 @@
             "range": "95"
           },
           {
+            "day": 509,
+            "id": 10502,
+            "book": "馬太福音",
+            "range": "22:23–46"
+          },
+          {
             "day": 1056,
             "id": 11055,
             "book": "約珥書",
@@ -76841,6 +79207,12 @@
             "id": 11121,
             "book": "路加福音",
             "range": "17:20–37"
+          },
+          {
+            "day": 1139,
+            "id": 11139,
+            "book": "路加福音",
+            "range": "20:27–47"
           },
           {
             "day": 1242,
@@ -77350,6 +79722,66 @@
         "passages": "創 1、15、18／詩 32、33、104／申 17",
         "relation": "創造與王的限度",
         "scope": "希臘本有大衛題記與皮袋，馬不能保證存活。"
+      },
+      {
+        "id": 10079,
+        "passages": "創 1／詩 33、104／來 1",
+        "relation": "創造詩與明引",
+        "scope": "風和使者語序、山水移動與氣息的詞尾。"
+      },
+      {
+        "id": 10080,
+        "passages": "詩 2、29／出 24／申 18／可 8–9／路 9",
+        "relation": "山上聲音與敘事重心",
+        "scope": "申 18 的聽從可作呼應，路加交代談話內容。"
+      },
+      {
+        "id": 10081,
+        "passages": "民 11／賽 66／利 2／可 9／雅 2／約 13",
+        "relation": "詞語、意象與相近行動",
+        "scope": "不按字面傷害身體。古卷長短與火的含意分列。"
+      },
+      {
+        "id": 10082,
+        "passages": "創 1–2／申 24／太 19／林前 7",
+        "relation": "並引與處境差異",
+        "scope": "創 2 希臘本明說二人。保羅論混合信仰家庭。"
+      },
+      {
+        "id": 10083,
+        "passages": "詩 128／申 15／太 19／路 18",
+        "relation": "平行記事",
+        "scope": "馬可延至離去才揭露財產，沒有年齡官職。"
+      },
+      {
+        "id": 10084,
+        "passages": "賽 53／太 20／可 10、14、15",
+        "relation": "可能呼應與同卷回聲",
+        "scope": "希臘古譯有多人，無贖價一詞。左右留待刑場。"
+      },
+      {
+        "id": 10085,
+        "passages": "出 22／賽 35／可 5、8、10／太 20／路 18",
+        "relation": "對讀和路的結構",
+        "scope": "不從衣服推全副身家，不以病程論信心。"
+      },
+      {
+        "id": 10086,
+        "passages": "王下 9／亞 9／詩 118／太 21／約 12",
+        "relation": "王權呼應與明引",
+        "scope": "馬可一匹，馬太兩匹。亞 9 詩行可指同一頭。"
+      },
+      {
+        "id": 10087,
+        "passages": "賽 56／耶 7／太 21／約 2",
+        "relation": "引文轉成指控及篇章次序",
+        "scope": "不捏造攤販騙局，不以禱告歸責病人。"
+      },
+      {
+        "id": 10088,
+        "passages": "賽 5／詩 118／申 25／出 2–3／太 22／路 20",
+        "relation": "引文、重述與復活論證",
+        "scope": "關係延續和守約兩種讀法。Macdonald 據摘要。"
       }
     ]
   }
