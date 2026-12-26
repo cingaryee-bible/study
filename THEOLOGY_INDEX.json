@@ -40124,6 +40124,362 @@
           "explanation": "《新譯本》正文順着第 8 節來解釋，旁註另列「他既然達到完全」。原文 τελειωθείς（teleiōtheis）是被動分詞，跟 2:10 上帝使救人的元帥得以完全相呼應。看下半句，這條路走到終點，受益的是誰？[1][2][3][4][6]"
         }
       ]
+    },
+    "10205": {
+      "id": 10205,
+      "book": "希伯來書",
+      "day": 206,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "5:11–14、6:1–12",
+      "focus": [
+        "5:13",
+        "6:6",
+        "6:9"
+      ],
+      "passage": "來 5:11–6:12",
+      "themes": [
+        "分辨善惡",
+        "離棄與悔改",
+        "服事與盼望"
+      ],
+      "history": [
+        "埃及習字板只作操練類比。",
+        "各樣洗禮與潔淨，種地者與有用菜蔬。"
+      ],
+      "arguments": [
+        "已經遲鈍與免得懈怠。",
+        "不可能句首置，分詞串至第六節。",
+        "看第十節愛心與第十一節熱忱重複的動詞。"
+      ],
+      "connections": [
+        [
+          "來 2:4、9，10:32",
+          "聖靈、嘗過和光照。"
+        ],
+        [
+          "賽 5:1–7",
+          "園主的期望與人間冤聲。"
+        ]
+      ],
+      "debates": [
+        "比較 Compton 與 Heil 的受眾判斷。",
+        "重釘和羞辱作原因或時間，未抹去不可能。",
+        "義與分辨的語境。"
+      ],
+      "applications": [
+        "不以恐懼診斷背道，既記念送飯者也陪她研讀。"
+      ],
+      "words": [
+        [
+          "νωθροὶ",
+          "nōthroi",
+          "遲鈍，懈怠",
+          "來 5:11，6:12",
+          "5:11 說你們「已經變得」遲鈍，還特別加上「在聽的方面」。6:12 卻說免得你們「變得」懶惰。相同的形容詞，前面說的是已出現的徵兆，後面說的是還可以避免的走向。講員仍然相信這群人可以學習別人的信和忍耐。[1][3][4][6][7][10]"
+        ],
+        [
+          "παραπεσόντας",
+          "parapesontas",
+          "離棄，背棄",
+          "來 6:6",
+          "這個分詞跟前面「蒙了光照」「嘗過」等分詞並列，說的仍是同一群人。接着兩個現在分詞描畫他們怎樣對待上帝的兒子。他們把祂重釘十字架，公然羞辱祂。是甚麼使這次離棄這樣嚴重？讀者要從他們如今對兒子的態度找答案。[4][8][9]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545112/1177703/main-image",
+          "古埃及書記學徒留下的習字板",
+          "書記學徒的習字板｜埃及，約公元前 2030 年，木板、白塗層與墨",
+          "The Met · 28.9.5 · Edward S. Harkness 捐贈，1928 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/545112",
+          "留意板上疏密不一的字距。館方介紹的紅字批改在另一塊板上。來 5:14 以甚麼來辨認一個人已練習純熟？"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 來 5 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.5.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 5 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.5.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 5 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.5.CNV",
+          "譯本對讀"
+        ],
+        [
+          "SBL Greek New Testament（Michael W. Holmes 編）與 MorphGNT 詞形標註 · ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+          "原文與詞形"
+        ],
+        [
+          "《中文標準譯本》繁體 · 來 6 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.6.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 6 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.6.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 6 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.6.CNV",
+          "譯本對讀"
+        ],
+        [
+          "NET Bible 譯者 · 來 6 翻譯及經文註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+6&version=NET",
+          "翻譯及文本研究"
+        ],
+        [
+          "NABRE 編者 · 來 6 經文及節註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+6&version=NABRE",
+          "釋經註釋"
+        ],
+        [
+          "John Paul Heil · Hebrews: Chiastic Structures and Audience Response，頁 144–152，光照、悔改、服事和盼望",
+          "https://www.sbl-site.org/wp-content/uploads/2024/12/cbqms46.pdf#page=158",
+          "CBQMS 46"
+        ],
+        [
+          "R. Bruce Compton · The Perseverance of the Saints and Faithfulness in Ministry，DBSJ 29（2024），頁 39–40",
+          "https://dbts.edu/wp-content/uploads/2025/02/The-Perseverance-of-the-Saints-and-Faithfulness-in-Ministry-by-R-Bruce-Compton-DBSJ-29-2024.pdf#page=6",
+          "另一種解釋"
+        ],
+        [
+          "The Metropolitan Museum of Art · Writing board of an apprentice scribe，28.9.5",
+          "https://www.metmuseum.org/art/collection/search/545112",
+          "館藏及圖像"
+        ],
+        [
+          "《和合本修訂版》神版 · 賽 5:1–7",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.5.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 10:23–25、32",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.10.RCUV",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "5:13",
+          "question": "嬰孩對甚麼還不熟練？",
+          "phrases": [
+            "對**稱義**的道理不熟悉",
+            "不熟練**仁義**的道理",
+            "對**公義**的道理沒有經歷"
+          ],
+          "explanation": "λόγου δικαιοσύνης（logou dikaiosynēs）把「話語」和「義」連在一起。《中文標準譯本》的「稱義」讓人想到上帝怎樣稱人為義。《和合本修訂版》和《新譯本》容許我們先連到下節的分辨善惡。讀到《和合本修訂版》7:2 的「公義的王」，再想想，聽懂關於基督的教導跟學習判斷，能分得多開？[1][2][3][4]"
+        },
+        {
+          "ref": "6:6",
+          "question": "哪一件事被說成不可能？",
+          "phrases": [
+            "**不可能**再次更新以至於悔改了",
+            "**不可能**使他們重新懊悔了",
+            "**不可能**再使他們重新悔改了"
+          ],
+          "explanation": "三譯都用「因為」引出重釘和羞辱，交代原因。NET 譯註指出，這兩個分詞也可從時間去讀，意思是「當他們正這樣做的時候」。兩種讀法都保留了「不可能」。原句沒有另加一句，交代他們日後一定會怎樣回轉。也不能把公然羞辱兒子縮小成一次軟弱。[4][5][6][7][8]"
+        },
+        {
+          "ref": "6:9",
+          "question": "「更好」跟救恩有甚麼關係？",
+          "phrases": [
+            "是**有關救恩**的",
+            "**更接近救恩**",
+            "**結局就是得救**"
+          ],
+          "explanation": "原文 ἐχόμενα σωτηρίας（echomena sōtērias）說這些事跟救恩相連。《和合本修訂版》寫出接近，《新譯本》把眼光放到結局。三譯都保留「深信」。第 10 節開頭那個「因為」，請我們去看這份信心有甚麼根據。[4][5][6][7][10]"
+        }
+      ]
+    },
+    "10206": {
+      "id": 10206,
+      "book": "希伯來書",
+      "day": 207,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "6:13–20",
+      "focus": [
+        "6:14",
+        "6:18",
+        "6:19"
+      ],
+      "passage": "來 6:13–20",
+      "themes": [
+        "應許與誓言",
+        "先鋒與指望",
+        "忍耐"
+      ],
+      "history": [
+        "指更大者起誓的社會慣例。",
+        "幔子分隔，後世盼望擬人圖像。"
+      ],
+      "arguments": [
+        "忍耐由名詞轉分詞。",
+        "亞伯拉罕到我們。",
+        "兩次不可能，兩次進入。"
+      ],
+      "connections": [
+        [
+          "創 22:13–19",
+          "起誓在以撒獲保全之後，希臘引文改代詞。"
+        ],
+        [
+          "來 11:13、17",
+          "領受與尚未得着。"
+        ],
+        [
+          "利 16:2、出 26:33、來 10:19–22",
+          "進入何處，誰跟隨。"
+        ]
+      ],
+      "debates": [
+        "以撒獲保全或末後之福。",
+        "至聖所由經文背景補出。",
+        "抓住連到避難或鼓勵。"
+      ],
+      "applications": [
+        "調遷所願與上帝的保證分開，未有結果仍可同行。"
+      ],
+      "words": [
+        [
+          "ἀμεταθέτων",
+          "ametathetōn",
+          "不可更改的",
+          "來 6:18",
+          "第 17 節先說上帝的旨意不可更改。這裏同一個形容詞用了複數，修飾「兩件事」。講員沒把兩件事再數一次。回看上帝先應許，後起誓，最自然就是指這兩件事。連保證本身也不會變。[4][6][7]"
+        ],
+        [
+          "πρόδρομος",
+          "prodromos",
+          "先鋒，走在前頭的人",
+          "來 6:20",
+          "這個稱號出現在耶穌的名字以前。試把句中的「為我們」遮住再讀。只知道耶穌進入了，還看不出這個稱號為何能安慰留在外面的人。10:19–22 說到我們也能進入，才聽得出先走一步的用意。[4][7][13]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/423675/1364537/main-image",
+          "橢圓框內一位女子合掌，錨斜放在她身前",
+          "《盼望》｜Nicolaes de Bruyn，1648–1656 年，雕版畫",
+          "The Met · 51.501.447(2) · The Elisha Whittelsey Fund，1951 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/423675",
+          "畫家把盼望擬人化，並把錨放在眼前。讀來 6:19–20，留意講員怎樣把我們的目光引到看不見的地方。"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 來 6 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.6.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 6 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.6.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 6 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.6.CNV",
+          "譯本對讀"
+        ],
+        [
+          "SBL Greek New Testament（Michael W. Holmes 編）與 MorphGNT 詞形標註 · ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+          "原文與詞形"
+        ],
+        [
+          "NET Bible 譯者 · 來 6 翻譯及經文註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+6&version=NET",
+          "翻譯及文本研究"
+        ],
+        [
+          "NABRE 編者 · 來 6 經文及節註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+6&version=NABRE",
+          "釋經註釋"
+        ],
+        [
+          "John Paul Heil · Hebrews: Chiastic Structures and Audience Response，頁 155–159，註 1 及誓言、盼望的進展",
+          "https://www.sbl-site.org/wp-content/uploads/2024/12/cbqms46.pdf#page=169",
+          "CBQMS 46"
+        ],
+        [
+          "《和合本修訂版》神版 · 創 22:13–19",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.22.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "H. B. Swete 編 · 創 22:16–17",
+          "https://biblehub.com/sepd/genesis/22.htm",
+          "古希臘譯本"
+        ],
+        [
+          "H. B. Swete 編 · 利 16:2、12、15",
+          "https://biblehub.com/sepd/leviticus/16.htm",
+          "古希臘譯本"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 26:31–35",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.26.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 11:13–19",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.11.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 10:19–22",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.10.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "The Metropolitan Museum of Art · Hope, from the Cardinal Virtues，51.501.447(2)",
+          "https://www.metmuseum.org/art/collection/search/423675",
+          "館藏及圖像"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "6:14",
+          "question": "「增多」的是誰？",
+          "phrases": [
+            "多多地增加**你的子孫**",
+            "使**你**大大增多",
+            "使**你的後裔**繁多"
+          ],
+          "explanation": "希臘文創 22:17 寫「你的後裔」，來 6:14 卻把兩處指向蒙福者的受詞都寫成「你」。這個細節在《和合本修訂版》讀得出來。《中文標準譯本》旁註特別標明「的子孫」是補上的字。兩次把同根的詞接連說出，則把誓言的鄭重讀了出來。[1][2][3][4][5][9]"
+        },
+        {
+          "ref": "6:18",
+          "question": "抓住指望，是受鼓勵去做的事嗎？",
+          "phrases": [
+            "**抓住**那擺在前面盼望的人",
+            "**去抓住**那擺在我們前頭的指望",
+            "**抓緊**那擺在我們面前的盼望"
+          ],
+          "explanation": "《中文標準譯本》把「抓住」跟逃往避難所的人連起來。《和合本修訂版》把它放在受鼓勵以後。原文 κρατῆσαι（kratēsai，抓住）是不定詞，兩種安排各自突出了人逃來的目的和鼓勵要帶來的行動。兩種讀法都讓我們看見，還在逃難的人也有可抓住的指望。[1][2][3][4][5]"
+        },
+        {
+          "ref": "6:19",
+          "question": "幔子後面，原句有沒有寫出地方的名字？",
+          "phrases": [
+            "幔子最裡層的那**至聖所**",
+            "幔子後面的**至聖所**",
+            "通過幔子直進到**裡面**"
+          ],
+          "explanation": "《新譯本》把「裏面」留給讀者去想。《中文標準譯本》旁註標明補上了「那至聖所」。《和合本修訂版》也點出所在。希臘文利 16:2 同樣用「幔子裏面」這組字，當年亞倫不可隨時進去。這樣讀，才知道第 20 節那位先鋒越過了怎樣的一道界線。[1][2][3][4][6][10]"
+        }
+      ]
     }
   }
 }
