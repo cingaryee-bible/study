@@ -36582,7 +36582,7 @@
       "book": "出埃及記",
       "day": 215,
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "31",
       "focus": [
         "31:6",
@@ -36601,7 +36601,8 @@
         "兩次賜下把同伴和智慧並列。",
         "複數的做工者包圍器物清單。",
         "使人為聖的神要求他們守日為聖。",
-        "從出 25–31 七次引介發言到第七日，35 章倒轉開工前的次序。"
+        "從出 25–31 七次引介發言到第七日，35 章倒轉開工前的次序。",
+        "期刊整期檔讀取逾時，改連出版社的單篇第十頁，核正文頁 34。"
       ],
       "connections": [
         [
@@ -36707,8 +36708,8 @@
           "經文"
         ],
         [
-          "Journal of the Adventist Theological Society 24.1（2013）· 出 25–31 的七次發言與創造",
-          "https://www.andrews.edu/library/car/cardigital/Periodicals/Journal_of_the_Adventist_Theological_Society/2013/2013_01.pdf#page=34",
+          "Elias Brasil de Souza · Sanctuary: Cosmos, Covenant, and Creation，JATS 24/1（2013），頁 34",
+          "https://www.atsjats.org/de-souza-sanctuary.pdf#page=10",
           "研究及註釋"
         ]
       ],
@@ -38173,9 +38174,10 @@
       "book": "出埃及記",
       "day": 224,
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "40",
       "focus": [
+        "40:19",
         "40:34",
         "40:36",
         "40:38"
@@ -38194,7 +38196,8 @@
         "交件和安設分別完工，洗濯與受膏的記錄分布在兩卷。",
         "西奈山從雲中呼叫，會幕先限制進入再傳出呼喚。",
         "首章各帶家眷，卷末全家看見。慣常動作也包括不起程。",
-        "出 1 的家、出 5 的苦工、出 24 的承諾和 33 的同行在卷末相遇。聖所完工不等於應許盡成。"
+        "出 1 的家、出 5 的苦工、出 24 的承諾和 33 的同行在卷末相遇。聖所完工不等於應許盡成。",
+        "原文 40:19 也點名摩西。分清七次相同句尾與論文的結構分段，勿照抄六次計數。"
       ],
       "connections": [
         [
@@ -38401,9 +38404,24 @@
           "Bible Hub · 出 29:45｜我要住在他們中間",
           "https://biblehub.com/text/exodus/29-45.htm",
           "原文工具"
+        ],
+        [
+          "Elias Brasil de Souza · Sanctuary: Cosmos, Covenant, and Creation，JATS 24/1（2013），頁 34",
+          "https://www.atsjats.org/de-souza-sanctuary.pdf#page=10",
+          "研究及註釋"
         ]
       ],
       "translations": [
+        {
+          "ref": "40:19",
+          "question": "只找「摩西」兩字，會漏掉哪一次？",
+          "phrases": [
+            "照著耶和華指示**摩西**的",
+            "照着耶和華所吩咐**他**的",
+            "照著耶和華吩咐**摩西**的"
+          ],
+          "explanation": "《修訂版》搭好罩棚時先說「他」，到第 21 節安放法櫃才重提摩西。《中文標準譯本》和《新譯本》從第 19 節就點出名字。希伯來文在第 19、21、23、25、27、29、32 節都以同一句話收結，七次都點名摩西。第 16 節另有一句總述，這裏從第 17 節記下日期後才開始數。[1][2][3][4]"
+        },
         {
           "ref": "40:34",
           "question": "甚麼充滿帳幕？",
