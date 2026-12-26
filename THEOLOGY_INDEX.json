@@ -41434,7 +41434,7 @@
       "book": "希伯來書",
       "day": 246,
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "range": "9:1–14",
       "focus": [
         "9:4",
@@ -41475,7 +41475,7 @@
         "禮儀不潔與道德過失分開。"
       ],
       "applications": [
-        "群組公開傷害需要更正，不強迫對方即時和解。"
+        "喪親、禮儀不潔與良心有別。尊重喪親者是否願意當值。"
       ],
       "words": [
         [
@@ -41495,10 +41495,10 @@
       ],
       "images": [
         [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tafel_der_Toonbroden%2C_RP-P-OB-44.154.jpg/960px-Tafel_der_Toonbroden%2C_RP-P-OB-44.154.jpg",
+          "hebrews-table.jpg",
           "後世版畫中的供桌，桌上分兩疊放餅，一人在旁伸手整理",
           "《陳設餅桌》｜佚名，據 Jan Luyken 版畫，1683–1762 年，紙本蝕刻",
-          "Rijksmuseum · RP-P-OB-44.154 · 公有領域，圖源 Wikimedia Commons",
+          "Rijksmuseum · RP-P-OB-44.154 · Wikimedia Commons，CC0",
           "https://commons.wikimedia.org/wiki/File%3ATafel_der_Toonbroden%2C_RP-P-OB-44.154.jpg",
           "畫家把供餅疊起來。翻到利 24:6 的旁註，找找他選擇了哪一種讀法。來 9:2 只交代供桌在哪裏，沒有說餅要怎樣排列。"
         ]
@@ -41550,7 +41550,7 @@
           "經文及旁註"
         ],
         [
-          "《和合本修訂版》神版 · 利 16:11–17、34",
+          "《和合本修訂版》神版 · 利 16:2 旁註、11–17、34",
           "https://www.bible.com/zh-TW/bible/2625/LEV.16.RCUV",
           "經文及旁註"
         ],
@@ -41626,14 +41626,15 @@
           ],
           "explanation": "《中文標準譯本》正文指明是聖靈，旁註交代原文沒有「聖」字。第 8 節提過聖靈，Heil 也讀成聖靈幫助基督獻上自己。NABRE 註釋則聯想到 7:16，理解為復活基督不能毀壞的生命。原句不容易單憑字面定案。兩種讀法下，獻上自己的都是基督，接受這獻上的是上帝。[1][2][3][4][6][16]"
         }
-      ]
+      ],
+      "roundTwo": "重核出 30:6，修訂版確實作「幔子外」，故撤回 A3 的初步質疑。補櫃蓋旁註、獻祭者與祭物、喪親者的事奉。用館藏 CC0 版畫本地副本。"
     },
     "10245": {
       "id": 10245,
       "book": "希伯來書",
       "day": 247,
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "range": "9:15–28",
       "focus": [
         "9:16",
@@ -41670,10 +41671,11 @@
       "debates": [
         "遺囑讀法與 Hahn 的背約解。",
         "山羊異文。",
-        "幾乎的範圍與天上潔淨。"
+        "幾乎的範圍與天上潔淨。",
+        "天上潔淨與啟用分讀或兼讀，勿臆測污染事件。"
       ],
       "applications": [
-        "舊事仍可更正，顧及受屈者。"
+        "在墳前讀完整個比喻，承認審判，等候救主，不代判亡者。"
       ],
       "words": [
         [
@@ -41781,6 +41783,16 @@
           "The Metropolitan Museum of Art · Manuscript Leaf with the Crucifixion, from a Missal，1981.322",
           "https://www.metmuseum.org/art/collection/search/466070",
           "館藏及圖像"
+        ],
+        [
+          "R. B. Jamieson · Hebrews 9.23: Cult Inauguration, Yom Kippur and the Cleansing of the Heavenly Tabernacle，論文摘要",
+          "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/hebrews-923-cult-inauguration-yom-kippur-and-the-cleansing-of-the-heavenly-tabernacle/BF87BEDFCD5A760AF0EBEBA4AE773CCC",
+          "New Testament Studies"
+        ],
+        [
+          "《和合本修訂版》神版 · 利 16",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.16.RCUV",
+          "經文及旁註"
         ]
       ],
       "compareGroups": [
@@ -41814,7 +41826,8 @@
           ],
           "explanation": "「幾乎」在談潔淨的前半句，後半句說到赦免時沒有再用。利 5:11–13 卻確實容許連鳥也負擔不起的人獻細麵，經文也確實說他蒙赦免。這道張力不能只靠挪動一個副詞解決。講員在此歸納獻祭與赦罪的關係，好說明基督何以捨命。若拿這句概括每宗個案，就會讀漏律法給窮人的安排。[1][2][3][4][6][13]"
         }
-      ]
+      ],
+      "roundTwo": "以 9:23 共用不定詞、上下文和 Jamieson 的詮釋對照啟用與潔淨。用三譯標點接回審判與等候。"
     },
     "10246": {
       "id": 10246,
