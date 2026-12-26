@@ -48725,6 +48725,289 @@
           "explanation": "《新譯本》多一個「的」，讀來容易聽出西奈和曠野的關係。三譯都再說一次「在」。試問兩個人上帝在哪裏說話，一人答「西奈曠野」，一人答「會幕中」。兩人指的可以是同一次說話。[6][7][8][9]"
         }
       ]
+    },
+    "10267": {
+      "id": 10267,
+      "day": 270,
+      "book": "民數記",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "1",
+      "focus": [
+        "1:2",
+        "1:16",
+        "1:50"
+      ],
+      "passage": "民 1:1–54",
+      "themes": [
+        "同在與聖所界線",
+        "全會眾與兵員",
+        "委任利未人"
+      ],
+      "history": [
+        "支派、宗族和父家。糧倉模型只供比較職責。"
+      ],
+      "arguments": [
+        "名列卷首者是數點人員。",
+        "2、53 節以會眾首尾呼應，49–50 節同根動詞由禁止數點到命令委派。"
+      ],
+      "connections": [
+        "出 38:25–26 的銀子，出 40:17 的日期。",
+        "民 2:17 的位置、3:15 的另一次數點及 26:63–65 的對照。"
+      ],
+      "debates": [
+        "現存總數與部隊重構、理想化說分列。",
+        "外人按職分界定。"
+      ],
+      "applications": [
+        "退修會名單與回程安排要一併核實。"
+      ],
+      "words": [
+        [
+          "שְׂאוּ אֶת־רֹאשׁ",
+          "śəʾû ʾeṯ-rōʾš",
+          "你們要數點",
+          "民 1:2",
+          "把「舉起」和「頭」放在一起，在這裏是逐人點算的說法。第一個動詞已經是複數命令。第 1 節只說摩西聽見吩咐，誰要跟他一起做？第 3 節加上亞倫，第 4 節再加上各支派的人。[1][3][7]"
+        ],
+        [
+          "תִפְקֹד ／ הַפְקֵד",
+          "ṯifqōḏ ／ hafqēḏ",
+          "數點 ／ 委派",
+          "民 1:49–50",
+          "兩個動詞同出於 פקד。第 49 節用普通式，前面有「不可」，限制摩西把利未人計入這個總數。第 50 節換了使役式的命令，後面接着列出要交給他們管理的東西。中文要換一個動詞，才說得清楚摩西對同一群人有甚麼不可做，又有甚麼必須做。[3][8][9]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545281/1467010/main-image",
+          "木製糧倉模型由牆分隔，左邊有人坐着記帳，右邊有人背着穀袋",
+          "書記與糧倉模型｜古埃及中王國，約公元前 1981–1975 年",
+          "大都會藝術博物館 20.3.11 · 底比斯 Meketre 墓 TT 280 出土，公有領域。",
+          "https://www.metmuseum.org/art/collection/search/545281",
+          "館方辨認出六人運糧，另有九人負責量度和記帳。假如只問「有多少人運糧」，答案會漏掉誰？模型讓我們看見埃及人怎樣分工，不能證明摩西用甚麼工具登記。"
+        ]
+      ],
+      "sources": [
+        [
+          "Open Scriptures · Westminster Leningrad Codex，民數記希伯來文與詞形，按 Num.章.節 定位",
+          "https://github.com/openscriptures/morphhb/blob/master/wlc/Num.xml",
+          "希伯來文底本"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 40:17、34–38，立帳幕及起行",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "NET Bible · 民 1 章譯註｜2、16、49–53 節，數點、任命與外人",
+          "https://www.biblegateway.com/passage/?search=Numbers+1&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 民數記 1 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "Eryl W. Davies · Numbers（New Century Bible Commentary），頁 14–18｜數字、軍事單位的重構與理想化解釋",
+          "https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century-bible-commentary_davies.pdf#page=85",
+          "學術註釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 38:25–27，會眾的銀子",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "Bible Hub · 民 1:2｜複數命令和人頭",
+          "https://biblehub.com/text/numbers/1-2.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 民 1:49｜否定詞與普通式",
+          "https://biblehub.com/text/numbers/1-49.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 民 1:50｜使役式命令與管理的對象",
+          "https://biblehub.com/text/numbers/1-50.htm",
+          "原文工具"
+        ],
+        [
+          "《中文標準譯本》繁體 · 民數記 1 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/NUM.1.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 民數記 1 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/NUM.1.CNV",
+          "譯本對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:2",
+          "question": "數點時憑甚麼認出每一個人？",
+          "phrases": [
+            "按**名單**",
+            "**人名的數目**",
+            "根據**人名數目**"
+          ],
+          "explanation": "《中文標準譯本》旁註也列出「人名的數目」。希伯來文先說名字，句末又說逐個人頭。《和合本修訂版》開頭作「你要」，另外兩譯作「你們要」。原文的複數到了第 3 節，在三個譯本都可以從「你和亞倫」讀出來。[4][7][10][11]"
+        },
+        {
+          "ref": "1:16",
+          "question": "領袖所帶的是怎樣的一群人？",
+          "phrases": [
+            "以色列**千軍**的首領",
+            "以色列**部隊**的官長",
+            "以色列的**族長**"
+          ],
+          "explanation": "原文 אַלְפֵי（ʾalfê）是 אֶלֶף 在這個詞組裏的複數形式。《中文標準譯本》保留「千」，《和合本修訂版》讓人想到出戰，《新譯本》突出宗族。第 44 節讓我們再看見，這些人以父家代表的身分參與點兵。第 16 節說誰領誰，第 21 節卻在報人數，不能直接由這裏決定下文每個「千」怎樣讀。[1][3][5]"
+        },
+        {
+          "ref": "1:50",
+          "question": "剛才不可數點的人，現在要做甚麼？",
+          "phrases": [
+            "你要**指派**利未人管理",
+            "你要**派**利未人管理",
+            "只要**派**利未人管理"
+          ],
+          "explanation": "第 49 節三譯都有「不可數點」。到了這裏，《新譯本》以「只要」承接禁令。讀到 3:15，摩西仍要數點利未人。兩次數點為了甚麼，要看每次吩咐的下文。[1][4][10][11]"
+        }
+      ]
+    },
+    "10268": {
+      "id": 10268,
+      "day": 271,
+      "book": "民數記",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "2",
+      "focus": [
+        "2:2",
+        "2:17"
+      ],
+      "passage": "民 2:1–34",
+      "themes": [
+        "會幕在安營與起行時的位置",
+        "同在與距離"
+      ],
+      "history": [
+        "大營旗幟與父家標記，後世版畫留白不作營距。"
+      ],
+      "arguments": [
+        "1 章與 2 章頭兩組支派對調。",
+        "17 節夾在兩對營之間，32–33 節重申總數。"
+      ],
+      "connections": [
+        "1:53、3:23–38 補出內圈。",
+        "10:17、21 拆分行程，結 48:8–12 對照聖地。"
+      ],
+      "debates": [
+        "相對或稍遠。",
+        "2:14 的 ד、ר 異讀。",
+        "17 節編修說與行軍細分均有解釋限度。"
+      ],
+      "applications": [
+        "從飯桌到診症室，讓本人選擇如何保留想問的事。"
+      ],
+      "words": [
+        [
+          "מִנֶּגֶד",
+          "minneḡeḏ",
+          "相對，也可指相隔一段距離",
+          "民 2:2",
+          "同一句話還有 סָבִיב（sāḇîḇ，四周），交代支派分佈在會幕四面。若問帳棚的門是否全都朝着會幕，這個詞提供的線索有限。若問各營能否貼着會幕，昨天讀的 1:53 已經提醒我們為利未人留下地方。[3][4][6]"
+        ],
+        [
+          "בְּתוֹךְ הַמַּחֲנֹת",
+          "bəṯôḵ hammaḥănōṯ",
+          "在諸營中間",
+          "民 2:17",
+          "「中間」是相對各營而言。前後各有兩營，人數卻不相等。試算一下，前兩營共 337,850 人，後兩營共 265,700 人。經文讓我們認出會幕在哪兩營之間，沒有要我們找到隊伍正中央的那個人。[1][5]"
+        ]
+      ],
+      "images": [
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tentenkampen_van_de_twaalf_stammen_van_Isra%C3%ABl_opgesteld_rondom_het_tabernakel%2C_RP-P-OB-44.161.jpg/960px-Tentenkampen_van_de_twaalf_stammen_van_Isra%C3%ABl_opgesteld_rondom_het_tabernakel%2C_RP-P-OB-44.161.jpg",
+          "外圍的帳棚分成一組一組，跟中央的小帳棚群之間留着空地",
+          "後世的想像｜十二支派圍繞會幕安營",
+          "阿姆斯特丹國家博物館 RP-P-OB-44.161 · 佚名據 Jan Luyken 版畫製作，1683–1762 年，蝕刻版畫，公有領域。",
+          "https://commons.wikimedia.org/wiki/File%3ATentenkampen_van_de_twaalf_stammen_van_Isra%C3%ABl_opgesteld_rondom_het_tabernakel%2C_RP-P-OB-44.161.jpg",
+          "導論從畫外找會幕。這次請找外圍和內圈之間的空地。畫家怎樣讓我們一眼看出兩圈？第 2 節交代了方向和相對位置，沒有為這片空地訂下尺寸。"
+        ]
+      ],
+      "sources": [
+        [
+          "Open Scriptures · Westminster Leningrad Codex，民數記希伯來文與詞形，按 Num.章.節 定位",
+          "https://github.com/openscriptures/morphhb/blob/master/wlc/Num.xml",
+          "希伯來文底本"
+        ],
+        [
+          "《和合本修訂版》神版 · 民數記 2 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "NET Bible · 民 2 章譯註｜2 節的距離和旗號，14 節的異讀，17 節的位置",
+          "https://www.biblegateway.com/passage/?search=Numbers+2&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "Eryl W. Davies · Numbers（New Century Bible Commentary），頁 20–23｜第 17 節的編排、旗幟、距離與人名",
+          "https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century-bible-commentary_davies.pdf#page=91",
+          "學術註釋"
+        ],
+        [
+          "Bible Hub · 民 2:17｜會幕起行與營的次序",
+          "https://biblehub.com/text/numbers/2-17.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 民 2:2｜旗幟、標記、方向與距離",
+          "https://biblehub.com/text/numbers/2-2.htm",
+          "原文工具"
+        ],
+        [
+          "《中文標準譯本》繁體 · 民數記 2 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/NUM.2.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 民數記 2 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/NUM.2.CNV",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 民 10:14–25，各家分批起行",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:2",
+          "question": "從各營望向會幕，譯文叫人注意甚麼？",
+          "phrases": [
+            "**對著**會幕在四圍紮營",
+            "**對着**會幕的四圍安營",
+            "在會幕四周**稍遠**的地方安營"
+          ],
+          "explanation": "《中文標準譯本》和《和合本修訂版》着重相對的位置。《新譯本》把距離也讀出來。明天看 3:23、29、35、38，試在自己的圖上補畫裏面的一圈，就知道為甚麼有學者傾向「相隔」的讀法。[2][3][4][7][8]"
+        },
+        {
+          "ref": "2:17",
+          "question": "排好營地以後，還得做甚麼？",
+          "phrases": [
+            "怎樣**紮營**，也怎樣**起行**",
+            "怎樣**安營**就怎樣**往前行**",
+            "怎樣**安營**，就怎樣**出發前行**"
+          ],
+          "explanation": "原文用「怎樣……就怎樣」把兩個動作相連。三譯都先寫停下來，再寫動身。讀到第 34 節，請留意安營和起行各自提到甚麼記號或親屬關係。[1][5]"
+        }
+      ]
     }
   }
 }
