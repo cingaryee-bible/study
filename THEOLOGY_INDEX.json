@@ -41627,6 +41627,378 @@
           "explanation": "《中文標準譯本》正文指明是聖靈，旁註交代原文沒有「聖」字。第 8 節提過聖靈，Heil 也讀成聖靈幫助基督獻上自己。NABRE 註釋則聯想到 7:16，理解為復活基督不能毀壞的生命。原句不容易單憑字面定案。兩種讀法下，獻上自己的都是基督，接受這獻上的是上帝。[1][2][3][4][6][16]"
         }
       ]
+    },
+    "10245": {
+      "id": 10245,
+      "book": "希伯來書",
+      "day": 247,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "9:15–28",
+      "focus": [
+        "9:16",
+        "9:19",
+        "9:22"
+      ],
+      "passage": "來 9:15–28",
+      "themes": [
+        "中保與產業",
+        "立約與赦罪",
+        "一次擔罪",
+        "等候再臨"
+      ],
+      "history": [
+        "出 24 灑壇、讀約書、灑百姓。",
+        "會幕後來才立，民 19 材料另有用途。",
+        "彌撒經書中的亞當。"
+      ],
+      "arguments": [
+        "由產業經死亡回到約。",
+        "地上潔淨到天上顯現。",
+        "第 27、28 節各一次。"
+      ],
+      "connections": [
+        [
+          "利 5:11–13",
+          "細麵與赦罪。"
+        ],
+        [
+          "賽 53:12",
+          "擔當多人的罪。"
+        ]
+      ],
+      "debates": [
+        "遺囑讀法與 Hahn 的背約解。",
+        "山羊異文。",
+        "幾乎的範圍與天上潔淨。"
+      ],
+      "applications": [
+        "舊事仍可更正，顧及受屈者。"
+      ],
+      "words": [
+        [
+          "διαθήκη",
+          "diathēkē",
+          "約，也可指遺囑",
+          "來 9:15–17",
+          "第 15 節同一個詞用了兩次，一次指新約，一次指第一個約。再聽到它，耳邊還有「產業」，下一句又問訂立的人是否在世。用同一個字連起這兩個場合，正是希臘文聽眾比中文讀者容易察覺的地方。[4][6][7]"
+        ],
+        [
+          "ἀπεκδεχομένοις",
+          "apekdechomenois",
+          "熱切等候的人",
+          "來 9:28",
+          "這個現在分詞的受詞是 αὐτόν（auton，祂）。讀到全句最後才聽到「救恩」。聽眾等候的，是剛才第 24 節說如今為我們站在上帝面前的那位。把兩節一起讀，等候就有了對象。[4][7]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/466070/933333/main-image",
+          "中世紀畫家把亞當畫在十字架下，從石棺探身以杯接血",
+          "《彌撒經書中的十字架》｜巴黎，約 1270–1280 年，羊皮紙彩繪手稿頁",
+          "The Met · 1981.322 · Thomas W. Lamont 遺贈轉購，1981 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/466070",
+          "館方辨認小人像為亞當，手上的杯也採用畫家當時的禮儀器物造型。這是中世紀對救贖的想像。來 9:15 如何談及前約下的過犯？"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 來 9 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.9.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 9 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.9.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 9 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.9.CNV",
+          "譯本對讀"
+        ],
+        [
+          "SBL Greek New Testament（Michael W. Holmes 編）與 MorphGNT 詞形標註 · ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+          "原文與詞形"
+        ],
+        [
+          "NET Bible 譯者 · 來 9 翻譯及經文註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+9&version=NET",
+          "翻譯及文本研究"
+        ],
+        [
+          "NABRE 編者 · 來 9 經文及節註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+9&version=NABRE",
+          "釋經註釋"
+        ],
+        [
+          "John Paul Heil · Hebrews: Chiastic Structures and Audience Response，頁 240 註 4，頁 246–254，產業、死亡及顯現",
+          "https://www.sbl-site.org/wp-content/uploads/2024/12/cbqms46.pdf#page=254",
+          "CBQMS 46"
+        ],
+        [
+          "Scott W. Hahn · From Old to New，頁 28–29，§2.3，背約與死亡的解釋",
+          "https://spc-assets.nyc3.cdn.digitaloceanspaces.com/letter-and-spirit/from-old-to-new-covenant-or-testament-in-hebrews-9_b6291110.pdf?v=1789394318#page=16",
+          "另一種解釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 24:3–8",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.24.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "H. B. Swete 編 · 出 24:8",
+          "https://biblehub.com/sepd/exodus/24.htm",
+          "古希臘譯本"
+        ],
+        [
+          "《和合本修訂版》神版 · 民 19:6、17–18",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.19.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 40:9–11、17",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.40.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 利 5:11–13",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.5.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 賽 53:10–12",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.53.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "H. B. Swete 編 · 賽 53:12",
+          "https://biblehub.com/sepd/isaiah/53.htm",
+          "古希臘譯本"
+        ],
+        [
+          "The Metropolitan Museum of Art · Manuscript Leaf with the Crucifixion, from a Missal，1981.322",
+          "https://www.metmuseum.org/art/collection/search/466070",
+          "館藏及圖像"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "9:16",
+          "question": "要證實的是甚麼？",
+          "phrases": [
+            "立遺囑之人的**死亡**就必須得到證實",
+            "必須證實立遺囑的人**已經死了**",
+            "必須證實立遺囑的人**死了**"
+          ],
+          "explanation": "三譯正文都把這個人理解為立遺囑者。《中文標準譯本》和《新譯本》旁註也保留「約」。原文 φέρεσθαι（pheresthai）在這個讀法下指提出死亡的事實。第 17 節再次從反面問，若那人仍活着，這份安排何時才有效力？[1][2][3][4][5]"
+        },
+        {
+          "ref": "9:19",
+          "question": "灑在書卷上的血來自哪些動物？",
+          "phrases": [
+            "**牛犢和山羊**的血",
+            "**牛犢、山羊**的血",
+            "**牛犢**的血"
+          ],
+          "explanation": "三譯都有旁註，反映古抄本有沒有「和山羊」的分別。SBL 希臘文本跟《新譯本》正文一樣，這裏只列牛犢。不要把來 9:12 的山羊直接補到這一句。[1][2][3][4][6]"
+        },
+        {
+          "ref": "9:22",
+          "question": "哪半句有「幾乎」？",
+          "phrases": [
+            "**幾乎**一切都是用血潔淨的",
+            "**幾乎**每樣東西都是用血潔淨的",
+            "**幾乎**所有都是用血潔淨的"
+          ],
+          "explanation": "「幾乎」在談潔淨的前半句，後半句說到赦免時沒有再用。利 5:11–13 卻確實容許連鳥也負擔不起的人獻細麵，經文也確實說他蒙赦免。這道張力不能只靠挪動一個副詞解決。講員在此歸納獻祭與赦罪的關係，好說明基督何以捨命。若拿這句概括每宗個案，就會讀漏律法給窮人的安排。[1][2][3][4][6][13]"
+        }
+      ]
+    },
+    "10246": {
+      "id": 10246,
+      "book": "希伯來書",
+      "day": 248,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "10:1–18",
+      "focus": [
+        "10:5",
+        "10:10",
+        "10:14"
+      ],
+      "passage": "來 10:1–18",
+      "themes": [
+        "獻身與順服",
+        "成聖與完全",
+        "記罪與赦免"
+      ],
+      "history": [
+        "每年與每日的祭務、杜勒受難雕版。"
+      ],
+      "arguments": [
+        "身體由預備到獻上。",
+        "第一次和第二次引詩。",
+        "站與坐，已成與等候。",
+        "記起罪與主不再記得。"
+      ],
+      "connections": [
+        [
+          "詩 40:6–12",
+          "耳、心、口，限定基督說話的引文範圍。"
+        ],
+        [
+          "詩 110:1",
+          "坐下且等候。"
+        ],
+        [
+          "耶 31",
+          "聖靈證言和不再重獻。"
+        ]
+      ],
+      "debates": [
+        "Swete 和 Rahlfs 分別作身體及耳朵。",
+        "完成式和現在分詞不能獨立推出成長時間線。"
+      ],
+      "applications": [
+        "分清補回失約的責任與用服事換取赦免。"
+      ],
+      "words": [
+        [
+          "ἀνάμνησις",
+          "anamnēsis",
+          "提醒，使人想起",
+          "來 10:3",
+          "原句只有「每年對罪的提醒」，沒有在這裏另寫一個人名作主語。上節的敬拜者和良心，讓我們聽見人再想起罪的那一面。第 17 節卻有很清楚的第一人稱，說絕不再記得的，是那位立約的主。兩節合讀，不等於蒙赦免的人從此失去記憶。[2][4][13]"
+        ],
+        [
+          "τετελείωκεν",
+          "teteleiōken",
+          "祂已使人完全",
+          "來 10:14",
+          "這個完成式動詞回應第 1 節祭物不能使人完全的難題。第 14 節的受詞是 τοὺς ἁγιαζομένους（tous hagiazomenous，那些被分別為聖的人）。後者用了現在分詞，描述蒙受這恩惠的一群人。不要單憑分詞便替每個人排出成長時間表。9:9 和 10:1 所問的，是敬拜的人能否真正來到上帝面前。[4][11][15]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/391188/765498/main-image",
+          "杜勒刻畫十字架下幾個仰望耶穌的人",
+          "《受難》系列之《基督被釘十字架》｜杜勒，1511 年，雕版畫",
+          "The Met · 59.534.50 · Alexandrine Sinsheimer 遺贈，1958 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/391188",
+          "先看畫中耶穌的身體，讀來 10:5、10。若要為第 12、13 節接着畫下一幕，祂會在哪裏，正等候甚麼？"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 來 10 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.10.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 10 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.10.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 10 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.10.CNV",
+          "譯本對讀"
+        ],
+        [
+          "SBL Greek New Testament（Michael W. Holmes 編）與 MorphGNT 詞形標註 · ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+          "原文與詞形"
+        ],
+        [
+          "NET Bible 譯者 · 來 10 翻譯及經文註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+10&version=NET",
+          "翻譯及文本研究"
+        ],
+        [
+          "NABRE 編者 · 來 10 經文及節註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+10&version=NABRE",
+          "釋經註釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 詩 40:6–12",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.40.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "Bible Hub · 詩 40:6，耳朵和動詞詞形",
+          "https://biblehub.com/text/psalms/40-6.htm",
+          "希伯來文"
+        ],
+        [
+          "A. Rahlfs 編 · 詩 39:7，ὠτία",
+          "https://openscriptorium.org/rahlfs-lxx/psalms-lxx/39",
+          "古希臘譯本"
+        ],
+        [
+          "H. B. Swete 編 · Septuagint，詩 40（希臘本 39）",
+          "https://biblehub.com/sepd/psalms/40.htm",
+          "古希臘譯本"
+        ],
+        [
+          "John Paul Heil · Hebrews: Chiastic Structures and Audience Response，頁 266–271，兩句引詩、獻身與成聖",
+          "https://www.sbl-site.org/wp-content/uploads/2024/12/cbqms46.pdf#page=280",
+          "CBQMS 46"
+        ],
+        [
+          "《和合本修訂版》神版 · 詩 110:1",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.110.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 耶 31:31–34",
+          "https://www.bible.com/zh-TW/bible/2625/JER.31.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "The Metropolitan Museum of Art · The Crucifixion, from The Passion，59.534.50",
+          "https://www.metmuseum.org/art/collection/search/391188",
+          "館藏及圖像"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 9:9",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.9.RCUV",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "10:5",
+          "question": "三譯在這裏都讀到甚麼？",
+          "phrases": [
+            "你為我預備了**一個身體**",
+            "你曾給我預備了**身體**",
+            "你卻為我預備了**身體**"
+          ],
+          "explanation": "三譯在這裏沒有「耳朵」與「身體」之爭，因為它們譯的是來 10:5。與詩篇比較時，再多問一步。縱然名詞不同，兩段話說到「我來了」，接下來都要遵行誰的旨意？這一點使兩處經文仍能互相解釋。[1][2][3][4][7]"
+        },
+        {
+          "ref": "10:10",
+          "question": "誰因着誰的順服得以成聖？",
+          "phrases": [
+            "**已經一次性地被分別為聖**了",
+            "僅只一次獻上他的身體就**得以成聖**",
+            "一次獻上他的身體，就**已經成聖**"
+          ],
+          "explanation": "《中文標準譯本》把「一次」放近我們被分別為聖，《和合本修訂版》和《新譯本》放近基督獻上身體。原文 ἐφάπαξ（ephapax，一次就成全）在整句末尾。再看起首的「這旨意」，是基督剛說祂來要遵行的旨意。現在受惠的人是「我們」。[1][2][3][4][11]"
+        },
+        {
+          "ref": "10:14",
+          "question": "一句話裏，一次和永遠各放在哪裏？",
+          "phrases": [
+            "一個供物，使那些被分別為聖的人**永遠**得以完全",
+            "僅只一次獻祭，就使那些得以成聖的人**永遠**完全",
+            "獻上了一次的祭，就使那些成聖的人**永遠**得到完全"
+          ],
+          "explanation": "原文開頭是「用一份供物」，下半句卻把效力說到永遠。第 11 節的祭司要站着屢次獻祭，第 12 節的基督已經坐下。讀到第 13 節，還有一件事祂正在等候。這幅圖讓我們分辨，甚麼已經完成，甚麼仍在將來。[1][2][3][4][12]"
+        }
+      ]
     }
   }
 }
