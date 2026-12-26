@@ -692,11 +692,77 @@
         "textAccepted": true
       },
       "context": "由卷末再查 70 組原文字詞，連合併列出的詞形逐一對照 WLC。回修第 279 日句末母音與音譯，該日已列入 C2，驗收總數不重計。"
+    },
+    {
+      "batch": "Release",
+      "title": "正式站已發佈並核對 35 篇文章入口與配圖",
+      "days": [],
+      "context": "民數記共 36 章、35 篇。A 分六批按經卷和計劃通讀，另讀利未記末篇、詩 90–96 六篇和申命記導論。B 分十一批逐篇修訂，C 分四批重讀驗收。每批均已提交。全卷 142 組對讀、426 處譯文摘錄已核對，九處網頁夾註另核。經文容許多解之處仍在正文交代。",
+      "notes": [
+        "以主線 4f38afb2335bba91b93ec8a491f8b0b8ba504e3f 的程式和版面建置，文章源自審稿分支 b6912ee27efcd2e8b49e312f3a894dab802a9c28。兩邊均通過 14 組測試，審稿分支另通過 tools/review.cjs。手機寬度 320、390 逐篇檢驗導論、對讀、引註、讀經、筆記與前後入口，並測試 open.html。",
+        "主線只改 docs/study/numbers.json、docs/route.js 和建置產生的 index.html、open.html、sw.js、version.json。核對 1,460 日原識別碼、日序和經文範圍。路線差異限民數記的標題、標籤和時間。沒有改動個人筆記、進度、收藏、旅伴或道具的資料結構。",
+        "[發佈提交 e4556f4](https://github.com/cingaryee-bible/study/commit/e4556f4ef582a8ac64c9d3c4b61c9fa5c3716a48) 的 [GitHub Pages 建置及部署](https://github.com/cingaryee-bible/study/actions/runs/51953353686) 成功。[正式站版本](https://study.cingaryee.com/version.json) 為 1891d6674784fad5。核對[導論](https://study.cingaryee.com/#read-20267)閱讀地圖和延伸研究開合、[第 304 日](https://study.cingaryee.com/#read-10301)米甸戰事與三個譯本入口、[第 309 日](https://study.cingaryee.com/#read-10306)兩份名冊與申命記的銜接。",
+        "本地手機測試先用館藏副本。部署後在正式站逐日打開第 269–287、294–309 日，核實 35 篇各自顯示日次、標題，圖像均完成載入、未隱藏且寬度非零。34 幅不同圖像，269、271 保留同一幅營地版畫作兩種觀察。圖像仍由外站供應。"
+      ],
+      "result": "全卷已通過覆核、測試、發佈和正式站核查。沒有待修訂篇目。",
+      "next": "民數記第二輪完成。下一階段為第三輪全年覆核，未開始下一卷。",
+      "extra": {
+        "phase": "complete",
+        "textAccepted": true,
+        "testsPassed": true,
+        "completed": true,
+        "published": true,
+        "liveChecked": true,
+        "release": {
+          "base": "4f38afb2335bba91b93ec8a491f8b0b8ba504e3f",
+          "review": "b6912ee27efcd2e8b49e312f3a894dab802a9c28",
+          "commit": "e4556f4ef582a8ac64c9d3c4b61c9fa5c3716a48",
+          "build": "1891d6674784fad5",
+          "workflow": 51953353686,
+          "paths": [
+            "docs/study/numbers.json",
+            "docs/route.js",
+            "docs/index.html",
+            "docs/sw.js",
+            "docs/open.html",
+            "docs/version.json"
+          ],
+          "tests": 14,
+          "widths": [
+            320,
+            390
+          ],
+          "comparisons": 142,
+          "images": 34,
+          "chapters": 36,
+          "deployment": "success",
+          "liveDays": 35,
+          "liveFigures": 35,
+          "liveChecks": [
+            {
+              "url": "https://study.cingaryee.com/version.json",
+              "build": "1891d6674784fad5"
+            },
+            {
+              "url": "https://study.cingaryee.com/#read-20267",
+              "details": "導論與閱讀地圖，延伸研究開合與民 1:1 細讀譯文"
+            },
+            {
+              "url": "https://study.cingaryee.com/#read-10301",
+              "details": "民 31 名冊與對讀選單的 312、2625、40 章連結"
+            },
+            {
+              "url": "https://study.cingaryee.com/#read-10306",
+              "details": "名冊、五姊妹、回望第 269 日、下一日申命記導論"
+            }
+          ]
+        }
+      }
     }
   ],
-  "completed": false,
-  "published": false,
-  "liveChecked": false,
+  "completed": true,
+  "published": true,
+  "liveChecked": true,
   "unresolved": [],
   "previousBooks": {
     "Genesis": {
@@ -10024,7 +10090,52 @@
       ]
     }
   },
-  "phase": "C4",
-  "next": "核主線候選版，確保只動本卷、路線的本卷資料和四個建置檔。測試通過才發佈。",
-  "textAccepted": true
+  "phase": "complete",
+  "next": "民數記第二輪完成。下一階段為第三輪全年覆核，未開始下一卷。",
+  "textAccepted": true,
+  "testsPassed": true,
+  "release": {
+    "base": "4f38afb2335bba91b93ec8a491f8b0b8ba504e3f",
+    "review": "b6912ee27efcd2e8b49e312f3a894dab802a9c28",
+    "commit": "e4556f4ef582a8ac64c9d3c4b61c9fa5c3716a48",
+    "build": "1891d6674784fad5",
+    "workflow": 51953353686,
+    "paths": [
+      "docs/study/numbers.json",
+      "docs/route.js",
+      "docs/index.html",
+      "docs/sw.js",
+      "docs/open.html",
+      "docs/version.json"
+    ],
+    "tests": 14,
+    "widths": [
+      320,
+      390
+    ],
+    "comparisons": 142,
+    "images": 34,
+    "chapters": 36,
+    "deployment": "success",
+    "liveDays": 35,
+    "liveFigures": 35,
+    "liveChecks": [
+      {
+        "url": "https://study.cingaryee.com/version.json",
+        "build": "1891d6674784fad5"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-20267",
+        "details": "導論與閱讀地圖，延伸研究開合與民 1:1 細讀譯文"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-10301",
+        "details": "民 31 名冊與對讀選單的 312、2625、40 章連結"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-10306",
+        "details": "名冊、五姊妹、回望第 269 日、下一日申命記導論"
+      }
+    ]
+  }
 }
