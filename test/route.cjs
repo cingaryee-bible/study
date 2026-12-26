@@ -43,7 +43,7 @@ for(const [i,l] of all.entries()){
  assert.equal(dayOf(l.id),i+1)
  const html=article()
  const study=lesson(l.id)
- for(const [label,path] of [...study.readings,study.parallel,study.further].filter(Boolean)){
+ for(const [label,path] of [...study.readings,study.shortReading,study.parallel,study.further].filter(Boolean)){
   if(label==='創世記 1:31–2:3'){
    checkPassage(html,'GEN/1','1:31',['312'],l.day)
    checkPassage(html,'GEN/2','2:1–3',['312'],l.day)

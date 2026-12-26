@@ -15666,11 +15666,15 @@
       "day": 131,
       "range": "37:1–11",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "passage": "創 37:1–11",
       "focus": [
-        "37:3–4",
-        "37:7–8"
+        "37:2",
+        "37:3",
+        "37:4",
+        "37:7",
+        "37:8",
+        "37:11"
       ],
       "themes": [
         "父親偏愛",
@@ -15682,31 +15686,22 @@
           "כְּתֹנֶת פַּסִּים",
           "kətōnet passîm",
           "創 37:3",
-          "特別的袍子，式樣未定"
+          "特別的袍子，式樣未定",
+          "前一字指衣袍，難處在後一字。創世記的希臘古譯用 ποικίλον（poikilon），可形容斑斕或花巧的圖案。長袖說則借用相關語言中手掌、腳掌的意思，推想衣袖或下襬及於手腳。兩條線索都不足以裁出一件實物。[2][3][4][5]"
         ],
         [
           "לְשָׁלֹם",
           "ləšālōm",
           "創 37:4",
-          "和氣地，帶着平安"
+          "和氣地，帶着平安",
+          "與說話的動詞連用，寫兄弟無法和氣交談。到第 14 節，父親一連兩次用上同一個「平安」，叫約瑟去看哥哥和羊群是否安好。家中失去的，正是父親要他帶回來的消息。[1][4]"
         ],
         [
           "הֲמָלֹךְ תִּמְלֹךְ",
           "hămālōk timlōk",
           "創 37:8",
-          "難道你真的要作王？"
-        ],
-        [
-          "תֹּלְדוֹת",
-          "tôlədôt",
-          "創 37:2",
-          "家系記事"
-        ],
-        [
-          "וְהִנֵּה",
-          "wəhinnēh",
-          "創 37:7",
-          "三次看哪"
+          "難道你真的要作王？",
+          "「作王」先以不帶人稱的形式出現，再用有「你」這個人稱的動詞說一次。緊接的「管轄」也這樣重複。兩句逼人的反問，把一幅田間景象說成兄弟爭權。第 10 節父親問「我們真的要來」時，也用了這種重疊的說法。[1][2]"
         ]
       ],
       "history": [
@@ -15717,7 +15712,8 @@
         "雅各家系開頭轉到約瑟",
         "先恨後夢，重疊動詞出自解夢者",
         "兩次下拜的對象改變，42:9 約瑟記起",
-        "37:3、4 都有比較，轉變在誰觀看。老年與排行有別，猶大在 44:20 也用老年描述便雅憫出生。"
+        "37:3、4 都有比較，轉變在誰觀看。老年與排行有別，猶大在 44:20 也用老年描述便雅憫出生。",
+        "偏愛在夢之前，兄弟先提出作王。"
       ],
       "connections": [
         [
@@ -15731,6 +15727,10 @@
         [
           "雅 5:19–20",
           "尋回迷路者，接第 130 日"
+        ],
+        [
+          "創 25、29、35–37、44／撒下 13／雅 2、5",
+          "希臘古譯 ποικίλον 和 καρπωτός 不同。按 LSJ 校正二手文章，未推定繼承權。"
         ]
       ],
       "debates": [
@@ -15739,62 +15739,132 @@
         "報告真偽及意圖未明"
       ],
       "applications": [
-        "學校代表選拔",
-        "追問分配權力"
+        "選拔代表和器材分配",
+        "回看第 120 日的名字和獲取資源的機會"
       ],
       "images": [
         {
           "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814540.jpg",
-          "title": "約瑟說夢，眾人圍坐傾聽",
+          "alt": "約瑟說夢，眾人圍坐傾聽",
+          "title": "藝術詮釋 · 林布蘭，1638 年，蝕刻版畫",
           "credit": "The Met · 66.521.68 · 公有領域",
+          "license": "The Met · 66.521.68 · 公有領域",
           "url": "https://www.metmuseum.org/art/collection/search/370643",
-          "reading": "看看少年攤開的雙手，再找一個把頭靠在手上的人。你會怎樣形容他的表情？畫家讓眾人同處一室，經文卻分次交代誰聽了夢。[7]",
-          "license": "The Met · 66.521.68 · 公有領域"
+          "reading": "看看少年攤開的雙手，再找一個把頭靠在手上的人。你會怎樣形容他的表情？畫家讓眾人同處一室，經文卻分次交代誰聽了夢。[7]"
         }
       ],
       "sources": [
         {
           "number": 1,
           "label": "Open Scriptures · 創 37:1–14、44:20，希伯來文本及詞形",
-          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 2,
           "label": "NET Bible · 創 37:2–4、8、10 譯註",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 3,
           "label": "Swete 七十士譯本 · 創 37:3 衣袍的形容詞",
-          "url": "https://biblehub.com/sepd/genesis/37.htm"
+          "url": "https://biblehub.com/sepd/genesis/37.htm",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 4,
           "label": "H. E. Ryle · Cambridge Bible，創 37:3–4、10，長袖說及母親的難題",
-          "url": "https://biblehub.com/commentaries/cambridge/genesis/37.htm"
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/37.htm",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 5,
-          "label": "John Gee · Clothes and Cups，Given 一節，衣服名稱與古譯",
-          "url": "https://rsc.byu.edu/creation-sinai/clothes-cups"
+          "label": "John Gee · Clothes and Cups，「Given」段，衣袍樣式的爭議。撒下古譯詞形依 [10][11]",
+          "url": "https://rsc.byu.edu/creation-sinai/clothes-cups",
+          "details": [
+            "研究文章"
+          ]
         },
         {
           "number": 6,
           "label": "撒下 13:18 · 公主的衣服，希伯來文及詞形",
-          "url": "https://biblehub.com/text/2_samuel/13-18.htm"
+          "url": "https://biblehub.com/text/2_samuel/13-18.htm",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 7,
           "label": "The Met · Rembrandt，Joseph Telling His Dreams，66.521.68",
-          "url": "https://www.metmuseum.org/art/collection/search/370643"
+          "url": "https://www.metmuseum.org/art/collection/search/370643",
+          "details": [
+            "館藏"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "WLC · 創 37 全章希伯來文",
+          "url": "https://biblehub.com/wlc/genesis/37.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》撒下 13:18–19",
+          "url": "https://www.bible.com/bible/2625/2SA.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "Swete 編《七十士譯本》· 撒下 13:18–19",
+          "url": "https://biblehub.com/sepd/2_samuel/13.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "Liddell、Scott、Jones · LSJ，καρπωτός，衣袖及腕",
+          "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n53470/",
+          "details": [
+            "原文字典"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "WLC · 創 44 全章希伯來文",
+          "url": "https://biblehub.com/wlc/genesis/44.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "《和合本修訂版》雅 2:1–4",
+          "url": "https://www.bible.com/bible/2625/JAS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
         }
       ],
       "translations": {
         "CSBT": [
-          "https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT"
+          "https://www.bible.com/bible/312/GEN.37.CSBT"
         ],
         "RCUV": [
-          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "https://www.bible.com/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/GEN.37.CNV"
@@ -15802,8 +15872,71 @@
       },
       "translationNote": "第 3 節《中文標準譯本》的「彩色的袍子」和《新譯本》的「彩色長衣」都讓讀者看見顏色。《和合本修訂版》正文取「長袍」，把「彩衣」留在古譯旁註。到第 4 節，前兩本都保留「不能」，對應希伯來文「沒有能力」的說法，修訂版用「不與他說友善的話」描寫實際表現。再聽第 7 節三次 וְהִנֵּה（wəhinnēh）。修訂版三次說「看哪」，標準譯本兩次，《新譯本》用「忽然」突出麥捆站起的一刻。按三個停頓重讀，視線怎樣從一起工作的兄弟，移到一捆禾，再轉到圍着它的禾捆？",
       "followUp": [
-        "比讀第 120、130 日留白與 42:6–9 的禾捆、權力，查 44:20 晚年之子。"
-      ]
+        "第 144、510 日。"
+      ],
+      "compareGroups": [
+        {
+          "ref": "37:2",
+          "question": "家系標題寫誰，故事先寫誰？",
+          "phrases": [
+            "雅各的**家系記事**",
+            "雅各的**事蹟**",
+            "雅各的**歷史**"
+          ],
+          "explanation": "三本接着都寫約瑟。這個段落的標題讓我們繼續追蹤父親和全家。[1][8]"
+        },
+        {
+          "ref": "37:3",
+          "question": "讀者會看見一件怎樣的衣服？",
+          "phrases": [
+            "**彩色**的袍子",
+            "一件**長袍**",
+            "**彩色**長衣"
+          ],
+          "explanation": "和修把彩衣留在古譯旁註。服飾未能復原，第 3、4 節卻兩次寫明誰愛誰更多。[2][3]"
+        },
+        {
+          "ref": "37:4",
+          "question": "兄弟之間還能怎樣說話？",
+          "phrases": [
+            "**不能**與他和氣地說話",
+            "**不與他說**友善的話",
+            "**不能**與他和和氣氣地說話"
+          ],
+          "explanation": "首尾兩本保留「能」的意思，和修寫出實際表現。到這一步，約瑟有沒有向他們講過夢？[8]"
+        },
+        {
+          "ref": "37:7",
+          "question": "視線何時轉向約瑟那一捆？",
+          "phrases": [
+            "**看哪**，我的禾捆起來立著",
+            "**看哪**，我的捆起來站着",
+            "我的麥捆**忽然**站立起來"
+          ],
+          "explanation": "原文三次「看哪」。和修保留三次，標準譯本兩次，《新譯本》在轉折處突出了突然發生的動作。[8]"
+        },
+        {
+          "ref": "37:8",
+          "question": "誰先提到王位？",
+          "phrases": [
+            "難道你**真要作我們的王**",
+            "難道你**真的要作我們的王**",
+            "你**真的要作我們的王**嗎"
+          ],
+          "explanation": "三本都譯出反問的語氣。關於作王的這幾個字是哥哥們說的。[2]"
+        },
+        {
+          "ref": "37:11",
+          "question": "責備了兒子以後，父親怎樣處理這個夢？",
+          "phrases": [
+            "把這話**存在心裡**",
+            "把這事**存在心裏**",
+            "把這事**記在心裡**"
+          ],
+          "explanation": "原文的動詞有保存的意思。跟哥哥們的嫉妒並讀，父親的反應比剛才的責備多了一層。[8]"
+        }
+      ],
+      "canonicalReading": "偏愛在夢之前，兄弟先提出作王。"
     },
     "72": {
       "id": 72,
@@ -15811,11 +15944,15 @@
       "day": 132,
       "range": "37:12–36",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "passage": "創 37:12–36",
       "focus": [
-        "37:24–28",
-        "37:32–36"
+        "37:15",
+        "37:21",
+        "37:24",
+        "37:28",
+        "37:32",
+        "37:36"
       ],
       "themes": [
         "手足責任",
@@ -15827,19 +15964,22 @@
           "אֶת־אַחַי אָנֹכִי מְבַקֵּשׁ",
           "ʾet-ʾaḥay ʾānōkî məbaqqēš",
           "創 37:16",
-          "我在找我的兄弟"
+          "我在找我的兄弟",
+          "路人問「甚麼」，回答卻把受詞「我的兄弟」放到最前。到了第 32 節，送回家的話也說找到了東西，稱呼卻只剩「你兒子」和他的衣服。[1]"
         ],
         [
           "וַיִּמְשְׁכוּ וַיַּעֲלוּ",
           "wayyimšəkû wayyaʿălû",
           "創 37:28",
-          "他們拉，把他提上來"
+          "他們拉，把他提上來",
+          "兩個動詞和跟着的「賣」都是第三人稱陽性複數。句中有兩群人可以接上這個「他們」。要決定主語，還得權衡最近提過的人名和上一幕的行動。[1][2]"
         ],
         [
           "הַכֶּר־נָא",
           "hakker-nāʾ",
           "創 37:32",
-          "請認一認"
+          "請認一認",
+          "向一個人發出辨認的要求，加上請求的語氣。第 33 節隨即用同一字根說雅各認了出來。到 38:25–26，猶大會收到同樣的請求，也同樣認出眼前的物件。[1]"
         ]
       ],
       "history": [
@@ -15851,7 +15991,8 @@
         "找到弟兄卻只送回衣服",
         "拉上來的主語未重述",
         "父親複述兒子預備的死因，兩次撕衣",
-        "37:20、33 三詞相同，33 另加撕碎的結論。40:15 的被拐未點名，45:4 直接對兄弟說。"
+        "37:20、33 三詞相同，33 另加撕碎的結論。40:15 的被拐未點名，45:4 直接對兄弟說。",
+        "辨認衣服和辨認事實。"
       ],
       "connections": [
         [
@@ -15865,6 +16006,10 @@
         [
           "創 42:21、45:4",
           "求情與追認責任"
+        ],
+        [
+          "創 37、39、40、45／申 24／詩 105／徒 7／雅 5",
+          "米但和米甸有異，Swete 用金，三中譯用銀。詩人以被動，司提反點出先祖。"
         ]
       ],
       "debates": [
@@ -15873,58 +16018,140 @@
         "雙重來源為假說"
       ],
       "applications": [
-        "屋苑群組裁剪截圖",
-        "更正及私隱",
-        "陪伴等候消息者"
+        "事故報告",
+        "列明目擊、轉述及自己的責任"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814410.jpg",
-          "title": "雅各面前的衣袍與指向遠方的手",
-          "credit": "The Met · 1986.1180.1364 · 公有領域",
-          "url": "https://www.metmuseum.org/art/collection/search/391540",
-          "reading": "一個人把衣服攤開，另一隻手卻指向畫外。順着手指望去，你能親眼看見那裏發生過甚麼嗎？留意畫家怎樣把無法查證的部分留在紙外。[6]",
-          "license": "The Met · 1986.1180.1364 · 公有領域"
+          "file": "https://images.metmuseum.org/CRDImages/dp/original/DP814411.jpg",
+          "alt": "幾人捧着衣服向老人呈示，其中一人指向遠處",
+          "title": "藝術詮釋 · 林布蘭，約 1633 年，蝕刻及乾刻版畫",
+          "credit": "The Met · 1983.1140.5 · 公有領域",
+          "license": "The Met · 1983.1140.5 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/391539",
+          "reading": "一個人把衣服攤開，另一隻手卻指向畫外。順着手指望去，你能親眼看見那裏發生過甚麼嗎？[6]"
         }
       ],
       "sources": [
         {
           "number": 1,
           "label": "Open Scriptures · 創 37:12–36、38:25–26、40:15、45:4，希伯來文本及詞形",
-          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 2,
           "label": "NET Bible · 創 37:24–28 譯註、36 節經文校勘",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 3,
           "label": "Marty Lockshin · Joseph Accuses His Brothers of Selling Him – But Did They? 摘要及註 13–16",
-          "url": "https://thetorah.com/article/joseph-accuses-his-brothers-of-selling-him-but-did-they"
+          "url": "https://thetorah.com/article/joseph-accuses-his-brothers-of-selling-him-but-did-they",
+          "details": [
+            "研究文章"
+          ]
         },
         {
           "number": 4,
           "label": "H. E. Ryle · Cambridge Bible，創 37 章前言，兩個來源的重構",
-          "url": "https://biblehub.com/commentaries/cambridge/genesis/37.htm"
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/37.htm",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 5,
           "label": "Swete 七十士譯本 · 創 37:36 商人的稱呼",
-          "url": "https://biblehub.com/sepd/genesis/37.htm"
+          "url": "https://biblehub.com/sepd/genesis/37.htm",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 6,
-          "label": "The Met · Rembrandt，Joseph’s Coat Brought to Jacob，1986.1180.1364",
-          "url": "https://www.metmuseum.org/art/collection/search/391540"
+          "label": "The Met · Rembrandt，Joseph’s Coat Brought to Jacob，1983.1140.5",
+          "url": "https://www.metmuseum.org/art/collection/search/391539",
+          "details": [
+            "館藏"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "WLC · 創 37 全章希伯來文",
+          "url": "https://biblehub.com/wlc/genesis/37.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》申 24:7",
+          "url": "https://www.bible.com/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》創 45:4–5",
+          "url": "https://www.bible.com/bible/2625/GEN.45.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》徒 7:8–10",
+          "url": "https://www.bible.com/bible/2625/ACT.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "SBLGNT · 徒 7:8–10",
+          "url": "https://biblehub.com/sbl/acts/7.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版》詩 105:16–19",
+          "url": "https://www.bible.com/bible/2625/PSA.105.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "WLC · 詩 105:16–19",
+          "url": "https://biblehub.com/wlc/psalms/105.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "SBLGNT · 雅 5:19",
+          "url": "https://biblehub.com/sbl/james/5.htm",
+          "details": [
+            "原文對照"
+          ]
         }
       ],
       "translations": {
         "CSBT": [
-          "https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT"
+          "https://www.bible.com/bible/312/GEN.37.CSBT"
         ],
         "RCUV": [
-          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "https://www.bible.com/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/GEN.37.CNV"
@@ -15932,8 +16159,81 @@
       },
       "translationNote": "第 28 節《中文標準譯本》用「米甸商人經過的時候」交代時機，接着點名「哥哥們」。《新譯本》更寫明「約瑟的哥哥們」。《和合本修訂版》從「有些米甸的商人」接到「就把約瑟從坑裏拉上來」，很自然會讀成商人動手。三本都譯出銀子的數目是二十，卻會讓讀者看見不同的人在交易。問題出在動詞沒有再點名，並非三本各自讀到不同的人名。[1][2]",
       "followUp": [
-        "回看 39:1、40:15、42:21、45:4，避免用後來的回望抹平本段異讀。"
-      ]
+        "第 145、178、340、1162 日。"
+      ],
+      "compareGroups": [
+        {
+          "ref": "37:15",
+          "question": "在田野裏，那個人看見約瑟在做甚麼？",
+          "phrases": [
+            "正在田野中**徘徊**",
+            "在田野**走迷了路**",
+            "在田間**迷了路**"
+          ],
+          "explanation": "一本描寫走動，兩本指出迷路。這裏有人找到約瑟，第 17 節又是誰找到誰？[7]"
+        },
+        {
+          "ref": "37:21",
+          "question": "要救約瑟的人叫甚麼名字？",
+          "phrases": [
+            "**魯本**聽見後",
+            "**呂便**聽見了",
+            "**流本**聽見了"
+          ],
+          "explanation": "同一個人的三種譯名。第 22 節敘述者另向讀者說明他打算怎樣救弟弟。[7]"
+        },
+        {
+          "ref": "37:24",
+          "question": "約瑟被扔進甚麼地方？",
+          "phrases": [
+            "扔進**坑**裡",
+            "丟在**坑**裏",
+            "丟在**枯井**裡"
+          ],
+          "explanation": "《新譯本》把沒有水這件事提前寫進地點的名稱。下一節誰還能坐下來吃飯？[2]"
+        },
+        {
+          "ref": "37:28",
+          "question": "經過的是商人，拉人上來的是誰？",
+          "phrases": [
+            "**哥哥們**就把約瑟從坑裡拉上來",
+            "經過，**就把約瑟**從坑裏拉上來",
+            "**約瑟的哥哥們**就把約瑟從枯井裡拉上來"
+          ],
+          "explanation": "首尾兩本補出主語。和修接着米甸商人寫下去，較容易讀成商人動手。希伯來文這幾個動詞都是複數。[2][3][7]"
+        },
+        {
+          "ref": "37:28",
+          "question": "交易的數目和金屬相同嗎？",
+          "phrases": [
+            "二十塊的**價銀**",
+            "二十塊**銀子**",
+            "二十塊**銀子**"
+          ],
+          "explanation": "三本依希伯來文作銀，沒有列重量單位。所查希臘古譯也說二十，卻用了表示金的字。毋須自行加上固定幣值。[5][7]"
+        },
+        {
+          "ref": "37:32",
+          "question": "請父親辨認甚麼？",
+          "phrases": [
+            "請你**認一認**",
+            "請**認一認**",
+            "請你**認一認**"
+          ],
+          "explanation": "把這句話留到明天。兩次請人辨認物件，接到物件的人卻會作出不同的判斷。[7]"
+        },
+        {
+          "ref": "37:36",
+          "question": "末節叫他們甚麼人？",
+          "phrases": [
+            "那些**米甸人**",
+            "**米甸人**把約瑟",
+            "**米甸人**後來"
+          ],
+          "explanation": "三本都與希臘古譯相同。希伯來文這裏的族名跟第 28 節相差一個字母，詳見下面研讀。[2][5][7]"
+        }
+      ],
+      "canonicalReading": "辨認衣服和辨認事實。"
     },
     "73": {
       "id": 73,
@@ -15941,13 +16241,16 @@
       "day": 133,
       "range": "38",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "passage": "創 38",
       "focus": [
-        "38:9–14",
-        "38:15–21",
-        "38:25–26",
-        "37:32"
+        "38:9",
+        "38:14",
+        "38:14",
+        "38:18",
+        "38:21",
+        "38:25",
+        "38:26"
       ],
       "themes": [
         "寡婦與家族責任",
@@ -15959,19 +16262,22 @@
           "וְיַבֵּם אֹתָהּ",
           "wəyabbēm ʾōtāh",
           "創 38:8",
-          "向她盡亡夫兄弟的本分"
+          "向她盡亡夫兄弟的本分",
+          "這是猶大對俄南的命令。受詞是「她」，下一句才說為「你的哥哥」立後。若只關心死者的家系，便聽漏了俄南對眼前這個女人也有責任。[1][2]"
         ],
         [
           "הַכֶּר־נָא",
           "hakker-nāʾ",
           "創 38:25",
-          "請認一認"
+          "請認一認",
+          "上一章，哥哥們把衣服送到父親面前。這一章，她瑪把信物送到公公面前，兩次請求相同。這次第 25 節把她被帶走和派人傳話並排寫，兩件事同時發生。第 26 節的 וַיַּכֵּר（wayyakkēr，他認出）在《和合本修訂版》譯作「承認」。讀另兩本，會聽見兩步，先認出物件，再親口說出自己對她的虧欠。她瑪交給他的難題，是認得自己的印以後，肯說出甚麼。[1][2]"
         ],
         [
           "צָדְקָה מִמֶּנִּי",
           "ṣāḏəqāh mimmennî",
           "創 38:26",
-          "她比我更有理"
+          "她比我更有理",
+          "動詞的主語是她，拿來比較的卻是說話者自己。標準譯本說「比我更顯為義」，修訂版和《新譯本》都說「比我更有理」。判斷的範圍由下一句界定，猶大承認沒有把她嫁給示拉。[2][3]"
         ]
       ],
       "history": [
@@ -15984,7 +16290,8 @@
         "申 25 拒絕須在長老面前表明，猶大卻讓她瑪等待，敘事沒有記下公開申訴",
         "14 節被動到 26 節第一人稱",
         "請認一認扭轉上一章的欺瞞",
-        "紅線與法勒斯名字的雙關"
+        "紅線與法勒斯名字的雙關",
+        "失約者親自說明責任。"
       ],
       "connections": [
         [
@@ -15994,6 +16301,10 @@
         [
           "得 4:12",
           "城門祝福點名她瑪與法勒斯"
+        ],
+        [
+          "創 37／申 25／得 4／太 1",
+          "兩個女子稱謂的希臘譯法相同。不能由稱呼證實宗教性職務。猶大的評語有範圍。"
         ]
       ],
       "debates": [
@@ -16004,63 +16315,150 @@
         "三本都用城門口，不能從入口推論有長老審理"
       ],
       "applications": [
-        "預留兼職教學時段，延誤代價、取消補償及事前約定"
+        "暫代照顧長者",
+        "接回已約定的時段"
       ],
       "images": [
         {
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/327455/687569/main-image",
-          "title": "赤鐵礦圓筒印章與展開的現代滾印",
+          "alt": "赤鐵礦圓筒印章與展開的現代滾印",
+          "title": "古巴比倫時期 · 約公元前十八世紀，美索不達米亞或敘利亞",
           "credit": "The Met · 1991.368.1 · 公有領域",
+          "license": "The Met · 1991.368.1 · 公有領域",
           "url": "https://www.metmuseum.org/art/collection/search/327455",
-          "reading": "這枚赤鐵礦印章只有約 2.4 厘米高。用手遮住右邊的現代滾印，還看得出左邊小圓筒上刻了甚麼嗎？館方說明這類印可以標示物主，也可以在交易泥版上留下印記。讀到她瑪送還信物，請分清印章本身和它印出來的圖案。故事沒有交代猶大的印是哪一種形制。[5]",
-          "license": "The Met · 1991.368.1 · 公有領域"
+          "reading": "第 5 日看過這枚印章。館方按手中的鋸辨認出古巴比倫人所敬拜的「太陽神」沙瑪什。這次看左邊約 2.4 厘米高的圓筒，右邊是現代滾印。這類印能標示物主。創 38:25 請猶大認的是印章本身，故事沒有交代他的印是甚麼形制或圖案。[5]"
         }
       ],
       "sources": [
         {
           "number": 1,
           "label": "Open Scriptures · 創 37:32–33、38 全章，原文與詞形",
-          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 2,
           "label": "NET Bible · 創 38:8–9、14、21、24–26、29 註",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+38&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+38&version=NET",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 3,
           "label": "H. E. Ryle · Cambridge Bible，創 38:8、11、14、18、23、26，親屬責任、入口與抵押",
-          "url": "https://biblehub.com/commentaries/cambridge/genesis/38.htm"
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/38.htm",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 4,
           "label": "Biblical Archaeology Society 編輯部 · Sacred Prostitution in the Story of Judah and Tamar，介紹 Edward Lipiński 的異議",
-          "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/sacred-prostitution-in-the-story-of-judah-and-tamar/"
+          "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/sacred-prostitution-in-the-story-of-judah-and-tamar/",
+          "details": [
+            "研究文章"
+          ]
         },
         {
           "number": 5,
           "label": "The Met · 赤鐵礦圓筒印章與現代滾印，1991.368.1",
-          "url": "https://www.metmuseum.org/art/collection/search/327455"
+          "url": "https://www.metmuseum.org/art/collection/search/327455",
+          "details": [
+            "館藏"
+          ]
         },
         {
           "number": 6,
           "label": "Bible Hub · 創 38:14，伊拿印入口、她看見與沒有被許配",
-          "url": "https://biblehub.com/text/genesis/38-14.htm"
+          "url": "https://biblehub.com/text/genesis/38-14.htm",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 7,
           "label": "Bible Hub · 申 25:7，寡婦往城門見長老",
-          "url": "https://biblehub.com/text/deuteronomy/25-7.htm"
+          "url": "https://biblehub.com/text/deuteronomy/25-7.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "WLC · 創 38 全章希伯來文",
+          "url": "https://biblehub.com/wlc/genesis/38.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "Swete 編《七十士譯本》· 創 38:15、18、21",
+          "url": "https://biblehub.com/sepd/genesis/38.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》申 25:5–10",
+          "url": "https://www.bible.com/bible/2625/DEU.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版》得 4:11–12",
+          "url": "https://www.bible.com/bible/2625/RUT.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "WLC · 得 4:11–12",
+          "url": "https://biblehub.com/wlc/ruth/4.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Swete 編《七十士譯本》· 得 4:11–12",
+          "url": "https://biblehub.com/sepd/ruth/4.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》太 1:2–3",
+          "url": "https://www.bible.com/bible/2625/MAT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "SBLGNT · 太 1:2–3",
+          "url": "https://biblehub.com/sbl/matthew/1.htm",
+          "details": [
+            "原文對照"
+          ]
         }
       ],
       "translations": {
         "CSBT": [
-          "https://www.bible.com/zh-TW/bible/312/GEN.38.CSBT",
-          "https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT"
+          "https://www.bible.com/bible/312/GEN.38.CSBT",
+          "https://www.bible.com/bible/312/GEN.37.CSBT"
         ],
         "RCUV": [
-          "https://www.bible.com/zh-TW/bible/2625/GEN.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "https://www.bible.com/bible/2625/GEN.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/GEN.38.CNV",
@@ -16069,8 +16467,81 @@
       },
       "translationNote": "第 14 節，《中文標準譯本》說「伊納因城門口」，《和合本修訂版》說「伊拿印城門口」，《新譯本》說「伊拿印的城門口」。三本都把入口譯成「城門口」，到第 21 節又都保留「路旁」。地點相同，兩個男人怎樣稱呼同一個女子？[6] 第 15 節猶大以為她是 זֹנָה（zônāh），三本都譯「妓女」。第 21 節希拉向當地人打聽她的下落，改稱 קְדֵשָׁה（qədēšāh）。《中文標準譯本》用「廟妓」，《和合本修訂版》用「神廟娼妓」，《新譯本》仍用「妓女」。NET 按傳統理解為與神廟有關的身分，Lipiński 則認為兩詞在這裏可以同義。場景中沒有神廟或儀式，當地人更否認有這樣的人。希拉用的稱呼不足以證明她瑪從事宗教活動。[2][4]",
       "followUp": [
-        "72、78 承接辨認，74 由杖轉衣服。另核 44 章擔保及太 1:3 譯名，本文沒有引用太 1:3。"
-      ]
+        "第 152、197、341、396、399 日。"
+      ],
+      "compareGroups": [
+        {
+          "ref": "38:9",
+          "question": "俄南怎樣對待所受的託付？",
+          "phrases": [
+            "**每當**與哥哥的妻子同房",
+            "**如果**與嫂嫂同房",
+            "**每次**與哥哥的妻子親近"
+          ],
+          "explanation": "首尾兩本明寫重複的行動。三本都交代他所知道的事，也交代他這樣做的目的。[2][8]"
+        },
+        {
+          "ref": "38:14",
+          "question": "哪一本保留「她沒有被許配」的說法？",
+          "phrases": [
+            "卻**沒有被許配**給示拉為妻",
+            "卻還**沒有娶她**為妻",
+            "還**沒有娶她**為妻"
+          ],
+          "explanation": "第一本保留被動語態。另兩本由示拉說起。讀到第 26 節，再找出猶大自己說了甚麼。[6]"
+        },
+        {
+          "ref": "38:14",
+          "question": "她坐在哪裏？",
+          "phrases": [
+            "伊納因**城門口**",
+            "伊拿印**城門口**",
+            "伊拿印的**城門口**"
+          ],
+          "explanation": "三本說城門，原文只說入口。跟申 25:7 對讀，兩處提到哪些人在場？[6][7]"
+        },
+        {
+          "ref": "38:18",
+          "question": "哪一件信物在譯文裏有了具體形狀？",
+          "phrases": [
+            "你的**印章**",
+            "你的**印**",
+            "你的**印戒**"
+          ],
+          "explanation": "和修旁註解釋帶子用來繫印。《新譯本》還交代了印的形制。[3][9]"
+        },
+        {
+          "ref": "38:21",
+          "question": "希拉在找甚麼人？",
+          "phrases": [
+            "路旁的**廟妓**",
+            "路旁的**神廟娼妓**",
+            "路旁的**妓女**"
+          ],
+          "explanation": "對照第 15 節三本的「妓女」。後一個希伯來詞在這裏是否指神廟職務，學者意見不一。[2][4]"
+        },
+        {
+          "ref": "38:25",
+          "question": "請人做的事有沒有變？",
+          "phrases": [
+            "請你**確認**",
+            "請你**認一認**",
+            "請你**認一認**"
+          ],
+          "explanation": "原文與昨天 37:32 一樣。從衣服到信物，這回要認出的是誰的東西？[1]"
+        },
+        {
+          "ref": "38:26",
+          "question": "猶大怎樣比較她和自己？",
+          "phrases": [
+            "她比我**更顯為義**",
+            "她比我**更有理**",
+            "她比我**更有理**"
+          ],
+          "explanation": "三本都保留比較。把「因為」以後的話也讀完，就能知道他承認了哪一項過失。[2][3]"
+        }
+      ],
+      "canonicalReading": "失約者親自說明責任。"
     },
     "74": {
       "id": 74,
@@ -16078,12 +16549,15 @@
       "day": 134,
       "range": "39",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "passage": "創 39",
       "focus": [
-        "39:7–12",
-        "39:13–18",
-        "39:21–23"
+        "39:2",
+        "39:10",
+        "39:12",
+        "39:15",
+        "39:17",
+        "39:21"
       ],
       "themes": [
         "受託與被奴役",
@@ -16095,37 +16569,22 @@
           "וְחָטָאתִי לֵאלֹהִים",
           "wəḥāṭāʾtî lēʾlōhîm",
           "創 39:9",
-          "而得罪上帝"
+          "而得罪上帝",
+          "讀這個第一人稱動詞要連着前面的「我怎能」。約瑟沒有在認罪。他反問，怎能做這件大惡而得罪上帝？他知道自己要向誰交代，即使掌握他生活的人要求他服從。[1]"
         ],
         [
           "וַיַּעֲזֹב",
           "wayyaʿăzōḇ",
           "創 39:6、12",
-          "他留下、交託"
+          "他留下、交託",
+          "第 6 節的主語是波提乏，他把產業留在約瑟手中。第 12 節的主語是約瑟，他把衣服留在婦人手中。兩句都用同一個動詞接「在……手中」，前一幕是主人放心放手，後一幕卻是奴僕設法脫身。[1][2][3]"
         ],
         [
           "מַצְלִיחַ",
           "maṣlîaḥ",
           "創 39:2–3、23",
-          "辦事順利、使事情順利"
-        ],
-        [
-          "הוּרַד",
-          "hûrad",
-          "創 39:1",
-          "被帶下"
-        ],
-        [
-          "בְּיָדָהּ",
-          "bəyādāh",
-          "創 39:12–13",
-          "在她手裏"
-        ],
-        [
-          "אֶצְלִי",
-          "ʾeṣlî",
-          "創 39:15、18",
-          "在我身邊"
+          "辦事順利、使事情順利",
+          "第 2 節形容約瑟，標準譯本及《新譯本》說「事事順利」，修訂版說「通達」。第 3、23 節同一詞形的主語是耶和華，說明是誰使他手上的事辦得成。留意這兩處工作的地點，便知道不能把它讀成一生免受挫折的保證。[1][2]"
         ]
       ],
       "history": [
@@ -16137,7 +16596,8 @@
         "下去和被帶下",
         "同一動詞把產業及衣服留在別人手中",
         "手中改身邊，聽眾與代詞改換",
-        "兩地受託，仍想獲釋"
+        "兩地受託，仍想獲釋",
+        "要進屋工作和能否拒絕是兩回事。"
       ],
       "connections": [
         [
@@ -16147,6 +16607,10 @@
         [
           "創 40:14–15",
           "同在沒有取消求救"
+        ],
+        [
+          "創 29、37–40／詩 105／徒 7",
+          "希臘文第 14、17 節均補約瑟的引語，呈現婦人的說法。託付未消除腳鐐。"
         ]
       ],
       "debates": [
@@ -16156,58 +16620,124 @@
         "37:36 米但人或米甸人是文本問題，與 39:1 以實瑪利人仍有敘事差異"
       ],
       "applications": [
-        "更表及權力",
-        "獨立求助",
-        "保障安全與公平查證"
+        "工作環境中的權力與安全",
+        "找不經直屬上司的求助途徑"
       ],
       "images": [
         {
-          "file": "https://images.metmuseum.org/CRDImages/dp/web-large/DP818831.jpg",
-          "title": "婦人拿着衣物跪在眾人面前",
-          "credit": "The Met · 31.31.32 · 公有領域",
-          "url": "https://www.metmuseum.org/art/collection/search/364707",
-          "reading": "看看衣物旁跪着的人，再看看身旁圍了多少人。畫家把指控放在眾目睽睽之下。回到經文，第 14 和 17 節其實分別說給誰聽？[5]",
-          "license": "The Met · 31.31.32 · 公有領域"
+          "file": "https://images.metmuseum.org/CRDImages/dp/original/DP818829.jpg",
+          "alt": "一人跪在衣物旁，身前和身後站着多人",
+          "title": "藝術詮釋 · Lucas van Leyden，1512 年，雕版畫",
+          "credit": "The Met · 26.72.11 · 公有領域",
+          "license": "The Met · 26.72.11 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/364695",
+          "reading": "看看衣物旁跪着的人，再看看身旁圍了多少人。畫家把指控放在眾目睽睽之下。回到經文，第 14 和 17 節其實分別說給誰聽？[5]"
         }
       ],
       "sources": [
         {
           "number": 1,
           "label": "Open Scriptures · 創 29:17、37:28、36、38:1、39:1–23、40:14–15，原文及詞形",
-          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 2,
           "label": "NET Bible · 創 39:2、6、12、14、17、20 註",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+39&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+39&version=NET",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 3,
           "label": "Elna K. Solvang · Commentary on Genesis 39:1–23，兩次指控與身分，Working Preacher，2022",
-          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/joseph-in-prison/commentary-on-genesis-391-23-3"
+          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/joseph-in-prison/commentary-on-genesis-391-23-3",
+          "details": [
+            "研究文章"
+          ]
         },
         {
           "number": 4,
           "label": "H. E. Ryle · Cambridge Bible，創 39:20–23，囚室及託付",
-          "url": "https://biblehub.com/commentaries/cambridge/genesis/39.htm"
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/39.htm",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 5,
-          "label": "The Met · Lucas van Leyden，波提乏的妻子控告約瑟，31.31.32",
-          "url": "https://www.metmuseum.org/art/collection/search/364707"
+          "label": "The Met · Lucas van Leyden，波提乏的妻子控告約瑟，26.72.11",
+          "url": "https://www.metmuseum.org/art/collection/search/364695",
+          "details": [
+            "館藏"
+          ]
         },
         {
           "number": 6,
           "label": "NET Bible · 創 37:36 註 75，米但與米甸的拼寫及古譯",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET",
+          "details": [
+            "學術註釋"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "WLC · 創 39 全章希伯來文",
+          "url": "https://biblehub.com/wlc/genesis/39.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "Swete 編《七十士譯本》· 創 39:12–18",
+          "url": "https://biblehub.com/sepd/genesis/39.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 創 29:17，拉結的容貌",
+          "url": "https://biblehub.com/text/genesis/29-17.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》詩 105:16–22",
+          "url": "https://www.bible.com/bible/2625/PSA.105.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "WLC · 詩 105:17–19",
+          "url": "https://biblehub.com/wlc/psalms/105.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "Brown–Driver–Briggs · חֶסֶד，創 39:21 的停頓形式",
+          "url": "https://biblehub.com/hebrew/2617.htm",
+          "details": [
+            "原文字典"
+          ]
         }
       ],
       "translations": {
         "CSBT": [
-          "https://www.bible.com/zh-TW/bible/312/GEN.39.CSBT"
+          "https://www.bible.com/bible/312/GEN.39.CSBT"
         ],
         "RCUV": [
-          "https://www.bible.com/zh-TW/bible/2625/GEN.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "https://www.bible.com/bible/2625/GEN.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/GEN.39.CNV"
@@ -16215,8 +16745,71 @@
       },
       "translationNote": "第 12、13 節的 בְּיָדָהּ（bəyādāh）三本都譯出「手」字，《新譯本》第 12 節更明說「婦人的手裡」。第 15、18 節婦人改用 אֶצְלִי（ʾeṣlî），只說「在我這裏、在我身旁」。《和合本修訂版》先譯「我這裏」，再譯「我身邊」，《中文標準譯本》和《新譯本》兩次都用「我身邊」。再看第 17 節，修訂版說「希伯來僕人」，標準譯本說「希伯來奴僕」，《新譯本》說「希伯來奴隸」。第 1 節已交代他是被買來的，最後一種譯法把這層權力關係說得最明白。[1][3]",
       "followUp": [
-        "連讀 37–39 三件證物及 40 章的下一次求助，檢查受害者視角。"
-      ]
+        "第 178、1162 日。"
+      ],
+      "compareGroups": [
+        {
+          "ref": "39:2",
+          "question": "讀者先知道誰與他同在，然後怎樣形容他？",
+          "phrases": [
+            "**事事順利**的人",
+            "一個**通達**的人",
+            "約瑟就**事事順利**"
+          ],
+          "explanation": "先看第 3 節誰使事情辦得成，再看第 23 節。這幾個字對約瑟的處境說了多少？[2][7]"
+        },
+        {
+          "ref": "39:10",
+          "question": "他拒絕的是一次要求嗎？",
+          "phrases": [
+            "她**天天**對約瑟這樣說",
+            "她**天天**這樣對約瑟說",
+            "她雖然**天天**對約瑟這樣說"
+          ],
+          "explanation": "希伯來文把「日」寫了兩次，三本都譯出持續施壓。接着讀第 11 節，他為甚麼還會進屋？[7]"
+        },
+        {
+          "ref": "39:12",
+          "question": "衣服留在哪裏？",
+          "phrases": [
+            "撇在**她手中**",
+            "留在**她手裏**",
+            "留在**婦人的手裡**"
+          ],
+          "explanation": "這一句先交代誰抓着衣服。第 13 節仍能讀到「手」。[7]"
+        },
+        {
+          "ref": "39:15",
+          "question": "她對家僕說衣服留在哪裏？",
+          "phrases": [
+            "撇在**我身邊**",
+            "留在**我這裏**",
+            "留在**我身邊**"
+          ],
+          "explanation": "三本都不再提手。第 18 節婦人向丈夫重述時，三本都用「我身邊」。[7]"
+        },
+        {
+          "ref": "39:17",
+          "question": "她向丈夫怎樣稱呼約瑟？",
+          "phrases": [
+            "希伯來**奴僕**",
+            "希伯來**僕人**",
+            "希伯來**奴隸**"
+          ],
+          "explanation": "《新譯本》明說奴隸，呼應開頭他是被買來的人。回看第 14 節，向家僕講述時有沒有這個身分？[3][7]"
+        },
+        {
+          "ref": "39:21",
+          "question": "在監牢中，上帝怎樣待他？",
+          "phrases": [
+            "向他**施慈愛**",
+            "向他**施恩**",
+            "向他**施慈愛**"
+          ],
+          "explanation": "名詞原形是 חֶסֶד（ḥeseḏ），在這裏讀作 חָסֶד（ḥāseḏ）。先找耶和華做了甚麼，再看監獄長怎樣待他。[7][12]"
+        }
+      ],
+      "canonicalReading": "要進屋工作和能否拒絕是兩回事。"
     },
     "75": {
       "id": 75,
@@ -16224,12 +16817,16 @@
       "day": 135,
       "range": "40",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "passage": "創 40",
       "focus": [
         "40:8",
-        "40:13–15",
-        "40:19–23"
+        "40:13",
+        "40:14",
+        "40:15",
+        "40:19",
+        "40:20",
+        "40:23"
       ],
       "themes": [
         "解夢屬上帝",
@@ -16241,25 +16838,22 @@
           "פִּתְרֹנִים",
           "pitrōnîm",
           "創 40:8",
-          "各夢的解釋"
+          "各夢的解釋",
+          "前半句是反問，複數的「解釋」前面先說「屬於上帝」。後半句是請求，末了才說「給我」。解釋屬誰，夢說給誰聽，約瑟分得很清楚。這段對話沒有教讀者一套把數字換成日子的通則。[1]"
         ],
         [
           "מֵעָלֶיךָ",
           "mēʿālekā",
           "創 40:19",
-          "從你身上"
+          "從你身上",
+          "兩次解夢都說法老要抬起你的頭，這幾個音節卻使恢復尊嚴的慣用語突然變得令人心寒。這個詞還在本節結尾再現，說飛鳥要從你身上吃肉。第 17 節在頭上方的籃子，現在已經不見了。[1][2]"
         ],
         [
           "זְכַרְתַּנִי … וְהִזְכַּרְתַּנִי",
           "zəkartanî … wəhizkartanî",
           "創 40:14",
-          "記得我，並且提起我"
-        ],
-        [
-          "בּוֹר",
-          "bôr",
-          "創 40:15",
-          "坑、地牢"
+          "記得我，並且提起我",
+          "兩個動詞出自同一字根。後者轉為使役形式，意思是在另一個人面前提及。約瑟盼望司酒長把自己的名字帶到法老面前，讓他的案件有機會被聽見。[1][2]"
         ]
       ],
       "history": [
@@ -16271,7 +16865,8 @@
         "39:9 與 40:1 得罪的對象",
         "杯遞到、餅被吃，抬頭加上從身上",
         "記念與提起同根，沒記念再說忘記",
-        "40:11、21 只重現杯到法老掌中，20 節並提兩人，21、22 才分述結果"
+        "40:11、21 只重現杯到法老掌中，20 節並提兩人，21、22 才分述結果",
+        "杯送到，申訴未送到。"
       ],
       "connections": [
         [
@@ -16281,6 +16876,10 @@
         [
           "創 41:9–13",
           "司酒長沒轉述身世"
+        ],
+        [
+          "創 37、39、41／可 6／路 23",
+          "古譯以記起職位和取下頭顱區分。求記念的對象和答覆不一。"
         ]
       ],
       "debates": [
@@ -16288,47 +16887,108 @@
         "不可推論求助令約瑟久囚"
       ],
       "applications": [
-        "校方會議",
-        "經當事人同意代為發聲"
+        "照顧者自己要求助",
+        "指出能請人分擔的一項"
       ],
       "images": [
         {
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544258/1178720/main-image",
-          "title": "梅克特拉墓出土的麵包房和啤酒工場模型",
+          "alt": "梅克特拉墓出土的麵包房和啤酒工場模型",
+          "title": "埃及中王國 · 底比斯，約公元前 1981–1975 年",
           "credit": "The Met · 20.3.12 · 公有領域",
+          "license": "The Met · 20.3.12 · 公有領域",
           "url": "https://www.metmuseum.org/art/collection/search/544258",
-          "reading": "從入口進去，先到釀啤酒的工場，再到內間的麵包房。兩處都有人舂穀、磨粉。模型讓我們看見故事裏沒有出場的工人。再看司酒長的夢，這次他親手擠進杯子裏的又是甚麼？[4]",
-          "license": "The Met · 20.3.12 · 公有領域"
+          "reading": "從入口進去，先到釀啤酒的工場，再到內間的麵包房。兩處都有人舂穀、磨粉。模型讓我們看見故事裏沒有出場的工人。再看司酒長的夢，這次他親手擠進杯子裏的又是甚麼？[4]"
         }
       ],
       "sources": [
         {
           "number": 1,
           "label": "Open Scriptures · 創 40:1–23，希伯來文本及詞形",
-          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 2,
           "label": "NET Bible · 創 40:1、13–16、19–20 譯註",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+40&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+40&version=NET",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 3,
           "label": "H. E. Ryle · Cambridge Bible，創 40:1–23 逐節註釋",
-          "url": "https://biblehub.com/commentaries/cambridge/genesis/40.htm"
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/40.htm",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 4,
           "label": "The Met · Model Bakery and Brewery from the Tomb of Meketre，20.3.12",
-          "url": "https://www.metmuseum.org/art/collection/search/544258"
+          "url": "https://www.metmuseum.org/art/collection/search/544258",
+          "details": [
+            "館藏"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "WLC · 創 40 全章希伯來文",
+          "url": "https://biblehub.com/wlc/genesis/40.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Swete 編《七十士譯本》· 創 40:13–14、19–20",
+          "url": "https://biblehub.com/sepd/genesis/40.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "《和合本修訂版》路 23:39–43",
+          "url": "https://www.bible.com/bible/2625/LUK.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "SBLGNT · 路 23:39–43",
+          "url": "https://biblehub.com/sbl/luke/23.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》可 6:17–29",
+          "url": "https://www.bible.com/bible/2625/MRK.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "SBLGNT · 可 6:17–29",
+          "url": "https://biblehub.com/sbl/mark/6.htm",
+          "details": [
+            "原文對照"
+          ]
         }
       ],
       "translations": {
         "CSBT": [
-          "https://www.bible.com/zh-TW/bible/312/GEN.40.CSBT"
+          "https://www.bible.com/bible/312/GEN.40.CSBT"
         ],
         "RCUV": [
-          "https://www.bible.com/zh-TW/bible/2625/GEN.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "https://www.bible.com/bible/2625/GEN.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/GEN.40.CNV"
@@ -16336,7 +16996,84 @@
       },
       "translationNote": "第 13、19、20 節《中文標準譯本》和《和合本修訂版》都保留三次「抬」頭的說法，第 19 節再分別用「從你身上取下」和「身首異處」說明結果。《新譯本》先說「抬起頭來」，再說「砍下你的頭來」，到生日宴會則譯「提出監來」，交代兩人一同被帶出來的情景，原來的雙關就不易聽見。第 14 節也值得留心，《新譯本》作「提拔我」，另兩本的「提起我」較貼近原文的記念和轉述。約瑟接着求的是獲釋。[1][2]",
       "followUp": [
-        "核 37:24、40:15、41:14 的坑及 41:9 的過犯。"
+        "第 183、487、641、1147 日。"
+      ],
+      "compareGroups": [
+        {
+          "ref": "40:8",
+          "question": "解夢這件事屬於誰？",
+          "phrases": [
+            "解夢難道**不在於神**嗎",
+            "解夢**不是出於神**嗎",
+            "解夢**不是出於神**嗎"
+          ],
+          "explanation": "三本都保留反問。約瑟接着說，可以把夢告訴他。分清楚人能做的事和解釋的來源。[5]"
+        },
+        {
+          "ref": "40:13",
+          "question": "法老要怎樣對待司酒長？",
+          "phrases": [
+            "**抬起你的頭**",
+            "讓你**抬起頭來**",
+            "使你**抬起頭來**"
+          ],
+          "explanation": "三本都把動作留在句子裏，緊接的是復職。希臘古譯則說法老會記起他的職位。[3][6]"
+        },
+        {
+          "ref": "40:14",
+          "question": "要把他的名字帶到哪裏？",
+          "phrases": [
+            "在法老面前**提起我**",
+            "在法老面前**提起我**",
+            "在法老面前**提拔我**"
+          ],
+          "explanation": "希伯來文的動詞與記念同根。前兩本較能聽出約瑟想有人把他的事告訴法老，緊接的要求是出獄。[2][5]"
+        },
+        {
+          "ref": "40:15",
+          "question": "約瑟怎樣形容自己所在的地方？",
+          "phrases": [
+            "這**地牢**裡",
+            "關在**牢**裏",
+            "關在**監牢**裡"
+          ],
+          "explanation": "原文跟 37:24 的「坑」同字。重聽約瑟怎樣提到被拐和囚禁。[5]"
+        },
+        {
+          "ref": "40:19",
+          "question": "聽到哪裏才知道結果不同？",
+          "phrases": [
+            "**從你身上取下**",
+            "**身首異處**",
+            "必**砍下你的頭來**"
+          ],
+          "explanation": "前兩本仍從抬頭開始，《新譯本》直接說明結局。希臘古譯也改用取下的動詞。[2][6]"
+        },
+        {
+          "ref": "40:20",
+          "question": "兩位官員在同一句裏發生甚麼事？",
+          "phrases": [
+            "**抬起了**司酒長和司膳長的頭",
+            "從眾臣僕中**抬起頭來**",
+            "把酒政和膳長**提出監來**"
+          ],
+          "explanation": "前兩本第三次用「抬」，讀者已經知道同一句話可以有兩個結果。希臘古譯重用第 13 節記起職位的說法。[3][6]"
+        },
+        {
+          "ref": "40:23",
+          "question": "末節用了幾種說法？",
+          "phrases": [
+            "沒有記念約瑟，竟把他**忘掉**了",
+            "不記得約瑟，竟**忘了**他",
+            "並不記念約瑟，竟把他**忘記**了"
+          ],
+          "explanation": "先否定「記得」，再肯定「忘記」。兩句留在一起，把我們帶回第 14 節的請求。[5]"
+        }
+      ],
+      "canonicalReading": "杯送到，申訴未送到。",
+      "optionalReading": [
+        "也可先讀 · 創 40:14–15",
+        "GEN/40"
       ]
     },
     "76": {
@@ -16345,12 +17082,16 @@
       "day": 136,
       "range": "41:1–36",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "passage": "創 41:1–36",
       "focus": [
-        "41:8–16",
+        "41:9",
+        "41:16",
         "41:21",
-        "41:30–36"
+        "41:25",
+        "41:32",
+        "41:33",
+        "41:34"
       ],
       "themes": [
         "啟示與人的責任",
@@ -16362,25 +17103,22 @@
           "בִּלְעָדָי",
           "bilʿāday",
           "創 41:16",
-          "撇開我，不在於我"
+          "撇開我，不在於我",
+          "法老聽說約瑟能解夢，約瑟先答「這不在乎我」，再說上帝會回答。記住這個「我」。到第 44 節，法老用同一個介詞，換上指向約瑟的後綴，וּבִלְעָדֶיךָ（ûḇilʿāḏêḵā），意即「若沒有你」。前一句問解釋從誰而來，後一句問埃及人要得誰許可才能行事。約瑟不把解夢的能力算在自己頭上，卻要為自己批准的事負責。[1][2]"
         ],
         [
           "וְלֹא נוֹדַע",
           "wəlōʾ nôdaʿ",
           "創 41:21",
-          "卻看不出來"
+          "卻看不出來",
+          "法老補充，瘦牛吃下了肥牛，外形竟仍像最初一樣。第 31 節約瑟用同一字根、同一被動語態說，人將看不出這地曾有過豐收。那幅怪異的畫面，成了描述饑荒有多嚴重的語言。[1]"
         ],
         [
           "וְעַתָּה יֵרֶא פַרְעֹה",
           "wəʿattāh yēreʾ parʿōh",
           "創 41:33",
-          "現在，請法老物色"
-        ],
-        [
-          "שְׁלוֹם פַּרְעֹה",
-          "šəlôm parʿōh",
-          "創 41:16",
-          "法老的平安、福祉"
+          "現在，請法老物色",
+          "「看」這個動詞在這裏用了表示意願的短式，請王去找合適的人。「現在」把話鋒從將來會發生甚麼轉到眼下可以怎樣預備。[1][2]"
         ]
       ],
       "history": [
@@ -16392,7 +17130,8 @@
         "夢的單複數",
         "21、31 節看不出的被動語態",
         "32 節確定夢意，33 節意願式開始提議",
-        "41:16、44 同一介詞不同人稱，區分解夢來源和施政責任"
+        "41:16、44 同一介詞不同人稱，區分解夢來源和施政責任",
+        "確定之事和建議的分界。"
       ],
       "connections": [
         [
@@ -16402,6 +17141,10 @@
         [
           "創 47:26",
           "五分之一成為常例"
+        ],
+        [
+          "創 40、47／箴 6",
+          "螞蟻和官員的對比。第 47 章是後來的定例。"
         ]
       ],
       "debates": [
@@ -16410,52 +17153,100 @@
         "儲備比例不等於神諭"
       ],
       "applications": [
-        "家用減少時的膳食預算",
-        "把代為照顧的親人也算進去"
+        "交通預算和體力負擔",
+        "另計省錢牽涉的成本"
       ],
       "images": [
         {
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/364704/769123/main-image",
-          "title": "約瑟跪在法老面前，眾人隔桌注視",
+          "alt": "約瑟跪在法老面前，眾人隔桌注視",
+          "title": "藝術詮釋 · Lucas van Leyden，1512 年，雕版畫",
           "credit": "The Met · 31.31.29 · 公有領域",
+          "license": "The Met · 31.31.29 · 公有領域",
           "url": "https://www.metmuseum.org/art/collection/search/364704",
-          "reading": "沿着桌邊看，誰坐着，誰站着，誰跪着？畫家用自己的時代想像這場會面。試讓跪着的人讀出第 33–36 節，你會怎樣聽他的語氣？[5]",
-          "license": "The Met · 31.31.29 · 公有領域"
+          "reading": "沿着桌邊看，誰坐着，誰站着，誰跪着？畫家用自己的時代想像這場會面。試讓跪着的人讀出第 33–36 節，你會怎樣聽他的語氣？[5]"
         }
       ],
       "sources": [
         {
           "number": 1,
           "label": "Open Scriptures · 創 41:1–36、44，希伯來文本及詞形",
-          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 2,
           "label": "NET Bible · 創 41:8–9、16、32–35 譯註",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+41&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41&version=NET",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 3,
           "label": "H. E. Ryle · Cambridge Bible，創 41:1–36 逐節註釋",
-          "url": "https://biblehub.com/commentaries/cambridge/genesis/41.htm"
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/41.htm",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 4,
-          "label": "British Museum · Hieroglyphs: unlocking ancient Egypt，The interpretation of dreams，EA10683,3",
-          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=73"
+          "label": "British Museum · Hieroglyphs: unlocking ancient Egypt，展覽指南，頁 144–145，解夢紙草 EA10683,3",
+          "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=73",
+          "details": [
+            "館藏"
+          ]
         },
         {
           "number": 5,
           "label": "The Met · Lucas van Leyden，Joseph Interpreting Pharaoh’s Dreams，31.31.29",
-          "url": "https://www.metmuseum.org/art/collection/search/364704"
+          "url": "https://www.metmuseum.org/art/collection/search/364704",
+          "details": [
+            "館藏"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "WLC · 創 41 全章希伯來文",
+          "url": "https://biblehub.com/wlc/genesis/41.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "Swete 編《七十士譯本》· 創 41:8、34",
+          "url": "https://biblehub.com/sepd/genesis/41.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》創 47:23–26",
+          "url": "https://www.bible.com/bible/2625/GEN.47.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》箴 6:6–11",
+          "url": "https://www.bible.com/bible/2625/PRO.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
         }
       ],
       "translations": {
         "CSBT": [
-          "https://www.bible.com/zh-TW/bible/312/GEN.41.CSBT"
+          "https://www.bible.com/bible/312/GEN.41.CSBT"
         ],
         "RCUV": [
-          "https://www.bible.com/zh-TW/bible/2625/GEN.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "https://www.bible.com/bible/2625/GEN.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/GEN.41.CNV"
@@ -16463,8 +17254,81 @@
       },
       "translationNote": "第 16 節的 שְׁלוֹם פַּרְעֹה（šəlôm parʿōh）可以指法老的福祉，也可理解為使他安心的答覆。《中文標準譯本》說「關乎法老的平安」，《和合本修訂版》說「應允法老平安」，《新譯本》說「一個吉祥的解答」。末一種聽來很像報喜，接下來卻有七年饑荒。若讀到第 36 節，便會發現一個關乎福祉的回答，可以先揭露足以毀滅這地的危險。[2]",
       "followUp": [
-        "與 47:13–26 對讀稅率與地權，不倒置兩時期。"
-      ]
+        "第 150、591 日。"
+      ],
+      "compareGroups": [
+        {
+          "ref": "41:9",
+          "question": "司酒長想起了甚麼？",
+          "phrases": [
+            "我今天想起了**我的罪過**",
+            "我今日想起**我的罪**來",
+            "我今日想起了**我的過錯**"
+          ],
+          "explanation": "請往下讀他主動提起的往事。上一次約瑟在監牢裏請他提起的，又是哪一件事？[2]"
+        },
+        {
+          "ref": "41:16",
+          "question": "怎樣理解關乎法老的回答？",
+          "phrases": [
+            "關乎法老的**平安**",
+            "應允法老**平安**",
+            "一個**吉祥的解答**"
+          ],
+          "explanation": "原文可以指福祉，也可以理解為使人安心的回答。緊接的消息包括饑荒。到第 36 節再看，這個回答可以怎樣保全生命？[2]"
+        },
+        {
+          "ref": "41:21",
+          "question": "瘦牛有甚麼變化？",
+          "phrases": [
+            "卻**看不出**已經吃進去了",
+            "卻**看不出**已經進了肚子",
+            "卻**看不出**牠們是吃掉了肥牛"
+          ],
+          "explanation": "三本都保留法老補充的觀察。同一字根在第 31 節說到饑荒。[6]"
+        },
+        {
+          "ref": "41:25",
+          "question": "兩個夢有甚麼關係？",
+          "phrases": [
+            "兩個夢原是**一個**",
+            "法老的夢是**同一個**",
+            "都是**同一個意思**"
+          ],
+          "explanation": "《新譯本》把「一」解作意思相同。回看第 8 節，讀者是到何時才知道兩個夢說同一件事？[2]"
+        },
+        {
+          "ref": "41:32",
+          "question": "夢為何出現兩次？",
+          "phrases": [
+            "這事已被神**命定**",
+            "神已經**確定**這事",
+            "神已經**命定**這事"
+          ],
+          "explanation": "三本都指向上帝確定要做的事。下一節開始，約瑟請誰採取行動？[2]"
+        },
+        {
+          "ref": "41:33",
+          "question": "解釋在哪裏轉為提議？",
+          "phrases": [
+            "**現在**，請法老選一個",
+            "**現在**，請法老選一個",
+            "**因此**，法老要找一個"
+          ],
+          "explanation": "「現在」標出時間的轉折，「因此」點出理由。先有解夢，再有建議。[6]"
+        },
+        {
+          "ref": "41:34",
+          "question": "儲備的份額是多少？",
+          "phrases": [
+            "收成的**五分之一**",
+            "出產的**五分之一**",
+            "出產的**五分之一**"
+          ],
+          "explanation": "三本都把原文的動詞讀作取五分之一，古希臘譯文也用徵收五分之一的動詞。這個比例是在提議中出現的。[2][3][7]"
+        }
+      ],
+      "canonicalReading": "確定之事和建議的分界。"
     },
     "77": {
       "id": 77,
@@ -16472,12 +17336,16 @@
       "day": 137,
       "range": "41:37–57",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "passage": "創 41:37–57",
       "focus": [
-        "41:42–45",
-        "41:51–52",
-        "41:55–57"
+        "41:38",
+        "41:42",
+        "41:43",
+        "41:45",
+        "41:51",
+        "41:52",
+        "41:56"
       ],
       "themes": [
         "權柄的託付",
@@ -16489,19 +17357,22 @@
           "אַבְרֵךְ",
           "ʾabrēk",
           "創 41:43",
-          "車前的呼聲"
+          "車前的呼聲",
+          "三本正文都譯「跪下」，修訂版另註可譯「讓開」。有解釋從希伯來文屈膝的動詞入手，也有人當作埃及語的喝道聲。可以確定的是有人在約瑟車前開路，不宜單憑這個難字就說少年時的下拜之夢已完全實現。[2][3]"
         ],
         [
           "נַשַּׁנִי",
           "naššanî",
           "創 41:51",
-          "使我忘記"
+          "使我忘記",
+          "這個動詞讓人聽見瑪拿西（Mənaššeh）的名字。上帝是主語，約瑟把自己的勞苦和整個父家並列為受詞。若只轉述成「忘記傷痛」，就避開了後半句最叫人意外的部分。[1][2]"
         ],
         [
           "הִפְרַנִי",
           "hip̄ranî",
           "創 41:52",
-          "使我結果子"
+          "使我結果子",
+          "以法蓮（ʾEp̄rayim）的名字跟這個使役動詞互相呼應。上文數算田地出產，這裏換成約瑟自己結出果實。這是故事讓讀者聽出的語音聯繫，未必是名字的歷史來源。[1][2]"
         ]
       ],
       "history": [
@@ -16513,7 +17384,8 @@
         "33、39 節同一描述",
         "兩名兒子的名字留下受苦和父家的記憶",
         "有糧不等於有能力買糧",
-        "海沙由 22:17、32:12 的後裔轉向糧食。41:44 的授權在 55 節求糧時有了具體後果"
+        "海沙由 22:17、32:12 的後裔轉向糧食。41:44 的授權在 55 節求糧時有了具體後果",
+        "名和權力，父親的記憶。"
       ],
       "connections": [
         [
@@ -16523,6 +17395,10 @@
         [
           "創 22:17、42:7–9",
           "海沙與後代，重遇父家"
+        ],
+        [
+          "創 1、22、32、37、42、47／斯 8",
+          "說話人為法老。不代其見證改信，波提‧非拉和波提乏有別。"
         ]
       ],
       "debates": [
@@ -16530,52 +17406,100 @@
         "41:56 希伯來文不明示糧倉，希臘譯本補明"
       ],
       "applications": [
-        "周年特刊",
-        "讓見證人保留困苦部分"
+        "離職後的感謝和難過",
+        "在命名中記起一個地方"
       ],
       "images": [
         {
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545281/1467010/main-image",
-          "title": "梅克特拉墓的糧倉模型，有搬運者和書記",
+          "alt": "梅克特拉墓的糧倉模型，有搬運者和書記",
+          "title": "埃及中王國 · 底比斯，約公元前 1981–1975 年",
           "credit": "The Met · 20.3.11 · 公有領域",
+          "license": "The Met · 20.3.11 · 公有領域",
           "url": "https://www.metmuseum.org/art/collection/search/545281",
-          "reading": "跟第 135 日的工場模型出自同一墓室。留意負責記帳的四位書記，兩人用紙草卷，兩人用木板。想像第 49 節停止計量前有哪些工作。這是理解分工的實物，不能給約瑟定年。[5]",
-          "license": "The Met · 20.3.11 · 公有領域"
+          "reading": "跟第 135 日的工場模型出自同一墓室。留意負責記帳的四位書記，兩人用紙草卷，兩人用木板。想像第 49 節停止計量前有哪些工作。這是理解分工的實物，不能給約瑟定年。[5]"
         }
       ],
       "sources": [
         {
           "number": 1,
           "label": "Open Scriptures · 創 32:11–12、41:33、37–57，希伯來文本及詞形",
-          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 2,
           "label": "NET Bible · 創 41:38、40、42–45、51–52、56 譯註",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+41&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41&version=NET",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 3,
           "label": "H. E. Ryle · Cambridge Bible，創 41:37–57 逐節註釋",
-          "url": "https://biblehub.com/commentaries/cambridge/genesis/41.htm"
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/41.htm",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 4,
           "label": "Swete 七十士譯本 · 創 41:56，希臘文本明說糧倉",
-          "url": "https://biblehub.com/sepd/genesis/41.htm"
+          "url": "https://biblehub.com/sepd/genesis/41.htm",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 5,
           "label": "The Met · Model of a Granary with Scribes，20.3.11",
-          "url": "https://www.metmuseum.org/art/collection/search/545281"
+          "url": "https://www.metmuseum.org/art/collection/search/545281",
+          "details": [
+            "館藏"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "WLC · 創 41 全章希伯來文",
+          "url": "https://biblehub.com/wlc/genesis/41.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "《和合本修訂版》斯 8:2、8",
+          "url": "https://www.bible.com/bible/2625/EST.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "WLC · 斯 8:2、8",
+          "url": "https://biblehub.com/wlc/esther/8.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "Swete 編《七十士譯本》· 斯 8:2、8",
+          "url": "https://biblehub.com/sepd/esther/8.htm",
+          "details": [
+            "古代譯本"
+          ]
         }
       ],
       "translations": {
         "CSBT": [
-          "https://www.bible.com/zh-TW/bible/312/GEN.41.CSBT"
+          "https://www.bible.com/bible/312/GEN.41.CSBT"
         ],
         "RCUV": [
-          "https://www.bible.com/zh-TW/bible/2625/GEN.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "https://www.bible.com/bible/2625/GEN.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/GEN.41.CNV"
@@ -16583,8 +17507,81 @@
       },
       "translationNote": "第 52 節《中文標準譯本》說「在受苦之地繁盛」，《和合本修訂版》說「在受苦的地方興盛」，《新譯本》說「在受苦之地繁盛起來」。三本都保留那個「在」，苦地和結果子的地方是同一處。第 56 節三本也都寫出「糧倉」，修訂版旁註卻讓人看見底本的難處。希伯來文直譯只說「所有在它們裏面的」，所指不清。希臘古譯明寫「所有糧倉」，也與第 48 節按城儲存的安排吻合。讀者可以明白譯者為何這樣取捨，原句如何形成則未能確定。[1][2][4]",
       "followUp": [
-        "比對 48 章兩子及 47 章政策。"
-      ]
+        "第 150、178、270、1030 日。"
+      ],
+      "compareGroups": [
+        {
+          "ref": "41:38",
+          "question": "誰說出這番話？",
+          "phrases": [
+            "有**神的靈**在他裡面",
+            "有**神的靈**在他裏面",
+            "有**神的靈**在他裡面"
+          ],
+          "explanation": "三本相同。看看法老對臣僕發問以前先聽到甚麼，對約瑟說話時又提出哪一個理由。[2][6]"
+        },
+        {
+          "ref": "41:42",
+          "question": "王交出甚麼？",
+          "phrases": [
+            "取下**印戒**",
+            "手上**帶印的戒指**",
+            "手上**打印的戒指**"
+          ],
+          "explanation": "三本都說明戒指可作印。誰交給誰，先看這個動作，再看第 44 節王宣告的權限。[3][7]"
+        },
+        {
+          "ref": "41:43",
+          "question": "車前的人喊甚麼？",
+          "phrases": [
+            "**跪下**",
+            "**跪下**",
+            "**跪下**"
+          ],
+          "explanation": "和修另列「讓開」。這句呼聲的解釋有爭議，跟下一章兄弟們俯伏的敘述要分開讀。[2][3]"
+        },
+        {
+          "ref": "41:45",
+          "question": "誰給約瑟新的名字？",
+          "phrases": [
+            "**法老**給約瑟起名為",
+            "**法老**給約瑟起名叫",
+            "**法老**給約瑟起名叫"
+          ],
+          "explanation": "《新譯本》音譯用「忒」，另兩本用「特」。這一節沒有交代名字的意思。[2][3]"
+        },
+        {
+          "ref": "41:51",
+          "question": "除了困苦，約瑟還提到誰？",
+          "phrases": [
+            "我一切的苦難和**我父的全家**",
+            "一切的困苦和**我父的全家**",
+            "我所有的困苦，以及**我父的全家**"
+          ],
+          "explanation": "這一家人仍在他的話裏。把這句留到 42:7–9，再想想怎樣理解「忘記」。[6]"
+        },
+        {
+          "ref": "41:52",
+          "question": "上帝在哪裏使他興盛？",
+          "phrases": [
+            "在**受苦之地**繁盛",
+            "在**受苦的地方**興盛",
+            "在**受苦之地**繁盛起來"
+          ],
+          "explanation": "三本都保留「在」。說到下一代時，約瑟仍用受苦形容他任職的這個地方。[6]"
+        },
+        {
+          "ref": "41:56",
+          "question": "打開了甚麼？",
+          "phrases": [
+            "打開了各處的**糧倉**",
+            "開了各處的**糧倉**",
+            "開了所有的**糧倉**"
+          ],
+          "explanation": "希伯來文所指不明，和修旁註保留直譯。古希臘譯本明說糧倉。留意開倉以後，糧食怎樣到百姓手上。[2][4][6]"
+        }
+      ],
+      "canonicalReading": "名和權力，父親的記憶。"
     },
     "78": {
       "id": 78,
@@ -16592,14 +17589,16 @@
       "day": 138,
       "range": "創世記 37:23–35、創世記 38:25–26、創世記 39:11–23、創世記 40:14–15、23、創世記 41:39–46",
       "kind": "整合研讀",
-      "revision": 5,
+      "revision": 6,
       "passage": "創 37:23–35、38:25–26、39:11–23、40:14–15、23、41:39–46",
       "focus": [
-        "37:32–33",
-        "38:25–26",
-        "39:21–22",
+        "37:33",
+        "38:26",
+        "39:21",
+        "39:22",
         "40:14",
-        "41:42–44"
+        "41:42",
+        "41:44"
       ],
       "themes": [
         "同在和求助",
@@ -16611,19 +17610,22 @@
           "הַכֶּר־נָא",
           "hakker-nāʾ",
           "創 37:32、38:25",
-          "請認一認"
+          "請認一認",
+          "同一個使役式命令，兩次都請一個人辨認。接着都是「他認出來」。37:33 的動詞末尾帶着指向衣服的「它」，38:26 則點出猶大的名字，隨即讓他說話。認出物件和承認責任之間，還有他親口補上的那一句。[1][3]"
         ],
         [
           "חָסֶד",
           "ḥāseḏ",
           "創 39:21、40:14",
-          "恩慈"
+          "恩慈",
+          "兩處都是 חֶסֶד（ḥeseḏ）在停頓位置的讀音。讀到這個詞稍停，再看後半句。第一次是敘事者說耶和華怎樣待約瑟，第二次是約瑟親口求司酒長怎樣待他。把同一個名詞放回兩句話，就聽見一個已經蒙恩的人仍在求人幫忙。[1][4][7][8]"
         ],
         [
           "בְּיַד … עַל־יַד",
           "bəyad … ʿal-yad",
           "創 39:22、41:42",
-          "交在手裏，戴在手上"
+          "交在手裏，戴在手上",
+          "兩句都有「給」這個動詞，後面都有「約瑟的手」。前一句給的是囚犯，說的是託管。後一句給的是戒指，讀者看見了佩戴的動作。法老親手脫下自己的印戒，讓另一個人能代表他行事。這層意思要連着任命和王的宣告來讀。[1][5][6]"
         ]
       ],
       "history": [
@@ -16634,7 +17636,8 @@
         "辨認後兩人各補一句，推斷和認責方向相反",
         "39:21 和 40:14 同一恩慈，一已經驗，一仍在求",
         "39:22、41:42 給與手，41:44 放大到全國",
-        "三譯在 39:21 和 40:14 用不同詞組，兩次停頓之後分見監獄長的信任和仍要人傳達的申訴"
+        "三譯在 39:21 和 40:14 用不同詞組，兩次停頓之後分見監獄長的信任和仍要人傳達的申訴",
+        "受託的手仍能向人求助。"
       ],
       "connections": [
         [
@@ -16644,6 +17647,10 @@
         [
           "羅 8:35–39",
           "在患難中談基督的愛"
+        ],
+        [
+          "創 37–42／詩 44／羅 8",
+          "詩 44:22 下一節求主醒來，羅 8:36 引至羊。手帳以此讀約瑟，並非保羅引創 39。"
         ]
       ],
       "debates": [
@@ -16652,75 +17659,140 @@
         "王戒不能為約瑟定年"
       ],
       "applications": [
-        "照顧者也有自己的需要",
-        "聽清楚同房病人出院的請求"
+        "禱告中並讀所得與所求",
+        "以自己的話記下約瑟的恩典和申訴"
       ],
       "images": [
         {
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/549200/1948177/main-image",
-          "title": "橢圓形金印戒，正中刻有圖坦卡門的王名",
+          "alt": "橢圓形金印戒，正中刻有圖坦卡門的王名",
+          "title": "埃及新王國第十八王朝，約公元前 1328–1318 年",
           "credit": "The Met · 22.9.3 · 公有領域",
+          "license": "The Met · 22.9.3 · 公有領域",
           "url": "https://www.metmuseum.org/art/collection/search/549200",
-          "reading": "印面中央刻着王名，館方還從磨損看出它曾經常用來蓋印。想像一隻手蓋下另一個人的名字。這枚實物讓我們理解授權的分量，不能用來辨認故事中的法老。[6]",
-          "license": "The Met · 22.9.3 · 公有領域"
+          "reading": "館方從金戒的磨損推斷它經常用來蓋印，印面中央刻着王名。第 133 日，她瑪憑印等信物指出物主。創 41:42 卻是王把戒指交給另一個人。這枚實物可以幫助我們想像蓋印的動作，無法辨認約瑟見過哪一位法老。[6]"
         }
       ],
       "sources": [
         {
           "number": 1,
           "label": "Open Scriptures · 創 37:32–33、38:25–26、39:12–23、40:14、41:42–44、42:7–8，原文及詞形",
-          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 2,
           "label": "NET Bible · 創 37:32–33 送袍和雅各的推斷",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37&version=NET",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 3,
           "label": "NET Bible · 創 38:25–26 辨認和猶大的責任",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+38&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+38&version=NET",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 4,
           "label": "NET Bible · 創 39:21–23 慈愛及囚犯的託管",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+39&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+39&version=NET",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 5,
           "label": "H. E. Ryle · Cambridge Bible，創 41:42，王戒與文書",
-          "url": "https://biblehub.com/commentaries/cambridge/genesis/41.htm"
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/41.htm",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 6,
           "label": "The Met · Signet Ring with Tutankhamun’s Throne Name，22.9.3",
-          "url": "https://www.metmuseum.org/art/collection/search/549200"
+          "url": "https://www.metmuseum.org/art/collection/search/549200",
+          "details": [
+            "館藏"
+          ]
         },
         {
           "number": 7,
           "label": "Brown–Driver–Briggs · חֶסֶד，創 39:21 及兩處用例",
-          "url": "https://biblehub.com/hebrew/2617.htm"
+          "url": "https://biblehub.com/hebrew/2617.htm",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 8,
           "label": "Gesenius’ Hebrew Grammar §29 · 停頓與元音變化",
-          "url": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/29"
+          "url": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/29",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》羅 8:35–39",
+          "url": "https://www.bible.com/bible/2625/ROM.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "SBLGNT · 羅 8:35–39",
+          "url": "https://biblehub.com/sbl/romans/8.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版》詩 44:17–26",
+          "url": "https://www.bible.com/bible/2625/PSA.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "WLC · 詩 44:17–26",
+          "url": "https://biblehub.com/wlc/psalms/44.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Swete 編《七十士譯本》· 詩 44:17–26",
+          "url": "https://biblehub.com/sepd/psalms/44.htm",
+          "details": [
+            "古代譯本"
+          ]
         }
       ],
       "translations": {
         "CSBT": [
-          "https://www.bible.com/zh-TW/bible/312/GEN.37.CSBT",
-          "https://www.bible.com/zh-TW/bible/312/GEN.38.CSBT",
-          "https://www.bible.com/zh-TW/bible/312/GEN.39.CSBT",
-          "https://www.bible.com/zh-TW/bible/312/GEN.40.CSBT",
-          "https://www.bible.com/zh-TW/bible/312/GEN.41.CSBT"
+          "https://www.bible.com/bible/312/GEN.37.CSBT",
+          "https://www.bible.com/bible/312/GEN.38.CSBT",
+          "https://www.bible.com/bible/312/GEN.39.CSBT",
+          "https://www.bible.com/bible/312/GEN.40.CSBT",
+          "https://www.bible.com/bible/312/GEN.41.CSBT"
         ],
         "RCUV": [
-          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "https://www.bible.com/zh-TW/bible/2625/GEN.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "https://www.bible.com/zh-TW/bible/2625/GEN.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "https://www.bible.com/zh-TW/bible/2625/GEN.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "https://www.bible.com/zh-TW/bible/2625/GEN.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "https://www.bible.com/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/bible/2625/GEN.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/bible/2625/GEN.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/bible/2625/GEN.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "https://www.bible.com/bible/2625/GEN.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/GEN.37.CNV",
@@ -16732,8 +17804,81 @@
       },
       "translationNote": "38:26《中文標準譯本》和《新譯本》都寫猶大「認出那些東西」，《和合本修訂版》寫他「承認」。前兩本讓人聽見 37:33 的回聲，後者把焦點放在他即將說出的話。再看 41:44，三本正文分別說「擅自行事」、「擅自辦事」、「隨意作事」。標準譯本旁註的「抬手抬腳」和修訂版旁註的「動手動腳」，讓我們重新看見第 42 節那隻戴戒指的手。法老說，整個埃及的人舉手動足都要得到這個人的許可。[1]",
       "followUp": [
-        "留意 42:7–8 認出和裝作陌生。"
-      ]
+        "第 868、1290 日。"
+      ],
+      "compareGroups": [
+        {
+          "ref": "37:33",
+          "question": "誰認得甚麼？",
+          "phrases": [
+            "雅各**認出了**那袍子",
+            "他**認出來**",
+            "他**認出**這件長衣"
+          ],
+          "explanation": "記得父親認出的是哪一件東西。下一句關於兒子遭遇的話，哪一部分並非他親眼所見？[1][2]"
+        },
+        {
+          "ref": "38:26",
+          "question": "第二個作辨認的人怎樣回答？",
+          "phrases": [
+            "猶大**認出那些東西**",
+            "猶大**承認**說",
+            "猶大**認出那些東西**"
+          ],
+          "explanation": "首尾兩本讓我們聽見上一章的重複，和修讓讀者想到他隨後要承認的事。[1][3]"
+        },
+        {
+          "ref": "39:21",
+          "question": "耶和華怎樣待約瑟？",
+          "phrases": [
+            "向他**施慈愛**",
+            "向他**施恩**",
+            "向他**施慈愛**"
+          ],
+          "explanation": "先看誰施恩，再留意接下來誰對約瑟改變態度。下一章約瑟還需要甚麼？[4][7]"
+        },
+        {
+          "ref": "39:22",
+          "question": "交給他的是誰？",
+          "phrases": [
+            "囚犯都交在**約瑟手下**",
+            "囚犯都交在**約瑟手下**",
+            "囚犯都交在**約瑟手裡**"
+          ],
+          "explanation": "「手」在這裏說受託管理。等一會再讀 41:42，留意手上的東西。[1]"
+        },
+        {
+          "ref": "40:14",
+          "question": "這一次向誰求恩？",
+          "phrases": [
+            "以**恩慈**對待我",
+            "向我**施慈愛**",
+            "**施恩**給我"
+          ],
+          "explanation": "與 39:21 同一名詞，現在是人向人提出請求。第 23 節記下怎樣的結果？[7][8]"
+        },
+        {
+          "ref": "41:42",
+          "question": "戒指從誰手上轉到誰手上？",
+          "phrases": [
+            "戴在**約瑟手上**",
+            "戴在**約瑟的手上**",
+            "戴在**約瑟的手上**"
+          ],
+          "explanation": "先前約瑟受託管理囚犯，現在法老要他管甚麼？[1][5]"
+        },
+        {
+          "ref": "41:44",
+          "question": "誰的行動受到約束？",
+          "phrases": [
+            "不能**擅自行事**",
+            "不可**擅自辦事**",
+            "沒有人可以**隨意作事**"
+          ],
+          "explanation": "三本都寫到權限，另可看標準譯本和和修旁註。「抬手抬腳」和「動手動腳」呼應了剛才戴上戒指的那隻手。[1]"
+        }
+      ],
+      "canonicalReading": "受託的手仍能向人求助。"
     },
     "79": {
       "id": 79,
@@ -16741,12 +17886,15 @@
       "day": 139,
       "range": "42:1–24",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "passage": "創 42:1–24",
       "focus": [
-        "42:7–9",
-        "42:15–20",
-        "42:21–24"
+        "42:7",
+        "42:16",
+        "42:19",
+        "42:21",
+        "42:22",
+        "42:23"
       ],
       "themes": [
         "敬畏與保全性命",
@@ -16757,25 +17905,29 @@
           "וַיַּכִּרֵם … וַיִּתְנַכֵּר",
           "wayyakkirēm … wayyitnakkēr",
           "創 42:7",
-          "認出他們，裝作陌生人"
+          "認出他們，裝作陌生人",
+          "兩個相鄰動詞同出 נכר，先用使役式說辨認，接着用反身式說扮作生人。第 8 節再說一次他認得他們，這次配上哥哥們真的不認得他。同樣是陌生，一方在演，另一方毫不知情。[1][3]"
         ],
         [
           "צָרַת נַפְשׁוֹ … הַצָּרָה הַזֹּאת",
           "ṣārat nap̄šô … haṣṣārāh hazzōʾt",
           "創 42:21",
-          "他心裏的苦楚，這場苦楚"
+          "他心裏的苦楚，這場苦楚",
+          "前一個名詞跟着「他的性命、他自己」，後一個用「這」指向現況。哥哥們用同一個詞量度弟弟當年和自己今日的痛苦。「所以」是他們對困境的解釋，敘事者沒有由此為一切苦難提供診斷。[1][2]"
         ],
         [
           "שָׁמָעְנוּ … שְׁמַעְתֶּם … שֹׁמֵעַ",
           "šāmaʿnû … šəmaʿtem … šōmēaʿ",
           "創 42:21–23",
-          "我們聽、你們聽、他在聽"
+          "我們聽、你們聽、他在聽",
+          "前兩句否定的是聽從。眾人說我們不聽弟弟，呂便說你們不聽我。第三個動詞是分詞，寫約瑟正在聽。這回帶着否定詞的是「知道」，不知情的是哥哥們。[1][5]"
         ],
         [
           "דָּמוֹ … נִדְרָשׁ",
           "dāmô … niḏrāš",
           "創 42:22",
-          "他的血正在被追討"
+          "他的血正在被追討",
+          "呂便話裏的「血」是被動分詞的主語。回到 9:5，上帝親自說「我必追討」，用的也是 דרש。這裏沒有明說誰來追討，向誰追討。Ryle 據此推想，呂便以為弟弟已經死了。讀者卻知道，他提到的那個人正聽着他說話。[1][3][8][9]"
         ]
       ],
       "history": [
@@ -16786,7 +17938,8 @@
         "同根動詞認出和裝陌生",
         "一人回去改為一人留下",
         "苦楚重複，聽的主語轉換",
-        "傳譯交代兄長的誤會，9:5 的主動追討與 42:22 的被動分詞"
+        "傳譯交代兄長的誤會，9:5 的主動追討與 42:22 的被動分詞",
+        "我們沒有聽，你們沒有聽，他在聽。"
       ],
       "connections": [
         [
@@ -16796,6 +17949,10 @@
         [
           "創 9:5",
           "追討血債"
+        ],
+        [
+          "創 9、37、42／徒 7",
+          "血被追討的句子沒有明列對象。未解釋流淚或西緬被選的原因。"
         ]
       ],
       "debates": [
@@ -16804,62 +17961,172 @@
         "新譯本明說向我們追討，原文未指明對象"
       ],
       "applications": [
-        "校園欺凌旁觀者",
-        "暫緩自辯",
-        "更正淡化欺凌的說法"
+        "校園欺凌與旁觀者的責任",
+        "把第 42 章的哀求記在坑旁，辨認能補救的一步"
       ],
       "images": [
         {
           "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545281/1467011/main-image",
-          "title": "梅克特拉墓糧倉模型，隔牆兩邊的搬運者和書記",
+          "alt": "梅克特拉墓糧倉模型，隔牆兩邊的搬運者和書記",
+          "title": "埃及中王國，底比斯，約公元前 1981–1975 年",
           "credit": "The Met · 20.3.11 · 公有領域",
+          "license": "The Met · 20.3.11 · 公有領域",
           "url": "https://www.metmuseum.org/art/collection/search/545281",
-          "reading": "第 137 日看過這座糧倉。換一個角度，沿着搬糧者肩上的袋子，找找隔牆上的門口。館方數出六人搬運，另有九人量度和記錄。模型分開呈現這些工作，第 6 節卻把賣糧的權柄集中在一個人身上。下拜的人怎會想到，這個人也聽得懂他們私下的談話？[4]",
-          "license": "The Met · 20.3.11 · 公有領域"
+          "reading": "第 137 日看過這座糧倉。換一個角度，沿着搬糧者肩上的袋子，看看通往穀堆的路。館方數出六人搬運，另有九人量度和記錄。模型分開呈現這些工作，第 6 節卻把賣糧的權柄集中在一個人身上。下拜的人怎會想到，這個人也聽得懂他們私下的談話？[4]"
         }
       ],
       "sources": [
         {
           "number": 1,
           "label": "Open Scriptures · 創 42:1–24 原文與詞形",
-          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 2,
           "label": "NET Bible · 創 42:1–24 譯註",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+42&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+42&version=NET",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 3,
           "label": "H. E. Ryle · Cambridge Bible，創 42:1–24 逐節註釋",
-          "url": "https://biblehub.com/commentaries/cambridge/genesis/42.htm"
+          "url": "https://biblehub.com/commentaries/cambridge/genesis/42.htm",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 4,
           "label": "The Met · Model of a Granary with Scribes，20.3.11",
-          "url": "https://www.metmuseum.org/art/collection/search/545281"
+          "url": "https://www.metmuseum.org/art/collection/search/545281",
+          "details": [
+            "館藏"
+          ]
         },
         {
           "number": 5,
           "label": "W. D. Reyburn、E. McG. Fry · A Handbook on Genesis，42:23，傳譯與兄長的誤會",
-          "url": "https://tips.translation.bible/story/translation-commentary-on-genesis-4223/"
+          "url": "https://tips.translation.bible/story/translation-commentary-on-genesis-4223/",
+          "details": [
+            "學術註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "WLC · 創 42 全章希伯來文",
+          "url": "https://biblehub.com/wlc/genesis/42.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "Swete 編《七十士譯本》· 創 42:21–23",
+          "url": "https://biblehub.com/sepd/genesis/42.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》創 9:5–6",
+          "url": "https://www.bible.com/bible/2625/GEN.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "WLC · 創 9 全章希伯來文",
+          "url": "https://biblehub.com/wlc/genesis/9.htm",
+          "details": [
+            "原文對照"
+          ]
         }
       ],
       "translations": {
         "CSBT": [
-          "https://www.bible.com/zh-TW/bible/312/GEN.42.CSBT"
+          "https://www.bible.com/bible/312/GEN.42.CSBT"
         ],
         "RCUV": [
-          "https://www.bible.com/zh-TW/bible/2625/GEN.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "https://www.bible.com/bible/2625/GEN.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/GEN.42.CNV"
         ]
       },
-      "translationNote": "第 21 節《中文標準譯本》兩次用「苦楚」，《和合本修訂版》和《新譯本》都從「痛苦」轉到「苦難」，前者讓人聽到原文重複，後兩者分出內心感受和眼前遭遇。第 22 節，魯本（修訂版作呂便，新譯本作流本）剛說完「你們」，《新譯本》隨即譯出「向我們追討」，把說話的人也包括在內。另兩本只說血債或血來追討，留下誰要負責的問題。第 23 節，修訂版的「在聽」保留動作，標準譯本的「能聽懂」和新譯本的「聽得明白」點出哥哥們低估了約瑟甚麼。[1][5]",
+      "translationNote": "第 21 節《中文標準譯本》兩次用「苦楚」，《和合本修訂版》和《新譯本》都從「痛苦」轉到「苦難」，前者讓人聽到原文重複，後兩者分出內心感受和眼前遭遇。第 22 節，呂便（《中文標準譯本》作魯本，《新譯本》作流本）剛說完「你們」，《新譯本》隨即譯出「向我們追討」，把說話的人也包括在內。另兩本只說血債或血來追討，留下誰要負責的問題。第 23 節，修訂版的「在聽」保留動作，標準譯本的「能聽懂」和新譯本的「聽得明白」點出哥哥們低估了約瑟甚麼。[1][5]",
       "followUp": [
-        "比對 44 章猶大由我們轉到我。"
-      ]
+        "第 140、145、178、1162 日。"
+      ],
+      "compareGroups": [
+        {
+          "ref": "42:7",
+          "question": "見面時，誰先知道對方是誰？",
+          "phrases": [
+            "卻對他們**裝作陌生人**",
+            "卻對他們**裝作陌生人**",
+            "可是他**裝作陌生人**"
+          ],
+          "explanation": "三本都有「裝」。把這個動作跟下一節哥哥們的反應放在一起看。[3][6]"
+        },
+        {
+          "ref": "42:16",
+          "question": "一個人要往哪裏去？",
+          "phrases": [
+            "**一個人**，讓他把你們的弟弟帶來",
+            "**一個人**去，把你們的弟弟帶來",
+            "**一個人**回去，把你們的弟弟帶來"
+          ],
+          "explanation": "第 16 節這個人要走，其餘的人都要留下。三天後，這個數目又出現了。[6]"
+        },
+        {
+          "ref": "42:19",
+          "question": "這一次要留多少人？",
+          "phrases": [
+            "一個兄弟**囚禁在牢裡**",
+            "一個**關在監牢裏**",
+            "一個人**囚禁在監裡**"
+          ],
+          "explanation": "相同的數目，改變了能帶糧回家的人數。第 18 節是誰說到敬畏神？[2][6]"
+        },
+        {
+          "ref": "42:21",
+          "question": "弟弟當年的痛和今天的困境用同一個詞嗎？",
+          "phrases": [
+            "這**苦楚**臨到我們了",
+            "這場**苦難**臨到我們",
+            "這次**苦難**臨到我們身上了"
+          ],
+          "explanation": "這三句前面依次用「苦楚」、「痛苦」、「痛苦」。第一本保留原文重複，另兩本分出內心感受和眼前遭遇。[6]"
+        },
+        {
+          "ref": "42:22",
+          "question": "呂便把自己算進來嗎？",
+          "phrases": [
+            "他的**血債**現在來追討了",
+            "他的**血**在追討了",
+            "要向**我們**追討"
+          ],
+          "explanation": "希伯來文和所查希臘譯文都沒有寫明追討對象。第三本補上「我們」，說話的人也包括在內。[6][7]"
+        },
+        {
+          "ref": "42:23",
+          "question": "哥哥們不知道約瑟能做甚麼？",
+          "phrases": [
+            "約瑟是**能聽懂**的",
+            "約瑟**在聽**",
+            "約瑟**聽得明白**"
+          ],
+          "explanation": "和修保留正在進行的動作，另兩本點出他懂得他們的話。讀到傳譯官，才知道他們為何以為可以私下交談。[2][5]"
+        }
+      ],
+      "canonicalReading": "我們沒有聽，你們沒有聽，他在聽。"
     },
     "80": {
       "id": 80,
@@ -36923,9 +38190,15 @@
       "range": "5:13–20",
       "passage": "雅 5:13–20",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "focus": [
-        "5:14–16、20"
+        "5:13",
+        "5:14",
+        "5:15",
+        "5:16",
+        "5:17",
+        "5:19",
+        "5:20"
       ],
       "themes": [
         "醫治與赦免",
@@ -36937,13 +38210,15 @@
           "ἀλλήλοις",
           "allēlois",
           "雅 5:16",
-          "彼此、互相"
+          "彼此、互相",
+          "第一處是向彼此認罪，接着代求時又用同一個代詞的另一個形式 ἀλλήλων。把這兩個方向都畫出來，長老來到床邊的畫面，便擴展為整個群體互相承托的生活。[4][6]"
         ],
         [
           "σώσει",
           "sōsei",
           "雅 5:15、20",
-          "將要救助、拯救"
+          "將要救助、拯救",
+          "兩次都是將來式。第 15 節，主語是出於信心的祈禱，接着是主叫病人起來。到了第 20 節，主語是使罪人回轉的那個人，得救的是從迷途回轉的人。兩句裏的人不必互換身分。不能因為有同一個動詞，便把患病的人也當作走錯路的人。[4][5][11]"
         ]
       ],
       "history": [
@@ -36955,13 +38230,18 @@
         "兩次救的主語",
         "兩個有人",
         "核5:15兩個將來式，區分Ropes對認罪和遮罪的解釋與本文選擇，從1:16重讀5:19。核創37:4看見的是父親偏愛。",
-        "註明圈字所依譯本，分清假想對白，簡化三處重述。"
+        "註明圈字所依譯本，分清假想對白，簡化三處重述。",
+        "受苦、病人、代禱者與回轉。"
       ],
       "connections": [
         "王上17–18",
         "1真道、2座位、3智慧、5雨",
         "第120問題與131長袍",
-        "1:15–18與5:19–20迷失、真理、罪、死亡及挽回"
+        "1:15–18與5:19–20迷失、真理、罪、死亡及挽回",
+        [
+          "雅 1、2、3、5／王上 17–18／路 4／創 37",
+          "王上 17:1 原文照我的話，和修已作禱告。第三年與三年半不強排。兩處記事各有重點。"
+        ]
       ],
       "debates": [
         "未康復不能反推缺信或罪",
@@ -36970,86 +38250,260 @@
         "5:16 病床旁分工與彼此的複數，5:20代詞範圍"
       ],
       "applications": [
-        "語音代禱尊重病人意願",
-        "守密不同於隱瞞傷害"
+        "病人無力反覆交代病情",
+        "在沒有新消息時繼續代禱"
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/249533/531233/main-image",
-          "綠色圓腹玻璃瓶，瓶肩有兩個小耳，玻璃細線環繞瓶身",
-          "雙耳玻璃油瓶｜羅馬，公元一至二世紀",
-          "大都會藝術博物館 17.194.292 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/249533",
-          "試沿着瓶身的玻璃線往上看，到瓶肩才看見提耳。這件羅馬盛油器讓我們看見當時的工藝，無從證實它曾用於探病。"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/249533/531233/main-image",
+          "alt": "綠色圓腹玻璃瓶，瓶肩有兩個小耳，玻璃細線環繞瓶身",
+          "title": "雙耳玻璃油瓶｜羅馬，公元一至二世紀",
+          "credit": "大都會藝術博物館 17.194.292 · 公有領域",
+          "license": "大都會藝術博物館 17.194.292 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/249533",
+          "reading": "試沿着瓶身的玻璃線往上看，到瓶肩才看見提耳。這件羅馬盛油器讓我們看見當時的工藝，無從證實它曾用於探病。[7]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 雅 5:13–20",
-          "https://wd.bible/bible/jas.5.csbt",
-          "譯本對讀"
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 雅 5:13–20",
+          "url": "https://www.bible.com/bible/312/JAS.5.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 雅 5:13–20",
+          "url": "https://www.bible.com/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 雅 5:13–20",
+          "url": "https://www.bible.com/zh-TW/bible/40/JAS.5.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 5:13–20",
+          "url": "https://biblehub.com/sbl/james/5.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible 翻譯及文本註釋 · 雅 5:13–20",
+          "url": "https://www.biblegateway.com/passage/?search=James+5&version=NET",
+          "details": [
+            "釋經註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "A.K.M. Adam · Commentary on James 5:13-20 · 群體的代求與病人",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-26-2/commentary-on-james-513-20-2",
+          "details": [
+            "研讀註釋"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "The Met · Glass aryballos (oil bottle) · 17.194.292",
+          "url": "https://www.metmuseum.org/art/collection/search/249533",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版》神版 · 王上 17:1，以利亞的宣告",
+          "url": "https://www.bible.com/zh-TW/bible/2625/1KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》神版 · 王上 18:1、41–46，第三年與雨",
+          "url": "https://www.bible.com/zh-TW/bible/2625/1KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》神版 · 創 37:1–11，兄弟之間的話",
+          "url": "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 11,
+          "label": "James H. Ropes，ICC · James 5:14–20，抹油、起來與遮蓋",
+          "url": "https://biblehub.com/commentaries/icc/james/5.htm",
+          "details": []
+        },
+        {
+          "number": 12,
+          "label": "Enter the Bible，James 5:13–20 · 禱告與智慧首尾相連",
+          "url": "https://enterthebible.org/passage/james-513-20-the-power-of-prayer/",
+          "details": []
+        },
+        {
+          "number": 13,
+          "label": "Michael W. Holmes 編，SBLGNT · 雅 1:15–18，死亡、迷失與真理的道",
+          "url": "https://biblehub.com/sbl/james/1.htm",
+          "details": [
+            "希臘文底本"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》神版 · 雅 1:15–18，罪、死亡與不要被欺騙",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "WLC · 王上 17:1",
+          "url": "https://biblehub.com/wlc/1_kings/17.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "Swete 編《七十士譯本》· 王上 17:1",
+          "url": "https://biblehub.com/sepd/1_kings/17.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "WLC · 王上 18:1、41–46",
+          "url": "https://biblehub.com/wlc/1_kings/18.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "Swete 編《七十士譯本》· 王上 18:1、41–46",
+          "url": "https://biblehub.com/sepd/1_kings/18.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "《和合本修訂版》路 4:24–27",
+          "url": "https://www.bible.com/bible/2625/LUK.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "SBLGNT · 路 4:24–27",
+          "url": "https://biblehub.com/sbl/luke/4.htm",
+          "details": [
+            "原文對照"
+          ]
+        }
+      ],
+      "compareGroups": [
+        {
+          "ref": "5:13",
+          "question": "一個人受苦時，雅各怎樣開口？",
+          "phrases": [
+            "你們中間**誰受苦**",
+            "你們中間**若有人受苦**",
+            "你們中間**有人受苦嗎**"
+          ],
+          "explanation": "《新譯本》讀成問答，與所採希臘文本的標點相同。下一節又問到一個人。[4]"
+        },
+        {
+          "ref": "5:14",
+          "question": "誰去請誰？",
+          "phrases": [
+            "請教會的**長老們**來",
+            "請教會的**長老們**來",
+            "請教會的**長老**來"
+          ],
+          "explanation": "希臘文的長老是複數。請人來的是病人，受邀來禱告的有好幾個人。《中文標準譯本》在患病旁註另列「軟弱」。[4]"
+        },
+        {
+          "ref": "5:15",
+          "question": "祈禱對病人有甚麼作用？",
+          "phrases": [
+            "將會**救**那病人",
+            "必能**救**那病人",
+            "可以使病人**康復**"
+          ],
+          "explanation": "《新譯本》把身體復原的意思說出來。前兩本的「救」字還能在第 20 節聽到。這裏下半句是誰叫人起來？[4][5]"
+        },
+        {
+          "ref": "5:16",
+          "question": "認罪和禱告是向着誰？",
+          "phrases": [
+            "彼此認罪，**彼此代求**",
+            "彼此認罪，**互相代求**",
+            "彼此認罪，**互相代求**"
+          ],
+          "explanation": "原文用同一代詞的兩種形式。請對照上一節「他若犯了罪」，留意勸勉的對象擴大了。[4]"
+        },
+        {
+          "ref": "5:17",
+          "question": "以利亞跟誰相似？",
+          "phrases": [
+            "和我們**同樣是人**",
+            "與我們是**同樣性情的人**",
+            "與我們**性情相同的人**"
+          ],
+          "explanation": "ὁμοιοπαθής（homoiopathēs）把先知和禱告的眾人放在一起。雅各沒有要求人人都經歷同樣的神蹟。[4][11]"
+        },
+        {
+          "ref": "5:19",
+          "question": "一個人走迷以後，句子裏還有誰？",
+          "phrases": [
+            "而**有人**使他回轉過來",
+            "而**有人**使他回轉",
+            "如果**有人**使他回頭"
+          ],
+          "explanation": "原文第二個「有人」沒有指明職分。這個人接着會做甚麼？[4]"
+        },
+        {
+          "ref": "5:20",
+          "question": "這裏救人脫離甚麼？",
+          "phrases": [
+            "將**拯救**他的靈魂脫離死亡",
+            "會從死亡中把他的靈魂**救回來**",
+            "就會**拯救**他的靈魂脫離死亡"
+          ],
+          "explanation": "與第 15 節同是 σώσει。這一回，動詞前面提到的是使人回轉的人，勿把兩節的處境混在一起。[4][5]兩本譯作「這人」，一本作「你們」。首個命令有單複數異讀，所採原文是單數。[11]"
+        }
+      ],
+      "translationNote": "第 15 節，《中文標準譯本》和《和合本修訂版》都說「救那病人」，《新譯本》直接說「使病人康復」。讀《新譯本》，比較容易想到床上的人起來了。讀前兩本，再讀第 20 節，則較容易聽見兩次「救」的呼應。第 16 節，《中文標準譯本》兩次說「彼此」，另外兩本從「彼此」轉到「互相」，兩個方向都保留下來。",
+      "canonicalReading": "受苦、病人、代禱者與回轉。",
+      "followUp": [
+        "第 233、638–640、1084 日。"
+      ],
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/JAS.5.CSBT"
         ],
-        [
-          "《和合本修訂版》神版 · 雅 5:13–20",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
+        "RCUV": [
+          "https://www.bible.com/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
-        [
-          "《新譯本》繁體 · 雅 5:13–20",
-          "https://wd.bible/bible/jas.5.cnvt",
-          "譯本對讀"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 5:13–20",
-          "https://biblehub.com/sbl/james/5.htm",
-          "希臘文底本"
-        ],
-        [
-          "NET Bible 翻譯及文本註釋 · 雅 5:13–20",
-          "https://www.biblegateway.com/passage/?search=James+5&version=NET",
-          "釋經註釋"
-        ],
-        [
-          "A.K.M. Adam · Commentary on James 5:13-20 · 群體的代求與病人",
-          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-26-2/commentary-on-james-513-20-2",
-          "研讀註釋"
-        ],
-        [
-          "The Met · Glass aryballos (oil bottle) · 17.194.292",
-          "https://www.metmuseum.org/art/collection/search/249533",
-          "館藏資料"
-        ],
-        [
-          "《和合本修訂版》神版 · 王上 17:1，以利亞的宣告",
-          "https://www.bible.com/zh-TW/bible/2625/1KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 王上 18:1、41–46，第三年與雨",
-          "https://www.bible.com/zh-TW/bible/2625/1KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 創 37:1–11，兄弟之間的話",
-          "https://www.bible.com/zh-TW/bible/2625/GEN.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "James H. Ropes，ICC · James 5:14–20，抹油、起來與遮蓋",
-          "https://biblehub.com/commentaries/icc/james/5.htm"
-        ],
-        [
-          "Enter the Bible，James 5:13–20 · 禱告與智慧首尾相連",
-          "https://enterthebible.org/passage/james-513-20-the-power-of-prayer/"
-        ],
-        [
-          "Michael W. Holmes 編，SBLGNT · 雅 1:15–18，死亡、迷失與真理的道",
-          "https://biblehub.com/sbl/james/1.htm",
-          "希臘文底本"
-        ],
-        [
-          "《和合本修訂版》神版 · 雅 1:15–18，罪、死亡與不要被欺騙",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/JAS.5.CNV"
         ]
-      ]
+      }
     },
     "10285": {
       "id": 10285,
@@ -79329,7 +80783,7 @@
       1,
       365
     ],
-    "readThrough": 129,
+    "readThrough": 139,
     "key": "read 是本輪實讀的文章。revisit 只按日程定位，未作結論。空白論點表示未讀至相關段落。",
     "themes": [
       {
@@ -79817,15 +81271,51 @@
             "id": 10124,
             "book": "雅各書",
             "range": "3:1–12"
-          }
-        ],
-        "claim": "創 1:26–31 將地、動物、人分清。男女受託並領受供應。塵土和氣息、幫助者和骨肉，先於工作成效。創 5:1–3 以人類受造引到塞特家系，語序倒轉。動物與人都要活，9:6 以形像申論人的血。關係稱謂和匿名者有各自的行動與聲音，不可由症狀推定道德或屬靈狀態。母親能代女兒求助，另一人由耶穌單獨接觸，不把障礙解作不信的表徵。家中被帶走、被購得或被交付的人各有處境。夏甲說出自己所看見的、提出稱呼。女兒的沉默、父親的不知情、以撒未有述說和女子可以不肯。不同情境都不能把沉默當作同意。利百加自己的回答和兩位兒子的名字不可省。詩 8 在月亮星宿與群畜之間說人戴冠冕，造物主的名包圍全詩。日夜間人和野獸各有作息。從起初的兩人讀到申命記的家戶。錢幣上有像，耶穌沒有把創 1 直接引進答案。寡婦、沒有留下姓名的女人和後來具名的婦女，各有自己的行動。守候、跟隨與失散不能用距離衡量。小孩被抱起，牧羊者有自己的工作，家譜按生母列明。留意誰沒有發言機會。從家中女兒的份、名字、看見與被看見，讀沒有留下原話的底拿、辟拉和沒有名字的婦孺。雅 3:9 談仍受咒詛的人。古希臘譯本創 1:26 的「樣式」與創 9:6 的「形像」須分辨。",
-        "revisit": [
+          },
+          {
+            "day": 131,
+            "id": 71,
+            "book": "創世記",
+            "range": "37:1–11"
+          },
+          {
+            "day": 132,
+            "id": 72,
+            "book": "創世記",
+            "range": "37:12–36"
+          },
           {
             "day": 133,
             "id": 73,
             "book": "創世記",
             "range": "38"
+          },
+          {
+            "day": 134,
+            "id": 74,
+            "book": "創世記",
+            "range": "39"
+          },
+          {
+            "day": 139,
+            "id": 79,
+            "book": "創世記",
+            "range": "42:1–24"
+          }
+        ],
+        "claim": "創 1:26–31 將地、動物、人分清。男女受託並領受供應。塵土和氣息、幫助者和骨肉，先於工作成效。創 5:1–3 以人類受造引到塞特家系，語序倒轉。動物與人都要活，9:6 以形像申論人的血。關係稱謂和匿名者有各自的行動與聲音，不可由症狀推定道德或屬靈狀態。母親能代女兒求助，另一人由耶穌單獨接觸，不把障礙解作不信的表徵。家中被帶走、被購得或被交付的人各有處境。夏甲說出自己所看見的、提出稱呼。女兒的沉默、父親的不知情、以撒未有述說和女子可以不肯。不同情境都不能把沉默當作同意。利百加自己的回答和兩位兒子的名字不可省。詩 8 在月亮星宿與群畜之間說人戴冠冕，造物主的名包圍全詩。日夜間人和野獸各有作息。從起初的兩人讀到申命記的家戶。錢幣上有像，耶穌沒有把創 1 直接引進答案。寡婦、沒有留下姓名的女人和後來具名的婦女，各有自己的行動。守候、跟隨與失散不能用距離衡量。小孩被抱起，牧羊者有自己的工作，家譜按生母列明。留意誰沒有發言機會。從家中女兒的份、名字、看見與被看見，讀沒有留下原話的底拿、辟拉和沒有名字的婦孺。雅 3:9 談仍受咒詛的人。古希臘譯本創 1:26 的「樣式」與創 9:6 的「形像」須分辨。父家的長袍、寡婦的衣服、奴僕的衣服都能引來判斷。重讀血債時回到創 9，分清神所說和呂便的推想。",
+        "revisit": [
+          {
+            "day": 140,
+            "id": 80,
+            "book": "創世記",
+            "range": "42:25–38"
+          },
+          {
+            "day": 145,
+            "id": 85,
+            "book": "創世記",
+            "range": "45:1–15"
           },
           {
             "day": 158,
@@ -80270,15 +81760,45 @@
             "id": 10128,
             "book": "雅各書",
             "range": "5:1–12"
+          },
+          {
+            "day": 130,
+            "id": 10129,
+            "book": "雅各書",
+            "range": "5:13–20"
+          },
+          {
+            "day": 132,
+            "id": 72,
+            "book": "創世記",
+            "range": "37:12–36"
+          },
+          {
+            "day": 133,
+            "id": 73,
+            "book": "創世記",
+            "range": "38"
+          },
+          {
+            "day": 134,
+            "id": 74,
+            "book": "創世記",
+            "range": "39"
+          },
+          {
+            "day": 139,
+            "id": 79,
+            "book": "創世記",
+            "range": "42:1–24"
           }
         ],
-        "claim": "導論提出土地受傷，創 7 的水反照分水。蛇扭轉許可。創 3 直接咒詛蛇和地，創 4 直接指該隱。穿衣與逐出、追究與保護並讀。6:8–9 的先後不足以證明因果。死亡名單和罪責判斷分開。8:21 依然提到惡。9:25 是挪亞發言。語言多樣不等同受咒。從權柄到赦罪，再讀 3:30 的指控與賽 6 的審判，未把聽不懂直接定作褻瀆。悔改也向掌權者發出。人心發出惡，門徒仍可能心硬。法老全家受災和撒萊的虐待各追問責任，受祝福沒有豁免傷害鄰舍的後果。本來為城求情的人被基拉耳王反問。羅得被拉出不解消女兒面對的傷害，憐恤、記念、審判分辨。詩 1 的審判使人追問道路的盡頭，詩 19 的僕人求赦免自己尚未察覺的過犯。詩末罪人之願仍留難題。絆倒、捨財、無花果、收租各有受眾。從樹和園戶不可推出對整個民族的定罪。侵吞與長禱告、同杯與失信、兩次雞叫後的淚、空墓特別點名彼得。失敗沒有被刪去。報信、受責與同工，受召後仍有自保、偏愛與欺騙。受騙者也可能欺騙別人，不能把苦難當作報應證明。偷取、隱瞞與欺詐重現。以掃未收禮先擁抱，示劍一役後沒有人追趕也不等於行為獲肯定。慾望生出罪，神用真道生了我們。雅 4:6 的恩典與 5 章的審判都面向具體關係。",
+        "claim": "導論提出土地受傷，創 7 的水反照分水。蛇扭轉許可。創 3 直接咒詛蛇和地，創 4 直接指該隱。穿衣與逐出、追究與保護並讀。6:8–9 的先後不足以證明因果。死亡名單和罪責判斷分開。8:21 依然提到惡。9:25 是挪亞發言。語言多樣不等同受咒。從權柄到赦罪，再讀 3:30 的指控與賽 6 的審判，未把聽不懂直接定作褻瀆。悔改也向掌權者發出。人心發出惡，門徒仍可能心硬。法老全家受災和撒萊的虐待各追問責任，受祝福沒有豁免傷害鄰舍的後果。本來為城求情的人被基拉耳王反問。羅得被拉出不解消女兒面對的傷害，憐恤、記念、審判分辨。詩 1 的審判使人追問道路的盡頭，詩 19 的僕人求赦免自己尚未察覺的過犯。詩末罪人之願仍留難題。絆倒、捨財、無花果、收租各有受眾。從樹和園戶不可推出對整個民族的定罪。侵吞與長禱告、同杯與失信、兩次雞叫後的淚、空墓特別點名彼得。失敗沒有被刪去。報信、受責與同工，受召後仍有自保、偏愛與欺騙。受騙者也可能欺騙別人，不能把苦難當作報應證明。偷取、隱瞞與欺詐重現。以掃未收禮先擁抱，示劍一役後沒有人追趕也不等於行為獲肯定。慾望生出罪，神用真道生了我們。雅 4:6 的恩典與 5 章的審判都面向具體關係。雅各說「若」犯了罪，沒有據病診罪。猶大承認具體失責，兄弟們自己把眼下的困境與過去相連。",
         "revisit": [
           {
-            "day": 131,
-            "id": 71,
+            "day": 140,
+            "id": 80,
             "book": "創世記",
-            "range": "37:1–11"
+            "range": "42:25–38"
           },
           {
             "day": 145,
@@ -80693,9 +82213,15 @@
             "id": 10123,
             "book": "雅各書",
             "range": "2:14–26"
+          },
+          {
+            "day": 137,
+            "id": 77,
+            "book": "創世記",
+            "range": "41:37–57"
           }
         ],
-        "claim": "由立約對象發問。出 31 的安息日記號有特定群體。父親對挪亞的期盼和巴比倫神話結尾都須與上帝後來親口立約分開。創 6:18 初提約，8:21 內心決定，9:8–17 向一家說話，及於眾生。先聽向後裔的賜地應許，再辨本人如何取得墓地。地、後裔與上帝親自作他們的上帝。立約記號、承約人和賜福範圍需分辨。三次提年歲、日期，記下兩人各自發笑。將軍非各與王所求的誓、上帝指着自己所起的誓、僕人可免責的誓各有不同對象。應許之地只買下一塊墓地。家人祝願後裔得城門，祖先誓言與祝詞的聲音有別。詩 2 與大衛之約的父子稱呼並看。詩 33 的盾牌與亞伯蘭所聽的話互照。利 2 的鹽與供物要分辨。出 2–3 記念與先祖的約，馬可用荊棘篇回答撒都該人，保留關係和信守應許兩種論證。馬可在立約的血中加上「我的」，較短讀法沒有「新」。耶 31、路 22 和林前 11 的說法各讀。加利利的約定在失散以前。席間立約之血、別是巴互不加害、承接先祖應許與個人許願，說話者、約的雙方與所承諾之事各不同。石堆立約限制加害，數點家產與後裔，再次起名連着土地與君王。創 17 的割禮記號可被濫用。同讀雅 1:12、2:5 給愛神者的應許。雅 2:23 回讀亞伯拉罕，記下與羅 4 不同的論證步驟。",
+        "claim": "由立約對象發問。出 31 的安息日記號有特定群體。父親對挪亞的期盼和巴比倫神話結尾都須與上帝後來親口立約分開。創 6:18 初提約，8:21 內心決定，9:8–17 向一家說話，及於眾生。先聽向後裔的賜地應許，再辨本人如何取得墓地。地、後裔與上帝親自作他們的上帝。立約記號、承約人和賜福範圍需分辨。三次提年歲、日期，記下兩人各自發笑。將軍非各與王所求的誓、上帝指着自己所起的誓、僕人可免責的誓各有不同對象。應許之地只買下一塊墓地。家人祝願後裔得城門，祖先誓言與祝詞的聲音有別。詩 2 與大衛之約的父子稱呼並看。詩 33 的盾牌與亞伯蘭所聽的話互照。利 2 的鹽與供物要分辨。出 2–3 記念與先祖的約，馬可用荊棘篇回答撒都該人，保留關係和信守應許兩種論證。馬可在立約的血中加上「我的」，較短讀法沒有「新」。耶 31、路 22 和林前 11 的說法各讀。加利利的約定在失散以前。席間立約之血、別是巴互不加害、承接先祖應許與個人許願，說話者、約的雙方與所承諾之事各不同。石堆立約限制加害，數點家產與後裔，再次起名連着土地與君王。創 17 的割禮記號可被濫用。同讀雅 1:12、2:5 給愛神者的應許。雅 2:23 回讀亞伯拉罕，記下與羅 4 不同的論證步驟。海沙形容存糧，與創 22、32 的後裔應許相似，所數的對象已變。",
         "revisit": [
           {
             "day": 151,
@@ -81140,10 +82666,46 @@
             "id": 10122,
             "book": "雅各書",
             "range": "2:1–13"
+          },
+          {
+            "day": 133,
+            "id": 73,
+            "book": "創世記",
+            "range": "38"
+          },
+          {
+            "day": 134,
+            "id": 74,
+            "book": "創世記",
+            "range": "39"
+          },
+          {
+            "day": 136,
+            "id": 76,
+            "book": "創世記",
+            "range": "41:1–36"
+          },
+          {
+            "day": 137,
+            "id": 77,
+            "book": "創世記",
+            "range": "41:37–57"
           }
         ],
-        "claim": "創造敘事的受福者包括水族、飛鳥、人和第七日。揀選一家是後續問題。名單限定塞特家系，賜名和賜福卻包括男女。分清列國和單支家譜。創 11:26 暫停後，以旁白和人物所知的差距銜接可 1，保留萬族問題。以西結的飛鳥與芥菜樹蔭可對讀。低加坡里的傳揚未明引列國表。推羅婦人從先後次序說到同桌的碎屑。轉回創 12，分辨一家蒙召與萬族得福。誰受災、誰祝福、誰有家譜。加 3:8「因你」與創 12:3 貼近，「萬國」另比創 18:18、22:18。第 17 章分開賜福以實瑪利與指名以撒。蒙揀選與家中公義，兩個兒子同為後裔和賜給以撒的應許。萬國蒙福與萬國彼此祝福保留不同語態。以撒受祝福，接着以實瑪利十二位族長逐一具名。詩 2 列國可被賜作基業，詩 33 蒙揀選的民屬於上帝。亞 9 的王向列國講和平，賽 56 殿中萬國包括親自前來敬拜的外族人。向萬民作見證、四方召集選民和福音所到之處記念一位女人，三者不可混成一份時間表。福音所向、兩族、揀選先於善惡、祝詞裏的主從關係、萬族得福及拉班獲益分開。羅 9 合讀創 25 和瑪 1。從以掃失去祝福到拒收又收下禮物，以東的後代與王表仍佔整章。不可從隊伍或名字次序單獨推定揀選。信首十二支派的涵義有不同看法。雅 2:5 反問神揀選誰，讓人重新看被羞辱的窮人。",
+        "claim": "創造敘事的受福者包括水族、飛鳥、人和第七日。揀選一家是後續問題。名單限定塞特家系，賜名和賜福卻包括男女。分清列國和單支家譜。創 11:26 暫停後，以旁白和人物所知的差距銜接可 1，保留萬族問題。以西結的飛鳥與芥菜樹蔭可對讀。低加坡里的傳揚未明引列國表。推羅婦人從先後次序說到同桌的碎屑。轉回創 12，分辨一家蒙召與萬族得福。誰受災、誰祝福、誰有家譜。加 3:8「因你」與創 12:3 貼近，「萬國」另比創 18:18、22:18。第 17 章分開賜福以實瑪利與指名以撒。蒙揀選與家中公義，兩個兒子同為後裔和賜給以撒的應許。萬國蒙福與萬國彼此祝福保留不同語態。以撒受祝福，接着以實瑪利十二位族長逐一具名。詩 2 列國可被賜作基業，詩 33 蒙揀選的民屬於上帝。亞 9 的王向列國講和平，賽 56 殿中萬國包括親自前來敬拜的外族人。向萬民作見證、四方召集選民和福音所到之處記念一位女人，三者不可混成一份時間表。福音所向、兩族、揀選先於善惡、祝詞裏的主從關係、萬族得福及拉班獲益分開。羅 9 合讀創 25 和瑪 1。從以掃失去祝福到拒收又收下禮物，以東的後代與王表仍佔整章。不可從隊伍或名字次序單獨推定揀選。信首十二支派的涵義有不同看法。雅 2:5 反問神揀選誰，讓人重新看被羞辱的窮人。法勒斯一家在得 4 成為祝福的語言。波提乏因約瑟蒙福，受託儲糧能否餵飽飢餓的人仍要追問。",
         "revisit": [
+          {
+            "day": 145,
+            "id": 85,
+            "book": "創世記",
+            "range": "45:1–15"
+          },
+          {
+            "day": 150,
+            "id": 90,
+            "book": "創世記",
+            "range": "47:13–31"
+          },
           {
             "day": 151,
             "id": 91,
@@ -81173,6 +82735,18 @@
             "id": 10308,
             "book": "申命記",
             "range": "2"
+          },
+          {
+            "day": 396,
+            "id": 10390,
+            "book": "路得記",
+            "range": "4"
+          },
+          {
+            "day": 399,
+            "id": 10393,
+            "book": "馬太福音",
+            "range": "1:1–17"
           },
           {
             "day": 494,
@@ -81449,10 +83023,40 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
+          },
+          {
+            "day": 132,
+            "id": 72,
+            "book": "創世記",
+            "range": "37:12–36"
+          },
+          {
+            "day": 134,
+            "id": 74,
+            "book": "創世記",
+            "range": "39"
+          },
+          {
+            "day": 135,
+            "id": 75,
+            "book": "創世記",
+            "range": "40"
+          },
+          {
+            "day": 138,
+            "id": 78,
+            "book": "創世記",
+            "range": "創世記 37:23–35、創世記 38:25–26、創世記 39:11–23、創世記 40:14–15、23、創世記 41:39–46"
           }
         ],
-        "claim": "申 5 的昔日奴役與出 16 的糧，從制訂作息者與受供應者兩面看歇工。方舟和蒲草箱同詞，記念的對象有別。可 1:2 的使者措辭見出 23:20。出 23 的使者與施洗約翰按人稱讀，申 5 以曾為奴說明誰能休息。下埃及的家得財，埃及人夏甲反被苦待。創 15 的四百年、出 12 的居地和年數，按希伯來本與不同希臘傳本分查。被拉進門、帶出城和母子在曠野得水各有情境。以後對讀不先定為出埃及預表。彌 6 的行公義放回出埃及的回顧。軍力無法保證得救，在詩 33 延伸到饑荒中的存活。路加山上所談的離去，馬可的贖價和荊棘中下來救人的上帝，要照不同上下文理解。申 15 從自由和欠債說到開手。出 12 的家庭記憶、出 24 的約書與杯中所說的血各有情境。捨命作贖價、頸項脫軛、米甸水井旁的援助，分辨譬喻和具體的脫困。離開拉班、求救、保全性命和帶走底拿，各問誰得脫險、誰還受害。",
+        "claim": "申 5 的昔日奴役與出 16 的糧，從制訂作息者與受供應者兩面看歇工。方舟和蒲草箱同詞，記念的對象有別。可 1:2 的使者措辭見出 23:20。出 23 的使者與施洗約翰按人稱讀，申 5 以曾為奴說明誰能休息。下埃及的家得財，埃及人夏甲反被苦待。創 15 的四百年、出 12 的居地和年數，按希伯來本與不同希臘傳本分查。被拉進門、帶出城和母子在曠野得水各有情境。以後對讀不先定為出埃及預表。彌 6 的行公義放回出埃及的回顧。軍力無法保證得救，在詩 33 延伸到饑荒中的存活。路加山上所談的離去，馬可的贖價和荊棘中下來救人的上帝，要照不同上下文理解。申 15 從自由和欠債說到開手。出 12 的家庭記憶、出 24 的約書與杯中所說的血各有情境。捨命作贖價、頸項脫軛、米甸水井旁的援助，分辨譬喻和具體的脫困。離開拉班、求救、保全性命和帶走底拿，各問誰得脫險、誰還受害。約瑟被販賣、被拘禁、開口求助。日後在埃及為奴的處境不可全由個人故事解釋。",
         "revisit": [
+          {
+            "day": 156,
+            "id": 10155,
+            "book": "出埃及記",
+            "range": "全卷"
+          },
           {
             "day": 157,
             "id": 10156,
@@ -81494,6 +83098,12 @@
             "id": 10174,
             "book": "詩篇",
             "range": "77"
+          },
+          {
+            "day": 178,
+            "id": 10177,
+            "book": "詩篇",
+            "range": "105"
           },
           {
             "day": 182,
@@ -81542,6 +83152,12 @@
             "id": 10329,
             "book": "申命記",
             "range": "17"
+          },
+          {
+            "day": 340,
+            "id": 10336,
+            "book": "申命記",
+            "range": "24"
           },
           {
             "day": 542,
@@ -81866,10 +83482,52 @@
             "id": 10119,
             "book": "雅各書",
             "range": "全卷"
+          },
+          {
+            "day": 131,
+            "id": 71,
+            "book": "創世記",
+            "range": "37:1–11"
+          },
+          {
+            "day": 132,
+            "id": 72,
+            "book": "創世記",
+            "range": "37:12–36"
+          },
+          {
+            "day": 137,
+            "id": 77,
+            "book": "創世記",
+            "range": "41:37–57"
+          },
+          {
+            "day": 139,
+            "id": 79,
+            "book": "創世記",
+            "range": "42:1–24"
           }
         ],
-        "claim": "受造的地、寄居的先祖與被擄後可能的讀者分層。從土而出、歸土、離園、地接血、不能安身、雙手求安慰，先讀清不同原因。土地再有出產，已有居民的迦南要在第 49–50 日再讀。賽 40 安慰經歷被擄的人，結 17 由被帶去到親自栽種。結 12 的行裝屬被擄預告。創 23 的外人需協商墓地，來 11 延至天上的家鄉。抵達時地上早有居民。寄居、分地和得地進度各異，不能把後來讀法或買地手續移到初到之日。寄居者在城門受排擠，在水井爭執中立約，在墓地交接中取得產業。勿把希伯崙和示劍兩次買地混作一宗。送別、驅離和回來安葬有不同主動權。十四次詩篇選讀要分清王朝、被擄和歸回的聲音。為福音撇下田地和家，得來的群體也有迫害。殿門口受欺壓的寄居者與在殿中喜樂的外族人分讀。田產留給誰，逃離猶太的對象，四方召聚所指。迫害中的忍耐不排除離開危險。寄居與作客、井水和結盟、肥土與甘露的兩種譯法、夢見腳下之地、父家與異鄉。回鄉路上的兩座父家、不可過界加害的石堆、購買田地、墓地、本地居民的更替和過境付費。雅 1:1 的散居沒有交代某次遷徙的年份，不把受信者劃入單一流徙事件。",
+        "claim": "受造的地、寄居的先祖與被擄後可能的讀者分層。從土而出、歸土、離園、地接血、不能安身、雙手求安慰，先讀清不同原因。土地再有出產，已有居民的迦南要在第 49–50 日再讀。賽 40 安慰經歷被擄的人，結 17 由被帶去到親自栽種。結 12 的行裝屬被擄預告。創 23 的外人需協商墓地，來 11 延至天上的家鄉。抵達時地上早有居民。寄居、分地和得地進度各異，不能把後來讀法或買地手續移到初到之日。寄居者在城門受排擠，在水井爭執中立約，在墓地交接中取得產業。勿把希伯崙和示劍兩次買地混作一宗。送別、驅離和回來安葬有不同主動權。十四次詩篇選讀要分清王朝、被擄和歸回的聲音。為福音撇下田地和家，得來的群體也有迫害。殿門口受欺壓的寄居者與在殿中喜樂的外族人分讀。田產留給誰，逃離猶太的對象，四方召聚所指。迫害中的忍耐不排除離開危險。寄居與作客、井水和結盟、肥土與甘露的兩種譯法、夢見腳下之地、父家與異鄉。回鄉路上的兩座父家、不可過界加害的石堆、購買田地、墓地、本地居民的更替和過境付費。雅 1:1 的散居沒有交代某次遷徙的年份，不把受信者劃入單一流徙事件。寄居迦南、被帶下埃及、外地買糧。對照約瑟所說受苦的地方與他握有的權力。",
         "revisit": [
+          {
+            "day": 145,
+            "id": 85,
+            "book": "創世記",
+            "range": "45:1–15"
+          },
+          {
+            "day": 148,
+            "id": 88,
+            "book": "創世記",
+            "range": "46:1–27"
+          },
+          {
+            "day": 150,
+            "id": 90,
+            "book": "創世記",
+            "range": "47:13–31"
+          },
           {
             "day": 151,
             "id": 91,
@@ -82319,9 +83977,27 @@
             "id": 10128,
             "book": "雅各書",
             "range": "5:1–12"
+          },
+          {
+            "day": 132,
+            "id": 72,
+            "book": "創世記",
+            "range": "37:12–36"
+          },
+          {
+            "day": 133,
+            "id": 73,
+            "book": "創世記",
+            "range": "38"
+          },
+          {
+            "day": 134,
+            "id": 74,
+            "book": "創世記",
+            "range": "39"
           }
         ],
-        "claim": "創 2:3 是上帝使日子成聖。出、申才向人頒下守日要求。創 3:16 的第三人稱和 4:7 的第二人稱不可互換。出 22 受託照管的律例不能替該隱開脫。追討血、護衛人命與人類行刑權須分清。父輩的過錯不能充作孩子的證據。利 14 分辨復原與進營。摘麥、聖餅及安息日行善涉及不同規定。利 15 的禮儀狀態、利 18 與申 25 的家庭處境、古人傳統與誡命各別。分開食物類別和飯前潔淨。不替同行者捐出報酬。家中的權力和割禮日期分別查核。回去的吩咐沒有給旁觀者處置受傷者的權力。款待不得以犧牲家人為代價。知道責任後須行動，誓約有責任人和範圍，敬畏不能作傷害的許可。創 18 的道路與詩 1 的兩條路交接。書 1 給領袖、申 6 給家戶、申 17 給君王的要求分別閱讀。鹽與祭物、休書與一體、誡命與窮人、抵押的衣裳和婚姻留名各有對象。區分條件、吩咐、爭論和當代應用。申 6 的三項和可 12 的四項，利 19 的鄰舍和寄居者。申 15 的窮人與申 19 的證據責任。父親分產、列祖與西奈、獻柱與禁令、娶姊妹、當日付薪均按各文本所處時間與受眾讀。受託人舉證、供養父母、飲食記憶、婚聘和暴力、潔淨及鄰邦地界。保羅引兩處經文規勸教會。雅 2 連同利 19:15、18 讀愛鄰與審判。4:11 的論斷與 5:4 的追討工價不能互相抵銷。",
+        "claim": "創 2:3 是上帝使日子成聖。出、申才向人頒下守日要求。創 3:16 的第三人稱和 4:7 的第二人稱不可互換。出 22 受託照管的律例不能替該隱開脫。追討血、護衛人命與人類行刑權須分清。父輩的過錯不能充作孩子的證據。利 14 分辨復原與進營。摘麥、聖餅及安息日行善涉及不同規定。利 15 的禮儀狀態、利 18 與申 25 的家庭處境、古人傳統與誡命各別。分開食物類別和飯前潔淨。不替同行者捐出報酬。家中的權力和割禮日期分別查核。回去的吩咐沒有給旁觀者處置受傷者的權力。款待不得以犧牲家人為代價。知道責任後須行動，誓約有責任人和範圍，敬畏不能作傷害的許可。創 18 的道路與詩 1 的兩條路交接。書 1 給領袖、申 6 給家戶、申 17 給君王的要求分別閱讀。鹽與祭物、休書與一體、誡命與窮人、抵押的衣裳和婚姻留名各有對象。區分條件、吩咐、爭論和當代應用。申 6 的三項和可 12 的四項，利 19 的鄰舍和寄居者。申 15 的窮人與申 19 的證據責任。父親分產、列祖與西奈、獻柱與禁令、娶姊妹、當日付薪均按各文本所處時間與受眾讀。受託人舉證、供養父母、飲食記憶、婚聘和暴力、潔淨及鄰邦地界。保羅引兩處經文規勸教會。雅 2 連同利 19:15、18 讀愛鄰與審判。4:11 的論斷與 5:4 的追討工價不能互相抵銷。親屬稱謂與販賣同胞、亡兄留名、拒絕得罪上帝，與後列律法對讀時分辨家族敘事和城門程序。",
         "revisit": [
           {
             "day": 169,
@@ -82514,6 +84190,12 @@
             "id": 10382,
             "book": "士師記",
             "range": "19"
+          },
+          {
+            "day": 396,
+            "id": 10390,
+            "book": "路得記",
+            "range": "4"
           },
           {
             "day": 408,
@@ -82760,9 +84442,15 @@
             "id": 68,
             "book": "創世記",
             "range": "35"
+          },
+          {
+            "day": 130,
+            "id": 10129,
+            "book": "雅各書",
+            "range": "5:13–20"
           }
         ],
-        "claim": "皮衣未敘述獻祭。兩份供物同名，利 2 有穀物，來 11 從信心重讀。太 18 談饒恕，同數字對照報復。創 7 明說留種，創 8 才有獻祭，敘事未述利未程序。祭司察看、人子赦罪、祭司交餅各自處理。可 2:26 保留年代困難。各耳板關於原可供養父母的禮物，不能據以概括獻祭。麥基洗德的祝福和十分之一，分辨希伯來敘事、希臘本列名與來 7 的祭司論證。切開牲畜另參耶 34。燔祭與公綿羊代替兒子。第 12 節先喝止，第 13 節看見羊，誓言另說明聽從的意義。彌 6 談獻長子不構成對創 22 的註釋。來 5 把詩 2:7 與 110:4 並列來談大祭司的任命。把供物用鹽與人人被火醃並讀。賽 53 承擔罪與贖價可能呼應，沒有指名收取贖價者。禱告時饒恕，不用來替犯錯者免責。愛神愛鄰的分量、立約的血、祭物與罪得赦分開說。賽 53:12 在路 22:37 明引，可 15:28 有抄本差別。從贖價到為許多人流血。雅各立石、許願與後來築壇要分段觀察。區分立約後的獻祭同席、示劍的壇、伯特利的石柱與澆酒祭，勿由墓碑反推儀式。",
+        "claim": "皮衣未敘述獻祭。兩份供物同名，利 2 有穀物，來 11 從信心重讀。太 18 談饒恕，同數字對照報復。創 7 明說留種，創 8 才有獻祭，敘事未述利未程序。祭司察看、人子赦罪、祭司交餅各自處理。可 2:26 保留年代困難。各耳板關於原可供養父母的禮物，不能據以概括獻祭。麥基洗德的祝福和十分之一，分辨希伯來敘事、希臘本列名與來 7 的祭司論證。切開牲畜另參耶 34。燔祭與公綿羊代替兒子。第 12 節先喝止，第 13 節看見羊，誓言另說明聽從的意義。彌 6 談獻長子不構成對創 22 的註釋。來 5 把詩 2:7 與 110:4 並列來談大祭司的任命。把供物用鹽與人人被火醃並讀。賽 53 承擔罪與贖價可能呼應，沒有指名收取贖價者。禱告時饒恕，不用來替犯錯者免責。愛神愛鄰的分量、立約的血、祭物與罪得赦分開說。賽 53:12 在路 22:37 明引，可 15:28 有抄本差別。從贖價到為許多人流血。雅各立石、許願與後來築壇要分段觀察。區分立約後的獻祭同席、示劍的壇、伯特利的石柱與澆酒祭，勿由墓碑反推儀式。求醫治、赦免與使人回轉，各有動詞和人稱。雅 5:20 的靈魂與遮蓋的罪，古抄本和解釋均有差異。",
         "revisit": [
           {
             "day": 148,
@@ -82865,6 +84553,12 @@
             "id": 10252,
             "book": "希伯來書",
             "range": "12:18–29"
+          },
+          {
+            "day": 259,
+            "id": 10257,
+            "book": "利未記",
+            "range": "19"
           },
           {
             "day": 264,
@@ -83165,15 +84859,33 @@
             "id": 70,
             "book": "創世記",
             "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29"
-          }
-        ],
-        "claim": "創 1:31–2:3 與出 39:32、43 和 40:33 共享語序，但祝福的時點和受者不同。守通往樹的路與在施恩座兩端展翅各有場景。亞述王宮守衛像不能還原基路伯。創 9:27 帳棚主語有爭議。瑪 3 主入殿，可 1 組合引文並未引入全段場景。諸天與幔子裂開屬同卷呼應。挪伯餅的規定另讀利 24。海面上的經過可與約伯的話並讀。單憑「是我」不能斷定直接引用神名。示劍的顯現和築壇、回到舊壇、帳棚門口的顯現各按場景讀。上帝與在曠野長大的兒子同在，外族君王也見證上帝與父親同在。代下 3:1 另述建殿地點。詩集的應答形式未能證實特定儀式。太 21 問殿中孩子的讚美，詩 29 有天上宮殿與地上敬拜兩種讀法。雲彩中的聲音、進殿察看、行動與先知引語，詩 118 殿中的祝福與房角石。馬可和約翰的次序分讀。從銀庫對面到聖殿對面。拆殿的見證，幔裂的審判與通路兩讀。分辨百夫長與讀者可見的範圍。坐在右邊仍同工，天與幔裂開，王稱見同在，雅各醒來知道而仍上路。約 1 的人子與梯子意象。上帝鑒察，兩營、兩次見面和伯特利再顯現。雅各說看見哥哥的面像見上帝的面，是蒙接納之比。",
-        "revisit": [
+          },
           {
             "day": 134,
             "id": 74,
             "book": "創世記",
             "range": "39"
+          },
+          {
+            "day": 135,
+            "id": 75,
+            "book": "創世記",
+            "range": "40"
+          },
+          {
+            "day": 138,
+            "id": 78,
+            "book": "創世記",
+            "range": "創世記 37:23–35、創世記 38:25–26、創世記 39:11–23、創世記 40:14–15、23、創世記 41:39–46"
+          }
+        ],
+        "claim": "創 1:31–2:3 與出 39:32、43 和 40:33 共享語序，但祝福的時點和受者不同。守通往樹的路與在施恩座兩端展翅各有場景。亞述王宮守衛像不能還原基路伯。創 9:27 帳棚主語有爭議。瑪 3 主入殿，可 1 組合引文並未引入全段場景。諸天與幔子裂開屬同卷呼應。挪伯餅的規定另讀利 24。海面上的經過可與約伯的話並讀。單憑「是我」不能斷定直接引用神名。示劍的顯現和築壇、回到舊壇、帳棚門口的顯現各按場景讀。上帝與在曠野長大的兒子同在，外族君王也見證上帝與父親同在。代下 3:1 另述建殿地點。詩集的應答形式未能證實特定儀式。太 21 問殿中孩子的讚美，詩 29 有天上宮殿與地上敬拜兩種讀法。雲彩中的聲音、進殿察看、行動與先知引語，詩 118 殿中的祝福與房角石。馬可和約翰的次序分讀。從銀庫對面到聖殿對面。拆殿的見證，幔裂的審判與通路兩讀。分辨百夫長與讀者可見的範圍。坐在右邊仍同工，天與幔裂開，王稱見同在，雅各醒來知道而仍上路。約 1 的人子與梯子意象。上帝鑒察，兩營、兩次見面和伯特利再顯現。雅各說看見哥哥的面像見上帝的面，是蒙接納之比。耶和華與他同在，在被買和入獄之後各有敘述。重讀羅 8 保留哀歌的呼求。",
+        "revisit": [
+          {
+            "day": 178,
+            "id": 10177,
+            "book": "詩篇",
+            "range": "105"
           },
           {
             "day": 209,
@@ -83272,10 +84984,22 @@
             "range": "3、4"
           },
           {
+            "day": 868,
+            "id": 10854,
+            "book": "詩篇",
+            "range": "44"
+          },
+          {
             "day": 1070,
             "id": 11070,
             "book": "詩篇",
             "range": "118"
+          },
+          {
+            "day": 1162,
+            "id": 11162,
+            "book": "使徒行傳",
+            "range": "7:1–29"
           },
           {
             "day": 1212,
@@ -83288,6 +85012,12 @@
             "id": 11216,
             "book": "約翰福音",
             "range": "2:13–25"
+          },
+          {
+            "day": 1290,
+            "id": 11292,
+            "book": "羅馬書",
+            "range": "8:18–39"
           }
         ],
         "question": "核對雲彩充滿與進入限制，勿逐件配對。"
@@ -83600,10 +85330,58 @@
             "id": 10122,
             "book": "雅各書",
             "range": "2:1–13"
+          },
+          {
+            "day": 131,
+            "id": 71,
+            "book": "創世記",
+            "range": "37:1–11"
+          },
+          {
+            "day": 135,
+            "id": 75,
+            "book": "創世記",
+            "range": "40"
+          },
+          {
+            "day": 136,
+            "id": 76,
+            "book": "創世記",
+            "range": "41:1–36"
+          },
+          {
+            "day": 137,
+            "id": 77,
+            "book": "創世記",
+            "range": "41:37–57"
+          },
+          {
+            "day": 138,
+            "id": 78,
+            "book": "創世記",
+            "range": "創世記 37:23–35、創世記 38:25–26、創世記 39:11–23、創世記 40:14–15、23、創世記 41:39–46"
+          },
+          {
+            "day": 139,
+            "id": 79,
+            "book": "創世記",
+            "range": "42:1–24"
           }
         ],
-        "claim": "光體與人受命管理，動詞、對象有別。古代君王作背景。向女人描述支配、拉麥自行誇說報復與任意娶妻，三者都未獲授權。創 6 的君王說仍為假說。寧錄、巴別工程和王國須分開。可 1 好消息由旁白轉到耶穌宣講。國近的宣告先於回應。神國的奧祕、撒種、收成和鳥蔭按語境辨別。希律黨人身分有待細辨。兩席的命令與交付各有後果。王權記憶和彼得實際所言分開。法老、撒冷王及所多瑪王的發言不同。創 17:16 君王出於撒拉或孩子，分列希伯來代詞和希臘中性代詞。先知的代求和外族君王的責問並存。要求起誓的人同樣要面對井被奪的爭議。上帝立王、把尊榮賜人、坐在眾水以上。戰馬無法保證得救。啟 2:27 的治理沿希臘本用詞。神國帶着能力來臨，孩子和富人，大衛之子與受苦的人子。求位者先受服事，凱撒所能要求的有限。誰坐在右邊，誰被授權。希律、彼拉多的責任及士兵嘲弄王號，王的救贖放回人子交命。右邊、抱孩童、爭先和兄弟的長幼，另看王對寄居者的權力。父親不能立兩人互作主人。長幼和主僕稱呼翻轉，應許的君王與以東諸王先後，名單沒有明言繼承方式。亞述儀式劍只作對照。雅 2:5 的承受國度與聚會中的窮人有關。第 8 節「君王的律法」所指須看愛鄰的引文。",
+        "claim": "光體與人受命管理，動詞、對象有別。古代君王作背景。向女人描述支配、拉麥自行誇說報復與任意娶妻，三者都未獲授權。創 6 的君王說仍為假說。寧錄、巴別工程和王國須分開。可 1 好消息由旁白轉到耶穌宣講。國近的宣告先於回應。神國的奧祕、撒種、收成和鳥蔭按語境辨別。希律黨人身分有待細辨。兩席的命令與交付各有後果。王權記憶和彼得實際所言分開。法老、撒冷王及所多瑪王的發言不同。創 17:16 君王出於撒拉或孩子，分列希伯來代詞和希臘中性代詞。先知的代求和外族君王的責問並存。要求起誓的人同樣要面對井被奪的爭議。上帝立王、把尊榮賜人、坐在眾水以上。戰馬無法保證得救。啟 2:27 的治理沿希臘本用詞。神國帶着能力來臨，孩子和富人，大衛之子與受苦的人子。求位者先受服事，凱撒所能要求的有限。誰坐在右邊，誰被授權。希律、彼拉多的責任及士兵嘲弄王號，王的救贖放回人子交命。右邊、抱孩童、爭先和兄弟的長幼，另看王對寄居者的權力。父親不能立兩人互作主人。長幼和主僕稱呼翻轉，應許的君王與以東諸王先後，名單沒有明言繼承方式。亞述儀式劍只作對照。雅 2:5 的承受國度與聚會中的窮人有關。第 8 節「君王的律法」所指須看愛鄰的引文。少年夢中沒有王位一詞，哥哥先談統治。王的印戒、糧倉、拘禁權在危機中的用途尚要細察。",
         "revisit": [
+          {
+            "day": 145,
+            "id": 85,
+            "book": "創世記",
+            "range": "45:1–15"
+          },
+          {
+            "day": 150,
+            "id": 90,
+            "book": "創世記",
+            "range": "47:13–31"
+          },
           {
             "day": 178,
             "id": 10177,
@@ -83681,6 +85459,12 @@
             "id": 10548,
             "book": "歷代志上",
             "range": "5"
+          },
+          {
+            "day": 1030,
+            "id": 11024,
+            "book": "以斯帖記",
+            "range": "8"
           },
           {
             "day": 1065,
@@ -84011,10 +85795,46 @@
             "id": 10128,
             "book": "雅各書",
             "range": "5:1–12"
+          },
+          {
+            "day": 130,
+            "id": 10129,
+            "book": "雅各書",
+            "range": "5:13–20"
+          },
+          {
+            "day": 133,
+            "id": 73,
+            "book": "創世記",
+            "range": "38"
+          },
+          {
+            "day": 134,
+            "id": 74,
+            "book": "創世記",
+            "range": "39"
+          },
+          {
+            "day": 136,
+            "id": 76,
+            "book": "創世記",
+            "range": "41:1–36"
+          },
+          {
+            "day": 139,
+            "id": 79,
+            "book": "創世記",
+            "range": "42:1–24"
           }
         ],
-        "claim": "上帝聽見血的呼聲，也觀看敗壞的地。約壹從捨命談到財物。此時還未研讀先知書。賽 54 安慰錫安，結 18 問父子罪責，瑪 3 潔淨審判，賽 40 安慰耶路撒冷。賽 42 先看僕人，賽 58 禁食和工人，賽 6 命令與希臘譯本不同，珥 3 是列國受審。約翰責備希律。民 27 是領袖交接，賽 29 有直接引文，賽 35、耶 5、結 12 分辨語詞與處境。牧人爭執、盟友份額和夏甲苦楚顯出不同人能作決定的餘地。留待 18:19 讀公義。耶 29、結 16 和詩 105 以不同處境談全城、窮人和寄居者。不能以代禱取代追究責任。創 18:19 和詩 33:5 同序並列公義和公正，一處託付家人實行，一處說耶和華所喜愛。彌 6:8 在追述拯救後強調行義。聽祂呼應摩西，蟲火回到賽 66，亞 9 論和平，賽 56、耶 7 同置。葡萄園之歌問公義，園戶比喻問拒絕。寡婦、窮人、逃難者和偽證的對象。制度和個別行為分辨，不能把責任轉到猶太民族。瑪拉基對兩族的話，失權者的聲音，正直作證、剋扣與工錢呼喊各有語境。何 12 從角力、哭泣轉向慈愛、公平和天平。伸冤和濟敵並列，保留不由受害者決定的事。從探望、座位、吃穿到欠薪。申 24 工人可以呼求，雅 5 連工價也在呼叫。忍耐的勸告須辨收信人。",
+        "claim": "上帝聽見血的呼聲，也觀看敗壞的地。約壹從捨命談到財物。此時還未研讀先知書。賽 54 安慰錫安，結 18 問父子罪責，瑪 3 潔淨審判，賽 40 安慰耶路撒冷。賽 42 先看僕人，賽 58 禁食和工人，賽 6 命令與希臘譯本不同，珥 3 是列國受審。約翰責備希律。民 27 是領袖交接，賽 29 有直接引文，賽 35、耶 5、結 12 分辨語詞與處境。牧人爭執、盟友份額和夏甲苦楚顯出不同人能作決定的餘地。留待 18:19 讀公義。耶 29、結 16 和詩 105 以不同處境談全城、窮人和寄居者。不能以代禱取代追究責任。創 18:19 和詩 33:5 同序並列公義和公正，一處託付家人實行，一處說耶和華所喜愛。彌 6:8 在追述拯救後強調行義。聽祂呼應摩西，蟲火回到賽 66，亞 9 論和平，賽 56、耶 7 同置。葡萄園之歌問公義，園戶比喻問拒絕。寡婦、窮人、逃難者和偽證的對象。制度和個別行為分辨，不能把責任轉到猶太民族。瑪拉基對兩族的話，失權者的聲音，正直作證、剋扣與工錢呼喊各有語境。何 12 從角力、哭泣轉向慈愛、公平和天平。伸冤和濟敵並列，保留不由受害者決定的事。從探望、座位、吃穿到欠薪。申 24 工人可以呼求，雅 5 連工價也在呼叫。忍耐的勸告須辨收信人。先知的宣告與禱告處境不同。等候、受威脅和買糧者各有需要，須追問制度與個人責任。",
         "revisit": [
+          {
+            "day": 150,
+            "id": 90,
+            "book": "創世記",
+            "range": "47:13–31"
+          },
           {
             "day": 178,
             "id": 10177,
@@ -84064,6 +85884,12 @@
             "range": "24"
           },
           {
+            "day": 341,
+            "id": 10337,
+            "book": "申命記",
+            "range": "25"
+          },
+          {
             "day": 348,
             "id": 10344,
             "book": "申命記",
@@ -84098,6 +85924,24 @@
             "id": 10605,
             "book": "箴言",
             "range": "25、26"
+          },
+          {
+            "day": 638,
+            "id": 10627,
+            "book": "列王紀上",
+            "range": "17"
+          },
+          {
+            "day": 639,
+            "id": 10628,
+            "book": "列王紀上",
+            "range": "18:1–19"
+          },
+          {
+            "day": 640,
+            "id": 10629,
+            "book": "列王紀上",
+            "range": "18:20–46"
           },
           {
             "day": 736,
@@ -84194,6 +86038,12 @@
             "id": 31057,
             "book": "瑪拉基書",
             "range": "1、2"
+          },
+          {
+            "day": 1084,
+            "id": 11084,
+            "book": "路加福音",
+            "range": "4:1–30"
           },
           {
             "day": 1146,
@@ -84518,10 +86368,46 @@
             "id": 10128,
             "book": "雅各書",
             "range": "5:1–12"
+          },
+          {
+            "day": 134,
+            "id": 74,
+            "book": "創世記",
+            "range": "39"
+          },
+          {
+            "day": 135,
+            "id": 75,
+            "book": "創世記",
+            "range": "40"
+          },
+          {
+            "day": 136,
+            "id": 76,
+            "book": "創世記",
+            "range": "41:1–36"
+          },
+          {
+            "day": 137,
+            "id": 77,
+            "book": "創世記",
+            "range": "41:37–57"
+          },
+          {
+            "day": 138,
+            "id": 78,
+            "book": "創世記",
+            "range": "創世記 37:23–35、創世記 38:25–26、創世記 39:11–23、創世記 40:14–15、23、創世記 41:39–46"
           }
         ],
-        "claim": "死亡警告、知善惡、歸土、樹受阻及家譜死訊逐步相連。來 11 不以死法衡量信心。死者並非可據以比較罪責。家譜不同版本的死亡句改變敘事節奏。受試探和風暴不等同失去眷顧。逃離捆綁與能夠回家須分清。死訊傳來的時序、先知被殺、約伯無法察覺經過、安葬撒拉的協商各有其聲音。年老無子和衰老後聽見應許，保留當事人的疑問。不可對其他家庭預定日期。有人從災難存活仍要面對傷害。失去親人、哀哭、辦理安葬和付足價可以同時存在。一同安葬與和好須分辨。詩 1、73 的順利和失腳互問，不能憑收成與饑荒判斷人的品行。眾生歸塵、父親為孩子求助、迫害與跟隨、杯和洗、病者自己表達所求及復活後未知的事。冬天的禱告、客西馬尼的憂傷、哀歌的呼求、安葬的目光及墓前害怕。復活消息不抹去哀傷。母親的何必、生命的重量、失落與威脅、失寵與不育不由旁人判決。得勝者跛行，無言者遭遇、奶媽與母親的安葬、父親墓前的兩子。哀傷不是祝福的反面。雅 1 求智慧，雅 3 要看生活結出甚麼。雅 5 談約伯的堅忍，保留他在伯 3 的哀訴。",
+        "claim": "死亡警告、知善惡、歸土、樹受阻及家譜死訊逐步相連。來 11 不以死法衡量信心。死者並非可據以比較罪責。家譜不同版本的死亡句改變敘事節奏。受試探和風暴不等同失去眷顧。逃離捆綁與能夠回家須分清。死訊傳來的時序、先知被殺、約伯無法察覺經過、安葬撒拉的協商各有其聲音。年老無子和衰老後聽見應許，保留當事人的疑問。不可對其他家庭預定日期。有人從災難存活仍要面對傷害。失去親人、哀哭、辦理安葬和付足價可以同時存在。一同安葬與和好須分辨。詩 1、73 的順利和失腳互問，不能憑收成與饑荒判斷人的品行。眾生歸塵、父親為孩子求助、迫害與跟隨、杯和洗、病者自己表達所求及復活後未知的事。冬天的禱告、客西馬尼的憂傷、哀歌的呼求、安葬的目光及墓前害怕。復活消息不抹去哀傷。母親的何必、生命的重量、失落與威脅、失寵與不育不由旁人判決。得勝者跛行，無言者遭遇、奶媽與母親的安葬、父親墓前的兩子。哀傷不是祝福的反面。雅 1 求智慧，雅 3 要看生活結出甚麼。雅 5 談約伯的堅忍，保留他在伯 3 的哀訴。從受託到申訴，從夢的解釋到可更改的方案，受苦與結果子的地方相同。",
         "revisit": [
+          {
+            "day": 150,
+            "id": 90,
+            "book": "創世記",
+            "range": "47:13–31"
+          },
           {
             "day": 151,
             "id": 91,
@@ -84611,6 +86497,12 @@
             "id": 10579,
             "book": "箴言",
             "range": "3"
+          },
+          {
+            "day": 591,
+            "id": 10582,
+            "book": "箴言",
+            "range": "6"
           },
           {
             "day": 616,
@@ -85043,16 +86935,22 @@
             "id": 10126,
             "book": "雅各書",
             "range": "4:1–10"
-          }
-        ],
-        "claim": "詩 148 的天上與地上同聲讚美。第 3 日等候禱告屬應用。給孩子起名後轉向求告。詩 11 和創 6 都有所看見的暴力，基於此為戰亂代禱是今日應用。感恩不排除哀悼。挪亞獻祭後，敘述者寫上帝心裏的話。馬可未寫清早禱告內容。詩 107、拿 1 與門徒的不同反應，詩 66 親自述說。禱告與安靜，嘴唇和心，詩 107 的稱謝與門徒疑問並讀。初次築壇、回到舊壇、詢問、夏甲稱呼和父親代求寫出不同回應。為城求情、為受牽連者代求、寄居地求告與井旁的請求分開。稱謝上帝和請求家人決定都要讀完。家人祝詞、代求、詩集以教導開啟、群體禱告、受造世界的聲音、七次雷聲與新歌。保留未獲安慰的哀求。詩 104 的首尾自勉，父親求助，兩次呼喊，和散那與萬國禱告的殿。把移山放回客西馬尼的祈求旁。長禱告需要察看家產去向，冬天遇險可求，阿爸父的呼喊和詩 22 開頭不可代為消解。祈求、冒稱蒙助、失聲哀哭、立石和許願、稱謝後仍有所求。兩隊是部署也是感恩的見證。求救、與上帝面對面、立柱和哀哭前後相連，晚期飲食條例另辨。求智慧、勒住舌頭、頌讚和妄求同屬一封信。結尾留意禱告的主語。",
-        "revisit": [
+          },
           {
             "day": 130,
             "id": 10129,
             "book": "雅各書",
             "range": "5:13–20"
           },
+          {
+            "day": 138,
+            "id": 78,
+            "book": "創世記",
+            "range": "創世記 37:23–35、創世記 38:25–26、創世記 39:11–23、創世記 40:14–15、23、創世記 41:39–46"
+          }
+        ],
+        "claim": "詩 148 的天上與地上同聲讚美。第 3 日等候禱告屬應用。給孩子起名後轉向求告。詩 11 和創 6 都有所看見的暴力，基於此為戰亂代禱是今日應用。感恩不排除哀悼。挪亞獻祭後，敘述者寫上帝心裏的話。馬可未寫清早禱告內容。詩 107、拿 1 與門徒的不同反應，詩 66 親自述說。禱告與安靜，嘴唇和心，詩 107 的稱謝與門徒疑問並讀。初次築壇、回到舊壇、詢問、夏甲稱呼和父親代求寫出不同回應。為城求情、為受牽連者代求、寄居地求告與井旁的請求分開。稱謝上帝和請求家人決定都要讀完。家人祝詞、代求、詩集以教導開啟、群體禱告、受造世界的聲音、七次雷聲與新歌。保留未獲安慰的哀求。詩 104 的首尾自勉，父親求助，兩次呼喊，和散那與萬國禱告的殿。把移山放回客西馬尼的祈求旁。長禱告需要察看家產去向，冬天遇險可求，阿爸父的呼喊和詩 22 開頭不可代為消解。祈求、冒稱蒙助、失聲哀哭、立石和許願、稱謝後仍有所求。兩隊是部署也是感恩的見證。求救、與上帝面對面、立柱和哀哭前後相連，晚期飲食條例另辨。求智慧、勒住舌頭、頌讚和妄求同屬一封信。結尾留意禱告的主語。長老來代求，全體彼此代求。詩 44:22 下一節仍在呼求，保羅引此詩論與基督的愛不能隔絕。",
+        "revisit": [
           {
             "day": 148,
             "id": 88,
@@ -85108,6 +87006,18 @@
             "range": "23、24"
           },
           {
+            "day": 638,
+            "id": 10627,
+            "book": "列王紀上",
+            "range": "17"
+          },
+          {
+            "day": 640,
+            "id": 10629,
+            "book": "列王紀上",
+            "range": "18:20–46"
+          },
+          {
             "day": 736,
             "id": 10722,
             "book": "何西阿書",
@@ -85118,6 +87028,12 @@
             "id": 10726,
             "book": "約拿書",
             "range": "1"
+          },
+          {
+            "day": 868,
+            "id": 10854,
+            "book": "詩篇",
+            "range": "44"
           },
           {
             "day": 879,
@@ -85154,6 +87070,12 @@
             "id": 11291,
             "book": "羅馬書",
             "range": "8:1–17"
+          },
+          {
+            "day": 1290,
+            "id": 11292,
+            "book": "羅馬書",
+            "range": "8:18–39"
           },
           {
             "day": 1443,
@@ -85322,9 +87244,15 @@
             "id": 10100,
             "book": "馬可福音",
             "range": "馬可福音 1:9–15、馬可福音 8:27–38、馬可福音 9:2–10、馬可福音 15:33–41、馬可福音 16:1–8"
+          },
+          {
+            "day": 133,
+            "id": 73,
+            "book": "創世記",
+            "range": "38"
           }
         ],
-        "claim": "先有蛇與女人雙方後裔的敵意。啟 12 的古蛇、男孩子與群體及羅 16 的腳下得勝是後來重讀，猶太譯述是接收史。卷題、福音起頭、天上聲音與彼得稱認有不同聽眾。天上、污靈和門徒的聲音不同，認出身分未必跟隨。牧人供應、海上臨在和耳朵開通可與以色列經書對讀。認信須聽受苦預告。按希伯來書的祭司論和路 1 的應許呼應分讀。三位來客不作逐一對號。詩 2 的王與聖僕耶穌，詩 8 的世人與來 2 受苦者。考察使徒和書信怎樣引用，沒有從「人之子」直接推作稱號。山上聽見愛子，大衛之子與國度，愛子被殺。誰在稱呼、哪裏由敘事者解明要分辨。詩 110 兩個主、但 7 雲中來的那一位及祭司所問，對照彼拉多問王號。受審時的宣告與長結語的右邊。彼得宣認以後，路途及十架仍要充實稱號的內容。",
+        "claim": "先有蛇與女人雙方後裔的敵意。啟 12 的古蛇、男孩子與群體及羅 16 的腳下得勝是後來重讀，猶太譯述是接收史。卷題、福音起頭、天上聲音與彼得稱認有不同聽眾。天上、污靈和門徒的聲音不同，認出身分未必跟隨。牧人供應、海上臨在和耳朵開通可與以色列經書對讀。認信須聽受苦預告。按希伯來書的祭司論和路 1 的應許呼應分讀。三位來客不作逐一對號。詩 2 的王與聖僕耶穌，詩 8 的世人與來 2 受苦者。考察使徒和書信怎樣引用，沒有從「人之子」直接推作稱號。山上聽見愛子，大衛之子與國度，愛子被殺。誰在稱呼、哪裏由敘事者解明要分辨。詩 110 兩個主、但 7 雲中來的那一位及祭司所問，對照彼拉多問王號。受審時的宣告與長結語的右邊。彼得宣認以後，路途及十架仍要充實稱號的內容。馬太在家譜中記她瑪和兩個兒子，原故事重點在猶大承認失責。",
         "revisit": [
           {
             "day": 198,
@@ -85355,6 +87283,18 @@
             "id": 10297,
             "book": "民數記",
             "range": "27"
+          },
+          {
+            "day": 396,
+            "id": 10390,
+            "book": "路得記",
+            "range": "4"
+          },
+          {
+            "day": 399,
+            "id": 10393,
+            "book": "馬太福音",
+            "range": "1:1–17"
           },
           {
             "day": 449,
@@ -85751,16 +87691,28 @@
             "id": 10128,
             "book": "雅各書",
             "range": "5:1–12"
-          }
-        ],
-        "claim": "約 1:1–5、14 呼應創造開首，道已存在並成肉身。羔羊的血、新約的中保、為我們捨命各有語境。腓 2 賜名是主題比較，彼前 3 明說相應，可 1 則合用引文。愛子受洗與試探，人子赦罪且作安息日的主。門徒問風海聽誰，低加坡里的人親口傳揚。兩聲女兒、兩次分餅與渡海、誰在潔淨食物、外邦婦人和彼得的話，按敘事各有分量。來 7 王兼祭司的比較、加 3 基督與外邦人得福、路 1 天使對馬利亞的話各有對象。沒有顧惜自己的兒子是保羅的措辭。井旁求水在約 4 轉到生命的恩賜，不能由婚事推演。徒 4 引詩 2:1–2，太 21 引詩 8:2。可 4 止風與詩 29 有權柄的主題關係，未認定引用。來 1 引詩 104 對照使者與兒子。可 9 到 12 從聽祂到拒絕兒子，相鄰兩個請求照見跟隨。權柄與不知道那時辰、安葬前受膏、遞餅、交出自己，從我是到這人，復活的是被釘的那一位。同工、捨命與復活。約 1:51 談使者在人子身上來往，保留創 28 離鄉者的應許。各耳板爭論中耶穌論及供養父母，勿把兩個女兒當作違背誡命的例子。從僕人的上款、榮耀的主，到等候主來，注意不同位置的聽者。",
-        "revisit": [
+          },
           {
             "day": 130,
             "id": 10129,
             "book": "雅各書",
             "range": "5:13–20"
           },
+          {
+            "day": 135,
+            "id": 75,
+            "book": "創世記",
+            "range": "40"
+          },
+          {
+            "day": 138,
+            "id": 78,
+            "book": "創世記",
+            "range": "創世記 37:23–35、創世記 38:25–26、創世記 39:11–23、創世記 40:14–15、23、創世記 41:39–46"
+          }
+        ],
+        "claim": "約 1:1–5、14 呼應創造開首，道已存在並成肉身。羔羊的血、新約的中保、為我們捨命各有語境。腓 2 賜名是主題比較，彼前 3 明說相應，可 1 則合用引文。愛子受洗與試探，人子赦罪且作安息日的主。門徒問風海聽誰，低加坡里的人親口傳揚。兩聲女兒、兩次分餅與渡海、誰在潔淨食物、外邦婦人和彼得的話，按敘事各有分量。來 7 王兼祭司的比較、加 3 基督與外邦人得福、路 1 天使對馬利亞的話各有對象。沒有顧惜自己的兒子是保羅的措辭。井旁求水在約 4 轉到生命的恩賜，不能由婚事推演。徒 4 引詩 2:1–2，太 21 引詩 8:2。可 4 止風與詩 29 有權柄的主題關係，未認定引用。來 1 引詩 104 對照使者與兒子。可 9 到 12 從聽祂到拒絕兒子，相鄰兩個請求照見跟隨。權柄與不知道那時辰、安葬前受膏、遞餅、交出自己，從我是到這人，復活的是被釘的那一位。同工、捨命與復活。約 1:51 談使者在人子身上來往，保留創 28 離鄉者的應許。各耳板爭論中耶穌論及供養父母，勿把兩個女兒當作違背誡命的例子。從僕人的上款、榮耀的主，到等候主來，注意不同位置的聽者。路 4 談撒勒法的寡婦，路 23 回應受刑者求記念。羅 8 在患難中談基督的愛。",
+        "revisit": [
           {
             "day": 197,
             "id": 10196,
@@ -85882,10 +87834,22 @@
             "range": "3"
           },
           {
+            "day": 1084,
+            "id": 11084,
+            "book": "路加福音",
+            "range": "4:1–30"
+          },
+          {
             "day": 1093,
             "id": 11093,
             "book": "路加福音",
             "range": "8:26–56"
+          },
+          {
+            "day": 1147,
+            "id": 11147,
+            "book": "路加福音",
+            "range": "23:26–43"
           },
           {
             "day": 1149,
@@ -86132,9 +88096,15 @@
             "id": 10100,
             "book": "馬可福音",
             "range": "馬可福音 1:9–15、馬可福音 8:27–38、馬可福音 9:2–10、馬可福音 15:33–41、馬可福音 16:1–8"
+          },
+          {
+            "day": 135,
+            "id": 75,
+            "book": "創世記",
+            "range": "40"
           }
         ],
-        "claim": "來 12:24、約壹 3:16 從灑血和捨命談耶穌，創 3 的皮衣沒有明說是十字架預表。復活敘事仍待主讀。彼前 3 談洗禮以基督復活為據。可 8 先記下稱認後的爭議。裂開的幔子為後讀線索。新郎被帶走、商議除掉和出賣的預敘，未先定比喻每項意思。施洗約翰之死與彼拉多留待比較。人子受難與復活分辨三天後和第三天。羅 4 回述能使死人活過來的上帝。加 3 說基督承擔詛咒，各有進路。來 11 談上帝能使人復活，羅 8:32–34 卻指基督已死而復活，慎分事件和呼應。徒 13:33–34 的宣講、來 2:9 的受死得榮與林前 15:25–28 死亡作最後仇敵，論證分列。三次預告逐步具體，捨命和被交付各有主語。園戶的盤算與被棄的石頭相對，勿把比喻逐字搬成事件。頭上膏抹預備安葬，同席與約定，審問和罪牌，再看左右位置、分衣和哀問。被動復活形式與顯現名單各有功用。區分第 8 節止讀、短結語及長結語。馬利亞和兩位門徒的報信遇拒，與路 24、約 20 同讀。",
+        "claim": "來 12:24、約壹 3:16 從灑血和捨命談耶穌，創 3 的皮衣沒有明說是十字架預表。復活敘事仍待主讀。彼前 3 談洗禮以基督復活為據。可 8 先記下稱認後的爭議。裂開的幔子為後讀線索。新郎被帶走、商議除掉和出賣的預敘，未先定比喻每項意思。施洗約翰之死與彼拉多留待比較。人子受難與復活分辨三天後和第三天。羅 4 回述能使死人活過來的上帝。加 3 說基督承擔詛咒，各有進路。來 11 談上帝能使人復活，羅 8:32–34 卻指基督已死而復活，慎分事件和呼應。徒 13:33–34 的宣講、來 2:9 的受死得榮與林前 15:25–28 死亡作最後仇敵，論證分列。三次預告逐步具體，捨命和被交付各有主語。園戶的盤算與被棄的石頭相對，勿把比喻逐字搬成事件。頭上膏抹預備安葬，同席與約定，審問和罪牌，再看左右位置、分衣和哀問。被動復活形式與顯現名單各有功用。區分第 8 節止讀、短結語及長結語。馬利亞和兩位門徒的報信遇拒，與路 24、約 20 同讀。路 23 求記念與約瑟所求相近，理由、求助對象和回答不同。不能因此斷為直接引用。",
         "revisit": [
           {
             "day": 199,
@@ -86189,6 +88159,12 @@
             "id": 10542,
             "book": "馬太福音",
             "range": "28:1–10"
+          },
+          {
+            "day": 1147,
+            "id": 11147,
+            "book": "路加福音",
+            "range": "23:26–43"
           },
           {
             "day": 1149,
@@ -86375,21 +88351,21 @@
             "id": 10126,
             "book": "雅各書",
             "range": "4:1–10"
-          }
-        ],
-        "claim": "創 1:2 風與靈按搭配、處境考慮。1:26 的複數不足以單獨證明三一。創 6:3 我的靈與罕見動詞連用，三譯正文皆用住，尚不足以建立內住的整套教義。創 8:1 風與水退有關。約旦河與五旬節各待正文。聖靈催促和撒但試探不同。褻瀆警告要讀 3:30 的控告。加 3:14 明說因信領受聖靈，屬保羅申論外邦人得福的語境。加 4 的按聖靈生與徒 11 同得恩賜。彼得重述的同行者與聖靈吩咐分開查。徒 4:31 的聖靈充滿與放膽講道。詩 33:6 口中的氣先按詩句平行處理，與詩 104:29–30 另比。詩 104 的牠們的氣和你的靈同詞異詞尾。先辨賜生命和地面更新，再考察聖靈論。大衛被聖靈感動、受審時賜話、羅 8 和加 4 呼叫阿爸父，主語逐段辨明。聖靈在約旦河降下並催往曠野，長結語列方言等記號，沒有為所有人列一張必備清單。雅 4:5 的靈可作主語或賓語。另有文本異讀，這一節不能單獨決定「靈」所指。",
-        "revisit": [
-          {
-            "day": 130,
-            "id": 10129,
-            "book": "雅各書",
-            "range": "5:13–20"
           },
           {
             "day": 137,
             "id": 77,
             "book": "創世記",
             "range": "41:37–57"
+          }
+        ],
+        "claim": "創 1:2 風與靈按搭配、處境考慮。1:26 的複數不足以單獨證明三一。創 6:3 我的靈與罕見動詞連用，三譯正文皆用住，尚不足以建立內住的整套教義。創 8:1 風與水退有關。約旦河與五旬節各待正文。聖靈催促和撒但試探不同。褻瀆警告要讀 3:30 的控告。加 3:14 明說因信領受聖靈，屬保羅申論外邦人得福的語境。加 4 的按聖靈生與徒 11 同得恩賜。彼得重述的同行者與聖靈吩咐分開查。徒 4:31 的聖靈充滿與放膽講道。詩 33:6 口中的氣先按詩句平行處理，與詩 104:29–30 另比。詩 104 的牠們的氣和你的靈同詞異詞尾。先辨賜生命和地面更新，再考察聖靈論。大衛被聖靈感動、受審時賜話、羅 8 和加 4 呼叫阿爸父，主語逐段辨明。聖靈在約旦河降下並催往曠野，長結語列方言等記號，沒有為所有人列一張必備清單。雅 4:5 的靈可作主語或賓語。另有文本異讀，這一節不能單獨決定「靈」所指。創 41:38 法老用「神的靈」指出約瑟有治理的智慧，跟創 1:2、雅 4:5 各守語境。",
+        "revisit": [
+          {
+            "day": 202,
+            "id": 10201,
+            "book": "希伯來書",
+            "range": "3:7–19"
           },
           {
             "day": 280,
@@ -86846,9 +88822,33 @@
             "id": 10125,
             "book": "雅各書",
             "range": "3:13–18"
+          },
+          {
+            "day": 130,
+            "id": 10129,
+            "book": "雅各書",
+            "range": "5:13–20"
+          },
+          {
+            "day": 134,
+            "id": 74,
+            "book": "創世記",
+            "range": "39"
+          },
+          {
+            "day": 135,
+            "id": 75,
+            "book": "創世記",
+            "range": "40"
+          },
+          {
+            "day": 136,
+            "id": 76,
+            "book": "創世記",
+            "range": "41:1–36"
           }
         ],
-        "claim": "出 16 的信靠表現在按指定的日子保存、拾取和歇工。來 11 以信並論亞伯與以諾，約壹以捨命為愛的準繩。挪亞蒙恩及為義並列。來 11:7 說挪亞信而預備。洪水後存活不能倒推各人信心。回應呼召與回答期限分開。「他們」的信心未數人頭。初受與結果的時間不同。不能以康復量度信心。父母的供養、婦人的話、數字以外的領悟和跟從自己承擔的代價分開。創 15:6 希臘本被動語態和三處直接引用。羅 4 工價與記號，加 3 外邦人，雅 2 信心與行動。信與追問、發笑都留在原有次序。來 6 以起誓勉勵，來 11 談應許與復活，雅 2 談信心同行為。僕人蒙引導仍須分辨。領受引導仍讓當事人回答，喜愛教導與拒絕嘲弄，辨明隱藏的過犯與求攔阻。等候和善用本領並存。不信中的求助、接過一杯水、變賣與跟隨、路上得醫治和信靠中的饒恕。不能用病程衡量信心。寡婦的生活費、警醒所授的權柄、記念美事、睡着、否認、再被召。人的信心不能靠金額或膽量衡量。信與受洗，受責仍蒙差遣，蒙選與行為，信心祝福與拒絕，許願及驗收的界限。求福、祈求時的恐懼、接納和履行責任。雅各家人同心行動並非必然行義。雅 2 引創 15:6，再看創 22 和喇合。羅 4 論工價、割禮，來 11 看憑信，加 5:6 談藉愛起作用的信。分辨不同的問題和稱義的爭議。",
+        "claim": "出 16 的信靠表現在按指定的日子保存、拾取和歇工。來 11 以信並論亞伯與以諾，約壹以捨命為愛的準繩。挪亞蒙恩及為義並列。來 11:7 說挪亞信而預備。洪水後存活不能倒推各人信心。回應呼召與回答期限分開。「他們」的信心未數人頭。初受與結果的時間不同。不能以康復量度信心。父母的供養、婦人的話、數字以外的領悟和跟從自己承擔的代價分開。創 15:6 希臘本被動語態和三處直接引用。羅 4 工價與記號，加 3 外邦人，雅 2 信心與行動。信與追問、發笑都留在原有次序。來 6 以起誓勉勵，來 11 談應許與復活，雅 2 談信心同行為。僕人蒙引導仍須分辨。領受引導仍讓當事人回答，喜愛教導與拒絕嘲弄，辨明隱藏的過犯與求攔阻。等候和善用本領並存。不信中的求助、接過一杯水、變賣與跟隨、路上得醫治和信靠中的饒恕。不能用病程衡量信心。寡婦的生活費、警醒所授的權柄、記念美事、睡着、否認、再被召。人的信心不能靠金額或膽量衡量。信與受洗，受責仍蒙差遣，蒙選與行為，信心祝福與拒絕，許願及驗收的界限。求福、祈求時的恐懼、接納和履行責任。雅各家人同心行動並非必然行義。雅 2 引創 15:6，再看創 22 和喇合。羅 4 論工價、割禮，來 11 看憑信，加 5:6 談藉愛起作用的信。分辨不同的問題和稱義的爭議。代求、拒絕、承認需要與提出可修訂的建議，未把無力脫身或長期患病解釋為信心不足。",
         "revisit": [
           {
             "day": 203,
@@ -87323,10 +89323,7 @@
             "id": 10128,
             "book": "雅各書",
             "range": "5:1–12"
-          }
-        ],
-        "claim": "雅 3:7–10 以受造樣式約束頌讚與咒詛。使命尚待展開。路得對婆婆的承諾、羅馬信徒受勸、彼得問饒恕、約壹指向有需要的弟兄，各有不同對象。徒 2 各人聽懂，回應不同。彼前 3 直接對受洗者說話。同席、家人、同在和奉差遣。保羅的栽種針對分黨，並非重講馬可的比喻。奉差者仍需接待，招待的人也要吃飯。群體的安排可能阻止人履行孝敬父母的責任。羅 4:9–12 談未受割禮的信徒，與創 17 古代家戶內的男丁、加 3:8 的萬國各自分讀。為城求平安留意控訴者，不把款待當作取得回報的途徑。彼得向質疑者重述出行。詩中的會眾、受威嚇後聚集的信徒與新歌中的我們各有語境。聚會和饑荒不混作一事。圈外奉名行事、孩子、家人與僕役。能使用禱告之地和決定分工的人應回看權力。愛鄰舍、向萬民作證、福音與記念、同桌和同杯、婦女的服事與受託傳話。領受報信到傳講，接待小孩，群體記住少有話語的人，聽工人的呼聲。家人的分配與身體記憶，轉向雅各書中散居會眾的說話、行動與和平。信寫給散在各處的人，從引座到衣食、從教師到收割者，群體中有不同的人在聆聽。",
-        "revisit": [
+          },
           {
             "day": 130,
             "id": 10129,
@@ -87338,7 +89335,10 @@
             "id": 71,
             "book": "創世記",
             "range": "37:1–11"
-          },
+          }
+        ],
+        "claim": "雅 3:7–10 以受造樣式約束頌讚與咒詛。使命尚待展開。路得對婆婆的承諾、羅馬信徒受勸、彼得問饒恕、約壹指向有需要的弟兄，各有不同對象。徒 2 各人聽懂，回應不同。彼前 3 直接對受洗者說話。同席、家人、同在和奉差遣。保羅的栽種針對分黨，並非重講馬可的比喻。奉差者仍需接待，招待的人也要吃飯。群體的安排可能阻止人履行孝敬父母的責任。羅 4:9–12 談未受割禮的信徒，與創 17 古代家戶內的男丁、加 3:8 的萬國各自分讀。為城求平安留意控訴者，不把款待當作取得回報的途徑。彼得向質疑者重述出行。詩中的會眾、受威嚇後聚集的信徒與新歌中的我們各有語境。聚會和饑荒不混作一事。圈外奉名行事、孩子、家人與僕役。能使用禱告之地和決定分工的人應回看權力。愛鄰舍、向萬民作證、福音與記念、同桌和同杯、婦女的服事與受託傳話。領受報信到傳講，接待小孩，群體記住少有話語的人，聽工人的呼聲。家人的分配與身體記憶，轉向雅各書中散居會眾的說話、行動與和平。信寫給散在各處的人，從引座到衣食、從教師到收割者，群體中有不同的人在聆聽。雅 5 的全體、長老與未具名挽回者分工有別。接創 37 讀兄弟不和，並非信中指稱這群人。",
+        "revisit": [
           {
             "day": 175,
             "id": 10174,
@@ -87650,16 +89650,16 @@
             "id": 10128,
             "book": "雅各書",
             "range": "5:1–12"
-          }
-        ],
-        "claim": "世代延續、以諾被取去、城中生命樹是不同圖像。不可用家譜異例代替復活教導。農時延續有大地存留的時間範圍。彼前 3 的盼望連於基督復活。日子將到和收割的語境不同。珥 3 列國審判可聽作回聲，非直接應驗。可 8:38 人子來臨的判斷與 9:1 看見國度帶能力臨到相連，留待跨段復核。路 17 將羅得的妻子放在人子顯現的警告，沒有代她說出動機。來 11 談復活的可能。來 2 的將來世界與尚未看見，林前 15 的萬物順服與死亡之終，啟 2 寫給教會的應許。地面得更新、山上下來暫不宣講、今世與來世、從摩西答復活。上帝與死者的關係和使人復活之論證要分清。區分但以理書與聖殿危機，保留這世代的難處。主餐中的將來、審問中的雲、空墓的盼望和抄本範圍有別。比對見證的順序。教會早期引用與最初成書分查，不拿危險試驗或未及受洗的個案判人結局。生命冠冕、承受國度、主來與審判者近在門前各有勸勉對象。不可用來要求人容忍欠薪。",
-        "revisit": [
+          },
           {
             "day": 130,
             "id": 10129,
             "book": "雅各書",
             "range": "5:13–20"
-          },
+          }
+        ],
+        "claim": "世代延續、以諾被取去、城中生命樹是不同圖像。不可用家譜異例代替復活教導。農時延續有大地存留的時間範圍。彼前 3 的盼望連於基督復活。日子將到和收割的語境不同。珥 3 列國審判可聽作回聲，非直接應驗。可 8:38 人子來臨的判斷與 9:1 看見國度帶能力臨到相連，留待跨段復核。路 17 將羅得的妻子放在人子顯現的警告，沒有代她說出動機。來 11 談復活的可能。來 2 的將來世界與尚未看見，林前 15 的萬物順服與死亡之終，啟 2 寫給教會的應許。地面得更新、山上下來暫不宣講、今世與來世、從摩西答復活。上帝與死者的關係和使人復活之論證要分清。區分但以理書與聖殿危機，保留這世代的難處。主餐中的將來、審問中的雲、空墓的盼望和抄本範圍有別。比對見證的順序。教會早期引用與最初成書分查，不拿危險試驗或未及受洗的個案判人結局。生命冠冕、承受國度、主來與審判者近在門前各有勸勉對象。不可用來要求人容忍欠薪。將來式與救人脫離死亡相鄰，留意身體的復原、赦免及回轉，不替個別病人預定結果。",
+        "revisit": [
           {
             "day": 199,
             "id": 10198,
@@ -88570,6 +90570,66 @@
         "passages": "創 30／申 24／伯 3、42／太 5",
         "relation": "薪酬主題、律法回聲、舉例和教導平行",
         "scope": "申 24 不讓日落，雅 5 已蒙聽見。約伯代求與希臘文本補語。起誓禁令的不同結語。"
+      },
+      {
+        "id": 10129,
+        "passages": "雅 1、2、3、5／王上 17–18／路 4／創 37",
+        "relation": "先知故事重述與書信首尾",
+        "scope": "王上 17:1 原文照我的話，和修已作禱告。第三年與三年半不強排。兩處記事各有重點。"
+      },
+      {
+        "id": 71,
+        "passages": "創 25、29、35–37、44／撒下 13／雅 2、5",
+        "relation": "讀者安排與相同衣名",
+        "scope": "希臘古譯 ποικίλον 和 καρπωτός 不同。按 LSJ 校正二手文章，未推定繼承權。"
+      },
+      {
+        "id": 72,
+        "passages": "創 37、39、40、45／申 24／詩 105／徒 7／雅 5",
+        "relation": "歧義、同語與再述",
+        "scope": "米但和米甸有異，Swete 用金，三中譯用銀。詩人以被動，司提反點出先祖。"
+      },
+      {
+        "id": 73,
+        "passages": "創 37／申 25／得 4／太 1",
+        "relation": "相同請求、制度、祝福與家譜",
+        "scope": "兩個女子稱謂的希臘譯法相同。不能由稱呼證實宗教性職務。猶大的評語有範圍。"
+      },
+      {
+        "id": 74,
+        "passages": "創 29、37–40／詩 105／徒 7",
+        "relation": "同根詞、古譯直引與詩中回顧",
+        "scope": "希臘文第 14、17 節均補約瑟的引語，呈現婦人的說法。託付未消除腳鐐。"
+      },
+      {
+        "id": 75,
+        "passages": "創 37、39、41／可 6／路 23",
+        "relation": "情節相近和共同求助用語",
+        "scope": "古譯以記起職位和取下頭顱區分。求記念的對象和答覆不一。"
+      },
+      {
+        "id": 76,
+        "passages": "創 40、47／箴 6",
+        "relation": "兩組夢、儲糧勸勉與政策",
+        "scope": "螞蟻和官員的對比。第 47 章是後來的定例。"
+      },
+      {
+        "id": 77,
+        "passages": "創 1、22、32、37、42、47／斯 8",
+        "relation": "相同用語、印戒與授權",
+        "scope": "說話人為法老。不代其見證改信，波提‧非拉和波提乏有別。"
+      },
+      {
+        "id": 78,
+        "passages": "創 37–42／詩 44／羅 8",
+        "relation": "直接引詩與另行對讀",
+        "scope": "詩 44:22 下一節求主醒來，羅 8:36 引至羊。手帳以此讀約瑟，並非保羅引創 39。"
+      },
+      {
+        "id": 79,
+        "passages": "創 9、37、42／徒 7",
+        "relation": "追討的主語、後補消息與預期",
+        "scope": "血被追討的句子沒有明列對象。未解釋流淚或西緬被選的原因。"
       }
     ]
   }

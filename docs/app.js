@@ -490,7 +490,7 @@ function article(){
   if(!guided)out+=outline
  }
  else out+=section(intro?'讀前經文':'先讀經文',l.readings.map(passage).join('')+
-  txt('YouVersion · 中文標準譯本（繁體）')+observation(l),'soft','books')+
+  (l.shortReading?row(scripture(l.shortReading)):'')+txt('YouVersion · 中文標準譯本（繁體）')+observation(l),'soft','books')+
   l.sections.map((a,i)=>studySection(l,a,i)).join('')
  if(l.mapNotes)out+=prose(l.mapNotes)
  out+=articleGuides(l.id)
@@ -933,7 +933,7 @@ const costumes={
  garden:'草帽、綠色領巾和樹苗取材自園中的工作。聖經沒有記下園丁的制服。',
  travel:'橙色領巾和背包方便辨認旅人。經文提到帳棚，沒有描述亞伯蘭的行囊款式。',
  shepherd:'紅褐領巾和彎頭牧杖是畫家的選擇。雅各親口提到渡河時的杖。',
- scribe:'青色領巾讓你認出小書記。木板參考糧倉模型，羽毛筆是插畫中的想像。細麻衣和印戒是經文中約瑟的裝束。',
+ scribe:'青色領巾讓你認出書記旅伴。木板參考糧倉模型，羽毛筆是插畫中的想像。細麻衣和印戒是經文中約瑟的裝束。',
  lake:'藍領巾和漁網代表湖邊生活。駱駝毛衣屬於施洗約翰，輕裝上路的吩咐則給十二門徒。',
  singer:'綠領巾取色自溪邊的葉子。旅伴手上的琴把詩篇第一篇和第三十三篇連在一起。',
  letter:'紅領巾和封蠟信封是送信的插畫符號。雅各書沒有描寫送信人的衣着，信中的戒指和華服屬於聚會的來客。'
