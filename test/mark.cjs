@@ -33,7 +33,18 @@ for(const [j,d] of markItems.entries()){
  assert(index.includes('read:'+d.id+'"'))
  const l=lesson(d.id);assert.equal(l.title,d.title);assert.equal(l.name,d.name)
  selected=d.id;const html=article()
- for(const s of ['三譯本對讀 · 可 ','lang="grc"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','馬可福音 · 全卷目錄',j?'整合靈修':'全卷閱讀地圖',l.image[0],'2625/MRK.','40/MRK.','312/MRK.'])assert(html.includes(s),l.no+' '+s)
+ for(const s of [l.compareGroups?.length?'三譯本對讀 · 馬可福音</summary>':'三譯本對讀 · 可 ','lang="grc"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','馬可福音 · 全卷目錄',j?'整合靈修':'全卷閱讀地圖',l.image[0],'2625/MRK.','40/MRK.','312/MRK.'])assert(html.includes(s),l.no+' '+s)
+ if(l.compareGroups?.length){
+  const groups=html.split('<div class="verse-group">').slice(1)
+  assert.equal(groups.length,l.compareGroups.length)
+  l.compareGroups.forEach(({ref,question,phrases},i)=>{
+   const group=groups[i].split('</div>')[0]
+   assert(group.includes('<span>可 '+ref+'</span>'+esc(question)))
+   assert.equal(group.split('<th scope="row">').length-1,3)
+   phrases.forEach((phrase,j)=>assert.equal(group.split('<td>')[j+1].split('</td>')[0],esc(phrase).replace('**','<mark>').replace('**','</mark>')))
+   assert(group.includes('細讀譯文'))
+  })
+ }
  assert(l.compareNote||l.comparePrompt)
  assert.equal(new Set([...html.matchAll(/data-a="ref:(\\d+)"/g)].map(m=>+m[1])).size,l.sources.length,'refs '+l.no)
  for(let i=1;i<=l.sources.length;i++)assert(html.includes('data-a="ref:'+i+'"'))

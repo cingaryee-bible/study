@@ -20,32 +20,28 @@
   "fullTextRead": [
     [
       1,
-      19
+      29
     ]
   ],
   "revised": [
     [
       1,
-      19
+      29
     ]
   ],
   "pendingFullText": [
     [
-      20,
+      30,
       365
     ]
   ],
   "next": {
-    "day": 20,
-    "id": 20,
-    "book": "創世記",
-    "range": "6:13–22"
+    "day": 30,
+    "id": 10030,
+    "book": "馬可福音",
+    "range": "1:1–13"
   },
   "queue": [
-    [
-      20,
-      29
-    ],
     [
       30,
       39
@@ -678,6 +674,277 @@
       "base": "d2ee9f4f492b85fd33dbeef56830788f590c28e8",
       "translationGroups": 38,
       "phraseChecks": 114
+    },
+    {
+      "range": [
+        20,
+        29
+      ],
+      "date": "2026-12-27",
+      "theme": "從眾生的約讀到萬族與一家，帶着敘述角度的問題轉入馬可",
+      "build": "88b5cdc18424d9ef",
+      "entries": [
+        {
+          "day": 20,
+          "id": 20,
+          "book": "創世記",
+          "range": "6:13–22",
+          "revision": 6,
+          "fingerprint": "efe2f8506e204aacde95e46c2f651e4abe951eb17237b03f06a6ae219b035ef9",
+          "minutes": 20,
+          "focus": "上帝約的對象與挪亞照料的生命。",
+          "reading": "三百肘分兩種估值，按比例讀。",
+          "observation": "問題後有選看提示",
+          "religion": "後世版畫和海灣船材分別處理。",
+          "comparison": [
+            "6:14",
+            "6:15",
+            "6:16",
+            "6:18"
+          ],
+          "voice": "我們，禱告及引文另辨",
+          "chars": 291,
+          "example": "長期餵養動物",
+          "response": "檢查交接安排",
+          "open": [
+            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
+          ]
+        },
+        {
+          "day": 21,
+          "id": 21,
+          "book": "創世記",
+          "range": "7",
+          "revision": 6,
+          "fingerprint": "edfe2552bf2a300e3aa27f0a952f6d374142880e8dc40df7248b81b5d7e31126",
+          "minutes": 25,
+          "focus": "從門內讀到門外。",
+          "reading": "不以結果反推罪責，保留兩組數目與期限。",
+          "observation": "問題後有選看提示",
+          "religion": "畫面為後世理解。",
+          "comparison": [
+            "7:2–3",
+            "7:11",
+            "7:16",
+            "7:21–22"
+          ],
+          "voice": "我們，禱告及引文另辨",
+          "chars": 282,
+          "example": "聚會中同時傳來平安及死訊",
+          "response": "為哀悼留白",
+          "open": [
+            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
+          ]
+        },
+        {
+          "day": 22,
+          "id": 22,
+          "book": "創世記",
+          "range": "8",
+          "revision": 6,
+          "fingerprint": "b9ee0f4717823b4bb38ae7e285e6cfff8a5afe1fa79708ad607328a5179f680f",
+          "minutes": 25,
+          "focus": "先記念，後有風、乾地和出舟。",
+          "reading": "按四個日期讀，飛鳥次序與史詩異同分列。",
+          "observation": "問題後有選看提示",
+          "religion": "埃及鳥浮雕未定品種，兩河史詩附說明。",
+          "comparison": [
+            "8:1",
+            "8:13–14",
+            "8:21"
+          ],
+          "voice": "我們，禱告及引文另辨",
+          "chars": 274,
+          "example": "病後復原與日程",
+          "response": "記下已知進展",
+          "open": [
+            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
+          ]
+        },
+        {
+          "day": 23,
+          "id": 23,
+          "book": "創世記",
+          "range": "9:1–17",
+          "revision": 7,
+          "fingerprint": "20e200aaf731189c0d13191e99fef823a29931557bb5946698cc5a615a5b1df9",
+          "minutes": 20,
+          "focus": "虹、眾生與上帝記念的約。",
+          "reading": "先看聽眾，另讀 9:6 介詞爭議。",
+          "observation": "問題後有選看提示",
+          "religion": "與第 21 日同系列不同圖。",
+          "comparison": [
+            "9:6",
+            "9:13",
+            "9:16"
+          ],
+          "voice": "我們，禱告及引文另辨",
+          "chars": 270,
+          "example": "疲倦無法禱告",
+          "response": "為一種生命感恩",
+          "open": [
+            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
+          ]
+        },
+        {
+          "day": 24,
+          "id": 24,
+          "book": "創世記",
+          "range": "9:18–29",
+          "revision": 6,
+          "fingerprint": "1d3bb6fdb8123f1cf5df2e7c3048418c794ba2d464b2e84c19f2e7a773b9e399",
+          "minutes": 20,
+          "focus": "從說話者和受詞分辨責任。",
+          "reading": "補清接收史及避免傷害的界線。",
+          "observation": "問題後有選看提示",
+          "religion": "收葡萄的兩人對照外衣，非重現。",
+          "comparison": [
+            "9:22",
+            "9:25",
+            "9:27"
+          ],
+          "voice": "我們，禱告及引文另辨",
+          "chars": 278,
+          "example": "家人遭標籤",
+          "response": "交接保留保護所需的資訊",
+          "open": [
+            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
+          ]
+        },
+        {
+          "day": 25,
+          "id": 25,
+          "book": "創世記",
+          "range": "10",
+          "revision": 6,
+          "fingerprint": "fdeeb46a17b298cfad5eb3bfe2d801deb3f3fe242b5ebc1e4d6dd283d597aed7",
+          "minutes": 25,
+          "focus": "族群和城邑同列。",
+          "reading": "以西頓定位，分辨傳本和地名翻譯。",
+          "observation": "問題後有選看提示",
+          "religion": "石灰岩錐和陶錐分開。",
+          "comparison": [
+            "10:4",
+            "10:10",
+            "10:11",
+            "10:19"
+          ],
+          "voice": "我們，禱告及引文另辨",
+          "chars": 273,
+          "example": "多語通告",
+          "response": "校對不同版本",
+          "open": [
+            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
+          ]
+        },
+        {
+          "day": 26,
+          "id": 26,
+          "book": "創世記",
+          "range": "11:1–9",
+          "revision": 6,
+          "fingerprint": "f2d1ca5768f5c98791f3326e489a2f89cdb5b5ebfd252b5b0a15cd68c4168ea2",
+          "minutes": 20,
+          "focus": "建造、立名與害怕分散。",
+          "reading": "創 12:2 列預讀。五旬節從鄉談推進到聽眾反應。",
+          "observation": "問題後有選看提示",
+          "religion": "神之門註明信仰歸屬，背包泥圓柱與尼普爾磚分開。",
+          "comparison": [
+            "11:4",
+            "11:5",
+            "11:7",
+            "12:2"
+          ],
+          "voice": "我們，禱告及引文另辨",
+          "chars": 281,
+          "example": "創作署名及交棒",
+          "response": "備妥可交接資料",
+          "open": [
+            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
+          ]
+        },
+        {
+          "day": 27,
+          "id": 27,
+          "book": "創世記",
+          "range": "11:10–26",
+          "revision": 7,
+          "fingerprint": "aba430eb304f6c0c626dcf3b3b85ddef35b834966b36f42ad75d6d0209f67d58",
+          "minutes": 20,
+          "focus": "家譜的取捨與文本差別。",
+          "reading": "第 27 節只作預讀。敘述及標籤統一他拉。",
+          "observation": "問題後有選看提示",
+          "religion": "滾印與現代印痕、館方辨識與印主信仰分開。",
+          "comparison": [
+            "11:10",
+            "11:11",
+            "11:26"
+          ],
+          "voice": "我們，禱告及引文另辨",
+          "chars": 282,
+          "example": "傳藝者",
+          "response": "記下教導者",
+          "open": [
+            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
+          ]
+        },
+        {
+          "day": 28,
+          "id": 28,
+          "book": "創世記",
+          "range": "創世記 6:5–12、創世記 8:20–22、創世記 9:8–17、創世記 11:1–9",
+          "revision": 6,
+          "fingerprint": "caa389fdde71b992590a0628345fa4fa8f99b63d58787c4ea701c5abf681f871",
+          "minutes": 20,
+          "focus": "心中說、聽見約與眾生。",
+          "reading": "四段重讀和兩處回看分明。",
+          "observation": "問題後有選看提示",
+          "religion": "埃及來世觀和農時分開，附說明。",
+          "comparison": [
+            "6:14",
+            "6:21",
+            "8:1",
+            "8:22",
+            "9:9",
+            "9:15"
+          ],
+          "voice": "我們，禱告及引文另辨",
+          "chars": 274,
+          "example": "膳食與收成",
+          "response": "為耕作者祈禱",
+          "open": [
+            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
+          ]
+        },
+        {
+          "day": 29,
+          "id": 10029,
+          "book": "馬可福音",
+          "range": "全卷",
+          "revision": 6,
+          "fingerprint": "e744fdd01c96f2b1400e5a2788208cd0a3781110245afd7175ec6093742c01d5",
+          "minutes": 18,
+          "focus": "第一次換卷，從誰知道甚麼讀到誰向誰說話。",
+          "reading": "試讀前三節。年代、組合引文和三譯留在延伸研究。",
+          "observation": "頭三節試讀，預設收合延伸",
+          "religion": "翼獅屬後世圖像。地圖彙集各福音書。",
+          "comparison": [
+            "1:1",
+            "1:11",
+            "9:7"
+          ],
+          "voice": "我們，禱告及引文另辨",
+          "chars": 282,
+          "example": "收信人的稱呼",
+          "response": "手帳留第 48、81、101 日回應",
+          "open": [
+            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
+          ]
+        }
+      ],
+      "base": "0054e1eb24f10faa39ecfc782876b14e818baa1b",
+      "translationGroups": 37,
+      "phraseChecks": 111
     }
   ],
   "acceptance": {
@@ -691,8 +958,8 @@
     "offline": "隔離 Chromium 的實際離線重開，創世記下載、站內圖、收藏及手帳文字。外站不包括在離線包內。",
     "tests": "node release.cjs、14 項原有測試及 tools/review.cjs，另核 tools/canonical.cjs",
     "open": [
-      "第 4–19 日原圖連網載入、外站精確節選轉址、真機閱讀時間與跨平台字形。",
-      "逐日重核其餘 346 篇，含詩篇 27 篇 partial。22 處轉卷及 365→366 尚待兩側原文覆讀。",
+      "第 4–29 日原圖連網載入、外站精確節選轉址、真機閱讀時間與跨平台字形。",
+      "逐日重核其餘 336 篇，含詩篇 27 篇 partial。已核第 28→29 日，另 21 處轉卷及 365→366 尚待兩側原文覆讀。",
       "未完成書卷只留回查問題。完成 1460 日再執行全書最終總審。"
     ]
   },
