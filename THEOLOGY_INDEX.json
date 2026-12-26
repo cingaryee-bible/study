@@ -40681,6 +40681,569 @@
           "explanation": "這裏兩個形容詞並列，原文第二個正是 3:14 用過的字。三譯都說這是我們已經有的指望。錨的牢靠讓我們明白，勸人持守時，除了說他要做甚麼，還能告訴他甚麼好消息。[4][8][9][17][12]"
         }
       ]
+    },
+    "10240": {
+      "id": 10240,
+      "book": "希伯來書",
+      "day": 242,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "7:1–10",
+      "focus": [
+        "7:2",
+        "7:3",
+        "7:7"
+      ],
+      "passage": "來 7:1–10",
+      "themes": [
+        "祭司與君王",
+        "先祖與利未",
+        "祝福與十分之一"
+      ],
+      "history": [
+        "兩王迎接與戰利品。",
+        "民 18 兩次分配。",
+        "十五世紀玻璃盤的主教服及聖餐器物。"
+      ],
+      "arguments": [
+        "創 14 省去給予者姓名，來 7 補明。",
+        "麥基洗德被比作兒子。",
+        "利未隨先祖站在交出禮物的一方。"
+      ],
+      "connections": [
+        [
+          "創 14:17–24、17:5",
+          "亞伯蘭與回述的亞伯拉罕。"
+        ],
+        [
+          "詩 110:4",
+          "經卷留白與永遠的祭司。"
+        ],
+        [
+          "利 16",
+          "第 241 日入幔者。"
+        ]
+      ],
+      "debates": [
+        "無生之始與譯文的記錄。",
+        "相似非同一。",
+        "第七節不作人際定級。"
+      ],
+      "applications": [
+        "讓別人說出勝利所倚賴的恩惠。"
+      ],
+      "words": [
+        [
+          "ἀφωμοιωμένος",
+          "aphōmoiōmenos",
+          "被比作，與……相似",
+          "來 7:3",
+          "這個完成式被動分詞形容麥基洗德。把他跟誰相比呢？原句接着提到上帝的兒子。所以，第 3 節拿兒子作比較的準繩。若逕自把麥基洗德和耶穌當作同一個人，「相似」這個動作反倒很難解釋。[4][7]"
+        ],
+        [
+          "δεδεκάτωται",
+          "dedekatōtai",
+          "已繳了十分之一",
+          "來 7:9",
+          "這個完成式被動動詞的主語竟是利未。上一刻，他還是那位收取十分之一的。下一刻，從先祖亞伯拉罕的角度去看，連他也成了被收取的一方。講員特意加上「我們可以說」，邀請聽眾試着這樣想。[4][5][6]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/478211/956180/main-image",
+          "盤上以主教裝束描繪麥基洗德迎接打勝仗回來的亞伯蘭",
+          "《亞伯拉罕與麥基洗德》｜Hans of Landshut，1498 年，玻璃背面彩繪及金屬箔",
+          "The Met · 2008.278 · The Cloisters Collection，2008 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/478211",
+          "館方認為此盤可能曾用作聖餐餅盤。留意畫家用自己時代的禮儀器物重述創 14:18。再讀來 7:4，講員要人仔細看哪一份禮？"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 來 7 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.7.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 7 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.7.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 7 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.7.CNV",
+          "譯本對讀"
+        ],
+        [
+          "SBL Greek New Testament（Michael W. Holmes 編）與 MorphGNT 詞形標註 · ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+          "原文與詞形"
+        ],
+        [
+          "NET Bible 譯者 · 來 7 翻譯及經文註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+7&version=NET",
+          "翻譯及文本研究"
+        ],
+        [
+          "NABRE 編者 · 來 7 經文及節註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+7&version=NABRE",
+          "釋經註釋"
+        ],
+        [
+          "John Paul Heil · Hebrews: Chiastic Structures and Audience Response，頁 163–169，名字、世系與利未",
+          "https://www.sbl-site.org/wp-content/uploads/2024/12/cbqms46.pdf#page=177",
+          "CBQMS 46"
+        ],
+        [
+          "《和合本修訂版》神版 · 創 14:17–24",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.14.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 創 17:5",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.17.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "Bible Hub · 創 14:20 動詞人稱及代詞",
+          "https://biblehub.com/text/genesis/14-20.htm",
+          "希伯來文"
+        ],
+        [
+          "H. B. Swete 編 · 創 14:17–20",
+          "https://biblehub.com/sepd/genesis/14.htm",
+          "古希臘譯本"
+        ],
+        [
+          "《和合本修訂版》神版 · 詩 110:1–4",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.110.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 民 18:21、25–28",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.18.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "The Metropolitan Museum of Art · Dish with Abraham and Melchizedek，2008.278",
+          "https://www.metmuseum.org/art/collection/search/478211",
+          "館藏及圖像"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:2",
+          "question": "亞伯拉罕把十分之一怎樣給出去？",
+          "phrases": [
+            "把十分之一**獻給**他",
+            "取十分之一**給**他",
+            "拿出十分之一來**給**他"
+          ],
+          "explanation": "《中文標準譯本》的「獻」已經把敬意讀了出來，旁註另列「分給」。原文 ἐμέρισεν（emerisen）說分出一份。講員怎樣讓人感到這份禮的分量？第 4 節把送禮人另一個身分留在句末，「先祖」。[1][2][3][4]"
+        },
+        {
+          "ref": "7:3",
+          "question": "「記錄」兩字從哪裏來？",
+          "phrases": [
+            "沒有年歲的開始，也沒有**生命的終結**",
+            "無生之始、**無命之終**",
+            "也沒有**生死的記錄**"
+          ],
+          "explanation": "《新譯本》把一種解釋放進譯文，帶讀者回頭查經卷怎樣記述他。希臘原句說得更強，沒有「記錄」這個名詞。《和合本修訂版》連用五個「無」，最後卻有一句肯定的話。這一連串的否定，是為了把哪個職分留在我們眼前？[1][2][3][4][6]"
+        },
+        {
+          "ref": "7:7",
+          "question": "這次祝福，先看領受的人還是給予的人？",
+          "phrases": [
+            "**位分小的**從位分大的接受祝福",
+            "**位分大的**給位分小的祝福",
+            "**位分大的**給位分小的祝福"
+          ],
+          "explanation": "希臘文用被動語態，《中文標準譯本》保留先看領受者的次序。第 6 節剛說這人已經蒙了應許。他還接受誰祝福？講員要比較兩位的身分，把這句拿去替每一個開口祝福別人的人排位，就超出了這場相遇。[1][2][3][4][6]"
+        }
+      ]
+    },
+    "10241": {
+      "id": 10241,
+      "book": "希伯來書",
+      "day": 243,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "7:11–22",
+      "focus": [
+        "7:16",
+        "7:19",
+        "7:22"
+      ],
+      "passage": "來 7:11–22",
+      "themes": [
+        "職分與律法",
+        "無窮的生命",
+        "親近上帝",
+        "更美之約"
+      ],
+      "history": [
+        "申 33 相鄰的猶大與利未。",
+        "亞述王的冠冕只作身分類比。"
+      ],
+      "arguments": [
+        "由支派難題到職分及律法的更改。",
+        "同節詩兩次引文的起訖不同。",
+        "能否成全與我們能否親近。"
+      ],
+      "connections": [
+        [
+          "出 28:1–5",
+          "聖衣前先有召命。"
+        ],
+        [
+          "詩 110:4、來 5:6",
+          "永遠及誓言。"
+        ],
+        [
+          "來 8:6",
+          "兩個不同原字同譯中保。"
+        ]
+      ],
+      "debates": [
+        "7:21 增句異文。",
+        "分清條例廢掉與利 16:30 禮儀效用，不貶抑族群。"
+      ],
+      "applications": [
+        "社工交接的焦慮與上帝起誓立定的祭司。"
+      ],
+      "words": [
+        [
+          "ἀκαταλύτου",
+          "akatalytou",
+          "不能毀壞的",
+          "來 7:16",
+          "這個形容詞修飾「生命」。上一行剛提過支派，下一行即引詩篇說「永遠」。世系能交代誰有資格接續父親的職分，卻不能使父親免於死亡。到 13:20 再看上帝從死人中領出耶穌，就明白為何這個形容詞用在祂身上。[4][6][7][14]"
+        ],
+        [
+          "ἔγγυος",
+          "engyos",
+          "作保的人",
+          "來 7:22",
+          "希臘文把「耶穌」的名字放到句末。先聽見有一個更美的約，再聽見有人為這約作保，最後聽到祂是誰。下文隨即說明，死亡為何再也不能使這人離任。這就是作保者本身能給人的把握。[4][5][6]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/322611/1568265/main-image",
+          "戴冠的亞述王與侍從",
+          "《國王與侍從》｜尼姆魯德出土，新亞述時期，約公元前 883–859 年，石膏質雪花石浮雕",
+          "The Met · 32.143.4 · John D. Rockefeller Jr. 捐贈，1932 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/322611",
+          "找找冠冕上的小尖頂。這件亞述王宮浮雕可以幫我們想像人如何認出身分。至於以色列祭司的衣飾，請回到出 28:1–5 看。"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 來 7 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.7.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 7 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.7.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 7 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.7.CNV",
+          "譯本對讀"
+        ],
+        [
+          "SBL Greek New Testament（Michael W. Holmes 編）與 MorphGNT 詞形標註 · ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+          "原文與詞形"
+        ],
+        [
+          "NET Bible 譯者 · 來 7 翻譯及經文註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+7&version=NET",
+          "翻譯及文本研究"
+        ],
+        [
+          "NABRE 編者 · 來 7 經文及節註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+7&version=NABRE",
+          "釋經註釋"
+        ],
+        [
+          "John Paul Heil · Hebrews: Chiastic Structures and Audience Response，頁 176–183，生命、成全與親近",
+          "https://www.sbl-site.org/wp-content/uploads/2024/12/cbqms46.pdf#page=190",
+          "CBQMS 46"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 28:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.28.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 申 33:7–10",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.33.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "The Metropolitan Museum of Art · Relief panel，32.143.4",
+          "https://www.metmuseum.org/art/collection/search/322611",
+          "館藏及圖像"
+        ],
+        [
+          "《和合本修訂版》神版 · 詩 110:4",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.110.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "H. B. Swete 編 · Septuagint，詩 110（希臘本 109）",
+          "https://biblehub.com/sepd/psalms/110.htm",
+          "古希臘譯本"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 6:13–20",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.6.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 13:20",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.13.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 8:6",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.8.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 利 16:30–34",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.16.RCUV",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:16",
+          "question": "《和合本修訂版》的「無窮」，旁註怎樣解釋？",
+          "phrases": [
+            "**不能毀滅**的生命大能",
+            "**無窮**生命的大能",
+            "**不能毀壞**的生命的大能"
+          ],
+          "explanation": "《和合本修訂版》旁註「不能毀壞」，跟《新譯本》正文相同。「無窮」帶人想到時間，《中文標準譯本》讓我們再問，有甚麼力量會威脅一個人的生命？在第 23 節，講員會直說那是死亡。[1][2][3][4]"
+        },
+        {
+          "ref": "7:19",
+          "question": "引進了甚麼，讓我們可以親近上帝？",
+          "phrases": [
+            "一個**更美好的盼望**卻被帶來了",
+            "一個**更好的指望**被引進來",
+            "它卻帶來了**更美的盼望**"
+          ],
+          "explanation": "這個盼望解答第 11 節「達到完全」的問題。先看本節開頭，《中文標準譯本》說律法沒有使任何事物「完全」，《和合本修訂版》把「不能成就甚麼」放在括號裏。本頁連結的《新譯本》把這半句放在註內，展開才看得到「沒有使甚麼得到完全」。希臘文 ἐτελείωσεν（eteleiōsen，使達到完全）就在正文。要知道講員心目中的終點在哪裏，請繼續讀到三譯都說的「親近神」。[1][2][3][4][7]"
+        },
+        {
+          "ref": "7:22",
+          "question": "耶穌跟這約有甚麼關係？",
+          "phrases": [
+            "更美好之約的**保證人**",
+            "更美之約的**中保**",
+            "更美好的約的**保證**"
+          ],
+          "explanation": "《和合本修訂版》在 7:22 和 8:6 都用「中保」，希臘文卻從這裏的 ἔγγυος 換成 8:6 的 μεσίτης（mesitēs，中保）。《中文標準譯本》在這裏譯「保證人」，讓人特別聽見它跟上文誓言的關係。第 8 章才會詳述這約根據甚麼應許立定。[1][2][3][4][5][15]"
+        }
+      ]
+    },
+    "10242": {
+      "id": 10242,
+      "book": "希伯來書",
+      "day": 244,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "7:23–28",
+      "focus": [
+        "7:24",
+        "7:25",
+        "7:27"
+      ],
+      "passage": "來 7:23–28",
+      "themes": [
+        "長存與接續",
+        "拯救到底",
+        "代求",
+        "一次獻上"
+      ],
+      "history": [
+        "何珥山交接聖衣與舉哀三十日。",
+        "早晚燔祭與一年一次的贖罪日。",
+        "杜勒升天圖未定年。"
+      ],
+      "arguments": [
+        "世代相傳與同一人長存。",
+        "由長遠活着推到代求。",
+        "自己的罪與獻上自己。"
+      ],
+      "connections": [
+        [
+          "出 40:15、民 20:22–29",
+          "世世代代的永遠。"
+        ],
+        [
+          "利 16、出 29、來 9:7、10:11",
+          "不同頻率。"
+        ],
+        [
+          "來 4:15、羅 8:31–35",
+          "無罪、體恤及父子同心。"
+        ]
+      ],
+      "debates": [
+        "每日與每年並讀只列為一解。",
+        "到底的時間及充分性。",
+        "遠離罪人非交友指引。"
+      ],
+      "applications": [
+        "無新消息時仍可求助與代禱。"
+      ],
+      "words": [
+        [
+          "ἐντυγχάνειν",
+          "entynchanein",
+          "代求，為人祈求",
+          "來 7:25",
+          "這個不定詞前有 εἰς τό（eis to），指出長遠活着的目的。下一個短語是「為他們」。講員從祭司能留任多久，一直說到祂為誰活着。這些人正藉着祂來到上帝面前。[4][12]"
+        ],
+        [
+          "ἐφάπαξ",
+          "ephapax",
+          "一次就成全了",
+          "來 7:27",
+          "這個副詞放在「祂成就了這事」和「獻上自己」之間。讀到 10:11，那些祭物屢次獻上，仍不能除罪，就知道一次足夠的關鍵在於所獻的已經成事。第 25 節說祂長久代求，這一句卻說已無須再次獻祭。[4][12][14]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/387801/766642/main-image",
+          "地上的人跪着向上望，畫面上緣可見升天者的雙腳",
+          "《基督升天》｜杜勒，木刻版畫，館方未標年代",
+          "The Met · 31.54.38 · James Clark McGuire 遺贈，1930 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/387801",
+          "留意畫面最上方，地上的人還看得見多少？試用來 7:25 寫一句這幅木刻無法畫出的事。"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 來 7 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.7.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 7 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.7.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 7 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.7.CNV",
+          "譯本對讀"
+        ],
+        [
+          "SBL Greek New Testament（Michael W. Holmes 編）與 MorphGNT 詞形標註 · ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+          "原文與詞形"
+        ],
+        [
+          "NET Bible 譯者 · 來 7 翻譯及經文註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+7&version=NET",
+          "翻譯及文本研究"
+        ],
+        [
+          "NABRE 編者 · 來 7 經文及節註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+7&version=NABRE",
+          "釋經註釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 民 20:22–29",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.20.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 40:12–15",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.40.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 詩 110:4",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.110.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 利 16:11、15、32–34",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.16.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 29:38–42",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.29.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "John Paul Heil · Hebrews: Chiastic Structures and Audience Response，頁 185–189，代求與一次獻上，頁 188 註 9、10 引 Attridge 和 Koester",
+          "https://www.sbl-site.org/wp-content/uploads/2024/12/cbqms46.pdf#page=199",
+          "CBQMS 46"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 9:7、24",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.9.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 10:10–12",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.10.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "The Metropolitan Museum of Art · Albrecht Dürer，The Ascension，31.54.38",
+          "https://www.metmuseum.org/art/collection/search/387801",
+          "館藏及圖像"
+        ],
+        [
+          "《和合本修訂版》神版 · 羅 8:31–35",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.8.RCUV",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:24",
+          "question": "不能更換的是甚麼？",
+          "phrases": [
+            "**永恆不變**的祭司職份",
+            "**不可更換**的祭司職任",
+            "**永不更改**的祭司職位"
+          ],
+          "explanation": "這裏是 ἀπαράβατον（aparabaton）。《和合本修訂版》容易讓人想到無人接替，《新譯本》和《中文標準譯本》則寫出職分持久。第 23 節已交代往日交接的原因。死亡不能再使這位祭司離任，兩個意思就在這裏接上了。[1][2][3][4][6]"
+        },
+        {
+          "ref": "7:25",
+          "question": "「到底」可以怎樣讀？",
+          "phrases": [
+            "能**徹底**拯救",
+            "能**拯救到底**",
+            "能**拯救到底**"
+          ],
+          "explanation": "原文 εἰς τὸ παντελές（eis to panteles）。《中文標準譯本》正文「徹底」，旁註「永遠」。看前節祂永遠留住，時間的意思很自然。回頭看第 19 節律法未能使人完全，又能聽見拯救的充分。兩條線在「到底」這個說法裏交會。[1][2][3][4][12]"
+        },
+        {
+          "ref": "7:27",
+          "question": "這一次，祭司獻上了甚麼？",
+          "phrases": [
+            "把自己獻上的時候，就**一次性地**把這事完成了",
+            "只**一次**將自己獻上",
+            "獻上了自己，就把這事**一次而永遠**的成全了"
+          ],
+          "explanation": "《新譯本》把這一次的長久效力寫了出來。再看「自己」兩字。前半節是其他大祭司要先為自己的罪獻祭，後半節卻是耶穌將自己獻上。4:15 已說祂沒有犯罪，所以「把這事成全了」不能解作祂也替自己的罪獻了一次祭。[1][2][3][4][6][12]"
+        }
+      ]
     }
   }
 }
