@@ -431,11 +431,20 @@
       },
       "context": "本卷兩種閱讀次序一致。覆核 24 章共 658 節的範圍，56 組共 168 段短語對讀，逐項查註腳、詞形、插圖及索引。21 篇配 20 幅不同圖，保留角號的兩次不同讀法。編輯紀錄以 editorial-review 為準。main 原有編輯資料未同步民數記與申命記共 69 篇，故未把 main 舊表用作總審依據。以編輯分支的進度及神學索引對候選版資料執行核對，1,460 日、744 篇實稿通過。候選版由 main 06d7c0e 重建，保留正式站程式，僅本卷稿件、相應目錄及四個建置檔有差異。14 個網站測試檔和 84 次手機實讀均通過，涵蓋 320／390 像素、普通及復原入口、導論收展、圖像放大、註釋、連結與筆記。以隔離瀏覽器從舊版建立測試筆記、完成及收藏記號，切換新版與復原入口核對資料一致。",
       "next": "整合至 main，待 Pages 部署及正式站查核，現階段尚未標記上線。"
+    },
+    {
+      "batch": "C4",
+      "title": "正式站核查及結案",
+      "days": [],
+      "bridges": [],
+      "notes": {},
+      "context": "已從 [C3 驗收版](https://github.com/cingaryee-bible/study/commit/955f427c9ad1dfcfb50ca28740836c67010e2886) 整合至 [正式站提交](https://github.com/cingaryee-bible/study/commit/62c3ac183e740835b3a9e284ee0c30405a4f550d)。[Pages 部署](https://github.com/cingaryee-bible/study/actions/runs/51992519616) 成功。建置 699ec06064e0a385。直接下載正式站首頁、復原頁、版本、服務工作程式、日程、本卷和 app.js，七檔與候選版逐位元組相同。正式站兩入口實讀第 350–372 日，核對頁首、篇名、對讀、跨年及跨卷，重溫導論可用。全卷 21 處館藏圖片均於手機瀏覽器實際載入。測試環境曾把個別註腳的括號顯示成方格，編號與註釋開啟正常，沿用原站字體與樣式。\n\n全卷診斷 3 批，修訂 9 批，21 篇均經覆讀驗收。保留經文本身的難題，包括戰爭與信實、敘事和考古的距離、亞干兒女的下落、已賜與未得、世代之間的斷裂。沒有待處理的本卷稿件。編輯進度和神學索引續以 editorial-review 為準。",
+      "next": "本卷第二輪完成。第三輪按全年日序覆核跨卷銜接及重複，不替未總審的書卷標記完成。"
     }
   ],
-  "completed": false,
-  "published": false,
-  "liveChecked": false,
+  "completed": true,
+  "published": true,
+  "liveChecked": true,
   "unresolved": [],
   "firstRoundAtBase": {
     "revised": [
@@ -11649,15 +11658,15 @@
       }
     }
   },
-  "phase": "C",
-  "next": "整合至 main，待 Pages 部署及正式站查核，現階段尚未標記上線。",
+  "phase": "complete",
+  "next": "本卷第二輪完成。第三輪按全年日序覆核跨卷銜接及重複，不替未總審的書卷標記完成。",
   "pendingDays": [],
   "textAccepted": true,
   "testsPassed": true,
   "testedMain": "06d7c0e1c438d40ba77094aba7abf58ce0e13bfd",
   "candidateBuild": "699ec06064e0a385",
   "articleRevision": "39cc2b39d782c9e956f6a0e9f07900d44ce53ef7",
-  "readyToPublish": true,
+  "readyToPublish": false,
   "coverage": {
     "chapters": 24,
     "verses": 658,
@@ -11665,5 +11674,51 @@
     "phrases": 168,
     "distinctImages": 20,
     "preflightMobile": 84
+  },
+  "release": {
+    "base": "06d7c0e1c438d40ba77094aba7abf58ce0e13bfd",
+    "review": "955f427c9ad1dfcfb50ca28740836c67010e2886",
+    "commit": "62c3ac183e740835b3a9e284ee0c30405a4f550d",
+    "build": "699ec06064e0a385",
+    "workflow": 51992519616,
+    "paths": [
+      "docs/study/joshua.json",
+      "docs/route.js",
+      "docs/open.html",
+      "docs/index.html",
+      "docs/sw.js",
+      "docs/version.json"
+    ],
+    "tests": 14,
+    "widths": [
+      320,
+      390
+    ],
+    "mobileCases": 84,
+    "comparisons": 56,
+    "images": 20,
+    "chapters": 24,
+    "verses": 658,
+    "deployment": "success",
+    "liveDays": 21,
+    "liveFigures": 21,
+    "liveChecks": [
+      {
+        "url": "https://study.cingaryee.com/version.json",
+        "build": "699ec06064e0a385"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-20346",
+        "details": "390 像素自第 350 日逐篇至第 372 日。導論收展、56 組對讀、跨年、註腳、重溫、卷末接續。21 次圖像載入。"
+      },
+      {
+        "url": "https://study.cingaryee.com/open.html#read-20346",
+        "details": "320 像素復原入口從第 350 日到第 372 日。核對標題與日序，無橫向溢出。"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-10365",
+        "details": "卷末重溫第 350 日，再往第 371–372 日。"
+      }
+    ]
   }
 }
