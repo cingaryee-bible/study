@@ -38920,6 +38920,349 @@
           "explanation": "三譯都把差事說得很具體。請再找一次「繼承」或「承受」。第 2 節的繼承人是兒子，產業是萬有。章末另有一群人，他們要承受的是救恩。下章一開始，講員就要問「我們」怎樣聽這救恩的消息。[1][2][3][4]"
         }
       ]
+    },
+    "10198": {
+      "id": 10198,
+      "book": "希伯來書",
+      "day": 199,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "2:1–9",
+      "focus": [
+        "2:7",
+        "2:9"
+      ],
+      "passage": "來 2:1–9",
+      "themes": [
+        "聽見與忽略",
+        "人的使命與耶穌得榮耀",
+        "未見與看見"
+      ],
+      "history": [
+        "天使傳律法的猶太傳統。羅馬喪葬花冠的用途和出土地分開。"
+      ],
+      "arguments": [
+        "奉差者的話有分量才可推論忽略主的後果。",
+        "停於腳下，未接希臘譯本的動物名單，重讀萬物。",
+        "受死得榮耀的耶穌與眾人的將來。"
+      ],
+      "connections": [
+        [
+          "出 20、徒 7:53、加 3:19",
+          "傳話者。"
+        ],
+        [
+          "詩 8、創 1",
+          "人與受造物。"
+        ],
+        [
+          "來 1:13、2:10",
+          "腳下與眾兒子。"
+        ]
+      ],
+      "debates": [
+        "時間或程度。",
+        "詩 8 指向人類與直接基督論。",
+        "2:7 長短讀法及 2:9 SBLGNT 與三譯底本分歧。"
+      ],
+      "applications": [
+        "容許哀傷，未見萬物歸服仍能認出受死的耶穌。"
+      ],
+      "words": [
+        [
+          "παραρυῶμεν",
+          "pararyōmen",
+          "我們漂離",
+          "來 2:1",
+          "這個動詞是第一人稱複數。讀到《和合本修訂版》的「隨流失去」，我們也許會問，失去了甚麼？希臘文沒有列出一件流走的東西。順着句子的主語去想，移動的竟是我們。第 3 節的「忽略」讓這個警告落在很平常的一種反應上。聽過了，也就擱下了。[1][2][3][4][12]"
+        ],
+        [
+          "ὁρῶμεν ／ βλέπομεν",
+          "horōmen ／ blepomen",
+          "我們看見",
+          "來 2:8–9",
+          "兩個動詞都指看見。第 8 節有 οὔπω（oupō，還沒有），看不見的是萬物都順服的情形。第 9 節先把那位降卑的放在句首，說完「我們看見」，隨即叫出「耶穌」。這是全卷第一次寫出祂的名字。分別在於兩次看見的對象，毋須替兩個動詞各定一種屬靈的視力。[4][10]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/254968/1390594/main-image",
+          "以金製橡葉和橡果組成的花冠",
+          "羅馬時期喪葬金冠｜公元一至二世紀",
+          "The Met · 57.59 · Mrs. Wallace Phillips 贈，1957 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/254968",
+          "館方指出，羅馬時期埃及的木乃伊肖像，常把逝者畫成戴着這類花冠。這件金冠本身的出土地不能由此推定。來 2:9 把死亡和冠冕連起來，究竟用甚麼作冠冕？"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 來 2 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.2.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 2 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.2.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 2 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.2.CNV",
+          "譯本對讀"
+        ],
+        [
+          "SBL Greek New Testament（Michael W. Holmes 編）與 MorphGNT 詞形標註 · ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+          "原文與詞形"
+        ],
+        [
+          "NET Bible 譯者 · 來 2 翻譯及經文註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+2&version=NET",
+          "翻譯及文本研究"
+        ],
+        [
+          "NABRE 編者 · 來 2 經文及節註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+2&version=NABRE",
+          "釋經註釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 詩 8:4–8",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.8.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "H. B. Swete 編 · 希臘文詩 8:4–6",
+          "https://biblehub.com/sepd/psalms/8.htm",
+          "古希臘譯本"
+        ],
+        [
+          "Bible Hub · 詩 8:5 逐詞，希伯來文本 8:6",
+          "https://biblehub.com/text/psalms/8-5.htm",
+          "希伯來文"
+        ],
+        [
+          "Jared Compton · “Made Lower than Angels”: A Fresh Look at Hebrews 2:5–9，Themelios 49.3，§1–2",
+          "https://www.thegospelcoalition.org/themelios/article/made-lower-than-angels-a-fresh-look-at-hebrews-25-9/",
+          "詩篇的受話者"
+        ],
+        [
+          "The Metropolitan Museum of Art · Gold funerary wreath，57.59",
+          "https://www.metmuseum.org/art/collection/search/254968",
+          "館藏及圖像"
+        ],
+        [
+          "Thayer · παραρρέω，來 2:1",
+          "https://biblehub.com/greek/3901.htm",
+          "希臘文詞典"
+        ],
+        [
+          "Bruce M. Metzger · A Textual Commentary on the Greek New Testament，來 2:9",
+          "https://www.bibliaplus.org/en/commentaries/428/a-textual-commentary-on-the-greek-new-testament-by-bruce-m-metzger/hebrews/2/9",
+          "抄本證據"
+        ],
+        [
+          "Bible Hub · 來 2:9 希臘文版本對讀",
+          "https://biblehub.com/text/hebrews/2-9.htm",
+          "原文工具"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:7",
+          "question": "說的是時間還是程度？",
+          "phrases": [
+            "**暫時**比天使低微",
+            "**暫時**比天使微小",
+            "**暫時**成了比天使卑微"
+          ],
+          "explanation": "三譯正文取時間，旁註都保留程度的讀法。βραχύ τι（brachy ti）兩者皆可。若從詩人的驚歎出發，人竟只微小一點。若從第 9 節回看，受死而得榮耀的先後次序，讓人明白為何三譯都選了「暫時」。[1][2][3][4][5][8]"
+        },
+        {
+          "ref": "2:9",
+          "question": "耶穌替人經歷了甚麼？",
+          "phrases": [
+            "替所有的人**嘗了死的滋味**",
+            "為人人**經歷了死亡**",
+            "為萬人**嘗了死味**"
+          ],
+          "explanation": "「嘗」在這裏指親身經歷。讀《和合本修訂版》，較不容易誤會成淺嘗一下。第 14 節還會說祂怎樣藉着死釋放人。第 9 節把「人人」和這一次的死亡緊緊連起來。[1][2][3][5]"
+        }
+      ]
+    },
+    "10199": {
+      "id": 10199,
+      "book": "希伯來書",
+      "day": 200,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "2:10–18",
+      "focus": [
+        "2:10",
+        "2:11",
+        "2:17"
+      ],
+      "passage": "來 2:10–18",
+      "themes": [
+        "兒子與弟兄",
+        "領路者的成全",
+        "釋放與贖罪",
+        "慈悲忠信的大祭司"
+      ],
+      "history": [
+        "奴役與怕死的比擬。1509 年版畫與詩中會眾分開。"
+      ],
+      "arguments": [
+        "受苦得完全的受詞是元帥。",
+        "兒子從受話者成為歌者，兒女引出血肉。",
+        "罪需贖，受試探者需助。"
+      ],
+      "connections": [
+        [
+          "詩 22:21–24",
+          "呼救、應允及公開稱弟兄。"
+        ],
+        [
+          "賽 8:17–18",
+          "倚靠與兒女。"
+        ],
+        [
+          "來 3:1–6、4:15、12:2",
+          "忠信、無罪、領路。"
+        ]
+      ],
+      "debates": [
+        "同出於一的所指。",
+        "成全關乎所受託付。",
+        "平息與贖罪，動詞及受詞不可省略。"
+      ],
+      "applications": [
+        "探病時不以釋放的應許阻止人訴說恐懼。"
+      ],
+      "words": [
+        [
+          "ἀρχηγόν",
+          "archēgon",
+          "元帥、開路者",
+          "來 2:10",
+          "這是 ἀρχηγός（archēgos）在句中的受格，正是「使……完全」的對象。讀「元帥」也許會想到發號施令的人。第 10 節卻把祂放在一群往榮耀去的人前面。到了 12:2，這個稱呼再度出現，那時我們會看見走在前面的耶穌經歷過甚麼。[4][5][11]"
+        ],
+        [
+          "ἱλάσκεσθαι",
+          "hilaskesthai",
+          "贖罪",
+          "來 2:17",
+          "這個不定詞說明大祭司所要做的事。緊接着的受詞是 τὰς ἁμαρτίας（tas hamartias，罪），後面的「百姓的」再說明是誰的罪。上一句說祂跟弟兄相同，現在卻看見，祂要為弟兄做一件他們需要別人代辦的事。[4][6][12]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/364738/769592/main-image",
+          "圓形版畫中，耶穌身處人群之中，幾個人圍在身旁，有人舉起手臂",
+          "《戲弄基督》｜Lucas van Leyden，1509 年，版畫",
+          "The Met · 40.41.4 · Joseph Pulitzer 遺贈購藏，1940 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/364738",
+          "畫家以一圈人物把受辱的人圍在中間。這是後世的受難圖像。來 2:12 另有一個「在會眾中」的場面。在那裏，站在人群中間的耶穌要開口說甚麼？"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》繁體 · 來 2 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/HEB.2.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 來 2 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.2.RCUV",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 來 2 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/HEB.2.CNV",
+          "譯本對讀"
+        ],
+        [
+          "SBL Greek New Testament（Michael W. Holmes 編）與 MorphGNT 詞形標註 · ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/79-Heb-morphgnt.txt",
+          "原文與詞形"
+        ],
+        [
+          "NET Bible 譯者 · 來 2 翻譯及經文註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+2&version=NET",
+          "翻譯及文本研究"
+        ],
+        [
+          "NABRE 編者 · 來 2 經文及節註",
+          "https://www.biblegateway.com/passage/?search=Hebrews+2&version=NABRE",
+          "釋經註釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 詩 22:21–24",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.22.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "H. B. Swete 編 · Septuagint，詩 22（希臘本 21）",
+          "https://biblehub.com/sepd/psalms/22.htm",
+          "古希臘譯本"
+        ],
+        [
+          "《和合本修訂版》神版 · 賽 8:17–18",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.8.RCUV",
+          "經文及旁註"
+        ],
+        [
+          "H. B. Swete 編 · 希臘文賽 8:17–18",
+          "https://biblehub.com/sepd/isaiah/8.htm",
+          "古希臘譯本"
+        ],
+        [
+          "Craig R. Koester · Commentary on Hebrews 2:10–18，家人、領路與釋放",
+          "https://www.workingpreacher.org/commentaries/narrative-lectionary/preaching-series-on-hebrews-2/commentary-on-hebrews-210-18-5",
+          "Working Preacher"
+        ],
+        [
+          "Thayer · ἱλάσκομαι，來 2:17 的受詞",
+          "https://biblehub.com/greek/2433.htm",
+          "希臘文詞典"
+        ],
+        [
+          "The Metropolitan Museum of Art · Lucas van Leyden · The Mocking of Christ, from the Circular Passion，40.41.4",
+          "https://www.metmuseum.org/art/collection/search/364738",
+          "館藏及圖像"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:10",
+          "question": "上帝要使誰得以完全？",
+          "phrases": [
+            "使他們救恩的**元首**得以成全",
+            "使救他們的**元帥**因受苦難而得以完全",
+            "使救他們的**元首**藉著受苦而得到成全"
+          ],
+          "explanation": "《中文標準譯本》在「元首」旁另列「創始者」。三譯都把許多人和那一位分開，許多人要被帶進榮耀，那一位要經過苦難。把「帶領」讀進這個稱號，便能聽見領路的意思。[1][2][3][5]"
+        },
+        {
+          "ref": "2:11",
+          "question": "「一」後面有沒有說明是誰？",
+          "phrases": [
+            "都是出於**同一位**",
+            "都是出於**一**",
+            "同是出於**一個源頭**"
+          ],
+          "explanation": "ἐξ ἑνός（ex henos）只寫「出於一」。緊接上帝帶領眾兒子，很自然會想到同一位父。往下看，共有血肉、同屬一家的關係也愈來愈清楚。「源頭」保留較寬的意思。講員自己從這個「一」推出的結果，是兒子肯稱他們為弟兄。[1][2][3][4][5]"
+        },
+        {
+          "ref": "2:17",
+          "question": "譯文怎樣表達大祭司的工作？",
+          "phrases": [
+            "為子民的罪孽獻上**平息祭**",
+            "為百姓的罪獻上**贖罪祭**",
+            "為人民**贖罪**"
+          ],
+          "explanation": "《中文標準譯本》旁註另有「挽回祭」。譯成「平息祭」會令人想到神人之間的關係如何恢復，譯成「贖罪祭」會讓人想到祭司獻祭。《新譯本》用動詞，較貼近這裏的句法。原句點明罪要處理，至於祭司帶着甚麼進去，講員要到 9:11–14 才細說。[1][2][3][4][12]"
+        }
+      ]
     }
   }
 }
