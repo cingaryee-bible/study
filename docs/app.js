@@ -468,7 +468,7 @@ function observation(l){
  return (l.observe?'<h3 class="observe">觀察問題</h3>'+paras([l.observe]):'')+hint+legacy
 }
 function studySection(l,a,i){
- const art=i?'':figure(l.image,l.book==='出埃及記')
+ const art=i?'':figure(l.image,l.book==='出埃及記'||l.book==='創世記')
  const note=l.religionNote&&i===(l.religionSection??0)?religionNotice:''
  return prose(a)+art+note
 }
@@ -486,7 +486,7 @@ function article(){
    if(l.readings?.length)out+=section(l.day>365?'讀前經文':'從卷首讀到卷末',l.readings.map(passage).join(''),'soft','books')
    out+=txt('今天先認識這卷書，文中的經節可留待日後逐段研讀。','soft top')+prose(g.opening)+prose(g.names)
   }
-  out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image,l.book==='出埃及記')+(l.religionNote?religionNotice:'')
+  out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image,l.book==='出埃及記'||l.book==='創世記')+(l.religionNote?religionNotice:'')
   if(!guided)out+=outline
  }
  else out+=section(intro?'讀前經文':'先讀經文',l.readings.map(passage).join('')+

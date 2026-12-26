@@ -18,6 +18,11 @@ let chapters=Array(50).fill(0)
 for(const l of items){
  selected=l.id
  const html=article()
+ // Captions use the same numbered source buttons as the article.
+ const caption=html.split('<figcaption>')[1]?.split('</figcaption>')[0]||''
+ const expected=[...(lesson(l.id).image?.[5]||'').matchAll(/\\[(\\d+)\\]/g)].map(m=>m[1])
+ const rendered=[...caption.matchAll(/data-a="ref:(\\d+)"/g)].map(m=>m[1])
+ assert.deepEqual(rendered,expected,'Genesis caption '+l.id)
  assert.equal((html.match(/class="word"/g)||[]).length,lesson(l.id).words.length);assert(html.includes('lang="he" dir="rtl"'));assert(html.includes('class="sound" dir="ltr"'));assert(html.includes('class="sense"'))
  assert(!/undefined|NaN|\\[object Object\\]/.test(html),'bad article '+l.id)
  assert(html.includes('禱告')&&html.includes('完成今日研讀'))
