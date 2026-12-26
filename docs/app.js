@@ -413,9 +413,9 @@ function showFigure(button){
  document.body.append(viewer)
  viewer.showModal()
 }
-function figure([file,alt,type,credit,url,prompt,cc]){
+function figure([file,alt,type,credit,url,prompt,cc],cite=false){
  const src=file.startsWith('https:')?file:'study/'+file
- return `<figure><button type="button" class="figure-open" data-a="view-image" aria-haspopup="dialog" aria-label="查看大圖：${esc(alt)}"><img decoding="async" referrerpolicy="no-referrer" src="${src}" width="540" height="320" alt="${esc(alt)}"></button><figcaption><b>${esc(type)}</b>${txt(esc(prompt),'')}${link(url,esc(credit))}${cc?link(cc,'授權條款'):''}</figcaption></figure>`
+ return `<figure><button type="button" class="figure-open" data-a="view-image" aria-haspopup="dialog" aria-label="查看大圖：${esc(alt)}"><img decoding="async" referrerpolicy="no-referrer" src="${src}" width="540" height="320" alt="${esc(alt)}"></button><figcaption><b>${esc(type)}</b>${cite?paras([prompt]):txt(esc(prompt),'')}${link(url,esc(credit))}${cc?link(cc,'授權條款'):''}</figcaption></figure>`
 }
 function source([s,url,category,pg]){
  let type=category||(/biblehub/.test(url)?'原文工具':/metmuseum|britishmuseum|art\.|museum/.test(url)?'館藏資料':/usccb|hkbs|bible.org|biblegateway/.test(url)?'經文及註釋':/map/.test(url)?'地圖':/thetorah/.test(url)?'研究文章':'參考資料')
@@ -475,10 +475,10 @@ function article(){
    if(l.readings?.length)out+=section(l.day>365?'讀前經文':'從卷首讀到卷末',l.readings.map(passage).join(''),'soft','books')
    out+=txt('今天先認識這卷書，文中的經節可留待日後逐段研讀。','soft top')+prose(g.opening)+prose(g.names)
   }
-  out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image)
+  out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image,l.book==='出埃及記')+(l.religionNote?religionNotice:'')
   if(!guided)out+=outline
  }
- else out+=section(intro?'讀前經文':'先讀經文',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join('')+txt('YouVersion · 中文標準譯本（繁體）')+paras([l.observe])+(l.trail?'<ol>'+l.trail.map(t=>'<li>'+t+'</li>').join('')+'</ol>':''),'soft','books')+l.sections.map((a,i)=>prose(a)+(i?'':figure(l.image)+(l.religionNote?religionNotice:''))).join('')
+ else out+=section(intro?'讀前經文':'先讀經文',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join('')+txt('YouVersion · 中文標準譯本（繁體）')+paras([l.observe])+(l.trail?'<ol>'+l.trail.map(t=>'<li>'+t+'</li>').join('')+'</ol>':''),'soft','books')+l.sections.map((a,i)=>prose(a)+(i?'':figure(l.image,l.book==='出埃及記')+(l.religionNote?religionNotice:''))).join('')
  if(l.mapNotes)out+=prose(l.mapNotes)
  out+=articleGuides(l.id)
  out+=section(g?'從原文認出全書的線索':'原文細讀',l.words.map(wordNote).join('')+(l.comparisons||[]).map(a=>'<div class="soft">'+a.map(([t,s])=>'<p><b>'+esc(t)+'</b>　'+esc(s)+'</p>').join('')+'</div>').join(''),'words','pencil')
