@@ -109,7 +109,21 @@ for(const [i,d] of psalmItems.slice(1,8).entries()){
  scrollY=1900;act('read:'+d.id);assert.equal(scrollY,0)
  const html=article(),l=lesson(selected)
  assert.equal(l.id,10073+i);assert.equal(l.name,'詩篇 '+n);assert.equal(l.title,d.title)
- for(const k of ['三譯本對讀 · 詩 '+n+':','lang="he" dir="rtl"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','詩篇選讀 · 七組目錄','整合靈修',l.image[0],'2625/PSA.'+n+'.','40/PSA.'+n+'.','312/PSA.'+n+'.',l.compareNote])assert(html.includes(k),d.day+' '+k)
+ const grouped=!!l.compareGroups?.length
+ if(grouped){
+  assert.equal(html.split('class="verse-group"').length-1,l.compareGroups.length)
+  assert.equal(html.split('<th scope="row">').length-1,l.compareGroups.length*3)
+  for(const g of l.compareGroups){
+   assert(html.includes('詩 '+g.ref+'</span>'+esc(g.question)),d.day+' '+g.ref)
+   for(const phrase of g.phrases){
+    const parts=esc(phrase).split('**')
+    assert.equal(parts.length,3)
+    assert(html.includes('<td>'+parts[0]+'<mark>'+parts[1]+'</mark>'+parts[2]+'</td>'),d.day+' '+phrase)
+   }
+   assert(html.includes(paras([g.explanation])),d.day+' '+g.ref+' 細讀譯文')
+  }
+ }
+ for(const k of [grouped?'三譯本對讀 · 詩篇</summary>':'三譯本對讀 · 詩 '+n+':','lang="he" dir="rtl"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','詩篇選讀 · 七組目錄','整合靈修',l.image[0],'2625/PSA.'+n+'.','40/PSA.'+n+'.','312/PSA.'+n+'.',grouped?'關鍵用詞（節錄）':l.compareNote])assert(html.includes(k),d.day+' '+k)
  assert(!urls.has(l.image[0]))
  urls.add(l.image[0])
  for(let j=1;j<=l.sources.length;j++)assert(html.includes('data-a="ref:'+j+'"'))
