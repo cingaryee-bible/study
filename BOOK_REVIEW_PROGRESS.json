@@ -916,11 +916,25 @@
       ],
       "result": "兩個分支均通過 14 個測試檔和逐篇進度檢查。正式候選版 a0b9383358c4af21 已在 320 和 390 像素對每篇檢驗一般與復原入口，共 136 次。包括導論收展、前後篇、經文連結、三譯、註腳、圖片放大、筆記重開及返回導論。",
       "next": "只發佈本卷資料、路線和四個建置檔，再核對部署、站上版本、導論、分段銜接、卷末及配圖。"
+    },
+    {
+      "batch": "C8",
+      "title": "正式站發佈及逐篇核查",
+      "days": [],
+      "bridges": [],
+      "context": "[發佈提交 06d7c0e](https://github.com/cingaryee-bible/study/commit/06d7c0e1c438d40ba77094aba7abf58ce0e13bfd) 只改申命記正文、路線及 index.html、open.html、sw.js、version.json。保留主線其餘檔案、文章 ID、日序及讀者資料。[GitHub Pages 部署](https://github.com/cingaryee-bible/study/actions/runs/51979483119) 成功，[正式站版本](https://study.cingaryee.com/version.json) 與驗收版本一致，均為 a0b9383358c4af21。",
+      "notes": [],
+      "repeat": [
+        "在正式站逐篇打開第 310–326、333–349 日，核對日次和標題。34 處配圖共 33 幅，全部完成載入且可見。[第 319 日](https://study.cingaryee.com/#read-10315) 原圖亦驗證成功。圖片由館方提供，日後可用性仍視乎外站。",
+        "[導論](https://study.cingaryee.com/#read-20307) 已核試讀、閱讀地圖、延伸研究開合與細讀譯文。第 326 日預告詩 119 六天，第 333 日回到掌權者如何聽律法。[第 343 日](https://study.cingaryee.com/#read-10339) 已核申 27:4 三個逐節連結和異文。[第 349 日](https://study.cingaryee.com/#read-10345) 保留兩行手帳和約書亞記導論入口。"
+      ],
+      "result": "全卷診斷、實質修訂、驗收、發佈及正式站核查完成。無待修訂篇目。經文本身未能確定的問題保留在各篇，並已註明證據和限制。",
+      "next": "本卷第二輪完成。留待第三輪全年覆核跨卷重複及全年次序，未動下一卷。"
     }
   ],
-  "completed": false,
-  "published": false,
-  "liveChecked": false,
+  "completed": true,
+  "published": true,
+  "liveChecked": true,
   "unresolved": [],
   "previousBooks": {
     "Genesis": {
@@ -11103,12 +11117,70 @@
       349
     ]
   },
-  "phase": "C",
-  "next": "只發佈本卷資料、路線和四個建置檔，再核對部署、站上版本、導論、分段銜接、卷末及配圖。",
+  "phase": "complete",
+  "next": "本卷第二輪完成。留待第三輪全年覆核跨卷重複及全年次序，未動下一卷。",
   "textAccepted": true,
   "testsPassed": true,
-  "readyToPublish": true,
+  "readyToPublish": false,
   "testedMain": "e4556f4ef582a8ac64c9d3c4b61c9fa5c3716a48",
   "articleRevision": "c728713729c3f13b0b71eb4b805138bc8269efea",
-  "candidateBuild": "a0b9383358c4af21"
+  "candidateBuild": "a0b9383358c4af21",
+  "release": {
+    "base": "e4556f4ef582a8ac64c9d3c4b61c9fa5c3716a48",
+    "review": "bd118c22b3c5aecbd165bb674ff43f57843d25e9",
+    "commit": "06d7c0e1c438d40ba77094aba7abf58ce0e13bfd",
+    "build": "a0b9383358c4af21",
+    "workflow": 51979483119,
+    "paths": [
+      "docs/study/deuteronomy.json",
+      "docs/route.js",
+      "docs/open.html",
+      "docs/index.html",
+      "docs/sw.js",
+      "docs/version.json"
+    ],
+    "tests": 14,
+    "widths": [
+      320,
+      390
+    ],
+    "mobileCases": 136,
+    "comparisons": 128,
+    "images": 33,
+    "chapters": 34,
+    "verses": 959,
+    "deployment": "success",
+    "liveDays": 34,
+    "liveFigures": 34,
+    "liveChecks": [
+      {
+        "url": "https://study.cingaryee.com/version.json",
+        "build": "a0b9383358c4af21"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-20307",
+        "details": "導論、試讀、全卷閱讀地圖、延伸研究開合、申 1:1 對讀及細讀譯文"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-10315",
+        "details": "第 319 日蝕刻畫已載入，館號 59.644.8(4)，原寬 1200 像素。"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-10322",
+        "details": "第 326 日接詩 119:1–32，提示暫離六天。"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-10329",
+        "details": "第 333 日從詩篇 119 的掌權者重返摩押平原。"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-10339",
+        "details": "第 343 日申 27:4 兩山的異文、三個譯本的逐節連結。"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-10345",
+        "details": "第 349 日回應兩行手帳，第 350 日約書亞記導論、第 351 日首章。"
+      }
+    ]
+  }
 }
