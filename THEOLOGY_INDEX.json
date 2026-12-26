@@ -50224,6 +50224,472 @@
           "explanation": "原文先用雙數說「兩天」，再說「一個月」，最後是複數 יָמִים（yāmîm，日子）。按時間愈來愈長的排列和這個詞在別處的用法，可以理解為一年。《中文標準譯本》旁註也列出「許多日子」。《和合本修訂版》把長短留得較開。無論怎樣譯，都沒有說住滿這段時間就得走。[2][6][14][15][17][18]"
         }
       ]
+    },
+    "10276": {
+      "id": 10276,
+      "day": 279,
+      "book": "民數記",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "10",
+      "focus": [
+        "10:7",
+        "10:31",
+        "10:36"
+      ],
+      "passage": "民 10:1–36",
+      "themes": [
+        "召聚、記念和拔營",
+        "人作眼目與約櫃前行",
+        "行軍中的祈求"
+      ],
+      "history": [
+        "銀號由祭司吹，埃及浮雕手持號筒，頭部缺失，多數顏料為近代。"
+      ],
+      "arguments": [
+        "3–7 號筒數目與號聲，9–10 戰事及喜慶。",
+        "17、21 帳幕與聖物分隊，29、32 善待與條件，33、36 尋找與回來。"
+      ],
+      "connections": [
+        "民 2、4、9 的方位、職責和指示，13:2 同根窺探。",
+        "出 2、3 和士 1、4 的姻親，詩 68:1–6。"
+      ],
+      "debates": [
+        "何巴與流珥的稱謂，子孫同行不能代替本人答覆。",
+        "中間與前導、三天路程不作距離換算，10:36 呼語或方向。"
+      ],
+      "applications": [
+        "請教無障礙路線，先問同行者，尊重不隨行的決定。不把異議者視為上帝的仇敵。"
+      ],
+      "words": [
+        [
+          "לְעֵינַיִם",
+          "ləʿênayim",
+          "作眼目",
+          "民 10:31",
+          "原文先說「為我們」，再說「作眼睛」。前一句的 חֲנֹתֵנוּ（ḥănōṯēnû）是「我們安營」這件事。摩西請何巴幫忙，所看重的跟安營有關。究竟着眼於選擇地方，還是怎樣紮營，三譯的措辭有不同側重。[4][9][10]"
+        ],
+        [
+          "לָתוּר",
+          "lāṯûr",
+          "去尋找、察看",
+          "民 10:33",
+          "這個不定詞帶出約櫃走在前面的目的。為誰找？為百姓。找甚麼？安歇的地方。到了 13:2，同一個動詞換了主語和對象，這次要人去窺探迦南地。將來讀他們帶回來的報告，可以記得，在他們動身以前，已有一段為他們尋找安歇之處的路。[8][9][11][12]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545020/1702943/main-image",
+          "石灰岩上保留一個人的軀幹和雙腿，他把一枝號筒橫拿在身前，頭部已殘缺",
+          "手持號筒的人｜埃及新王國阿瑪納時期，約公元前 1347–1330 年",
+          "大都會藝術博物館 1991.240.14 · 石灰岩，多數顏料為近代所加，公有領域。",
+          "https://www.metmuseum.org/art/collection/search/545020",
+          "館方推測這塊石雕可能出自赫爾莫波利斯，原來或在阿瑪納。留意號筒有多長，哪一端較闊。這件埃及浮雕讓我們看見號筒的形狀，無法告訴我們以色列的祭司怎樣吹，也聽不出兩種信號的分別。"
+        ]
+      ],
+      "sources": [
+        [
+          "《和合本修訂版》神版 · 民數記 10 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "Eryl W. Davies · Numbers（New Century Bible Commentary），頁 86–89｜號筒、召集和起行的分別，戰時和節期的用途",
+          "https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century-bible-commentary_davies.pdf#page=157",
+          "學術註釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 民 2:3–31，諸營方位和會幕位置",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "NET Bible · 民 10 章譯註｜5、7、9、29、31 節，號聲、蒙記念、姻親和同行的推測",
+          "https://www.biblegateway.com/passage/?search=Numbers+10&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "Bible Hub · 民 10:9｜得蒙記念和得救的被動語態",
+          "https://biblehub.com/text/numbers/10-9.htm",
+          "原文工具"
+        ],
+        [
+          "《和合本修訂版》神版 · 民 9:15–23，雲彩和安營",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 民 4:5–15、24–32，法櫃及各家所抬",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "Eryl W. Davies · Numbers（New Century Bible Commentary），頁 90–98｜起行、姻親與何巴的回應、約櫃前行和兩句祈求",
+          "https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century-bible-commentary_davies.pdf#page=161",
+          "學術註釋"
+        ],
+        [
+          "Open Scriptures · Westminster Leningrad Codex，民數記希伯來文與詞形，按 Num.章.節 定位",
+          "https://github.com/openscriptures/morphhb/blob/master/wlc/Num.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Bible Hub · 民 10:31｜我們安營與作眼目",
+          "https://biblehub.com/text/numbers/10-31.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 民 10:33｜為他們尋找安歇的地方",
+          "https://biblehub.com/text/numbers/10-33.htm",
+          "原文工具"
+        ],
+        [
+          "《和合本修訂版》神版 · 民 13:2，派人窺探迦南地",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "Bible Hub · 民 10:5｜起行的號聲",
+          "https://biblehub.com/text/numbers/10-5.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 民 10:7｜吹號與否定的動詞",
+          "https://biblehub.com/text/numbers/10-7.htm",
+          "原文工具"
+        ],
+        [
+          "《中文標準譯本》繁體 · 民數記 10 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/NUM.10.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 民數記 10 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/NUM.10.CNV",
+          "譯本對讀"
+        ],
+        [
+          "Bible Hub · 民 10:36｜回來與以色列的千萬人",
+          "https://biblehub.com/text/numbers/10-36.htm",
+          "原文工具"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 2:16–21，流珥與西坡拉",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "Bible Hub · 民 10:29｜何巴、流珥與姻親稱謂",
+          "https://biblehub.com/text/numbers/10-29.htm",
+          "原文工具"
+        ],
+        [
+          "《和合本修訂版》神版 · 士 4:11，何巴的後裔",
+          "https://www.bible.com/zh-TW/bible/2625/JDG.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 3:1，摩西的岳父葉特羅",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 士 1:16，後代與猶大人同行",
+          "https://www.bible.com/zh-TW/bible/2625/JDG.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 詩 68:1–6，興起的呼求與受保護的人",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.68.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "10:7",
+          "question": "召集會眾時，不要吹出哪一種聲音？",
+          "phrases": [
+            "但不要吹**警號**",
+            "卻不要吹出**大聲**",
+            "卻不要吹**大聲**"
+          ],
+          "explanation": "第 5 節用名詞 תְּרוּעָה（tərûʿâ），第 7 節否定的是同根的動詞。《中文標準譯本》從警示的用途來譯，《和合本修訂版》和《新譯本》讓人注意聲量。第 5、6 節是起行，到了第 9 節才是戰事。這幾節能確定兩種號聲要分得出來，卻不足以寫下每一下有多長、多響。[1][4][13][14][15][16]"
+        },
+        {
+          "ref": "10:31",
+          "question": "摩西希望何巴幫忙看甚麼？",
+          "phrases": [
+            "了解曠野紮營的**地方**，可以作我們的**嚮導**",
+            "知道我們**要在曠野安營**，你可以當我們的**眼目**",
+            "知道我們應**怎樣**在曠野安營，你可以作我們的**眼目**"
+          ],
+          "explanation": "《中文標準譯本》把作用譯作「嚮導」，旁註保留「眼睛」。《新譯本》補出「怎樣」。《和合本修訂版》保留安營和眼目的關係，留給讀者想像，何巴看得出甚麼是這群人需要知道的。[1][10][15][16]"
+        },
+        {
+          "ref": "10:36",
+          "question": "「以色列的千萬人」連在哪裏讀？",
+          "phrases": [
+            "求你**回到**千千萬萬以色列人當中",
+            "**以色列千萬人的耶和華**啊，求你回來",
+            "求你歸來，**回到**以色列的千萬人中"
+          ],
+          "explanation": "原文先求耶和華回來，接着就是「以色列的千萬人」，中間沒有明寫「到」。《和合本修訂版》正文把人數連進對耶和華的稱呼，旁註則跟《新譯本》和《中文標準譯本》正文一樣，讀成求祂回到百姓中間。後一種讀法可把這群人理解為「回來」所指的方向。[1][8][15][16][17]"
+        }
+      ]
+    },
+    "10277": {
+      "id": 10277,
+      "day": 280,
+      "book": "民數記",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "11、12",
+      "focus": [
+        "11:17",
+        "11:25",
+        "12:2",
+        "12:8"
+      ],
+      "passage": "民 11:1–35、12:1–16",
+      "themes": [
+        "厭棄與訴苦",
+        "賜靈、分擔與先知的職分",
+        "代求、隔離與接回"
+      ],
+      "history": [
+        "埃及苦工與餐單，嗎哪的製備，鵪鶉雛鳥浮雕，七天隔離。"
+      ],
+      "arguments": [
+        "11:12–17 承擔與複數主語，29、31 靈與風。",
+        "11:29 願眾人作先知，12:6–8 盡忠與直接對話。",
+        "12:1–2 單複數與共同責任，13 懇求，15 等候。"
+      ],
+      "connections": [
+        "出 1、2、15、18、33，米甸家室、女先知、分工及見面。",
+        "可 9:38–40 不跟從與已登記的分別。"
+      ],
+      "debates": [
+        "七十人的名單範圍，說預言非必指預告。",
+        "古實女子身分、敘事接合與米利暗單獨受罰未能確知。"
+      ],
+      "applications": [
+        "共同承擔照顧和統籌。不以權柄壓住別人的恩賜，不從疾病倒推罪責。"
+      ],
+      "words": [
+        [
+          "וְנָשְׂאוּ אִתְּךָ",
+          "wənāśəʾû ʾittəḵā",
+          "他們要和你一同擔當",
+          "民 11:12、14、17",
+          "第 12 節把孩子「抱」在懷裏，第 14 節「帶領」這群人，第 17 節「分擔」擔子，三處的動詞都出自 נשׂא（nāśāʾ，拿起、承擔）。第 14 節摩西說「我」和「獨自」，第 17 節動詞變成複數，後面緊貼着「與你」。那個還要人抱的孩子，如今多了許多雙手。[3][5][8]"
+        ],
+        [
+          "רוּחוֹ ／ וְרוּחַ",
+          "rûḥô ／ wərûaḥ",
+          "祂的靈 ／ 有一陣風",
+          "民 11:29、31",
+          "同一個名詞，先帶着「祂的」這個詞尾，說的是摩西願上帝賜給人的靈。隔了一節，從耶和華那裏颳來的卻是把鵪鶉帶到營中的風。兩件事都來自耶和華。從人怎樣說預言，到風怎樣把鳥颳來，前後的動作讓人聽出一個詞在兩處的意思。[3][7][8][9]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/551508/1212449/main-image",
+          "石灰岩板上有一隻側身向右的鵪鶉雛鳥，翅膀收在身旁，左上角有凸起的直角",
+          "鵪鶉雛鳥浮雕板｜埃及，公元前 400–30 年",
+          "大都會藝術博物館 07.228.8 · 石灰岩，公有領域。",
+          "https://www.metmuseum.org/art/collection/search/551508",
+          "石板只有一隻雛鳥。回到民 11:31–32，敘述者用了多遠的路程、多少時間、多少收穫，來寫那一場捕捉？這塊浮雕描繪鳥的外形，不能用來推算營裏的數量。"
+        ]
+      ],
+      "sources": [
+        [
+          "《和合本修訂版》神版 · 民數記 11 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 1:13–14，埃及的苦工",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "NET Bible · 民 11 章譯註｜12、14、25、26、29、31 節，撫養、重擔、說預言、名單、願望、靈與風",
+          "https://www.biblegateway.com/passage/?search=Numbers+11&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "Bible Hub · 民 11:12｜懷胎、養育與吃奶的孩子",
+          "https://biblehub.com/text/numbers/11-12.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 民 11:17｜一起承擔與不再獨力擔當",
+          "https://biblehub.com/text/numbers/11-17.htm",
+          "原文工具"
+        ],
+        [
+          "Eryl W. Davies · Numbers（New Century Bible Commentary），頁 98–113｜他備拉、兩個回應、長老的名單與鵪鶉",
+          "https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century-bible-commentary_davies.pdf#page=169",
+          "學術註釋"
+        ],
+        [
+          "Bible Hub · 民 11:29｜嫉妒的問句與賜靈的願望",
+          "https://biblehub.com/text/numbers/11-29.htm",
+          "原文工具"
+        ],
+        [
+          "Open Scriptures · Westminster Leningrad Codex，民數記希伯來文與詞形，按 Num.章.節 定位",
+          "https://github.com/openscriptures/morphhb/blob/master/wlc/Num.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Bible Hub · 民 11:31｜風與鵪鶉",
+          "https://biblehub.com/text/numbers/11-31.htm",
+          "原文工具"
+        ],
+        [
+          "《中文標準譯本》繁體 · 民數記 11 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/NUM.11.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 民數記 11 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/NUM.11.CNV",
+          "譯本對讀"
+        ],
+        [
+          "Bible Hub · 民 11:25｜說預言及句末的否定",
+          "https://biblehub.com/text/numbers/11-25.htm",
+          "原文工具"
+        ],
+        [
+          "Swete 編《七十士譯本》民 11:25 · οὐκέτι προσέθεντο",
+          "https://biblehub.com/sepd/numbers/11.htm",
+          "古代譯本"
+        ],
+        [
+          "《和合本修訂版》神版 · 民數記 12 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《中文標準譯本》繁體 · 民數記 12 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/NUM.12.CSBT",
+          "譯本對讀"
+        ],
+        [
+          "《新譯本》繁體 · 民數記 12 章正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/NUM.12.CNV",
+          "譯本對讀"
+        ],
+        [
+          "NET Bible · 民 12 章譯註｜1–3、8、10、15 節，古實女子、說話者、形像、病名與被接回",
+          "https://www.biblegateway.com/passage/?search=Numbers+12&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "Bible Hub · 民 12:2｜複數說話者與介詞",
+          "https://biblehub.com/text/numbers/12-2.htm",
+          "原文工具"
+        ],
+        [
+          "Eryl W. Davies · Numbers（New Century Bible Commentary），頁 120–124｜僕人、盡忠與口對口說話",
+          "https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century-bible-commentary_davies.pdf#page=191",
+          "學術註釋"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 33:11、20–23，與摩西直接說話和見面的限制",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 15:20，米利暗女先知",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《和合本修訂版》神版 · 出 2:16–21，西坡拉的家庭",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本對讀"
+        ],
+        [
+          "《新美國聖經》修訂版 · 民 12:1、2、7、10 註，古實女子與西坡拉的讀法、託付與病名",
+          "https://bible.usccb.org/bible/numbers/12",
+          "經文及註釋"
+        ],
+        [
+          "Eryl W. Davies · Numbers（New Century Bible Commentary），頁 113–120｜兩個話題的關係，古實女子的不同理解",
+          "https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century-bible-commentary_davies.pdf#page=184",
+          "學術註釋"
+        ],
+        [
+          "Bible Hub · 民 12:1｜第一個動詞的性與數",
+          "https://biblehub.com/text/numbers/12-1.htm",
+          "原文工具"
+        ],
+        [
+          "Eryl W. Davies · Numbers（New Century Bible Commentary），頁 124–126｜病名、代求、羞辱與隔離",
+          "https://biblicalstudies.org.uk/pdf/e-books/davies_eryl-w/numbers_new-century-bible-commentary_davies.pdf#page=195",
+          "學術註釋"
+        ],
+        [
+          "Bible Hub · 民 12:13｜五個詞與兩次懇求",
+          "https://biblehub.com/text/numbers/12-13.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 民 12:15｜被隔離和被接回",
+          "https://biblehub.com/text/numbers/12-15.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 民 12:8｜口對口、清楚和形像",
+          "https://biblehub.com/text/numbers/12-8.htm",
+          "原文工具"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "11:17",
+          "question": "長老跟摩西一起承擔甚麼？",
+          "phrases": [
+            "與你一同**背負**這民眾的重擔",
+            "和你**分擔帶領**百姓的擔子",
+            "與你一同**擔當管理**人民的責任"
+          ],
+          "explanation": "《中文標準譯本》保留背負重物的畫面。《新譯本》說出管理的責任。《和合本修訂版》把帶領和擔子放在一起。把三句話放回摩西抱着孩子的比喻，哪一個譯法最能讓你聽出上帝回答了他哪一句話？[1][5][10][11]"
+        },
+        {
+          "ref": "11:25",
+          "question": "靈停在長老身上，發生了甚麼？",
+          "phrases": [
+            "說**神言**；他們以後再沒有說過",
+            "說**預言**，以後卻沒有再說了",
+            "說**預言**，以後卻沒有再說"
+          ],
+          "explanation": "《中文標準譯本》用「神言」。讀《和合本修訂版》和《新譯本》的「預言」，不必先想成預告將來。經文沒有記下內容。原文末句是「沒有再加」，希臘譯本也讀成沒有再繼續。停止的是這一次的說話，經文沒有說長老從此不用分擔了。[1][3][6][10][11][12][13]"
+        },
+        {
+          "ref": "12:2",
+          "question": "他們問的是耶和華跟誰說，還是藉誰說？",
+          "phrases": [
+            "僅僅**藉著**摩西說話嗎",
+            "只**與**摩西說話嗎",
+            "單單**與**摩西說話"
+          ],
+          "explanation": "原文在摩西和「我們」之前用同一個介詞 בְּ（bə）。《中文標準譯本》着眼於傳話的人，《和合本修訂版》和《新譯本》着眼於聽上帝說話的人。第 6 至 8 節的回答，讓人從上帝說話的方式，明白摩西領受的託付有何獨特。[14][15][16][17][18]"
+        },
+        {
+          "ref": "12:8",
+          "question": "「面對面」後面緊接着哪幾個字？",
+          "phrases": [
+            "**清清楚楚**，並不用謎語",
+            "**清清楚楚**，不用謎語",
+            "是**親自說的**，不是用謎語"
+          ],
+          "explanation": "三譯都用「面對面」譯 פֶּה אֶל־פֶּה（peh ʾel peh，口對口）。《新譯本》說出親自交談，《中文標準譯本》和《和合本修訂版》說出話語清楚。這節還說摩西看見耶和華的形像。出 33:11、20 既說上帝與他面對面說話，又說人不能見祂的面而存活。談話的直接和所能看見的限度，要分開細讀。[14][15][16][19][20][29]"
+        }
+      ]
     }
   }
 }
