@@ -469,7 +469,7 @@ function observation(l){
  return (l.observe?'<h3 class="observe">觀察問題</h3>'+paras([l.observe]):'')+hint+legacy
 }
 function studySection(l,a,i){
- const art=i?'':figure(l.image,l.book==='出埃及記'||l.book==='創世記'||l.book==='雅各書')
+ const art=i?'':figure(l.image,true)
  const note=l.religionNote&&i===(l.religionSection??0)?religionNotice:''
  return prose(a)+art+note
 }
@@ -487,7 +487,7 @@ function article(){
    if(l.readings?.length)out+=section(l.day>365?'讀前經文':'從卷首讀到卷末',l.readings.map(passage).join(''),'soft','books')
    out+=txt('今天先認識這卷書，文中的經節可留待日後逐段研讀。','soft top')+prose(g.opening)+prose(g.names)
   }
-  out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image,l.book==='出埃及記'||l.book==='創世記'||l.book==='雅各書')+(l.religionNote?religionNotice:'')
+  out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image,true)+(l.religionNote?religionNotice:'')
   if(!guided)out+=outline
  }
  else out+=section(intro?'讀前經文':'先讀經文',l.readings.map(passage).join('')+
@@ -1003,7 +1003,7 @@ Object.assign(exhibits,{
  journey322265:["322265/1825370","感恩石壇｜敘利亞，可能出自帕爾米拉，約公元 232 年"],
  journey545318:["545318/1224513","王后 Neferu 的褶襉麻布｜埃及中王國，約公元前 2051–2030 年"],
  journey546100:["546100/2321607","臂形香爐｜埃及後期，公元前 525–343 年"],
- journey545020:["545020/1702943","吹號者｜埃及新王國，約公元前 1353–1336 年，石灰岩"],
+ journey545020:["545020/1702943","手持號筒的人｜埃及新王國阿瑪納時期，約公元前 1347–1330 年，石灰岩（1991.240.14）"],
  journey544064:["544064/1162339","葡萄藤｜埃及新王國，約公元前 1353–1336 年，彩繪石灰岩"],
  journey468662:["468662/1591290","約書亞與迦勒｜德國紐倫堡，約 1500 年，黃銅"],
  journey446124:["446124/2530462","門柱｜埃及，公元六至七世紀，石灰岩"],
@@ -1048,12 +1048,12 @@ const studyExtras=[
   "對讀利未記 10:1 和 16:12。兩處都有火和香，經文怎樣交代火的來處和上主的吩咐？",
   "用有柄淺盤表達盛炭的動作。第 214 日的埃及臂形香爐，前端手掌已佚。館方把跪像辨認為古埃及宗教禮儀中的王。它不能用來復原亞倫的香爐。",
   [["NABRE · 利未記 16 經文及註釋","https://www.biblegateway.com/passage/?search=Leviticus+16&version=NABRE"]]],
- ["trumpets","銀號筒",[10276],"journey545020","民數記 10:1–10","NUM/10","兩支銀號",
+ ["trumpets","銀號筒",[10276],"journey545020","民數記 10:1–10","NUM/10","兩枝銀號筒",
   "聽見號聲，該起行還是集合？",
-  "兩支號筒用銀錘成。兩支同吹，全會眾到會幕門口集合。只吹一支，前來的就是首領。輪到各營起行，還要聽另一種吹法。一個站在帳棚前的人，要分辨的不止是聲音大小。",
-  "第 8–10 節由誰吹號？從戰場轉到節期，號聲又在哪一刻響起？",
-  "直管和喇叭口參考埃及吹號者浮雕。銀色與數量依照民數記，浮雕無法證實以色列號筒的尺寸。",
-  [["USCCB · 民數記 10 經文及註釋","https://bible.usccb.org/bible/numbers/10"]]],
+  "摩西要用銀子錘出兩枝號筒，由亞倫子孫中作祭司的吹。兩枝同吹，全會眾到會幕門口聚集。只吹一枝，前來的是眾領袖。輪到各營起行，還要聽另一種吹法。經文沒有列出每一下要吹多久。",
+  "讀第 9、10 節。從戰場轉到節期，兩次吹號都提到在誰面前蒙記念？",
+  "浮雕上有一個人橫拿一枝號筒，顏料大多是近代加上的。道具的直管和闊口參考這件埃及浮雕，銀色與數量依照民 10:2。單憑浮雕不能確定以色列號筒的大小或聲音。",
+  [["《和合本修訂版》民 10:1–10","https://www.bible.com/bible/2625/NUM.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["NET Bible · 民 10:5–7 譯註","https://www.biblegateway.com/passage/?search=Numbers+10&version=NET"]]],
  ["grapes","葡萄串",[10278],"journey544064","民數記 13:20–27","NUM/13","兩人抬着的果子",
   "一串葡萄，為甚麼又寫一根杠？",
   "作者先交代那是葡萄初熟的日子。到了以實各谷，兩個人要用杠抬走帶着一串葡萄的枝子。以實各這個地名也有「一串」的意思。地名、收成和眾人眼前的果子連在一起。",

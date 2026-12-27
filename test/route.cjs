@@ -55,6 +55,12 @@ for(const [i,l] of all.entries()){
  assert(html.includes('下一日')===(l.day<1460))
  if(l.day<=744){
   const full=lesson(l.id)
+  // Figure references must work independently of the book or article layout.
+  const caption=html.split('<figcaption>')[1]?.split('</figcaption>')[0]
+  for(const [,n] of full.image[5].matchAll(/\\[(\\d+)\\]/g)){
+   assert(full.sources[n-1],'caption source '+n+' Day '+l.day)
+   assert(caption?.includes('data-a="ref:'+n+'"'),'caption button '+n+' Day '+l.day)
+  }
   assert(!Object.hasOwn(full,'song'))
   assert(html.includes('延伸閱讀')&&html.includes('註釋與參考資料'))
   assert(full.compareNote||full.comparePrompt,'missing prompt '+l.day)
