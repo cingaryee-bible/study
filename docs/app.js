@@ -1088,20 +1088,20 @@ const studyExtras=[
   "孩子看見這些石頭時，誰要回答？",
   "十二支派各派一人，從祭司站立的地方扛起一塊石頭，帶到住宿地。約書亞把這十二塊石頭立在吉甲。將來孩子問起，父母要講述全民怎樣走過乾地。",
   "讀第 6–7 節，再讀第 21–24 節。第二次回答為甚麼還要提到紅海？",
-  "十二塊石頭的排列是示意。埃及石碑刻字留名，這裏卻沒有吩咐在石上刻字，故事由人親口傳下去。",
+  "十二塊河石的排列是示意。對照圖上有刻字和人物。館方辨認這是古埃及的供奉碑殘片，描繪宰相向當地人敬拜的神祇獻禮。書 4 沒有吩咐在石上刻字或刻像，過河的事由人親口傳下去。",
   [["USCCB · 約書亞記 4 經文及註釋","https://bible.usccb.org/bible/joshua/4"]]],
  ["shofar","羊角號",[10350],"journey503949","約書亞記 6:4–5","JOS/6","彎曲的號角",
   "祭司一邊走一邊吹，百姓何時才出聲？",
-  "敘事分開了祭司持續吹號和眾人一齊呼喊的時刻。館藏這件羊角號用公羊角製成，經加熱加工，形狀扁平。對照民數記 10:2 用銀錘成的兩支號筒，兩段經文連材料和數目都不同。",
+  "敘事分開了祭司持續吹號和眾人一齊呼喊的時刻。館藏這件羊角號用公羊角製成，經加熱加工，形狀扁平。對照民數記 10:2 用銀錘成的兩枝號筒，兩段經文連材料和數目都不同。",
   "讀第 8–10、16 節。誰先吹號？誰要等候約書亞的命令？",
   "彎曲輪廓參照後世羊角號。館方暫定這件藏品可能屬十八世紀，年代未能確定。",
-  [["USCCB · 約書亞記 6 經文及註釋","https://bible.usccb.org/bible/joshua/6"]]],
+  [["NABRE（Bible Gateway）· 約書亞記 6 經文及註釋","https://www.biblegateway.com/passage/?search=Joshua+6&version=NABRE"]]],
  ["horncat","號角旅伴",[10348,10350],"journey500995","約書亞記 6:6–13","JOS/6","號手在隊伍哪裏",
   "閉上眼只聽號聲，能找出約櫃的位置嗎？",
   "先是帶兵器的人，跟着是七位吹號的祭司，然後是約櫃，後面還有後隊。這個次序讓人聽着號聲，也知道敘事把注意力放在哪裏。",
   "比較約書亞記 4:10 和 6:13。哪一次祭司站着等候，哪一次隊伍一直前行？",
   "貓咪以一支角號代表七位號手。館藏是十九世紀歐洲的角號，用來比較角身的彎度。",
-  [["USCCB · 約書亞記 6 經文及註釋","https://bible.usccb.org/bible/joshua/6"]]],
+  [["NABRE（Bible Gateway）· 約書亞記 6 經文及註釋","https://www.biblegateway.com/passage/?search=Joshua+6&version=NABRE"]]],
  ["valorcat","勇士旅伴",[10371,10372],"journey503949","士師記 7:15–22","JDG/7","號角、火把與雙手",
   "喊着「刀」的勇士，雙手拿着甚麼？",
   "基甸把三百人分成三隊。打破瓶子以後，左手拿火把，右手拿號角。喊聲裏有刀，鏡頭卻在下一刻轉到米甸營裏，寫出誰的刀向着誰。",
@@ -1566,7 +1566,7 @@ function knowledge(i,j=0,present=modal){
  present('研讀小知識', '<div class="field-guide"><div class="guide-head">'+drawGift(i)+'<div><h3>'+r[0]+'</h3><small>'+(!collectible(i)?'歷史文化':got(i)?'已收藏　'+esc(dateOf(i)):'可先研讀 · 尚未收藏')+'</small></div></div>'+
  pieces+'<h3 class="guide-q">'+question+'</h3>'+txt(body,'guide-copy')+
  '<div class="soft gap">'+txt(ask,'guide-copy')+'<div class="piece-list">'+scripture([passage,code])+seeAlso+'</div></div>'+
- '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan'].includes(r[2])?religionNotice:'')+
+ '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones'].includes(r[2])?religionNotice:'')+
  '<p class="muted"><b>插畫演繹</b>　'+design+'</p>'+
  (references.length?'<div class="piece-list">'+references.map(([title,url])=>link(url,esc(title)+' ↗','pill')).join('')+'</div>':'')+
  (linked.length?'<details><summary>相關研讀 · '+linked.length+' 篇</summary>'+linked.map(id=>entry(by(id))).join('')+'</details>':'')+
