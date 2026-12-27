@@ -126016,6 +126016,441 @@
           "explanation": "同一名字在三譯各有寫法。「分支」可以使人想到宗族，也可以使人想到溪流。《和合本修訂版》在註腳保留溪水的讀法。按前後的支派名單讀，我們會問誰響應。若想到溪流和羊圈，又會聽見留在原地的人身邊有甚麼聲音。[1][2][3][4]"
         }
       ]
+    },
+    "10371": {
+      "id": 10371,
+      "book": "士師記",
+      "day": 377,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "6",
+      "focus": [
+        "6:11",
+        "6:34"
+      ],
+      "themes": [
+        "同在與差遣",
+        "害怕與順服"
+      ],
+      "history": [
+        "掠奪農產、打麥與醡酒池",
+        "宗族和祭壇"
+      ],
+      "arguments": [
+        "兩段出埃及記憶、單複數、兩座壇和不同的記號"
+      ],
+      "connections": [
+        "出 3",
+        "士 3、7–8"
+      ],
+      "debates": [
+        "使者的稱呼不直接鎖定身分",
+        "聖靈臨到與再求印證並存，羊毛不是占卜程序"
+      ],
+      "applications": [
+        "核算與更正，容許人在害怕中求助"
+      ],
+      "words": [
+        [
+          "בַּגַּת",
+          "baggat",
+          "在醡酒池",
+          "士 6:11",
+          "這個地點緊跟在打麥子的動作後面。第 37 節提到羊毛，才出現平常會讓人想到處理穀物的禾場。基甸選擇在醡酒池打麥，第 11 節明說是為了躲避米甸人。至於當地酒池有多深，敘事沒有交代。[1][7][9]"
+        ],
+        [
+          "עִמָּנוּ",
+          "ʿimmānû",
+          "與我們同在",
+          "士 6:13",
+          "第 12 節的「與你同在」是向基甸一個人說的。他卻連着說我們的遭遇、我們的祖先、我們出埃及。第 16 節上主又用單數回答他。這一次，跟他同去要做的事，是拯救整個以色列。[1][3][10]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/698246/1853552/main-image",
+          "三個有翅膀的人物在雲間托着一團羊毛，畫面下方有一行題字。",
+          "後世藝術｜〈三位天使拿着基甸的羊毛〉，約 1729–1764 年",
+          "大都會藝術博物館 51.501.4525 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/698246",
+          "Caylus 與 Nicolas Le Sueur 依 Andrea Antonio Orazi 的畫稿製版。畫家把羊毛托到半空。翻到第 37、38 節，基甸實際把羊毛放在哪裏？誰親手擰出一碗水？"
+        ]
+      ],
+      "sources": [
+        [
+          "Mechon Mamre · 士師記 6",
+          "https://mechon-mamre.org/p/pt/pt0706.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 6",
+          "https://www.bible.com/zh-TW/bible/312/JDG.6.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 6",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+6&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 6",
+          "https://www.bible.com/zh-TW/bible/40/JDG.6.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "USCCB · Judges 6",
+          "https://bible.usccb.org/bible/judges/6",
+          "經文及註釋",
+          "6:3、16、22–24、32 註"
+        ],
+        [
+          "Enter the Bible · 基甸的起點與轉變",
+          "https://enterthebible.org/passage/judges-61-835-gideon/",
+          "Luther Seminary · 經文研究"
+        ],
+        [
+          "John D. Currid · Judges",
+          "https://www.thegospelcoalition.org/commentary/judges/",
+          "TGC Bible Commentary",
+          "6:11–32，醡酒池、款待和父家的壇"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 7",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+7&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Bible Hub · 士 6:11 逐詞形態",
+          "https://biblehub.com/text/judges/6-11.htm",
+          "希伯來文"
+        ],
+        [
+          "Bible Hub · 士 6:13 逐詞形態",
+          "https://biblehub.com/text/judges/6-13.htm",
+          "希伯來文"
+        ],
+        [
+          "出埃及記 3 · 和合本修訂版神版",
+          "https://www.biblegateway.com/passage/?search=%E5%87%BA%E5%9F%83%E5%8F%8A%E8%A8%98+3&version=RCU17TS",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "6:11",
+          "question": "基甸想避開甚麼？",
+          "phrases": [
+            "躲避**米甸人**",
+            "躲避**米甸人**",
+            "躲避米甸人的**搶奪**"
+          ],
+          "explanation": "希伯來文在打麥的動作之後說要避開米甸人。《新譯本》按第 3–6 節補足威脅的內容。這裏要保住的是勞動所得的一點收成，不能單從這一幕判定基甸的性格。[1][2][3][4][9]"
+        },
+        {
+          "ref": "6:34",
+          "question": "聚眾之前，誰先行動？",
+          "phrases": [
+            "耶和華的靈**臨到**基甸身上",
+            "耶和華的靈**降在**基甸身上",
+            "耶和華的靈**降在**基甸身上"
+          ],
+          "explanation": "לָבְשָׁה（lāḇəšāh）通常用來說穿上衣服。這一句以耶和華的靈為主語，基甸是受詞。《中文標準譯本》旁註另列「覆蓋」。三譯正文直接交代聖靈臨到他，接着才是他吹角召集眾人。下文他還會求印證。[1][2][3][4][6]"
+        }
+      ]
+    },
+    "10372": {
+      "id": 10372,
+      "book": "士師記",
+      "day": 378,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "7",
+      "focus": [
+        "7:2",
+        "7:20"
+      ],
+      "themes": [
+        "免得自誇",
+        "敬拜與人的參與"
+      ],
+      "history": [
+        "夜間換更與角聲",
+        "農作物和帳幕對讀"
+      ],
+      "arguments": [
+        "自誇的單數、解夢的第三人稱、回營的第二人稱複數，喊刀者手中無刀"
+      ],
+      "connections": [
+        "士 6、8",
+        "林前 1:10–13、26–31"
+      ],
+      "debates": [
+        "不從喝水姿勢斷定性格",
+        "不用減員支持長期超負荷"
+      ],
+      "applications": [
+        "安排接更和刪減工作"
+      ],
+      "words": [
+        [
+          "יִתְפָּאֵר",
+          "yiṯpāʾēr",
+          "他會自誇",
+          "士 7:2",
+          "前面有表示防備的 פֶּן（pen，免得），後面跟着「向我」。這裏先引述一句將來可能有人說的話，並沒有說百姓已經這樣誇口。敘事從結尾可能有的錯誤理解開始，然後倒過來改變出發時的人數。[1][10]"
+        ],
+        [
+          "וַיִּשְׁתָּחוּ",
+          "wayyištaḥû",
+          "他俯伏敬拜",
+          "士 7:15",
+          "主語是剛聽見夢和解釋的基甸。這動作夾在聽見和回去之間。聽到自己的名字和自己的刀，基甸先向誰俯伏？再聽他回營以後第一句命令，眾人要因誰已做的事而起來？[1][8]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/500995/2060443/main-image",
+          "一支黃褐色獸角，一頭狹長，另一端向上彎曲並展寬。",
+          "歐洲獸角號｜十九世紀",
+          "大都會藝術博物館 89.4.373 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/500995",
+          "這支後世的角號讓我們看見吹口和另一端的形狀。士 7:16–22 把角交到每個人手中。試逐次找出誰先吹、誰跟着吹。這件藏品無法重現當晚的音量。"
+        ]
+      ],
+      "sources": [
+        [
+          "Mechon Mamre · 士師記 7",
+          "https://mechon-mamre.org/p/pt/pt0707.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 7",
+          "https://www.bible.com/zh-TW/bible/312/JDG.7.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 7",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+7&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 7",
+          "https://www.bible.com/zh-TW/bible/40/JDG.7.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "USCCB · Judges 7",
+          "https://bible.usccb.org/bible/judges/7",
+          "經文及註釋",
+          "7:2、5–7、13、19 註"
+        ],
+        [
+          "John D. Currid · Judges",
+          "https://www.thegospelcoalition.org/commentary/judges/",
+          "TGC Bible Commentary",
+          "7:1–8，兩次減員"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 6",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+6&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Bible Hub · 士 7:15 逐詞形態",
+          "https://biblehub.com/text/judges/7-15.htm",
+          "希伯來文"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 8",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+8&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Bible Hub · 士 7:2 逐詞形態",
+          "https://biblehub.com/text/judges/7-2.htm",
+          "希伯來文"
+        ],
+        [
+          "哥林多前書 1 · 和合本修訂版神版",
+          "https://www.biblegateway.com/passage/?search=%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E6%9B%B8+1&version=RCU17TS",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:2",
+          "question": "誇口的是哪一個「我」？",
+          "phrases": [
+            "**我們**自己的手拯救了**我們**",
+            "**我**自己的手救了**我**",
+            "**我們**自己的手救了**我們**"
+          ],
+          "explanation": "希伯來文在「手」和「給我」都用第一人稱單數。《和合本修訂版》讓整個以色列像一人說話。《中文標準譯本》和《新譯本》把群體讀出來。即使每個人都承認是團隊合作，整個團隊也能一起把上主忘掉。[1][2][3][4]"
+        },
+        {
+          "ref": "7:20",
+          "question": "哪個字容易叫人以為三百人已經拔刀？",
+          "phrases": [
+            "為基甸**舉刀**",
+            "耶和華和基甸的**刀**",
+            "耶和華和基甸的**刀**"
+          ],
+          "explanation": "原文口號 חֶרֶב לַיהוָה וּלְגִדְעוֹן（ḥereḇ laYHWH ûləḡiḏʿôn）只有刀和兩個名字，沒有「舉」的動詞。《中文標準譯本》把呼聲譯成催促的語氣。核對動作要讀同節的雙手，再讀第 22 節刀實際朝向誰。[1][2][3][4]"
+        }
+      ]
+    },
+    "10373": {
+      "id": 10373,
+      "book": "士師記",
+      "day": 379,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "8",
+      "focus": [
+        "8:23",
+        "8:27"
+      ],
+      "themes": [
+        "救恩與權力",
+        "記恩和問責"
+      ],
+      "history": [
+        "供糧的風險與戰利品",
+        "以弗得與祭司服飾的界限"
+      ],
+      "arguments": [
+        "葡萄與餅，兩種對質，益帖的害怕，治理三句與兩種遺忘"
+      ],
+      "connections": [
+        "士 2、6–7、9、12",
+        "出 28",
+        "申 17"
+      ],
+      "debates": [
+        "8:16 正文與註腳",
+        "沒有登基記載，不推斷以弗得形制或上主授權報復"
+      ],
+      "applications": [
+        "籌款交代餘款，保護捐款人與經手人"
+      ],
+      "words": [
+        [
+          "יִמְשֹׁל",
+          "yimšōl",
+          "他要治理",
+          "士 8:23",
+          "基甸先用第一人稱 אֶמְשֹׁל（ʾemšōl），接着兩次用第三人稱。第一次說自己的兒子，前面還有否定詞。第二次把耶和華的名字放在動詞之前，肯定治理屬於祂。這段請求和回答都用治理的動詞，沒有記載一場登基典禮。[1][10]"
+        ],
+        [
+          "לְמוֹקֵשׁ",
+          "ləmôqēš",
+          "成為圈套",
+          "士 8:27",
+          "士 2:3 曾用同一詞形警告，周圍民族敬拜的神明要成為以色列人的圈套。如今設在家鄉、用戰利品做成的以弗得，竟給拯救者和他一家帶來相同的危險。[1][11][12]"
+        ]
+      ],
+      "images": [
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/A%C3%A4ron_draagt_het_priestergewaad_%28efod%29%2C_RP-P-OB-44.899.jpg/960px-A%C3%A4ron_draagt_het_priestergewaad_%28efod%29%2C_RP-P-OB-44.899.jpg",
+          "前景的亞倫身穿祭司禮服，上方方框另列服飾部件。",
+          "後世藝術｜Jan Luyken，1700 年，阿姆斯特丹蝕刻版畫",
+          "荷蘭國家博物館 RP-P-OB-44.899 · 公有領域",
+          "https://www.rijksmuseum.nl/en/collection/object/Aaron-draagt-het-priestergewaad-efod--a9cc8cff224f8604011995c12986aacf",
+          "這是畫家按祭司服飾所作的想像。圖上方的部件可以跟出 28:6–12 對讀。士師記沒有這份製作清單，不宜把畫中服飾直接當作基甸的以弗得。",
+          "https://commons.wikimedia.org/wiki/File:A%C3%A4ron_draagt_het_priestergewaad_(efod),_RP-P-OB-44.899.jpg"
+        ]
+      ],
+      "sources": [
+        [
+          "Mechon Mamre · 士師記 8",
+          "https://mechon-mamre.org/p/pt/pt0708.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 8",
+          "https://www.bible.com/zh-TW/bible/312/JDG.8.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 8",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+8&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 8",
+          "https://www.bible.com/zh-TW/bible/40/JDG.8.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 7",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+7&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "USCCB · Judges 8",
+          "https://bible.usccb.org/bible/judges/8",
+          "經文及註釋",
+          "8:6、24、33 註"
+        ],
+        [
+          "John D. Currid · Judges",
+          "https://www.thegospelcoalition.org/commentary/judges/",
+          "TGC Bible Commentary",
+          "8:4–28，追擊、權力和以弗得"
+        ],
+        [
+          "Enter the Bible · 基甸的起點與轉變",
+          "https://enterthebible.org/passage/judges-61-835-gideon/",
+          "Luther Seminary · 經文研究"
+        ],
+        [
+          "出埃及記 28 · 和合本修訂版神版",
+          "https://www.biblegateway.com/passage/?search=%E5%87%BA%E5%9F%83%E5%8F%8A%E8%A8%98+28&version=RCU17TS",
+          "經文對讀"
+        ],
+        [
+          "Bible Hub · 士 8:23 逐詞形態",
+          "https://biblehub.com/text/judges/8-23.htm",
+          "希伯來文"
+        ],
+        [
+          "Bible Hub · 士 8:27 逐詞形態",
+          "https://biblehub.com/text/judges/8-27.htm",
+          "希伯來文"
+        ],
+        [
+          "Mechon Mamre · 士師記 2",
+          "https://mechon-mamre.org/p/pt/pt0702.htm",
+          "馬所拉文本"
+        ],
+        [
+          "申命記 17 · 和合本修訂版神版",
+          "https://www.biblegateway.com/passage/?search=%E7%94%B3%E5%91%BD%E8%A8%98+17&version=RCU17TS",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:23",
+          "question": "基甸把哪個動作歸給上主？",
+          "phrases": [
+            "耶和華會**管轄**你們",
+            "耶和華會**治理**你們",
+            "唯有耶和華**統治**你們"
+          ],
+          "explanation": "三譯都讓同一動詞先後跟三個主語連在一起。《新譯本》的「唯有」把兩次否定帶來的排他意味明說出來。話說得這樣清楚，讀者更要看接下來誰在調動眾人的財物。[1][2][3][4]"
+        },
+        {
+          "ref": "8:27",
+          "question": "這個圈套困住誰？",
+          "phrases": [
+            "基甸和**他家**的陷阱",
+            "基甸和**他全家**的圈套",
+            "基甸和**他全家**的網羅"
+          ],
+          "explanation": "上一句說全以色列，這一句卻把範圍收窄到一個家。第 22 節原想把治理權留在這家，現在經文明說這一家共同承受的，竟是陷阱。[1][2][3][4][11]"
+        }
+      ]
     }
   },
   "canonical": {
