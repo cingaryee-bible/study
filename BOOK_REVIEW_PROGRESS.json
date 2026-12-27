@@ -12244,6 +12244,10 @@
     {
       "phase": "C 全卷驗收",
       "result": "第 392–397 日全文再讀，六篇通過。第 397 日加讀城門的祝福（4:11–22），第 392 日修順開首。建置 b501498525c7e7cc，待發佈。"
+    },
+    {
+      "phase": "正式站驗收",
+      "result": "第 392–397 日六篇已發佈並通過正式站驗收。main 36b5ea7d5400ba5d7b72b2f4206cf43f7eb85aed，建置 b501498525c7e7cc，GitHub Pages 52167291585 成功。"
     }
   ],
   "revised": [
@@ -12300,9 +12304,9 @@
   },
   "pendingDays": [],
   "unresolved": [],
-  "completed": false,
-  "published": false,
-  "liveChecked": false,
+  "completed": true,
+  "published": true,
+  "liveChecked": true,
   "testsPassed": true,
   "threads": [
     "饑荒和賜糧—拾穗、午食—簸穀、空手—年老奉養",
@@ -12310,10 +12314,75 @@
     "1:8、2:20、3:10 恩情，1:9、3:1 歸宿，4:11–15 祝願和明言",
     "士 21 無王、女子失語—伯利恆的去留—法勒斯到大衛—撒上與太 1 兩條閱讀路線"
   ],
-  "phase": "C 全卷驗收",
-  "next": "正式站只整合對應七檔，等候 Pages 成功後核對建置、六篇與導論入口。",
+  "phase": "正式站驗收",
+  "next": "路得記第二輪完成，沒有待修項。第一輪進度下一篇為第 398 日《馬太福音》導論。",
   "candidateBuild": "b501498525c7e7cc",
   "textAccepted": true,
-  "readyToPublish": true,
-  "testedMain": "bcf8c99968e84296b0c225db2f5f226e96e8e421"
+  "readyToPublish": false,
+  "testedMain": "bcf8c99968e84296b0c225db2f5f226e96e8e421",
+  "pendingRevision": [],
+  "articleRevision": "394cd04f2825c6a32027f80fabc58b10841e72e1",
+  "coverage": {
+    "days": 6,
+    "chapters": 4,
+    "verses": 85,
+    "words": 12,
+    "comparisons": 27,
+    "phrases": 81,
+    "citations": 154,
+    "distinctSourceUrls": 104,
+    "images": 6,
+    "figurePositions": 6,
+    "mobileCases": 24,
+    "testSuites": 14
+  },
+  "handoff": "本卷通過。398、399、416 只讀作銜接，未代替這些篇目的正式編審。",
+  "release": {
+    "base": "bcf8c99968e84296b0c225db2f5f226e96e8e421",
+    "review": "394cd04f2825c6a32027f80fabc58b10841e72e1",
+    "commit": "36b5ea7d5400ba5d7b72b2f4206cf43f7eb85aed",
+    "build": "b501498525c7e7cc",
+    "workflow": 52167291585,
+    "paths": [
+      "docs/app.js",
+      "docs/index.html",
+      "docs/open.html",
+      "docs/route.js",
+      "docs/study/ruth.json",
+      "docs/sw.js",
+      "docs/version.json"
+    ],
+    "tests": 14,
+    "widths": [
+      320,
+      390
+    ],
+    "mobileCases": 24,
+    "comparisons": 27,
+    "images": 6,
+    "chapters": 4,
+    "verses": 85,
+    "deployment": "success",
+    "liveDays": 6,
+    "liveFigures": 6,
+    "liveChecks": [
+      {
+        "url": "https://study.cingaryee.com/version.json",
+        "build": "b501498525c7e7cc"
+      },
+      {
+        "url": "https://study.cingaryee.com/#intro-386",
+        "details": "由舊入口到 #read-10386，從第 392 日逐篇前往第 398 日《馬太福音》導論。"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-10386",
+        "details": "正式站 Chromium 320px 加大文字，讀畢導論及隨後五篇。確認導論從異地寄居起筆，六圖及大圖載入，核對三譯、註腳、手帳、重溫和相鄰日。"
+      },
+      {
+        "url": "https://study.cingaryee.com/open.html#read-10391",
+        "details": "390px 復原入口逐篇再驗，397 主閱讀含 4:11–22，接到馬太。"
+      }
+    ],
+    "upgradeTest": "在 Chromium 以本機正式版 8929108196c44f76 測試升級至 b501498525c7e7cc，保留第 396 日筆記及原有狀態，六篇可離線重開。"
+  }
 }
