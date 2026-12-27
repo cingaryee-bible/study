@@ -63,7 +63,15 @@ for(const d of all.slice(256,370)){
  assert.equal(l.title,d.title)
  assert.equal(l.day,d.day)
  assert(!/undefined|NaN|object Object/.test(html),d.day)
- assert(l.readings.length&&l.words.length===2&&(l.guide||l.trail.length===3))
+ assert(l.readings.length&&l.words.length===2,d.day)
+ if(!l.guide){
+  if(l.rereadHint){
+   assert(!l.trail?.length&&l.observe?.trim()&&l.rereadHint.trim(),d.day)
+   assert(html.includes('觀察問題')&&html.includes('再讀提示（選看）'),d.day)
+   assert(/<details[^>]*class="[^"]*reread[^"]*"[^>]*>/.test(html),d.day)
+   assert(!/<details(?=[^>]*reread)[^>]* open[ >]/.test(html),d.day)
+  }else assert.equal(l.trail?.length,3,'legacy outline Day '+d.day)
+ }
  for(const p of ['三譯本對讀','lang="he"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳',l.image[0],'read:'+all[d.day].id])assert(html.includes(p),d.day+' '+p)
  for(let n=1;n<=l.sources.length;n++)assert(html.includes('data-a="ref:'+n+'"'),d.day+' '+n)
  for(const r of l.readings)assert(html.includes(scripture(r)),d.day)

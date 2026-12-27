@@ -43,7 +43,7 @@ for(const [i,l] of all.entries()){
  assert.equal(dayOf(l.id),i+1)
  const html=article()
  const study=lesson(l.id)
- for(const [label,path] of [...study.readings,study.parallel,study.further].filter(Boolean)){
+ for(const [label,path] of [...study.readings,study.shortReading,study.parallel,study.further].filter(Boolean)){
   if(label==='創世記 1:31–2:3'){
    checkPassage(html,'GEN/1','1:31',['312'],l.day)
    checkPassage(html,'GEN/2','2:1–3',['312'],l.day)
@@ -55,6 +55,23 @@ for(const [i,l] of all.entries()){
  assert(html.includes('下一日')===(l.day<1460))
  if(l.day<=744){
   const full=lesson(l.id)
+  // Figure references must work independently of the book or article layout.
+  const caption=html.split('<figcaption>')[1]?.split('</figcaption>')[0]
+  for(const [,n] of full.image[5].matchAll(/\\[(\\d+)\\]/g)){
+   assert(full.sources[n-1],'caption source '+n+' Day '+l.day)
+   assert(caption?.includes('data-a="ref:'+n+'"'),'caption button '+n+' Day '+l.day)
+  }
+  if(l.day<=365){
+   // More than one contrast may be marked in a row, e.g. the two names on Day 16.
+   const groups=html.split('<div class="verse-group">').slice(1)
+   assert.equal(groups.length,full.compareGroups.length,'comparison count Day '+l.day)
+   for(const group of groups){
+    const cells=group.split('</tbody>')[0].split('<td>').slice(1)
+    assert.equal(cells.length,3,'version count Day '+l.day)
+    for(const cell of cells)assert(cell.split('</td>')[0].includes('<mark>'),'highlight Day '+l.day)
+   }
+   for(let j=1;j<=full.sources.length;j++)assert(html.includes('data-a="ref:'+j+'"'),'source '+j+' Day '+l.day)
+  }
   assert(!Object.hasOwn(full,'song'))
   assert(html.includes('延伸閱讀')&&html.includes('註釋與參考資料'))
   assert(full.compareNote||full.comparePrompt,'missing prompt '+l.day)
@@ -62,12 +79,18 @@ for(const [i,l] of all.entries()){
   assert(comp,'comparison '+l.day)
   const code=({'創世記':'GEN','馬可福音':'MRK','雅各書':'JAS','詩篇':'PSA'})[l.book]||volume(l).code
   const refs=full.compareRefs||[full.words[0][3].match(/[0-9]+:[0-9]+/)[0]]
+  // Expectations come from the verse label, independently of the renderer and group.path.
+  const expectedChapter=ref=>ref.startsWith('出 ')?'EXO/'+ref.slice(2).split(':')[0]:code+'/'+ref.split(':')[0]
+  if(l.day===155){
+   assert(full.compareGroups.some(g=>g.ref==='出 13:19'&&g.path==='EXO/13'))
+   assert(!comp.includes('/GEN.13.19.'))
+  }
   for(const ref of refs){
    assert(comp.includes(ref),'comparison label '+l.day)
-   for(const v of ['312','2625','40'])assert(comp.includes('bible/'+v+'/'+code+'.'+ref.split(':')[0]+'.'),'comparison link '+l.day+' '+ref)
+   for(const v of ['312','2625','40'])assert(comp.includes('bible/'+v+'/'+expectedChapter(ref).replace('/','.')+'.'),'comparison link '+l.day+' '+ref)
   }
   for(const ref of full.compareGroups?.map(g=>g.ref)||refs){
-   checkPassage(comp,code+'/'+ref.split(':')[0],ref,['312','2625','40'],l.day)
+   checkPassage(comp,expectedChapter(ref),ref,['312','2625','40'],l.day)
   }
   if(i&&![155,175,553].includes(l.day))assert.notEqual(full.image[0],lesson(all[i-1].id).image[0],'repeat image '+l.day)
  }

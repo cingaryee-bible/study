@@ -388,7 +388,7 @@ function scripture([name,path],id='312',ref=name){
  const version=id==='312'?'CSBT':id==='40'?'CNV':encodeURIComponent('和合本2010 - 神版')
  return link('https://www.bible.com/zh-TW/bible/'+id+'/'+book+'.'+chapter+selection+'.'+version,esc(name)+'　↗','primary')
 }
-const paras=a=>a.map(p=>'<p>'+esc(p).replace(/\[(\d+)\]/g,(_,n)=>'<sup>'+btn('ref:'+n,'〔'+n+'〕')+'</sup>')+'</p>').join('')
+const paras=a=>a.map(p=>'<p>'+esc(p).replace(/\[(\d+)\]/g,(_,n)=>'<sup>'+btn('ref:'+n,'['+n+']')+'</sup>')+'</p>').join('')
 function section(t,s,kind='',i='',expanded=true){return `<details class="${kind}"${expanded?' open':''}><summary>${i?icon(i):''}${esc(t)}</summary>${s}</details>`}
 const prose=([h,...p])=>section(h,paras(p))
 function showFigure(button){
@@ -431,24 +431,25 @@ function wordNote([term,pronunciation,gloss,reference,...notes]){
 }
 function familyTree([heading,...notes]){
  const branch=(name,relation)=>'<li><b>'+name+'</b><small>'+relation+'</small></li>'
- return section(heading,'<div class="family"><b>塔拉（他拉）</b><ul>'+branch('亞伯蘭','妻子撒萊')+branch('拿鶴','亞伯蘭的兄弟')+branch('哈蘭','兒子羅得')+'</ul></div>'+paras(notes))
+ return section(heading,'<div class="family"><b>他拉</b><ul>'+branch('亞伯蘭','妻子撒萊')+branch('拿鶴','亞伯蘭的兄弟')+branch('哈蘭','兒子羅得')+'</ul></div>'+paras(notes))
 }
 function translationComparison(l,vbook){
  const [code,abbr]=vbook?[vbook.code,vbook.abbr]:({'詩篇':['PSA','詩'],'雅各書':['JAS','雅'],'馬可福音':['MRK','可']})[l.book]||['GEN','創']
  const prompt=l.compareNote||l.comparePrompt
  const versions=[['中文標準譯本','312'],['和合本修訂版','2625'],['新譯本','40']]
  if(l.compareGroups?.length){
-  const groups=l.compareGroups.map(({ref,question,phrases,explanation})=>{
-   const path=code+'/'+ref.split(':')[0]
+  const groups=l.compareGroups.map(({ref,question,phrases,explanation,path:crossPath})=>{
+   // For a comparison in another book keep its full reference and explicit chapter.
+   const path=crossPath||code+'/'+ref.split(':')[0]
    const rows=versions.map(([label,id],i)=>{
     const phrase=esc(phrases[i]).replace(/\*\*([^*]+)\*\*/g,'<mark>$1</mark>')
     return '<tr><th scope="row">'+scripture([label,path],id,ref)+'</th><td>'+phrase+'</td></tr>'
    }).join('')
-   return '<div class="verse-group"><h3><span>'+esc(abbr+' '+ref)+'</span>'+esc(question)+'</h3>'+
+   return '<div class="verse-group"><h3><span>'+esc(crossPath?ref:abbr+' '+ref)+'</span>'+esc(question)+'</h3>'+
     '<table><thead><tr><th scope="col">譯本</th><th scope="col">關鍵用詞（節錄）</th></tr></thead><tbody>'+rows+'</tbody></table>'+
     '<h4>細讀譯文</h4>'+paras([explanation])+'</div>'
   })
-  return '<details class="compare grouped" open><summary>三譯本對讀 · '+esc(l.book)+'</summary>'+
+  return '<details class="compare grouped" open><summary>三譯本對讀 · '+esc(l.compareHeading||l.book)+'</summary>'+
    txt('按譯本名稱可閱讀所列經節。')+groups.join('')+(l.compareCitations?paras([l.compareCitations]):'')+'</details>'
  }
  const refs=l.compareRefs||[l.words[0][3].match(/\d+:\d+/)[0]]
@@ -461,6 +462,17 @@ function translationComparison(l,vbook){
   paras([prompt+(l.compareCitations||'')])+txt('按譯本名稱可閱讀所列經節。預計時間包括讀經、研讀和回應。逐節比較三個譯本和延伸閱讀可另選時間細讀。','muted')+links+'</details>'
 }
 const religionNotice='<aside class="muted gap religion-note"><small><b>研究說明</b>　本文介紹古代宗教信仰與神話，旨在理解聖經所處的歷史文化背景。相關神祇的稱謂沿用歷史及學術用語，並不代表對其神性或信仰的認同。</small></aside>'
+function observation(l){
+ const hint=l.rereadHint?section('再讀提示（選看）',paras([l.rereadHint]),'reread','',false):''
+ // The old outlines belong to the unreviewed studies and older offline copies.
+ const legacy=l.trail?.length&&!hint?'<ol>'+l.trail.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ol>':''
+ return (l.observe?'<h3 class="observe">觀察問題</h3>'+paras([l.observe]):'')+hint+legacy
+}
+function studySection(l,a,i){
+ const art=i?'':figure(l.image,true)
+ const note=l.religionNote&&i===(l.religionSection??0)?religionNotice:''
+ return prose(a)+art+note
+}
 function article(){
  if(!deep(by(selected)))return readingCard(by(selected))
  const l=lesson(selected),isMark=l.book==='馬可福音',isJames=l.book==='雅各書',isPs=isPsalmStudy(l),vbook=volume(l),g=l.guide,intro=g||l.kind==='書卷導論'
@@ -475,10 +487,12 @@ function article(){
    if(l.readings?.length)out+=section(l.day>365?'讀前經文':'從卷首讀到卷末',l.readings.map(passage).join(''),'soft','books')
    out+=txt('今天先認識這卷書，文中的經節可留待日後逐段研讀。','soft top')+prose(g.opening)+prose(g.names)
   }
-  out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image,l.book==='出埃及記')+(l.religionNote?religionNotice:'')
+  out+=[g.authorship,g.audience,g.setting].map(prose).join('')+(l.atlas?link(l.atlas[1],'對照地圖 · '+l.atlas[0])+paras([l.atlas[2]]):'')+figure(l.image,true)+(l.religionNote?religionNotice:'')
   if(!guided)out+=outline
  }
- else out+=section(intro?'讀前經文':'先讀經文',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join('')+txt('YouVersion · 中文標準譯本（繁體）')+paras([l.observe])+(l.trail?'<ol>'+l.trail.map(t=>'<li>'+t+'</li>').join('')+'</ol>':''),'soft','books')+l.sections.map((a,i)=>prose(a)+(i?'':figure(l.image,l.book==='出埃及記')+(l.religionNote?religionNotice:''))).join('')
+ else out+=section(intro?'讀前經文':'先讀經文',l.readings.map(passage).join('')+
+  (l.shortReading?row(scripture(l.shortReading)):'')+txt('YouVersion · 中文標準譯本（繁體）')+observation(l),'soft','books')+
+  l.sections.map((a,i)=>studySection(l,a,i)).join('')
  if(l.mapNotes)out+=prose(l.mapNotes)
  out+=articleGuides(l.id)
  out+=section(g?'從原文認出全書的線索':'原文細讀',l.words.map(wordNote).join('')+(l.comparisons||[]).map(a=>'<div class="soft">'+a.map(([t,s])=>'<p><b>'+esc(t)+'</b>　'+esc(s)+'</p>').join('')+'</div>').join(''),'words','pencil')
@@ -502,7 +516,12 @@ function article(){
  if(vbook){
   if(g&&vbook.code==='EXO')out+=section('從創世記到出埃及記',entry(by(95))+entry(all[156]))
   if(l.day===730)out+=section('回望第二年',entry(all[365])+entry(all[551])+entry(all[646])+btn('gift:'+legId(51),'查看第二年紀念章　›','wide gap'))
-  if(l.day===365)out+=section('回望第一年',entry(all[0])+entry(all[154])+entry(all[255])+btn('gift:'+legId(24),'查看第一年紀念章　›','wide gap'))
+  if(l.day===365)out+=section('回望第一年',txt('翻開手帳，挑一條線索，記下一個今年才留意到的細節。下面的篇章可以留待日後重溫。')+
+   section('一頓飯，誰預備給誰？',txt('創世記說上帝把食物賜給誰？馬可怎樣寫耶穌和門徒分餅？雅各又向誰追問一句平安的用處？')+entry(all[6])+entry(all[41])+entry(all[123]),'','',false)+
+   section('離開埃及，後人記得甚麼？',txt('從約瑟留下的吩咐讀到過海。詩人重述這段歷史時，對自己人有甚麼提醒？希伯來書又為甚麼提起約瑟的骸骨？')+entry(all[154])+entry(all[170])+entry(all[176])+entry(all[250]),'','',false)+
+   section('住在這片地上的人',txt('利未記怎樣稱呼寄居的人？摩西看見那片地以前，五姊妹已提出甚麼請求？她們要到哪一天才領到自己的份？')+entry(all[258])+entry(all[299])+entry(all[308])+entry(all[348])+entry(all[362]),'','',false)+
+   section('重溫起點與整合研讀',entry(all[0])+entry(all[255]),'','',false)+
+   txt('把一個還想追問的問題留給第二年。明天仍在約書亞記，跟着一位逃命的人來到城門。')+entry(all[365])+btn('gift:'+legId(24),'查看第一年紀念章　›','wide gap'))
   out+=btn(vbook.slug,vbook.name+' · 全卷目錄'+'　›','wide gap')
  }
  if(isJames){
@@ -568,7 +587,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 const rewards=[
  ['古巴比倫印紋',5,'star','讀到第四日，記下光體與時節的關係。'],
  ['庭園模型',8,'tree','細看樹蔭和水池的佈局。模型來自埃及，只供對照。'],
- ['園丁旅伴','u1','garden','樹苗與綠色領巾呼應修理、看守園子的工作。',8],
+ ['園丁旅伴','u1','garden','樹苗與綠色領巾呼應耕耘、看管園子的工作。',8],
  ['洪水泥版',19,'tablet','跨文化閱讀時，先分辨兩個故事各自關注甚麼。'],
  ['巴比倫磚牆',26,'village','後世城牆的記錄可供比較建城技術，不能用來認定塔的位置。'],
  ['遠行旅伴','u3','travel','帳棚和行囊標示旅途中的停留與遷移。',30],
@@ -620,7 +639,7 @@ const journeyNotes=[
  ['海中腳蹤','同一段歷史，詩人有時追問、有時認罪、有時一再唱出慈愛。帶着這些聲音回到曠野，看看今天的食物從哪裏來。'],
  ['西奈山下','百姓在山下答應聽從，摩西走進雲裏。先翻到希伯來書，聽見聲音的人怎樣回應？'],
  ['幔內的錨','講員說到先行者進入幔內。回到出埃及記，沿着會幕的路走一次，看看這道幔子隔開甚麼。'],
- ['雲彩停留','上帝的榮光充滿會幕，摩西不能進去。利未記開首，從會幕傳出一聲呼喚。'],
+ ['雲彩停留','雲彩遮蓋會幕，耶和華的榮光充滿帳幕，摩西不能進去。翻開利未記，從會幕中傳來的話要交給誰？'],
  ['營內營外','跟着祭司走進去，再跟着人和祭牲走到營外。回到希伯來書，這兩個方向都會再出現。'],
  ['走出營外','希伯來書從幔內走到營外。回到利未記十七章，看看營內和營外的人宰殺牲畜時，怎樣看待流出來的血。']
 ]
@@ -789,12 +808,12 @@ function nextGift(){
 // Each note links to the matching lesson(s), a museum object, a passage and a close-reading prompt.
 const fieldNotes={
  garden:[
- ['樹苗',[10],10,'創世記 2:8–15','GEN/2','誰先動手栽種？','上帝先栽種園子，讓樹從地裏長出來，才把人安置在園中耕作、看守。樹苗讓人想起照料一個已經有生命的地方，要做些甚麼。','看看埃及庭園模型，果樹圍着池水生長。再讀第 10 節，園中的河水向哪裏流去？'],
+ ['樹苗',[10],10,'創世記 2:8–15','GEN/2','誰先動手栽種？','第 8 節已說上帝安置那人，接着才寫樹木生長和河水灌溉。第 15 節再說安置，這次還交代那人要耕耘看管。他接手照料的地方，誰先栽種了？','這是第 8 日看過的埃及庭園模型。第 10 日文章展示的是另一件庭園圖。找找兩件作品各用甚麼方法表現水。再讀第 10 節，園中的河水向哪裏流去？'],
  ['皮衣',[12,14],-2,'創世記 3:20–24','GEN/3','葉裙和皮衣，誰替誰穿上？','創 3:7 說兩個人把無花果樹葉編在一起，為自己遮身。到 3:21，做衣服和替他們穿上的都是上帝。這一節交代了皮料，沒有描述剪裁或染色。','對照下圖的亞麻衣，一幅布對摺後縫合兩側，留出臂孔。創世記提到的皮衣用料不同。回到故事裏，穿衣和離開園子，哪一件先發生？']
  ],
  travel:[
- ['帳棚',[30],30,'創世記 12:4–9','GEN/12','帳棚拆走後，甚麼留了下來？','帳棚可拆卸，讓家戶換地方停留。第 8 節把支搭帳棚和築壇寫在一起。亞伯蘭再度起行時，讀者仍能按伯特利與艾之間的位置找到這一站。','創 13:3–4 寫他沿原路回來。敘述者用哪兩樣東西讓你認出舊地？'],
- ['行囊',[30,31],30,'創世記 12:4–5','GEN/12','一個家怎樣上路？','古亞述的商人曾以驢隊長途運送錫和紡織品，也用泥版跟遠方家人通信。創世記寫亞伯蘭帶着家人、財物和在哈蘭所得的人同行，沒有列出貨物或牲畜的清單。','把鏡頭從一個背包拉遠。這一行人裏，誰有名字？誰只被一筆帶過？']
+ ['帳棚',[30],30,'創世記 12:4–9','GEN/12','帳棚拆走後，甚麼留了下來？','帳棚可拆卸，讓家戶換地方停留。圖中的古亞述家書是商人寫給三位兄弟的，讓我們想到分隔兩地的家人。它沒有描畫亞伯蘭的帳棚。第 8 節把支搭帳棚和築壇寫在一起。亞伯蘭再度起行時，讀者仍能按伯特利與艾之間的位置找到這一站。','創 13:3–4 寫他沿原路回來。敘述者用哪兩樣東西讓你認出舊地？'],
+ ['行囊',[30,31],30,'創世記 12:4–5','GEN/12','一個家怎樣上路？','古亞述的商人曾以驢隊長途運送錫和紡織品，也用泥版跟遠方家人通信。創世記寫亞伯蘭帶着家人、財物和在哈蘭獲得的人口同行，沒有列出貨物或牲畜的清單。','把鏡頭從一個背包拉遠。這一行人裏，誰有名字？誰只被一筆帶過？']
  ],
  shepherd:[
  ['牧杖',[60,64],-1,'創世記 32:9–12','GEN/32','一根杖怎樣量出二十年的變化？','杖可以支撐步行。雅各禱告時記起當初只帶一根杖渡河，如今同行的人和牲畜已可分成兩隊。這根杖讓他想起自己領受了多少，也叫人明白他此刻怕失去甚麼。','館藏木杖長約 138.5 厘米，出自埃及瓦赫墓。創世記沒有交代雅各的杖有多長，或杖頭是否彎曲。'],
@@ -809,7 +828,7 @@ const fieldNotes={
  lake:[
  ['漁網',[10031],10031,'馬可福音 1:16–20','MRK/1','同一聲呼召，打斷了哪兩種工作？','西門和安得烈正把網撒在海裏，雅各和約翰則在船上整理漁網。網線若斷了，收網時就會漏魚。維修也是捕魚的一部分。','兩對兄弟各自留下甚麼？雅各和約翰離開的船上還有父親和雇工，這一筆讓你看見怎樣的家業？'],
  ['駱駝毛衣與皮帶',[10030],-2,'馬可福音 1:6–7','MRK/1','讀者憑衣着認得誰？','馬可寫約翰穿駱駝毛衣，腰束皮帶。王下 1:7–8 裏，王聽完使者形容那人的外貌與皮帶，就認出以利亞。兩段放在一起，約翰的裝束也成了敘事線索。','下圖這件上衣用亞麻織成，與約翰的衣料不同。馬可沒有形容衣服的顏色，卻特意提到毛料和皮帶。你讀王下 1:8 時認出哪個細節？'],
- ['鞋和內衣',[10041],-3,'馬可福音 6:7–11','MRK/6','可以穿鞋，為何不多帶一件衣服？','十二人兩個兩個出發，可以拿杖、穿鞋，卻不可帶餅、行囊、腰帶裏的錢或兩件內衣。手上的杖與腳上的鞋幫助他們走路，食宿卻牽涉沿途肯接待他們的人。','下圖的皮鞋在埃及一座兒童墓中出土，皮革染紅，鞋底上面還刻着幾何紋。這可供比較鞋的構造，門徒穿的款式則無從確定。讀第 10–11 節，兩種不同的接待會怎樣改變行程？']
+ ['鞋和內衣',[10041],-3,'馬可福音 6:7–11','MRK/6','可以穿鞋，為何不多帶一件衣服？','十二人兩個兩個出發，可以拿杖、穿鞋，卻不可帶餅、行囊、腰帶裏的錢或兩件內衣。手上的杖與腳上的鞋幫助他們走路，食宿卻牽涉沿途肯接待他們的人。','下圖的皮涼鞋出土於埃及一座兒童墓，早於耶穌時代一千多年，皮革染紅，鞋底上面還刻着幾何紋。這可供比較鞋的構造，門徒穿的款式則無從確定。讀第 10–11 節，兩種不同的接待會怎樣改變行程？']
  ],
  singer:[
  ['琴弦',[10073,10078],10078,'詩篇 33:1–4','PSA/33','一首新歌，誰來伴奏？','詩人先呼喚正直人讚美，才逐一加上琴、十弦樂器、歌聲和歡呼。古埃及有樂手獨奏，也有人跟歌者和其他樂手合奏。','試把第 1–3 節分給領唱、樂手和眾人。哪一句適合大家一起回應？'],
@@ -821,16 +840,16 @@ const fieldNotes={
  ['衣服與食物',[10122,10123],-2,'雅各書 2:14–17','JAS/2','這一次，誰真的需要衣服？','第 2 節有人按衣着安排座位，第 15 節有人連蔽體的衣服也欠缺。兩次都有人看見外表，雅各卻要聽接下來那一句話，還要看說話的人有沒有給對方所需。','館藏亞麻衣有兩處修補痕跡。一件衣服要穿得久，有哪些手工藏在布面之間？']
  ],
  star:[['古巴比倫印紋',[5],5,'創世記 1:14–19','GEN/1','這把鋸子跟日出有甚麼關係？','印紋裏，一個人帶着有角的動物來獻禮。大都會藝術博物館根據接受獻禮者右手的鋸子，辨認出他是古巴比倫人所敬拜的「太陽神」沙瑪什。按照古代兩河流域的神話，沙瑪什每天清晨用鋸子鋸開東方的山嶺。印紋上只見鋸子，沒有鋸山的場面。創世記一章 16–18 節說，日月是上帝所造的光體。詩篇一四八篇 3–5 節更邀請它們一同讚美創造主。','印紋中的人向誰獻禮？讀創 1:14–19，看看誰造了光體，又交給它們哪些工作。']],
- tree:[['庭園模型',[8,10],8,'創世記 2:8–10','GEN/2','小小的模型也能盛水嗎？','這座埃及庭園模型的池底襯了銅，館方推測可以注水。樹幹和樹枝上還做了細小的紅果子。站到門廊的位置想像一下，眼前會先看見甚麼？','創世記說有河流出來滋潤園子。模型來自埃及墓葬，可幫助想像樹和水的距離，不能用來定位伊甸園。']],
- tablet:[['洪水泥版',[19],19,'創世記 6:5–13','GEN/6','把泥版翻過來，洪水的故事走到哪裏？','這塊巴比倫泥版正面寫到地上的喧鬧，背面已到了眾神應許不再降洪水的結尾。一件可以拿在手上的物件，讓人看見另一個群體怎樣講述洪水。','創 6:11–13 重複哪個詞來形容大地？兩個故事怎樣解釋洪水的起因？']],
+ tree:[['庭園模型',[8,10],8,'創世記 2:8–10','GEN/2','小小的模型也能盛水嗎？','第 8 日讀創 2:1–3，蒙福的是一天。第 10 日才會讀到園子，現在可以先看看水和樹的位置。這座埃及庭園模型的池底襯了銅，館方推測可以注水。樹幹和樹枝上還做了細小的紅果子。站到門廊的位置想像一下，眼前會先看見甚麼？','創世記說有河流出來滋潤園子。模型來自埃及墓葬，可幫助想像樹和水的距離，不能用來定位伊甸園。']],
+ tablet:[['洪水泥版',[19],19,'創世記 6:5–12','GEN/6','把泥版翻過來，洪水的故事走到哪裏？','這塊泥版殘片記下巴比倫的洪水神話。按館方釋讀，正面說故事裏的眾神不堪地上的喧鬧，背面已說到眾神承諾不再降洪水。照片只見其中一面。','創 6:5、11–12 描述上帝看到人心和地上有甚麼？這與巴比倫神話說的喧鬧有何不同？']],
  seal:[['宴飲印章',[33],33,'創世記 14:17–20','GEN/14','為何一枚小印章能印出長長一幅畫？','圓筒表面刻上圖案，沿濕泥滾一圈，整幅畫便展開了。古人可用它在封口的泥塊上留下記號，也可在交易泥版上表明身分。','上層的兩人用長管從同一器皿飲用。回到創 14:18，誰帶來餅和酒？這枚印章呈現另一場宴飲。']],
- frog:[['蛙形砝碼',[47],47,'創世記 23:14–18','GEN/23','一隻青蛙有幾重？','這隻石蛙的喉下刻了四行文字，記下它重十米那和持有人的名字。按館方估計每米那約半公斤，這隻蛙便重約五公斤。它是用來跟貨物或金屬比較重量的砝碼。','第 16 節說亞伯拉罕把銀子稱給以弗崙。試想想，雙方先要同意用哪一套重量標準？經文用舍客勒，與這件砝碼的單位有別。']],
+ frog:[['蛙形砝碼',[47],47,'創世記 23:14–18','GEN/23','一隻青蛙有幾重？','這隻古巴比倫石蛙實重 4,676 克。館方讀出喉下四行銘文，標示十米那及物主，又借古巴比倫人敬奉的「太陽神」沙瑪什的名義說明砝碼合乎標準。按當地一米那等於六十舍客勒換算，銘文的十米那相當於六百舍客勒。','創 23:16 說亞伯拉罕秤了四百舍客勒銀子，經文怎樣形容大家通用的標準？兩地同樣以舍客勒計算，單位的實際重量卻未必相同。']],
  coffin:[['木棺',[94,95],94,'創世記 50:24–26','GEN/50','眼睛畫在木棺哪一邊？','瓦赫的木棺塗上黃色，棺蓋和箱身上緣寫有供奉文字，靠頭部的左側畫了一雙眼睛。這是埃及中王國的葬具，主人姓名可考。','約瑟的棺木外貌沒有在經文中留下記錄。創世記最後特別寫明的地點，跟他臨終前的囑咐有何關係？']],
  net:[['麻繩漁網',[10031],10031,'馬可福音 1:16–20','MRK/1','網捲起來以後，還看得出平日怎樣用嗎？','這件埃及出土的漁網用亞麻繩製成。照片中，繩線層層纏在一起，外面另有幾道斜繞的繩。若要知道有沒有破損，還得把它攤開查看。','回到加利利海邊，哪一對兄弟在補網？埃及實物只供比較漁具，不能確定他們當天用的網目大小。']],
  jar:[['香膏瓶',[10092],10092,'馬可福音 14:3–9','MRK/14','怎樣拿起一個只有八厘米高的瓶子？','這件羅馬玻璃小瓶高約 8.1 厘米，瓶身帶紅紫色，兩隻把手從肩部接到細長的瓶頸。馬可寫那女人打破的是盛着哪噠香膏的玉瓶，兩者材質不同。','試用手指比出瓶子的高度。席間的人估算了甚麼的價值？耶穌怎樣解釋她此時做的事？']],
  harp:[['弓形豎琴',[10078],10078,'詩篇 33:2–3','PSA/33','只剩木架，怎樣想像琴聲？','這件埃及弓形豎琴的共鳴箱原來覆着獸皮。撥弦時，共鳴箱隨着振動，讓琴聲傳開。今天看到的木製部分，只是當日樂器的一部分。','詩人提到十弦樂器。試找出木架的弧線，再想想單憑弦數能否確定一件樂器的外形。']],
  mirror:[['銀鏡',[10121],10121,'雅各書 1:22–25','JAS/1','鏡子正面照見人，背面也認得主人？','這面羅馬銀鏡正面微凸，經過仔細拋光就能映出面容。翻到背面，還刻有重量和主人的名字 Iris。雅各的比喻沒有指明鏡子的材質。','在鏡前的人確實看見了自己。把「看見、走開、忘記」和第 25 節的動作逐一比較，分別在哪一步出現？']],
- wall:[['巴比倫磚牆',[26],26,'創世記 11:1–9','GEN/11','磚牆的用料，為何記在圓柱上？','尼布甲尼撒二世紀念巴比倫外城牆工程的銘文，提到瀝青和燒磚，還以高山形容牆頂。下圖是記敘工程的泥圓柱。這份材料不能指認巴別塔的位置。','創 11:3–4 先寫工人怎樣做磚，再寫他們想留下甚麼。從建材到建城的理由，話題怎樣轉變？']],
+ wall:[['巴比倫磚牆',[26],26,'創世記 11:1–9','GEN/11','磚牆的用料，為何記在圓柱上？','尼布甲尼撒二世紀念巴比倫外城牆工程的銘文，提到瀝青和燒磚，還以高山形容牆頂。下圖是記敘工程的泥圓柱。這是約公元前 604–562 年的巴比倫文物，與第 26 日內文較早的尼普爾銘文磚不同。兩件都不能用來指認巴別塔的位置。','創 11:3–4 先寫工人怎樣做磚，再寫他們想留下甚麼。從建材到建城的理由，話題怎樣轉變？']],
  granary:[['糧倉模型',[76,77],76,'創世記 41:33–36','GEN/41','運糧的人多，還是量度和記帳的人多？','模型把儲糧和核算分在兩個區域。六個人搬運糧袋，負責量度和核算的卻有九人。把糧收進來以後，仍要知道每一批有多少，才可以安排日後分配。','找出哪裏堆糧、哪裏登記。若把第 35–36 節的建議化成一天的工作，需要安排誰站在哪裏？']]
 }
 
@@ -920,7 +939,7 @@ const costumes={
  garden:'草帽、綠色領巾和樹苗取材自園中的工作。聖經沒有記下園丁的制服。',
  travel:'橙色領巾和背包方便辨認旅人。經文提到帳棚，沒有描述亞伯蘭的行囊款式。',
  shepherd:'紅褐領巾和彎頭牧杖是畫家的選擇。雅各親口提到渡河時的杖。',
- scribe:'青色領巾讓你認出小書記。木板參考糧倉模型，羽毛筆是插畫中的想像。細麻衣和印戒是經文中約瑟的裝束。',
+ scribe:'青色領巾讓你認出書記旅伴。木板參考糧倉模型，羽毛筆是插畫中的想像。細麻衣和印戒是經文中約瑟的裝束。',
  lake:'藍領巾和漁網代表湖邊生活。駱駝毛衣屬於施洗約翰，輕裝上路的吩咐則給十二門徒。',
  singer:'綠領巾取色自溪邊的葉子。旅伴手上的琴把詩篇第一篇和第三十三篇連在一起。',
  letter:'紅領巾和封蠟信封是送信的插畫符號。雅各書沒有描寫送信人的衣着，信中的戒指和華服屬於聚會的來客。'
@@ -929,7 +948,7 @@ function notesFor(i){
  // The two older models share a drawing, but point to different museum records.
  return fieldNotes[i===4?'wall':i===9?'granary':rewards[i]?.[2]]
 }
-rewards.push(...[["曠野旅伴",[10157,10158,10169],"trailcat","比較出 12:11，那一夜眾人吃飯反而要穿上鞋。兩次指示要人準備迎接甚麼？",10158],["蒲草箱",[10157],"basket2","把創 6:14 和出 2:3 並讀，兩個容器都經過甚麼處理？"],["木磚模",[10156,10160],"mould","法老抽走了哪一道工序的供應？每天交磚的數目有沒有變？"],["米利暗的手鼓",[10171],"timbrel","一人發起，眾人應答。試把詩 136 的重複句交給另一組人朗讀。"],["約櫃",[10208,10220],"ark","讀出 37:1–9 的製作記錄，再讀出 40:20–21。誰把甚麼放進去？幔子最後遮住甚麼？"],["以弗得",[10211,10222],"ephod","再看出 39:3，工匠怎樣令金可以和線一同編織？"],["會幕的幔子",[10209,10223],"veil","在利 16:2 和來 10:19–22 各圈出一次進入的主語。誰可以走近？"],["素祭的細麵",[10225],"meal","重讀利 6:14–18，留意剩下的部分由誰、在甚麼地方吃。"]])
+rewards.push(...[["曠野旅伴",[10157,10158,10169],"trailcat","比較出 12:11，那一夜眾人吃飯反而要穿上鞋。兩次指示要人準備迎接甚麼？",10158],["蒲草箱",[10157],"basket2","把創 6:14 和出 2:3 並讀，兩個容器都經過甚麼處理？"],["木磚模",[10156,10160],"mould","法老抽走了哪一道工序的供應？每天交磚的數目有沒有變？"],["米利暗的手鼓",[10171],"timbrel","一人發起，眾人應答。試把詩 136 的重複句交給另一組人朗讀。"],["約櫃",[10208,10220],"ark","讀出 37:1–9 的製作記錄，再讀出 40:20–21。誰把甚麼放進去？幔子最後遮住甚麼？"],["以弗得",[10211,10222],"ephod","再看出 39:3，工匠怎樣令金可以和線一同編織？"],["會幕的幔子",[10209,10223],"veil","讀利 16:2，誰不可隨時進去？再看來 10:19–22，誰可以靠着耶穌的血進到神面前？"],["素祭的細麵",[10225],"meal","若連兩隻鳥也負擔不起，利 5:11–13 容許人帶細麵。這次獻的是甚麼祭？為甚麼不加油和乳香？"]])
 // Append after the original 110 prizes. Saved prize ids are shared across devices.
 const yearLegs=[
  ['田邊留穗','祭壇旁的聖潔走到田邊，成了留給別人的一角。下一卷仍從會幕傳出聲音，這次要數點誰？'],
@@ -968,9 +987,9 @@ secondLegs.forEach(([name,note],j)=>{
  firstLegs.push([name,note,s.label]);legLists.push(ls)
  rewards.push([name,ls.map(l=>l.id),'leg',note])
 })
-Object.assign(fieldNotes,{"trailcat":[["草編鞋",[10158,10169],"study158","出埃及記 3:1–6","EXO/3","為甚麼要在荒野脫鞋？","古埃及的草鞋可以用紙莎草編製，鞋底和鞋帶的粗幼各有不同。摩西在何烈山被吩咐脫鞋，理由是他所站的地方是聖地。經文沒有交代他那雙鞋的用料。","比較出 12:11，那一夜眾人吃飯反而要穿上鞋。兩次指示要人準備迎接甚麼？"],["馱架",[10169],"study169","出埃及記 13:13–19","EXO/13","泥驢背上的短枝有甚麼作用？","模型用幾根小枝支撐驢背兩旁的馱物，讓人看見負重時要顧及平衡。以色列人要為頭生的驢預備代贖的羊。把驢放回運送物資的生活裏，才看得出這條吩咐有多少分量。","經文還提到摩西帶走的一份行李。作者有沒有說明用甚麼運送？"]],"basket2":[["蒲草箱",[10157],"study157","出埃及記 2:1–10","EXO/2","編好的箱子為甚麼還要抹上塗料？","編織物有縫隙。摩西的母親取來蒲草箱，又抹上防水的材料，放在河邊蘆葦間。館藏是一個放小物件的小籃，只供觀察植物纖維的編法。","把創 6:14 和出 2:3 並讀，兩個容器都經過甚麼處理？"]],"mould":[["木磚模",[10156,10160],"study160","出埃及記 5:6–14","EXO/5","同一個木框可以做多少塊磚？","木框讓工人把濕泥壓出相若的尺寸，移開框便能再用。這件來自埃及神廟地基的埋藏物，讓我們想像模具的形制。製磚還涉及備料、搬運和晾乾。","法老抽走了哪一道工序的供應？每天交磚的數目有沒有變？"]],"timbrel":[["手鼓",[10171,10180],"study171","出埃及記 15:19–21","EXO/15","手鼓一定是圓的嗎？","這幅埃及圖像有人拿着長方形的鼓。框鼓有不同形狀，經文沒有給米利暗的鼓標上尺寸和輪廓，卻記下她怎樣拿起鼓、領人起舞。","一人發起，眾人應答。試把詩 136 的重複句交給另一組人朗讀。"]],"ark":[["約櫃",[10208,10209,10220,10223,10239,10244],"study208","出埃及記 25:10–22","EXO/25","約櫃的槓為甚麼一直留在環裏？","櫃用金合歡木製成，內外包金，四個金環穿上包金的木槓，用來抬櫃。上主吩咐槓要留在環內，櫃中安放法版。上方有施恩座，兩端的基路伯展翅遮掩。經文把上主與摩西說話的位置指向兩個基路伯中間。","讀出 37:1–9 的製作記錄，再讀出 40:20–21。誰把甚麼放進去？幔子最後遮住甚麼？"]],"ephod":[["以弗得",[10211,10222,10231],"study211","出埃及記 28:6–14","EXO/28","肩帶上兩塊石頭刻了誰的名字？","以弗得是祭司穿戴的衣物。這裏的一件用金線、藍紫朱紅線和細麻織成，有兩條肩帶和織帶。兩塊寶石各刻六個名字。亞倫進到上主面前，肩上就帶着以色列眾子的名字。","再看出 39:3，工匠怎樣令金可以和線一同編織？"],["決斷的胸牌",[10211,10222,10231],"study211","出埃及記 28:15–30","EXO/28","兩肩已經有名字，心口還有甚麼？","胸牌和以弗得是兩件相連的物件。胸牌疊成方形，四行寶石，每行三塊，各有支派名字。金環和藍細帶使胸牌貼着以弗得。烏陵和土明另放在胸牌內，經文沒有留下完整的操作說明。","從第 12、29、30 節找出「肩上」與「心上」，每次亞倫帶到上主面前的是甚麼？"]],"veil":[["會幕的幔子",[10209,10223,10239,10244,10247,10254],"study209","出埃及記 26:31–37","EXO/26","入口的簾子和裏面的幔子有何不同？","兩者都用彩線和細麻。裏面的幔子繡有基路伯，掛在四根柱子上，隔開聖所和至聖所。帳幕入口的簾子則用五根柱子支撐。讀到祭司進出，要先認清他走過哪一重。","在利 16:2 和來 10:19–22 各圈出一次進入的主語。誰可以走近？"]],"meal":[["細麵與油",[10225,10229],"study168","利未記 2:1–10","LEV/2","不上祭壇的那一份去了哪裏？","細麵可以加油和乳香，另有烤、煎等做法。祭司取出作記念的部分燒在壇上，所餘的歸亞倫和他的子孫。埃及工場模型可用來分辨製餅的工序，不能用來重建以色列的祭禮。","重讀利 6:14–18，留意剩下的部分由誰、在甚麼地方吃。"]]})
-Object.assign(exhibits,{"study158":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/555893/1746778/main-image","紙莎草涼鞋｜埃及，約公元前 1580–1479 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/555893"],"study169":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/544787/2188149/main-image","馱物的驢｜埃及，約公元前 1640–1450 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/544787"],"study157":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/552485/1229286/main-image","有蓋小籃｜埃及後期，約公元前 712–525 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/552485"],"study160":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/547576/1224776/main-image","木製磚模｜埃及新王國，約公元前 1473–1458 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/547576"],"study171":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/549205/2474642/main-image","樂器與舞者浮雕｜埃及新王國，約公元前 1347–1330 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/549205"],"study208":["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ark_des_Verbonds_L%27Arche_de_l%27Alliance_dans_le_S._des_Saints_%28titel_op_object%29%2C_RP-P-1896-A-19368-2379.jpg/960px-Ark_des_Verbonds_L%27Arche_de_l%27Alliance_dans_le_S._des_Saints_%28titel_op_object%29%2C_RP-P-1896-A-19368-2379.jpg","至聖所內的約櫃｜Jan Luyken，1705 年，版畫","Rijksmuseum · 公有領域 · Wikimedia Commons","https://commons.wikimedia.org/wiki/File%3AArk_des_Verbonds_L%27Arche_de_l%27Alliance_dans_le_S._des_Saints_%28titel_op_object%29%2C_RP-P-1896-A-19368-2379.jpg"],"study211":["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/A%C3%A4ron_draagt_het_priestergewaad_%28efod%29%2C_RP-P-OB-44.899.jpg/960px-A%C3%A4ron_draagt_het_priestergewaad_%28efod%29%2C_RP-P-OB-44.899.jpg","亞倫穿上以弗得｜Jan Luyken，1700 年，蝕刻版畫","Rijksmuseum · 公有領域 · 館藏原頁","https://www.rijksmuseum.nl/en/collection/object/Aaron-draagt-het-priestergewaad-efod--a9cc8cff224f8604011995c12986aacf"],"study209":["https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Bouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg/1280px-Bouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg","搭建會幕｜Jan Luyken，1705 年，版畫","Rijksmuseum · 公有領域 · Wikimedia Commons","https://commons.wikimedia.org/wiki/File%3ABouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg"],"study168":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image","食物工場模型｜埃及中王國，約公元前 2030–1640 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/555953"]})
-Object.assign(costumes,{trailcat:'頭巾和領巾是想像中的旅裝。放在地上的草鞋，提醒人記住摩西在何烈山脫鞋的時刻。',ark:'約櫃小圖簡化了雙翼和抬槓。館藏作品是後世藝術家的想像，實物樣貌未能由畫作確定。',ephod:'圖中可見肩帶與胸牌。後世版畫是按經文繪製的想像圖，顏色和剪裁只供參考。',veil:'手帳小圖只示意幔子所在的位置。後世繪畫供比較經文，細節可有不同。'})
+Object.assign(fieldNotes,{"trailcat":[["草編鞋",[10158,10169],"study158","出埃及記 3:1–6","EXO/3","為甚麼要在荒野脫鞋？","古埃及的草鞋可以用紙莎草編製，鞋底和鞋帶的粗幼各有不同。摩西在何烈山被吩咐脫鞋，理由是他所站的地方是聖地。經文沒有交代他那雙鞋的用料。","比較出 12:11，那一夜眾人吃飯反而要穿上鞋。兩次指示要人準備迎接甚麼？"],["馱架",[10169],"study169","出埃及記 13:13–19","EXO/13","泥驢背上的短枝有甚麼作用？","模型用幾根小枝支撐驢背兩旁的馱物，讓人看見負重時要顧及平衡。以色列人要為頭生的驢預備代贖的羊。把驢放回運送物資的生活裏，才看得出這條吩咐有多少分量。","經文還提到摩西帶走的一份行李。作者有沒有說明用甚麼運送？"]],"basket2":[["蒲草箱",[10157],"study157","出埃及記 2:1–10","EXO/2","編好的箱子為甚麼還要抹上塗料？","編織物有縫隙。摩西的母親取來蒲草箱，又抹上防水的材料，放在河邊蘆葦間。館藏是一個放小物件的小籃，只供觀察植物纖維的編法。","把創 6:14 和出 2:3 並讀，兩個容器都經過甚麼處理？"]],"mould":[["木磚模",[10156,10160],"study160","出埃及記 5:6–14","EXO/5","同一個木框可以做多少塊磚？","木框讓工人把濕泥壓出相若的尺寸，移開框便能再用。這件來自埃及神廟地基的埋藏物，讓我們想像模具的形制。製磚還涉及備料、搬運和晾乾。","法老抽走了哪一道工序的供應？每天交磚的數目有沒有變？"]],"timbrel":[["手鼓",[10171,10180],"study171","出埃及記 15:19–21","EXO/15","手鼓一定是圓的嗎？","這幅埃及圖像有人拿着長方形的鼓。框鼓有不同形狀，經文沒有給米利暗的鼓標上尺寸和輪廓，卻記下她怎樣拿起鼓、領人起舞。","一人發起，眾人應答。試把詩 136 的重複句交給另一組人朗讀。"]],"ark":[["約櫃",[10208,10209,10220,10223,10239,10244],"study208","出埃及記 25:10–22","EXO/25","約櫃的環有甚麼用途？","四個金環用來穿槓，方便抬櫃。耶和華吩咐摩西把槓留在環內，把法版放在櫃裏。金合歡木造的櫃子內外包金，純金的櫃蓋兩端有基路伯展翅遮掩。出 25:17《和合本修訂版》正文用「櫃蓋」，旁註另提「施恩座」。耶和華要從櫃蓋上兩個基路伯中間向摩西說話。","讀出 37:1–9 的製作記錄，再讀出 40:20–21。誰把甚麼放進去？幔子最後遮住甚麼？"]],"ephod":[["以弗得",[10211,10222,10231],"study211","出埃及記 28:6–14","EXO/28","肩帶上兩塊石頭刻了誰的名字？","以弗得是祭司穿戴的衣物。這裏的一件用金線、藍紫朱紅線和細麻織成，有兩條肩帶和織帶。兩塊寶石各刻六個名字。亞倫進到上主面前，肩上就帶着以色列眾子的名字。","再看出 39:3，工匠怎樣令金可以和線一同編織？"],["決斷的胸袋",[10211,10222,10231],"study211","出埃及記 28:15–30","EXO/28","兩肩已經有名字，心口還有甚麼？","胸袋和以弗得是兩件相連的物件。胸袋是正方形的，疊成兩層，四行寶石各三塊，分刻以色列十二個兒子的名字，代表十二支派。金環和藍色的帶子使胸袋貼着以弗得。烏陵和土明另放在胸袋內，經文沒有留下完整的操作說明。","從第 12、29、30 節找出「肩上」與「心上」，每次亞倫帶到上主面前的是甚麼？"]],"veil":[["會幕的幔子",[10209,10223,10239,10244,10247,10254],"study209","出埃及記 26:31–37","EXO/26","帳幕的門簾和裏面的幔子有何不同？","兩者都用彩線和細麻。裏面的幔子繡有基路伯，掛在四根柱子上，隔開聖所和至聖所。帳幕入口的簾子則用五根柱子支撐。讀到祭司進出，要先認清他走過哪一重。","讀利 16:2，誰不可隨時進去？再看來 10:19–22，誰可以靠着耶穌的血進到神面前？"]],"meal":[["細麵與油",[10225,10229],"study168","利未記 2:1–10","LEV/2","不上祭壇的那一份去了哪裏？","利 2:1–3 的細麵要澆上油，放上乳香。祭司取一把細麵、一些油和全部乳香燒在壇上。第 4–10 節另有用爐、鐵盤或鍋做的餅。兩段都把剩下的留給亞倫和他的子孫。利 6:14–18 還說，亞倫子孫中的男丁要在會幕院子裏吃。祭司自己獻的素祭卻要全燒。","若連兩隻鳥也負擔不起，利 5:11–13 容許人帶細麵。這次獻的是甚麼祭？為甚麼不加油和乳香？"]]})
+Object.assign(exhibits,{"study158":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/555893/1746778/main-image","紙莎草涼鞋｜埃及，約公元前 1580–1479 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/555893"],"study169":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/544787/2188149/main-image","馱物的驢｜埃及，約公元前 1640–1450 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/544787"],"study157":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/552485/1229286/main-image","有蓋小籃｜埃及後期，約公元前 712–525 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/552485"],"study160":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/547576/1224776/main-image","木製磚模｜埃及新王國，約公元前 1473–1458 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/547576"],"study171":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/549205/2474642/main-image","樂器與舞者浮雕｜埃及新王國，約公元前 1347–1330 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/549205"],"study208":["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ark_des_Verbonds_L%27Arche_de_l%27Alliance_dans_le_S._des_Saints_%28titel_op_object%29%2C_RP-P-1896-A-19368-2379.jpg/960px-Ark_des_Verbonds_L%27Arche_de_l%27Alliance_dans_le_S._des_Saints_%28titel_op_object%29%2C_RP-P-1896-A-19368-2379.jpg","至聖所內的約櫃｜Jan Luyken，1705 年，版畫","Rijksmuseum · RP-P-1896-A-19368-2379 · CC0 · Wikimedia Commons","https://commons.wikimedia.org/wiki/File%3AArk_des_Verbonds_L%27Arche_de_l%27Alliance_dans_le_S._des_Saints_%28titel_op_object%29%2C_RP-P-1896-A-19368-2379.jpg"],"study211":["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/A%C3%A4ron_draagt_het_priestergewaad_%28efod%29%2C_RP-P-OB-44.899.jpg/960px-A%C3%A4ron_draagt_het_priestergewaad_%28efod%29%2C_RP-P-OB-44.899.jpg","祭司的衣飾｜Jan Luyken，1700 年，蝕刻版畫","Rijksmuseum · 公有領域 · 館藏原頁","https://www.rijksmuseum.nl/en/collection/object/Aaron-draagt-het-priestergewaad-efod--a9cc8cff224f8604011995c12986aacf"],"study209":["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Bouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg/1280px-Bouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg","搭建會幕｜Jan Luyken，1705 年，版畫","Rijksmuseum · 公有領域 · Wikimedia Commons","https://commons.wikimedia.org/wiki/File%3ABouw_van_de_tabernakel_Le_dehors_du_Tabernacle_%28titel_op_object%29%2C_RP-P-1896-A-19368-2389.jpg"],"study168":["https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image","釀酒、製餅和屠宰木模型｜埃及梅爾（Meir）出土，約公元前 2030–1640 年，11.150.12","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/555953"]})
+Object.assign(costumes,{meal:'小圖只畫了一碗細麵。館藏木模型左邊的人在製餅和釀酒，右邊的人在屠宰。這件埃及隨葬品能幫助我們觀察食物的製作，不能用來重建以色列的獻祭儀式。',trailcat:'頭巾和領巾是想像中的旅裝。放在地上的草鞋，提醒人記住摩西在何烈山脫鞋的時刻。',ark:'小圖簡化了雙翼和抬槓。版畫中基路伯的身體和櫃身的花紋是畫家的想像。出 25:20 交代了翅膀和臉的方向，沒有畫出整個造型。',ephod:'手帳小圖把以弗得和胸袋畫在一起，寶石顏色只作示意。版畫上框可見一件長衣和一條褲子。試跟出 28:39–43 比較，別把上框當作全套聖衣。',veil:'手帳小圖省略了基路伯。版畫畫的是會幕外觀，畫家把一層層的布和皮揭開。有圖案的那一幅可對讀出 26:1，不能據此認定它就是裏面那幅幔子。'})
 // Day 1–544 additions. Preserve all previous prize ids (0–130), including the route stamps.
 // Lesson ids double as unlock conditions and links back from each article.
 Object.assign(palDescriptions,{
@@ -989,8 +1008,8 @@ Object.assign(exhibits,{
  journey322265:["322265/1825370","感恩石壇｜敘利亞，可能出自帕爾米拉，約公元 232 年"],
  journey545318:["545318/1224513","王后 Neferu 的褶襉麻布｜埃及中王國，約公元前 2051–2030 年"],
  journey546100:["546100/2321607","臂形香爐｜埃及後期，公元前 525–343 年"],
- journey545020:["545020/1702943","吹號者｜埃及新王國，約公元前 1353–1336 年，石灰岩"],
- journey544064:["544064/1162339","葡萄藤｜埃及新王國，約公元前 1353–1336 年，彩繪石灰岩"],
+ journey545020:["545020/1702943","手持號筒的人｜埃及新王國阿瑪納時期，約公元前 1347–1330 年，石灰岩（1991.240.14）"],
+ journey544064:["544064/1162339","葡萄藤｜埃及新王國，約公元前 1347–1330 年，彩繪石灰岩"],
  journey468662:["468662/1591290","約書亞與迦勒｜德國紐倫堡，約 1500 年，黃銅"],
  journey446124:["446124/2530462","門柱｜埃及，公元六至七世紀，石灰岩"],
  journey650125:["650125/1900641","西奈山上領受法版｜Pietro Santi Bartoli 據拉斐爾作品製版，1650–1670 年"],
@@ -1000,7 +1019,7 @@ Object.assign(exhibits,{
  journey500995:["500995/2060443","角號｜歐洲，十九世紀"],
  journey241671:["241671/2087204","陶製油燈｜羅馬，公元一世紀上半葉"],
  journey323156:["323156/690756","陶壺｜拉吉，約公元前八世紀末至七世紀"],
- journey11952:["11952/38303","拾穗的路得｜Randolph Rogers，十九世紀大理石雕塑"],
+ journey11952:["11952/38303","拾穗的路得｜Randolph Rogers，1850 年設計，1855 或 1856 年雕成，大理石，The Met 99.7.1"],
  journey544065:["544065/1151788","成熟的大麥｜埃及新王國，約公元前 1347–1330 年"],
  journey555893:["555893/1746778","紙莎草涼鞋｜埃及，約公元前 1580–1479 年"],
  journey464379:["464379/947856","撒母耳膏大衛｜拜占庭銀盤"],
@@ -1016,78 +1035,78 @@ Object.assign(exhibits,{
 })
 const companionIds={}
 const studyExtras=[
- ["altar","香壇",[10227],"journey322265","利未記 4:3–7","LEV/4","香壇的四角",
+ ["altar","香壇",[10227],"journey322265","利未記 4:3–7","LEV/4","香壇的四個翹角",
   "祭司帶着血走到哪一座壇？",
-  "試跟着祭司的腳步走。進入會幕後，他把血抹在香壇的角上。剩下的血卻要帶到會幕門口，倒在燔祭壇的基座旁。同一頭公牛的血，把讀者帶到兩個地方。",
+  "試跟着祭司的腳步走。進入會幕後，他把血抹在香壇的四個翹角上。剩下的血卻要帶到會幕門口，倒在燔祭壇的底座上。同一頭公牛的血，把讀者帶到兩個地方。",
   "讀第 7 節，再讀第 25 節。官長犯罪時，祭司把血抹在哪一座壇上？",
-  "金色與壇角取自出埃及記 30:1–5。相片中的敘利亞石壇有感恩銘文，可比較壇的外形，用途和年代都不同。",
-  [["亞拉得遺址的香壇與祭壇 · TheTorah.com","https://thetorah.com/article/hezekiahs-reform-the-archeological-evidence"]]],
+  "金色與壇角取自出埃及記 30:1–5。第 232 日的敘利亞石壇約造於公元 232 年。館方認為它獻給古代帕爾米拉人敬奉的一位神祇。壇頂未見燃燒痕跡，只可比較外形。",
+  [["延伸閱讀 · 亞拉得等地的考古爭議 · TheTorah.com","https://thetorah.com/article/hezekiahs-reform-the-archeological-evidence"]]],
  ["priestcat","祭司旅伴",[10231,10239],"journey545318","利未記 16:3–4","LEV/16","細麻衣與腰帶",
   "亞倫進入幔內以前，穿上了甚麼？",
-  "就職那天，摩西給亞倫穿上外袍、以弗得和胸牌。到了贖罪日，敘事讓人重新看他沐浴、更衣，逐件數出細麻布製的衣物。祭司的衣着隨當天的職務而變。",
+  "在會幕門口，摩西替亞倫穿上外袍、加上以弗得、戴上胸袋。贖罪日的吩咐另列四件細麻布聖服。亞倫要先用水洗身，再穿聖內袍和褲子，束上帶子，戴上禮冠。",
   "對讀利未記 8:6–9 和 16:23–24。誰替亞倫穿衣？他又在何時換下細麻衣？",
-  "以淺色頭巾表現細麻布。館藏是埃及王后的褶襉麻布，只供觀察織物。",
-  [["USCCB · 利未記 16 經文及註釋","https://bible.usccb.org/bible/leviticus/16"]]],
- ["firepan","火鼎",[10239],"journey546100","利未記 16:12–13","LEV/16","盛炭的火盤",
+  "貓的白頭巾是畫家對細麻布禮冠的想像，手上香具取意自利 16:12。第 238 日也會看到這幅褶襉麻布，出自埃及王后墓，只供觀察織物。",
+  [["NABRE · 利未記 16 經文及註釋","https://www.biblegateway.com/passage/?search=Leviticus+16&version=NABRE"]]],
+ ["firepan","香爐",[10239],"journey546100","利未記 16:12–13","LEV/16","盛炭的火盤",
   "香雲升起以前，亞倫要帶哪兩樣東西進去？",
-  "「火鼎」是這件收藏的名稱。和合本譯作「香爐」，在這裏是用來盛炭的火盤。亞倫從壇上盛滿火炭，另取磨細的香，進到幔內才把香放在火上。這個先後次序解釋了香雲在哪裏升起，又遮住甚麼。",
+  "《和合本修訂版》在利 10:1 和 16:12 都用「香爐」。在這裏，香爐是用來盛炭的火盤。亞倫從壇上盛滿火炭，另取一捧搗細的香料，進到幔內才把香放在火上。這個先後次序解釋了香雲在哪裏升起，又遮住甚麼。",
   "對讀利未記 10:1 和 16:12。兩處都有火和香，經文怎樣交代火的來處和上主的吩咐？",
-  "用有柄淺盤表達盛炭的動作。埃及臂形香爐提供另一個手持香具的例子，前端的手掌已經佚失。",
-  [["USCCB · 利未記 16 經文及註釋","https://bible.usccb.org/bible/leviticus/16"]]],
- ["trumpets","銀號筒",[10276],"journey545020","民數記 10:1–10","NUM/10","兩支銀號",
+  "用有柄淺盤表達盛炭的動作。第 214 日的埃及臂形香爐，前端手掌已佚。館方把跪像辨認為古埃及宗教禮儀中的王。它不能用來復原亞倫的香爐。",
+  [["NABRE · 利未記 16 經文及註釋","https://www.biblegateway.com/passage/?search=Leviticus+16&version=NABRE"]]],
+ ["trumpets","銀號筒",[10276],"journey545020","民數記 10:1–10","NUM/10","兩枝銀號筒",
   "聽見號聲，該起行還是集合？",
-  "兩支號筒用銀錘成。兩支同吹，全會眾到會幕門口集合。只吹一支，前來的就是首領。輪到各營起行，還要聽另一種吹法。一個站在帳棚前的人，要分辨的不止是聲音大小。",
-  "第 8–10 節由誰吹號？從戰場轉到節期，號聲又在哪一刻響起？",
-  "直管和喇叭口參考埃及吹號者浮雕。銀色與數量依照民數記，浮雕無法證實以色列號筒的尺寸。",
-  [["USCCB · 民數記 10 經文及註釋","https://bible.usccb.org/bible/numbers/10"]]],
+  "摩西要用銀子錘出兩枝號筒，由亞倫子孫中作祭司的吹。兩枝同吹，全會眾到會幕門口聚集。只吹一枝，前來的是眾領袖。輪到各營起行，還要聽另一種吹法。經文沒有列出每一下要吹多久。",
+  "讀第 9、10 節。從戰場轉到節期，兩次吹號都提到在誰面前蒙記念？",
+  "浮雕上有一個人橫拿一枝號筒，顏料大多是近代加上的。道具的直管和闊口參考這件埃及浮雕，銀色與數量依照民 10:2。單憑浮雕不能確定以色列號筒的大小或聲音。",
+  [["《和合本修訂版》民 10:1–10","https://www.bible.com/bible/2625/NUM.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["NET Bible · 民 10:5–7 譯註","https://www.biblegateway.com/passage/?search=Numbers+10&version=NET"]]],
  ["grapes","葡萄串",[10278],"journey544064","民數記 13:20–27","NUM/13","兩人抬着的果子",
-  "一串葡萄，為甚麼又寫一根杠？",
-  "作者先交代那是葡萄初熟的日子。到了以實各谷，兩個人要用杠抬走帶着一串葡萄的枝子。以實各這個地名也有「一串」的意思。地名、收成和眾人眼前的果子連在一起。",
+  "兩個人抬着的葡萄，跟谷名有甚麼關係？",
+  "作者先交代那是葡萄初熟的日子。到了以實各谷，兩個人用槓抬着一根結了一掛葡萄的枝子。以實各這個地名也有「一串」的意思。地名、收成和眾人眼前的果子連在一起。",
   "第 23 節還列出哪兩種果子？到了第 28 節，報告轉向甚麼？",
   "圖中保留枝葉和一串果實。埃及浮雕可供觀察藤葉，無從推算探子所抬果串的大小。",
   [["USCCB · 民數記 13 經文及註釋","https://bible.usccb.org/bible/numbers/13"]]],
  ["scoutcat","探子旅伴",[10278,10279],"journey468662","民數記 14:6–10","NUM/14","帶回營地的見聞",
   "誰抬葡萄，誰又撕裂衣服？",
-  "德國銅盤的館藏題名是「約書亞與迦勒」。回到經文，民數記 13:23 只說兩人抬着葡萄，沒有記名。到全會眾埋怨時，作者才明確點出約書亞和迦勒一同撕裂衣服，開口勸告眾人。",
-  "把 13:27–29 和 14:7–9 放在一起。兩份報告都承認甚麼？他們對上主同在的判斷有何分別？",
-  "讓探子帶着果子回營。銅盤的題名反映後人的理解，不用來認定抬杠者的身分。",
+  "紐倫堡一面黃銅盤的館藏題名是 Plate, Joshua and Kaleb（約書亞與迦勒）。回到經文，民數記 13:23 只說兩人抬着葡萄，沒有記名。到全會眾埋怨時，作者才明確點出約書亞和迦勒一同撕裂衣服，開口勸告眾人。",
+  "把 13:27–29 和 14:7–9 放在一起。兩份報告都承認甚麼？哪一份明說耶和華與他們同在？",
+  "讓探子帶着果子回營。銅盤的題名反映後人的理解，不能用來認定抬槓的兩人是誰。",
   [["USCCB · 民數記 14 經文及註釋","https://bible.usccb.org/bible/numbers/14"]]],
  ["tefillin","經文匣",[10312],"journey446124","申命記 6:4–9","DEU/6","手上與額上的記號",
   "經文怎樣從心裏走到手上？",
-  "摩西先說把話放在心上，接着說坐下、行路、躺下、起來都向兒女談論，還提到手、額和門框。昆蘭洞穴出土的經文匣有皮製小匣和寫上經文的細小卷片，讓我們看到後來有人怎樣實踐這段吩咐。",
-  "讀第 8–9 節。哪些記號跟着人走？哪些留在家門口？延伸資料可查看昆蘭經文匣。",
-  "小匣和皮帶取材自後世猶太傳統。下圖的埃及門柱只對應第 9 節的建築位置，並非經文匣。",
-  [["昆蘭洞穴經文匣 · 以色列文物局 4Q Phylactery H","https://www.deadseascrolls.org.il/featured-scrolls"],["經文匣內的卷片 · 美國國會圖書館","https://www.loc.gov/exhibits/scrolls/scr2.html"]]],
- ["tablets","石版",[10315,10316],"journey650125","申命記 10:1–5","DEU/10","重新鑿出的兩塊版",
-  "石版碎了，誰來預備第二對？",
-  "第九章寫摩西把兩塊版摔碎。第十章把工作分得很清楚，摩西鑿石版、做木櫃，上主把先前的話再寫在版上。這次下山，讀者跟着石版一直走到櫃裏。",
-  "讀第 2 節的吩咐，再讀第 3–5 節的實行。哪些動作由摩西用第一身說出來？",
-  "兩塊石版只以短線示意文字，經文沒有交代頂端的弧度。館藏是十七世紀版畫。",
-  [["USCCB · 申命記 10 經文及註釋","https://bible.usccb.org/bible/deuteronomy/10"]]],
- ["scrollcat","書卷旅伴",[10316,10343],"journey239519","申命記 31:9–13、24–26","DEU/31","卷軸與約櫃",
+  "摩西先說把話放在心上，接着說在家、在路上、躺下、起來都要談論，又提到手、額和門框。和修把額上的記號譯作「經匣」。昆蘭第四洞出土過長 2.1 厘米的皮匣，年代約為公元前二至一世紀。死海地區還出土過細字抄寫的經文卷片。這些實物讓我們認識後來的猶太傳統。",
+  "讀第 8–9 節。哪些記號跟着人走？哪些留在家門口？",
+  "小匣和皮帶取材自後世猶太傳統。圖中埃及薩卡拉的石門柱約屬公元六至七世紀，只用來看門柱的位置，表面的花紋不是經文。",
+  [["昆蘭第四洞皮匣 · 以色列博物館 IAA פ-581854","https://www.imj.org.il/en/node/6594080"],["經文匣與卷片 · 以色列文物局 4Q Phylactery H","https://www.deadseascrolls.org.il/featured-scrolls"]]],
+ ["tablets","石版",[10315,10316],"journey650125","申命記 9:9–17","DEU/9","摩西手上的兩塊石版",
+  "領受石版的雙手，怎樣在眾人眼前摔碎了版？",
+  "申 9 先講石版上的話。這些話，百姓已在山下聽過。摩西下山看見他們鑄了牛犢，在他們眼前把兩塊版摔碎。下一章再看，誰要鑿出像先前一樣的石版，誰要把原來的話寫上去？",
+  "把申 9:10、17 和 10:1–5 放在一起，分辨上帝親手寫的話和摩西動手做的事。",
+  "插畫以短線示意文字，經文沒有交代石版頂端的形狀。館藏是十七世紀蝕刻畫，畫下分別標出出埃及記 31 和 34 章，摔版的場面要讀出 32:19。",
+  [["USCCB · 申命記 9，領版與摔版","https://bible.usccb.org/bible/deuteronomy/9"],["USCCB · 申命記 10，重新鑿版","https://bible.usccb.org/bible/deuteronomy/10"]]],
+ ["scrollcat","書卷旅伴",[10316,10343],"journey239519","申命記 10:1–5、8","DEU/10","卷軸與約櫃",
   "石版和律法書放在同一個位置嗎？",
-  "石版放在約櫃裏，律法書則放在約櫃旁，作為見證。書卷還有另一個去處。每逢第七年的住棚節，眾人聚集，寫下來的話要讓男人、女人、孩子和寄居者一同聽見。",
-  "找出第 12–13 節兩次提到孩子的地方。從未聽過這些話的人，怎樣開始學習？",
-  "貓咪捧着簡化的書卷。相片中一對銀製頂飾屬十九世紀的妥拉卷軸裝飾。",
-  [["USCCB · 申命記 31 經文及註釋","https://bible.usccb.org/bible/deuteronomy/31"]]],
+  "摩西把石版放在櫃裏。抬約櫃的利未人後來還要接過律法書，放在櫃旁作見證。到了豁免年的住棚節，眾人聚集聽人宣讀，連還未聽過這些話的孩子和城裏的寄居者也有份。",
+  "對照申 31:9–13、24–26。石版和書卷各放在哪裏？家裏沒有書卷的人可以怎樣學習？",
+  "貓咪捧着簡化的書卷。館藏相片拍的是 1895 年妥拉卷軸用的一對銀製頂飾，晚於摩西的時代，並非卷軸本身。",
+  [["《和合本修訂版》申命記 31 章 · 書卷與宣讀","https://www.bible.com/bible/2625/DEU.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"]]],
  ["riverstones","紀念石",[10348],"journey549247","約書亞記 4:1–8、19–24","JOS/4","十二塊河石",
   "孩子看見這些石頭時，誰要回答？",
   "十二支派各派一人，從祭司站立的地方扛起一塊石頭，帶到住宿地。約書亞把這十二塊石頭立在吉甲。將來孩子問起，父母要講述全民怎樣走過乾地。",
   "讀第 6–7 節，再讀第 21–24 節。第二次回答為甚麼還要提到紅海？",
-  "十二塊石頭的排列是示意。埃及石碑刻字留名，這裏卻沒有吩咐在石上刻字，故事由人親口傳下去。",
+  "十二塊河石的排列是示意。對照圖上有刻字和人物。館方辨認這是古埃及的供奉碑殘片，描繪宰相向當地人敬拜的神祇獻禮。書 4 沒有吩咐在石上刻字或刻像，過河的事由人親口傳下去。",
   [["USCCB · 約書亞記 4 經文及註釋","https://bible.usccb.org/bible/joshua/4"]]],
  ["shofar","羊角號",[10350],"journey503949","約書亞記 6:4–5","JOS/6","彎曲的號角",
   "祭司一邊走一邊吹，百姓何時才出聲？",
-  "敘事分開了祭司持續吹號和眾人一齊呼喊的時刻。館藏這件羊角號用公羊角製成，經加熱加工，形狀扁平。對照民數記 10:2 用銀錘成的兩支號筒，兩段經文連材料和數目都不同。",
+  "敘事分開了祭司持續吹號和眾人一齊呼喊的時刻。館藏這件羊角號用公羊角製成，經加熱加工，形狀扁平。對照民數記 10:2 用銀錘成的兩枝號筒，兩段經文連材料和數目都不同。",
   "讀第 8–10、16 節。誰先吹號？誰要等候約書亞的命令？",
   "彎曲輪廓參照後世羊角號。館方暫定這件藏品可能屬十八世紀，年代未能確定。",
-  [["USCCB · 約書亞記 6 經文及註釋","https://bible.usccb.org/bible/joshua/6"]]],
+  [["NABRE（Bible Gateway）· 約書亞記 6 經文及註釋","https://www.biblegateway.com/passage/?search=Joshua+6&version=NABRE"]]],
  ["horncat","號角旅伴",[10348,10350],"journey500995","約書亞記 6:6–13","JOS/6","號手在隊伍哪裏",
   "閉上眼只聽號聲，能找出約櫃的位置嗎？",
   "先是帶兵器的人，跟着是七位吹號的祭司，然後是約櫃，後面還有後隊。這個次序讓人聽着號聲，也知道敘事把注意力放在哪裏。",
   "比較約書亞記 4:10 和 6:13。哪一次祭司站着等候，哪一次隊伍一直前行？",
   "貓咪以一支角號代表七位號手。館藏是十九世紀歐洲的角號，用來比較角身的彎度。",
-  [["USCCB · 約書亞記 6 經文及註釋","https://bible.usccb.org/bible/joshua/6"]]],
+  [["NABRE（Bible Gateway）· 約書亞記 6 經文及註釋","https://www.biblegateway.com/passage/?search=Joshua+6&version=NABRE"]]],
  ["valorcat","勇士旅伴",[10371,10372],"journey503949","士師記 7:15–22","JDG/7","號角、火把與雙手",
   "喊着「刀」的勇士，雙手拿着甚麼？",
   "基甸把三百人分成三隊。打破瓶子以後，左手拿火把，右手拿號角。喊聲裏有刀，鏡頭卻在下一刻轉到米甸營裏，寫出誰的刀向着誰。",
@@ -1108,10 +1127,10 @@ const studyExtras=[
   [["水瓶與瓦瓶 · 希伯來文用例","https://biblehub.com/hebrew/3537.htm"]]],
  ["gleanercat","拾穗旅伴",[10257,10388],"journey11952","路得記 2:2–9","RUT/2","跟在收割者身後",
   "律法已吩咐田主要留下麥穗，路得為何還要尋找願意恩待她的人？",
-  "利未記 19:9–10 吩咐收割的人把田角和遺落的穗留給窮人與寄居者。路得到了田裏，讀者才聽到另一個問題。誰能確保工人不騷擾她，也讓她渴時有水喝？",
+  "利未記 19:9–10 吩咐收割的人把田角和遺落的穗留給窮人與寄居者。路得到了田裏，讀者才聽到另一個問題。誰吩咐僕人不可侵犯她，又讓她渴時有水喝？波阿斯更吩咐僕人從禾捆中抽一些出來。",
   "對讀第 8–9、15–16 節。波阿斯向路得說了甚麼，又向僕人交代了甚麼？",
-  "頭巾的顏色屬插畫設計。雕塑家把拾穗者刻成一個人物，經文還寫到身旁的使女與收割者。",
-  [["USCCB · 利未記 19 經文及註釋","https://bible.usccb.org/bible/leviticus/19"]]],
+  "旅伴的頭巾是插畫設計。十九世紀的雕塑讓路得獨自跪在麥穗旁，無法據此復原古代的衣着。經文還寫到身旁的女僕和收割者。",
+  [["USCCB · 利未記 19 經文及註釋","https://bible.usccb.org/bible/leviticus/19"],["《和合本修訂版》路得記 2:8–9、15–16","https://www.bible.com/bible/2625/RUT.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"]]],
  ["grain","麥穗",[10388],"journey544065","路得記 2:14–18、23","RUT/2","從麥穗到大麥",
   "路得帶回城裏的食物，有哪兩個來源？",
   "拾來的麥穗還要打出籽粒。到了晚上，路得把打出來的大麥帶回去，還拿出午飯吃飽後留下的食物給拿俄米。一天的勞動和席上的分享，最後都來到同一個家。",
@@ -1392,7 +1411,7 @@ Object.assign(exhibits,{
  guide664:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/444332/853687/main-image","長衣殘片｜可能來自埃及，公元五至六世紀","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/444332"],
  guide706:["https://images.metmuseum.org/CRDImages/an/web-large/DP110618.jpg","象牙透雕家具飾板｜亞述，約公元前九至八世紀","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/324701"],
  guide708:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/552485/1229286/main-image","有蓋小籃｜埃及後期，約公元前 712–525 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/552485"],
- guide717:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image","食物工場模型｜埃及中王國，約公元前 2030–1640 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/555953"],
+ guide717:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image","釀酒、製餅和屠宰木模型｜埃及梅爾（Meir）出土，約公元前 2030–1640 年，11.150.12","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/555953"],
  guide720:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/544255/1227574/main-image","耕田的人｜古埃及中王國，彩繪木模型","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/544255"],
  guide334941:["https://images.metmuseum.org/CRDImages/dp/web-large/DP805174.jpg","兩朵白百合習作｜Antoine Berjon，法國","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/334941"],
  guide726:["https://images.metmuseum.org/CRDImages/dp/web-large/DP833238.jpg","風暴中的船｜Stefano della Bella，約 1645–50 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/410876"],
@@ -1533,7 +1552,7 @@ function knowledge(i,j=0,present=modal){
  const left=missing(r)
  const museum=exhibits[key].length>2?figure([path,label,label,exhibits[key][2],exhibits[key][3],'']):figure([file,label,label,'The Met · 公有領域 · 查看館藏及出處',obj,''])
  const parallels={
-  shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
+  ark:['出埃及記 40:20–21','EXO/40'],shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
   oilcat:['列王紀下 8:1–6','2KI/8'],pledgecoat:['出埃及記 22:26–27','EXO/22'],figcat:['阿摩司書 7:14–15','AMO/7'],
   lilycat:['何西阿書 6:4–6','HOS/6'],sailcat:['約拿書 2:1–10','JON/2'],eastbooth:['約拿書 3:10','JON/3'],
   gatecat:['歷代志上 26:12–19','1CH/26'],craftcat:['列王紀上 5:13–18','1KI/5'],vinecat:['雅歌 2:10–15','SNG/2'],
@@ -1546,12 +1565,13 @@ function knowledge(i,j=0,present=modal){
   taxcat:['馬太福音 10:2–4','MAT/10'],oilLamp:['馬太福音 25:1–13','MAT/25'],disciplecat:['馬太福音 4:18–22','MAT/4']
  }
  const cross=j===1&&r[2]==='lake'?['列王紀下 1:7–8','2KI/1']:parallels[r[2]]
- const seeAlso=cross?scripture(cross):''
+ const alsoByItem={altar:[['出埃及記 30:1–5','EXO/30'],['利未記 4:25','LEV/4']],priestcat:[['利未記 8:6–9','LEV/8'],['利未記 16:12–13','LEV/16'],['利未記 16:23–24','LEV/16']],meal:[['利未記 5:11–13','LEV/5'],['利未記 6:14–18','LEV/6'],['利未記 6:22–23','LEV/6']],veil:[['利未記 16:2','LEV/16'],['希伯來書 10:19–22','HEB/10']],ephod:[j===0?['出埃及記 39:3','EXO/39']:['出埃及記 28:12','EXO/28'],['出埃及記 28:39–43','EXO/28']]}
+ const seeAlso=alsoByItem[r[2]]?.map(v=>scripture(v)).join('')||(cross?scripture(cross):'')
  const linked=ids.filter(id=>page!=='read'||id!==selected)
  present('研讀小知識', '<div class="field-guide"><div class="guide-head">'+drawGift(i)+'<div><h3>'+r[0]+'</h3><small>'+(!collectible(i)?'歷史文化':got(i)?'已收藏　'+esc(dateOf(i)):'可先研讀 · 尚未收藏')+'</small></div></div>'+
  pieces+'<h3 class="guide-q">'+question+'</h3>'+txt(body,'guide-copy')+
  '<div class="soft gap">'+txt(ask,'guide-copy')+'<div class="piece-list">'+scripture([passage,code])+seeAlso+'</div></div>'+
- '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(r[2]==='star'?religionNotice:'')+
+ '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones'].includes(r[2])?religionNotice:'')+
  '<p class="muted"><b>插畫演繹</b>　'+design+'</p>'+
  (references.length?'<div class="piece-list">'+references.map(([title,url])=>link(url,esc(title)+' ↗','pill')).join('')+'</div>':'')+
  (linked.length?'<details><summary>相關研讀 · '+linked.length+' 篇</summary>'+linked.map(id=>entry(by(id))).join('')+'</details>':'')+
@@ -1909,8 +1929,22 @@ function act(command){
  case 'star':if(state.stars[n])delete state.stars[n];else state.stars[n]=true
  save();if(page==='read')head.querySelector('[data-a^="star"]').innerHTML=bookmark(n);else $('#entries').innerHTML=entries($('#qnotes').value)
  return toast(state.stars[n]?'已加入收藏':'已移除收藏')
- case 'ref':return modal('註釋 〔'+n+'〕',source((lesson(selected)).sources[n-1]))
- case 'versions':{const r=(lesson(selected)).readings[n];return modal(r[0],['中文標準譯本（繁體）','和合本修訂版（神版）','新譯本'].map((v,i)=>'<div class="gap">'+scripture([v,r[1]],['312','2625','40'][i],r[0])+'</div>').join('')+txt('按譯本名稱，在 YouVersion 閱讀所列經文。'))}
+ case 'ref':return modal('註釋 ['+n+']',source((lesson(selected)).sources[n-1]))
+ case 'versions':{
+  const r=lesson(selected).readings[n],ids=['312','2625','40']
+  const names=['中文標準譯本（繁體）','和合本修訂版（神版）','新譯本']
+  const links=names.map((v,i)=>'<div class="gap">'+scripture([v,r[1]],ids[i],r[0])+'</div>').join('')
+  const [book,first]=r[1].split('/'),last=Number(r[0].match(/[–—-](\d+):/)?.[1]||first)
+  let chapters=''
+  if(r[0].includes(':')&&last>=+first&&chapterEnds.has(book+'/'+last)){
+   for(let ch=+first;ch<=last;ch++){
+    const path=book+'/'+ch
+    if(last===+first&&scripture([names[0],path])===scripture([names[0],path],ids[0],r[0]))continue
+    chapters+=section('第 '+ch+' 章全文',names.map((v,i)=>'<div class="gap">'+scripture([v,path],ids[i])+'</div>').join(''),'','',false)
+   }
+  }
+  return modal(r[0],links+txt('按譯本名稱，在 YouVersion 閱讀所列經文。')+chapters)
+ }
  case 'complete':return complete(n)
  case 'undo':delete state.done[n];save();close();$('[data-a^="complete:"]').textContent='完成今日研讀';return toast('已取消標記')
  case 'offline':return offline()
