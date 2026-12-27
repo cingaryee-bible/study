@@ -301,11 +301,16 @@
         391
       ],
       "notes": "修訂版 8929108196c44f76 全卷覆驗。導論、19 篇逐段研讀及整合研讀，章序和日序一致。逐節範圍覆蓋士 1–21 共 618 節。42 個原文字條、53 組三譯共 159 段短語核對來源，300 筆註源記錄，171 個不同網址，21 圖位 20 件。靈修各 250–350 字。檢查 1,460 日，只有第 371 日導論預估分鐘和四個題名與 main 日程不同，所有 ID、經文及順序保留。第 392–393 日只覆核銜接，路得記人物譯名（包括拿娥米）交下一卷首輪按修訂版核實。最後一版 Chromium、WebKit 320 首頁與 390 復原頁共 84 次，預設收展、筆記、三譯、註腳、圖源、離線重開和日序通過。另自導論逐頁按下一日至 393，從文章及背包各開勇士旅伴、火把、瓦瓶。建置、進度及 14 個測試檔通過。未使用實體手機。已核最新 main 與候選檔案，92 個網站檔案只差預期六檔。外圖實際到達另在正式站檢查。"
+    },
+    {
+      "stage": "正式站驗收",
+      "days": [],
+      "notes": "第 371–391 日全數通過。由 8b193a4 整合六個網站檔案到 main bcf8c99968e84296b0c225db2f5f226e96e8e421，所有 92 個網站檔案與驗收版相符。審稿提交 e43071fb36d7bc7af45fdfce7f31eedea1c0bf6c。GitHub Pages 52147726986 成功。正式站 version.json 為 8929108196c44f76。正式站 Chrome 逐頁走完 21 篇，確認 21 個圖位均載入，對讀 53 組，導論可展開及重溫，第 388 日有士 19:29，第 391 日有第十章與拉億對讀。復原頁自 10385 到 10386。本機 Chromium 模擬正式版從 bcb2033526f29240 更新至 8929108196c44f76。寫筆記時不重載，關閉後仍在 10382，筆記不變，四組對讀已出現。手機寬度使用模擬，未在實體手機計時。未改其他書卷、文章識別碼、讀經順序、個人資料或收藏。"
     }
   ],
-  "completed": false,
-  "published": false,
-  "liveChecked": false,
+  "completed": true,
+  "published": true,
+  "liveChecked": true,
   "unresolved": [],
   "firstRoundAtBase": {
     "revised": [
@@ -12057,8 +12062,8 @@
       }
     }
   },
-  "phase": "C3",
-  "next": "只整合六個網站檔，核實正式版、導論、更新與圖像。",
+  "phase": "正式站驗收",
+  "next": "士師記第二輪完成。第 392 日起的路得記另按第一輪進度處理。第三輪全年覆核再檢視跨卷重複與銜接。",
   "pendingDays": [],
   "pendingRevision": [],
   "changes": {
@@ -12109,7 +12114,7 @@
   },
   "textAccepted": true,
   "testsPassed": true,
-  "readyToPublish": true,
+  "readyToPublish": false,
   "testedMain": "8b193a44b4389d7f39caec5cbd9d0563876a9fd0",
   "candidateBuild": "8929108196c44f76",
   "articleRevision": "29e61be24fc2b355c149b394d67bc5719405475e",
@@ -12127,5 +12132,48 @@
     "mobileCases": 84,
     "testSuites": 14
   },
-  "handoff": "路得記第 392–393 日的銜接已讀。下一卷需核第 393 日拿娥米等譯名。"
+  "handoff": "路得記第 392–393 日的銜接已讀。下一卷需核第 393 日拿娥米等譯名。",
+  "release": {
+    "base": "8b193a44b4389d7f39caec5cbd9d0563876a9fd0",
+    "review": "e43071fb36d7bc7af45fdfce7f31eedea1c0bf6c",
+    "commit": "bcf8c99968e84296b0c225db2f5f226e96e8e421",
+    "build": "8929108196c44f76",
+    "workflow": 52147726986,
+    "paths": [
+      "docs/study/judges.json",
+      "docs/route.js",
+      "docs/open.html",
+      "docs/index.html",
+      "docs/sw.js",
+      "docs/version.json"
+    ],
+    "tests": 14,
+    "widths": [
+      320,
+      390
+    ],
+    "mobileCases": 84,
+    "comparisons": 53,
+    "images": 20,
+    "chapters": 21,
+    "verses": 618,
+    "deployment": "success",
+    "liveDays": 21,
+    "liveFigures": 21,
+    "liveChecks": [
+      {
+        "url": "https://study.cingaryee.com/version.json",
+        "build": "8929108196c44f76"
+      },
+      {
+        "url": "https://study.cingaryee.com/#read-20366",
+        "details": "正式 Chrome 依次開啟 371–391。導論展開、重溫、21 個圖位完成載入且圖片寬度大於零、53 組對讀表、標題與新版一致。388 新增士 19:29，391 核士 10:15、18:28 的呼求與敘述。"
+      },
+      {
+        "url": "https://study.cingaryee.com/open.html#read-10385",
+        "details": "復原入口已見第 391 日。按下一日進入第 392 日（10386）。"
+      }
+    ],
+    "upgradeTest": "本機 Chromium 模擬正式版從 bcb2033526f29240 更新至 8929108196c44f76。寫筆記時不重載，關閉後仍在 10382，筆記不變，四組對讀已出現。"
+  }
 }
