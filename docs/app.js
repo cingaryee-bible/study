@@ -516,7 +516,12 @@ function article(){
  if(vbook){
   if(g&&vbook.code==='EXO')out+=section('從創世記到出埃及記',entry(by(95))+entry(all[156]))
   if(l.day===730)out+=section('回望第二年',entry(all[365])+entry(all[551])+entry(all[646])+btn('gift:'+legId(51),'查看第二年紀念章　›','wide gap'))
-  if(l.day===365)out+=section('回望第一年',entry(all[0])+entry(all[154])+entry(all[255])+btn('gift:'+legId(24),'查看第一年紀念章　›','wide gap'))
+  if(l.day===365)out+=section('回望第一年',txt('翻開手帳，挑一條線索，記下一個今年才留意到的細節。下面的篇章可以留待日後重溫。')+
+   section('一頓飯，誰預備給誰？',txt('創世記說上帝把食物賜給誰？馬可怎樣寫耶穌和門徒分餅？雅各又向誰追問一句平安的用處？')+entry(all[6])+entry(all[41])+entry(all[123]),'','',false)+
+   section('離開埃及，後人記得甚麼？',txt('從約瑟留下的吩咐讀到過海。詩人重述這段歷史時，對自己人有甚麼提醒？希伯來書又為甚麼提起約瑟的骸骨？')+entry(all[154])+entry(all[170])+entry(all[176])+entry(all[250]),'','',false)+
+   section('住在這片地上的人',txt('利未記怎樣稱呼寄居的人？摩西看見那片地以前，五姊妹已提出甚麼請求？她們要到哪一天才領到自己的份？')+entry(all[258])+entry(all[299])+entry(all[308])+entry(all[348])+entry(all[362]),'','',false)+
+   section('重溫起點與整合研讀',entry(all[0])+entry(all[255]),'','',false)+
+   txt('把一個還想追問的問題留給第二年。明天仍在約書亞記，跟着一位逃命的人來到城門。')+entry(all[365])+btn('gift:'+legId(24),'查看第一年紀念章　›','wide gap'))
   out+=btn(vbook.slug,vbook.name+' · 全卷目錄'+'　›','wide gap')
  }
  if(isJames){
