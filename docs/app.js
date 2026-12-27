@@ -438,17 +438,18 @@ function translationComparison(l,vbook){
  const prompt=l.compareNote||l.comparePrompt
  const versions=[['中文標準譯本','312'],['和合本修訂版','2625'],['新譯本','40']]
  if(l.compareGroups?.length){
-  const groups=l.compareGroups.map(({ref,question,phrases,explanation})=>{
-   const path=code+'/'+ref.split(':')[0]
+  const groups=l.compareGroups.map(({ref,question,phrases,explanation,path:crossPath})=>{
+   // For a comparison in another book keep its full reference and explicit chapter.
+   const path=crossPath||code+'/'+ref.split(':')[0]
    const rows=versions.map(([label,id],i)=>{
     const phrase=esc(phrases[i]).replace(/\*\*([^*]+)\*\*/g,'<mark>$1</mark>')
     return '<tr><th scope="row">'+scripture([label,path],id,ref)+'</th><td>'+phrase+'</td></tr>'
    }).join('')
-   return '<div class="verse-group"><h3><span>'+esc(abbr+' '+ref)+'</span>'+esc(question)+'</h3>'+
+   return '<div class="verse-group"><h3><span>'+esc(crossPath?ref:abbr+' '+ref)+'</span>'+esc(question)+'</h3>'+
     '<table><thead><tr><th scope="col">譯本</th><th scope="col">關鍵用詞（節錄）</th></tr></thead><tbody>'+rows+'</tbody></table>'+
     '<h4>細讀譯文</h4>'+paras([explanation])+'</div>'
   })
-  return '<details class="compare grouped" open><summary>三譯本對讀 · '+esc(l.book)+'</summary>'+
+  return '<details class="compare grouped" open><summary>三譯本對讀 · '+esc(l.compareHeading||l.book)+'</summary>'+
    txt('按譯本名稱可閱讀所列經節。')+groups.join('')+(l.compareCitations?paras([l.compareCitations]):'')+'</details>'
  }
  const refs=l.compareRefs||[l.words[0][3].match(/\d+:\d+/)[0]]

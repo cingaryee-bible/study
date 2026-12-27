@@ -62,12 +62,18 @@ for(const [i,l] of all.entries()){
   assert(comp,'comparison '+l.day)
   const code=({'創世記':'GEN','馬可福音':'MRK','雅各書':'JAS','詩篇':'PSA'})[l.book]||volume(l).code
   const refs=full.compareRefs||[full.words[0][3].match(/[0-9]+:[0-9]+/)[0]]
+  // Expectations come from the verse label, independently of the renderer and group.path.
+  const expectedChapter=ref=>ref.startsWith('出 ')?'EXO/'+ref.slice(2).split(':')[0]:code+'/'+ref.split(':')[0]
+  if(l.day===155){
+   assert(full.compareGroups.some(g=>g.ref==='出 13:19'&&g.path==='EXO/13'))
+   assert(!comp.includes('/GEN.13.19.'))
+  }
   for(const ref of refs){
    assert(comp.includes(ref),'comparison label '+l.day)
-   for(const v of ['312','2625','40'])assert(comp.includes('bible/'+v+'/'+code+'.'+ref.split(':')[0]+'.'),'comparison link '+l.day+' '+ref)
+   for(const v of ['312','2625','40'])assert(comp.includes('bible/'+v+'/'+expectedChapter(ref).replace('/','.')+'.'),'comparison link '+l.day+' '+ref)
   }
   for(const ref of full.compareGroups?.map(g=>g.ref)||refs){
-   checkPassage(comp,code+'/'+ref.split(':')[0],ref,['312','2625','40'],l.day)
+   checkPassage(comp,expectedChapter(ref),ref,['312','2625','40'],l.day)
   }
   if(i&&![155,175,553].includes(l.day))assert.notEqual(full.image[0],lesson(all[i-1].id).image[0],'repeat image '+l.day)
  }
