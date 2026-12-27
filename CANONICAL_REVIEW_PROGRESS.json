@@ -5618,11 +5618,11 @@
           "id": 10197,
           "book": "希伯來書",
           "range": "1:5–14",
-          "revision": 5,
-          "fingerprint": "4af960133b4de491d69e0789aa2a8c675a5d953a1b54c047003d5b44cf841c85",
+          "revision": 6,
+          "fingerprint": "ee02d0be24453034491ab78888ad4d1c33fbcfe85392157146f06014b9f1798a",
           "minutes": 36,
           "focus": "從兩條反問讀七組引語，婚歌中王的寶座和哀歌對主的呼求都指向兒子。",
-          "reading": "先讀首尾，再查第 7、8 節轉換。",
+          "reading": "先讀首尾，再查第 7、8 節轉換。 用來 1:2、5、10–12 及尼西亞信經分辨登基宣告與聖子永恆的身分。",
           "observation": "問題後有選看提示",
           "religion": "威尼斯浮雕只示藝術接受史。詩 97 按敬拜語境註明。",
           "comparison": [
@@ -6613,11 +6613,11 @@
           "id": 10228,
           "book": "利未記",
           "range": "5",
-          "revision": 6,
-          "fingerprint": "98f3aa878727590862c51b6b7cefe36d3e292209d9a0d98ab4a62c6664c86aca",
+          "revision": 7,
+          "fingerprint": "35d5aefc2cddd31dcad225575d44faeff8f2af8ab3b2c30d774734bc5493fe3d",
           "minutes": 33,
           "focus": "同樣蒙赦免的人未必有同樣能力。",
-          "reading": "承接利 4，跟兩次提到手和三種供物，先讀完赦免句。",
+          "reading": "承接利 4，跟兩次提到手和三種供物，先讀完赦免句。 並讀來 9:15，區別窮人所獻的祭物與基督為前約過犯捨命。",
           "observation": "問題後有選看提示",
           "religion": "希臘陶鴿，館方未定確年。",
           "comparison": [
@@ -11744,6 +11744,28 @@
             "field": "sections.0.3",
             "reason": "分清葉特羅的比較用語、他的經歷和以色列對獨一上帝的宣認。",
             "fingerprint": "761e545d84556a708ce1ddec21f58bb062f04c268a4f565a79d602602cf17950"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "build": "e87d87789b8e9657",
+        "changes": [
+          {
+            "day": 198,
+            "id": 10197,
+            "revision": 6,
+            "field": "words.0.4",
+            "reason": "用來 1:2、5、10–12 及尼西亞信經分辨登基宣告與聖子永恆的身分。",
+            "fingerprint": "ee02d0be24453034491ab78888ad4d1c33fbcfe85392157146f06014b9f1798a"
+          },
+          {
+            "day": 230,
+            "id": 10228,
+            "revision": 7,
+            "field": "study.2",
+            "reason": "並讀來 9:15，區別窮人所獻的祭物與基督為前約過犯捨命。",
+            "fingerprint": "35d5aefc2cddd31dcad225575d44faeff8f2af8ab3b2c30d774734bc5493fe3d"
           }
         ]
       }
