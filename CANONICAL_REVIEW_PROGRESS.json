@@ -16,7 +16,7 @@
     "BOOK_REVIEW_LOG.md",
     "THEOLOGY_INDEX.json"
   ],
-  "status": "year_1_text_reviewed_qa_open",
+  "status": "year_1_accepted_pending_publication",
   "fullTextRead": [
     [
       1,
@@ -67,7 +67,8 @@
           "chars": 279,
           "example": "舊相簿與家園",
           "response": "留下日後再讀的問題",
-          "open": []
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 2,
@@ -89,7 +90,8 @@
           "chars": 287,
           "example": "交稿期限與實際工時",
           "response": "按當值時間安排工作",
-          "open": []
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 3,
@@ -111,7 +113,8 @@
           "chars": 266,
           "example": "夜裏等候消息",
           "response": "容許未有答案的禱告",
-          "open": []
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 4,
@@ -133,10 +136,9 @@
           "chars": 261,
           "example": "雨後城市的泥地",
           "response": "觀察和感謝",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 5,
@@ -158,9 +160,8 @@
           "chars": 253,
           "example": "日曆與敬拜",
           "response": "記下一樣受造物，讀詩讚美",
-          "open": [
-            "館藏記錄及構圖另查。待連網在兩種手機寬度確認原圖直連載入。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 6,
@@ -183,9 +184,8 @@
           "chars": 274,
           "example": "住處附近的鳥巢",
           "response": "觀察飛行與停棲，不靠近巢",
-          "open": [
-            "館藏記錄及構圖另查。待連網在兩種手機寬度確認原圖直連載入。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 7,
@@ -207,9 +207,8 @@
           "chars": 275,
           "example": "工作與用餐",
           "response": "安坐吃一餐",
-          "open": [
-            "館藏記錄及構圖另查。待連網在兩種手機寬度確認原圖直連載入。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 8,
@@ -231,9 +230,8 @@
           "chars": 287,
           "example": "照顧與休息的成本",
           "response": "分擔一次預備或容許延後",
-          "open": [
-            "館藏記錄及構圖另查。待連網在兩種手機寬度確認原圖直連載入。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 9,
@@ -256,9 +254,8 @@
           "chars": 283,
           "example": "從一碗飯追溯家人的生活條件",
           "response": "回到導論筆記選一個詞追查",
-          "open": [
-            "館藏記錄及構圖另查。待連網在兩種手機寬度確認原圖直連載入。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "translationGroups": 20,
@@ -294,9 +291,8 @@
           "chars": 273,
           "example": "身體有限、手上工作",
           "response": "留意身體，按詩 103 謝恩",
-          "open": [
-            "已看館方藏品相片，待實際連網驗證文章外圖直連、手機字形及精確經節連結。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 11,
@@ -319,9 +315,8 @@
           "chars": 284,
           "example": "照顧家人也接受照顧",
           "response": "留下不忙於辦事的相聚",
-          "open": [
-            "已看館方藏品相片，待實際連網驗證文章外圖直連、手機字形及精確經節連結。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 12,
@@ -345,9 +340,8 @@
           "chars": 277,
           "example": "轉述申請結果",
           "response": "回看許可和限制，必要時更正",
-          "open": [
-            "已看館方藏品相片，待實際連網驗證文章外圖直連、手機字形及精確經節連結。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 13,
@@ -371,9 +365,8 @@
           "chars": 279,
           "example": "道歉時的解釋",
           "response": "為傷人說話負責，受害者不必先自責",
-          "open": [
-            "已看館方藏品相片，待實際連網驗證文章外圖直連、手機字形及精確經節連結。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 14,
@@ -397,9 +390,8 @@
           "chars": 268,
           "example": "保暖衣物",
           "response": "查衣物是否合用",
-          "open": [
-            "已看館方藏品相片，待實際連網驗證文章外圖直連、手機字形及精確經節連結。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 15,
@@ -424,9 +416,8 @@
           "chars": 283,
           "example": "群體中的言語羞辱",
           "response": "目擊者留下紀錄",
-          "open": [
-            "已看館方藏品相片，待實際連網驗證文章外圖直連、手機字形及精確經節連結。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 16,
@@ -451,9 +442,8 @@
           "chars": 280,
           "example": "欠款與報復",
           "response": "按三段經文辨認說話者與要求",
-          "open": [
-            "已看館方藏品相片，待實際連網驗證文章外圖直連、手機字形及精確經節連結。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 17,
@@ -476,9 +466,8 @@
           "chars": 271,
           "example": "覆診交通支出",
           "response": "自願分擔實際費用",
-          "open": [
-            "已看館方藏品相片，待實際連網驗證文章外圖直連、手機字形及精確經節連結。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 18,
@@ -501,9 +490,8 @@
           "chars": 281,
           "example": "平常日子的記錄",
           "response": "從日曆記下一項仍在等候的事",
-          "open": [
-            "已看館方藏品相片，待實際連網驗證文章外圖直連、手機字形及精確經節連結。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 19,
@@ -527,9 +515,8 @@
           "chars": 276,
           "example": "戰亂消息",
           "response": "按詩 11 代禱",
-          "open": [
-            "已看館方藏品相片，待實際連網驗證文章外圖直連、手機字形及精確經節連結。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "d2ee9f4f492b85fd33dbeef56830788f590c28e8",
@@ -567,9 +554,8 @@
           "chars": 291,
           "example": "長期餵養動物",
           "response": "檢查交接安排",
-          "open": [
-            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 21,
@@ -593,9 +579,8 @@
           "chars": 282,
           "example": "聚會中同時傳來平安及死訊",
           "response": "為哀悼留白",
-          "open": [
-            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 22,
@@ -618,9 +603,8 @@
           "chars": 274,
           "example": "病後復原與日程",
           "response": "記下已知進展",
-          "open": [
-            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 23,
@@ -643,9 +627,8 @@
           "chars": 270,
           "example": "疲倦無法禱告",
           "response": "為一種生命感恩",
-          "open": [
-            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 24,
@@ -668,9 +651,8 @@
           "chars": 278,
           "example": "家人遭標籤",
           "response": "交接保留保護所需的資訊",
-          "open": [
-            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 25,
@@ -694,9 +676,8 @@
           "chars": 273,
           "example": "多語通告",
           "response": "校對不同版本",
-          "open": [
-            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 26,
@@ -720,9 +701,8 @@
           "chars": 281,
           "example": "創作署名及交棒",
           "response": "備妥可交接資料",
-          "open": [
-            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 27,
@@ -745,9 +725,8 @@
           "chars": 282,
           "example": "傳藝者",
           "response": "記下教導者",
-          "open": [
-            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 28,
@@ -773,10 +752,9 @@
           "chars": 274,
           "example": "膳食與收成",
           "response": "為耕作者祈禱",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 29,
@@ -799,9 +777,8 @@
           "chars": 282,
           "example": "收信人的稱呼",
           "response": "手帳留第 48、81、101 日回應",
-          "open": [
-            "另查藏品圖片，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "0054e1eb24f10faa39ecfc782876b14e818baa1b",
@@ -839,9 +816,8 @@
           "chars": 278,
           "example": "未完的難處",
           "response": "在掙扎時求助",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 31,
@@ -866,9 +842,8 @@
           "chars": 269,
           "example": "事奉期限",
           "response": "區分邀請、呼召與交接時間",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 32,
@@ -892,9 +867,8 @@
           "chars": 275,
           "example": "通勤經過的地方",
           "response": "為鄰近地區祈禱",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 33,
@@ -917,9 +891,8 @@
           "chars": 271,
           "example": "同席和名聲",
           "response": "自由選座，保留安全距離",
-          "open": [
-            "館方原圖與圖說已比對，兩入口用同一圖片檔試閱及放大。實機外圖載入、字形、經節轉址與計時待核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 34,
@@ -943,9 +916,8 @@
           "chars": 297,
           "example": "照顧者的假期",
           "response": "安排真正能休息的替補",
-          "open": [
-            "館方原圖與圖說已比對，兩入口用同一圖片檔試閱及放大。實機外圖載入、字形、經節轉址與計時待核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 35,
@@ -970,9 +942,8 @@
           "chars": 271,
           "example": "聚會無障礙出入",
           "response": "查通道後提供資料",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 36,
@@ -996,9 +967,8 @@
           "chars": 275,
           "example": "舊手帳上的經文",
           "response": "追記後來的實行",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 37,
@@ -1022,9 +992,8 @@
           "chars": 272,
           "example": "窗邊種植",
           "response": "讓工作有停下來的時候",
-          "open": [
-            "館方原圖與圖說已比對，兩入口用同一圖片檔試閱及放大。實機外圖載入、字形、經節轉址與計時待核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 38,
@@ -1047,9 +1016,8 @@
           "chars": 276,
           "example": "颱風過後",
           "response": "向主留下未解問題",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 39,
@@ -1073,9 +1041,8 @@
           "chars": 284,
           "example": "親友間轉述近況",
           "response": "保障分享自主",
-          "open": [
-            "館方原圖與圖說已比對，兩入口用同一圖片檔試閱及放大。實機外圖載入、字形、經節轉址與計時待核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "37cb8dac7f343631e7de8971bb4caeae0deb117d",
@@ -1114,9 +1081,8 @@
           "chars": 265,
           "example": "同日聽見康復和喪親",
           "response": "讓代禱也容得下哀哭",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 41,
@@ -1140,9 +1106,8 @@
           "chars": 270,
           "example": "代同事許下交貨承諾",
           "response": "親自負責更正",
-          "open": [
-            "館方原圖與圖說已比對，兩入口用同一圖片檔試閱及放大。實機外圖載入、字形、經節轉址與計時待核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 42,
@@ -1167,10 +1132,9 @@
           "chars": 270,
           "example": "當值者的用餐時間",
           "response": "預留替換時段",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 43,
@@ -1193,9 +1157,8 @@
           "chars": 280,
           "example": "夜間掛念待定消息",
           "response": "睡前直陳害怕",
-          "open": [
-            "館方原圖與圖說已比對，兩入口用同一圖片檔試閱及放大。實機外圖載入、字形、經節轉址與計時待核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 44,
@@ -1220,9 +1183,8 @@
           "chars": 264,
           "example": "家中開支與認獻",
           "response": "認獻表註明更改方法",
-          "open": [
-            "館方原圖與圖說已比對，兩入口用同一圖片檔試閱及放大。實機外圖載入、字形、經節轉址與計時待核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 45,
@@ -1246,10 +1208,9 @@
           "chars": 286,
           "example": "語音通知的障礙",
           "response": "附文字資訊",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 46,
@@ -1275,9 +1236,8 @@
           "chars": 268,
           "example": "手帳的完成數",
           "response": "記下主憐憫的具體原因",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 47,
@@ -1304,9 +1264,8 @@
           "chars": 278,
           "example": "公開承認信仰的代價",
           "response": "拒絕把受傷定作別人的責任",
-          "open": [
-            "館方原圖與圖說已比對，兩入口用同一圖片檔試閱及放大。實機外圖載入、字形、經節轉址與計時待核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 48,
@@ -1330,10 +1289,9 @@
           "chars": 275,
           "example": "未解的禱告與認信",
           "response": "回填導論第一行",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 49,
@@ -1357,9 +1315,8 @@
           "chars": 284,
           "example": "租期和居所未定",
           "response": "為安居禱告",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "c2920ebda05d10ad00e3df4929410d09b33ff247",
@@ -1397,10 +1354,9 @@
           "chars": 272,
           "example": "轉職或遷居仍待適應",
           "response": "為停留之地感謝",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 51,
@@ -1425,9 +1381,8 @@
           "chars": 271,
           "example": "家庭分歧由兒童傳話",
           "response": "讓成年人負責",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 52,
@@ -1453,10 +1408,9 @@
           "chars": 280,
           "example": "分開居住",
           "response": "給親友預留時間",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 53,
@@ -1481,9 +1435,8 @@
           "chars": 281,
           "example": "合作預算",
           "response": "保留各人的份",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 54,
@@ -1508,9 +1461,8 @@
           "chars": 270,
           "example": "仍有疑問",
           "response": "以問題禱告",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 55,
@@ -1536,10 +1488,9 @@
           "chars": 268,
           "example": "離開傷害",
           "response": "撤回把責任轉嫁給受傷者的勸告",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 56,
@@ -1565,9 +1516,8 @@
           "chars": 267,
           "example": "臨時改動工作",
           "response": "接回自己的善後工作",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 57,
@@ -1592,9 +1542,8 @@
           "chars": 281,
           "example": "會議紀錄和獲選者",
           "response": "讀以實瑪利家譜",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 58,
@@ -1618,9 +1567,8 @@
           "chars": 275,
           "example": "社區與教會紀念冊",
           "response": "手帳保留三個聲音",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 59,
@@ -1646,9 +1594,8 @@
           "chars": 277,
           "example": "團聚的生育期望",
           "response": "私下撤回擅作的保證",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "65cd2a2ef64b5735ba0c060983766fee7374a04c",
@@ -1688,9 +1635,8 @@
           "chars": 259,
           "example": "城中的申訴",
           "response": "從本地報道代禱",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 61,
@@ -1716,9 +1662,8 @@
           "chars": 266,
           "example": "群體面對危機",
           "response": "確認獨立求助途徑",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 62,
@@ -1745,9 +1690,8 @@
           "chars": 270,
           "example": "代禱不知下文",
           "response": "把未知留空",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 63,
@@ -1774,9 +1718,8 @@
           "chars": 264,
           "example": "申請場地時省略資料",
           "response": "補回影響決定的資料",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 64,
@@ -1802,9 +1745,8 @@
           "chars": 276,
           "example": "長期成長機會",
           "response": "兼為教育與興趣祈禱",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 65,
@@ -1830,9 +1772,8 @@
           "chars": 272,
           "example": "共用場地和開門",
           "response": "實試新用戶指示",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 66,
@@ -1861,9 +1802,8 @@
           "chars": 263,
           "example": "分享家人的經歷",
           "response": "保留當事人的決定",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 67,
@@ -1888,9 +1828,8 @@
           "chars": 271,
           "example": "喪親與辦理手續",
           "response": "喪禮後繼續關心",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 68,
@@ -1915,9 +1854,8 @@
           "chars": 267,
           "example": "不附條件的接待",
           "response": "安排飲水和可休息的位置",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 69,
@@ -1943,9 +1881,8 @@
           "chars": 278,
           "example": "找到工作以前",
           "response": "回想等候中的未知",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "223d59aad74a1c8ee08964173e1c6b55bac402ae",
@@ -1983,9 +1920,8 @@
           "chars": 271,
           "example": "搬遷與每人每天的路",
           "response": "分清誰能作決定",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 71,
@@ -2010,9 +1946,8 @@
           "chars": 276,
           "example": "喪禮中重聚",
           "response": "讓關係保留未知",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 72,
@@ -2038,9 +1973,8 @@
           "chars": 278,
           "example": "招待與散席",
           "response": "把收拾計入聚會時間",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 73,
@@ -2062,9 +1996,8 @@
           "chars": 257,
           "example": "尚未找到禱告的話",
           "response": "從一個字開始",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 74,
@@ -2089,9 +2022,8 @@
           "chars": 262,
           "example": "以花名稱呼他人",
           "response": "重新叫本名",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 75,
@@ -2115,9 +2047,8 @@
           "chars": 274,
           "example": "教會的收費決策",
           "response": "給過早結束的討論留空間",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 76,
@@ -2141,9 +2072,8 @@
           "chars": 266,
           "example": "老貓取水的路",
           "response": "挪開障礙",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 77,
@@ -2168,9 +2098,8 @@
           "chars": 263,
           "example": "公開文章的身分辨識",
           "response": "抽起未經同意的段落",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 78,
@@ -2194,9 +2123,8 @@
           "chars": 256,
           "example": "風球除下後",
           "response": "延後一星期仍記念需要",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 79,
@@ -2221,9 +2149,8 @@
           "chars": 263,
           "example": "積蓄與缺乏",
           "response": "保存一項可用的支援途徑",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "a267d4becf558ad0ac4f06e61a40b689c45caca4",
@@ -2263,9 +2190,8 @@
           "chars": 265,
           "example": "夜更和補眠",
           "response": "安排安靜時段",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 81,
@@ -2290,9 +2216,8 @@
           "chars": 263,
           "example": "對家人病情沒有把握",
           "response": "用一句話容納信和不信",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 82,
@@ -2317,10 +2242,9 @@
           "chars": 258,
           "example": "兩組人同區服務",
           "response": "接過幫助並致謝",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 83,
@@ -2345,9 +2269,8 @@
           "chars": 260,
           "example": "婚姻中的危險",
           "response": "優先安全和可用援助",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 84,
@@ -2372,9 +2295,8 @@
           "chars": 270,
           "example": "付清工錢與自願分享",
           "response": "分開檢查兩項",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 85,
@@ -2398,9 +2320,8 @@
           "chars": 266,
           "example": "長期陪診",
           "response": "學會一項手續",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 86,
@@ -2425,9 +2346,8 @@
           "chars": 251,
           "example": "反覆覆診與感恩見證",
           "response": "可重用舊禱詞",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 87,
@@ -2451,9 +2371,8 @@
           "chars": 260,
           "example": "爭執與求勝",
           "response": "寫求救與祝福各一句",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 88,
@@ -2478,10 +2397,9 @@
           "chars": 252,
           "example": "聚會共用場地",
           "response": "檢查清場時間",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 89,
@@ -2507,9 +2425,8 @@
           "chars": 265,
           "example": "親人離世後的手續",
           "response": "到荊棘旁重讀名字和行動",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "ca4a36189e93dd7d3d2766afa6a9da8f88da1022",
@@ -2549,9 +2466,8 @@
           "chars": 254,
           "example": "籌款與生活費",
           "response": "給人自由參與的空間",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 91,
@@ -2577,9 +2493,8 @@
           "chars": 252,
           "example": "戰爭消息",
           "response": "核對日期，為逃難者禱告",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 92,
@@ -2606,9 +2521,8 @@
           "chars": 257,
           "example": "共用器材",
           "response": "補借用或代管資料",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 93,
@@ -2633,9 +2547,8 @@
           "chars": 258,
           "example": "道別和恆常照顧",
           "response": "為關懷留下日子",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 94,
@@ -2661,10 +2574,9 @@
           "chars": 254,
           "example": "主餐的服事者",
           "response": "聽清主的承諾",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 95,
@@ -2690,10 +2602,9 @@
           "chars": 261,
           "example": "長期照顧與輪替",
           "response": "代勞一事",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 96,
@@ -2719,10 +2630,9 @@
           "chars": 257,
           "example": "受嘲弄的朋友",
           "response": "承認關係和保護私隱",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 97,
@@ -2747,10 +2657,9 @@
           "chars": 253,
           "example": "審核投訴",
           "response": "為簽名核實事實",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 98,
@@ -2776,10 +2685,9 @@
           "chars": 251,
           "example": "喪禮中盼望與哀問",
           "response": "用詩 22 禱告或安靜",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 99,
@@ -2804,10 +2712,9 @@
           "chars": 257,
           "example": "失敗後重回熟悉地方",
           "response": "圈起兩個加利利",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "1b2fd9af1b598bb67f627475e3ccfb744069bddc",
@@ -2847,9 +2754,8 @@
           "chars": 252,
           "example": "受洗見證",
           "response": "重讀一段見證或記下報信者",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 101,
@@ -2876,9 +2782,8 @@
           "chars": 255,
           "example": "聚會座位",
           "response": "回到第 29、48、81 日筆記",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 102,
@@ -2904,9 +2809,8 @@
           "chars": 253,
           "example": "欠款與新約條件",
           "response": "先履行已到期的承諾",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 103,
@@ -2932,9 +2836,8 @@
           "chars": 256,
           "example": "搬遷與過渡時間",
           "response": "記下交接所需時間與支援",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 104,
@@ -2959,9 +2862,8 @@
           "chars": 257,
           "example": "推薦教會同工",
           "response": "分開感謝和自己的決定",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 105,
@@ -2986,9 +2888,8 @@
           "chars": 260,
           "example": "親人遺物",
           "response": "把請求和實際回答分開",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 106,
@@ -3013,10 +2914,9 @@
           "chars": 252,
           "example": "舊禱告的日期",
           "response": "續寫一句禱告",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 107,
@@ -3041,9 +2941,8 @@
           "chars": 252,
           "example": "家族笑話",
           "response": "停止轉述別人的難堪",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 108,
@@ -3068,9 +2967,8 @@
           "chars": 257,
           "example": "感謝和未滿足的盼望",
           "response": "兩行禱告可留白",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 109,
@@ -3096,9 +2994,8 @@
           "chars": 258,
           "example": "銷售與善後勞動",
           "response": "重看客源和善後的分配",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "0c35f5324d81e2db788266594b571bf311078676",
@@ -3137,9 +3034,8 @@
           "chars": 255,
           "example": "移居的得失",
           "response": "把一項失去的及可分擔的事寫下",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 111,
@@ -3165,9 +3061,8 @@
           "chars": 254,
           "example": "代管開支",
           "response": "保留當事人可查閱的記錄",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 112,
@@ -3194,9 +3089,8 @@
           "chars": 253,
           "example": "家庭傳統和勞動",
           "response": "學習分擔一件準備工作",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 113,
@@ -3221,9 +3115,8 @@
           "chars": 251,
           "example": "小店租約與生計",
           "response": "同一件事感恩與代求",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 114,
@@ -3248,9 +3141,8 @@
           "chars": 251,
           "example": "病後復工與路程",
           "response": "預留歇腳時間",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 115,
@@ -3276,9 +3168,8 @@
           "chars": 265,
           "example": "家人言和後的開支",
           "response": "實踐或及早更改承諾",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 116,
@@ -3304,9 +3195,8 @@
           "chars": 262,
           "example": "教會代禱消息",
           "response": "保護私隱和尊重意願",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 117,
@@ -3333,9 +3223,8 @@
           "chars": 268,
           "example": "舊照和照顧者",
           "response": "自願保存名字",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 118,
@@ -3361,9 +3250,8 @@
           "chars": 255,
           "example": "屋邨和舊村",
           "response": "在日常路線追查舊地名",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 119,
@@ -3387,9 +3275,8 @@
           "chars": 272,
           "example": "戰亂數字與家庭",
           "response": "為失去家園的孩子代禱",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "35bad94ea98903c388830e2bc4d2c6927295c339",
@@ -3425,9 +3312,8 @@
           "chars": 259,
           "example": "跨地生活的親友",
           "response": "雙行記下人和上帝所作，留名待重讀",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 121,
@@ -3454,9 +3340,8 @@
           "chars": 258,
           "example": "反覆修改的作品",
           "response": "重看方向前求智慧",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 122,
@@ -3483,9 +3368,8 @@
           "chars": 263,
           "example": "照顧缺少家人支援的人",
           "response": "把分擔的時間留出來",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 123,
@@ -3512,9 +3396,8 @@
           "chars": 263,
           "example": "聚會引座",
           "response": "讓來賓自由選位",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 124,
@@ -3542,9 +3425,8 @@
           "chars": 262,
           "example": "一份飯和一張車票",
           "response": "完成答應的援助",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 125,
@@ -3570,9 +3452,8 @@
           "chars": 258,
           "example": "以綽號取笑人",
           "response": "在原來群組更正失實轉述",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 126,
@@ -3597,9 +3478,8 @@
           "chars": 266,
           "example": "屋邨球場開放時間",
           "response": "調整安排，兼顧不同住戶",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 127,
@@ -3625,9 +3505,8 @@
           "chars": 258,
           "example": "爭取公道和渴望別人當眾認輸",
           "response": "把結果和對方所受待遇分開帶進禱告",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 128,
@@ -3653,9 +3532,8 @@
           "chars": 270,
           "example": "排期和漏署姓名",
           "response": "補回同工署名",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 129,
@@ -3681,9 +3559,8 @@
           "chars": 260,
           "example": "自由工作者追稿費",
           "response": "核實應付的款項和到期日",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "522350541b1bbabdd3032a767b7455e4eb1d17dd",
@@ -3724,9 +3601,8 @@
           "chars": 259,
           "example": "病人無力反覆交代病情",
           "response": "在沒有新消息時繼續代禱",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 131,
@@ -3752,9 +3628,8 @@
           "chars": 268,
           "example": "選拔代表和器材分配",
           "response": "回看第 120 日的名字和獲取資源的機會",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 132,
@@ -3781,10 +3656,9 @@
           "chars": 263,
           "example": "事故報告",
           "response": "列明目擊、轉述及自己的責任",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 133,
@@ -3811,9 +3685,8 @@
           "chars": 263,
           "example": "暫代照顧長者",
           "response": "接回已約定的時段",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 134,
@@ -3839,9 +3712,8 @@
           "chars": 259,
           "example": "工作環境中的權力與安全",
           "response": "找不經直屬上司的求助途徑",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 135,
@@ -3868,9 +3740,8 @@
           "chars": 255,
           "example": "照顧者自己要求助",
           "response": "指出能請人分擔的一項",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 136,
@@ -3897,10 +3768,8 @@
           "chars": 255,
           "example": "交通預算和體力負擔",
           "response": "另計省錢牽涉的成本",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。",
-            "EA10683,3 已查大英博物館指南檢索文字，PDF 連結待實機確認。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 137,
@@ -3927,9 +3796,8 @@
           "chars": 267,
           "example": "離職後的感謝和難過",
           "response": "在命名中記起一個地方",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 138,
@@ -3956,9 +3824,8 @@
           "chars": 254,
           "example": "禱告中並讀所得與所求",
           "response": "以自己的話記下約瑟的恩典和申訴",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 139,
@@ -3984,9 +3851,8 @@
           "chars": 262,
           "example": "校園欺凌與旁觀者的責任",
           "response": "把第 42 章的哀求記在坑旁，辨認能補救的一步",
-          "open": [
-            "已核館藏記錄，待連網確認外圖直連、實機字形及經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "fb5b6c0ae112296a71e3f85ca9cc7c1621c2bcb7",
@@ -4027,9 +3893,8 @@
           "chars": 261,
           "example": "喪親後再次等候消息",
           "response": "分開已經發生和仍在害怕的事禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 141,
@@ -4056,9 +3921,8 @@
           "chars": 253,
           "example": "合辦義賣後交付善款",
           "response": "為共同承諾找出自己負責的最後一步",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 142,
@@ -4085,9 +3949,8 @@
           "chars": 256,
           "example": "團聚中需要獨處",
           "response": "保留離席和不必解釋的空間",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 143,
@@ -4114,9 +3977,8 @@
           "chars": 257,
           "example": "送貨出錯與追究責任",
           "response": "更正仍在傳閱的錯誤指控",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 144,
@@ -4144,9 +4006,8 @@
           "chars": 255,
           "example": "家人分擔照顧",
           "response": "自願承擔而不代人答允",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 145,
@@ -4173,9 +4034,8 @@
           "chars": 256,
           "example": "食物支援跨年度撥款",
           "response": "留意兩次供應之間的空檔",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 146,
@@ -4201,9 +4061,8 @@
           "chars": 254,
           "example": "長者出席團聚",
           "response": "先找免走樓梯的路",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 147,
@@ -4232,9 +4091,8 @@
           "chars": 256,
           "example": "共同作品署名",
           "response": "核實並追補舊作署名",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 148,
@@ -4262,9 +4120,8 @@
           "chars": 256,
           "example": "家庭小店續租",
           "response": "分辨上一代所需與今天的條件",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 149,
@@ -4294,9 +4151,8 @@
           "chars": 262,
           "example": "長者口述見證",
           "response": "為自己一年的甘苦留下原話",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "7253fb63ad261feae8991ed6796e25176dd3caae",
@@ -4339,9 +4195,8 @@
           "chars": 265,
           "example": "借出器材的維修費",
           "response": "找一項危機後繼續生效的條款",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 151,
@@ -4369,9 +4224,8 @@
           "chars": 257,
           "example": "記起曾有人預留一頓飯",
           "response": "為照顧與悲傷一起禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 152,
@@ -4401,9 +4255,8 @@
           "chars": 272,
           "example": "教會周年特刊",
           "response": "辨明哪些人的處境被略過",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 153,
@@ -4431,9 +4284,8 @@
           "chars": 279,
           "example": "重新學習預備晚飯",
           "response": "按喪親者意願分擔日常需要",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 154,
@@ -4461,9 +4313,8 @@
           "chars": 259,
           "example": "造成的損失尚未補還",
           "response": "尊重界線並承擔修補責任",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 155,
@@ -4493,9 +4344,8 @@
           "chars": 270,
           "example": "重看初讀時留下的問題",
           "response": "添一節改變讀法的經文",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 156,
@@ -4519,9 +4369,8 @@
           "chars": 267,
           "example": "搬遷新聞裏的覆診和上學",
           "response": "預留三處回顧位置",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 157,
@@ -4549,9 +4398,8 @@
           "chars": 268,
           "example": "街坊群組流傳相片",
           "response": "阻止失實指控在自己手上轉傳",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 158,
@@ -4580,9 +4428,8 @@
           "chars": 255,
           "example": "無障礙入口後的轉彎空間",
           "response": "查一條能完成目的的路線",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 159,
@@ -4610,9 +4457,8 @@
           "chars": 255,
           "example": "受託時的憂慮",
           "response": "為受影響的人禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "3428c18c46a1e798ee4d9487287c136002ef53e5",
@@ -4655,9 +4501,8 @@
           "chars": 260,
           "example": "代人發言刪去原意",
           "response": "還原發言人原來保留的條件",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 161,
@@ -4686,9 +4531,8 @@
           "chars": 250,
           "example": "創作預算漏算準備工夫",
           "response": "重算報價與工時",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 162,
@@ -4716,9 +4560,8 @@
           "chars": 256,
           "example": "疲憊時讀不下去",
           "response": "停在第 5 節作書籤",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 163,
@@ -4747,9 +4590,8 @@
           "chars": 266,
           "example": "申請照顧服務後的等待",
           "response": "辨明等候期間的需要",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 164,
@@ -4777,9 +4619,8 @@
           "chars": 278,
           "example": "交貨後歸還工具",
           "response": "履行已約定的期限",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 165,
@@ -4807,9 +4648,8 @@
           "chars": 266,
           "example": "戶外活動提早結束",
           "response": "為最後離場者留出時間",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 166,
@@ -4838,9 +4678,8 @@
           "chars": 254,
           "example": "幾代人一同敬拜",
           "response": "一起學一段詩歌",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 167,
@@ -4868,9 +4707,8 @@
           "chars": 253,
           "example": "釋放與喪親同見於新聞",
           "response": "向上帝保留問題",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 168,
@@ -4897,9 +4735,8 @@
           "chars": 266,
           "example": "一同吃飯的費用",
           "response": "向初讀者重述兩件事",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 169,
@@ -4928,9 +4765,8 @@
           "chars": 274,
           "example": "僱員能否完整休假",
           "response": "為喪親者或無權選擇時間的人禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "96aa470ae266019ecd1a8a780c6420259dd63a16",
@@ -4972,9 +4808,8 @@
           "chars": 266,
           "example": "種下一棵要由後人照料的樹",
           "response": "留下交接記錄與初心",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 171,
@@ -5001,9 +4836,8 @@
           "chars": 271,
           "example": "改變生活後仍然懷念從前",
           "response": "分開恐懼和可行的一步",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 172,
@@ -5031,9 +4865,8 @@
           "chars": 265,
           "example": "與人同唱時難以開口",
           "response": "分聲朗讀或靜聽",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 173,
@@ -5059,9 +4892,8 @@
           "chars": 265,
           "example": "覆診後面對病情起落",
           "response": "照經文次序禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 174,
@@ -5088,9 +4920,8 @@
           "chars": 264,
           "example": "事奉年結與遺下的意見",
           "response": "以經節回應導論並留一個問題",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 175,
@@ -5118,9 +4949,8 @@
           "chars": 256,
           "example": "禱告簿留下空白",
           "response": "讓舊問題留在六個問句旁",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 176,
@@ -5148,9 +4978,8 @@
           "chars": 269,
           "example": "家人相簿裏看不到的日子",
           "response": "記下可分享的恩惠",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 177,
@@ -5177,9 +5006,8 @@
           "chars": 287,
           "example": "長者交通指南",
           "response": "親身驗證指引能否使用",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 178,
@@ -5208,9 +5036,8 @@
           "chars": 263,
           "example": "為人撰寫經歷",
           "response": "按被囚者的原話代求",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 179,
@@ -5239,9 +5066,8 @@
           "chars": 286,
           "example": "教會歷史和未更正的指控",
           "response": "分清史實、待查事項和現今責任",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "35cc0baa242ed39190ab7c3dcb22a97cce342c3b",
@@ -5282,9 +5108,8 @@
           "chars": 266,
           "example": "過了難關仍有需要",
           "response": "兩道水紋記下已走的路和新的需要",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 181,
@@ -5311,9 +5136,8 @@
           "chars": 273,
           "example": "謝飯記念戰火兩邊的人",
           "response": "回到第 174、175 日，留下難唱的一行",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 182,
@@ -5341,9 +5165,8 @@
           "chars": 272,
           "example": "捐贈或領取食物援助",
           "response": "查公開所需物資或領取途徑",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 183,
@@ -5371,9 +5194,8 @@
           "chars": 282,
           "example": "散工收入與停工日",
           "response": "在交件期預留休息",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 184,
@@ -5401,9 +5223,8 @@
           "chars": 268,
           "example": "在病床旁守候",
           "response": "安排一節有人替更的時間",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 185,
@@ -5431,9 +5252,8 @@
           "chars": 259,
           "example": "採購和報銷的利益衝突",
           "response": "預先寫明避席和覆核安排",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 186,
@@ -5461,9 +5281,8 @@
           "chars": 251,
           "example": "經濟困難過去後重看曾經的禱告",
           "response": "續寫舊禱文，保留未解之事",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 187,
@@ -5491,9 +5310,8 @@
           "chars": 275,
           "example": "租約、居住需要與貪戀",
           "response": "承認需要，為對方祝福",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 188,
@@ -5521,9 +5339,8 @@
           "chars": 252,
           "example": "轉發未核實的傳聞",
           "response": "分清事實和推測，停止傳播指控",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 189,
@@ -5553,9 +5370,8 @@
           "chars": 266,
           "example": "屋苑翹起的地磚",
           "response": "重查報修紀錄及事前保護",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "941acea8d45ab1852ec495ac7bcab98f931cdaae",
@@ -5598,9 +5414,8 @@
           "chars": 250,
           "example": "合辦活動墊付車資",
           "response": "清還自己一份",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 191,
@@ -5628,9 +5443,8 @@
           "chars": 257,
           "example": "不和的兩人共用漏水的工作間",
           "response": "在安全情況下履行共同責任",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 192,
@@ -5659,9 +5473,8 @@
           "chars": 271,
           "example": "陪伴流產及喪親者",
           "response": "查安慰話原來向誰說，容許哀求",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 193,
@@ -5690,9 +5503,8 @@
           "chars": 255,
           "example": "共同承諾下的當值空缺",
           "response": "核對服務安排並留時間接手",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 194,
@@ -5718,9 +5530,8 @@
           "chars": 272,
           "example": "為初到的人帶路",
           "response": "改善轉彎指示",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 195,
@@ -5747,9 +5558,8 @@
           "chars": 265,
           "example": "共餐時留給做飯者的時間",
           "response": "重開第 156 日第二行",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 196,
@@ -5772,9 +5582,8 @@
           "chars": 255,
           "example": "信末長輩的牽掛",
           "response": "用 13:19 記誰請誰做甚麼",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 197,
@@ -5801,9 +5610,8 @@
           "chars": 262,
           "example": "合力工作時遺漏署名",
           "response": "從第 3 節寫一句，再更正報告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 198,
@@ -5832,9 +5640,8 @@
           "chars": 261,
           "example": "舊衣和未完的心願",
           "response": "在「你卻長存」前留一行禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 199,
@@ -5861,9 +5668,8 @@
           "chars": 253,
           "example": "岸邊觀鳥",
           "response": "讓覓食的鳥有空間",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "64fc27e686ece51c98d0da7dfcbee37132d1f91c",
@@ -5906,10 +5712,9 @@
           "chars": 257,
           "example": "緊急聯絡人一欄觸及怕死和分離",
           "response": "交託牽掛，難開口可簡短求助",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 201,
@@ -5936,9 +5741,8 @@
           "chars": 264,
           "example": "舊聖經旁註與教讀者的記憶",
           "response": "重讀那人指向的經文和盼望",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 202,
@@ -5966,9 +5770,8 @@
           "chars": 269,
           "example": "一同拿口音開玩笑",
           "response": "停傳、更正或道歉，不限對方時間",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 203,
@@ -5999,9 +5802,8 @@
           "chars": 264,
           "example": "讀經進度剔號與追讀",
           "response": "選一句作真實回應",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 204,
@@ -6027,9 +5829,8 @@
           "chars": 252,
           "example": "保管款項而自己周轉不靈",
           "response": "分開管理，若已動用則承擔與歸還",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 205,
@@ -6059,10 +5860,9 @@
           "chars": 256,
           "example": "禱告中把願望刪掉",
           "response": "寫回未有答案的祈求",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 206,
@@ -6093,9 +5893,8 @@
           "chars": 277,
           "example": "為人整理錄音文字",
           "response": "把耐性用在上下文和未解處",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 207,
@@ -6122,9 +5921,8 @@
           "chars": 256,
           "example": "等候申請結果，日曆未能填寫",
           "response": "把期望和經文明言分開",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 208,
@@ -6151,9 +5949,8 @@
           "chars": 274,
           "example": "講道筆記和代禱頁",
           "response": "為教導的人禱告，重開第 196 日手帳",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 209,
@@ -6185,9 +5982,8 @@
           "chars": 267,
           "example": "舊查經筆記與籌募物資",
           "response": "尊重甘心與否，填手帳第 8、22 節",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "d9eeed65cf3597c05607506292b5e67eecc7249c",
@@ -6229,9 +6025,8 @@
           "chars": 252,
           "example": "唱詩時感到紛亂",
           "response": "按圖重讀來 6，照實禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 211,
@@ -6257,9 +6052,8 @@
           "chars": 259,
           "example": "讀屏軟件與大字版",
           "response": "測試讀經材料，保留可修改版本",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 212,
@@ -6287,9 +6081,8 @@
           "chars": 264,
           "example": "只知道代禱者的姓名",
           "response": "不轉述細節仍能代求",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 213,
@@ -6317,9 +6110,8 @@
           "chars": 257,
           "example": "公禱文中的我們",
           "response": "獨自讀熟悉的認罪禱文",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 214,
@@ -6348,9 +6140,8 @@
           "chars": 279,
           "example": "奉獻金額和活動座位",
           "response": "按進出需要保留座位",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 215,
@@ -6377,9 +6168,8 @@
           "chars": 261,
           "example": "倒數校稿、畫圖和印刷日期",
           "response": "在工期先保留休息日",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 216,
@@ -6408,9 +6198,8 @@
           "chars": 265,
           "example": "誤發含私隱的文件",
           "response": "只向相關的人交代並補救",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 217,
@@ -6437,9 +6226,8 @@
           "chars": 260,
           "example": "工作調動和留下的同事",
           "response": "把承接工作的人帶進禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 218,
@@ -6467,9 +6255,8 @@
           "chars": 267,
           "example": "旺季怕少接生意",
           "response": "在收穫時也把憂慮帶到神前",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 219,
@@ -6497,9 +6284,8 @@
           "chars": 265,
           "example": "手製蘿蔔糕的工夫",
           "response": "為看不見的工序感恩，不把一次參與變成長期責任",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "93ca78a17794dcb61897a690ef49ba50d354ff52",
@@ -6541,9 +6327,8 @@
           "chars": 266,
           "example": "二手校服按尺碼收集",
           "response": "向原有收件人更新募集",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 221,
@@ -6571,9 +6356,8 @@
           "chars": 271,
           "example": "查經材料編寫",
           "response": "把已查過的應許讀成禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 222,
@@ -6602,9 +6386,8 @@
           "chars": 273,
           "example": "收支表之外的借用品",
           "response": "核對狀態及歸還",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 223,
@@ -6633,9 +6416,8 @@
           "chars": 268,
           "example": "版權頁小字和地圖",
           "response": "祝福不具名的製作者",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 224,
@@ -6665,9 +6447,8 @@
           "chars": 263,
           "example": "遷居與留在原地",
           "response": "用三次筆記延續同行之問",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 225,
@@ -6690,9 +6471,8 @@
           "chars": 269,
           "example": "第一次照陌生食譜做菜",
           "response": "記說聽者，預留三頁",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 226,
@@ -6721,9 +6501,8 @@
           "chars": 259,
           "example": "衡量奉獻的大小",
           "response": "從末句分清經文和推測",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 227,
@@ -6752,9 +6531,8 @@
           "chars": 263,
           "example": "為輪班家人留飯",
           "response": "預留一份，照顧遲歸者",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 228,
@@ -6782,9 +6560,8 @@
           "chars": 257,
           "example": "禱告簿上的下一件需要",
           "response": "同頁感謝和求告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 229,
@@ -6814,9 +6591,8 @@
           "chars": 275,
           "example": "沿用舊通告漏了家庭",
           "response": "補送資料並更正底稿",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "bb2e354839af3252cde19af171a83c7af92c3598",
@@ -6861,9 +6637,8 @@
           "chars": 261,
           "example": "營會減費後退還差額",
           "response": "重算須先墊支的金額",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 231,
@@ -6893,9 +6668,8 @@
           "chars": 260,
           "example": "借用教會作自修室",
           "response": "把收拾交接列入當值",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 232,
@@ -6925,9 +6699,8 @@
           "chars": 266,
           "example": "醫院改期，日曆留下的等候",
           "response": "把呼求也記進感謝",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 233,
@@ -6957,9 +6730,8 @@
           "chars": 277,
           "example": "受託保存朋友相片",
           "response": "分辨保存和公開的授權",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 234,
@@ -6988,9 +6760,8 @@
           "chars": 253,
           "example": "崇拜程序表與祝福",
           "response": "按民 6 為包括自己的群體禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 235,
@@ -7021,9 +6792,8 @@
           "chars": 269,
           "example": "為家人寫追思冊",
           "response": "圈起代人推測的話",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 236,
@@ -7055,9 +6825,8 @@
           "chars": 266,
           "example": "聚餐的清湯材料",
           "response": "列出湯底配料",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 237,
@@ -7086,9 +6855,8 @@
           "chars": 267,
           "example": "滿月與照顧母親",
           "response": "分擔持續家務",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 238,
@@ -7119,9 +6887,8 @@
           "chars": 264,
           "example": "代禱簿上只剩病況",
           "response": "記下朋友珍視的事",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 239,
@@ -7153,9 +6920,8 @@
           "chars": 259,
           "example": "復工手續藏在未恢復的內聯網",
           "response": "把可公開的聯絡方法放到入口",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "c16252ebfb546c8649ea920d2af5a891a7e4223b",
@@ -7201,9 +6967,8 @@
           "chars": 256,
           "example": "身體狀況反覆，難預計出門",
           "response": "代班只留交接所需資料",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 241,
@@ -7235,9 +7000,8 @@
           "chars": 263,
           "example": "共同決定扣起款項",
           "response": "認清自己簽過的決定和補償",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 242,
@@ -7267,9 +7031,8 @@
           "chars": 265,
           "example": "手藝的苦練與借來的工具",
           "response": "為自己無法安排的恩惠感謝",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 243,
@@ -7299,9 +7062,8 @@
           "chars": 255,
           "example": "久留代禱簿的名字",
           "response": "在詞窮時仍憑着應許代禱",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 244,
@@ -7329,9 +7091,8 @@
           "chars": 266,
           "example": "詩集的換氣記號與思念",
           "response": "把掛念帶到仍然代求的主面前",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 245,
@@ -7362,9 +7123,8 @@
           "chars": 279,
           "example": "金句卡選擇代名詞",
           "response": "把應許放回最先聽見它的人中",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 246,
@@ -7395,9 +7155,8 @@
           "chars": 261,
           "example": "事奉分工與傷人的話",
           "response": "先領受潔淨，再道歉",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 247,
@@ -7428,10 +7187,9 @@
           "chars": 272,
           "example": "讀到審判就停筆",
           "response": "把畫線延至下一節，按三個時間回應",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 248,
@@ -7463,10 +7221,9 @@
           "chars": 254,
           "example": "翻相簿記起舊事",
           "response": "按立約者的應許去修補",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 249,
@@ -7498,9 +7255,8 @@
           "chars": 261,
           "example": "謀生工具失去後的開支",
           "response": "在安全和私隱容許下分擔",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "19fbc7da1153f9f019165b9fb8c55d412953c741",
@@ -7544,9 +7300,8 @@
           "chars": 274,
           "example": "搬遷前也可招待客人",
           "response": "區別要等待的條件與已有的食物",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 251,
@@ -7578,9 +7333,8 @@
           "chars": 277,
           "example": "長期奉獻及帳目交接",
           "response": "寫下承諾的緣由",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 252,
@@ -7609,9 +7363,8 @@
           "chars": 266,
           "example": "未有轉機的見證",
           "response": "為逝者的恩惠和未竟盼望禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 253,
@@ -7642,9 +7395,8 @@
           "chars": 257,
           "example": "港鐵出站到會場的時間",
           "response": "親行無障礙路線並修訂交通指引",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 254,
@@ -7675,9 +7427,8 @@
           "chars": 280,
           "example": "聽完經文就轉發",
           "response": "先重讀一段自己容易略過的警告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 255,
@@ -7712,10 +7463,9 @@
           "chars": 266,
           "example": "家人探監的交通與假期",
           "response": "為探望者的開支預留一份",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 256,
@@ -7744,9 +7494,8 @@
           "chars": 277,
           "example": "記在手帳但平日不敢同行的人",
           "response": "補第 196、208 日的代禱記錄",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 257,
@@ -7776,9 +7525,8 @@
           "chars": 262,
           "example": "街市買肉和雪櫃存貨",
           "response": "按存量減少購買",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 258,
@@ -7807,9 +7555,8 @@
           "chars": 262,
           "example": "團年安排及安全界線",
           "response": "分清責任，不要求重述受害經歷",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 259,
@@ -7840,9 +7587,8 @@
           "chars": 268,
           "example": "到期款項仍待確認",
           "response": "處理付款並說明需要的資料",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "d0e674b3e9c440aac679a85bb7cf325c7087db57",
@@ -7886,9 +7632,8 @@
           "chars": 277,
           "example": "發現孩子可能受害",
           "response": "核對保障和緊急求助途徑",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 261,
@@ -7917,9 +7662,8 @@
           "chars": 269,
           "example": "事奉招募與交通",
           "response": "列出可調整的工作要求",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 262,
@@ -7949,9 +7693,8 @@
           "chars": 266,
           "example": "贈送創作與交付承諾",
           "response": "分開心願和答應的事",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 263,
@@ -7981,9 +7724,8 @@
           "chars": 280,
           "example": "節期聚餐的開支",
           "response": "預備時先計入分享的一份",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 264,
@@ -8014,9 +7756,8 @@
           "chars": 275,
           "example": "申報時的私隱",
           "response": "分開親見和轉述，刪無關資料",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 265,
@@ -8048,9 +7789,8 @@
           "chars": 291,
           "example": "員工福利和外判人員",
           "response": "核讀適用與例外條款",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 266,
@@ -8081,9 +7821,8 @@
           "chars": 264,
           "example": "想念家鄉的聲音",
           "response": "按地名代禱",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 267,
@@ -8114,9 +7853,8 @@
           "chars": 264,
           "example": "合租工作室的借用期限",
           "response": "登記能借出的日期",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。Bronner 核英文摘要，PDF 直連待核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 268,
@@ -8144,9 +7882,8 @@
           "chars": 260,
           "example": "在手帳重看被忽略的人",
           "response": "保留難題和經節",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 269,
@@ -8169,10 +7906,9 @@
           "chars": 264,
           "example": "旅行車位與午飯人數",
           "response": "兩地各留一行，記錄點名的條件",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "e8557696a85945fe0a2d85bb4d6c9c67b4a1823c",
@@ -8217,9 +7953,8 @@
           "chars": 274,
           "example": "教會年報中的出席數字",
           "response": "為維修者感恩，離開場地前收拾",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 271,
@@ -8247,9 +7982,8 @@
           "chars": 291,
           "example": "工作次序和所讀的經文",
           "response": "在日程上選一處再讀經節",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 272,
@@ -8278,9 +8012,8 @@
           "chars": 265,
           "example": "病假、舊照與受人照顧",
           "response": "記起領受過的照顧",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 273,
@@ -8309,9 +8042,8 @@
           "chars": 253,
           "example": "浸禮攝影及私隱",
           "response": "檢查不入鏡座位和路線",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 274,
@@ -8341,9 +8073,8 @@
           "chars": 277,
           "example": "群組訊息裏的暗示",
           "response": "刪掉推斷和辨認資料",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。婦女註釋經檢索核段落，直連待重試。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 275,
@@ -8374,9 +8105,8 @@
           "chars": 273,
           "example": "手帳中斷",
           "response": "連讀祝福前後的吩咐",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 276,
@@ -8406,9 +8136,8 @@
           "chars": 268,
           "example": "畢業禮名單",
           "response": "讀完整份名單，感謝一個人所做的事",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 277,
@@ -8442,9 +8171,8 @@
           "chars": 269,
           "example": "交接訂貨",
           "response": "把負責和協助分欄",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 278,
@@ -8476,9 +8204,8 @@
           "chars": 276,
           "example": "出席表上的空格",
           "response": "為輪班和在外地的人祈禱",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 279,
@@ -8509,9 +8236,8 @@
           "chars": 292,
           "example": "無障礙出行",
           "response": "查升降機與斜道，自己帶路",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度已測，主入口已測本批末日離線重讀。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "3e1955a81ad327e13320fb5d9629bf8be0c98932",
@@ -8556,9 +8282,8 @@
           "chars": 261,
           "example": "張羅三餐和早餐前的預備",
           "response": "連計劃和善後分擔家務",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 281,
@@ -8588,9 +8313,8 @@
           "chars": 289,
           "example": "申請落選後猜測評語",
           "response": "分辨通知文字和想像",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。民 13:23 希臘文轉錄待核印本。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 282,
@@ -8622,9 +8346,8 @@
           "chars": 281,
           "example": "工作逾期和代勞者的假期",
           "response": "核對現況後承接未完的部分",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 283,
@@ -8655,9 +8378,8 @@
           "chars": 258,
           "example": "合上的手帳和通告名單",
           "response": "在需要遵行的地方設提醒",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 284,
@@ -8687,9 +8409,8 @@
           "chars": 280,
           "example": "處理投訴與批出援助的權力",
           "response": "安排不涉事的人照顧急需",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 285,
@@ -8721,9 +8442,8 @@
           "chars": 276,
           "example": "聚會預算中遺漏的準備工時",
           "response": "事前說明時間、開支和酬金",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 286,
@@ -8752,9 +8472,8 @@
           "chars": 270,
           "example": "喪親後的手續與記掛日期",
           "response": "獲同意後分擔跟進和記日期",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。民 19:14《新譯本》待對印本。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 287,
@@ -8785,9 +8504,8 @@
           "chars": 270,
           "example": "募捐資料與承諾的保密範圍",
           "response": "複核公開資料及補救失信",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 288,
@@ -8818,9 +8536,8 @@
           "chars": 261,
           "example": "示範握筆和運力",
           "response": "留下教法並為下一代禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 289,
@@ -8852,9 +8569,8 @@
           "chars": 262,
           "example": "等候檢查結果",
           "response": "按第 15 節分兩次求搭救與同在",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "616ed260eaecb527bc9c4e5e97c80fbaaeb56340",
@@ -8898,9 +8614,8 @@
           "chars": 261,
           "example": "年長後需要接送",
           "response": "調大歌詞或調整座位",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 291,
@@ -8932,9 +8647,8 @@
           "chars": 271,
           "example": "申請住宿支援時交不出地址證明",
           "response": "核對替代文件",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 292,
@@ -8962,9 +8676,8 @@
           "chars": 273,
           "example": "背熟一句便停下來",
           "response": "讀回前後句",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 293,
@@ -8993,9 +8706,8 @@
           "chars": 270,
           "example": "河流上下游所承擔的代價",
           "response": "沿路為一處環境需要禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 294,
@@ -9027,9 +8739,8 @@
           "chars": 250,
           "example": "常用聖經磨損",
           "response": "循出處重讀曾幫助禱告的話",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 295,
@@ -9060,9 +8771,8 @@
           "chars": 269,
           "example": "替貓梳毛時遇到躲避",
           "response": "先放下梳子",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 296,
@@ -9093,9 +8803,8 @@
           "chars": 256,
           "example": "同行獲得同一份工作",
           "response": "在失望中仍為同行祝福",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 297,
@@ -9126,9 +8835,8 @@
           "chars": 257,
           "example": "翻查教會一年開支",
           "response": "關心當下飯食與長期生計",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 298,
@@ -9158,9 +8866,8 @@
           "chars": 264,
           "example": "面對以宗教名義威嚇",
           "response": "陪人到安全地方，對讀築壇爭議",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 299,
@@ -9190,9 +8897,8 @@
           "chars": 259,
           "example": "重看家人合照",
           "response": "回填手帳兩行，留下名單以外的問題",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。希臘文網頁另對印本。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "a1b5a725a5179138fef27aa0b0e55adf6c64f7eb",
@@ -9236,9 +8942,8 @@
           "chars": 262,
           "example": "交接時尚待履行的承諾",
           "response": "核實下一位跟進者，保護私隱",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 301,
@@ -9267,9 +8972,8 @@
           "chars": 252,
           "example": "堂慶時仍有求助的需要",
           "response": "並陳感謝與求告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。Menachot 45a 直連待查。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 302,
@@ -9299,9 +9003,8 @@
           "chars": 262,
           "example": "家宴與照顧者休息",
           "response": "承擔其中一項工作",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。Sukkah 55b:9 直連待查。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 303,
@@ -9331,9 +9034,8 @@
           "chars": 265,
           "example": "工作安排被改動",
           "response": "由有權改動的人承擔補救",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 304,
@@ -9363,9 +9065,8 @@
           "chars": 262,
           "example": "戰亂中的報平安",
           "response": "為沒有名字的人哀哭",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。Shectman 直連及金重換算待查。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 305,
@@ -9395,9 +9096,8 @@
           "chars": 257,
           "example": "共用場地的清場時間",
           "response": "預留收尾的人手或費用",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。拉希註直連待查。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 306,
@@ -9428,10 +9128,9 @@
           "chars": 257,
           "example": "翻看舊手帳的日期",
           "response": "記念同行的人",
-          "open": [
-            "實體手機字形、圖片與閱讀時間另驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 307,
@@ -9461,9 +9160,8 @@
           "chars": 256,
           "example": "共用櫃格的高度",
           "response": "調整常用物件的位置",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 308,
@@ -9493,9 +9191,8 @@
           "chars": 267,
           "example": "傷人事件後網絡私隱仍受威脅",
           "response": "核私下求助入口",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 309,
@@ -9527,9 +9224,8 @@
           "chars": 268,
           "example": "家庭計算整體得失與個人選擇",
           "response": "回填第 269 日兩行筆記",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。Drake 及 Shectman 原站直連、第三節《新譯本》代詞待查。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "81a65072aa698f6ae4306c091f88f9abbed670ca",
@@ -9574,9 +9270,8 @@
           "chars": 259,
           "example": "家中誰仍在勞碌",
           "response": "兩行手帳接到第 315、347、349 日",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 311,
@@ -9608,9 +9303,8 @@
           "chars": 257,
           "example": "道歉後仍想照原計劃辦事",
           "response": "查當下需要，尊重停止聯絡的要求",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 312,
@@ -9642,9 +9336,8 @@
           "chars": 253,
           "example": "設計費和材料開支",
           "response": "核已承諾款項",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 313,
@@ -9672,9 +9365,8 @@
           "chars": 251,
           "example": "交接前無法親自看見成果",
           "response": "留下經驗也分擔工作",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 314,
@@ -9703,9 +9395,8 @@
           "chars": 255,
           "example": "校規中的申辯途徑",
           "response": "試找可安全申訴的入口",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 315,
@@ -9733,9 +9424,8 @@
           "chars": 255,
           "example": "輪班與休假仍須候命",
           "response": "預先安排當值或記錄中斷",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。申 5:14 希臘異讀待核印本。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 316,
@@ -9764,9 +9454,8 @@
           "chars": 265,
           "example": "飯前感恩的由來",
           "response": "記下信仰習慣及原因",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。Tigay 直連待再查。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 317,
@@ -9795,9 +9484,8 @@
           "chars": 261,
           "example": "人數、場地及擴展的代價",
           "response": "為兩節難以並讀的話留禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 318,
@@ -9825,9 +9513,8 @@
           "chars": 250,
           "example": "手藝與無力工作的日子",
           "response": "記下本領和供應，仍可求助",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 319,
@@ -9856,10 +9543,9 @@
           "chars": 268,
           "example": "出事以後接手的責任",
           "response": "為受影響和負責的人禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。申 9:4 希臘異讀待核印本。核館藏原圖，IIIF 連線待覆驗。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "7edfd4824712a9ea90f9813a80493eb3c5850b5c",
@@ -9902,9 +9588,8 @@
           "chars": 264,
           "example": "二手校服消息",
           "response": "核實資格並擴大通知範圍",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 321,
@@ -9932,9 +9617,8 @@
           "chars": 281,
           "example": "群體相簿的取捨",
           "response": "手帳兩行，私隱與補救兼顧",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。研究網頁節錄已對，動態正文直連另核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 322,
@@ -9962,9 +9646,8 @@
           "chars": 262,
           "example": "聚餐廚務輪班",
           "response": "編排實際用餐時段",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 323,
@@ -9992,9 +9675,8 @@
           "chars": 257,
           "example": "病情好轉與禱告者的權威",
           "response": "感恩或陳明仍未改善的需要",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 324,
@@ -10022,9 +9704,8 @@
           "chars": 253,
           "example": "白米和飯券的使用限制",
           "response": "核實所需，保留選擇",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 325,
@@ -10052,9 +9733,8 @@
           "chars": 252,
           "example": "租約交接與按金",
           "response": "讓已承諾的幫助按時到手",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。研究網頁節錄已對，動態正文直連另核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 326,
@@ -10082,9 +9762,8 @@
           "chars": 253,
           "example": "節禮與正在評審的申請",
           "response": "預先列準則及披露利益",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。研究網頁節錄已對，動態正文直連另核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 327,
@@ -10113,9 +9792,8 @@
           "chars": 254,
           "example": "疲倦讀同一行",
           "response": "四組各找動詞，選一個禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 328,
@@ -10143,9 +9821,8 @@
           "chars": 250,
           "example": "半夜醒來惦念白日事",
           "response": "睡前讀應許，不要求夜醒",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 329,
@@ -10174,9 +9851,8 @@
           "chars": 257,
           "example": "重翻患難中的感恩手帳",
           "response": "保護私隱並澄清未核指控",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "b296d2e8c2bbcab4bce4998c2f0416e98d039f8b",
@@ -10219,9 +9895,8 @@
           "chars": 260,
           "example": "陪診與家中照顧撞期",
           "response": "分寫方向和所需的接替",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 331,
@@ -10249,9 +9924,8 @@
           "chars": 252,
           "example": "欺凌片段",
           "response": "停止擴散，短禱並列兩種近",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 332,
@@ -10279,9 +9953,8 @@
           "chars": 260,
           "example": "關係裂痕和安全",
           "response": "六日回顧，留一個未解的問題",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 333,
@@ -10310,9 +9983,8 @@
           "chars": 251,
           "example": "出版截稿延誤",
           "response": "把排版校對的時間算回去",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。申 17:8 希臘印本另核。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 334,
@@ -10340,10 +10012,9 @@
           "chars": 259,
           "example": "服侍邀請",
           "response": "分開經文明言、個人領受與決定權",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。960 像素縮圖及 Berlin 直連重試。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 335,
@@ -10371,9 +10042,8 @@
           "chars": 269,
           "example": "夜班使用服務",
           "response": "核實可用時段和私下聯絡方式",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 336,
@@ -10401,9 +10071,8 @@
           "chars": 269,
           "example": "戰爭報道中居民的聲音",
           "response": "從哀歌孩子的需要代求",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。Ramban 動態頁待重試。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 337,
@@ -10432,9 +10101,8 @@
           "chars": 285,
           "example": "社區傳來死訊",
           "response": "不猜死因，以留白記念",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。《米示拿》動態頁待重試。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 338,
@@ -10464,9 +10132,8 @@
           "chars": 264,
           "example": "兒童聚會後等候接送",
           "response": "安排等候位置與陪伴",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。Heger 僅核摘要。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 339,
@@ -10496,9 +10163,8 @@
           "chars": 264,
           "example": "借住選項和遭婉拒",
           "response": "列明可提供的幫助，不以接納換服從",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。Bird 按出版社提要。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "200347ec00aa74a9f4ef1cf145106ff09693748b",
@@ -10541,9 +10207,8 @@
           "chars": 273,
           "example": "債主查問借款人的私人開支",
           "response": "刪掉不必要的借款資料",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 341,
@@ -10572,9 +10237,8 @@
           "chars": 265,
           "example": "工時進位只利單方",
           "response": "交換雙方試算",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 342,
@@ -10602,9 +10266,8 @@
           "chars": 256,
           "example": "手藝第一份收入",
           "response": "回想未入行所受扶持並感恩",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。Lockshin、Marx 原文連線重試。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 343,
@@ -10632,9 +10295,8 @@
           "chars": 266,
           "example": "合作舊作漏名",
           "response": "依約定和公開意願補署名",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 344,
@@ -10663,9 +10325,8 @@
           "chars": 269,
           "example": "領取食物所需的資料",
           "response": "覆查私隱提問是否必要",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。Quick 僅核摘要，另覆核塔木德動態頁。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 345,
@@ -10693,9 +10354,8 @@
           "chars": 271,
           "example": "租約完結時窗框滲水",
           "response": "記下及處理已知缺陷",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 346,
@@ -10723,9 +10383,8 @@
           "chars": 265,
           "example": "作息改變未能如前共讀",
           "response": "在路上重述和實行一句",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。Ramban 動態頁再試。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 347,
@@ -10753,9 +10412,8 @@
           "chars": 264,
           "example": "熟讀者朗讀過快",
           "response": "錄音後只聽聲音，手帳第二行",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 348,
@@ -10785,9 +10443,8 @@
           "chars": 262,
           "example": "周年照片之外的無障礙進度",
           "response": "查核承諾與答覆日期",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 349,
@@ -10817,9 +10474,8 @@
           "chars": 267,
           "example": "翻到曾有同行者陪讀的一頁",
           "response": "兩行回望再加一行，或只記念",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "a118d0183c66a098c6f5ba7b48a5d43b2f71b70a",
@@ -10857,9 +10513,8 @@
           "chars": 277,
           "example": "重建與舊店去留",
           "response": "畫河兩岸留不同觀點",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。塔木德原站動態連結待試。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 351,
@@ -10887,9 +10542,8 @@
           "chars": 261,
           "example": "共同收檔",
           "response": "善後排進清單",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 352,
@@ -10917,9 +10571,8 @@
           "chars": 257,
           "example": "刊物配圖保密",
           "response": "把請求也記在河西",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 353,
@@ -10947,9 +10600,8 @@
           "chars": 266,
           "example": "舊車票留存的原因",
           "response": "舊物用途與記憶各寫一行",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 354,
@@ -10975,9 +10627,8 @@
           "chars": 264,
           "example": "送飯服務交接",
           "response": "核實兩次供應間有無空檔",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 355,
@@ -11006,9 +10657,8 @@
           "chars": 263,
           "example": "記念交戰雙方的家人",
           "response": "為戰火下家庭禱告",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 356,
@@ -11036,9 +10686,8 @@
           "chars": 266,
           "example": "重複報銷的修正成本",
           "response": "主動更正共同開支",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 357,
@@ -11067,9 +10716,8 @@
           "chars": 278,
           "example": "教會年報",
           "response": "並記感謝與責任",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "5477a39eb1f7e26f5cb706d0bd0bed5e07765246",
@@ -11120,9 +10768,8 @@
           "chars": 270,
           "example": "聚會開門與善後工時",
           "response": "計入休息和補假",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 359,
@@ -11150,9 +10797,8 @@
           "chars": 252,
           "example": "照顧者的夜更",
           "response": "在白天接手讓人安睡",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 360,
@@ -11180,10 +10826,9 @@
           "chars": 274,
           "example": "讀戰事結束的消息",
           "response": "為動物與農地禱告，回查基色",
-          "open": [
-            "已核同件館藏照片，IIIF 待試。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ],
-          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。"
+          "open": [],
+          "imageCheck": "圖檔、圖說和署名已對照。已在 Chromium 和 WebKit 文章中讀取圖片並開啟放大。",
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 361,
@@ -11211,9 +10856,8 @@
           "chars": 263,
           "example": "年老與長期承擔",
           "response": "列出想做和可交接的事",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 362,
@@ -11240,9 +10884,8 @@
           "chars": 261,
           "example": "記感恩時仍有需要",
           "response": "把感恩與求助並列",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 363,
@@ -11270,9 +10913,8 @@
           "chars": 265,
           "example": "考試座位調整",
           "response": "核對獲批安排是否落在名單上",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 364,
@@ -11299,9 +10941,8 @@
           "chars": 263,
           "example": "遠足經過住戶門前",
           "response": "畫出要留空的通道",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         },
         {
           "day": 365,
@@ -11329,9 +10970,8 @@
           "chars": 258,
           "example": "聚餐人數和座位",
           "response": "讓預備和收拾的人同席",
-          "open": [
-            "已核館藏及圖片。兩入口手機寬度及批末日主入口離線重讀已測。連網實機另核外圖、字形、閱讀時間與經節轉址。"
-          ]
+          "open": [],
+          "acceptedBuild": "79c8be52cc9e2f86"
         }
       ],
       "base": "caa2b3dc916e32d845c91ab224c45cef43dd70a6",
@@ -11341,41 +10981,112 @@
   ],
   "acceptance": {
     "editorialComplete": true,
-    "annualComplete": false,
+    "annualComplete": true,
     "published": false,
     "readWidth": [
       320,
       390
     ],
-    "offline": "隔離 Chromium，創世記、馬可福音和詩篇選讀（一）下載後離線重開，核文字、站內圖、收藏及手帳。外站不包括在離線包內。 已另核第 149、159、169、179、189、199、209、219、229、239、249、259、269、279、289、299、309、319、329、339、349、357、365 日近期文章快取。",
+    "offline": "隔離 Chromium，創世記、馬可福音和詩篇選讀（一）下載後離線重開，核文字、站內圖、收藏及手帳。外站不包括在離線包內。 已另核第 149、159、169、179、189、199、209、219、229、239、249、259、269、279、289、299、309、319、329、339、349、357、365 日近期文章快取。 隔離 Chromium 以正式版 699ec06064e0a385 建立測試筆記、收藏和下載。切換到 79c8be52cc9e2f86 並觸發服務工作程式檢查，頁面自動升級，筆記、收藏和下載保留。斷網重開第 365、7 日，讀到新版。外站經文與圖片不在離線包內。",
     "tests": "node release.cjs、14 個測試檔、tools/review.cjs 及 tools/canonical.cjs。test/route.cjs 加入逐篇核圖說註號。 test/route.cjs 現另測第一年各對讀格的標記，以及每項來源的正文按鈕。",
-    "open": [
-      "按委託人指示，改用 Chromium、WebKit 手機版及時間估算作發佈驗收。實機體驗及真人計時留到上線後。",
-      "已核第 28→29、48→49、72→73、80→81、101→102、119→120、130→131、155→156、174→175、181→182、195→196、208→209、224→225、241→242、256→257、268→269、287→288、293→294、309→310、326→327、332→333、349→350 日，365→366 已核導語、銜接與頁面，366 全文留第二年。",
-      "未完成書卷只留回查問題。完成 1460 日再執行全書最終總審。",
-      "詩 136:4 已核 Flint 頁 343、360。明列校本正文和異讀，未指定和修所據的個別抄本。",
-      "利 19:26 已核 Brooke–McLean 卷一第二分冊正文及校勘。未臆測儀式或異讀成因。",
-      "利 27 已核《新譯本》排印本和 Bronner 原站英文摘要，第 269 日縮圖已重驗。",
-      "民 3:50 以兩個網上中譯平台及希臘印本核算。未見可核實的出版者勘誤，不推論紙本。第 274 日婦女註釋再查。",
-      "民 13:23、19:14 的印本與轉錄核查完成。",
-      "希臘節號 26:27、31、45 依 Swete 為 44,500、43,600、35,500，Rahlfs–Hanhart 為 40,500、53,400、45,600。核第 44 節正文與校勘。",
-      "已核民 31、36 排印本、兩份學者原文及三處猶太註釋。",
-      "申 5、9 印本與校勘、Tigay 原文及館藏圖已核。",
-      "第 321、325、326 日部分研究網站動態正文據檢索原段核對。待覆直連。第 347 日已由文章及背包重驗書卷旅伴。",
-      "申 17:8 印本及校勘已核。其餘資料連同年度抽查核對。",
-      "第 342 日已載入 Lockshin、Marx 動態正文。第 344 日已核出版社公開章摘要與 Megillah 10b，第 346 日核 Ramban。",
-      "第 350 日核 Bava Batra 15a:7。書 8:3 已核正文與校勘欄。",
-      "第 360 日館方圖檔已重驗。書 15:18 已核校勘欄，19:47–48 依版本標示。"
+    "open": [],
+    "retest": "第 140–149 日還原稿 0b92cc7cbdf9c4d0 重跑 14 個測試檔和兩套進度核對，兩入口 320 及 390 像素核 76 組三譯，主入口兩寬度均成功離線重開第 149 日。 第 240–279 日以版本 e71babdbce3044f9 在兩入口和兩種寬度補測 415 組三譯、註號、可收合提示、研究說明、拾穗旅伴和銀號筒。 第 365 日兩入口兩寬度驗收 15 個回顧和跨年入口的 ID，點讀第 7 日、365↔366。用獨立測試資料實試 364→365 完成、紀念章、筆記含禱告、書籤、重開保存。 版本 11d2d6610a4a0dc8 補核第 33、34、37、39、41、43、44、47 日館藏原圖及替代文字。以已核館方檔案測試兩入口兩寬度與放大，不代表實機外連。第 47 日主入口離線重開。 按 37 批在兩入口將第一年各頁展開，320 像素用 28px 字，390 像素用 18px 字。重查前後日、注號、對讀及版寬。第 11、13 日補正後重測第 10–19 日。第 16 日可同時標兩個譯名。主入口第 19 日兩寬度均離線重開。 版本 46dcc7968b53d710。全年度以 Chromium 320 像素（28px 字）及 WebKit 390 像素（18px 字）分別在主入口和 open.html 逐日展開。兩次均載入 365 幅圖，含重用及站內圖。另於 28 日開啟大圖和放大。每輪核對 2,711 組、註釋數目、靈修、筆記入口及頁寬。瀏覽器以測試代理連線，圖檔另用 curl 正常驗證下載。模擬視窗不能代替手機實測。 按委託人指示，以 Chromium 和 WebKit 手機版連網實測及時間估算作上線條件。實體手機及真人計時留待發佈後。 主入口 320px 放大字及 open.html 390px 預設字，兩款引擎各 365 日，共 1,460 次。每輪核 365 張頁圖、2,711 組三譯、9,336 個經文入口、每日估時、上下日、提示、筆記入口及頁寬。兩款引擎在 320px 各開 7,073 個出處對話框，核按鈕與目標。另下載 495 條經文連結及 18 處三譯共 54 頁，核網頁章節，去重後共 548 個網址。沒有逐個遠端下載所有外鏈。",
+    "fullTextComplete": true,
+    "transitions": "已核第 28→29、48→49、72→73、80→81、101→102、119→120、130→131、155→156、174→175、181→182、195→196、208→209、224→225、241→242、256→257、268→269、287→288、293→294、309→310、326→327、332→333、349→350 日，365→366 已核導語、銜接與頁面，366 全文留第二年。",
+    "longTerm": "未完成書卷只留回查問題。完成 1460 日再執行全書最終總審。",
+    "releaseCandidate": "79c8be52cc9e2f86",
+    "postRelease": [
+      "依委託人決定，實體手機試讀及真人計時列為上線後跟進。另留意不同手機字形、外站轉址及圖站限流。"
     ],
-    "retest": "第 140–149 日還原稿 0b92cc7cbdf9c4d0 重跑 14 個測試檔和兩套進度核對，兩入口 320 及 390 像素核 76 組三譯，主入口兩寬度均成功離線重開第 149 日。 第 240–279 日以版本 e71babdbce3044f9 在兩入口和兩種寬度補測 415 組三譯、註號、可收合提示、研究說明、拾穗旅伴和銀號筒。 第 365 日兩入口兩寬度驗收 15 個回顧和跨年入口的 ID，點讀第 7 日、365↔366。用獨立測試資料實試 364→365 完成、紀念章、筆記含禱告、書籤、重開保存。 版本 11d2d6610a4a0dc8 補核第 33、34、37、39、41、43、44、47 日館藏原圖及替代文字。以已核館方檔案測試兩入口兩寬度與放大，不代表實機外連。第 47 日主入口離線重開。 按 37 批在兩入口將第一年各頁展開，320 像素用 28px 字，390 像素用 18px 字。重查前後日、注號、對讀及版寬。第 11、13 日補正後重測第 10–19 日。第 16 日可同時標兩個譯名。主入口第 19 日兩寬度均離線重開。 版本 46dcc7968b53d710。全年度以 Chromium 320 像素（28px 字）及 WebKit 390 像素（18px 字）分別在主入口和 open.html 逐日展開。兩次均載入 365 幅圖，含重用及站內圖。另於 28 日開啟大圖和放大。每輪核對 2,711 組、註釋數目、靈修、筆記入口及頁寬。瀏覽器以測試代理連線，圖檔另用 curl 正常驗證下載。模擬視窗不能代替手機實測。",
-    "fullTextComplete": true
+    "evidence": {
+      "source": "d39fdc07174e64715ee25cbfb89e3f6eba87171e",
+      "tests": [
+        {
+          "key": "chromium-index-320",
+          "days": 365,
+          "pictures": 365,
+          "referenceDialogs": 7073,
+          "comparisonGroups": 2711,
+          "readingLinks": 9336,
+          "errors": 0
+        },
+        {
+          "key": "chromium-open-390",
+          "days": 365,
+          "pictures": 365,
+          "referenceDialogs": 0,
+          "comparisonGroups": 2711,
+          "readingLinks": 9336,
+          "errors": 0
+        },
+        {
+          "key": "webkit-index-320",
+          "days": 365,
+          "pictures": 365,
+          "referenceDialogs": 7073,
+          "comparisonGroups": 2711,
+          "readingLinks": 9336,
+          "errors": 0
+        },
+        {
+          "key": "webkit-open-390",
+          "days": 365,
+          "pictures": 365,
+          "referenceDialogs": 0,
+          "comparisonGroups": 2711,
+          "readingLinks": 9336,
+          "errors": 0
+        }
+      ],
+      "findings": [
+        "詩 136:4 已核 Flint 頁 343、360。明列校本正文和異讀，未指定和修所據的個別抄本。",
+        "利 19:26 已核 Brooke–McLean 卷一第二分冊正文及校勘。未臆測儀式或異讀成因。",
+        "利 27 已核《新譯本》排印本和 Bronner 原站英文摘要，第 269 日縮圖已重驗。",
+        "民 3:50 兩個網上平台均作 1,375。希臘校本正文、希伯來文與乘積作 1,365。未見可核實的出版者勘誤，沒有推定現代譯者的依據或紙本讀法。婦女註釋已核。",
+        "民 13:23、19:14 的印本與轉錄核查完成。",
+        "希臘節號 26:27、31、45 依 Swete 為 44,500、43,600、35,500，Rahlfs–Hanhart 為 40,500、53,400、45,600。核第 44 節正文與校勘。",
+        "已核民 31、36 排印本、兩份學者原文及三處猶太註釋。",
+        "申 5、9 印本與校勘、Tigay 原文及館藏圖已核。",
+        "第 321、325、326 日的動態網站正文已載入。第 347 日書卷旅伴之前已從兩處重驗。",
+        "第 333 日申 17:8 及第 334 日圖檔已核。第 334、336–339 日的資料範圍見逐日補核。",
+        "第 342 日已載入 Lockshin、Marx 動態正文。第 344 日已核出版社公開章摘要與 Megillah 10b，第 346 日核 Ramban。",
+        "第 350 日核 Bava Batra 15a:7。書 8:3 已核正文與校勘欄。",
+        "第 360 日館方圖檔已重驗。書 15:18 已核校勘欄，19:47–48 依版本標示。"
+      ],
+      "research": {
+        "267": "查耶路撒冷希伯來大學 Bronner 英文摘要 PDF。另核《新譯本》繁體排印頁 58–60。",
+        "274": "Sefaria 婦女註釋原段，條例也包含被懷疑而無罪的可能。",
+        "301": "Sefaria，Menachot 45a 所論公綿羊數。",
+        "302": "Sefaria，Sukkah 55b:9 所論七十頭公牛。",
+        "304": "查 Shectman 頁 163–166 相關段落及民 31:52 排印頁 74。",
+        "305": "Sefaria 拉希註，牲畜與孩子的先後。",
+        "309": "查 Shectman、Drake 頁 177 註 238 及民 36:3 排印頁 84。",
+        "315": "核 Swete 及 Brooke–McLean 申 5:14。",
+        "316": "查 Tigay 討論「聽」的原文。",
+        "319": "核申 9:4 的兩項異讀和館藏 DP-17522-001。",
+        "321": "讀 Kaplan 及 TheTorah 動態正文，分辨兩宗叛亂的分析。",
+        "325": "原站動態正文討論債役法的差異。",
+        "326": "原站動態正文論法律差異與逾越節。",
+        "333": "核申 17:8 稱名句及校勘欄。",
+        "334": "讀 Berlin 原站文章並驗圖。",
+        "336": "讀 Ramban 所列段落。",
+        "337": "核《米示拿》相應段落。",
+        "338": "讀希伯來大學 Orion Centre 所載 Heger 摘要，只採摘要所述的古代詮釋。",
+        "339": "核 Eisenbrauns 出版社的 Bird 專著提要，只引提要支持的詞義觀點。",
+        "342": "讀 Lockshin 和 Marx 原站文章。",
+        "344": "牛津書頁需要互動驗證，改連同一 DOI 在 Crossref 登記的牛津章節摘要。另核 Megillah 10b。",
+        "346": "Sefaria 查 Ramban 申 30:11。",
+        "350": "Sefaria 查 Bava Batra 15a:7。"
+      },
+      "readerBaseline": "62c3ac183e740835b3a9e284ee0c30405a4f550d"
+    }
   },
   "finalReview": {
     "requiredAfterDay": 1460,
     "completed": false
   },
   "year1": {
-    "scope": "第一年已逐篇覆讀、改稿及核對跨卷銜接。第 366 日以後只列對讀和待查。技術驗收尚有開項。",
+    "scope": "第一年 365 篇已按日序完成編輯、跨卷銜接及發佈前驗收。第 366 日以後不列入第一年。",
     "days": 365,
     "byBook": {
       "創世記": 95,
@@ -11397,7 +11108,7 @@
       297
     ],
     "minutes": {
-      "label": "編輯估算，未計個人默想和書寫時間，待真機試讀",
+      "label": "編輯估算，核對手機預設正文、讀經段落、選讀及展開內容，未計個人默想和書寫時間。未作真人計時。",
       "min": 17,
       "max": 50,
       "mean": 32.3,
@@ -11829,6 +11540,19 @@
           "change": "區分書 15:18 的說話者與士 1:14 的催促者，區別正文、異讀、平行段和譯註。"
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "base": "d39fdc07174e64715ee25cbfb89e3f6eba87171e",
+      "build": "79c8be52cc9e2f86",
+      "range": [
+        1,
+        365
+      ],
+      "purpose": "第一年發佈前驗收",
+      "tests": "主入口 320px 放大字及 open.html 390px 預設字，兩款引擎各 365 日，共 1,460 次。每輪核 365 張頁圖、2,711 組三譯、9,336 個經文入口、每日估時、上下日、提示、筆記入口及頁寬。兩款引擎在 320px 各開 7,073 個出處對話框，核按鈕與目標。另下載 495 條經文連結及 18 處三譯共 54 頁，核網頁章節，去重後共 548 個網址。沒有逐個遠端下載所有外鏈。",
+      "offline": "隔離 Chromium 以正式版 699ec06064e0a385 建立測試筆記、收藏和下載。切換到 79c8be52cc9e2f86 並觸發服務工作程式檢查，頁面自動升級，筆記、收藏和下載保留。斷網重開第 365、7 日，讀到新版。外站經文與圖片不在離線包內。",
+      "scope": "按委託人指示，以 Chromium 和 WebKit 手機版連網實測及時間估算作上線條件。實體手機及真人計時留待發佈後。"
     }
   ]
 }
