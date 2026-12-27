@@ -75,11 +75,11 @@
           "id": 2,
           "book": "創世記",
           "range": "創世記 1:26–31、創世記 2:1–3、詩篇 8 篇、出埃及記 20:8–11",
-          "revision": 6,
-          "fingerprint": "907a876cd4867841af3fa34b294989d6953dd0b7ebabfebc3a3c230a9d0ad45c",
+          "revision": 7,
+          "fingerprint": "e49d7478dbfefc08d6e22cd3298d770936ef940cc2caff59ae0cd89374ecfc88",
           "minutes": 30,
           "focus": "受託工作的人也是領受者。出 20 的創造次序和申 5 的奴役記憶有別。",
-          "reading": "由上帝歇工問到僕婢。提示只指觀察代詞。引介第 76 日。",
+          "reading": "由上帝歇工問到僕婢。提示只指觀察代詞。引介第 76 日。 分開跨文化的文本比較與創造者向人啟示自己。",
           "observation": "問題後有選看提示",
           "religion": "殘片 K.3473 與第六泥版分開。首段、圖說及問題交代巴比倫神話，附說明。",
           "comparison": [
@@ -11642,6 +11642,20 @@
             "field": "guide.authorship.2",
             "reason": "把作者和編修問題與聖經的默示及用途分開。",
             "fingerprint": "ab8cca70075f8b49faae35a43c125a9433b0ecd871559c266e7e1367d2b260a1"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "build": "9755297a8d0d7416",
+        "changes": [
+          {
+            "day": 2,
+            "id": 2,
+            "revision": 7,
+            "field": "sections.2.2",
+            "reason": "分開跨文化的文本比較與創造者向人啟示自己。",
+            "fingerprint": "e49d7478dbfefc08d6e22cd3298d770936ef940cc2caff59ae0cd89374ecfc88"
           }
         ]
       }
