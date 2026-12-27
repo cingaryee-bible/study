@@ -16,7 +16,7 @@
     "BOOK_REVIEW_LOG.md",
     "THEOLOGY_INDEX.json"
   ],
-  "status": "year_1_faith_accepted",
+  "status": "year_1_published_verified",
   "fullTextRead": [
     [
       1,
@@ -10982,7 +10982,7 @@
   "acceptance": {
     "editorialComplete": true,
     "annualComplete": true,
-    "published": false,
+    "published": true,
     "readWidth": [
       320,
       390
@@ -11006,8 +11006,52 @@
       "readerBaseline": "62c3ac183e740835b3a9e284ee0c30405a4f550d",
       "images": "分批測試修訂頁時均成功載圖。全年連續請求期間，大都會藝術博物館部分圖片重複轉址或逾時。四輪版面複測以先前從同一網址取得的原圖快取供應外站圖片，核圖址及原圖寬度。圖片和網址均無改動。外站即時可用性另記。"
     },
-    "liveChecked": false,
-    "publication": null
+    "liveChecked": true,
+    "publication": {
+      "date": "2026-12-27",
+      "build": "bcb2033526f29240",
+      "site": "https://study.cingaryee.com/",
+      "main": "bacdfb01b3a16ef311350bee80a97ea7d12c0f5b",
+      "editorial": "49a13f51d6c6654568f5e319fa85e417d69e9da6",
+      "files": [
+        "version.json",
+        "index.html",
+        "open.html",
+        "app.js",
+        "app.css",
+        "sw.js",
+        "route.js",
+        "plan.js",
+        "updates.js",
+        "app.webmanifest",
+        "study/deuteronomy.json",
+        "study/exodus.json",
+        "study/genesis.json",
+        "study/hebrews.json",
+        "study/james.json",
+        "study/joshua.json",
+        "study/leviticus.json",
+        "study/mark.json"
+      ],
+      "days": [
+        1,
+        2,
+        3,
+        30,
+        42,
+        92,
+        99,
+        124,
+        171,
+        185,
+        198,
+        230,
+        348,
+        359,
+        365
+      ],
+      "result": "第一年信仰專項修訂的網站版本為 bcb2033526f29240，正式發佈提交 bacdfb01b3a16ef311350bee80a97ea7d12c0f5b，編輯驗收 49a13f51d6c6654568f5e319fa85e417d69e9da6。核對線上 18 個檔案，包括 8 個書卷研讀檔、兩個入口及更新檔，逐位元組與驗收版相同。Chromium 320px 主入口及 WebKit 390px 備用入口各查 14 篇修訂及第 365 日。逐頁核新增句子、修訂號、三譯組數、註腳數目、標題、頁寬及筆記入口，另查導論收合和年度回望。初測時以下頁面文字正常，但館方圖片未在等候期間顯示。chromium 第 30、42、92、99 日，webkit 第 30、42、92、99 日。另以獨立 Chrome 查閱 12 張館方原圖，全部載入，原圖寬度與版面測試所用的圖檔一致。Chromium 和 WebKit 重新開啟第 30、42、92、99 日，四張均載入。外站即時供圖速度仍有波動。"
+    }
   },
   "finalReview": {
     "requiredAfterDay": 1460,
@@ -11503,7 +11547,7 @@
       1,
       365
     ],
-    "phase": "accepted_pending_publication",
+    "phase": "published_verified",
     "batches": [
       {
         "number": 1,
@@ -11678,6 +11722,78 @@
       "images": "分批測試修訂頁時均成功載圖。全年連續請求期間，大都會藝術博物館部分圖片重複轉址或逾時。四輪版面複測以先前從同一網址取得的原圖快取供應外站圖片，核圖址及原圖寬度。圖片和網址均無改動。外站即時可用性另記。",
       "offline": "獨立 Chromium 由 79c8be52cc9e2f86 自動更新至 bcb2033526f29240，原有測試筆記、收藏和已下載書卷狀態保留。斷網重開第 124、1、7 日，核對修訂號 7、10、7。",
       "scope": "逐篇比對 744 篇既有資料。除指定 14 篇的研讀文字、來源及修訂號，其餘欄位一致。保留日序、原文三譯對照、靈修、實踐、禱告和全站個人進度識別碼。"
+    },
+    "publication": {
+      "main": "bacdfb01b3a16ef311350bee80a97ea7d12c0f5b",
+      "editorial": "49a13f51d6c6654568f5e319fa85e417d69e9da6",
+      "build": "bcb2033526f29240",
+      "days": [
+        1,
+        2,
+        3,
+        30,
+        42,
+        92,
+        99,
+        124,
+        171,
+        185,
+        198,
+        230,
+        348,
+        359,
+        365
+      ],
+      "files": [
+        "version.json",
+        "index.html",
+        "open.html",
+        "app.js",
+        "app.css",
+        "sw.js",
+        "route.js",
+        "plan.js",
+        "updates.js",
+        "app.webmanifest",
+        "study/deuteronomy.json",
+        "study/exodus.json",
+        "study/genesis.json",
+        "study/hebrews.json",
+        "study/james.json",
+        "study/joshua.json",
+        "study/leviticus.json",
+        "study/mark.json"
+      ],
+      "initialImageDelays": [
+        "chromium 第 30、42、92、99 日",
+        "webkit 第 30、42、92、99 日"
+      ],
+      "imageRecheck": {
+        "engines": [
+          "chromium",
+          "webkit"
+        ],
+        "passed": [
+          30,
+          42,
+          92,
+          99
+        ],
+        "chromeImageWidths": {
+          "30": 1196,
+          "42": 1200,
+          "92": 661,
+          "99": 866,
+          "124": 982,
+          "171": 1200,
+          "185": 663,
+          "198": 1200,
+          "230": 1200,
+          "348": 1200,
+          "359": 1200,
+          "365": 1200
+        }
+      }
     }
   },
   "previousAcceptance": {
