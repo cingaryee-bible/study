@@ -127365,6 +127365,348 @@
           "explanation": "原文的驢和堆讀來同是 חֲמוֹר（ḥămôr）。《和合本修訂版》留下短促的重複，另兩譯說明堆在那裏的是人。修訂版註腳另列希臘譯本的「我把他們完全除掉」。文字的機巧和死亡的重量在此相遇。[1][2][3][4][6][7]"
         }
       ]
+    },
+    "10380": {
+      "id": 10380,
+      "book": "士師記",
+      "day": 386,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "16",
+      "focus": [
+        "16:20",
+        "16:28"
+      ],
+      "themes": [
+        "能力與倚靠",
+        "信心和報復"
+      ],
+      "history": [
+        "城門、推磨與非利士人敬奉的大袞",
+        "後世畫家重置腮骨"
+      ],
+      "arguments": [
+        "三次脫身，兩次離開，兩次懇求，安葬回到蒙召之地"
+      ],
+      "connections": [
+        "士 13–15",
+        "來 11:32–34"
+      ],
+      "debates": [
+        "不把頭髮當成力量來源",
+        "信心名單不肯定自傷及報復"
+      ],
+      "applications": [
+        "辨識熟練背後的動機和界線"
+      ],
+      "words": [
+        [
+          "סָר",
+          "sār",
+          "已離開",
+          "士 16:20",
+          "動詞是陽性單數，這一次明寫主語「耶和華」。上一節「他的力氣」配同一字根，兩次又同用 מֵעָלָיו（mēʿālāyw，從他身上）。把兩句疊起來讀，就知道剃刀本身不能解釋力量的來源。[1][11]"
+        ],
+        [
+          "זָכְרֵנִי",
+          "zāḵərēnî",
+          "求祢記念我",
+          "士 16:28",
+          "命令式接第一人稱受詞，語氣是懇求。這句和「賜我力量」後面各有一個 נָא（nāʾ，請）。先前只對自己說能脫身的人，如今一連兩次向上主懇求。[1][12]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436041/795002/main-image",
+          "大利拉手持剪具，參孫躺在她膝上。左後方樹叢有人走近，腳邊有腮骨。",
+          "《參孫與大利拉》｜Lucas Cranach the Elder，約 1528–1530 年",
+          "大都會藝術博物館 1976.201.11 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/436041",
+          "畫家把上一章已經拋掉的腮骨也放進這幅山毛櫸木板油畫。《和合本修訂版》第 19 節還提到大利拉叫來一個人。畫面把讀者的注意力引向誰？"
+        ]
+      ],
+      "sources": [
+        [
+          "Mechon Mamre · 士師記 16",
+          "https://mechon-mamre.org/p/pt/pt0716.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 16",
+          "https://www.bible.com/bible/312/JDG.16.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 16",
+          "https://www.bible.com/zh-TW/bible/2625/JDG.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 16",
+          "https://www.bible.com/zh-TW/bible/40/JDG.16.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "Enter the Bible · 參孫故事與早期士師的分別",
+          "https://enterthebible.org/passage/judges-131-1631-samson-against-the-philistines/",
+          "Luther Seminary · 經文研究"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 14",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+14&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 13",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+13&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "John D. Currid · Judges",
+          "https://www.thegospelcoalition.org/commentary/judges/",
+          "TGC Bible Commentary",
+          "16:15–31，兩次離開與迦薩"
+        ],
+        [
+          "USCCB · Judges 16",
+          "https://bible.usccb.org/bible/judges/16",
+          "經文及註釋",
+          "16:23，大袞崇拜背景"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 15",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+15&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Bible Hub · 士 16:20 逐詞形態",
+          "https://biblehub.com/text/judges/16-20.htm",
+          "希伯來文"
+        ],
+        [
+          "Bible Hub · 士 16:28 逐詞形態",
+          "https://biblehub.com/text/judges/16-28.htm",
+          "希伯來文"
+        ],
+        [
+          "希伯來書 11 · 和合本修訂版",
+          "https://www.bible.com/zh-TW/bible/139/HEB.11.RCUV",
+          "經文對讀",
+          "11:32–34"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "16:20",
+          "question": "醒來時，他有多大把握？",
+          "phrases": [
+            "**一抖脫身**",
+            "**脫身而去**",
+            "**必能脫身**"
+          ],
+          "explanation": "希伯來文把出去和抖開連在一起。《中文標準譯本》保留身體動作，《新譯本》把他的把握寫得很強。三譯都緊接一句「不知道」。讀者比他早一步知道這次有甚麼不同。[1][2][3][4]"
+        },
+        {
+          "ref": "16:28",
+          "question": "他現在向誰求助？",
+          "phrases": [
+            "求你**記念**我",
+            "求你**眷念**我",
+            "求你**記念**我"
+          ],
+          "explanation": "「眷念」讓人聽見盼望上主看顧的意思。接下去他求一次力量，目的仍是為自己的眼睛報仇。三譯都保留這個使人不安的理由，沒有替他添上一段悔罪的話。[1][2][3][4]"
+        }
+      ]
+    },
+    "10381": {
+      "id": 10381,
+      "book": "士師記",
+      "day": 387,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "17、18",
+      "focus": [
+        "17:13",
+        "18:6",
+        "18:19"
+      ],
+      "themes": [
+        "敬拜與偶像",
+        "雇用祭司及以神之名行事"
+      ],
+      "history": [
+        "家用宗教器物和金屬造像",
+        "但支派遷移與示羅"
+      ],
+      "arguments": [
+        "兩次聘請，三種確信，拉億的安寧與孤立，神堂擴成支派敬拜"
+      ],
+      "connections": [
+        "創 31",
+        "出 20:3–5",
+        "書 19",
+        "士 1、16、21"
+      ],
+      "debates": [
+        "摩西與瑪拿西異讀",
+        "不把受雇祭司的話當神諭，不以所得證成掠奪"
+      ],
+      "applications": [
+        "通告分清已有進展與待議之事"
+      ],
+      "words": [
+        [
+          "יָדַעְתִּי",
+          "yāḏaʿtî",
+          "我知道",
+          "士 17:13",
+          "第一人稱單數，前面有「現在」，後面連用兩次 כִּי（kî）。第一個引出米迦自稱知道的事，第二個交代他的理由。試從「因為」倒讀，看看上主有沒有親自許下米迦所期待的事。[1][16]"
+        ],
+        [
+          "הַחֲרֵשׁ",
+          "haḥărēš",
+          "靜默，不要作聲",
+          "士 18:19",
+          "向一個人發出的命令，接下來要他把手放在嘴上，然後才請他同行。「不要作聲」和「作我們的父」從同一群人口中說出來。第 25 節，米迦也被要求別再出聲。[5][17]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/335666/766539/main-image",
+          "後世版畫想像拉班在人群和行裝中搜尋他家所拜的神像。",
+          "拉班在雅各的行裝中尋找自家神像｜G. B. Castiglione，約 1635–1640 年",
+          "大都會藝術博物館 17.50.17-50 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/335666",
+          "這幅蝕刻畫取材自創世記第三十一章。拉班和米迦都得親自追討家中所拜的物件。回到士 18:24，聽米迦一面說是自己造的，一面又說失去它就一無所有。"
+        ]
+      ],
+      "sources": [
+        [
+          "Mechon Mamre · 士師記 17",
+          "https://mechon-mamre.org/p/pt/pt0717.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 17",
+          "https://www.bible.com/bible/312/JDG.17.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 17",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+17&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 17",
+          "https://www.bible.com/zh-TW/bible/40/JDG.17.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "Mechon Mamre · 士師記 18",
+          "https://mechon-mamre.org/p/pt/pt0718.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 18",
+          "https://www.bible.com/bible/312/JDG.18.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 18",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+18&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 18",
+          "https://www.bible.com/zh-TW/bible/40/JDG.18.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 16",
+          "https://www.bible.com/zh-TW/bible/2625/JDG.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "譯本及旁註"
+        ],
+        [
+          "USCCB · Judges 17",
+          "https://bible.usccb.org/bible/judges/17",
+          "經文及註釋",
+          "17:3–6，造像和家中敬拜"
+        ],
+        [
+          "出埃及記 20:3–5 · 和合本修訂版神版",
+          "https://www.biblegateway.com/passage/?search=%E5%87%BA%E5%9F%83%E5%8F%8A%E8%A8%98+20%3A3-5&version=RCU17TS",
+          "經文對讀"
+        ],
+        [
+          "John D. Currid · Judges",
+          "https://www.thegospelcoalition.org/commentary/judges/",
+          "TGC Bible Commentary",
+          "17:12–18:31，任命祭司與但支派遷徙"
+        ],
+        [
+          "約書亞記 19 · 和合本修訂版神版",
+          "https://www.biblegateway.com/passage/?search=%E7%B4%84%E6%9B%B8%E4%BA%9E%E8%A8%98+19&version=RCU17TS",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 1",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+1&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Roger Ryan · Judges",
+          "https://www.sbl-site.org/wp-content/uploads/2025/01/SPP-Judges.pdf",
+          "Sheffield Phoenix Press，2007",
+          "士 18:30，懸寫字母與摩西的家譜"
+        ],
+        [
+          "Bible Hub · 士 17:13 希伯來文逐詞分析",
+          "https://biblehub.com/interlinear/judges/17-13.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 士 18:19 逐詞形態",
+          "https://biblehub.com/text/judges/18-19.htm",
+          "希伯來文"
+        ],
+        [
+          "Enter the Bible · 士師記末段的敬拜與群體瓦解",
+          "https://enterthebible.org/passage/judges-171-2125-epilogue/",
+          "Luther Seminary · 經文研究"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "17:13",
+          "question": "哪一句像是應許？",
+          "phrases": [
+            "耶和華要使我**蒙福**了",
+            "耶和華必**恩待**我",
+            "耶和華必**善待**我"
+          ],
+          "explanation": "原文以「向我行好」表達米迦的期望。「蒙福」容易使人想起開頭母親給他的祝福。三譯都把這話放在米迦口中，讀的時候不要漏掉說話者。[1][2][3][4]"
+        },
+        {
+          "ref": "18:6",
+          "question": "「在面前」等於批准嗎？",
+          "phrases": [
+            "耶和華**必看顧**你們的行程",
+            "在耶和華**面前**",
+            "蒙耶和華**悅納**"
+          ],
+          "explanation": "原文 נֹכַח（nōḵaḥ）表達在面前。《中文標準譯本》讀出看顧，《新譯本》更讀出悅納。《和合本修訂版》保留了方向的說法。尤其要留心，經文只記下了這位受雇祭司的回答。[5][6][7][8]"
+        },
+        {
+          "ref": "18:19",
+          "question": "這份尊稱給了祭司多少發言權？",
+          "phrases": [
+            "我們的**父**",
+            "為**父**為祭司",
+            "我們的**師父**"
+          ],
+          "explanation": "前兩譯跟原文保留父親的稱謂。《新譯本》點出受尊敬的指導角色。對照前半句捂嘴的命令，再留意他後來主動拿走了甚麼。[5][6][7][8]"
+        }
+      ]
     }
   },
   "canonical": {
