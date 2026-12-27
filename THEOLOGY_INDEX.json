@@ -126916,6 +126916,455 @@
           "explanation": "接下來分別寫「斯伯列」「西播列」「西播列」。三譯都換了首字。試用粵語讀，兩次起首的聲母都是 s。回去看希伯來文第一個字母，才容易明白為甚麼有人說了同一個詞仍過不了河。[1][2][3][4][10]"
         }
       ]
+    },
+    "10377": {
+      "id": 10377,
+      "book": "士師記",
+      "day": 383,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "13",
+      "focus": [
+        "13:5",
+        "13:23"
+      ],
+      "themes": [
+        "上主主動拯救",
+        "婦人的見證與分辨"
+      ],
+      "history": [
+        "瑣拉與沿海低地",
+        "拿細耳人許願與埃及剃刀"
+      ],
+      "arguments": [
+        "三次傳話，丈夫祈求後再向妻子顯現，兩個開始，三重反證"
+      ],
+      "connections": [
+        "士 6、11、16",
+        "民 6",
+        "撒上 9:15–17"
+      ],
+      "debates": [
+        "分別歸主與一般許願有別",
+        "特定出生應許不普遍化"
+      ],
+      "applications": [
+        "在退稿評語旁記下學習成果"
+      ],
+      "words": [
+        [
+          "יָחֵל",
+          "yāḥēl",
+          "他要開始",
+          "士 13:5",
+          "後面接 לְהוֹשִׁיעַ（ləhôšîaʿ，拯救），先說這孩子要開始做的事。第 25 節再用同一字根，主語換成耶和華的靈。孩子將開始拯救，因為上主的靈先開始感動他。[1][9]"
+        ],
+        [
+          "חָפֵץ",
+          "ḥāp̄ēṣ",
+          "有意，願意",
+          "士 13:23",
+          "前面有 לוּ（lû，假若）。妻子暫且順着丈夫的結論往下想，若上主果真有這個意圖，夫婦剛剛經歷的三件事就難以解釋。讀到第三個「不會」，還要留意她多說了「這時」。[1][10]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545127/1084297/main-image",
+          "寬闊的金屬刀片連接一根彎曲的木柄，柄端呈圓形。",
+          "Hatnefer 的剃刀｜埃及底比斯，約公元前 1491–1473 年",
+          "大都會藝術博物館 36.3.69 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/545127",
+          "這把木柄金屬刀用麻布包好，放在墓內的籃中。它讓我們看見鄰近文化一件修整毛髮的日用品。故事沒有交代參孫時代但支派用的刀是哪種形制。"
+        ]
+      ],
+      "sources": [
+        [
+          "Mechon Mamre · 士師記 13",
+          "https://mechon-mamre.org/p/pt/pt0713.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 13",
+          "https://www.bible.com/bible/312/JDG.13.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 13",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+13&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 13",
+          "https://www.bible.com/zh-TW/bible/40/JDG.13.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "Enter the Bible · 參孫故事與早期士師的分別",
+          "https://enterthebible.org/passage/judges-131-1631-samson-against-the-philistines/",
+          "Luther Seminary · 經文研究"
+        ],
+        [
+          "John D. Currid · Judges",
+          "https://www.thegospelcoalition.org/commentary/judges/",
+          "TGC Bible Commentary",
+          "13:1–20，瑣拉與基甸的呼應"
+        ],
+        [
+          "民數記 6 · 和合本修訂版神版",
+          "https://www.biblegateway.com/passage/?search=%E6%B0%91%E6%95%B8%E8%A8%98+6&version=RCU17TS",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 6",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+6&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Bible Hub · 士 13:5 逐詞形態",
+          "https://biblehub.com/text/judges/13-5.htm",
+          "希伯來文"
+        ],
+        [
+          "Bible Hub · 士 13:23 逐詞形態",
+          "https://biblehub.com/text/judges/13-23.htm",
+          "希伯來文"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 11",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+11&version=RCU17TS",
+          "譯本及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "13:5",
+          "question": "誰會完成拯救？",
+          "phrases": [
+            "他將**起來拯救**",
+            "他必**開始拯救**",
+            "他必**拯救**"
+          ],
+          "explanation": "《和合本修訂版》把動作的起點譯得最清楚。其餘兩譯也沒有說參孫會獨力完成。讀到第十六章結尾，記得回來核對使者起初怎樣界定這孩子的使命。[1][2][3][4][5]"
+        },
+        {
+          "ref": "13:23",
+          "question": "上主給他們的是甚麼？",
+          "phrases": [
+            "這個時候**告知**我們",
+            "這時也不會讓我們**聽到**",
+            "這個時候向我們**宣布**"
+          ],
+          "explanation": "原文最後一個動詞是「使我們聽見」。《和合本修訂版》把聽覺保留下來。丈夫的結論只提到看見，妻子還記得他們親耳聽過上主對未來的應許。[1][2][3][4]"
+        }
+      ]
+    },
+    "10378": {
+      "id": 10378,
+      "book": "士師記",
+      "day": 384,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "14",
+      "focus": [
+        "14:3",
+        "14:4",
+        "14:15"
+      ],
+      "themes": [
+        "上主的主權與人的責任",
+        "眼中的合宜"
+      ],
+      "history": [
+        "山地與亭拿、婚宴賭注",
+        "巴比倫祭典大道與伊什塔爾信仰"
+      ],
+      "arguments": [
+        "看見與隱瞞，兩次賦力，兩組三十人，新娘眼淚前的威嚇"
+      ],
+      "connections": [
+        "民 6:6–7",
+        "士 13、15、21:25"
+      ],
+      "debates": [
+        "14:4 主語、14:5 校勘推測和 14:15 日期異讀",
+        "不從設宴推斷喝酒"
+      ],
+      "applications": [
+        "謹慎處理片段錄音和求助者安全"
+      ],
+      "words": [
+        [
+          "יָשְׁרָה",
+          "yāšərâ",
+          "她合意",
+          "士 14:3",
+          "陰性單數動詞，跟着「在我眼中」。第 7 節跟女子交談以後，同一字根再出現。第一次是參孫說出自己的衡量，第二次由敘事者說出她在參孫眼中怎樣。[1][10]"
+        ],
+        [
+          "תֹאֲנָה",
+          "tōʾănâ",
+          "機會，由頭",
+          "士 14:4",
+          "這個名詞放在「他正在尋找」之前。剛聽過參孫指明要誰，現在又有人在尋找甚麼。句末才點明尋找機會的背景，非利士人正在轄制以色列。[1][11]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/322585/1629474/main-image",
+          "巴比倫人用於祭典大道的釉磚，藍綠底上有一頭向左行走的獅子。",
+          "巴比倫祭典大道的獅子｜約公元前 604–562 年",
+          "大都會藝術博物館 31.13.1 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/322585",
+          "館方指出，巴比倫人把獅子與他們所敬奉的伊什塔爾相聯，視這種圖案為道路的守護。這件後世釉磚來自巴比倫。亭拿故事中的獅子出現在葡萄園，經文把參孫徒手勝過獅子的力量歸於耶和華的靈。"
+        ]
+      ],
+      "sources": [
+        [
+          "Mechon Mamre · 士師記 14",
+          "https://mechon-mamre.org/p/pt/pt0714.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 14",
+          "https://www.bible.com/bible/312/JDG.14.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 14",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+14&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 14",
+          "https://www.bible.com/zh-TW/bible/40/JDG.14.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "John D. Currid · Judges",
+          "https://www.thegospelcoalition.org/commentary/judges/",
+          "TGC Bible Commentary",
+          "14:1–19，地勢、眼光、婚宴和賭注"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 21",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+21&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "NET Bible · Judges 14",
+          "https://bible.org/sites/bible.org/resources/netbible/jdg14_notes.htm",
+          "校勘註",
+          "14:3–5，註 6–10"
+        ],
+        [
+          "Enter the Bible · 參孫故事與早期士師的分別",
+          "https://enterthebible.org/passage/judges-131-1631-samson-against-the-philistines/",
+          "Luther Seminary · 經文研究"
+        ],
+        [
+          "民數記 6 · 和合本修訂版神版",
+          "https://www.biblegateway.com/passage/?search=%E6%B0%91%E6%95%B8%E8%A8%98+6&version=RCU17TS",
+          "經文對讀"
+        ],
+        [
+          "Bible Hub · 士 14:3 逐詞形態",
+          "https://biblehub.com/text/judges/14-3.htm",
+          "希伯來文"
+        ],
+        [
+          "Bible Hub · 士 14:4 逐詞形態",
+          "https://biblehub.com/text/judges/14-4.htm",
+          "希伯來文"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 15",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+15&version=RCU17TS",
+          "譯本及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "14:3",
+          "question": "誰的眼光成了尺度？",
+          "phrases": [
+            "**在我眼中**，就她合適",
+            "**我喜歡**她",
+            "**我看中**她"
+          ],
+          "explanation": "《中文標準譯本》保留眼睛的意象，《新譯本》用「看中」表達選擇，《和合本修訂版》讓人聽到感情。對照第 1、2 節的看見，再讀 21:25，更能聽見全書的回聲。[1][2][3][4][6]"
+        },
+        {
+          "ref": "14:4",
+          "question": "誰在尋找？",
+          "phrases": [
+            "**耶和華**在尋找時機",
+            "**他**在找機會",
+            "**他**正在找機會"
+          ],
+          "explanation": "原文用 הוּא（hûʾ，他），另兩譯把辨認主語留給讀者。若指參孫，就是他尋釁。前句已說此事出於耶和華，後句又提全民所受的轄制，故這裏較傾向《中文標準譯本》的理解。[1][2][3][4][5]"
+        },
+        {
+          "ref": "14:15",
+          "question": "恐嚇發生在哪一天？",
+          "phrases": [
+            "第**七**天",
+            "第**七**日",
+            "第**四**天"
+          ],
+          "explanation": "希伯來正文作第七日。《新譯本》採古譯本的第四日，易於接上第 14 節的三天無解。《和合本修訂版》在註腳保留這條線索。兩種讀法都把公布謎底放在第七日日落前。[1][2][3][4]"
+        }
+      ]
+    },
+    "10379": {
+      "id": 10379,
+      "book": "士師記",
+      "day": 385,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "15",
+      "focus": [
+        "15:11",
+        "15:16"
+      ],
+      "themes": [
+        "報復的循環",
+        "拯救者也需要得救"
+      ],
+      "history": [
+        "麥收與園地",
+        "利希、腮骨岡和呼求者的水泉"
+      ],
+      "arguments": [
+        "同一理由兩次回敬，三千人捆綁一人，勝利詩轉成求水的禱告"
+      ],
+      "connections": [
+        "士 3–4、13–14",
+        "出 17:1–7"
+      ],
+      "debates": [
+        "15:16 諧音和希臘譯法",
+        "賜水不能證成自判無罪"
+      ],
+      "applications": [
+        "更正失實言論，感恩中記得所欠的道歉"
+      ],
+      "words": [
+        [
+          "מֹשְׁלִים",
+          "mōšəlîm",
+          "正在管轄",
+          "士 15:11",
+          "陽性複數分詞，跟着「我們」再說出誰在統治。第十四章敘事者說的是「以色列」，現在落在猶大人口中，成了「我們」。這句話也解釋了他們為何帶着繩子來。[1][5][10]"
+        ],
+        [
+          "וַיִּצְמָא",
+          "wayyiṣmāʾ",
+          "他渴了",
+          "士 15:18",
+          "動詞後面緊跟「非常」，到禱告中，同一字根變成名詞「乾渴」。第 16 節他說自己殺了一千人，第 18 節他怕自己也要死。原文只隔了拋開腮骨和命名的短短一節。[1][11]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437549/795780/main-image",
+          "廣闊雲層下，日光照在道路兩旁的麥田上，路上有幾個細小人影。",
+          "《麥田》｜Jacob van Ruisdael，約 1670 年",
+          "大都會藝術博物館 14.40.623 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/437549",
+          "這幅荷蘭油畫讓我們看見大片農田和人在其中所佔的比例。把視線從路上的人移到兩旁的田地。若要交代士 15:5 的損失，除了麥子還得補上甚麼？"
+        ]
+      ],
+      "sources": [
+        [
+          "Mechon Mamre · 士師記 15",
+          "https://mechon-mamre.org/p/pt/pt0715.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 15",
+          "https://www.bible.com/bible/312/JDG.15.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 15",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+15&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 15",
+          "https://www.bible.com/zh-TW/bible/40/JDG.15.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 14",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+14&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "John D. Currid · Judges",
+          "https://www.thegospelcoalition.org/commentary/judges/",
+          "TGC Bible Commentary",
+          "15:4–20，收成、報復、地名"
+        ],
+        [
+          "Roger Ryan · Judges",
+          "https://www.sbl-site.org/wp-content/uploads/2025/01/SPP-Judges.pdf#page=127",
+          "Sheffield Phoenix Press，2007",
+          "頁 115，臨時取用的武器與諧音"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 3",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+3&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 4",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+4&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Bible Hub · 士 15:11 逐詞形態",
+          "https://biblehub.com/text/judges/15-11.htm",
+          "希伯來文"
+        ],
+        [
+          "Bible Hub · 士 15:18 逐詞形態",
+          "https://biblehub.com/text/judges/15-18.htm",
+          "希伯來文"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 13",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+13&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "出埃及記 17 · 和合本修訂版神版",
+          "https://www.biblegateway.com/passage/?search=%E5%87%BA%E5%9F%83%E5%8F%8A%E8%A8%98+17&version=RCU17TS",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "15:11",
+          "question": "猶大人把甚麼看成理所當然？",
+          "phrases": [
+            "非利士人**轄制著**我們",
+            "非利士人**轄制**我們",
+            "非利士人**統治**我們"
+          ],
+          "explanation": "三譯都用「你不知道嗎」一類反問。《新譯本》點出權力誰屬，另兩譯的「轄制」更容易讓人聽見壓力。猶大人認為，單憑這個現實，參孫就該明白他給他們帶來的麻煩。[1][2][3][4]"
+        },
+        {
+          "ref": "15:16",
+          "question": "甚麼東西堆起來了？",
+          "phrases": [
+            "橫尸**一堆堆**",
+            "**一堆又一堆**",
+            "殺人**成堆**"
+          ],
+          "explanation": "原文的驢和堆讀來同是 חֲמוֹר（ḥămôr）。《和合本修訂版》留下短促的重複，另兩譯說明堆在那裏的是人。修訂版註腳另列希臘譯本的「我把他們完全除掉」。文字的機巧和死亡的重量在此相遇。[1][2][3][4][6][7]"
+        }
+      ]
     }
   },
   "canonical": {
