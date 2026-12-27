@@ -127707,6 +127707,467 @@
           "explanation": "前兩譯跟原文保留父親的稱謂。《新譯本》點出受尊敬的指導角色。對照前半句捂嘴的命令，再留意他後來主動拿走了甚麼。[5][6][7][8]"
         }
       ]
+    },
+    "10382": {
+      "id": 10382,
+      "book": "士師記",
+      "day": 388,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "19",
+      "focus": [
+        "19:2",
+        "19:25",
+        "19:27"
+      ],
+      "themes": [
+        "接待與保護",
+        "性暴力與責任"
+      ],
+      "history": [
+        "妾的稱謂、城中廣場和款待",
+        "分送十二塊與召集"
+      ],
+      "arguments": [
+        "進門的人與被交出去的人，兩次抓住，手的位置與無人回答"
+      ],
+      "connections": [
+        "創 19:4–11",
+        "士 17、20–21"
+      ],
+      "debates": [
+        "19:2 不忠與惱怒，19:28 死亡時間與古譯補語",
+        "拒絕責怪受害人和強迫和解"
+      ],
+      "applications": [
+        "提供可安全等候及保有私隱的地方"
+      ],
+      "words": [
+        [
+          "וְיָדֶיהָ",
+          "wəyāḏeihā",
+          "而她的雙手",
+          "士 19:27",
+          "「手」用雙數形式，接「她的」。這個短句沒有描寫動作的動詞，只交代雙手的位置。作者讓讀者看見她在門檻上，沒有替她解釋當時的感受或意圖。[1][10]"
+        ],
+        [
+          "עֹנֶה",
+          "ʿōneh",
+          "回答的人",
+          "士 19:28",
+          "分詞前面加 אֵין（ʾên，沒有），合起來是「無人回答」。希伯來正文到此沒有交代她何時死亡。希臘譯本有明說她已死的讀法。《和合本修訂版》到第 29 節用「屍身」，下一章丈夫另有一番陳述。要把這幾處分開讀。[1][3][6][9][11]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/446124/2530462/main-image",
+          "石灰岩門柱橫放，表面有層層雕刻的裝飾紋樣。",
+          "門柱｜埃及薩卡拉，公元六至七世紀",
+          "大都會藝術博物館 10.175.75 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/446124",
+          "這是較晚期修院遺址的門柱，原在門側。第 27 節所說的門檻則在腳下。把視線從門邊移低，才會留意到敘事者最後寫下的雙手。"
+        ]
+      ],
+      "sources": [
+        [
+          "Mechon Mamre · 士師記 19",
+          "https://mechon-mamre.org/p/pt/pt0719.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 19",
+          "https://www.bible.com/bible/312/JDG.19.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 19",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+19&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 19",
+          "https://www.bible.com/zh-TW/bible/40/JDG.19.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 17",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+17&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Roger Ryan · Judges",
+          "https://www.sbl-site.org/wp-content/uploads/2025/01/SPP-Judges.pdf",
+          "Sheffield Phoenix Press，2007",
+          "士 19:1–3、27–28，身分與古譯本，尤見頁 147"
+        ],
+        [
+          "John D. Currid · Judges",
+          "https://www.thegospelcoalition.org/commentary/judges/",
+          "TGC Bible Commentary",
+          "19:3–25，款待、所多瑪和眼中的善"
+        ],
+        [
+          "創世記 19 · 和合本修訂版神版",
+          "https://www.biblegateway.com/passage/?search=%E5%89%B5%E4%B8%96%E8%A8%98+19&version=RCU17TS",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 20",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+20&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Bible Hub · 士 19:27 逐詞形態",
+          "https://biblehub.com/text/judges/19-27.htm",
+          "希伯來文"
+        ],
+        [
+          "Bible Hub · 士 19:28 逐詞形態",
+          "https://biblehub.com/text/judges/19-28.htm",
+          "希伯來文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "19:2",
+          "question": "她為何離開？",
+          "phrases": [
+            "**厭惡**他",
+            "對丈夫**生氣**",
+            "**背夫行淫**"
+          ],
+          "explanation": "馬所拉文本的 וַתִּזְנֶה（wattizneh）通常指性方面的不忠。《新譯本》採這條線索。《中文標準譯本》的旁註提到希臘譯本的惱怒，《和合本修訂版》正文採生氣，旁註另列不忠。這項差異值得交代，暴力的責任卻沒有因此轉到她身上。[1][2][3][4][6]"
+        },
+        {
+          "ref": "19:25",
+          "question": "哪個譯法直接說明這是暴力？",
+          "phrases": [
+            "他們與她**交合**",
+            "他們**強姦**了她",
+            "他們就與她**交合**"
+          ],
+          "explanation": "原文用「認識」婉指性行為。前有強行交出，後有整夜凌辱，沒有同意的餘地。《和合本修訂版》將上下文的強迫直接譯出。另兩譯也要連前後句讀。[1][2][3][4][7]"
+        },
+        {
+          "ref": "19:27",
+          "question": "清早開門的人被怎樣稱呼？",
+          "phrases": [
+            "她**丈夫**",
+            "她的**主人**",
+            "她的**主人**"
+          ],
+          "explanation": "אֲדֹנֶיהָ（ʾăḏōneyhā）直譯是她的主人。《中文標準譯本》按親屬關係稱呼他。另兩譯跟第 3 節的「丈夫」形成落差，叫人再看這個能決定她去留的人怎樣運用權力。[1][2][3][4]"
+        }
+      ]
+    },
+    "10383": {
+      "id": 10383,
+      "book": "士師記",
+      "day": 389,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "20",
+      "focus": [
+        "20:8",
+        "20:23"
+      ],
+      "themes": [
+        "群體合一與公義",
+        "求問與界線"
+      ],
+      "history": [
+        "米斯巴、伯特利與臨門巖",
+        "調糧及機弦甩石"
+      ],
+      "arguments": [
+        "一人作證，三次如同一人，三問兩敗，兩段同一戰事和城鎮被毀"
+      ],
+      "connections": [
+        "士 1、3、19、21",
+        "申 19:15–21"
+      ],
+      "debates": [
+        "區分敘述、證詞和推斷",
+        "人數差異不強解，得勝應許不等於焚城命令"
+      ],
+      "applications": [
+        "會議列明保護與跟進，留意私隱"
+      ],
+      "words": [
+        [
+          "כְּאִישׁ",
+          "kəʾîš",
+          "如同一個人",
+          "士 20:8",
+          "開頭的 כְּ 表示「像」，後接名詞「人」，再接 אֶחָד（ʾeḥāḏ，一）。第 1、8、11 節三次用這個組合，先一同聚集，再一同起立，最後一同進攻。每讀一次，行動便向前走了一步。[1][11]"
+        ],
+        [
+          "אָחִי",
+          "ʾāḥî",
+          "我的弟兄",
+          "士 20:23",
+          "「弟兄」加第一人稱單數詞尾。前面問「我可再去嗎」，也是單數。眾人如同一人，這時甚至用一個人的口吻說話。對面這支軍隊也就成了自己的弟兄。[1][12]"
+        ]
+      ],
+      "images": [
+        [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tentenkampen_van_de_twaalf_stammen_van_Isra%C3%ABl_opgesteld_rondom_het_tabernakel%2C_RP-P-OB-44.161.jpg/960px-Tentenkampen_van_de_twaalf_stammen_van_Isra%C3%ABl_opgesteld_rondom_het_tabernakel%2C_RP-P-OB-44.161.jpg",
+          "版畫中央是會幕，十二支派的帳幕按組排列在四周。",
+          "十二支派環繞會幕｜佚名，據 Jan Luyken 作品，1683–1762 年",
+          "荷蘭國家博物館 RP-P-OB-44.161 · Wikimedia Commons · CC0",
+          "https://commons.wikimedia.org/wiki/File%3ATentenkampen_van_de_twaalf_stammen_van_Isra%C3%ABl_opgesteld_rondom_het_tabernakel%2C_RP-P-OB-44.161.jpg",
+          "這幅後世蝕刻版畫想像曠野安營的秩序。今天讀到的米斯巴集會另有地點和目的。畫面四周的支派若有一個被排除在外，還能怎樣說全以色列如同一人？"
+        ]
+      ],
+      "sources": [
+        [
+          "Mechon Mamre · 士師記 20",
+          "https://mechon-mamre.org/p/pt/pt0720.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 20",
+          "https://www.bible.com/bible/312/JDG.20.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 20",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+20&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 20",
+          "https://www.bible.com/zh-TW/bible/40/JDG.20.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "USCCB · Judges 20",
+          "https://bible.usccb.org/bible/judges/20",
+          "經文及註釋",
+          "20:1、16、18、29–48，支派地理與兩段戰事敘述"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 19",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+19&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Roger Ryan · Judges",
+          "https://www.sbl-site.org/wp-content/uploads/2025/01/SPP-Judges.pdf",
+          "Sheffield Phoenix Press，2007",
+          "頁 153，利未人選擇性的證詞"
+        ],
+        [
+          "John D. Currid · Judges",
+          "https://www.thegospelcoalition.org/commentary/judges/",
+          "TGC Bible Commentary",
+          "20:8–35，調動、三次求問與伏兵"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 3",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+3&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 1",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+1&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Bible Hub · 士 20:8 希伯來文逐詞分析",
+          "https://biblehub.com/interlinear/judges/20-8.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 士 20:23 希伯來文逐詞分析",
+          "https://biblehub.com/interlinear/judges/20-23.htm",
+          "原文工具"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 21",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+21&version=RCU17TS",
+          "譯本及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "20:8",
+          "question": "大家在哪一刻成為一人？",
+          "phrases": [
+            "全體民眾起來**如同一人**",
+            "眾百姓都起來**如同一人**",
+            "眾人都起來**如同一人**"
+          ],
+          "explanation": "三譯都保留這個比喻。那位丈夫剛請大家提出建議，回應卻是人人表明不回家。讀者看到共同決心形成，沒有讀到誰追問丈夫當晚怎樣保護他的妾。[1][2][3][4]"
+        },
+        {
+          "ref": "20:23",
+          "question": "「我」是誰？",
+          "phrases": [
+            "**我們的兄弟**便雅憫人",
+            "**我弟兄**便雅憫人",
+            "**我們的兄弟**便雅憫人"
+          ],
+          "explanation": "《和合本修訂版》保留單數，另兩譯點明是整個群體。第 13 節已從便雅憫那邊說起弟兄，如今要出兵的人也親口承認這重關係。[1][2][3][4]"
+        }
+      ]
+    },
+    "10384": {
+      "id": 10384,
+      "book": "士師記",
+      "day": 390,
+      "kind": "逐段研讀",
+      "revision": 3,
+      "range": "21",
+      "focus": [
+        "21:15",
+        "21:23",
+        "21:25"
+      ],
+      "themes": [
+        "誓言和良善",
+        "群體延續與女子的意願"
+      ],
+      "history": [
+        "雅比、示羅和年度節期",
+        "祭典舞者的圖像限制"
+      ],
+      "arguments": [
+        "兩誓、兩次憐憫、兩批被奪去的女子，父兄的豁免與誰能回家"
+      ],
+      "connections": [
+        "士 11、14、17、19–20",
+        "申 12:8–12"
+      ],
+      "debates": [
+        "區別上主使支派有缺口和長老指令",
+        "節期擇偶推測不能代替同意"
+      ],
+      "applications": [
+        "家庭重聚保留缺席自由"
+      ],
+      "words": [
+        [
+          "וַיִּבְכּוּ",
+          "wayyiḇkû",
+          "他們哭了",
+          "士 21:2",
+          "複數動詞後再接同根名詞 בְּכִי（bəḵî，哭泣）和「大」。聲音之大，讀者幾乎聽得見。到第 3 節，他們親口說出哀哭的原因。再讀第 6、15 節，留意他們的憐憫朝着哪一方。[1][9]"
+        ],
+        [
+          "הַיָּשָׁר",
+          "hayyāšār",
+          "那被看作正的事",
+          "士 21:25",
+          "形容詞加冠詞，當名詞用。接着的「在他眼中」指出誰作判斷。這個字跟 14:3 參孫眼中合意的「合意」同根。從一宗婚事讀到整個支派的婚事，誰的眼光算數？[1][10][11]"
+        ]
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/549205/2474642/main-image",
+          "彩繪石灰岩浮雕殘片，數人舉手，其中一人拿着長方形樂器。",
+          "《持樂器的舞者》｜埃及阿瑪爾納時期，約公元前 1347–1330 年",
+          "大都會藝術博物館 1985.328.11 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/549205",
+          "館方把這場面放在古埃及王室隊伍抵達神廟的背景中，屬當地祭典圖像。士師記寫的是示羅敬拜耶和華的節期，沒有指明使用哪種樂器。請留意，這次誰把歡慶的日子變成埋伏的機會。"
+        ]
+      ],
+      "sources": [
+        [
+          "Mechon Mamre · 士師記 21",
+          "https://mechon-mamre.org/p/pt/pt0721.htm",
+          "馬所拉文本"
+        ],
+        [
+          "《中文標準譯本》繁體 · 士 21",
+          "https://www.bible.com/bible/312/JDG.21.CSBT",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 21",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+21&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《新譯本》繁體 · 士 21",
+          "https://www.bible.com/zh-TW/bible/40/JDG.21.CNV",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 20",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+20&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "John D. Currid · Judges",
+          "https://www.thegospelcoalition.org/commentary/judges/",
+          "TGC Bible Commentary",
+          "21:1–24，兩個誓言及擄人"
+        ],
+        [
+          "Roger Ryan · Judges",
+          "https://www.sbl-site.org/wp-content/uploads/2025/01/SPP-Judges.pdf",
+          "Sheffield Phoenix Press，2007",
+          "士 21:19–23，示羅節期與擇偶習俗的推測"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 17",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+17&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "Bible Hub · 士 21:2 希伯來文逐詞分析",
+          "https://biblehub.com/interlinear/judges/21-2.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 士 21:25 逐詞形態",
+          "https://biblehub.com/text/judges/21-25.htm",
+          "希伯來文"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 14",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+14&version=RCU17TS",
+          "譯本及旁註"
+        ],
+        [
+          "《和合本修訂版》繁體神版 · 士 11",
+          "https://www.biblegateway.com/passage/?search=%E5%A3%AB%E5%B8%AB%E8%A8%98+11&version=RCU17TS",
+          "譯本及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "21:15",
+          "question": "憐憫落在誰身上？",
+          "phrases": [
+            "為便雅憫人**難過**",
+            "**憐憫**便雅憫人",
+            "為便雅憫人**難過**"
+          ],
+          "explanation": "原文 נִחָם（niḥām）在第 6、15 節兩次出現。「難過」讀出傷痛，「憐憫」讀出他們牽掛誰。這一次他們中間已經有四百個失去家園的女子，經文仍只指名便雅憫。[1][2][3][4]"
+        },
+        {
+          "ref": "21:23",
+          "question": "長老的計劃實行時，作者用了甚麼字？",
+          "phrases": [
+            "**搶奪**的跳舞女子",
+            "跳舞女子中**搶來**的",
+            "**強搶**她們作妻子"
+          ],
+          "explanation": "第 21 節吩咐人伺機搶走女子，第 23 節敘述結果時改用 גָּזָלוּ（gāzālû，他們搶奪了）。三譯都沒有讓「娶妻」遮去這個動作。下一句便開始講述男人如何回到自己的地方。[1][2][3][4][7]"
+        },
+        {
+          "ref": "21:25",
+          "question": "由誰判定對錯？",
+          "phrases": [
+            "自己**眼中看為正**的事",
+            "自己**眼中看為對**的去做",
+            "自己**看為對**的事"
+          ],
+          "explanation": "前兩譯保留眼睛的意象。三譯都以「各人」作主語。剛才作決定的包括會眾和長老。一群人同意的事，原來也可以只是自己看為對的事。[1][2][3][4]"
+        }
+      ]
     }
   },
   "canonical": {
