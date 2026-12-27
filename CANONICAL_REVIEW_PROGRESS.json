@@ -3404,11 +3404,11 @@
           "id": 10123,
           "book": "雅各書",
           "range": "2:14–26",
-          "revision": 6,
-          "fingerprint": "25d37834f0ff932b17f4aa2753a5e0879a13b3131d95acafff4cee0698d0d82f",
+          "revision": 7,
+          "fingerprint": "200f77dc26a2482527066c98390a693b1258353df6905ddc1f174d6ed55192db",
           "minutes": 35,
           "focus": "話語能否供給今天所需。",
-          "reading": "看見餓和實際給予，留意第 16 節人稱。",
+          "reading": "看見餓和實際給予，留意第 16 節人稱。 以弗 2:8–10 分清稱義的根據與活的信心所結的果子，保留雅 2:24 的語氣。",
           "observation": "問題後有選看提示",
           "religion": "林布蘭蝕刻 29.107.26 與第 251 日重圖，預留互讀。",
           "comparison": [
@@ -4816,11 +4816,11 @@
           "id": 10170,
           "book": "出埃及記",
           "range": "14",
-          "revision": 5,
-          "fingerprint": "fbcaf672c059292f8dfea2069e90da906358d4835b0116086844a3c0d9012e1e",
+          "revision": 6,
+          "fingerprint": "dae6749abe703fd3410692a383cee8ed1920602613d8d3dda882375ec983c35b",
           "minutes": 35,
           "focus": "站穩和前進各有說話者，信服在敘事末尾。",
-          "reading": "20–25 節並讀夜、風向及車輪。",
+          "reading": "20–25 節並讀夜、風向及車輪。 東風是出 14:21 明寫的途徑，經文同時指出行動的主體。",
           "observation": "問題後有選看提示",
           "religion": "雙馬圖板 17.194.2297 是園地場景。",
           "comparison": [
@@ -5231,11 +5231,11 @@
           "id": 10184,
           "book": "出埃及記",
           "range": "18",
-          "revision": 5,
-          "fingerprint": "b7a83342f5d642b76c6a05956ead87a1f27243007174e43cb4ce2c9763ffbbaf",
+          "revision": 6,
+          "fingerprint": "761e545d84556a708ce1ddec21f58bb062f04c268a4f565a79d602602cf17950",
           "minutes": 36,
           "focus": "從摩西坐着到百姓站一整天，分擔要顧及聽訟公義。",
-          "reading": "追蹤誰在聽。第 22、26 節比較建議和執行。",
+          "reading": "追蹤誰在聽。第 22、26 節比較建議和執行。 分清葉特羅的比較用語、他的經歷和以色列對獨一上帝的宣認。",
           "observation": "問題後有選看提示",
           "religion": "古亞述泥版 66.245.20a 為商站文書。葉特羅稱頌依其口吻。",
           "comparison": [
@@ -11714,6 +11714,36 @@
             "field": "sections.1.1",
             "reason": "區別馬可結尾的校勘與被釘者身體復活的見證。",
             "fingerprint": "22d3638e85e341c87ef987251b00976432e1903adc8c32aa78775a7febcbf642"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "build": "627894e25eea2f78",
+        "changes": [
+          {
+            "day": 124,
+            "id": 10123,
+            "revision": 7,
+            "field": "study.6",
+            "reason": "以弗 2:8–10 分清稱義的根據與活的信心所結的果子，保留雅 2:24 的語氣。",
+            "fingerprint": "200f77dc26a2482527066c98390a693b1258353df6905ddc1f174d6ed55192db"
+          },
+          {
+            "day": 171,
+            "id": 10170,
+            "revision": 6,
+            "field": "sections.2.1",
+            "reason": "東風是出 14:21 明寫的途徑，經文同時指出行動的主體。",
+            "fingerprint": "dae6749abe703fd3410692a383cee8ed1920602613d8d3dda882375ec983c35b"
+          },
+          {
+            "day": 185,
+            "id": 10184,
+            "revision": 6,
+            "field": "sections.0.3",
+            "reason": "分清葉特羅的比較用語、他的經歷和以色列對獨一上帝的宣認。",
+            "fingerprint": "761e545d84556a708ce1ddec21f58bb062f04c268a4f565a79d602602cf17950"
           }
         ]
       }
