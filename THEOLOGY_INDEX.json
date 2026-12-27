@@ -130621,6 +130621,400 @@
       ],
       "faith": "承認聖靈感孕及童貞女生子，區分亞哈斯時代的預兆、古譯及馬太明言。拯救出於基督，沒有把隱瞞傷害說成義。",
       "range": "1:18–25"
+    },
+    "10395": {
+      "id": 10395,
+      "day": 401,
+      "book": "馬太福音",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "μάγοι",
+          "magoi",
+          "博學之士",
+          "太 2:1",
+          "這個複數稱謂可以用於通曉星象的人。第 2 節他們自己說看見了星，卻沒有說來自哪個國家，也沒有自稱為王。馬太記述上帝怎樣引領這批人找到耶穌，沒有教導門徒以觀星決定人生。[4][11]"
+        ],
+        [
+          "προσκυνήσω ／ προσεκύνησαν",
+          "proskynēsō ／ prosekynēsan",
+          "我也可以去拜 ／ 他們拜了",
+          "太 2:8、11",
+          "第 2 節遠客先用 προσκυνῆσαι（proskynēsai）說明來意。第 8 節希律在說明目的的句子裏，用第一人稱單數說自己也要拜。到第 11 節，敘述者才用第三人稱複數記下一件做了的事。誰真的拜了，讀者要跟到屋裏才看得見。[12][13][14]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》 · 馬太福音 2 章",
+          "https://www.bible.com/zh-TW/bible/312/MAT.2.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 馬太福音 2 章",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》 · 馬太福音 2 章",
+          "https://www.bible.com/zh-TW/bible/40/MAT.2.CNV",
+          "經文及旁註"
+        ],
+        [
+          "NET Bible · 太 2:1–12，希律、星象、朝拜與禮物",
+          "https://www.biblegateway.com/passage/?search=Matthew+2&version=NET",
+          "翻譯及文本註釋"
+        ],
+        [
+          "大都會藝術博物館 · The Adoration of the Magi，人物與尺寸",
+          "https://www.metmuseum.org/art/collection/search/459133",
+          "館藏解說"
+        ],
+        [
+          "Bible Hub · 彌 5:2，伯利恆的大小",
+          "https://biblehub.com/text/micah/5-2.htm",
+          "原文工具"
+        ],
+        [
+          "J. Richard Middleton · Herod as Pharaoh? Jesus as David?，太 2 與出埃及、大衛和先知的關係",
+          "https://jrichardmiddleton.com/wp-content/uploads/2020/12/middleton-herod-as-pharaoh-jesus-as-david-ibr-paper-dec-1-2020-1.pdf",
+          "聖經研究學會會議論文"
+        ],
+        [
+          "Bible Hub · 太 2:6 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/2-6.htm",
+          "原文工具"
+        ],
+        [
+          "Swete 編《七十士譯本》撒下 5:2，牧養的動詞與受詞",
+          "https://biblehub.com/sepd/2_samuel/5.htm",
+          "古譯本"
+        ],
+        [
+          "《和合本修訂版》彌 5:2–4，掌權者與牧養",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "Bible Hub · 太 2:1 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/2-1.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 太 2:2 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/2-2.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 太 2:8 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/2-8.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 太 2:11 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/2-11.htm",
+          "原文工具"
+        ],
+        [
+          "MorphGNT · SBL 希臘文新約，馬太福音全卷。首欄為卷、章、節，各兩位數",
+          "https://github.com/morphgnt/sblgnt/blob/master/61-Mt-morphgnt.txt",
+          "希臘文底本及詞形"
+        ],
+        [
+          "Bible Hub · 太 2:12 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/2-12.htm",
+          "原文工具"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:1",
+          "question": "怎樣稱呼從東方來的人？",
+          "phrases": [
+            "有幾個**博士**從東方來到耶路撒冷",
+            "有幾個**博學之士**從東方來到耶路撒冷",
+            "有幾個**星象家**從東方來到耶路撒冷"
+          ],
+          "explanation": "《和合本修訂版》把「星象家」列在旁註，《新譯本》放在正文，旁註另有「智者」。這樣譯，下一節的星便很容易跟他們的專長連在一起。「博士」也要放回這個古代處境去讀。[1][2][3][4]"
+        },
+        {
+          "ref": "2:2",
+          "question": "他們說的是方向，還是星升起的時候？",
+          "phrases": [
+            "在**東方**看見了他的星",
+            "在**東方**看見他的星",
+            "看見他的星**出現**"
+          ],
+          "explanation": "第 1 節的 ἀπὸ ἀνατολῶν（apo anatolōn，從東方）用複數。第 2、9 節的 ἐν τῇ ἀνατολῇ（en tē anatolē）轉用單數，也可指星升起之時。《新譯本》使人留意星何時出現，正是希律接着查問的事。兩種譯法都不足以重畫他們的整條路線。[4][12][15]"
+        },
+        {
+          "ref": "2:6",
+          "question": "伯利恆跟誰相比？",
+          "phrases": [
+            "在猶大的**首要城鄉**中",
+            "在猶大**諸城**中",
+            "在猶大的**領袖**中"
+          ],
+          "explanation": "ἡγεμόσιν（hēgemosin）指領袖，《中文標準譯本》旁註作「總督」。譯成城鄉，便於聯想到領袖所代表的地方。《新譯本》保留「領袖」，讀者會聽見下半句又有一位「領袖」出來。原文兩個詞的形式不同，後面那位領袖的職責是牧養。[1][8]"
+        },
+        {
+          "ref": "2:11",
+          "question": "他們向誰俯伏？",
+          "phrases": [
+            "俯伏拜**那孩子**",
+            "俯伏拜**那小孩子**",
+            "俯伏拜**他**"
+          ],
+          "explanation": "經文讓人同時看見孩子和母親。接着用一個陽性單數代詞指向受拜的那一位。《新譯本》保留代詞，另外兩譯直接說明是孩子。從第一個問題到打開寶盒，他們來找的王終於就在眼前。[14]"
+        }
+      ],
+      "focus": "兩次說要去拜",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/459133/2136417/main-image",
+          "金色背景前，一人跪在孩子面前獻禮，左下角還有幾個身形較小的人",
+          "〈博學之士朝拜〉，意大利那不勒斯，喬托的追隨者，約 1340–1343 年，金底木板蛋彩畫",
+          "大都會藝術博物館 1975.1.9 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/459133",
+          "先看門口的孩子，再看左邊眾人的衣飾和身量。館方指出，畫家按當時的繪畫傳統，用大小區分人物。經文用甚麼動作讓我們認出，來訪的人尊誰為王？"
+        ]
+      ],
+      "themes": [
+        "誰是王",
+        "從敬拜到聽命",
+        "王的牧養責任"
+      ],
+      "history": [
+        "羅馬支持的希律與權力威脅",
+        "古代星象知識和禮物"
+      ],
+      "arguments": [
+        "三處下拜動詞的目的和實現",
+        "城與領袖、牧養與情報收集",
+        "回鄉者及離鄉者的三次離去"
+      ],
+      "connections": [
+        "彌 5:2、4（希伯來本 5:1、3）與撒下 5:2",
+        "太 2:12–16"
+      ],
+      "debates": [
+        "東方與星升起",
+        "人數和身分不從圖畫推定",
+        "不可猜測全城動機"
+      ],
+      "applications": [
+        "崇拜後回到工作的抉擇",
+        "如實確認收貨紀錄"
+      ],
+      "faith": "基督是受敬拜的王。經文沒有教人觀星作決定，不以族群定罪，也不怪責拒絕報信的人。",
+      "range": "2:1–12"
+    },
+    "10396": {
+      "id": 10396,
+      "day": 402,
+      "book": "馬太福音",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "ἵνα πληρωθῇ ／ τότε ἐπληρώθη",
+          "hina plērōthē ／ tote eplērōthē",
+          "為要應驗 ／ 那時應驗了",
+          "太 2:15、17",
+          "第 15 節用 ἵνα 引出應驗，第 17 節卻由表示時間的 τότε（那時）開始，動詞換成直說語氣。到第 23 節，再用 ὅπως（hopōs，為要）引出應驗。這個差別不能解答苦難的一切疑問，卻足以叫人停一停。馬太沒有寫希律為了成就上帝的旨意才殺人。[16][17][18]"
+        ],
+        [
+          "οὐκ ἤθελεν παρακληθῆναι",
+          "ouk ēthelen paraklēthēnai",
+          "她不肯受安慰",
+          "太 2:18",
+          "「受安慰」是被動的不定詞，跟在「不願意」後面。下半句接上 ὅτι（hoti，因為）。先知讓人聽見拉結不接受安慰的理由。若只讀上半句便去勸她，連她為甚麼哭也還沒有聽完。[11][19]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》 · 馬太福音 2 章",
+          "https://www.bible.com/zh-TW/bible/312/MAT.2.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 馬太福音 2 章",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》 · 馬太福音 2 章",
+          "https://www.bible.com/zh-TW/bible/40/MAT.2.CNV",
+          "經文及旁註"
+        ],
+        [
+          "MorphGNT · SBL 希臘文新約，馬太福音全卷。首欄為卷、章、節，各兩位數",
+          "https://github.com/morphgnt/sblgnt/blob/master/61-Mt-morphgnt.txt",
+          "希臘文底本及詞形"
+        ],
+        [
+          "《和合本修訂版》何 11:1–4，年幼的以色列",
+          "https://www.bible.com/zh-TW/bible/2625/HOS.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "Douglas Sean O’Donnell · Matthew，按章節研讀耶穌的身分與使命",
+          "https://www.thegospelcoalition.org/commentary/matthew/",
+          "福音派註釋"
+        ],
+        [
+          "Bible Hub · 何 11:1，我的兒子",
+          "https://biblehub.com/text/hosea/11-1.htm",
+          "原文工具"
+        ],
+        [
+          "Swete 編《七十士譯本》何 11:1，複數的兒女",
+          "https://biblehub.com/sepd/hosea/11.htm",
+          "古譯本"
+        ],
+        [
+          "NET Bible · 太 2:13–23，抄本、分治及拿撒勒人的解釋",
+          "https://www.biblegateway.com/passage/?search=Matthew+2&version=NET",
+          "翻譯及文本註釋"
+        ],
+        [
+          "《和合本修訂版》耶 40:1，在拉瑪的被擄者",
+          "https://www.bible.com/zh-TW/bible/2625/JER.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "Bible Hub · 耶 31:15，拉結不肯受安慰",
+          "https://biblehub.com/text/jeremiah/31-15.htm",
+          "原文工具"
+        ],
+        [
+          "Carolyn J. Sharp · Commentary on Jeremiah 31:15–17，拉瑪與流亡的記憶",
+          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/the-holy-innocents/commentary-on-jeremiah-3115-17",
+          "路德神學院"
+        ],
+        [
+          "Swete 編《七十士譯本》出 4:19，回埃及的吩咐",
+          "https://biblehub.com/sepd/exodus/4.htm",
+          "古譯本"
+        ],
+        [
+          "J. Richard Middleton · Herod as Pharaoh? Jesus as David?，太 2 與出埃及、大衛和先知的關係",
+          "https://jrichardmiddleton.com/wp-content/uploads/2020/12/middleton-herod-as-pharaoh-jesus-as-david-ibr-paper-dec-1-2020-1.pdf",
+          "聖經研究學會會議論文"
+        ],
+        [
+          "《和合本修訂版》出 1:15–22，法老的命令",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "Bible Hub · 太 2:15 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/2-15.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 太 2:17 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/2-17.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 太 2:23 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/2-23.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 太 2:18 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/2-18.htm",
+          "原文工具"
+        ],
+        [
+          "Bible Hub · 賽 11:1，耶西的根與枝子",
+          "https://biblehub.com/text/isaiah/11-1.htm",
+          "原文工具"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:13",
+          "question": "讀到哪裏，會先停一停？",
+          "phrases": [
+            "**起來，**帶著孩子和他的母親逃往埃及",
+            "**起來！**帶着小孩子和他母親逃往埃及",
+            "**起來，**帶著孩子和他母親逃到埃及去"
+          ],
+          "explanation": "《和合本修訂版》用感歎號把「起來」單獨讀出。原文的 ἐγερθείς（egertheis，起身）是分詞，接着才是帶走、逃跑的命令。急迫感還來自下文，約瑟連夜就走了。[1][2][3][4]"
+        },
+        {
+          "ref": "2:17",
+          "question": "怎樣引入耶利米的話？",
+          "phrases": [
+            "**這就應驗了**藉著先知耶利米所說的話",
+            "**這就應驗了**耶利米先知所說的話",
+            "**這就應驗了**耶利米先知所說的"
+          ],
+          "explanation": "三譯都用「這就」。把第 15 節的「為要」或「為的是要」讀出來，再讀這一句，便能聽出兩種接法。第 16 節已交代希律的憤怒與命令，第 17 節引我們去聽受害一方的哭聲。[16][17]"
+        },
+        {
+          "ref": "2:18",
+          "question": "哪幾個字說出她為甚麼哭？",
+          "phrases": [
+            "因為他們**不在了**",
+            "因為他們**都不在了**",
+            "因為他們**都不在了**"
+          ],
+          "explanation": "《中文標準譯本》旁註提到，有古抄本在前半節把「哀哭」寫成「悲嘆和哀哭」。差異在形容哭聲的詞，三譯都讓句子停在失去的事實上。希臘文末尾是現在式，所愛的人此刻仍不在身旁。[1][9][19]"
+        },
+        {
+          "ref": "2:23",
+          "question": "這次提到多少位先知？",
+          "phrases": [
+            "藉著**先知們**所說的話",
+            "**先知**所說的話",
+            "**先知**所說的"
+          ],
+          "explanation": "中文「先知」可以兼指一位或多位。《中文標準譯本》把複數譯出來。第 17 節點名耶利米，這一節既用複數，也沒有列出書名。讀到「拿撒勒人」便要小心查考出處。[18]"
+        }
+      ],
+      "focus": "伯利恆仍有哭聲",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/373941/767613/main-image",
+          "一人牽着坐騎前行，女子懷抱孩子，頭頂上方有一圈帶翅膀的臉",
+          "Stefano della Bella〈逃往埃及〉，約 1641 年，蝕刻版畫，四個版次中的第一版",
+          "大都會藝術博物館 66.634.1 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/373941",
+          "畫家讓我們看見路上的一家人，還畫出了坐騎。回頭讀第 14 節，馬太寫下哪一個時間細節？若只憑這幅畫來講故事，第 16–18 節哪些人的遭遇就聽不到了？"
+        ]
+      ],
+      "themes": [
+        "上帝的兒子與以色列",
+        "哀歌與應驗",
+        "權力與受害者"
+      ],
+      "history": [
+        "希律死後猶太與加利利分治",
+        "拉瑪與流亡"
+      ],
+      "arguments": [
+        "被召離開埃及的兒子對照希伯來及希臘譯本",
+        "摩西與約瑟的相反路向",
+        "15、17、23 引文引入句的差別"
+      ],
+      "connections": [
+        "何 11:1／耶 31:15–17、40:1",
+        "出 1:22、4:19／賽 11:1",
+        "太 2:6、12、3:1–2"
+      ],
+      "debates": [
+        "拿撒勒人與枝子、受輕看的解釋均未可確定",
+        "應驗的措辭與苦難的原因"
+      ],
+      "applications": [
+        "感恩與喪親同時在教會出現",
+        "讓代禱可以停在哀求"
+      ],
+      "faith": "耶穌重走以色列的路。希律對屠殺負責，不能由應驗推出暴行必要或受害者信心不足。",
+      "range": "2:13–23"
     }
   },
   "canonical": {
