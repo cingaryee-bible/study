@@ -10420,11 +10420,11 @@
           "id": 10344,
           "book": "申命記",
           "range": "32",
-          "revision": 5,
-          "fingerprint": "5348ae1bb8776942fb61088f3e95ac123930792256bc10c15efb773d378db983",
+          "revision": 6,
+          "fingerprint": "17ec954da2a82785fdc8a02ac07a9c423de19c0505f5b3bd864aa2910012f0da",
           "minutes": 44,
           "focus": "生養人的磐石與指證百姓的歌。",
-          "reading": "第 18、35、43 節可停。",
+          "reading": "第 18、35、43 節可停。 將申 32:8 的天上群體異讀帶回第 39 節獨一上帝的宣告。",
           "observation": "問題後有選看提示",
           "religion": "祭祀對象按詩的指控辨識。",
           "comparison": [
@@ -10776,11 +10776,11 @@
           "id": 10354,
           "book": "約書亞記",
           "range": "10",
-          "revision": 5,
-          "fingerprint": "c83e15a79ea743dffd1f9589a12bba862b8739b18a51fe3f8188f3d34ba06531",
+          "revision": 6,
+          "fingerprint": "d50ac0247ea2ab7b2ea5eb57dba7fa53d74fcc596748d48ae05b7e1314fe3788",
           "minutes": 40,
           "focus": "兩次求援，夜路在長日以前。基色王敗不代表城已得。",
-          "reading": "看誰發出求援，誰聽。兩次回吉甲與希臘本省略分讀。",
+          "reading": "看誰發出求援，誰聽。兩次回吉甲與希臘本省略分讀。 在日月停駐的不同解釋之間，保留神蹟的可能及經文對垂聽的確信。",
           "observation": "問題後有選看提示",
           "religion": "John Martin 以天空為主的藝術想像。",
           "comparison": [
@@ -11766,6 +11766,28 @@
             "field": "study.2",
             "reason": "並讀來 9:15，區別窮人所獻的祭物與基督為前約過犯捨命。",
             "fingerprint": "35d5aefc2cddd31dcad225575d44faeff8f2af8ab3b2c30d774734bc5493fe3d"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "build": "bcb2033526f29240",
+        "changes": [
+          {
+            "day": 348,
+            "id": 10344,
+            "revision": 6,
+            "field": "sections.0.3",
+            "reason": "將申 32:8 的天上群體異讀帶回第 39 節獨一上帝的宣告。",
+            "fingerprint": "17ec954da2a82785fdc8a02ac07a9c423de19c0505f5b3bd864aa2910012f0da"
+          },
+          {
+            "day": 359,
+            "id": 10354,
+            "revision": 6,
+            "field": "sections.1.4",
+            "reason": "在日月停駐的不同解釋之間，保留神蹟的可能及經文對垂聽的確信。",
+            "fingerprint": "d50ac0247ea2ab7b2ea5eb57dba7fa53d74fcc596748d48ae05b7e1314fe3788"
           }
         ]
       }
