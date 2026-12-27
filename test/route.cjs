@@ -61,6 +61,17 @@ for(const [i,l] of all.entries()){
    assert(full.sources[n-1],'caption source '+n+' Day '+l.day)
    assert(caption?.includes('data-a="ref:'+n+'"'),'caption button '+n+' Day '+l.day)
   }
+  if(l.day<=365){
+   // More than one contrast may be marked in a row, e.g. the two names on Day 16.
+   const groups=html.split('<div class="verse-group">').slice(1)
+   assert.equal(groups.length,full.compareGroups.length,'comparison count Day '+l.day)
+   for(const group of groups){
+    const cells=group.split('</tbody>')[0].split('<td>').slice(1)
+    assert.equal(cells.length,3,'version count Day '+l.day)
+    for(const cell of cells)assert(cell.split('</td>')[0].includes('<mark>'),'highlight Day '+l.day)
+   }
+   for(let j=1;j<=full.sources.length;j++)assert(html.includes('data-a="ref:'+j+'"'),'source '+j+' Day '+l.day)
+  }
   assert(!Object.hasOwn(full,'song'))
   assert(html.includes('延伸閱讀')&&html.includes('註釋與參考資料'))
   assert(full.compareNote||full.comparePrompt,'missing prompt '+l.day)
