@@ -98,11 +98,11 @@
           "id": 3,
           "book": "創世記",
           "range": "1:1–5",
-          "revision": 7,
-          "fingerprint": "d3e1c9137f28dbd9324b1cb390bcde590bb697d225b75e021f917e717c5e2911",
+          "revision": 8,
+          "fingerprint": "067eb257778da4bf0f970b83bd84a1b73ceee6fad557ade798e19f90c796f36f",
           "minutes": 25,
           "focus": "在創 1 黑暗得名為夜。約 1 借開頭重讀光與生命，避免等同道德黑暗。",
-          "reading": "按第 4、5 節回答。無提示。改正舊索引漏註及希臘文本重行。",
+          "reading": "按第 4、5 節回答。無提示。改正舊索引漏註及希臘文本重行。 由約 1:3 回答物質起源的問題，保留創 1:1 的兩種斷句。",
           "observation": "問題可獨立作答，不另設提示",
           "religion": "杜雷版畫屬後代藝術。",
           "comparison": [
@@ -11656,6 +11656,20 @@
             "field": "sections.2.2",
             "reason": "分開跨文化的文本比較與創造者向人啟示自己。",
             "fingerprint": "e49d7478dbfefc08d6e22cd3298d770936ef940cc2caff59ae0cd89374ecfc88"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "build": "dcebacdcbef07a9f",
+        "changes": [
+          {
+            "day": 3,
+            "id": 3,
+            "revision": 8,
+            "field": "study.4",
+            "reason": "由約 1:3 回答物質起源的問題，保留創 1:1 的兩種斷句。",
+            "fingerprint": "067eb257778da4bf0f970b83bd84a1b73ceee6fad557ade798e19f90c796f36f"
           }
         ]
       }
