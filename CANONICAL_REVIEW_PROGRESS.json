@@ -16,7 +16,7 @@
     "BOOK_REVIEW_LOG.md",
     "THEOLOGY_INDEX.json"
   ],
-  "status": "year_1_accepted_pending_publication",
+  "status": "year_1_published_verified",
   "fullTextRead": [
     [
       1,
@@ -10982,7 +10982,7 @@
   "acceptance": {
     "editorialComplete": true,
     "annualComplete": true,
-    "published": false,
+    "published": true,
     "readWidth": [
       320,
       390
@@ -11079,6 +11079,74 @@
         "350": "Sefaria 查 Bava Batra 15a:7。"
       },
       "readerBaseline": "62c3ac183e740835b3a9e284ee0c30405a4f550d"
+    },
+    "liveChecked": true,
+    "publication": {
+      "date": "2026-12-27",
+      "build": "79c8be52cc9e2f86",
+      "site": "https://study.cingaryee.com/",
+      "main": "99d11428e1b0443e660a2906d42065a1f0696baa",
+      "editorial": "f679e7cd5582f4ae1ba55cd973aa2e71289a9596",
+      "files": [
+        "app.css",
+        "version.json",
+        "app.js",
+        "index.html",
+        "open.html",
+        "app.webmanifest",
+        "sw.js",
+        "updates.js",
+        "route.js",
+        "plan.js",
+        "study/joshua.json",
+        "study/deuteronomy.json",
+        "study/mark.json",
+        "study/leviticus.json",
+        "study/numbers.json",
+        "study/psalms3.json",
+        "study/psalms.json",
+        "study/james.json",
+        "study/leviticus2.json",
+        "study/genesis.json",
+        "study/exodus.json",
+        "study/psalms2.json",
+        "study/hebrews.json"
+      ],
+      "days": [
+        1,
+        29,
+        73,
+        120,
+        156,
+        196,
+        225,
+        269,
+        310,
+        350,
+        7,
+        28,
+        50,
+        52,
+        55,
+        132,
+        181,
+        259,
+        267,
+        272,
+        281,
+        286,
+        299,
+        304,
+        309,
+        315,
+        319,
+        333,
+        344,
+        357,
+        362,
+        365
+      ],
+      "result": "正式發佈提交 99d11428e1b0443e660a2906d42065a1f0696baa，對應驗收 f679e7cd5582f4ae1ba55cd973aa2e71289a9596，版本 79c8be52cc9e2f86。核對正式站 23 個檔案，連同 13 個研讀檔、兩入口和離線更新檔均與候選版逐位元組一致。Chromium 320px 主入口與 WebKit 390px 備用入口分別抽查 32 日，包括全部十篇導論、五個圖片修正頁、十五個文本及來源補核頁、第 7 日和第 365 日。各次均核對標題、文章修訂號、三譯組數、載圖、頁寬及筆記入口，另查導論收合及年結。Chromium 第一次抽查第 7 日的外站圖超出 11 秒等候時間。重測確認館方轉址後回應 200、圖檔與原圖一致，32 頁均成功載圖。外站回應時間不固定。"
     }
   },
   "finalReview": {
