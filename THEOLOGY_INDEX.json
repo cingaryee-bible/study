@@ -48634,12 +48634,18 @@
       "book": "出埃及記",
       "day": 160,
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "range": "4",
       "focus": [
+        "4:1",
+        "4:8",
         "4:12",
+        "4:15",
+        "4:19",
         "4:21",
-        "4:25"
+        "4:24",
+        "4:25",
+        "4:31"
       ],
       "passage": "出 4:1–31",
       "themes": [
@@ -48656,7 +48662,8 @@
         "信與聽從開頭假想回到百姓敬拜",
         "摩西的口到兩人的口",
         "兩次遇見他之間有西坡拉",
-        "聽到消息的人從摩西到做苦工的百姓"
+        "聽到消息的人從摩西到做苦工的百姓",
+        "與兩人的口同在，路上兩次遇見。"
       ],
       "connections": [
         [
@@ -48674,6 +48681,10 @@
         [
           "出 5:2",
           "法老聽見的回應有別"
+        ],
+        [
+          "創 17／出 4:19–31／太 2:20",
+          "西坡拉動作有代詞歧義。古譯有主的使者。馬太尋索性命者同用複數，行程方向相反。"
         ]
       ],
       "debates": [
@@ -48683,7 +48694,8 @@
         "口舌沉重不作診斷"
       ],
       "applications": [
-        "畢業禮合讀，讓當事人決定參與和退出"
+        "代人發言刪去原意",
+        "還原發言人原來保留的條件"
       ],
       "words": [
         [
@@ -48691,7 +48703,7 @@
           "ʾehyeh ʿim-pîḵā",
           "出 4:12、15",
           "我必與你的口同在",
-          "摩西形容自己 כְבַד־פֶּה（ḵəḇaḏ-peh），口沉重，又說舌頭沉重。這是他向上帝陳述的困難，單憑這個比喻無法診斷原因。這裏的第一人稱動詞和 3:12 的「我必與你同在」相同，這次特別說到他的口。到第 15 節，上帝再說一次，還加上亞倫的口。摩西剛才以為只有自己要面對的難處，如今有人要和他一起承擔。[7][8][9]"
+          "摩西形容自己 כְבַד־פֶּה（ḵəḇaḏ-peh），口沉重，又說舌頭沉重。這是他向上帝陳述的困難，單憑這個比喻無法診斷原因。這裏的第一人稱動詞和 3:12 的「我必與你同在」相同，這次特別說到他的口。到第 15 節，上帝再說一次，還加上亞倫的口。兩個人都要受指教。[7][8][9]"
         ],
         [
           "חֲתַן־דָּמִים",
@@ -48702,147 +48714,307 @@
         ]
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/550252/2110882/main-image",
-          "帶裂縫的長形殘件，左邊是彎曲的蛇身，中間伸出雙翼，右面有兩個王名框",
-          "翼蛇與拉美西斯三世的王名框｜約公元前 1197–1166 年",
-          "The Met 89.2.266 · 埃及釉質材料（Faience）· 公有領域",
-          "https://www.metmuseum.org/art/collection/search/550252",
-          "由右邊兩個王名框向左看，找找蛇頭和翅膀。這是埃及工匠製作的形象。出 4:3–4 只說杖變成蛇，沒有描述花紋或種類。"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/550252/2110882/main-image",
+          "alt": "帶裂縫的長形殘件，左邊是彎曲的蛇身，中間伸出雙翼，右面有兩個王名框",
+          "title": "翼蛇與拉美西斯三世的王名框｜約公元前 1197–1166 年",
+          "credit": "The Met 89.2.266 · 埃及釉質材料（Faience）· 公有領域",
+          "license": "The Met 89.2.266 · 埃及釉質材料（Faience）· 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/550252",
+          "reading": "由右邊兩個王名框向左看，找找蛇頭和翅膀。這是埃及工匠製作的形象。出 4:3–4 只說杖變成蛇，沒有描述花紋或種類。"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 出 4 正文及旁註",
-          "https://www.bible.com/bible/312/EXO.4.CSBT",
-          "譯本對讀"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 4 正文及旁註",
-          "https://www.bible.com/bible/2625/EXO.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
-        ],
-        [
-          "《新譯本》繁體 · 出 4 正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/EXO.4.CNV",
-          "譯本對讀"
-        ],
-        [
-          "Bible Hub · 出 4:1｜不信與不聽",
-          "https://biblehub.com/text/exodus/4-1.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 4:8｜神蹟的聲音",
-          "https://biblehub.com/text/exodus/4-8.htm",
-          "原文工具"
-        ],
-        [
-          "The Met · Winged serpent with the cartouches of Ramesses III｜89.2.266",
-          "https://www.metmuseum.org/art/collection/search/550252"
-        ],
-        [
-          "Bible Hub · 出 4:10｜口舌沉重",
-          "https://biblehub.com/text/exodus/4-10.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 4:12｜與口同在",
-          "https://biblehub.com/text/exodus/4-12.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 4:15｜兩個人的口",
-          "https://biblehub.com/text/exodus/4-15.htm",
-          "原文工具"
-        ],
-        [
-          "NET Bible · 出 4｜10–16、21、24–26 節，代言、剛硬與割禮假說",
-          "https://www.biblegateway.com/passage/?search=Exodus+4&version=NET",
-          "翻譯註釋"
-        ],
-        [
-          "Bible Hub · 出 4:19｜尋索性命的人",
-          "https://biblehub.com/text/exodus/4-19.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 4:24｜遇見他，想要殺他",
-          "https://biblehub.com/text/exodus/4-24.htm",
-          "原文工具"
-        ],
-        [
-          "《新美國聖經》出 4｜12、21、24–26 節註，口、心與割禮的不同解釋",
-          "https://bible.usccb.org/bible/exodus/4",
-          "經文及註釋"
-        ],
-        [
-          "Bible Hub · 出 4:25｜使之接觸、他的腳與新郎",
-          "https://biblehub.com/text/exodus/4-25.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 4:26｜放過和割禮",
-          "https://biblehub.com/text/exodus/4-26.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 4:21｜使剛硬的第一人稱動詞",
-          "https://biblehub.com/text/exodus/4-21.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 4:27｜亞倫遇見他",
-          "https://biblehub.com/text/exodus/4-27.htm",
-          "原文工具"
-        ],
-        [
-          "Swete 編《七十士譯本》出 4｜24 節主的使者，另參 31 節歡喜的讀法",
-          "https://biblehub.com/sepd/exodus/4.htm",
-          "古譯本"
-        ],
-        [
-          "Bible Hub · 出 4:30｜亞倫述說",
-          "https://biblehub.com/text/exodus/4-30.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 4:31｜信、聽、眷顧與下拜",
-          "https://biblehub.com/text/exodus/4-31.htm",
-          "原文工具"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 出 4 正文及旁註",
+          "url": "https://www.bible.com/bible/312/EXO.4.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 出 4 正文及旁註",
+          "url": "https://www.bible.com/bible/2625/EXO.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 出 4 正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/EXO.4.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 出 4:1｜不信與不聽",
+          "url": "https://biblehub.com/text/exodus/4-1.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 出 4:8｜神蹟的聲音",
+          "url": "https://biblehub.com/text/exodus/4-8.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "The Met · Winged serpent with the cartouches of Ramesses III｜89.2.266",
+          "url": "https://www.metmuseum.org/art/collection/search/550252",
+          "details": []
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 出 4:10｜口舌沉重",
+          "url": "https://biblehub.com/text/exodus/4-10.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · 出 4:12｜與口同在",
+          "url": "https://biblehub.com/text/exodus/4-12.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 出 4:15｜兩個人的口",
+          "url": "https://biblehub.com/text/exodus/4-15.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "NET Bible · 出 4｜10–16、21、24–26 節，代言、剛硬與割禮假說",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+4&version=NET",
+          "details": [
+            "翻譯註釋"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub · 出 4:19｜尋索性命的人",
+          "url": "https://biblehub.com/text/exodus/4-19.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 出 4:24｜遇見他，想要殺他",
+          "url": "https://biblehub.com/text/exodus/4-24.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "《新美國聖經》出 4｜12、21、24–26 節註，口、心與割禮的不同解釋",
+          "url": "https://bible.usccb.org/bible/exodus/4",
+          "details": [
+            "經文及註釋"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "Bible Hub · 出 4:25｜使之接觸、他的腳與新郎",
+          "url": "https://biblehub.com/text/exodus/4-25.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "Bible Hub · 出 4:26｜放過和割禮",
+          "url": "https://biblehub.com/text/exodus/4-26.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "Bible Hub · 出 4:21｜使剛硬的第一人稱動詞",
+          "url": "https://biblehub.com/text/exodus/4-21.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "Bible Hub · 出 4:27｜亞倫遇見他",
+          "url": "https://biblehub.com/text/exodus/4-27.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "Swete 編《七十士譯本》出 4｜12、15、19、21、24–27、31 節",
+          "url": "https://biblehub.com/sepd/exodus/4.htm",
+          "details": [
+            "古譯本"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "Bible Hub · 出 4:30｜亞倫述說",
+          "url": "https://biblehub.com/text/exodus/4-30.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "Bible Hub · 出 4:31｜信、聽、眷顧與下拜",
+          "url": "https://biblehub.com/text/exodus/4-31.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 21,
+          "label": "WLC · 出 4:1–31",
+          "url": "https://biblehub.com/wlc/exodus/4.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 22,
+          "label": "SBLGNT · 太 2:13–23",
+          "url": "https://biblehub.com/sbl/matthew/2.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 23,
+          "label": "《和合本修訂版》太 2:13–23",
+          "url": "https://www.bible.com/bible/2625/MAT.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        }
       ],
-      "translations": [
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/EXO.4.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/EXO.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/EXO.4.CNV"
+        ]
+      },
+      "compareGroups": [
+        {
+          "ref": "4:1",
+          "question": "摩西預計誰不肯信？",
+          "phrases": [
+            "他們不會**相信我**",
+            "他們不會**信我**",
+            "他們必**不信我**"
+          ],
+          "explanation": "第 1 節的「我」是摩西。第 31 節也說到信，讀到那裏再看還有沒有這個受詞。[1][2][3][4]"
+        },
+        {
+          "ref": "4:8",
+          "question": "神蹟也會說話嗎？",
+          "phrases": [
+            "第一個神蹟**所表明的**",
+            "第一個神蹟的**聲音**",
+            "頭一個神蹟的**話**"
+          ],
+          "explanation": "希伯來文 קוֹל 可以指聲音。按第 5 節，這聲音要叫人信甚麼？《中文標準譯本》正文說明功用，在旁註保留聲音的比喻。[1][5][21]"
+        },
         {
           "ref": "4:12",
-          "question": "哪一行保留了摩西提過的身體部位？",
+          "question": "上帝應許怎樣幫助摩西？",
           "phrases": [
             "我必親自**與你的口同在**",
             "我必**賜你口才**",
             "我必**賜你口才**"
           ],
-          "explanation": "《中文標準譯本》保留了原文的身體部位。《和合本修訂版》和《新譯本》說明這份幫助有甚麼用。再看第 15 節，《新譯本》也寫出兩個人的口。三譯都接着說上帝要指教他們。若把口才只理解為從此口齒伶俐，就很難解釋為何還要兩個人一起學。[1][2][3][8][9]"
+          "explanation": "前一章第 12 節說「我必與你同在」。摩西剛說自己的口沉重，這裏的應許就特別提到他的口。希臘古譯把應許譯成「我要開你的口」。三個中譯本下半句都還有指教的過程。[7][8][18]"
+        },
+        {
+          "ref": "4:15",
+          "question": "這一次應許給誰？",
+          "phrases": [
+            "也必**與他的口同在**",
+            "也要**賜他口才**",
+            "也**與他的口同在**"
+          ],
+          "explanation": "《新譯本》這次把「口」直接譯出來。希伯來文先分別提兩人的口，接着把受指教的兩人一起稱作「你們」。[3][9]"
+        },
+        {
+          "ref": "4:19",
+          "question": "誰已經死了？",
+          "phrases": [
+            "那些**尋索你性命的人**都死了",
+            "那些**尋索你命的人**都死了",
+            "那些**尋索你命的人**都死了"
+          ],
+          "explanation": "希伯來文說所有尋索性命的人。第三章已經說明誰差摩西回去，現在他也聽到關乎自己安危的消息。[11][21]"
         },
         {
           "ref": "4:21",
-          "question": "誰在說法老的心會剛硬？",
+          "question": "上帝怎樣說法老的心？",
           "phrases": [
             "我要**使**他的心剛硬",
             "我要**任憑**他的心剛硬",
             "我卻要**使**他的心剛硬"
           ],
-          "explanation": "說話的是上帝。אֲחַזֵּק（ʾăḥazzēq）是第一人稱單數，有使之堅強、堅定的意思。在不肯放人的語境裏，指向頑固。《和合本修訂版》用「任憑」理解上帝怎樣介入，原文沒有另加一個表示准許的動詞。這裏是預告，第 23 節仍直接責問法老不肯放人。往後每逢提到剛硬，先辨明主語，別把這一節的句式套進每一次記載。[1][2][3][10][16]"
+          "explanation": "אֲחַזֵּק（ʾăḥazzēq）是第一人稱單數，指使之堅強、堅定，在拒絕放人的語境裏指向頑固。和修用「任憑」表達對上帝介入方式的理解，原文沒有另加表示准許的動詞。這是預告。第 23 節仍然責問法老，往後每次說到剛硬，請先找出主語。[10][16][18]"
+        },
+        {
+          "ref": "4:24",
+          "question": "哪個名字在希伯來文沒有寫出來？",
+          "phrases": [
+            "耶和華遇見**摩西**",
+            "耶和華遇見**摩西**",
+            "耶和華遇見了**摩西**"
+          ],
+          "explanation": "三譯都為代詞選了同一個人。希臘古譯仍用代詞，來相遇的卻寫作主的使者。[12][18]"
         },
         {
           "ref": "4:25",
-          "question": "誰的腳？三個正文都填上了哪個名字？",
+          "question": "誰的腳？",
           "phrases": [
-            "碰了**摩西**的腳",
-            "碰觸**摩西**的腳",
-            "把它丟到**摩西**的腳上"
+            "碰了**摩西的腳**",
+            "碰觸**摩西的腳**",
+            "把它丟到**摩西的腳**上"
           ],
-          "explanation": "希伯來文 לְרַגְלָיו（ləraglâw）只說「到他的腳」。三譯正文作了相同的判斷。《和合本修訂版》旁註另作「碰觸她兒子的腳」。原文動詞的重點在使之接觸。《新譯本》的「丟」還讓我們想像那動作怎樣做。經文沒有交代西坡拉當時的心情，不能從「丟」字推斷她正向丈夫發怒。[1][2][3][14]"
+          "explanation": "לְרַגְלָיו（ləraglâw）只說「到他的腳」。和修旁註另作兒子的腳。動詞着眼於使之接觸，《新譯本》的「丟」多描繪了動作。經文沒說西坡拉當時心情如何。[2][14]"
+        },
+        {
+          "ref": "4:31",
+          "question": "百姓信了，接着有甚麼反應？",
+          "phrases": [
+            "他們**聽見**耶和華眷顧",
+            "他們**聽見**耶和華眷顧",
+            "他們**聽見**耶和華眷顧"
+          ],
+          "explanation": "三譯跟希伯來文一樣，先說信，再說聽見。希臘古譯第二個動詞是 ἐχάρη，百姓歡喜。兩種讀法都把我們帶到百姓俯身敬拜的一刻。[18][20]"
         }
+      ],
+      "translationNote": "4:1 第 1 節的「我」是摩西。第 31 節也說到信，讀到那裏再看還有沒有這個受詞。[1][2][3][4]\n4:8 希伯來文 קוֹל 可以指聲音。按第 5 節，這聲音要叫人信甚麼？《中文標準譯本》正文說明功用，在旁註保留聲音的比喻。[1][5][21]\n4:12 前一章第 12 節說「我必與你同在」。摩西剛說自己的口沉重，這裏的應許就特別提到他的口。希臘古譯把應許譯成「我要開你的口」。三個中譯本下半句都還有指教的過程。[7][8][18]\n4:15 《新譯本》這次把「口」直接譯出來。希伯來文先分別提兩人的口，接着把受指教的兩人一起稱作「你們」。[3][9]\n4:19 希伯來文說所有尋索性命的人。第三章已經說明誰差摩西回去，現在他也聽到關乎自己安危的消息。[11][21]\n4:21 אֲחַזֵּק（ʾăḥazzēq）是第一人稱單數，指使之堅強、堅定，在拒絕放人的語境裏指向頑固。和修用「任憑」表達對上帝介入方式的理解，原文沒有另加表示准許的動詞。這是預告。第 23 節仍然責問法老，往後每次說到剛硬，請先找出主語。[10][16][18]\n4:24 三譯都為代詞選了同一個人。希臘古譯仍用代詞，來相遇的卻寫作主的使者。[12][18]\n4:25 לְרַגְלָיו（ləraglâw）只說「到他的腳」。和修旁註另作兒子的腳。動詞着眼於使之接觸，《新譯本》的「丟」多描繪了動作。經文沒說西坡拉當時心情如何。[2][14]\n4:31 三譯跟希伯來文一樣，先說信，再說聽見。希臘古譯第二個動詞是 ἐχάρη，百姓歡喜。兩種讀法都把我們帶到百姓俯身敬拜的一刻。[18][20]",
+      "canonicalReading": "與兩人的口同在，路上兩次遇見。",
+      "followUp": [
+        "第 185、402 日再查回程與家人。"
       ]
     },
     "10160": {
@@ -48850,11 +49022,18 @@
       "book": "出埃及記",
       "day": 161,
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "5",
       "focus": [
+        "5:1",
+        "5:5",
         "5:9",
-        "5:21"
+        "5:10",
+        "5:12",
+        "5:16",
+        "5:17",
+        "5:21",
+        "5:23"
       ],
       "passage": "出 5:1–23",
       "themes": [
@@ -48871,7 +49050,8 @@
         "同傳王令的監工轉身打工頭",
         "工頭對王及摩西對主的質問",
         "刀換手，苦待換主語，我的百姓換成你的百姓",
-        "5:16 分辨馬所拉標音的第二人稱、譯者補足的主語與古譯異讀。"
+        "5:16 分辨馬所拉標音的第二人稱、譯者補足的主語與古譯異讀。",
+        "不供草，仍須交足磚。"
       ],
       "connections": [
         [
@@ -48885,6 +49065,10 @@
         [
           "雅 5:1–6",
           "工錢與工人的聲音"
+        ],
+        [
+          "出 5／出 23:12／雅 5:1–6",
+          "向主申訴和警告富人的方向不同。磚模及文書均不能指認摩西時代的工人。"
         ]
       ],
       "debates": [
@@ -48893,7 +49077,8 @@
         "5:16 工頭指控誰"
       ],
       "applications": [
-        "飯堂義工取菜時間及評語，讓能改動工序的人負責"
+        "創作預算漏算準備工夫",
+        "重算報價與工時"
       ],
       "words": [
         [
@@ -48912,120 +49097,228 @@
         ]
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/547576/1224776/main-image",
-          "長方形木框一端伸出短柄，近處的木板刻有一行文字",
-          "木製磚模｜埃及新王國，約公元前 1473–1458 年",
-          "The Met 22.3.252 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/547576",
-          "出土於底比斯哈特謝普蘇特神廟東南角的地基埋藏物。沿着木框的四邊看一圈。模具留下了磚的輪廓，第 12 節哪一部分工作，卻完全看不見？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/547576/1224776/main-image",
+          "alt": "長方形木框一端伸出短柄，近處的木板刻有一行文字",
+          "title": "木製磚模｜埃及新王國，約公元前 1473–1458 年",
+          "credit": "The Met 22.3.252 · 公有領域",
+          "license": "The Met 22.3.252 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/547576",
+          "reading": "出土於底比斯哈特謝普蘇特神廟東南角的地基埋藏物。沿着木框的四邊看一圈。模具留下了磚的輪廓，第 12 節哪一部分工作，卻完全看不見？"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 出 5 正文及旁註",
-          "https://www.bible.com/bible/312/EXO.5.CSBT",
-          "譯本對讀"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 5 正文及旁註",
-          "https://www.bible.com/bible/2625/EXO.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
-        ],
-        [
-          "《新譯本》繁體 · 出 5 正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/EXO.5.CNV",
-          "譯本對讀"
-        ],
-        [
-          "Bible Hub · 出 5:1｜奉耶和華的名發言",
-          "https://biblehub.com/text/exodus/5-1.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 5:10｜法老的傳話人",
-          "https://biblehub.com/text/exodus/5-10.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 5:2｜認識、聽從與放人",
-          "https://biblehub.com/text/exodus/5-2.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 5:5｜使人停工",
-          "https://biblehub.com/text/exodus/5-5.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 23:12｜你要停下來及受惠者",
-          "https://biblehub.com/text/exodus/23-12.htm",
-          "原文工具"
-        ],
-        [
-          "David A. Falk · What Kind of Construction Did the Israelites Do in Egypt?｜Gathering Straw 及所引紙草文書",
-          "https://www.thetorah.com/article/what-kind-of-construction-did-the-israelites-do-in-egypt",
-          "歷史研究"
-        ],
-        [
-          "The Met · Brick Mold from a Foundation Deposit for Hatshepsut’s Temple｜22.3.252",
-          "https://www.metmuseum.org/art/collection/search/547576"
-        ],
-        [
-          "Bible Hub · 出 5:15｜工頭向王哀求",
-          "https://biblehub.com/text/exodus/5-15.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 5:16｜句末動詞的性數",
-          "https://biblehub.com/interlinear/exodus/5-16.htm",
-          "原文詞形"
-        ],
-        [
-          "NET Bible · 出 5｜16、21–23 節，疑難句、主語及否定的加強語氣",
-          "https://www.biblegateway.com/passage/?search=Exodus+5&version=NET",
-          "翻譯註釋"
-        ],
-        [
-          "Swete 編《七十士譯本》出 5｜16 節，誰虧待誰",
-          "https://biblehub.com/sepd/exodus/5.htm",
-          "古譯本"
-        ],
-        [
-          "Bible Hub · 出 5:9｜勞役與理會",
-          "https://biblehub.com/text/exodus/5-9.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 5:9｜由單數到複數",
-          "https://biblehub.com/interlinear/exodus/5-9.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 5:22｜第二人稱的苦待",
-          "https://biblehub.com/interlinear/exodus/5-22.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 5:23｜第三人稱的苦待及強調否定",
-          "https://biblehub.com/interlinear/exodus/5-23.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 5:21｜氣味、眼前和刀",
-          "https://biblehub.com/text/exodus/5-21.htm",
-          "原文工具"
-        ],
-        [
-          "《和合本修訂版》神版 · 雅 5:1–6，工錢喊冤",
-          "https://www.bible.com/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 23:12，歇息",
-          "https://www.bible.com/zh-TW/bible/2625/EXO.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 出 5 正文及旁註",
+          "url": "https://www.bible.com/bible/312/EXO.5.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 出 5 正文及旁註",
+          "url": "https://www.bible.com/bible/2625/EXO.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 出 5 正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/EXO.5.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 出 5:1｜奉耶和華的名發言",
+          "url": "https://biblehub.com/text/exodus/5-1.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 出 5:10｜法老的傳話人",
+          "url": "https://biblehub.com/text/exodus/5-10.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 出 5:2｜認識、聽從與放人",
+          "url": "https://biblehub.com/text/exodus/5-2.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 出 5:5｜使人停工",
+          "url": "https://biblehub.com/text/exodus/5-5.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · 出 23:12｜你要停下來及受惠者",
+          "url": "https://biblehub.com/text/exodus/23-12.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "David A. Falk · What Kind of Construction Did the Israelites Do in Egypt?｜Gathering Straw，草與泥料",
+          "url": "https://www.thetorah.com/article/what-kind-of-construction-did-the-israelites-do-in-egypt",
+          "details": [
+            "歷史研究"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "The Met · Brick Mold from a Foundation Deposit for Hatshepsut’s Temple｜22.3.252",
+          "url": "https://www.metmuseum.org/art/collection/search/547576",
+          "details": []
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub · 出 5:15｜工頭向王哀求",
+          "url": "https://biblehub.com/text/exodus/5-15.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 出 5:16｜句末動詞的性數",
+          "url": "https://biblehub.com/interlinear/exodus/5-16.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "NET Bible · 出 5｜16、21–23 節，疑難句、主語及否定的加強語氣",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5&version=NET",
+          "details": [
+            "翻譯註釋"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "Swete 編《七十士譯本》出 5｜5、16、21–23 節",
+          "url": "https://biblehub.com/sepd/exodus/5.htm",
+          "details": [
+            "古譯本"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "Bible Hub · 出 5:9｜勞役與理會",
+          "url": "https://biblehub.com/text/exodus/5-9.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "Bible Hub · 出 5:9｜由單數到複數",
+          "url": "https://biblehub.com/interlinear/exodus/5-9.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "Bible Hub · 出 5:22｜第二人稱的苦待",
+          "url": "https://biblehub.com/interlinear/exodus/5-22.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "Bible Hub · 出 5:23｜第三人稱的苦待及強調否定",
+          "url": "https://biblehub.com/interlinear/exodus/5-23.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "Bible Hub · 出 5:21｜氣味、眼前和刀",
+          "url": "https://biblehub.com/text/exodus/5-21.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "《和合本修訂版》神版 · 雅 5:1–6，工錢喊冤",
+          "url": "https://www.bible.com/bible/2625/JAS.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 21,
+          "label": "《和合本修訂版》神版 · 出 23:12，歇息",
+          "url": "https://www.bible.com/zh-TW/bible/2625/EXO.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 22,
+          "label": "WLC · 出 5:1–23",
+          "url": "https://biblehub.com/wlc/exodus/5.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 23,
+          "label": "Manfred Bietak 與 Gary A. Rendsburg · Egypt and the Exodus，頁 28，註 37",
+          "url": "https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/ch.%202%20text%20%20notes.pdf#page=13",
+          "details": [
+            "古埃及紙草文書"
+          ]
+        }
       ],
-      "translations": [
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/EXO.5.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/EXO.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/EXO.5.CNV"
+        ]
+      },
+      "compareGroups": [
+        {
+          "ref": "5:1",
+          "question": "第一道命令由誰傳給誰？",
+          "phrases": [
+            "耶和華**如此說**",
+            "神**這樣說**",
+            "神**這樣說**"
+          ],
+          "explanation": "摩西和亞倫來到法老面前，傳的是耶和華的話。把這個開場白帶到第 10 節。[4][22]"
+        },
+        {
+          "ref": "5:5",
+          "question": "王說兩人要讓誰停下來？",
+          "phrases": [
+            "這地的**以色列人**",
+            "這地的**以色列人**",
+            "這地的**民**"
+          ],
+          "explanation": "עַם הָאָרֶץ 直譯是「這地的民」。頭兩本按對話補出以色列人。希臘古譯後半句換成第一人稱複數，王把是否讓人停工的決定說成「我們」的事。[7][14][22]"
+        },
         {
           "ref": "5:9",
           "question": "法老要人忙到甚麼地步？",
@@ -49034,18 +49327,73 @@
             "使他們**在其中勞碌**",
             "好使他們**專心作工**"
           ],
-          "explanation": "《新譯本》的「專心」單獨聽來像稱讚。《中文標準譯本》寫出忙碌，《和合本修訂版》讓人感到辛勞。請把三句都讀到句號。法老早已把別人帶來的話定為虛假。他要工人連聽進去的餘暇也沒有。[1][2][3][15]"
+          "explanation": "「專心」聽來像稱讚，讀到句末才看清王的用意。王已經把別人帶來的話定為虛假，要工人連理會的餘暇也沒有。[1][2][3][15]"
+        },
+        {
+          "ref": "5:10",
+          "question": "誰的話也用同一個開場白？",
+          "phrases": [
+            "**法老**如此說",
+            "**法老**這樣說",
+            "**法老**這樣說"
+          ],
+          "explanation": "傳話的人和所奉的名都改變了。第 1 節說「我的百姓」，這裏的「我」卻是可以收回物料的人。[5][22]"
+        },
+        {
+          "ref": "5:12",
+          "question": "拿甚麼來代替原來供應的草？",
+          "phrases": [
+            "撿拾**麥稭**當作乾草",
+            "撿**碎稭**當草用",
+            "去拾**禾稭**作草"
+          ],
+          "explanation": "קַשׁ 和 תֶּבֶן 在句中各有位置。三本都讓讀者看見拾取和使用這兩步，單憑「麥」字卻難以斷定田裏種了哪一種穀物。[9][22]"
+        },
+        {
+          "ref": "5:16",
+          "question": "三本把過錯歸到哪一方？",
+          "phrases": [
+            "是**你子民的錯**",
+            "是**你百姓的錯**",
+            "是**你自己人民的錯**"
+          ],
+          "explanation": "注意「你的僕人」挨打，「你的百姓」有錯。希臘古譯卻把「你的百姓」放在受害的位置。請對照上面的申訴再讀一次。[12][13][14]"
+        },
+        {
+          "ref": "5:17",
+          "question": "王的判斷說了幾次？",
+          "phrases": [
+            "懶惰人，**真懶惰**",
+            "懶惰，你們**真是懶惰**",
+            "你們**確實是懶惰的**"
+          ],
+          "explanation": "希伯來文用兩次 נִרְפִּים。《新譯本》用「確實」表達重複的力度。第 8 節王向誰說過同樣的評語？[22]"
         },
         {
           "ref": "5:21",
-          "question": "工頭怎樣形容自己在王面前的處境？",
+          "question": "工頭怎樣形容自己的名聲？",
           "phrases": [
             "**有了臭名**",
             "**有了臭名**",
-            "使我們的**香氣**在法老眼前和他的臣僕眼前都**發臭了**"
+            "都**發臭了**"
           ],
-          "explanation": "《新譯本》保留氣味和「眼前」放在一起的突兀感。《中文標準譯本》把氣味留在旁註，正文與《和合本修訂版》同用「臭名」。下一句竟是把刀交到人手裏。工頭擔心的是有人會藉此取他們的性命。[1][2][3][19]"
+          "explanation": "《新譯本》把香氣和「眼前」放在一起。《中文標準譯本》把氣味放進旁註。三本接着都說到刀，工頭擔心的是性命。[19]"
+        },
+        {
+          "ref": "5:23",
+          "question": "「他」和「你」在同一句裏做了甚麼？",
+          "phrases": [
+            "他就**惡待**這百姓",
+            "他就**苦待**這百姓",
+            "他就**苦待**這人民"
+          ],
+          "explanation": "第 22 節質問上帝，這裏又說到法老。摩西在後半句轉向「你」，向差他來的主說出他至今看不見的事。[13][17][18]"
         }
+      ],
+      "translationNote": "5:1 摩西和亞倫來到法老面前，傳的是耶和華的話。把這個開場白帶到第 10 節。[4][22]\n5:5 עַם הָאָרֶץ 直譯是「這地的民」。頭兩本按對話補出以色列人。希臘古譯後半句換成第一人稱複數，王把是否讓人停工的決定說成「我們」的事。[7][14][22]\n5:9 「專心」聽來像稱讚，讀到句末才看清王的用意。王已經把別人帶來的話定為虛假，要工人連理會的餘暇也沒有。[1][2][3][15]\n5:10 傳話的人和所奉的名都改變了。第 1 節說「我的百姓」，這裏的「我」卻是可以收回物料的人。[5][22]\n5:12 קַשׁ 和 תֶּבֶן 在句中各有位置。三本都讓讀者看見拾取和使用這兩步，單憑「麥」字卻難以斷定田裏種了哪一種穀物。[9][22]\n5:16 注意「你的僕人」挨打，「你的百姓」有錯。希臘古譯卻把「你的百姓」放在受害的位置。請對照上面的申訴再讀一次。[12][13][14]\n5:17 希伯來文用兩次 נִרְפִּים。《新譯本》用「確實」表達重複的力度。第 8 節王向誰說過同樣的評語？[22]\n5:21 《新譯本》把香氣和「眼前」放在一起。《中文標準譯本》把氣味放進旁註。三本接着都說到刀，工頭擔心的是性命。[19]\n5:23 第 22 節質問上帝，這裏又說到法老。摩西在後半句轉向「你」，向差他來的主說出他至今看不見的事。[13][17][18]",
+      "canonicalReading": "不供草，仍須交足磚。",
+      "followUp": [
+        "第 129 日回讀，第 191 日核停工者。"
       ]
     },
     "10161": {
@@ -49053,12 +49401,17 @@
       "book": "出埃及記",
       "day": 162,
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "range": "6",
       "focus": [
+        "6:1",
         "6:3",
         "6:4",
-        "6:9"
+        "6:6",
+        "6:9",
+        "6:12",
+        "6:26",
+        "6:27"
       ],
       "passage": "出 6:1–30",
       "themes": [
@@ -49074,7 +49427,8 @@
         "從放行到趕走",
         "寄居地、為業之地及法老的地",
         "聽者從上帝換到百姓，摩西轉向自己的口才",
-        "雙重疑問包圍家譜，名字次序交替"
+        "雙重疑問包圍家譜，名字次序交替",
+        "上帝聽見，百姓聽不進去，摩西省略原因。"
       ],
       "connections": [
         [
@@ -49088,6 +49442,10 @@
         [
           "利 25:47–50",
           "親屬贖回有價格，出埃及沒有記付款"
+        ],
+        [
+          "創 12、17／出 2、6／利 25",
+          "區分記載用名、認識名的經歷與成書假說。贖回家人的條例另有設定。"
         ]
       ],
       "debates": [
@@ -49097,7 +49455,8 @@
         "不肯聽、灰心與失去耐性"
       ],
       "applications": [
-        "急症室外等候，尊重沉默及已商定的支援"
+        "疲憊時讀不下去",
+        "停在第 5 節作書籤"
       ],
       "words": [
         [
@@ -49105,7 +49464,7 @@
           "nôḏaʿtî",
           "出 6:3",
           "我為人所認識",
-          "這是「知道」的第一人稱單數完成形，用 Nifal 詞幹。經文先提出「我的名耶和華」，再說「我」未曾為「他們」所知。第 7 節的同一動詞換成第二人稱複數，輪到「你們」去認識。要問認識甚麼，請讀到第 7 節末，上帝又提起哪一件事？[5][9][10]"
+          "這是「知道」的第一人稱單數完成形，用 Nifal 詞幹。經文先提出「我的名耶和華」，再說「我」未曾為「他們」所知。第 7 節的同一字根轉為主動，主語換成第二人稱複數，輪到「你們」去認識。要問認識甚麼，請讀到第 7 節末，上帝又提起哪一件事？[5][9][10]"
         ],
         [
           "מִקֹּצֶר רוּחַ",
@@ -49116,138 +49475,265 @@
         ]
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544348/1081891/main-image",
-          "石灰岩碑上，左邊一人坐在供桌旁，右邊一人手持禽鳥，兩人上下刻有多行文字",
-          "埃及阿拜多斯的司庫紀念碑｜約公元前 1900–1850 年",
-          "The Met 12.182.1 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/544348",
-          "按館方說明，左邊是司庫 Rehuerdjersen，右邊是委託立碑的兄弟 Heqatifi。碑文大部分記下家族成員的名字。這是埃及家族紀念先人的方式。毋須假定出埃及記的家譜仿照了這種石碑。"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544348/1081891/main-image",
+          "alt": "石灰岩碑上，左邊一人坐在供桌旁，右邊一人手持禽鳥，兩人上下刻有多行文字",
+          "title": "埃及阿拜多斯的司庫紀念碑｜約公元前 1900–1850 年",
+          "credit": "The Met 12.182.1 · 公有領域",
+          "license": "The Met 12.182.1 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/544348",
+          "reading": "按館方說明，左邊是司庫 Rehuerdjersen，右邊是委託立碑的兄弟 Heqatifi。碑文大部分記下家族成員的名字。這是埃及家族紀念先人的方式。毋須假定出埃及記的家譜仿照了這種石碑。"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 出 6 正文及旁註",
-          "https://www.bible.com/bible/312/EXO.6.CSBT",
-          "譯本對讀"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 6 正文及旁註",
-          "https://www.bible.com/bible/2625/EXO.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
-        ],
-        [
-          "《新譯本》繁體 · 出 6 正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/EXO.6.CNV",
-          "譯本對讀"
-        ],
-        [
-          "Bible Hub · 出 6:1｜兩次大能的手",
-          "https://biblehub.com/text/exodus/6-1.htm",
-          "原文工具"
-        ],
-        [
-          "NET Bible · 出 6｜1、3–4、9、12、14、28 節，大能的手、神名、約、心境、嘴唇及家譜",
-          "https://www.biblegateway.com/passage/?search=Exodus+6&version=NET",
-          "翻譯註釋"
-        ],
-        [
-          "《和合本修訂版》神版 · 創 12:8，亞伯蘭求告",
-          "https://www.bible.com/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "《和合本修訂版》神版 · 創 17:1–8，自稱、約和地",
-          "https://www.bible.com/bible/2625/GEN.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "Zev Farber · Documentary Hypothesis: The Revelation of YHWH’s Name Continues to Enlighten｜出 6:2–12 的來源假說",
-          "https://www.thetorah.com/article/documentary-hypothesis-the-revelation-of-yhwhs-name-continues-to-enlighten",
-          "成書研究"
-        ],
-        [
-          "Bible Hub · 出 6:3｜顯現與為人所知",
-          "https://biblehub.com/interlinear/exodus/6-3.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 6:7｜你們知道與領出來",
-          "https://biblehub.com/text/exodus/6-7.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 6:4｜與列祖立約的動詞",
-          "https://biblehub.com/text/exodus/6-4.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 6:6｜領出、拯救與救贖",
-          "https://biblehub.com/text/exodus/6-6.htm",
-          "原文工具"
-        ],
-        [
-          "《和合本修訂版》神版 · 利 25:47–50，誰贖人和贖價",
-          "https://www.bible.com/bible/2625/LEV.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "The Met · Stela of Rehuerdjersen｜12.182.1，人物、碑文與地點",
-          "https://www.metmuseum.org/art/collection/search/544348"
-        ],
-        [
-          "Bible Hub · 出 6:26｜亞倫與摩西",
-          "https://biblehub.com/text/exodus/6-26.htm",
-          "原文工具"
-        ],
-        [
-          "Bible Hub · 出 6:12｜不聽與嘴唇未受割禮",
-          "https://biblehub.com/interlinear/exodus/6-12.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 6:9｜否定詞、聽與兩個原因",
-          "https://biblehub.com/interlinear/exodus/6-9.htm",
-          "原文詞形"
-        ],
-        [
-          "Swete 編《七十士譯本》出 6｜3、9 節，顯明和沮喪",
-          "https://biblehub.com/sepd/exodus/6.htm",
-          "古譯本"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 7:1–2，亞倫作代言人",
-          "https://www.bible.com/bible/2625/EXO.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 出 6 正文及旁註",
+          "url": "https://www.bible.com/bible/312/EXO.6.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 出 6 正文及旁註",
+          "url": "https://www.bible.com/bible/2625/EXO.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 出 6 正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/EXO.6.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 出 6:1｜兩次大能的手",
+          "url": "https://biblehub.com/text/exodus/6-1.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 出 6｜1、3–4、9、12、14、28 節，大能的手、神名、約、心境、嘴唇及家譜",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+6&version=NET",
+          "details": [
+            "翻譯註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "《和合本修訂版》神版 · 創 12:8，亞伯蘭求告",
+          "url": "https://www.bible.com/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 7,
+          "label": "《和合本修訂版》神版 · 創 17:1–8，自稱、約和地",
+          "url": "https://www.bible.com/bible/2625/GEN.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 8,
+          "label": "Zev Farber · Documentary Hypothesis: The Revelation of YHWH’s Name Continues to Enlighten｜上帝名字的啟示和來源假說",
+          "url": "https://www.thetorah.com/article/documentary-hypothesis-the-revelation-of-yhwhs-name-continues-to-enlighten",
+          "details": [
+            "成書研究"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 出 6:3｜顯現與為人所知",
+          "url": "https://biblehub.com/interlinear/exodus/6-3.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub · 出 6:7｜你們知道與領出來",
+          "url": "https://biblehub.com/text/exodus/6-7.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub · 出 6:4｜與列祖立約的動詞",
+          "url": "https://biblehub.com/text/exodus/6-4.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 出 6:6｜領出、拯救與救贖",
+          "url": "https://biblehub.com/text/exodus/6-6.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "《和合本修訂版》神版 · 利 25:47–50，誰贖人和贖價",
+          "url": "https://www.bible.com/bible/2625/LEV.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 14,
+          "label": "The Met · Stela of Rehuerdjersen｜12.182.1，人物、碑文與地點",
+          "url": "https://www.metmuseum.org/art/collection/search/544348",
+          "details": []
+        },
+        {
+          "number": 15,
+          "label": "Bible Hub · 出 6:26｜亞倫與摩西",
+          "url": "https://biblehub.com/text/exodus/6-26.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "Bible Hub · 出 6:12｜不聽與嘴唇未受割禮",
+          "url": "https://biblehub.com/interlinear/exodus/6-12.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "Bible Hub · 出 6:9｜否定詞、聽與兩個原因",
+          "url": "https://biblehub.com/interlinear/exodus/6-9.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "Swete 編《七十士譯本》出 6｜1、3–4、9 節，手與膀臂、顯明和沮喪",
+          "url": "https://biblehub.com/sepd/exodus/6.htm",
+          "details": [
+            "古譯本"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "《和合本修訂版》神版 · 出 7:1–2，亞倫作代言人",
+          "url": "https://www.bible.com/bible/2625/EXO.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 20,
+          "label": "WLC · 出 6:1–30",
+          "url": "https://biblehub.com/wlc/exodus/6.htm",
+          "details": [
+            "原文對照"
+          ]
+        }
       ],
-      "translations": [
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/EXO.6.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/EXO.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/EXO.6.CNV"
+        ]
+      },
+      "compareGroups": [
+        {
+          "ref": "6:1",
+          "question": "兩次說到誰的手？",
+          "phrases": [
+            "因**我大能的手**",
+            "因**我大能的手**",
+            "我施展**大能的手**"
+          ],
+          "explanation": "三本都指向說話的上帝。希伯來文重複相同的短語，沒有寫出物主。希臘古譯第二次換成高舉的膀臂。無論怎樣理解這股力量，放人和趕人兩個動作都由法老來做。[4][5][18]"
+        },
         {
           "ref": "6:3",
-          "question": "誰是這句話的主語？",
+          "question": "誰是句子的主語？",
           "phrases": [
             "**我**未曾讓他們知道",
             "**我**未曾讓他們知道",
             "**他們**是不認識的"
           ],
-          "explanation": "《中文標準譯本》和《和合本修訂版》從上帝怎樣讓人知道祂的名說起，古希臘譯本也用主動的「我沒有顯明」。《新譯本》從列祖那邊說出結果。希伯來文的「我」仍是主語，動詞卻可以譯成「我不為他們所知」。主語和誰在認識誰，要分開看。[1][2][3][9][18]"
+          "explanation": "希伯來文的「我」仍是主語，動詞可譯為「我不為他們所知」。希臘古譯說「我沒有顯明」，前半節也另作「是他們的上帝」。把這句和創 17:1 連讀時，須分清採用哪個文本。[7][9][18]"
         },
         {
           "ref": "6:4",
-          "question": "說到立約，目光朝向哪一個時候？",
+          "question": "上帝說到哪個時候立的約？",
           "phrases": [
             "我又與他們**確立了**我的約",
             "我**要**與他們堅立我的約",
             "我不但與他們**確立了**我的約"
           ],
-          "explanation": "《和合本修訂版》的「要」讓人期待應許怎樣實現。《中文標準譯本》和《新譯本》用「了」回顧先祖已領受的約。希伯來文這裏是完成形，接續第 3 節的顯現，第 5 節又說記念。循着這兩句，較自然是先回看已經立下的約，再看第 8 節仍要賜下的地。[1][2][3][5][11]"
+          "explanation": "和修的「要」讓人期待應許怎樣實現。另兩本回顧先祖已經領受的約。希伯來文這裏是完成形，承接第 3 節的顯現，第 5 節又說記念。照這個次序，較自然是先回看已經立下的約，再看第 8 節仍要賜下的地。[5][11][20]"
+        },
+        {
+          "ref": "6:6",
+          "question": "救贖用甚麼方式進行？",
+          "phrases": [
+            "極大的審判來**贖回**你們",
+            "嚴厲的懲罰**救贖**你們",
+            "嚴厲的刑罰來**救贖**你們"
+          ],
+          "explanation": "經文把贖回和審判連在一起。利 25 的親屬要按年數計算贖價。這個對照有助我們看清兩段各自交代了甚麼。[12][13]"
         },
         {
           "ref": "6:9",
-          "question": "「不聽」一語說了多少關於意願的事？",
+          "question": "不聽，還是不肯聽？",
           "phrases": [
             "**沒有**聽從摩西",
             "就**不肯**聽摩西的話",
             "就**不肯**聽摩西的話"
           ],
-          "explanation": "《和合本修訂版》和《新譯本》把意願說了出來。《中文標準譯本》報告沒有聽從這個結果。原文用否定詞加上「聽」，沒有另加一個「肯」字。三譯把原因放在前面，希伯來文卻先寫他們不聽，再告訴我們為甚麼。若停在半句，會怎樣誤會他們？[1][2][3][17]"
+          "explanation": "原文用否定詞加上「聽」，沒有另加表示意願的動詞。三譯把原因放在前面，希伯來文和希臘古譯都先寫他們不聽，再告訴我們原因。若停在半句，會怎樣誤會他們？[1][2][3][17][18]"
+        },
+        {
+          "ref": "6:12",
+          "question": "摩西怎樣形容自己？",
+          "phrases": [
+            "我是個**口脣笨拙**",
+            "我這**不會講話**的人",
+            "我是個**拙口笨舌**的人"
+          ],
+          "explanation": "第 4 章摩西說口舌沉重，這裏換了形象。第 160 日讀過實際的割禮，這裏的「嘴唇未受割禮」則是比喻。[1][5][16]"
+        },
+        {
+          "ref": "6:26",
+          "question": "家譜之後，誰先出現？",
+          "phrases": [
+            "正是這**亞倫**和摩西",
+            "的**亞倫**和摩西",
+            "這**亞倫**和摩西"
+          ],
+          "explanation": "上文最後提到的是亞倫的孫兒。第 26 節回到兄弟二人，重提上帝向他們說的話。[15][20]"
+        },
+        {
+          "ref": "6:27",
+          "question": "換成向法老說話，誰先列名？",
+          "phrases": [
+            "這**摩西**和亞倫",
+            "這**摩西**和亞倫",
+            "這**摩西**和亞倫"
+          ],
+          "explanation": "三譯都保留姓名倒轉的次序。讀到第 30 節，摩西仍擔心法老不肯聽，讀者卻已知道誰會到王面前去。[20]"
         }
+      ],
+      "translationNote": "6:1 三本都指向說話的上帝。希伯來文重複相同的短語，沒有寫出物主。希臘古譯第二次換成高舉的膀臂。無論怎樣理解這股力量，放人和趕人兩個動作都由法老來做。[4][5][18]\n6:3 希伯來文的「我」仍是主語，動詞可譯為「我不為他們所知」。希臘古譯說「我沒有顯明」，前半節也另作「是他們的上帝」。把這句和創 17:1 連讀時，須分清採用哪個文本。[7][9][18]\n6:4 和修的「要」讓人期待應許怎樣實現。另兩本回顧先祖已經領受的約。希伯來文這裏是完成形，承接第 3 節的顯現，第 5 節又說記念。照這個次序，較自然是先回看已經立下的約，再看第 8 節仍要賜下的地。[5][11][20]\n6:6 經文把贖回和審判連在一起。利 25 的親屬要按年數計算贖價。這個對照有助我們看清兩段各自交代了甚麼。[12][13]\n6:9 原文用否定詞加上「聽」，沒有另加表示意願的動詞。三譯把原因放在前面，希伯來文和希臘古譯都先寫他們不聽，再告訴我們原因。若停在半句，會怎樣誤會他們？[1][2][3][17][18]\n6:12 第 4 章摩西說口舌沉重，這裏換了形象。第 160 日讀過實際的割禮，這裏的「嘴唇未受割禮」則是比喻。[1][5][16]\n6:26 上文最後提到的是亞倫的孫兒。第 26 節回到兄弟二人，重提上帝向他們說的話。[15][20]\n6:27 三譯都保留姓名倒轉的次序。讀到第 30 節，摩西仍擔心法老不肯聽，讀者卻已知道誰會到王面前去。[20]",
+      "canonicalReading": "上帝聽見，百姓聽不進去，摩西省略原因。",
+      "followUp": [
+        "第 265 日查至親與贖身。"
       ]
     },
     "10162": {
@@ -49255,11 +49741,18 @@
       "book": "出埃及記",
       "day": 163,
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "7",
       "focus": [
         "7:1",
-        "7:9"
+        "7:3",
+        "7:9",
+        "7:13",
+        "7:14",
+        "7:19",
+        "7:20",
+        "7:22",
+        "7:24"
       ],
       "passage": "出 7:1–25",
       "themes": [
@@ -49275,7 +49768,8 @@
         "複數動物轉回杖",
         "舉杖的單數主語及第25節回望",
         "回宮和挖掘",
-        "7:15 清晨攔王與 7:23–24 回宮和挖水，預備後來警告的對讀。"
+        "7:15 清晨攔王與 7:23–24 回宮和挖水，預備後來警告的對讀。",
+        "王離開，掘水的人仍在河邊。"
       ],
       "connections": [
         [
@@ -49285,6 +49779,10 @@
         [
           "詩 78:42–55",
           "忘記拯救"
+        ],
+        [
+          "出 4、7、13:15／詩 78:42–55",
+          "第 7 章使固執的預告與第 13 章回憶由誰主動談起，編修假說有限度。"
         ]
       ],
       "debates": [
@@ -49294,7 +49792,8 @@
         "大蛇不足定種"
       ],
       "applications": [
-        "缺水時的價格、資訊與囤積"
+        "申請照顧服務後的等待",
+        "辨明等候期間的需要"
       ],
       "words": [
         [
@@ -49313,105 +49812,208 @@
         ]
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/547755/1221055/main-image",
-          "褐色陶罐口沿略凸，罐身修長，下端漸窄，外有支架承托",
-          "尼羅河泥陶罐｜埃及早王朝，約公元前 3100–2649 年",
-          "The Met 02.4.30 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/547755",
-          "阿拜多斯 M12 墓出土，高 74 厘米。尼羅河的泥可以製成罐。至於這罐曾盛載甚麼，不能從泥料推斷。"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/547755/1221055/main-image",
+          "alt": "褐色陶罐口沿略凸，罐身修長，下端漸窄，外有支架承托",
+          "title": "尼羅河泥陶罐｜埃及早王朝，約公元前 3100–2649 年",
+          "credit": "The Met 02.4.30 · 公有領域",
+          "license": "The Met 02.4.30 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/547755",
+          "reading": "阿拜多斯 M12 墓出土，高 74 厘米。尼羅河的泥可以製成罐。至於這罐曾盛載甚麼，不能從泥料推斷。"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 出 7 正文及旁註",
-          "https://www.bible.com/bible/312/EXO.7.CSBT",
-          "譯本對讀"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 7 正文及旁註",
-          "https://www.bible.com/bible/2625/EXO.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
-        ],
-        [
-          "《新譯本》繁體 · 出 7 正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/EXO.7.CNV",
-          "譯本對讀"
-        ],
-        [
-          "NET Bible · 出 7｜先知、動物名稱及第 20 節的主語",
-          "https://www.biblegateway.com/passage/?search=Exodus+7&version=NET",
-          "翻譯註釋"
-        ],
-        [
-          "Bible Hub · 出 7:12｜杖的單數和複數",
-          "https://biblehub.com/interlinear/exodus/7-12.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 7:13｜心為主語",
-          "https://biblehub.com/interlinear/exodus/7-13.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 7:14｜沉重與拒絕",
-          "https://biblehub.com/interlinear/exodus/7-14.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 7:15｜變過蛇的杖",
-          "https://biblehub.com/interlinear/exodus/7-15.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 7:19｜木和石",
-          "https://biblehub.com/interlinear/exodus/7-19.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 7:20｜複數轉單數",
-          "https://biblehub.com/interlinear/exodus/7-20.htm",
-          "原文詞形"
-        ],
-        [
-          "The Met · Jar｜02.4.30，出土記錄、尺寸及泥料",
-          "https://www.metmuseum.org/art/collection/search/547755"
-        ],
-        [
-          "Bible Hub · 出 7:3｜第一人稱使役式",
-          "https://biblehub.com/interlinear/exodus/7-3.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 7:22｜心剛硬與不聽",
-          "https://biblehub.com/interlinear/exodus/7-22.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 7:9｜亞倫的杖",
-          "https://biblehub.com/interlinear/exodus/7-9.htm",
-          "原文詞形"
-        ],
-        [
-          "David Frankel · Taking Control of the Story: God Hardens Pharaoh’s Heart｜出 7:2–4 的成書假說",
-          "https://www.thetorah.com/article/taking-control-of-the-story-god-hardens-pharaohs-heart",
-          "成書研究"
-        ],
-        [
-          "神版 · 出 4:1–5",
-          "https://www.bible.com/bible/2625/EXO.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "神版 · 詩 78:42–55",
-          "https://www.bible.com/bible/2625/PSA.78.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "Bible Hub · 出 7:1｜你的先知",
-          "https://biblehub.com/interlinear/exodus/7-1.htm",
-          "原文詞形"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 出 7 正文及旁註",
+          "url": "https://www.bible.com/bible/312/EXO.7.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 出 7 正文及旁註",
+          "url": "https://www.bible.com/bible/2625/EXO.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 出 7 正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/EXO.7.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "NET Bible · 出 7｜先知、動物名稱及第 20 節的主語",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+7&version=NET",
+          "details": [
+            "翻譯註釋"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 出 7:12｜杖的單數和複數",
+          "url": "https://biblehub.com/interlinear/exodus/7-12.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 出 7:13｜心為主語",
+          "url": "https://biblehub.com/interlinear/exodus/7-13.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 出 7:14｜沉重與拒絕",
+          "url": "https://biblehub.com/interlinear/exodus/7-14.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · 出 7:15｜變過蛇的杖",
+          "url": "https://biblehub.com/interlinear/exodus/7-15.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 出 7:19｜木和石",
+          "url": "https://biblehub.com/interlinear/exodus/7-19.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub · 出 7:20｜複數轉單數",
+          "url": "https://biblehub.com/interlinear/exodus/7-20.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "The Met · Jar｜02.4.30，出土記錄、尺寸及泥料",
+          "url": "https://www.metmuseum.org/art/collection/search/547755",
+          "details": []
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 出 7:3｜第一人稱使役式",
+          "url": "https://biblehub.com/interlinear/exodus/7-3.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Bible Hub · 出 7:22｜心剛硬與不聽",
+          "url": "https://biblehub.com/interlinear/exodus/7-22.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "Bible Hub · 出 7:9｜亞倫的杖",
+          "url": "https://biblehub.com/interlinear/exodus/7-9.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "David Frankel · Taking Control of the Story: God Hardens Pharaoh’s Heart｜註 5，出 7:3 與 13:15",
+          "url": "https://www.thetorah.com/article/taking-control-of-the-story-god-hardens-pharaohs-heart",
+          "details": [
+            "成書研究"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版》神版 · 出 4:1–5、10、21",
+          "url": "https://www.bible.com/bible/2625/EXO.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 17,
+          "label": "《和合本修訂版》神版 · 詩 78:42–55",
+          "url": "https://www.bible.com/bible/2625/PSA.78.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 18,
+          "label": "Bible Hub · 出 7:1｜你的先知",
+          "url": "https://biblehub.com/interlinear/exodus/7-1.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "WLC · 出 7:1–25",
+          "url": "https://biblehub.com/wlc/exodus/7.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "Swete 編《七十士譯本》· 出 7:3、9、13–14、20、22",
+          "url": "https://biblehub.com/sepd/exodus/7.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 21,
+          "label": "WLC · 出 13:15",
+          "url": "https://biblehub.com/wlc/exodus/13.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 22,
+          "label": "Swete 編《七十士譯本》· 出 4:21",
+          "url": "https://biblehub.com/sepd/exodus/4.htm",
+          "details": [
+            "希臘文動詞"
+          ]
+        },
+        {
+          "number": 23,
+          "label": "WLC · 出 4:10、21",
+          "url": "https://biblehub.com/wlc/exodus/4.htm",
+          "details": [
+            "口舌沉重和心剛硬"
+          ]
+        }
       ],
-      "translations": [
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/EXO.7.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/EXO.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/EXO.7.CNV"
+        ]
+      },
+      "compareGroups": [
         {
           "ref": "7:1",
           "question": "亞倫替誰說話？",
@@ -49420,18 +50022,93 @@
             "是你的**代言人**",
             "要作你的**先知**"
           ],
-          "explanation": "《和合本修訂版》把「先知」放在旁註，正文先讓人聽見他的職責。《中文標準譯本》和《新譯本》保留稱謂。三譯都有「你的」。請回到摩西在 6:30 的疑問，看看這個「你」為何需要有人代言。[1][2][3][18]"
+          "explanation": "和修把「先知」放在旁註，正文先說職責。三本都有「你的」。回到 6:30，聽聽這個「你」剛說過甚麼。[1][2][3][18]"
+        },
+        {
+          "ref": "7:3",
+          "question": "誰預告使法老的心剛硬？",
+          "phrases": [
+            "我要**使法老硬著心**",
+            "我要**使法老的心固執**",
+            "我要**使法老心硬**"
+          ],
+          "explanation": "這裏用 קשׁה，4:21 用 חזק。和修在兩處分別用「使」和「任憑」，希臘古譯兩處卻都用 σκληρυνῶ。不可把譯法的不同當成兩處主語不同。[12][19][20][22][23]"
         },
         {
           "ref": "7:9",
-          "question": "譯文有沒有提示大小？",
+          "question": "變成的蛇有多大？",
           "phrases": [
             "杖就會變成一條**大蛇**",
             "杖會變成**蛇**",
             "它就會變作**蛇**"
           ],
-          "explanation": "《中文標準譯本》用「大」提示這名詞可以指體型大的動物。《和合本修訂版》和《新譯本》沒有說明大小。下一幕請留意數目。一根杖吞了多根杖，敘述並沒有交代哪一根比較粗壯。[1][2][3][5][14]"
+          "explanation": "《中文標準譯本》提示這名詞可以指體型大的動物。希臘古譯用 δράκων。下一幕只交代一根杖吞下多根，沒有比較大小。[4][5][14][20]"
+        },
+        {
+          "ref": "7:13",
+          "question": "誰不聽誰？",
+          "phrases": [
+            "**不聽從**摩西和亞倫",
+            "**不聽**摩西和亞倫",
+            "**不肯聽**他們的話"
+          ],
+          "explanation": "第 6 章摩西推斷法老不會聽他。敘述者在這裏說法老沒有聽「他們」，兩兄弟一起面對王的拒絕。[6][19]"
+        },
+        {
+          "ref": "7:14",
+          "question": "法老的心怎樣了？",
+          "phrases": [
+            "法老心裡**頑固**",
+            "法老**心硬**",
+            "法老心裡**固執**"
+          ],
+          "explanation": "כָּבֵד 有沉重的意思。這個詞在 4:10 用來形容摩西的口，在這裏形容王的心。後半句給了具體的解釋，王拒絕放人。[7][16][19][23]"
+        },
+        {
+          "ref": "7:19",
+          "question": "血還會在哪裏出現？",
+          "phrases": [
+            "甚至在**木器、石器**裡",
+            "無論在**木器中，石器中**",
+            "連**木器石器**中"
+          ],
+          "explanation": "希伯來文寫木和石，三本都按器皿理解。回看上圖的陶罐，哪一種材料並不在本節所列之內？[9][11]"
+        },
+        {
+          "ref": "7:20",
+          "question": "誰舉起杖？",
+          "phrases": [
+            "**亞倫**在法老眼前",
+            "**亞倫**在法老和他臣僕眼前",
+            "**亞倫**在法老面前"
+          ],
+          "explanation": "從兩個人遵命到一個人舉杖，三譯都補出亞倫的名字。希臘古譯也從複數轉到單數，沒有在這裏再寫一次人名。[4][10][20]"
+        },
+        {
+          "ref": "7:22",
+          "question": "這次王的心和上次有何不同？",
+          "phrases": [
+            "法老的心就**剛硬**",
+            "法老心裏**剛硬**",
+            "法老卻心裡**剛硬**"
+          ],
+          "explanation": "希伯來文與第 13 節用同一動詞。希臘古譯第 13 節用 κατίσχυσεν，這裏用 ἐσκλήρυνεν，兩次都是王的心作主語。這跟第 3 節上帝直接說「我」有何不同？[6][12][13][20]"
+        },
+        {
+          "ref": "7:24",
+          "question": "王回宮時，其他人還要做甚麼？",
+          "phrases": [
+            "**挖地**找水喝",
+            "**挖掘**，要找水喝",
+            "**掘地**，要得水喝"
+          ],
+          "explanation": "三個譯本都寫出目的。請分辨經文哪裏說到找水，哪裏說到找到水。[1][2][3]"
         }
+      ],
+      "translationNote": "7:1 和修把「先知」放在旁註，正文先說職責。三本都有「你的」。回到 6:30，聽聽這個「你」剛說過甚麼。[1][2][3][18]\n7:3 這裏用 קשׁה，4:21 用 חזק。和修在兩處分別用「使」和「任憑」，希臘古譯兩處卻都用 σκληρυνῶ。不可把譯法的不同當成兩處主語不同。[12][19][20][22][23]\n7:9 《中文標準譯本》提示這名詞可以指體型大的動物。希臘古譯用 δράκων。下一幕只交代一根杖吞下多根，沒有比較大小。[4][5][14][20]\n7:13 第 6 章摩西推斷法老不會聽他。敘述者在這裏說法老沒有聽「他們」，兩兄弟一起面對王的拒絕。[6][19]\n7:14 כָּבֵד 有沉重的意思。這個詞在 4:10 用來形容摩西的口，在這裏形容王的心。後半句給了具體的解釋，王拒絕放人。[7][16][19][23]\n7:19 希伯來文寫木和石，三本都按器皿理解。回看上圖的陶罐，哪一種材料並不在本節所列之內？[9][11]\n7:20 從兩個人遵命到一個人舉杖，三譯都補出亞倫的名字。希臘古譯也從複數轉到單數，沒有在這裏再寫一次人名。[4][10][20]\n7:22 希伯來文與第 13 節用同一動詞。希臘古譯第 13 節用 κατίσχυσεν，這裏用 ἐσκλήρυνεν，兩次都是王的心作主語。這跟第 3 節上帝直接說「我」有何不同？[6][12][13][20]\n7:24 三個譯本都寫出目的。請分辨經文哪裏說到找水，哪裏說到找到水。[1][2][3]",
+      "canonicalReading": "王離開，掘水的人仍在河邊。",
+      "followUp": [
+        "第 170、177 日核對。"
       ]
     },
     "10163": {
@@ -49439,11 +50116,17 @@
       "book": "出埃及記",
       "day": 164,
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "8",
       "focus": [
+        "8:10",
         "8:15",
-        "8:23"
+        "8:16",
+        "8:19",
+        "8:21",
+        "8:23",
+        "8:29",
+        "8:32"
       ],
       "passage": "出 8:1–32（希伯來文 7:26–8:28）",
       "themes": [
@@ -49460,7 +50143,8 @@
         "重心從增添轉向撤除",
         "不放人與派來蟲羣同根",
         "心為主語和心為受詞",
-        "區分館藏定名與信仰推論，不為蛙災配上一個神名。"
+        "區分館藏定名與信仰推論，不為蛙災配上一個神名。",
+        "三個明天與兩次代求。"
       ],
       "connections": [
         [
@@ -49470,6 +50154,10 @@
         [
           "路 11:20、出 31:18",
           "手指意象和能力來源、書寫法版"
+        ],
+        [
+          "出 8:19、31:18／路 11:20／太 12:28",
+          "術士談上帝的手指，石版與趕鬼另有語境。路加字面、和修譯法與馬太原文不可混用。"
         ]
       ],
       "debates": [
@@ -49478,7 +50166,8 @@
         "術士稱神未具名"
       ],
       "applications": [
-        "覆診輪替與失信的代價"
+        "交貨後歸還工具",
+        "履行已約定的期限"
       ],
       "words": [
         [
@@ -49493,118 +50182,279 @@
           "ʾeṣbaʿ ʾĕlōhîm",
           "出 8:19（希伯來文 8:15）",
           "神的手指",
-          "術士說了一個很短的句子，用手指來形容神的作為。這裏用的是「神」，沒有直呼耶和華的名。經文讓我們聽見他們承認能力有別，卻沒有說他們從此開始敬拜耶和華。至於王，自己召來的人也未能令他改變決定。[4][12]"
+          "術士說了一個很短的句子，用手指來形容神的作為。這裏用的是אֱלֹהִים（上帝），沒有直呼耶和華的名。經文讓我們聽見他們承認能力有別，卻沒有說他們從此開始敬拜耶和華。至於王，自己召來的人也未能令他改變決定。[4][12]"
         ]
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544106/1178621/main-image",
-          "褐色石蛙伏在地上，背部有白色斑點，後腿屈起",
-          "蛙形護身符｜埃及新王國，約公元前 1300–1200 年",
-          "The Met 26.7.1143 · 斑岩 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/544106",
-          "館方把這隻兩厘米長的石蛙列為古埃及的護身符。[7] 單從外形，不能知道佩戴者向誰祈求甚麼。讀出 8:3、8，當蛙群進了王宮，法老託誰向誰祈求？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544106/1178621/main-image",
+          "alt": "褐色石蛙伏在地上，背部有白色斑點，後腿屈起",
+          "title": "蛙形護身符｜埃及新王國，約公元前 1300–1200 年",
+          "credit": "The Met 26.7.1143 · 斑岩 · 公有領域",
+          "license": "The Met 26.7.1143 · 斑岩 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/544106",
+          "reading": "館方把這隻兩厘米長的石蛙列為古埃及的護身符。[7] 單從外形，不能知道佩戴者向誰祈求甚麼。讀出 8:3、8，當蛙群進了王宮，法老託誰向誰祈求？"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 出 8 正文及旁註",
-          "https://www.bible.com/bible/312/EXO.8.CSBT",
-          "譯本對讀"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 8 正文及旁註",
-          "https://www.bible.com/zh-TW/bible/2625/EXO.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
-        ],
-        [
-          "《新譯本》繁體 · 出 8 正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/EXO.8.CNV",
-          "譯本對讀"
-        ],
-        [
-          "NET Bible · 出 8｜節號、喘息、蟲羣、救贖及祭物",
-          "https://www.biblegateway.com/passage/?search=Exodus+8&version=NET",
-          "翻譯註釋"
-        ],
-        [
-          "Bible Hub · 出 8:16｜塵土與蚊子",
-          "https://biblehub.com/interlinear/exodus/8-16.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 8:21｜放人與派來",
-          "https://biblehub.com/interlinear/exodus/8-21.htm",
-          "原文詞形"
-        ],
-        [
-          "The Met · Frog Amulet｜26.7.1143，石料及尺寸",
-          "https://www.metmuseum.org/art/collection/search/544106"
-        ],
-        [
-          "Bible Hub · 出 8:23｜救贖與兩群百姓",
-          "https://biblehub.com/interlinear/exodus/8-23.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 8:26｜摩西提出的危險",
-          "https://biblehub.com/interlinear/exodus/8-26.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 8:15｜使役式絕對不定詞",
-          "https://biblehub.com/interlinear/exodus/8-15.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 8:32｜法老使自己的心沉重",
-          "https://biblehub.com/interlinear/exodus/8-32.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 8:19｜手指與心剛硬",
-          "https://biblehub.com/interlinear/exodus/8-19.htm",
-          "原文詞形"
-        ],
-        [
-          "Swete 編《七十士譯本》出 8｜23 節，兩群人之間的分別",
-          "https://biblehub.com/sepd/exodus/8.htm",
-          "古譯本"
-        ],
-        [
-          "神版 · 路 11:14–23",
-          "https://www.bible.com/bible/2625/LUK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "Bible Hub · 路 11:20 的希臘文指頭",
-          "https://biblehub.com/interlinear/luke/11-20.htm"
-        ],
-        [
-          "神版 · 出 31:12–18",
-          "https://www.bible.com/bible/2625/EXO.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 出 8 正文及旁註",
+          "url": "https://www.bible.com/bible/312/EXO.8.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 出 8 正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/EXO.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 出 8 正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/EXO.8.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "NET Bible · 出 8｜節號、喘息、蟲羣、救贖及祭物",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8&version=NET",
+          "details": [
+            "翻譯註釋"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "Bible Hub · 出 8:16｜塵土與蚊子",
+          "url": "https://biblehub.com/interlinear/exodus/8-16.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 出 8:21｜放人與派來",
+          "url": "https://biblehub.com/interlinear/exodus/8-21.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "The Met · Frog Amulet｜26.7.1143，石料及尺寸",
+          "url": "https://www.metmuseum.org/art/collection/search/544106",
+          "details": []
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · 出 8:23｜救贖與兩群百姓",
+          "url": "https://biblehub.com/interlinear/exodus/8-23.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 出 8:26｜摩西提出的危險",
+          "url": "https://biblehub.com/interlinear/exodus/8-26.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub · 出 8:15｜使役式絕對不定詞",
+          "url": "https://biblehub.com/interlinear/exodus/8-15.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub · 出 8:32｜法老使自己的心沉重",
+          "url": "https://biblehub.com/interlinear/exodus/8-32.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 出 8:19｜手指與心剛硬",
+          "url": "https://biblehub.com/interlinear/exodus/8-19.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Swete 編《七十士譯本》出 8｜15、19、23、32 節",
+          "url": "https://biblehub.com/sepd/exodus/8.htm",
+          "details": [
+            "古譯本"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》神版 · 路 11:14–23",
+          "url": "https://www.bible.com/bible/2625/LUK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 15,
+          "label": "Bible Hub · 路 11:20 的希臘文指頭",
+          "url": "https://biblehub.com/interlinear/luke/11-20.htm",
+          "details": []
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版》神版 · 出 31:12–18",
+          "url": "https://www.bible.com/bible/2625/EXO.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 17,
+          "label": "WLC · 出 8，網頁依通行中文節號排列",
+          "url": "https://biblehub.com/wlc/exodus/8.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "SBLGNT · 路 11:14–23",
+          "url": "https://biblehub.com/sbl/luke/11.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "SBLGNT · 太 12:22–30",
+          "url": "https://biblehub.com/sbl/matthew/12.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "《和合本修訂版》太 12:22–30",
+          "url": "https://www.bible.com/bible/2625/MAT.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 21,
+          "label": "Swete 編《七十士譯本》· 出 31:18",
+          "url": "https://biblehub.com/sepd/exodus/31.htm",
+          "details": [
+            "古代譯本"
+          ]
+        }
       ],
-      "translations": [
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/EXO.8.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/zh-TW/bible/2625/EXO.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/EXO.8.CNV"
+        ]
+      },
+      "compareGroups": [
+        {
+          "ref": "8:10",
+          "question": "誰定下時間？",
+          "phrases": [
+            "**法老**回答：「明天。」",
+            "**他**說：「明天。」",
+            "**法老**說：“明天。”"
+          ],
+          "explanation": "和修保留「他」字。從第 9 節摩西把選擇交給誰，便能認出說話的人。希伯來文這句同樣沒有再寫出法老之名。[1][2][3][17]"
+        },
         {
           "ref": "8:15",
-          "question": "法老看見甚麼才改變態度？",
+          "question": "法老看見甚麼就改變了態度？",
           "phrases": [
             "看見災禍**有所緩解**",
             "見災禍**舒緩了**",
             "一見災禍**平息了**"
           ],
-          "explanation": "《新譯本》的「一見」讀來十分急切。《中文標準譯本》說「有所緩解」，《和合本修訂版》說「舒緩」。原文 הָרְוָחָה（hārəwāḥâ）指得以喘息。把第 14 節的臭氣也讀進來，誰有餘裕說已經好過一點？[1][2][3][4][10]"
+          "explanation": "הָרְוָחָה（hārəwāḥâ）指有了喘息的空間。希伯來文接着以王為行動者，希臘古譯則改為「他的心變沉重了」。讀到第 32 節再比較兩種文本。[4][10][13]"
+        },
+        {
+          "ref": "8:16",
+          "question": "從塵土而來的是甚麼？",
+          "phrases": [
+            "變成**蠓蚋**",
+            "變成**蚊子**",
+            "都變成**虱子**"
+          ],
+          "explanation": "三個蟲名提醒我們，古代用字未必能定出今天的物種。這一幕的來源地點和受害範圍卻十分清楚。[2][4][5]"
+        },
+        {
+          "ref": "8:19",
+          "question": "術士向法老怎樣解釋？",
+          "phrases": [
+            "這是**神的手指**所做的",
+            "這是**神的手指**",
+            "這是**神的手指頭**"
+          ],
+          "explanation": "希伯來文這句話很短。《中文標準譯本》在旁註標明「所做的」為輔助詞語。術士承認眼前有他們辦不到的事，王又怎樣回應？[1][12][17]"
+        },
+        {
+          "ref": "8:21",
+          "question": "誰「派」甚麼來？",
+          "phrases": [
+            "我就**打發**成群的蒼蠅",
+            "我要**派**成羣的蒼蠅",
+            "我必**叫**蒼蠅落在你"
+          ],
+          "explanation": "第 21 節從不放人走到差來蟲羣，兩個動作共用字根 שלח。把這兩個動作都換成「送」，再分辨方向。[6][17]"
         },
         {
           "ref": "8:23",
-          "question": "兩群人中間，上帝要設立甚麼？",
+          "question": "上帝在兩群人之間設立甚麼？",
           "phrases": [
             "把我的子民和你的子民**區分開來**",
             "我要**施行救贖，區隔**我的百姓和你的百姓",
             "把我的人民和你的人民**分別出來**"
           ],
-          "explanation": "馬所拉文本作 פְדֻת（p̄əḏuṯ，救贖）。《和合本修訂版》保留這個詞，也說明區隔的作用。《新譯本》旁註交代正文參照古譯，希臘文 διαστολή（diastolē）就是分別。《中文標準譯本》也寫區分，單憑譯文不能斷定所據底本。第 22 節支持分別的意思，保留救贖則讓人看見上帝這樣做，對歌珊地的人意味着甚麼。[1][2][3][4][8][13]"
+          "explanation": "馬所拉文本作 פְדֻת（fəḏuṯ，救贖）。和修同時譯出區隔。《新譯本》旁註交代參照古譯，希臘文 διαστολή 指分別。《中文標準譯本》也寫區分，單憑譯文未能確定所據底本。[3][4][8][13]"
+        },
+        {
+          "ref": "8:29",
+          "question": "第三次的「明天」關乎誰？",
+          "phrases": [
+            "蒼蠅**明天離開**法老",
+            "蒼蠅**明天離開**法老",
+            "蒼蠅**明天可以離開**法老"
+          ],
+          "explanation": "讀到法老之後，還有臣僕和百姓。摩西替他們求的，和第 28 節王剛答應的，各是誰可以離開？[1][2][3]"
+        },
+        {
+          "ref": "8:32",
+          "question": "百姓得以離開嗎？",
+          "phrases": [
+            "法老**又硬著心**",
+            "法老**又硬着心**",
+            "法老**還是心裡剛硬**"
+          ],
+          "explanation": "希伯來文和希臘古譯這次都寫明法老使自己的心沉重。結尾仍然是王不放人。留意這裏的主語和第 19 節有何不同。[11][12][13]"
         }
+      ],
+      "translationNote": "8:10 和修保留「他」字。從第 9 節摩西把選擇交給誰，便能認出說話的人。希伯來文這句同樣沒有再寫出法老之名。[1][2][3][17]\n8:15 הָרְוָחָה（hārəwāḥâ）指有了喘息的空間。希伯來文接着以王為行動者，希臘古譯則改為「他的心變沉重了」。讀到第 32 節再比較兩種文本。[4][10][13]\n8:16 三個蟲名提醒我們，古代用字未必能定出今天的物種。這一幕的來源地點和受害範圍卻十分清楚。[2][4][5]\n8:19 希伯來文這句話很短。《中文標準譯本》在旁註標明「所做的」為輔助詞語。術士承認眼前有他們辦不到的事，王又怎樣回應？[1][12][17]\n8:21 第 21 節從不放人走到差來蟲羣，兩個動作共用字根 שלח。把這兩個動作都換成「送」，再分辨方向。[6][17]\n8:23 馬所拉文本作 פְדֻת（fəḏuṯ，救贖）。和修同時譯出區隔。《新譯本》旁註交代參照古譯，希臘文 διαστολή 指分別。《中文標準譯本》也寫區分，單憑譯文未能確定所據底本。[3][4][8][13]\n8:29 讀到法老之後，還有臣僕和百姓。摩西替他們求的，和第 28 節王剛答應的，各是誰可以離開？[1][2][3]\n8:32 希伯來文和希臘古譯這次都寫明法老使自己的心沉重。結尾仍然是王不放人。留意這裏的主語和第 19 節有何不同。[11][12][13]",
+      "canonicalReading": "三個明天與兩次代求。",
+      "followUp": [
+        "第 215、442、1110 日分別核。"
       ]
     },
     "10164": {
@@ -49612,12 +50462,17 @@
       "book": "出埃及記",
       "day": 165,
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "9",
       "focus": [
+        "9:6",
         "9:12",
+        "9:16",
         "9:20",
-        "9:32"
+        "9:21",
+        "9:27",
+        "9:32",
+        "9:34"
       ],
       "passage": "出 9:1–35",
       "themes": [
@@ -49634,7 +50489,8 @@
         "術士不能站與王仍存活",
         "臣僕也是奴僕的主人",
         "王認罪後敘述再判犯罪",
-        "區分 4:21、7:3 的預告、9:12 的行動和 9:34 王與臣僕的責任。"
+        "區分 4:21、7:3 的預告、9:12 的行動和 9:34 王與臣僕的責任。",
+        "敬畏警告與王認罪之後的行動。"
       ],
       "connections": [
         [
@@ -49644,6 +50500,10 @@
         [
           "出 10:1–7",
           "冰雹所剩和臣僕的發言"
+        ],
+        [
+          "出 9:16、33:19／羅 9:14–18／箴 22:3",
+          "希臘古譯保全、保羅興起及原敘事第 17 節的責問同讀。"
         ]
       ],
       "debates": [
@@ -49653,7 +50513,8 @@
         "粗麥和黑麥"
       ],
       "applications": [
-        "取消聚會時通知場地當值人員"
+        "戶外活動提早結束",
+        "為最後離場者留出時間"
       ],
       "words": [
         [
@@ -49672,125 +50533,285 @@
         ]
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544065/1151788/main-image",
-          "一排高低不一的大麥穗，有的傾斜，有的直立，穗粒清晰可見",
-          "成熟的大麥｜埃及新王國，約公元前 1347–1330 年",
-          "The Met 1985.328.24 · 石灰岩及顏料 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/544065",
-          "館方指出，雕刻的穗跟實物一樣大，殘件可能原屬阿瑪爾納，原來整幅畫面已無從確定。看着吐穗的大麥，再找一找第 32 節哪兩種作物還未長成。"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544065/1151788/main-image",
+          "alt": "一排高低不一的大麥穗，有的傾斜，有的直立，穗粒清晰可見",
+          "title": "成熟的大麥｜埃及新王國，約公元前 1347–1330 年",
+          "credit": "The Met 1985.328.24 · 石灰岩及顏料 · 公有領域",
+          "license": "The Met 1985.328.24 · 石灰岩及顏料 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/544065",
+          "reading": "第 150 日看這塊浮雕時，我們關心收成歸誰。今天看看麥穗已經長到甚麼程度。館方說，這些穗與實物一樣大。殘件可能原屬阿瑪爾納，原來整幅畫面已無從確定。第 32 節哪兩種作物還未長成？[11]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 出 9 正文及旁註",
-          "https://www.bible.com/bible/312/EXO.9.CSBT",
-          "譯本對讀"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 9 正文及旁註",
-          "https://www.biblegateway.com/passage/?search=%E5%87%BA%E5%9F%83%E5%8F%8A%E8%A8%98+9&version=RCU17TS",
-          "譯本對讀"
-        ],
-        [
-          "《新譯本》繁體 · 出 9 正文及旁註",
-          "https://www.bible.com/bible/40/EXO.9.CNV",
-          "譯本對讀"
-        ],
-        [
-          "Bible Hub · 出 9:7｜派人和放人",
-          "https://biblehub.com/interlinear/exodus/9-7.htm",
-          "原文詞形"
-        ],
-        [
-          "NET Bible · 出 9｜6、16、20 節，全體、存活及單數用法",
-          "https://www.biblegateway.com/passage/?search=Exodus+9&version=NET",
-          "翻譯註釋"
-        ],
-        [
-          "Bible Hub · 出 9:16｜使你站立",
-          "https://biblehub.com/interlinear/exodus/9-16.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 9:20｜兩層僕人與使人逃走",
-          "https://biblehub.com/interlinear/exodus/9-20.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 9:21｜不放在心上",
-          "https://biblehub.com/interlinear/exodus/9-21.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 9:31｜亞麻及大麥",
-          "https://biblehub.com/interlinear/exodus/9-31.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 9:32｜粗麥及生長期",
-          "https://biblehub.com/interlinear/exodus/9-32.htm",
-          "原文詞形"
-        ],
-        [
-          "The Met · Ripe barley｜1985.328.24，比例與可能來源",
-          "https://www.metmuseum.org/art/collection/search/544065"
-        ],
-        [
-          "Bible Hub · 出 9:12｜上帝和法老的心",
-          "https://biblehub.com/interlinear/exodus/9-12.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 9:34｜他和臣僕",
-          "https://biblehub.com/interlinear/exodus/9-34.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 9:30｜摩西對王的回答",
-          "https://biblehub.com/interlinear/exodus/9-30.htm",
-          "原文詞形"
-        ],
-        [
-          "神版 · 箴 22:3",
-          "https://www.bible.com/bible/2625/PRO.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "神版 · 出 10:1–7",
-          "https://www.bible.com/bible/2625/EXO.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 出 9 正文及旁註",
+          "url": "https://www.bible.com/bible/312/EXO.9.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 出 9 正文及旁註",
+          "url": "https://www.biblegateway.com/passage/?search=%E5%87%BA%E5%9F%83%E5%8F%8A%E8%A8%98+9&version=RCU17TS",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 出 9 正文及旁註",
+          "url": "https://www.bible.com/bible/40/EXO.9.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 出 9:7｜派人和放人",
+          "url": "https://biblehub.com/interlinear/exodus/9-7.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 出 9｜6、16、20 節，全體、存活及單數用法",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+9&version=NET",
+          "details": [
+            "翻譯註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 出 9:16｜使你站立",
+          "url": "https://biblehub.com/interlinear/exodus/9-16.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 出 9:20｜兩層僕人與使人逃走",
+          "url": "https://biblehub.com/interlinear/exodus/9-20.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · 出 9:21｜不放在心上",
+          "url": "https://biblehub.com/interlinear/exodus/9-21.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 出 9:31｜亞麻及大麥",
+          "url": "https://biblehub.com/interlinear/exodus/9-31.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "Bible Hub · 出 9:32｜粗麥及生長期",
+          "url": "https://biblehub.com/interlinear/exodus/9-32.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "The Met · Ripe barley｜1985.328.24，比例與可能來源",
+          "url": "https://www.metmuseum.org/art/collection/search/544065",
+          "details": []
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 出 9:12｜上帝和法老的心",
+          "url": "https://biblehub.com/interlinear/exodus/9-12.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Bible Hub · 出 9:34｜他和臣僕",
+          "url": "https://biblehub.com/interlinear/exodus/9-34.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "Bible Hub · 出 9:30｜摩西對王的回答",
+          "url": "https://biblehub.com/interlinear/exodus/9-30.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "《和合本修訂版》神版 · 箴 22:3",
+          "url": "https://www.bible.com/bible/2625/PRO.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版》神版 · 出 10:1–7",
+          "url": "https://www.bible.com/bible/2625/EXO.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 17,
+          "label": "WLC · 出 9",
+          "url": "https://biblehub.com/wlc/exodus/9.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "Swete 編《七十士譯本》· 出 9:12、16、19–21、25、34",
+          "url": "https://biblehub.com/sepd/exodus/9.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "SBLGNT · 羅 9:14–18",
+          "url": "https://biblehub.com/sbl/romans/9.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "《和合本修訂版》羅 9:14–18",
+          "url": "https://www.bible.com/bible/2625/ROM.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 21,
+          "label": "Swete 編《七十士譯本》· 出 33:18–19",
+          "url": "https://biblehub.com/sepd/exodus/33.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 22,
+          "label": "WLC · 出 33:18–19",
+          "url": "https://biblehub.com/wlc/exodus/33.htm",
+          "details": [
+            "原文對照"
+          ]
+        }
       ],
-      "translations": [
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/EXO.9.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/de/bible/2625/EXO.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/bible/40/EXO.9.CNV"
+        ]
+      },
+      "compareGroups": [
+        {
+          "ref": "9:6",
+          "question": "「全都」說的是哪一群？",
+          "phrases": [
+            "埃及的牲畜**全都**死了",
+            "埃及的牲畜**全都**死了",
+            "埃及人**全部的牲畜**都死了"
+          ],
+          "explanation": "三譯都讓我們遇上同一個問題。第 3 節指田間，第 6 節沒有重複這個限制。NET 另提到各類牲畜都有死亡的可能。請連同後來的牲畜一起考慮。[1][2][3][5]"
+        },
         {
           "ref": "9:12",
-          "question": "這一次誰是主語？",
+          "question": "這一次誰使心剛硬？",
           "phrases": [
             "耶和華**使**法老的心剛硬",
             "耶和華**任憑**法老的心剛硬",
             "耶和華**使**法老心裡剛硬"
           ],
-          "explanation": "原文把耶和華寫作主語，法老的心是受詞。《中文標準譯本》和《新譯本》用「使」直接表達這個關係。《和合本修訂版》的「任憑」側重上帝容許王沿着原來的方向走。這是對上帝如何行動的理解，原句沒有另一個表示准許的動詞。[1][2][3][12]"
+          "explanation": "跟第 160 日的預告一樣，和修譯作「任憑」。希伯來文沒有另外表示准許的動詞。希臘古譯在這裏也以主為行動者，以法老的心為受詞。[12][17][18]"
+        },
+        {
+          "ref": "9:16",
+          "question": "法老為甚麼仍然站得住？",
+          "phrases": [
+            "我使你**存留**",
+            "我讓你**存活**",
+            "我使你**存留**"
+          ],
+          "explanation": "三譯都按第 15 節來讀。希臘古譯改用被動語態 διετηρήθης，意思是「你得以保全」。請比較下文保羅引用這節時所用的動詞。[5][6][18][19]"
         },
         {
           "ref": "9:20",
-          "question": "誰可以進屋？",
+          "question": "臣僕讓誰進屋？",
           "phrases": [
             "讓自己的**僕人們和牲畜逃避**進房屋",
             "讓他的**奴僕和牲畜逃**進屋裏",
             "叫他的**僕人和牲畜進**屋裡來"
           ],
-          "explanation": "《新譯本》寫出進屋的指令，《中文標準譯本》和《和合本修訂版》還讓人聽出逃難的急切。三譯都有一個替別人作安排的人。第 21 節那位也有同樣的權力，他讓人留在哪裏？[1][2][3][7][8]"
+          "explanation": "三譯依希伯來文同時提人和牲畜。希臘古譯第 19 節警告仍提兩者，到第 20、21 節敘述人的決定時，卻只明說牲畜的去留。第 25 節再寫人畜一同遭災。[7][8][17][18]"
+        },
+        {
+          "ref": "9:21",
+          "question": "另一批人怎樣對待警告？",
+          "phrases": [
+            "不把耶和華這話**放在心上**",
+            "不把耶和華這話**放在心上**",
+            "不把耶和華這話**放在心上**"
+          ],
+          "explanation": "這個說法令人想起 7:23 法老看見河水變血之後的反應。這裏緊接着一句，寫明誰因此留在田間。[8][17]"
+        },
+        {
+          "ref": "9:27",
+          "question": "誰先說犯罪？",
+          "phrases": [
+            "這一次我**犯了罪**",
+            "這一次我**犯罪了**",
+            "這一次我**犯了罪**了"
+          ],
+          "explanation": "「這一次」把話放在冰雹當中。先聽王怎樣評價自己，再讀雨停後敘述者怎樣說。[1][2][3]"
         },
         {
           "ref": "9:32",
-          "question": "哪種麥子和小麥一起倖存？",
+          "question": "甚麼和小麥一起倖存？",
           "phrases": [
             "小麥和**黑麥**",
             "小麥和**粗麥**",
             "小麥和**粗麥**"
           ],
-          "explanation": "《中文標準譯本》把 כֻּסֶּמֶת（kussemeṯ）譯為黑麥，《和合本修訂版》和《新譯本》用粗麥。這一節說明倖存的原因在於生長得較遲。單靠這場冰雹，還分辨不了現代植物分類上的品種。[1][2][3][10]"
+          "explanation": "כֻּסֶּמֶת（kussemeṯ）有不同譯名。本節解釋的是這兩種作物生長較遲。單靠這場冰雹，難以判定現代植物分類上的品種。[9][10]"
+        },
+        {
+          "ref": "9:34",
+          "question": "雨停以後，敘述者用了哪個詞？",
+          "phrases": [
+            "就**再次犯罪**",
+            "**又再犯罪**",
+            "就**更加犯罪**"
+          ],
+          "explanation": "希伯來文用「加」接「犯罪」。前兩本突出重複，《新譯本》讓人聽出程度加深。第 27 節王剛承認的事，在第 34 節又出現了。[13][17]"
         }
+      ],
+      "translationNote": "9:6 三譯都讓我們遇上同一個問題。第 3 節指田間，第 6 節沒有重複這個限制。NET 另提到各類牲畜都有死亡的可能。請連同後來的牲畜一起考慮。[1][2][3][5]\n9:12 跟第 160 日的預告一樣，和修譯作「任憑」。希伯來文沒有另外表示准許的動詞。希臘古譯在這裏也以主為行動者，以法老的心為受詞。[12][17][18]\n9:16 三譯都按第 15 節來讀。希臘古譯改用被動語態 διετηρήθης，意思是「你得以保全」。請比較下文保羅引用這節時所用的動詞。[5][6][18][19]\n9:20 三譯依希伯來文同時提人和牲畜。希臘古譯第 19 節警告仍提兩者，到第 20、21 節敘述人的決定時，卻只明說牲畜的去留。第 25 節再寫人畜一同遭災。[7][8][17][18]\n9:21 這個說法令人想起 7:23 法老看見河水變血之後的反應。這裏緊接着一句，寫明誰因此留在田間。[8][17]\n9:27 「這一次」把話放在冰雹當中。先聽王怎樣評價自己，再讀雨停後敘述者怎樣說。[1][2][3]\n9:32 כֻּסֶּמֶת（kussemeṯ）有不同譯名。本節解釋的是這兩種作物生長較遲。單靠這場冰雹，難以判定現代植物分類上的品種。[9][10]\n9:34 希伯來文用「加」接「犯罪」。前兩本突出重複，《新譯本》讓人聽出程度加深。第 27 節王剛承認的事，在第 34 節又出現了。[13][17]",
+      "canonicalReading": "敬畏警告與王認罪之後的行動。",
+      "followUp": [
+        "第 217、613、1291 日。"
       ]
     },
     "10165": {
@@ -49798,11 +50819,18 @@
       "book": "出埃及記",
       "day": 166,
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "10",
       "focus": [
+        "10:1",
         "10:2",
-        "10:26"
+        "10:7",
+        "10:9",
+        "10:11",
+        "10:19",
+        "10:23",
+        "10:26",
+        "10:27"
       ],
       "passage": "出 10:1–29",
       "themes": [
@@ -49818,7 +50846,8 @@
         "兩次要到幾時",
         "綠色、蝗蟲、一蹄三次不留",
         "不能相見至禁止見面",
-        "前三組災禍由三次清早與三次不記預警組成。誰要認識耶和華，從法老轉向以色列各代。"
+        "前三組災禍由三次清早與三次不記預警組成。誰要認識耶和華，從法老轉向以色列各代。",
+        "從要聽故事的孩子到一起走的兒女。"
       ],
       "connections": [
         [
@@ -49828,6 +50857,10 @@
         [
           "出 12:24–28、申 31:10–13",
           "兒女發問與全體聽律法"
+        ],
+        [
+          "出 10、12／申 31:10–13",
+          "希伯來文單數到複數和古譯複數分辨，對照名單的範圍。"
         ]
       ],
       "debates": [
@@ -49837,7 +50870,8 @@
         "紅海譯名不能確定渡海地點"
       ],
       "applications": [
-        "口述歷史讓兒童提問"
+        "幾代人一同敬拜",
+        "一起學一段詩歌"
       ],
       "words": [
         [
@@ -49856,104 +50890,237 @@
         ]
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544254/1210335/main-image",
-          "木製牛舍分兩格，右邊的牛並排朝向飼槽，左邊有人坐在牛隻前面",
-          "牛舍模型｜埃及中王國，約公元前 1981–1975 年",
-          "The Met 20.3.9 · 彩繪木模型 · 公有領域",
-          "https://www.metmuseum.org/art/collection/search/544254",
-          "這件模型連同另外二十三件模型在 Meketre 墓的暗室出土。試找出門邊的人和放在餵飼者身旁的飼料。"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544254/1210335/main-image",
+          "alt": "木製牛舍分兩格，右邊的牛並排朝向飼槽，左邊有人坐在牛隻前面",
+          "title": "牛舍模型｜埃及中王國，約公元前 1981–1975 年",
+          "credit": "The Met 20.3.9 · 彩繪木模型 · 公有領域",
+          "license": "The Met 20.3.9 · 彩繪木模型 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/544254",
+          "reading": "這件模型連同另外二十三件模型在 Meketre 墓的暗室出土。試找出門邊的人和放在餵飼者身旁的飼料。"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 出 10 正文及旁註",
-          "https://www.bible.com/bible/312/EXO.10.CSBT",
-          "譯本對讀"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 10 正文及旁註",
-          "https://www.bible.com/bible/2625/EXO.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
-        ],
-        [
-          "《新譯本》繁體 · 出 10 正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/EXO.10.CNV",
-          "譯本對讀"
-        ],
-        [
-          "Bible Hub · 出 10:2｜單數講述和複數知道",
-          "https://biblehub.com/interlinear/exodus/10-2.htm",
-          "原文詞形"
-        ],
-        [
-          "NET Bible · 出 10｜第 2、7、10、26 節，受辱、羅網與談判",
-          "https://www.biblegateway.com/passage/?search=Exodus+10&version=NET",
-          "翻譯註釋"
-        ],
-        [
-          "Bible Hub · 出 10:7｜臣僕的質問",
-          "https://biblehub.com/interlinear/exodus/10-7.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 10:10｜王的警告",
-          "https://biblehub.com/interlinear/exodus/10-10.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 10:11｜壯年人",
-          "https://biblehub.com/interlinear/exodus/10-11.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 10:26｜蹄和留下的動詞",
-          "https://biblehub.com/interlinear/exodus/10-26.htm",
-          "原文詞形"
-        ],
-        [
-          "The Met · Model Cattle Stable from the Tomb of Meketre｜20.3.9，出土位置、餵飼與人手",
-          "https://www.metmuseum.org/art/collection/search/544254"
-        ],
-        [
-          "Bible Hub · 出 10:23｜各人和弟兄",
-          "https://biblehub.com/interlinear/exodus/10-23.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 10:20｜耶和華使心剛硬",
-          "https://biblehub.com/interlinear/exodus/10-20.htm",
-          "原文詞形"
-        ],
-        [
-          "Bible Hub · 出 10:27｜上帝的行動和王不願意",
-          "https://biblehub.com/interlinear/exodus/10-27.htm",
-          "原文詞形"
-        ],
-        [
-          "神版 · 出 12:24–28",
-          "https://www.bible.com/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "神版 · 申 31:10–13",
-          "https://www.bible.com/bible/2625/DEU.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
-        ],
-        [
-          "Dale C. Allison, Jr. · The New Moses，災禍三組的比較表，八章節號依希伯來文",
-          "https://www.marquette.edu/maqom/Allison2.pdf#page=17",
-          "研究及註釋"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 出 10 正文及旁註",
+          "url": "https://www.bible.com/bible/312/EXO.10.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 出 10 正文及旁註",
+          "url": "https://www.bible.com/bible/2625/EXO.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 出 10 正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/EXO.10.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Bible Hub · 出 10:2｜單數講述和複數知道",
+          "url": "https://biblehub.com/interlinear/exodus/10-2.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 出 10｜第 2、7、10、26 節，受辱、羅網與談判",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+10&version=NET",
+          "details": [
+            "翻譯註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "Bible Hub · 出 10:7｜臣僕的質問",
+          "url": "https://biblehub.com/interlinear/exodus/10-7.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "Bible Hub · 出 10:10｜王的警告",
+          "url": "https://biblehub.com/interlinear/exodus/10-10.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "Bible Hub · 出 10:11｜壯年人",
+          "url": "https://biblehub.com/interlinear/exodus/10-11.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "Bible Hub · 出 10:26｜蹄和留下的動詞",
+          "url": "https://biblehub.com/interlinear/exodus/10-26.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "The Met · Model Cattle Stable from the Tomb of Meketre｜20.3.9，出土位置、餵飼與人手",
+          "url": "https://www.metmuseum.org/art/collection/search/544254",
+          "details": []
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub · 出 10:23｜各人和弟兄",
+          "url": "https://biblehub.com/interlinear/exodus/10-23.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "Bible Hub · 出 10:20｜耶和華使心剛硬",
+          "url": "https://biblehub.com/interlinear/exodus/10-20.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "Bible Hub · 出 10:27｜上帝的行動和王不願意",
+          "url": "https://biblehub.com/interlinear/exodus/10-27.htm",
+          "details": [
+            "原文詞形"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》神版 · 出 12:24–28",
+          "url": "https://www.bible.com/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 15,
+          "label": "《和合本修訂版》神版 · 申 31:10–13",
+          "url": "https://www.bible.com/bible/2625/DEU.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": []
+        },
+        {
+          "number": 16,
+          "label": "Dale C. Allison, Jr. · The New Moses: A Matthean Typology，頁 210–211，註 170｜三組災禍，表據 Nahum Sarna《Exodus》頁 76，依希伯來文節號",
+          "url": "https://www.marquette.edu/maqom/Allison2.pdf#page=17",
+          "details": [
+            "研究及註釋"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "WLC · 出 10",
+          "url": "https://biblehub.com/wlc/exodus/10.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "Swete 編《七十士譯本》· 出 10:1–2、19、23、26",
+          "url": "https://biblehub.com/sepd/exodus/10.htm",
+          "details": [
+            "古代譯本"
+          ]
+        }
       ],
-      "translations": [
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/EXO.10.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/EXO.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/EXO.10.CNV"
+        ]
+      },
+      "compareGroups": [
+        {
+          "ref": "10:1",
+          "question": "這次提到誰的心？",
+          "phrases": [
+            "使他和他的**臣僕**硬著心",
+            "也使他**臣僕**硬着心",
+            "他**臣僕的心**剛硬"
+          ],
+          "explanation": "第 9 章末已提法老和臣僕，這裏換成上帝自述，用「使沉重」一詞。第 7 節，有臣僕向王提出要求。他們想達到甚麼目的？[6][17]"
+        },
         {
           "ref": "10:2",
-          "question": "要怎樣向兒孫講述埃及的遭遇？",
+          "question": "要怎樣講述埃及的遭遇？",
           "phrases": [
             "我**嚴厲對付**埃及的事",
             "我**嚴厲對付**埃及的事",
             "**愚弄**埃及人的事"
           ],
-          "explanation": "《新譯本》讓我們看見自高的強權受辱。《中文標準譯本》和《和合本修訂版》則強調對付的嚴厲。原文 הִתְעַלַּלְתִּי（hiṯʿallaltî）有戲弄對方的意味，NET 註釋也列出嚴厲相待的理解。不要急於把它改寫成一個輕鬆的故事。上一章田間的人畜，仍在這段記憶裏。[1][2][3][4][5]"
+          "explanation": "הִתְעַלַּלְתִּי（hiṯʿallaltî）有戲弄、使人受辱的意味。希臘古譯也用嘲弄的說法，還把講述和知道都寫成複數。希伯來文卻由「你」講述轉到「你們」知道。[4][5][17][18]"
+        },
+        {
+          "ref": "10:7",
+          "question": "埃及的處境有多危急？",
+          "phrases": [
+            "埃及**已經毀了**",
+            "埃及**快要滅亡了**",
+            "埃及**已經毀滅了**"
+          ],
+          "explanation": "אָבְדָה 是完成形。兩本強調損害已經造成，和修突出滅亡迫在眉睫。蝗蟲還沒有來，臣僕已經要王看看埃及到了甚麼地步。[2][5][6][17]"
+        },
+        {
+          "ref": "10:9",
+          "question": "摩西提到哪些家人？",
+          "phrases": [
+            "我們的**兒子們、女兒們**",
+            "我們的**兒子和女兒**",
+            "我們的**兒女**同去"
+          ],
+          "explanation": "希伯來文先後說兒子和女兒。第 2 節提到兒子和孫子，這裏加上女兒，還有同行的老少。[1][2][3][17]"
+        },
+        {
+          "ref": "10:11",
+          "question": "王只肯讓誰離開？",
+          "phrases": [
+            "你們中的**男人**",
+            "你們**壯年人**去",
+            "你們的**男子**可以去"
+          ],
+          "explanation": "הַגְּבָרִים 指男子。和修讓人想到成年男子和孩子的分別。請從王剛說過的話，找出他要留下誰。[7][8]"
+        },
+        {
+          "ref": "10:19",
+          "question": "蝗蟲被吹到哪裏？",
+          "phrases": [
+            "吹入**紅海**",
+            "吹入**紅海**",
+            "投進**紅海**裡"
+          ],
+          "explanation": "三譯相同，和修旁註卻留下另一個名字。希臘古譯明說紅海，地名本身不足以標出日後渡海的路線。[2][17][18]"
+        },
+        {
+          "ref": "10:23",
+          "question": "黑暗中，人為甚麼沒有起來？",
+          "phrases": [
+            "誰也**不能**起來離開原處",
+            "誰也**不敢**起身離開原地",
+            "誰也**不能**起來離開自己的地方"
+          ],
+          "explanation": "「不敢」和「不能」各帶出一種解釋。希伯來文只說人沒有起來。希臘古譯把原地說得更具體，沒有人從牀鋪起來。[11][17][18]"
         },
         {
           "ref": "10:26",
@@ -49963,8 +51130,23 @@
             "連**一蹄**也不留下",
             "連**一隻**也不留下"
           ],
-          "explanation": "《新譯本》把牲畜數目直接說出來。《中文標準譯本》和《和合本修訂版》讓人聽見身體的一部分。若只讀這個短語，會以為摩西已經知道每頭牲畜的用途。請讀到句號，他十分確定的和仍然不知道的，分別是甚麼？[1][2][3][9]"
+          "explanation": "《新譯本》按牲畜數目來說，另兩本保留「蹄」的形象。繼續讀到句末，摩西十分確定的和仍然不知道的，分別是甚麼？[9][17]"
+        },
+        {
+          "ref": "10:27",
+          "question": "同一節裏，誰做了甚麼？",
+          "phrases": [
+            "他就**不肯**讓他們走",
+            "法老**不肯**放他們走",
+            "他**不願意**讓他們離開"
+          ],
+          "explanation": "前半句提上帝的行動，後半句 וְלֹא אָבָה 說出王的意願。這跟前面幾章只說他「不聽」多交代了甚麼？[12][13][17]"
         }
+      ],
+      "translationNote": "10:1 第 9 章末已提法老和臣僕，這裏換成上帝自述，用「使沉重」一詞。第 7 節，有臣僕向王提出要求。他們想達到甚麼目的？[6][17]\n10:2 הִתְעַלַּלְתִּי（hiṯʿallaltî）有戲弄、使人受辱的意味。希臘古譯也用嘲弄的說法，還把講述和知道都寫成複數。希伯來文卻由「你」講述轉到「你們」知道。[4][5][17][18]\n10:7 אָבְדָה 是完成形。兩本強調損害已經造成，和修突出滅亡迫在眉睫。蝗蟲還沒有來，臣僕已經要王看看埃及到了甚麼地步。[2][5][6][17]\n10:9 希伯來文先後說兒子和女兒。第 2 節提到兒子和孫子，這裏加上女兒，還有同行的老少。[1][2][3][17]\n10:11 הַגְּבָרִים 指男子。和修讓人想到成年男子和孩子的分別。請從王剛說過的話，找出他要留下誰。[7][8]\n10:19 三譯相同，和修旁註卻留下另一個名字。希臘古譯明說紅海，地名本身不足以標出日後渡海的路線。[2][17][18]\n10:23 「不敢」和「不能」各帶出一種解釋。希伯來文只說人沒有起來。希臘古譯把原地說得更具體，沒有人從牀鋪起來。[11][17][18]\n10:26 《新譯本》按牲畜數目來說，另兩本保留「蹄」的形象。繼續讀到句末，摩西十分確定的和仍然不知道的，分別是甚麼？[9][17]\n10:27 前半句提上帝的行動，後半句 וְלֹא אָבָה 說出王的意願。這跟前面幾章只說他「不聽」多交代了甚麼？[12][13][17]",
+      "canonicalReading": "從要聽故事的孩子到一起走的兒女。",
+      "followUp": [
+        "第 168 日已重讀，第 347 日再查。"
       ]
     },
     "10166": {
@@ -49972,10 +51154,16 @@
       "book": "出埃及記",
       "day": 167,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "11",
       "focus": [
+        "11:1",
+        "11:3",
+        "11:4",
         "11:5",
+        "11:6",
+        "11:7",
+        "11:8",
         "11:10"
       ],
       "passage": "出 11:1–10",
@@ -49991,7 +51179,8 @@
         "臣僕眼光和下拜",
         "放人預告與不放的結尾",
         "11:5 分辨原文反覆與中譯省略，11:10 按總結功能讀。",
-        "照片只見俯身人物上身。館藏定名和照片可見之處分開處理，撤去臂、膝及石磨的觀察指令。"
+        "照片只見俯身人物上身。館藏定名和照片可見之處分開處理，撤去臂、膝及石磨的觀察指令。",
+        "從石磨後的母親聽埃及的哀聲。"
       ],
       "connections": [
         [
@@ -50001,6 +51190,10 @@
         [
           "出 3:7、12:30",
           "兩地哀聲"
+        ],
+        [
+          "出 3:7、4:22–23、11、12:30／詩 10、136",
+          "出 3 和 11 同一名詞，轉到受審判的人。不可從摩西離去推論其怒氣所向。"
         ]
       ],
       "debates": [
@@ -50009,7 +51202,8 @@
         "任憑與使"
       ],
       "applications": [
-        "報道中的獲釋家庭與喪親者"
+        "釋放與喪親同見於新聞",
+        "向上帝保留問題"
       ],
       "words": [
         [
@@ -50028,57 +51222,195 @@
         ]
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/552233/1219238/main-image",
-          "俯身人物的彩繪石灰岩殘像，頭部和軀幹尚存，雙臂殘缺",
-          "磨穀的僕人｜埃及古王國，約公元前 2420–2323 年",
-          "The Met · 公有領域 · 館藏原頁",
-          "https://www.metmuseum.org/art/collection/search/552233",
-          "館方推測這件殘像可能來自吉薩。試遮住作品名稱，只看人物的臉和身體向前傾的姿勢。還能辨出她在做甚麼嗎？出 11:5 用哪一件工具讓我們知道婢女在哪裏？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/552233/1219238/main-image",
+          "alt": "俯身人物的彩繪石灰岩殘像，頭部和軀幹尚存，雙臂殘缺",
+          "title": "磨穀的僕人｜埃及古王國，約公元前 2420–2323 年",
+          "credit": "The Met · 1979.403 · 公有領域",
+          "license": "The Met · 1979.403 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/552233",
+          "reading": "館方推測這件殘像可能來自吉薩。試遮住作品名稱，只看人物的臉和身體向前傾的姿勢。還能辨出她在做甚麼嗎？出 11:5 用哪一件工具讓我們知道婢女在哪裏？"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 出 11 正文及旁註",
-          "https://www.bible.com/bible/312/EXO.11.CSBT",
-          "譯本對讀"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 11 正文及旁註",
-          "https://www.bible.com/bible/2625/EXO.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
-        ],
-        [
-          "《新譯本》繁體 · 出 11 正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/EXO.11.CNV",
-          "譯本對讀"
-        ],
-        [
-          "Westminster Leningrad Codex · 出 11",
-          "https://biblehub.com/wlc/exodus/11.htm",
-          "原文"
-        ],
-        [
-          "NET Bible · 出 11 譯註與經文註釋，出 11:1–10",
-          "https://www.biblegateway.com/passage/?search=Exodus+11&version=NET",
-          "研究及註釋"
-        ],
-        [
-          "The Met · Servant Grinding Grain 1979.403",
-          "https://www.metmuseum.org/art/collection/search/552233",
-          "館藏資料"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 出 11 正文及旁註",
+          "url": "https://www.bible.com/bible/312/EXO.11.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 出 11 正文及旁註",
+          "url": "https://www.bible.com/bible/2625/EXO.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 出 11 正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/EXO.11.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Westminster Leningrad Codex · 出 11",
+          "url": "https://biblehub.com/wlc/exodus/11.htm",
+          "details": [
+            "原文"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 出 11 譯註與經文註釋，出 11:1–10",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+11&version=NET",
+          "details": [
+            "研究及註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "The Met · Servant Grinding Grain 1979.403",
+          "url": "https://www.metmuseum.org/art/collection/search/552233",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "Swete 編《七十士譯本》· 出 11:1–10",
+          "url": "https://biblehub.com/sepd/exodus/11.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "WLC · 出 3:7",
+          "url": "https://biblehub.com/wlc/exodus/3.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "Swete 編《七十士譯本》· 出 3:7",
+          "url": "https://biblehub.com/sepd/exodus/3.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》出 4:21–23",
+          "url": "https://www.bible.com/bible/2625/EXO.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版》詩 10:12–18",
+          "url": "https://www.bible.com/bible/2625/PSA.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版》詩 136:10–12",
+          "url": "https://www.bible.com/bible/2625/PSA.136.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        }
       ],
-      "translations": [
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/EXO.11.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/EXO.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/EXO.11.CNV"
+        ]
+      },
+      "compareGroups": [
+        {
+          "ref": "11:1",
+          "question": "王到時會怎樣讓人離開？",
+          "phrases": [
+            "徹底**驅逐**你們",
+            "一定會**趕**你們全都離開",
+            "必全部**趕逐**你們"
+          ],
+          "explanation": "希伯來文用同根的動詞加重語氣。希臘古譯也以同根的動詞和名詞連用。王將主動驅趕曾想留下的人。[4][5][7]"
+        },
+        {
+          "ref": "11:3",
+          "question": "埃及人怎樣看這群鄰舍？",
+          "phrases": [
+            "使**以色列百姓**在埃及人眼前蒙恩",
+            "使埃及人看得起**他的百姓**",
+            "使**人民**在埃及人眼前蒙恩"
+          ],
+          "explanation": "希伯來文寫「百姓」，沒有物主代詞。希臘古譯多了 αὐτοῦ，和修旁註說明採用這個讀法。《中文標準譯本》直接交代是以色列人。[1][2][3][4][7]"
+        },
+        {
+          "ref": "11:4",
+          "question": "這位「我」要去哪裏？",
+          "phrases": [
+            "我必**出去**，進到埃及中",
+            "我必**出去**走遍埃及",
+            "我要**出去**巡行埃及地"
+          ],
+          "explanation": "摩西引述耶和華說的話。在希伯來文，這個「出去」和第 8 節摩西的出行用同一字根，主語卻換了。[4]"
+        },
         {
           "ref": "11:5",
-          "question": "怎樣從工作認出這位母親？",
+          "question": "婢女身邊有甚麼？",
           "phrases": [
             "**推石磨**的婢女",
-            "**推磨**的婢女",
+            "**推磨**",
             "**推磨**的婢女"
           ],
-          "explanation": "《和合本修訂版》旁註保留「在石磨後」的位置。三譯正文都把位置化成動作。《中文標準譯本》還明說是石磨。三譯也都把坐在寶座上理解為法老。原文「坐着的」是陽性單數，法老和他的長子單看詞形都可能相配。上下句若同樣用父母的位置辨認兩個兒子，寶座便與石磨相對。[1][2][3][4]"
+          "explanation": "和修旁註保留「在石磨後」的位置。三譯正文都把位置化成動作。另一端「坐着的」是陽性單數，可以配合法老或他的長子。三本都把父親的寶座和母親的石磨相對來讀。[1][2][3][4]"
+        },
+        {
+          "ref": "11:6",
+          "question": "說到哭聲，哪個詞又回來了？",
+          "phrases": [
+            "極大的**哀聲**",
+            "大大的**哀號**",
+            "必有大**哀號**"
+          ],
+          "explanation": "第 159 日讀過上帝聽見奴工呼求。出 3:7 和這裏共用 צְעָקָה，希臘古譯也兩次用 κραυγή。這一次，呼喊從哪一邊傳來？[4][7][8][9]"
+        },
+        {
+          "ref": "11:7",
+          "question": "跟哀號相接的是甚麼聲音？",
+          "phrases": [
+            "對人或牲畜**吠叫**",
+            "向他們**吠叫**",
+            "向他們**叫吠**"
+          ],
+          "explanation": "三本都從聲音來譯。希臘古譯保留「舌頭」，卻把磨尖換成狗低吼的動作。[4][5][7]"
+        },
+        {
+          "ref": "11:8",
+          "question": "誰離開了？",
+          "phrases": [
+            "摩西在**烈怒中**",
+            "摩西**氣憤憤地**",
+            "摩西**氣忿忿地**"
+          ],
+          "explanation": "希伯來文由「我才出去」轉成「他出去了」。希臘古譯和三個中譯本在後半句都寫出摩西的名字。[4][5][7]"
         },
         {
           "ref": "11:10",
@@ -50088,8 +51420,13 @@
             "耶和華**任憑**法老的心剛硬",
             "耶和華**使**法老的心剛硬"
           ],
-          "explanation": "聽見「使」和「任憑」，可回看 9:12。這次前一句說摩西和亞倫已在王面前行了這一切奇事。兩譯的「使」把原文的主動語氣帶進整段回顧，《修訂版》的「任憑」讓人從王一再拒絕去聽這句總結。經文沒有說這時又多行了一件奇事。[1][2][3][4]"
+          "explanation": "回看 9:12 的譯法。這裏總結摩西和亞倫所行的奇事，仍然以耶和華作主語，結局卻是王不放人。第 1 節預告的催逼還沒有出現。[1][2][3][4]"
         }
+      ],
+      "translationNote": "11:1 希伯來文用同根的動詞加重語氣。希臘古譯也以同根的動詞和名詞連用。王將主動驅趕曾想留下的人。[4][5][7]\n11:3 希伯來文寫「百姓」，沒有物主代詞。希臘古譯多了 αὐτοῦ，和修旁註說明採用這個讀法。《中文標準譯本》直接交代是以色列人。[1][2][3][4][7]\n11:4 摩西引述耶和華說的話。在希伯來文，這個「出去」和第 8 節摩西的出行用同一字根，主語卻換了。[4]\n11:5 和修旁註保留「在石磨後」的位置。三譯正文都把位置化成動作。另一端「坐着的」是陽性單數，可以配合法老或他的長子。三本都把父親的寶座和母親的石磨相對來讀。[1][2][3][4]\n11:6 第 159 日讀過上帝聽見奴工呼求。出 3:7 和這裏共用 צְעָקָה，希臘古譯也兩次用 κραυγή。這一次，呼喊從哪一邊傳來？[4][7][8][9]\n11:7 三本都從聲音來譯。希臘古譯保留「舌頭」，卻把磨尖換成狗低吼的動作。[4][5][7]\n11:8 希伯來文由「我才出去」轉成「他出去了」。希臘古譯和三個中譯本在後半句都寫出摩西的名字。[4][5][7]\n11:10 回看 9:12 的譯法。這裏總結摩西和亞倫所行的奇事，仍然以耶和華作主語，結局卻是王不放人。第 1 節預告的催逼還沒有出現。[1][2][3][4]",
+      "canonicalReading": "從石磨後的母親聽埃及的哀聲。",
+      "followUp": [
+        "第 169 日核應聲，第 181、1096 日再讀。"
       ]
     },
     "10167": {
@@ -50097,11 +51434,16 @@
       "book": "出埃及記",
       "day": 168,
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "12:1–28",
       "focus": [
         "12:4",
-        "12:23"
+        "12:5",
+        "12:11",
+        "12:13",
+        "12:22",
+        "12:23",
+        "12:27"
       ],
       "passage": "出 12:1–28",
       "themes": [
@@ -50115,7 +51457,8 @@
         "月初算食量",
         "穿鞋與留在門內",
         "從以色列人到我們各家",
-        "12:12 自述的審判與 12:23 阻止滅命者，未按災禍列出神名。"
+        "12:12 自述的審判與 12:23 阻止滅命者，未按災禍列出神名。",
+        "接待鄰舍、門上的血和將來的記念。"
       ],
       "connections": [
         [
@@ -50125,6 +51468,10 @@
         [
           "林前 5:6–8",
           "除酵的群體重讀"
+        ],
+        [
+          "出 12:1–28／賽 31:5／申 16／來 11:28／林前 5、11",
+          "古譯 13、27 遮護，23 經過。祭牲與除酵的應用、主餐的群體問題各別。"
         ]
       ],
       "debates": [
@@ -50132,7 +51479,8 @@
         "滅命者與擊殺主語"
       ],
       "applications": [
-        "從聖餐中的提問重聽拯救經過"
+        "一同吃飯的費用",
+        "向初讀者重述兩件事"
       ],
       "words": [
         [
@@ -50147,72 +51495,237 @@
           "ûp̄āsaḥtî",
           "出 12:13",
           "我就逾越",
-          "第 12 節走遍埃及用 עבר（ʿbr），第 13 節向着你們的動作用 פסח（psḥ）。後者跟節名 פֶּסַח（pesaḥ）相呼應。這個動詞的用例有限，賽 31:5 又把它放在保護和解救之間。究竟重點是越過還是護衛，要讓第 23 節的門口幫我們分辨。[4][5]"
+          "第 12 節說走遍埃及，用 עבר（ʿbr）。第 13 節轉用 פסח（psḥ），跟節名 פֶּסַח（pesaḥ）呼應。賽 31:5 也用這個字根，描寫耶和華像飛鳥護衛耶路撒冷。先知在勸人放下對埃及戰馬的倚靠。這幅圖像幫助我們想到保護，出埃及記怎樣用這字，還要看第 23 節門前的動作。[4][5][8][9]"
         ]
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/571401/1302997/main-image",
-          "出土時放在橢圓籃子裏的圓餅",
-          "圓餅｜埃及新王國，約公元前 1491–1473 年",
-          "The Met · 公有領域 · 館藏原頁",
-          "https://www.metmuseum.org/art/collection/search/571401",
-          "這個圓餅在底比斯 Hatnefer 和 Ramose 墓的橢圓籃中出土。這是墓葬供物。回到第 8 節，除了餅，還有哪兩樣食物？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/571401/1302997/main-image",
+          "alt": "出土時放在橢圓籃子裏的圓餅",
+          "title": "圓餅｜埃及新王國，約公元前 1491–1473 年",
+          "credit": "The Met · 36.3.74 · 公有領域",
+          "license": "The Met · 36.3.74 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/571401",
+          "reading": "第 141 日看過的橢圓籃（36.3.57）裏，放着這個圓餅。按館方介紹，這是埃及人為墓主哈特內弗預備的供物。照片能讓我們辨認餅的形狀。出 12:8 還說到哪兩樣食物？[6]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 出 12 正文及旁註",
-          "https://www.bible.com/bible/312/EXO.12.CSBT",
-          "譯本對讀"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 12 正文及旁註",
-          "https://www.bible.com/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
-        ],
-        [
-          "《新譯本》繁體 · 出 12 正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/EXO.12.CNV",
-          "譯本對讀"
-        ],
-        [
-          "Westminster Leningrad Codex · 出 12",
-          "https://biblehub.com/wlc/exodus/12.htm",
-          "原文"
-        ],
-        [
-          "NET Bible · 出 12 譯註與經文註釋，出 12:1–28",
-          "https://www.biblegateway.com/passage/?search=Exodus+12&version=NET",
-          "研究及註釋"
-        ],
-        [
-          "The Met · Loaf of Bread 36.3.74",
-          "https://www.metmuseum.org/art/collection/search/571401",
-          "館藏資料"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 出 12 正文及旁註",
+          "url": "https://www.bible.com/bible/312/EXO.12.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 出 12 正文及旁註",
+          "url": "https://www.bible.com/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 出 12 正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/EXO.12.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Westminster Leningrad Codex · 出 12",
+          "url": "https://biblehub.com/wlc/exodus/12.htm",
+          "details": [
+            "原文"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 出 12 譯註與經文註釋，出 12:1–28",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12&version=NET",
+          "details": [
+            "研究及註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "The Met · Loaf of Bread 36.3.74",
+          "url": "https://www.metmuseum.org/art/collection/search/571401",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "Swete 編《七十士譯本》· 出 12:1–28",
+          "url": "https://biblehub.com/sepd/exodus/12.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "WLC · 賽 31:5",
+          "url": "https://biblehub.com/wlc/isaiah/31.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》賽 31:1–8",
+          "url": "https://www.bible.com/bible/2625/ISA.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》申 16:1–8",
+          "url": "https://www.bible.com/bible/2625/DEU.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "SBLGNT · 林前 5:6–8",
+          "url": "https://biblehub.com/sbl/1_corinthians/5.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版》林前 5:1–13",
+          "url": "https://www.bible.com/bible/2625/1CO.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "SBLGNT · 林前 11:23–26",
+          "url": "https://biblehub.com/sbl/1_corinthians/11.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版》林前 11:17–34",
+          "url": "https://www.bible.com/bible/2625/1CO.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "SBLGNT · 來 11:28",
+          "url": "https://biblehub.com/sbl/hebrews/11.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版》來 11:28",
+          "url": "https://www.bible.com/bible/2625/HEB.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        }
       ],
-      "translations": [
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/EXO.12.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/EXO.12.CNV"
+        ]
+      },
+      "compareGroups": [
         {
           "ref": "12:4",
-          "question": "怎樣算一隻羊夠多少人吃？",
+          "question": "怎樣估算一隻羊的分量？",
           "phrases": [
             "按**各人的食量**估算",
             "按**每人的食量**來估算",
             "按著**各人的食量**計算"
           ],
-          "explanation": "原文把人和他吃的分量放在一起。三譯都留下這個細節。兩家人數一樣，分量仍可能不同。讀到第 10 節不可留到早晨，就明白為何要在宰殺以前商量。[1][2][3][4]"
+          "explanation": "先點算人數，再看各人吃多少。到了第 10 節，連早晨還剩下的肉也要燒掉。難怪在取羊以前，人口少的家庭要先跟鄰舍商量。[1][2][3][4]"
+        },
+        {
+          "ref": "12:5",
+          "question": "羔羊有多大？",
+          "phrases": [
+            "**一歲**公羊",
+            "**一歲**的公羔羊",
+            "**一歲以內**的公羊"
+          ],
+          "explanation": "בֶּן־שָׁנָה 直譯是「一歲之子」。NET 譯註按報年齡的慣用語理解。前兩譯報歲數，《新譯本》用年齡範圍。經文沒有按月列出可選的時段。[1][2][3][4][5]"
+        },
+        {
+          "ref": "12:11",
+          "question": "這頓飯吃得多快？",
+          "phrases": [
+            "要**快快地吃**",
+            "**快快地吃**",
+            "**快速地吃**"
+          ],
+          "explanation": "原文 בְּחִפָּזוֹן 帶有匆忙的意味。腰帶、鞋和杖都預備好了，卻還要守着第 22 節不得出門的吩咐。匆忙吃飯和動身是兩件事。[1][2][3][4]"
+        },
+        {
+          "ref": "12:13",
+          "question": "誰看見血，又向誰行動？",
+          "phrases": [
+            "我看見這血，就會**越過你們**",
+            "我一見這血，就**逾越你們**",
+            "一看見這血，就**越過你們**去"
+          ],
+          "explanation": "血是給住在屋裏的人作記號，看見血的是上帝。希臘古譯在這裏用 σκεπάσω，意思是我會遮護。第 27 節向孩子解釋時，也用了同一個希臘動詞。[1][2][3][4][7]"
+        },
+        {
+          "ref": "12:22",
+          "question": "要留在屋裏多久？",
+          "phrases": [
+            "不可出自己的家門，**直到早晨**",
+            "**直到早晨**你們誰也不可出自己家裏的門",
+            "不可出自己的房門，**直到早晨**"
+          ],
+          "explanation": "《和合本修訂版》把時限放在前面。三譯的禁令都關乎人跨出家門。至於門扇是否關上，這裏沒有說。[1][2][3][4]"
         },
         {
           "ref": "12:23",
-          "question": "耶和華到了門口做甚麼？",
+          "question": "在門口，「逾越」有甚麼後果？",
           "phrases": [
             "就會**越過**那門",
             "就必**逾越**那門",
             "就**越過**那門"
           ],
-          "explanation": "《和合本修訂版》讓人一眼看見節名。三譯接着都說祂不讓施行擊殺的進屋。護衛的意思可以從下一句讀出來，毋須斷定這個動詞在每處都只解作保護。[1][2][3][4]"
+          "explanation": "本節前後兩個希伯來動詞 עבר 和 פסח 分別說走遍埃及和逾越那門。希臘古譯兩次用 παρελεύσεται，都是經過。下一句仍說耶和華攔阻滅命者。保護的意思由整句表達出來。[1][2][3][4][5][7]"
+        },
+        {
+          "ref": "12:27",
+          "question": "孩子聽見大人怎樣稱呼那些家庭？",
+          "phrases": [
+            "解救了**我們的家**",
+            "救了**我們各家**",
+            "救了**我們的家**"
+          ],
+          "explanation": "בָּתֵּינוּ 是複數。回答先提在埃及的以色列人的房屋，到這裏轉成第一人稱，希臘古譯也保留這個轉折。讀第 25–26 節，將來在另一片土地上說「我們」的會是甚麼人？[1][2][3][4][7]"
         }
+      ],
+      "translationNote": "12:4 先點算人數，再看各人吃多少。到了第 10 節，連早晨還剩下的肉也要燒掉。難怪在取羊以前，人口少的家庭要先跟鄰舍商量。[1][2][3][4]\n12:5 בֶּן־שָׁנָה 直譯是「一歲之子」。NET 譯註按報年齡的慣用語理解。前兩譯報歲數，《新譯本》用年齡範圍。經文沒有按月列出可選的時段。[1][2][3][4][5]\n12:11 原文 בְּחִפָּזוֹן 帶有匆忙的意味。腰帶、鞋和杖都預備好了，卻還要守着第 22 節不得出門的吩咐。匆忙吃飯和動身是兩件事。[1][2][3][4]\n12:13 血是給住在屋裏的人作記號，看見血的是上帝。希臘古譯在這裏用 σκεπάσω，意思是我會遮護。第 27 節向孩子解釋時，也用了同一個希臘動詞。[1][2][3][4][7]\n12:22 《和合本修訂版》把時限放在前面。三譯的禁令都關乎人跨出家門。至於門扇是否關上，這裏沒有說。[1][2][3][4]\n12:23 本節前後兩個希伯來動詞 עבר 和 פסח 分別說走遍埃及和逾越那門。希臘古譯兩次用 παρελεύσεται，都是經過。下一句仍說耶和華攔阻滅命者。保護的意思由整句表達出來。[1][2][3][4][5][7]\n12:27 בָּתֵּינוּ 是複數。回答先提在埃及的以色列人的房屋，到這裏轉成第一人稱，希臘古譯也保留這個轉折。讀第 25–26 節，將來在另一片土地上說「我們」的會是甚麼人？[1][2][3][4][7]",
+      "canonicalReading": "接待鄰舍、門上的血和將來的記念。",
+      "followUp": [
+        "第 251、326、1230、1238 日。"
       ]
     },
     "10168": {
@@ -50220,11 +51733,18 @@
       "book": "出埃及記",
       "day": 169,
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "12:29–51",
       "focus": [
+        "12:30",
         "12:34",
-        "12:38"
+        "12:36",
+        "12:38",
+        "12:40",
+        "12:42",
+        "12:45",
+        "12:46",
+        "12:49"
       ],
       "passage": "出 12:29–51",
       "themes": [
@@ -50239,7 +51759,8 @@
         "兩次起來",
         "預先吩咐與倉促烤餅",
         "行程被守節條例打斷",
-        "夜裏傳召、百姓出門與全隊起行有別。馬所拉文本的四百三十年與其他見證所計地方不一。"
+        "夜裏傳召、百姓出門與全隊起行有別。馬所拉文本的四百三十年與其他見證所計地方不一。",
+        "同路與同席、守夜與未得自由。"
       ],
       "connections": [
         [
@@ -50253,6 +51774,10 @@
         [
           "羅 12:14–18",
           "同喜同哭"
+        ],
+        [
+          "出 12:29–51／創 15／加 3:17／民 9／詩 34／約 19:36／羅 12",
+          "區分一地兩地、四百三十或四百三十五。約翰未指明書名，單數骨頭和被動語態各有線索。"
         ]
       ],
       "debates": [
@@ -50262,7 +51787,8 @@
         "出 12:40 的地名異讀，夜召能否證明再次見面"
       ],
       "applications": [
-        "病友通訊尊重當事人意願"
+        "僱員能否完整休假",
+        "為喪親者或無權選擇時間的人禱告"
       ],
       "words": [
         [
@@ -50270,7 +51796,7 @@
           "ʿēreḇ raḇ",
           "出 12:38",
           "一大群不同來歷的人",
-          "留意句末的「和他們」。這群人跟前一句的以色列人同行。敘述既沒有開列族名，也沒有寫他們各自為甚麼走。下文的條例用另外的名詞說明誰能吃羔羊，不宜把同行者全歸入其中一類。[4][5]"
+          "留意原文的「和他們」。這群人跟前一句的以色列人同行。敘述既沒有開列族名，也沒有寫他們各自為甚麼走。下文的條例用另外的名詞說明誰能吃羔羊，不宜把同行者全歸入其中一類。[4][5]"
         ],
         [
           "שִׁמֻּרִים",
@@ -50281,73 +51807,293 @@
         ]
       ],
       "images": [
-        [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image",
-          "製餅、釀酒與處理肉食的木模型",
-          "食物工場模型｜埃及中王國，約公元前 2030–1640 年",
-          "The Met · 公有領域 · 館藏原頁",
-          "https://www.metmuseum.org/art/collection/search/555953",
-          "這件彩繪木模型在埃及梅爾出土。左邊的人製餅和釀酒，右邊的人處理肉食。第 34 節帶走哪些東西？到第 39 節才完成哪一道工序？"
-        ]
+        {
+          "file": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image",
+          "alt": "製餅、釀酒與處理肉食的木模型",
+          "title": "食物工場模型｜埃及中王國，約公元前 2030–1640 年",
+          "credit": "The Met · 11.150.12 · 公有領域",
+          "license": "The Met · 11.150.12 · 公有領域",
+          "url": "https://www.metmuseum.org/art/collection/search/555953",
+          "reading": "這件彩繪木模型在埃及梅爾出土，按古埃及喪葬信仰，象徵為墓主供應食物。左邊的人製餅和釀酒，右邊的人處理肉食。第 34 節帶走哪些東西？到第 39 節才完成哪一道工序？[6]"
+        }
       ],
       "sources": [
-        [
-          "《中文標準譯本》繁體 · 出 12 正文及旁註",
-          "https://www.bible.com/bible/312/EXO.12.CSBT",
-          "譯本對讀"
-        ],
-        [
-          "《和合本修訂版》神版 · 出 12 正文及旁註",
-          "https://www.bible.com/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "譯本對讀"
-        ],
-        [
-          "《新譯本》繁體 · 出 12 正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/EXO.12.CNV",
-          "譯本對讀"
-        ],
-        [
-          "Westminster Leningrad Codex · 出 12",
-          "https://biblehub.com/wlc/exodus/12.htm",
-          "原文"
-        ],
-        [
-          "NET Bible · 出 12 譯註與經文註釋，出 12:29–51",
-          "https://www.biblegateway.com/passage/?search=Exodus+12&version=NET",
-          "研究及註釋"
-        ],
-        [
-          "The Met · Model of Brewers, Bakers, and Butchers 11.150.12",
-          "https://www.metmuseum.org/art/collection/search/555953",
-          "館藏資料"
-        ],
-        [
-          "Paul J. Ray, Jr. · 出 12:40 文本異讀對照表，AUSS 24（1986），頁 234 表一",
-          "https://documents.adventistarchives.org/ScholarlyJournals/AUSS/AUSS19861001-V24-03.pdf#page=28",
-          "研究及註釋"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》繁體 · 出 12 正文及旁註",
+          "url": "https://www.bible.com/bible/312/EXO.12.CSBT",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版》神版 · 出 12 正文及旁註",
+          "url": "https://www.bible.com/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》繁體 · 出 12 正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/EXO.12.CNV",
+          "details": [
+            "譯本對讀"
+          ]
+        },
+        {
+          "number": 4,
+          "label": "Westminster Leningrad Codex · 出 12",
+          "url": "https://biblehub.com/wlc/exodus/12.htm",
+          "details": [
+            "原文"
+          ]
+        },
+        {
+          "number": 5,
+          "label": "NET Bible · 出 12 譯註與經文註釋，出 12:29–51",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12&version=NET",
+          "details": [
+            "研究及註釋"
+          ]
+        },
+        {
+          "number": 6,
+          "label": "The Met · Model of Brewers, Bakers, and Butchers 11.150.12",
+          "url": "https://www.metmuseum.org/art/collection/search/555953",
+          "details": [
+            "館藏資料"
+          ]
+        },
+        {
+          "number": 7,
+          "label": "Paul J. Ray, Jr. · “The Duration of the Israelite Sojourn in Egypt,” AUSS 24（1986），頁 234，表一及上文",
+          "url": "https://biblicalelearning.org/wp-content/uploads/2022/01/Ray-DurationEgypt-AUSS.pdf#page=4",
+          "details": [
+            "研究及註釋"
+          ]
+        },
+        {
+          "number": 8,
+          "label": "Swete 編《七十士譯本》· 出 12:29–51",
+          "url": "https://biblehub.com/sepd/exodus/12.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版》創 15:13–16",
+          "url": "https://www.bible.com/bible/2625/GEN.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版》加 3:15–18",
+          "url": "https://www.bible.com/bible/2625/GAL.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 11,
+          "label": "SBLGNT · 加 3:17",
+          "url": "https://biblehub.com/sbl/galatians/3.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版》出 21:2–11",
+          "url": "https://www.bible.com/bible/2625/EXO.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 13,
+          "label": "WLC · 民 9:9–12",
+          "url": "https://biblehub.com/wlc/numbers/9.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 14,
+          "label": "Swete 編《七十士譯本》· 民 9:12",
+          "url": "https://biblehub.com/sepd/numbers/9.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 15,
+          "label": "WLC · 詩 34:19–20（網頁節號）",
+          "url": "https://biblehub.com/wlc/psalms/34.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 16,
+          "label": "Swete 編《七十士譯本》· 詩 34:19–20（網頁節號）",
+          "url": "https://biblehub.com/sepd/psalms/34.htm",
+          "details": [
+            "古代譯本"
+          ]
+        },
+        {
+          "number": 17,
+          "label": "《和合本修訂版》詩 34:19–20",
+          "url": "https://www.bible.com/bible/2625/PSA.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 18,
+          "label": "SBLGNT · 約 19:31–37",
+          "url": "https://biblehub.com/sbl/john/19.htm",
+          "details": [
+            "原文對照"
+          ]
+        },
+        {
+          "number": 19,
+          "label": "《和合本修訂版》約 19:31–37",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JHN.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 20,
+          "label": "《和合本修訂版》羅 12:14–18",
+          "url": "https://www.bible.com/bible/2625/ROM.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "details": [
+            "經文對讀"
+          ]
+        },
+        {
+          "number": 21,
+          "label": "WLC · 出 3:22",
+          "url": "https://biblehub.com/wlc/exodus/3.htm",
+          "details": [
+            "原文對照"
+          ]
+        }
       ],
-      "translations": [
+      "translations": {
+        "CSBT": [
+          "https://www.bible.com/bible/312/EXO.12.CSBT"
+        ],
+        "RCUV": [
+          "https://www.bible.com/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        "CNV": [
+          "https://www.bible.com/zh-TW/bible/40/EXO.12.CNV"
+        ]
+      },
+      "compareGroups": [
+        {
+          "ref": "12:30",
+          "question": "夜裏響起甚麼聲音？",
+          "phrases": [
+            "極大的**哀聲**",
+            "大大的**哀號**",
+            "極大的**哀號**"
+          ],
+          "explanation": "第 167 日讀到摩西預告這聲音（11:6）。這裏再用 צְעָקָה גְדֹלָה，還補上一句原因，死亡臨到家家戶戶。接着王命令別人起來，自己也是剛在這一夜起來的人。[1][2][3][4]"
+        },
         {
           "ref": "12:34",
-          "question": "離開時，麵團到了哪一步？",
+          "question": "帶走的麵團到了哪一步？",
           "phrases": [
             "**未放入酵**的麵團",
             "**沒有發酵**的生麵",
             "**沒有發過酵**的生麵"
           ],
-          "explanation": "《中文標準譯本》把讀者帶到加酵的步驟。原文說在麵發起以前，另外兩譯直接描寫生麵的狀態。第 39 節解釋他們沒有時間等候，卻沒有另述和麵的程序。[1][2][3][4]"
+          "explanation": "טֶרֶם יֶחְמָץ 說的是麵發起來以前。首譯寫到加酵的工序，另兩譯描寫麵團的狀態。第 39 節解釋為何等不及，沒有詳述怎樣和麵。[1][2][3][4]"
+        },
+        {
+          "ref": "12:36",
+          "question": "埃及人給了財物，敘述者怎樣形容結果？",
+          "phrases": [
+            "就**剝奪**了埃及人",
+            "就**掠奪**了埃及人",
+            "就**奪去**了埃及人的財物"
+          ],
+          "explanation": "這裏的 וַיְנַצְּלוּ 呼應 3:22 給摩西的預告。上半節說埃及人給了，下半節轉到以色列人奪去。再讀第 33 節，送出財物的人當時害怕甚麼？[1][2][3][4][5][21]"
         },
         {
           "ref": "12:38",
-          "question": "誰跟以色列人一起走？",
+          "question": "誰跟以色列人一起上路？",
           "phrases": [
             "眾多**混雜的族群**",
             "許多**不同族羣的人**",
             "**混雜多族**的一群人"
           ],
-          "explanation": "三譯都讓人看見隊伍的多樣。《新譯本》保留「一群人」的整體感。這句在行程中介紹同行者，沒有對他們的忠誠作出評價。[1][2][3][4]"
+          "explanation": "《新譯本》保留一群人的整體感。希伯來文把這群人和同行的牲畜先後列出。作者在這裏說明隊伍的組成，未評論他們是否忠誠。[1][2][3][4]"
+        },
+        {
+          "ref": "12:40",
+          "question": "三譯計算哪裏的居留時間？",
+          "phrases": [
+            "在**埃及**居住的時間是四百三十年",
+            "住在**埃及**共四百三十年",
+            "住在**埃及**的時間共有四百三十年"
+          ],
+          "explanation": "三譯和本頁的希伯來文本都只提埃及。翻開所列的希臘古譯，先找兩個地名，再看數字末尾的 πέντε（五）。這個讀法在下一節又出現一次。[1][2][3][4][7][8]"
+        },
+        {
+          "ref": "12:42",
+          "question": "首句怎樣說明這一夜？",
+          "phrases": [
+            "為耶和華所**謹守**的",
+            "向耶和華**守**的夜",
+            "向耶和華**守**的一夜"
+          ],
+          "explanation": "首句未明說誰在守，後半節才點名世世代代的以色列人。若先把這夜讀作耶和華看守百姓的夜，人的守夜就成了回應。這是 NET 譯註提出的理解。[1][2][3][4][5]"
+        },
+        {
+          "ref": "12:45",
+          "question": "哪個稱呼容易跟第 48 節混淆？",
+          "phrases": [
+            "**客居者**和雇工",
+            "**寄居的**和雇工",
+            "**寄居**和受雇的"
+          ],
+          "explanation": "《中文標準譯本》在這裏用「客居者」，第 48 節用「外人寄居」。另兩譯兩處都看得見「寄居」。要比較參與的條件，得先辨認兩處不同的名詞。[1][2][3][4]"
+        },
+        {
+          "ref": "12:46",
+          "question": "甚麼不可折斷？",
+          "phrases": [
+            "羔羊的**骨頭**一根也不可折斷",
+            "**骨頭**一根也不可折斷",
+            "羊羔的**骨頭**，一根也不可折斷"
+          ],
+          "explanation": "首尾兩譯補出是哪一隻動物。希伯來文和希臘古譯都直接吩咐吃的人不可折斷骨頭。到約 19:36，譯文看來很相似，希臘文的動詞卻轉成被動。[1][2][3][4][8][18][19]"
+        },
+        {
+          "ref": "12:49",
+          "question": "本地人和寄居者遵哪一條例？",
+          "phrases": [
+            "都是**同一個條例**",
+            "當守**同一個條例**",
+            "都**同屬一例**"
+          ],
+          "explanation": "原文把 תּוֹרָה אַחַת（一條訓誨）放在句首。前一節已交代寄居者願意守節時所須遵守的規定，並提到一切未受割禮的人。第 49 節承接這些條件。[1][2][3][4]"
         }
+      ],
+      "translationNote": "12:30 第 167 日讀到摩西預告這聲音（11:6）。這裏再用 צְעָקָה גְדֹלָה，還補上一句原因，死亡臨到家家戶戶。接着王命令別人起來，自己也是剛在這一夜起來的人。[1][2][3][4]\n12:34 טֶרֶם יֶחְמָץ 說的是麵發起來以前。首譯寫到加酵的工序，另兩譯描寫麵團的狀態。第 39 節解釋為何等不及，沒有詳述怎樣和麵。[1][2][3][4]\n12:36 這裏的 וַיְנַצְּלוּ 呼應 3:22 給摩西的預告。上半節說埃及人給了，下半節轉到以色列人奪去。再讀第 33 節，送出財物的人當時害怕甚麼？[1][2][3][4][5][21]\n12:38 《新譯本》保留一群人的整體感。希伯來文把這群人和同行的牲畜先後列出。作者在這裏說明隊伍的組成，未評論他們是否忠誠。[1][2][3][4]\n12:40 三譯和本頁的希伯來文本都只提埃及。翻開所列的希臘古譯，先找兩個地名，再看數字末尾的 πέντε（五）。這個讀法在下一節又出現一次。[1][2][3][4][7][8]\n12:42 首句未明說誰在守，後半節才點名世世代代的以色列人。若先把這夜讀作耶和華看守百姓的夜，人的守夜就成了回應。這是 NET 譯註提出的理解。[1][2][3][4][5]\n12:45 《中文標準譯本》在這裏用「客居者」，第 48 節用「外人寄居」。另兩譯兩處都看得見「寄居」。要比較參與的條件，得先辨認兩處不同的名詞。[1][2][3][4]\n12:46 首尾兩譯補出是哪一隻動物。希伯來文和希臘古譯都直接吩咐吃的人不可折斷骨頭。到約 19:36，譯文看來很相似，希臘文的動詞卻轉成被動。[1][2][3][4][8][18][19]\n12:49 原文把 תּוֹרָה אַחַת（一條訓誨）放在句首。前一節已交代寄居者願意守節時所須遵守的規定，並提到一切未受割禮的人。第 49 節承接這些條件。[1][2][3][4]",
+      "canonicalReading": "同路與同席、守夜與未得自由。",
+      "followUp": [
+        "第 189、278、1175、1295、1344 日再核。"
       ]
     },
     "10169": {
@@ -84099,7 +85845,7 @@
       1,
       365
     ],
-    "readThrough": 159,
+    "readThrough": 169,
     "key": "read 是本輪實讀的文章。revisit 只按日程定位，未作結論。空白論點表示未讀至相關段落。",
     "themes": [
       {
@@ -84695,10 +86441,7 @@
             "id": 10157,
             "book": "出埃及記",
             "range": "2"
-          }
-        ],
-        "claim": "創 1:26–31 將地、動物、人分清。男女受託並領受供應。塵土和氣息、幫助者和骨肉，先於工作成效。創 5:1–3 以人類受造引到塞特家系，語序倒轉。動物與人都要活，9:6 以形像申論人的血。關係稱謂和匿名者有各自的行動與聲音，不可由症狀推定道德或屬靈狀態。母親能代女兒求助，另一人由耶穌單獨接觸，不把障礙解作不信的表徵。家中被帶走、被購得或被交付的人各有處境。夏甲說出自己所看見的、提出稱呼。女兒的沉默、父親的不知情、以撒未有述說和女子可以不肯。不同情境都不能把沉默當作同意。利百加自己的回答和兩位兒子的名字不可省。詩 8 在月亮星宿與群畜之間說人戴冠冕，造物主的名包圍全詩。日夜間人和野獸各有作息。從起初的兩人讀到申命記的家戶。錢幣上有像，耶穌沒有把創 1 直接引進答案。寡婦、沒有留下姓名的女人和後來具名的婦女，各有自己的行動。守候、跟隨與失散不能用距離衡量。小孩被抱起，牧羊者有自己的工作，家譜按生母列明。留意誰沒有發言機會。從家中女兒的份、名字、看見與被看見，讀沒有留下原話的底拿、辟拉和沒有名字的婦孺。雅 3:9 談仍受咒詛的人。古希臘譯本創 1:26 的「樣式」與創 9:6 的「形像」須分辨。父家的長袍、寡婦的衣服、奴僕的衣服都能引來判斷。重讀血債時回到創 9，分清神所說和呂便的推想。誰被算作同伴、誰坐上車、誰列入家譜和誰需要糧食，所問各異。饑荒使埃及人交出田地，逼迫使希伯來人服苦役。敘述者、法老女兒和米甸女子對摩西身分的稱謂各異。",
-        "revisit": [
+          },
           {
             "day": 161,
             "id": 10160,
@@ -84706,10 +86449,25 @@
             "range": "5"
           },
           {
+            "day": 162,
+            "id": 10161,
+            "book": "出埃及記",
+            "range": "6"
+          },
+          {
             "day": 169,
             "id": 10168,
             "book": "出埃及記",
             "range": "12:29–51"
+          }
+        ],
+        "claim": "創 1:26–31 將地、動物、人分清。男女受託並領受供應。塵土和氣息、幫助者和骨肉，先於工作成效。創 5:1–3 以人類受造引到塞特家系，語序倒轉。動物與人都要活，9:6 以形像申論人的血。關係稱謂和匿名者有各自的行動與聲音，不可由症狀推定道德或屬靈狀態。母親能代女兒求助，另一人由耶穌單獨接觸，不把障礙解作不信的表徵。家中被帶走、被購得或被交付的人各有處境。夏甲說出自己所看見的、提出稱呼。女兒的沉默、父親的不知情、以撒未有述說和女子可以不肯。不同情境都不能把沉默當作同意。利百加自己的回答和兩位兒子的名字不可省。詩 8 在月亮星宿與群畜之間說人戴冠冕，造物主的名包圍全詩。日夜間人和野獸各有作息。從起初的兩人讀到申命記的家戶。錢幣上有像，耶穌沒有把創 1 直接引進答案。寡婦、沒有留下姓名的女人和後來具名的婦女，各有自己的行動。守候、跟隨與失散不能用距離衡量。小孩被抱起，牧羊者有自己的工作，家譜按生母列明。留意誰沒有發言機會。從家中女兒的份、名字、看見與被看見，讀沒有留下原話的底拿、辟拉和沒有名字的婦孺。雅 3:9 談仍受咒詛的人。古希臘譯本創 1:26 的「樣式」與創 9:6 的「形像」須分辨。父家的長袍、寡婦的衣服、奴僕的衣服都能引來判斷。重讀血債時回到創 9，分清神所說和呂便的推想。誰被算作同伴、誰坐上車、誰列入家譜和誰需要糧食，所問各異。饑荒使埃及人交出田地，逼迫使希伯來人服苦役。敘述者、法老女兒和米甸女子對摩西身分的稱謂各異。工頭在王面前自稱僕人，耶和華稱他們為自己的百姓。亞倫和摩西有家譜，被買、同吃而未獲釋的人卻沒有名字。",
+        "revisit": [
+          {
+            "day": 189,
+            "id": 10188,
+            "book": "出埃及記",
+            "range": "21"
           },
           {
             "day": 190,
@@ -85220,10 +86978,76 @@
             "id": 94,
             "book": "創世記",
             "range": "50:15–26"
+          },
+          {
+            "day": 163,
+            "id": 10162,
+            "book": "出埃及記",
+            "range": "7"
+          },
+          {
+            "day": 164,
+            "id": 10163,
+            "book": "出埃及記",
+            "range": "8"
+          },
+          {
+            "day": 165,
+            "id": 10164,
+            "book": "出埃及記",
+            "range": "9"
+          },
+          {
+            "day": 166,
+            "id": 10165,
+            "book": "出埃及記",
+            "range": "10"
+          },
+          {
+            "day": 167,
+            "id": 10166,
+            "book": "出埃及記",
+            "range": "11"
+          },
+          {
+            "day": 168,
+            "id": 10167,
+            "book": "出埃及記",
+            "range": "12:1–28"
+          },
+          {
+            "day": 169,
+            "id": 10168,
+            "book": "出埃及記",
+            "range": "12:29–51"
           }
         ],
-        "claim": "導論提出土地受傷，創 7 的水反照分水。蛇扭轉許可。創 3 直接咒詛蛇和地，創 4 直接指該隱。穿衣與逐出、追究與保護並讀。6:8–9 的先後不足以證明因果。死亡名單和罪責判斷分開。8:21 依然提到惡。9:25 是挪亞發言。語言多樣不等同受咒。從權柄到赦罪，再讀 3:30 的指控與賽 6 的審判，未把聽不懂直接定作褻瀆。悔改也向掌權者發出。人心發出惡，門徒仍可能心硬。法老全家受災和撒萊的虐待各追問責任，受祝福沒有豁免傷害鄰舍的後果。本來為城求情的人被基拉耳王反問。羅得被拉出不解消女兒面對的傷害，憐恤、記念、審判分辨。詩 1 的審判使人追問道路的盡頭，詩 19 的僕人求赦免自己尚未察覺的過犯。詩末罪人之願仍留難題。絆倒、捨財、無花果、收租各有受眾。從樹和園戶不可推出對整個民族的定罪。侵吞與長禱告、同杯與失信、兩次雞叫後的淚、空墓特別點名彼得。失敗沒有被刪去。報信、受責與同工，受召後仍有自保、偏愛與欺騙。受騙者也可能欺騙別人，不能把苦難當作報應證明。偷取、隱瞞與欺詐重現。以掃未收禮先擁抱，示劍一役後沒有人追趕也不等於行為獲肯定。慾望生出罪，神用真道生了我們。雅 4:6 的恩典與 5 章的審判都面向具體關係。雅各說「若」犯了罪，沒有據病診罪。猶大承認具體失責，兄弟們自己把眼下的困境與過去相連。猶大說上帝查出罪孽，銀杯卻是管家放的。相認時約瑟點出被賣，未交代各人怎樣認罪。創 49 所咒的是怒氣，分散的卻是人。約瑟讓害他的人家中有飯吃，仍說明人的惡意。拒絕報復與補償責任分述。",
+        "claim": "導論提出土地受傷，創 7 的水反照分水。蛇扭轉許可。創 3 直接咒詛蛇和地，創 4 直接指該隱。穿衣與逐出、追究與保護並讀。6:8–9 的先後不足以證明因果。死亡名單和罪責判斷分開。8:21 依然提到惡。9:25 是挪亞發言。語言多樣不等同受咒。從權柄到赦罪，再讀 3:30 的指控與賽 6 的審判，未把聽不懂直接定作褻瀆。悔改也向掌權者發出。人心發出惡，門徒仍可能心硬。法老全家受災和撒萊的虐待各追問責任，受祝福沒有豁免傷害鄰舍的後果。本來為城求情的人被基拉耳王反問。羅得被拉出不解消女兒面對的傷害，憐恤、記念、審判分辨。詩 1 的審判使人追問道路的盡頭，詩 19 的僕人求赦免自己尚未察覺的過犯。詩末罪人之願仍留難題。絆倒、捨財、無花果、收租各有受眾。從樹和園戶不可推出對整個民族的定罪。侵吞與長禱告、同杯與失信、兩次雞叫後的淚、空墓特別點名彼得。失敗沒有被刪去。報信、受責與同工，受召後仍有自保、偏愛與欺騙。受騙者也可能欺騙別人，不能把苦難當作報應證明。偷取、隱瞞與欺詐重現。以掃未收禮先擁抱，示劍一役後沒有人追趕也不等於行為獲肯定。慾望生出罪，神用真道生了我們。雅 4:6 的恩典與 5 章的審判都面向具體關係。雅各說「若」犯了罪，沒有據病診罪。猶大承認具體失責，兄弟們自己把眼下的困境與過去相連。猶大說上帝查出罪孽，銀杯卻是管家放的。相認時約瑟點出被賣，未交代各人怎樣認罪。創 49 所咒的是怒氣，分散的卻是人。約瑟讓害他的人家中有飯吃，仍說明人的惡意。拒絕報復與補償責任分述。王的心、王、耶和華輪流作主語。災前的警告也向埃及人發出。羅 9 先引出 33 的憐憫，再引出 9 的法老。",
         "revisit": [
+          {
+            "day": 170,
+            "id": 10169,
+            "book": "出埃及記",
+            "range": "13"
+          },
+          {
+            "day": 177,
+            "id": 10176,
+            "book": "詩篇",
+            "range": "78:40–72"
+          },
+          {
+            "day": 181,
+            "id": 10180,
+            "book": "詩篇",
+            "range": "136"
+          },
+          {
+            "day": 217,
+            "id": 10216,
+            "book": "出埃及記",
+            "range": "33"
+          },
           {
             "day": 230,
             "id": 10228,
@@ -85325,6 +87149,12 @@
             "id": 11114,
             "book": "路加福音",
             "range": "13:1–21"
+          },
+          {
+            "day": 1291,
+            "id": 11293,
+            "book": "羅馬書",
+            "range": "9"
           },
           {
             "day": 1295,
@@ -85703,10 +87533,7 @@
             "id": 10158,
             "book": "出埃及記",
             "range": "3"
-          }
-        ],
-        "claim": "由立約對象發問。出 31 的安息日記號有特定群體。父親對挪亞的期盼和巴比倫神話結尾都須與上帝後來親口立約分開。創 6:18 初提約，8:21 內心決定，9:8–17 向一家說話，及於眾生。先聽向後裔的賜地應許，再辨本人如何取得墓地。地、後裔與上帝親自作他們的上帝。立約記號、承約人和賜福範圍需分辨。三次提年歲、日期，記下兩人各自發笑。將軍非各與王所求的誓、上帝指着自己所起的誓、僕人可免責的誓各有不同對象。應許之地只買下一塊墓地。家人祝願後裔得城門，祖先誓言與祝詞的聲音有別。詩 2 與大衛之約的父子稱呼並看。詩 33 的盾牌與亞伯蘭所聽的話互照。利 2 的鹽與供物要分辨。出 2–3 記念與先祖的約，馬可用荊棘篇回答撒都該人，保留關係和信守應許兩種論證。馬可在立約的血中加上「我的」，較短讀法沒有「新」。耶 31、路 22 和林前 11 的說法各讀。加利利的約定在失散以前。席間立約之血、別是巴互不加害、承接先祖應許與個人許願，說話者、約的雙方與所承諾之事各不同。石堆立約限制加害，數點家產與後裔，再次起名連着土地與君王。創 17 的割禮記號可被濫用。同讀雅 1:12、2:5 給愛神者的應許。雅 2:23 回讀亞伯拉罕，記下與羅 4 不同的論證步驟。海沙形容存糧，與創 22、32 的後裔應許相似，所數的對象已變。同在的應許伴以撒留下，也伴雅各下去。家族將來與個人歸葬要分辨。雅各在埃及接納兩個孫兒、論支派、吩咐歸葬。約瑟盼望上帝必眷顧。出 2:24 記念與三位先祖的約，3:16 向長老轉述時改為第一人稱「我已眷顧」。",
-        "revisit": [
+          },
           {
             "day": 160,
             "id": 10159,
@@ -85720,10 +87547,31 @@
             "range": "6"
           },
           {
+            "day": 168,
+            "id": 10167,
+            "book": "出埃及記",
+            "range": "12:1–28"
+          },
+          {
+            "day": 169,
+            "id": 10168,
+            "book": "出埃及記",
+            "range": "12:29–51"
+          }
+        ],
+        "claim": "由立約對象發問。出 31 的安息日記號有特定群體。父親對挪亞的期盼和巴比倫神話結尾都須與上帝後來親口立約分開。創 6:18 初提約，8:21 內心決定，9:8–17 向一家說話，及於眾生。先聽向後裔的賜地應許，再辨本人如何取得墓地。地、後裔與上帝親自作他們的上帝。立約記號、承約人和賜福範圍需分辨。三次提年歲、日期，記下兩人各自發笑。將軍非各與王所求的誓、上帝指着自己所起的誓、僕人可免責的誓各有不同對象。應許之地只買下一塊墓地。家人祝願後裔得城門，祖先誓言與祝詞的聲音有別。詩 2 與大衛之約的父子稱呼並看。詩 33 的盾牌與亞伯蘭所聽的話互照。利 2 的鹽與供物要分辨。出 2–3 記念與先祖的約，馬可用荊棘篇回答撒都該人，保留關係和信守應許兩種論證。馬可在立約的血中加上「我的」，較短讀法沒有「新」。耶 31、路 22 和林前 11 的說法各讀。加利利的約定在失散以前。席間立約之血、別是巴互不加害、承接先祖應許與個人許願，說話者、約的雙方與所承諾之事各不同。石堆立約限制加害，數點家產與後裔，再次起名連着土地與君王。創 17 的割禮記號可被濫用。同讀雅 1:12、2:5 給愛神者的應許。雅 2:23 回讀亞伯拉罕，記下與羅 4 不同的論證步驟。海沙形容存糧，與創 22、32 的後裔應許相似，所數的對象已變。同在的應許伴以撒留下，也伴雅各下去。家族將來與個人歸葬要分辨。雅各在埃及接納兩個孫兒、論支派、吩咐歸葬。約瑟盼望上帝必眷顧。出 2:24 記念與三位先祖的約，3:16 向長老轉述時改為第一人稱「我已眷顧」。割禮先出現在西坡拉一家的險境，後見於逾越節的條例。出 6 記念先祖的約，加 3 則以約和律法的先後論應許。",
+        "revisit": [
+          {
             "day": 170,
             "id": 10169,
             "book": "出埃及記",
             "range": "13"
+          },
+          {
+            "day": 189,
+            "id": 10188,
+            "book": "出埃及記",
+            "range": "21"
           },
           {
             "day": 193,
@@ -86216,10 +88064,28 @@
             "id": 95,
             "book": "創世記",
             "range": "創世記 1:26–31、創世記 9:8–17、創世記 11:27–32、創世記 12:1–9、創世記 47:19–27、創世記 50:15–26、出埃及記 13:19"
+          },
+          {
+            "day": 165,
+            "id": 10164,
+            "book": "出埃及記",
+            "range": "9"
+          },
+          {
+            "day": 169,
+            "id": 10168,
+            "book": "出埃及記",
+            "range": "12:29–51"
           }
         ],
-        "claim": "創造敘事的受福者包括水族、飛鳥、人和第七日。揀選一家是後續問題。名單限定塞特家系，賜名和賜福卻包括男女。分清列國和單支家譜。創 11:26 暫停後，以旁白和人物所知的差距銜接可 1，保留萬族問題。以西結的飛鳥與芥菜樹蔭可對讀。低加坡里的傳揚未明引列國表。推羅婦人從先後次序說到同桌的碎屑。轉回創 12，分辨一家蒙召與萬族得福。誰受災、誰祝福、誰有家譜。加 3:8「因你」與創 12:3 貼近，「萬國」另比創 18:18、22:18。第 17 章分開賜福以實瑪利與指名以撒。蒙揀選與家中公義，兩個兒子同為後裔和賜給以撒的應許。萬國蒙福與萬國彼此祝福保留不同語態。以撒受祝福，接着以實瑪利十二位族長逐一具名。詩 2 列國可被賜作基業，詩 33 蒙揀選的民屬於上帝。亞 9 的王向列國講和平，賽 56 殿中萬國包括親自前來敬拜的外族人。向萬民作見證、四方召集選民和福音所到之處記念一位女人，三者不可混成一份時間表。福音所向、兩族、揀選先於善惡、祝詞裏的主從關係、萬族得福及拉班獲益分開。羅 9 合讀創 25 和瑪 1。從以掃失去祝福到拒收又收下禮物，以東的後代與王表仍佔整章。不可從隊伍或名字次序單獨推定揀選。信首十二支派的涵義有不同看法。雅 2:5 反問神揀選誰，讓人重新看被羞辱的窮人。法勒斯一家在得 4 成為祝福的語言。波提乏因約瑟蒙福，受託儲糧能否餵飽飢餓的人仍要追問。家中有人扶養，也有向王祝福的老人。留心創 12 的萬族與下一段換糧的農戶。從兩孫的先後讀到猶大與約瑟各自所得，代上 5:1–2 再解釋長子名分和君王分屬兩支。埃及農戶的處境檢驗我們怎樣談萬族得福。",
+        "claim": "創造敘事的受福者包括水族、飛鳥、人和第七日。揀選一家是後續問題。名單限定塞特家系，賜名和賜福卻包括男女。分清列國和單支家譜。創 11:26 暫停後，以旁白和人物所知的差距銜接可 1，保留萬族問題。以西結的飛鳥與芥菜樹蔭可對讀。低加坡里的傳揚未明引列國表。推羅婦人從先後次序說到同桌的碎屑。轉回創 12，分辨一家蒙召與萬族得福。誰受災、誰祝福、誰有家譜。加 3:8「因你」與創 12:3 貼近，「萬國」另比創 18:18、22:18。第 17 章分開賜福以實瑪利與指名以撒。蒙揀選與家中公義，兩個兒子同為後裔和賜給以撒的應許。萬國蒙福與萬國彼此祝福保留不同語態。以撒受祝福，接着以實瑪利十二位族長逐一具名。詩 2 列國可被賜作基業，詩 33 蒙揀選的民屬於上帝。亞 9 的王向列國講和平，賽 56 殿中萬國包括親自前來敬拜的外族人。向萬民作見證、四方召集選民和福音所到之處記念一位女人，三者不可混成一份時間表。福音所向、兩族、揀選先於善惡、祝詞裏的主從關係、萬族得福及拉班獲益分開。羅 9 合讀創 25 和瑪 1。從以掃失去祝福到拒收又收下禮物，以東的後代與王表仍佔整章。不可從隊伍或名字次序單獨推定揀選。信首十二支派的涵義有不同看法。雅 2:5 反問神揀選誰，讓人重新看被羞辱的窮人。法勒斯一家在得 4 成為祝福的語言。波提乏因約瑟蒙福，受託儲糧能否餵飽飢餓的人仍要追問。家中有人扶養，也有向王祝福的老人。留心創 12 的萬族與下一段換糧的農戶。從兩孫的先後讀到猶大與約瑟各自所得，代上 5:1–2 再解釋長子名分和君王分屬兩支。埃及農戶的處境檢驗我們怎樣談萬族得福。耶和華的名要傳遍全地。有埃及臣僕因警告採取行動，出走隊伍中另有許多族羣，不能確定兩者重合。",
         "revisit": [
+          {
+            "day": 177,
+            "id": 10176,
+            "book": "詩篇",
+            "range": "78:40–72"
+          },
           {
             "day": 251,
             "id": 10249,
@@ -86237,6 +88103,12 @@
             "id": 10267,
             "book": "民數記",
             "range": "1"
+          },
+          {
+            "day": 278,
+            "id": 10275,
+            "book": "民數記",
+            "range": "9"
           },
           {
             "day": 312,
@@ -86627,10 +88499,7 @@
             "id": 10158,
             "book": "出埃及記",
             "range": "3"
-          }
-        ],
-        "claim": "申 5 的昔日奴役與出 16 的糧，從制訂作息者與受供應者兩面看歇工。方舟和蒲草箱同詞，記念的對象有別。可 1:2 的使者措辭見出 23:20。出 23 的使者與施洗約翰按人稱讀，申 5 以曾為奴說明誰能休息。下埃及的家得財，埃及人夏甲反被苦待。創 15 的四百年、出 12 的居地和年數，按希伯來本與不同希臘傳本分查。被拉進門、帶出城和母子在曠野得水各有情境。以後對讀不先定為出埃及預表。彌 6 的行公義放回出埃及的回顧。軍力無法保證得救，在詩 33 延伸到饑荒中的存活。路加山上所談的離去，馬可的贖價和荊棘中下來救人的上帝，要照不同上下文理解。申 15 從自由和欠債說到開手。出 12 的家庭記憶、出 24 的約書與杯中所說的血各有情境。捨命作贖價、頸項脫軛、米甸水井旁的援助，分辨譬喻和具體的脫困。離開拉班、求救、保全性命和帶走底拿，各問誰得脫險、誰還受害。約瑟被販賣、被拘禁、開口求助。日後在埃及為奴的處境不可全由個人故事解釋。猶大請求代替弟弟作奴隸。被賣的人接家人下埃及，後世的勞役和解救另讀。約瑟的棺木、抵達埃及的家眷與新王的計策相接。聽、記念、看、知，由敘述者轉到耶和華對摩西說話。上帝下來救人，又差摩西前往。",
-        "revisit": [
+          },
           {
             "day": 160,
             "id": 10159,
@@ -86644,6 +88513,42 @@
             "range": "5"
           },
           {
+            "day": 162,
+            "id": 10161,
+            "book": "出埃及記",
+            "range": "6"
+          },
+          {
+            "day": 163,
+            "id": 10162,
+            "book": "出埃及記",
+            "range": "7"
+          },
+          {
+            "day": 164,
+            "id": 10163,
+            "book": "出埃及記",
+            "range": "8"
+          },
+          {
+            "day": 165,
+            "id": 10164,
+            "book": "出埃及記",
+            "range": "9"
+          },
+          {
+            "day": 166,
+            "id": 10165,
+            "book": "出埃及記",
+            "range": "10"
+          },
+          {
+            "day": 167,
+            "id": 10166,
+            "book": "出埃及記",
+            "range": "11"
+          },
+          {
             "day": 168,
             "id": 10167,
             "book": "出埃及記",
@@ -86654,7 +88559,10 @@
             "id": 10168,
             "book": "出埃及記",
             "range": "12:29–51"
-          },
+          }
+        ],
+        "claim": "申 5 的昔日奴役與出 16 的糧，從制訂作息者與受供應者兩面看歇工。方舟和蒲草箱同詞，記念的對象有別。可 1:2 的使者措辭見出 23:20。出 23 的使者與施洗約翰按人稱讀，申 5 以曾為奴說明誰能休息。下埃及的家得財，埃及人夏甲反被苦待。創 15 的四百年、出 12 的居地和年數，按希伯來本與不同希臘傳本分查。被拉進門、帶出城和母子在曠野得水各有情境。以後對讀不先定為出埃及預表。彌 6 的行公義放回出埃及的回顧。軍力無法保證得救，在詩 33 延伸到饑荒中的存活。路加山上所談的離去，馬可的贖價和荊棘中下來救人的上帝，要照不同上下文理解。申 15 從自由和欠債說到開手。出 12 的家庭記憶、出 24 的約書與杯中所說的血各有情境。捨命作贖價、頸項脫軛、米甸水井旁的援助，分辨譬喻和具體的脫困。離開拉班、求救、保全性命和帶走底拿，各問誰得脫險、誰還受害。約瑟被販賣、被拘禁、開口求助。日後在埃及為奴的處境不可全由個人故事解釋。猶大請求代替弟弟作奴隸。被賣的人接家人下埃及，後世的勞役和解救另讀。約瑟的棺木、抵達埃及的家眷與新王的計策相接。聽、記念、看、知，由敘述者轉到耶和華對摩西說話。上帝下來救人，又差摩西前往。從兩張口、工頭的抗議、上帝聽而百姓無力聽，到男女老少與牲畜能否同行。王催人離去時仍有哀聲，出走與同席各有範圍。",
+        "revisit": [
           {
             "day": 170,
             "id": 10169,
@@ -86674,10 +88582,22 @@
             "range": "77"
           },
           {
+            "day": 177,
+            "id": 10176,
+            "book": "詩篇",
+            "range": "78:40–72"
+          },
+          {
             "day": 178,
             "id": 10177,
             "book": "詩篇",
             "range": "105"
+          },
+          {
+            "day": 181,
+            "id": 10180,
+            "book": "詩篇",
+            "range": "136"
           },
           {
             "day": 182,
@@ -87152,9 +89072,27 @@
             "id": 10158,
             "book": "出埃及記",
             "range": "3"
+          },
+          {
+            "day": 162,
+            "id": 10161,
+            "book": "出埃及記",
+            "range": "6"
+          },
+          {
+            "day": 168,
+            "id": 10167,
+            "book": "出埃及記",
+            "range": "12:1–28"
+          },
+          {
+            "day": 169,
+            "id": 10168,
+            "book": "出埃及記",
+            "range": "12:29–51"
           }
         ],
-        "claim": "受造的地、寄居的先祖與被擄後可能的讀者分層。從土而出、歸土、離園、地接血、不能安身、雙手求安慰，先讀清不同原因。土地再有出產，已有居民的迦南要在第 49–50 日再讀。賽 40 安慰經歷被擄的人，結 17 由被帶去到親自栽種。結 12 的行裝屬被擄預告。創 23 的外人需協商墓地，來 11 延至天上的家鄉。抵達時地上早有居民。寄居、分地和得地進度各異，不能把後來讀法或買地手續移到初到之日。寄居者在城門受排擠，在水井爭執中立約，在墓地交接中取得產業。勿把希伯崙和示劍兩次買地混作一宗。送別、驅離和回來安葬有不同主動權。十四次詩篇選讀要分清王朝、被擄和歸回的聲音。為福音撇下田地和家，得來的群體也有迫害。殿門口受欺壓的寄居者與在殿中喜樂的外族人分讀。田產留給誰，逃離猶太的對象，四方召聚所指。迫害中的忍耐不排除離開危險。寄居與作客、井水和結盟、肥土與甘露的兩種譯法、夢見腳下之地、父家與異鄉。回鄉路上的兩座父家、不可過界加害的石堆、購買田地、墓地、本地居民的更替和過境付費。雅 1:1 的散居沒有交代某次遷徙的年份，不把受信者劃入單一流徙事件。寄居迦南、被帶下埃及、外地買糧。對照約瑟所說受苦的地方與他握有的權力。帶家眷和牲畜寄居要有牧地。雅各也用寄居談三代年歲，來 11 由此類身分重新思考家鄉。雅各歸葬，全家仍回埃及。示劍的購地、刀弓與後來安葬各有說法。摩西成家仍稱寄居者。所應許的美地已有六族居住。",
+        "claim": "受造的地、寄居的先祖與被擄後可能的讀者分層。從土而出、歸土、離園、地接血、不能安身、雙手求安慰，先讀清不同原因。土地再有出產，已有居民的迦南要在第 49–50 日再讀。賽 40 安慰經歷被擄的人，結 17 由被帶去到親自栽種。結 12 的行裝屬被擄預告。創 23 的外人需協商墓地，來 11 延至天上的家鄉。抵達時地上早有居民。寄居、分地和得地進度各異，不能把後來讀法或買地手續移到初到之日。寄居者在城門受排擠，在水井爭執中立約，在墓地交接中取得產業。勿把希伯崙和示劍兩次買地混作一宗。送別、驅離和回來安葬有不同主動權。十四次詩篇選讀要分清王朝、被擄和歸回的聲音。為福音撇下田地和家，得來的群體也有迫害。殿門口受欺壓的寄居者與在殿中喜樂的外族人分讀。田產留給誰，逃離猶太的對象，四方召聚所指。迫害中的忍耐不排除離開危險。寄居與作客、井水和結盟、肥土與甘露的兩種譯法、夢見腳下之地、父家與異鄉。回鄉路上的兩座父家、不可過界加害的石堆、購買田地、墓地、本地居民的更替和過境付費。雅 1:1 的散居沒有交代某次遷徙的年份，不把受信者劃入單一流徙事件。寄居迦南、被帶下埃及、外地買糧。對照約瑟所說受苦的地方與他握有的權力。帶家眷和牲畜寄居要有牧地。雅各也用寄居談三代年歲，來 11 由此類身分重新思考家鄉。雅各歸葬，全家仍回埃及。示劍的購地、刀弓與後來安葬各有說法。摩西成家仍稱寄居者。所應許的美地已有六族居住。先祖在應許之地寄居。出 12:40 的抄本有埃及一地或兩地之別，不能把居住年期一概當作服苦役的日子。",
         "revisit": [
           {
             "day": 175,
@@ -87191,6 +89129,12 @@
             "id": 10316,
             "book": "申命記",
             "range": "10"
+          },
+          {
+            "day": 326,
+            "id": 10322,
+            "book": "申命記",
+            "range": "16"
           },
           {
             "day": 340,
@@ -87269,6 +89213,12 @@
             "id": 11162,
             "book": "使徒行傳",
             "range": "7:1–29"
+          },
+          {
+            "day": 1175,
+            "id": 11176,
+            "book": "加拉太書",
+            "range": "3:15–29"
           }
         ],
         "question": "從寄居、買地到分地，要辨不同權利。第 365 日不是約書亞記卷末。"
@@ -87665,16 +89615,34 @@
             "id": 10157,
             "book": "出埃及記",
             "range": "2"
-          }
-        ],
-        "claim": "創 2:3 是上帝使日子成聖。出、申才向人頒下守日要求。創 3:16 的第三人稱和 4:7 的第二人稱不可互換。出 22 受託照管的律例不能替該隱開脫。追討血、護衛人命與人類行刑權須分清。父輩的過錯不能充作孩子的證據。利 14 分辨復原與進營。摘麥、聖餅及安息日行善涉及不同規定。利 15 的禮儀狀態、利 18 與申 25 的家庭處境、古人傳統與誡命各別。分開食物類別和飯前潔淨。不替同行者捐出報酬。家中的權力和割禮日期分別查核。回去的吩咐沒有給旁觀者處置受傷者的權力。款待不得以犧牲家人為代價。知道責任後須行動，誓約有責任人和範圍，敬畏不能作傷害的許可。創 18 的道路與詩 1 的兩條路交接。書 1 給領袖、申 6 給家戶、申 17 給君王的要求分別閱讀。鹽與祭物、休書與一體、誡命與窮人、抵押的衣裳和婚姻留名各有對象。區分條件、吩咐、爭論和當代應用。申 6 的三項和可 12 的四項，利 19 的鄰舍和寄居者。申 15 的窮人與申 19 的證據責任。父親分產、列祖與西奈、獻柱與禁令、娶姊妹、當日付薪均按各文本所處時間與受眾讀。受託人舉證、供養父母、飲食記憶、婚聘和暴力、潔淨及鄰邦地界。保羅引兩處經文規勸教會。雅 2 連同利 19:15、18 讀愛鄰與審判。4:11 的論斷與 5:4 的追討工價不能互相抵銷。親屬稱謂與販賣同胞、亡兄留名、拒絕得罪上帝，與後列律法對讀時分辨家族敘事和城門程序。作保的人成為自願受罰者。與申 19 的查證程序對照。路 3 對各人的吩咐另有對象。出 1 與利 25:43 共用嚴厲管轄的用語，須連讀後者容許買外族人的條文。徒 7 講摩西搭救同胞，未把殺人寫成神命。",
-        "revisit": [
+          },
+          {
+            "day": 161,
+            "id": 10160,
+            "book": "出埃及記",
+            "range": "5"
+          },
+          {
+            "day": 164,
+            "id": 10163,
+            "book": "出埃及記",
+            "range": "8"
+          },
+          {
+            "day": 168,
+            "id": 10167,
+            "book": "出埃及記",
+            "range": "12:1–28"
+          },
           {
             "day": 169,
             "id": 10168,
             "book": "出埃及記",
             "range": "12:29–51"
-          },
+          }
+        ],
+        "claim": "創 2:3 是上帝使日子成聖。出、申才向人頒下守日要求。創 3:16 的第三人稱和 4:7 的第二人稱不可互換。出 22 受託照管的律例不能替該隱開脫。追討血、護衛人命與人類行刑權須分清。父輩的過錯不能充作孩子的證據。利 14 分辨復原與進營。摘麥、聖餅及安息日行善涉及不同規定。利 15 的禮儀狀態、利 18 與申 25 的家庭處境、古人傳統與誡命各別。分開食物類別和飯前潔淨。不替同行者捐出報酬。家中的權力和割禮日期分別查核。回去的吩咐沒有給旁觀者處置受傷者的權力。款待不得以犧牲家人為代價。知道責任後須行動，誓約有責任人和範圍，敬畏不能作傷害的許可。創 18 的道路與詩 1 的兩條路交接。書 1 給領袖、申 6 給家戶、申 17 給君王的要求分別閱讀。鹽與祭物、休書與一體、誡命與窮人、抵押的衣裳和婚姻留名各有對象。區分條件、吩咐、爭論和當代應用。申 6 的三項和可 12 的四項，利 19 的鄰舍和寄居者。申 15 的窮人與申 19 的證據責任。父親分產、列祖與西奈、獻柱與禁令、娶姊妹、當日付薪均按各文本所處時間與受眾讀。受託人舉證、供養父母、飲食記憶、婚聘和暴力、潔淨及鄰邦地界。保羅引兩處經文規勸教會。雅 2 連同利 19:15、18 讀愛鄰與審判。4:11 的論斷與 5:4 的追討工價不能互相抵銷。親屬稱謂與販賣同胞、亡兄留名、拒絕得罪上帝，與後列律法對讀時分辨家族敘事和城門程序。作保的人成為自願受罰者。與申 19 的查證程序對照。路 3 對各人的吩咐另有對象。出 1 與利 25:43 共用嚴厲管轄的用語，須連讀後者容許買外族人的條文。徒 7 講摩西搭救同胞，未把殺人寫成神命。君王不許停工，逾越節的吩咐規定何時停工，仍准備膳。不能以同一條例掩蓋奴役關係。",
+        "revisit": [
           {
             "day": 187,
             "id": 10186,
@@ -87682,10 +89650,22 @@
             "range": "20:1–17"
           },
           {
+            "day": 189,
+            "id": 10188,
+            "book": "出埃及記",
+            "range": "21"
+          },
+          {
             "day": 190,
             "id": 10189,
             "book": "出埃及記",
             "range": "22"
+          },
+          {
+            "day": 191,
+            "id": 10190,
+            "book": "出埃及記",
+            "range": "23:1–19"
           },
           {
             "day": 215,
@@ -88148,9 +90128,27 @@
             "id": 88,
             "book": "創世記",
             "range": "46:1–27"
+          },
+          {
+            "day": 166,
+            "id": 10165,
+            "book": "出埃及記",
+            "range": "10"
+          },
+          {
+            "day": 168,
+            "id": 10167,
+            "book": "出埃及記",
+            "range": "12:1–28"
+          },
+          {
+            "day": 169,
+            "id": 10168,
+            "book": "出埃及記",
+            "range": "12:29–51"
           }
         ],
-        "claim": "皮衣未敘述獻祭。兩份供物同名，利 2 有穀物，來 11 從信心重讀。太 18 談饒恕，同數字對照報復。創 7 明說留種，創 8 才有獻祭，敘事未述利未程序。祭司察看、人子赦罪、祭司交餅各自處理。可 2:26 保留年代困難。各耳板關於原可供養父母的禮物，不能據以概括獻祭。麥基洗德的祝福和十分之一，分辨希伯來敘事、希臘本列名與來 7 的祭司論證。切開牲畜另參耶 34。燔祭與公綿羊代替兒子。第 12 節先喝止，第 13 節看見羊，誓言另說明聽從的意義。彌 6 談獻長子不構成對創 22 的註釋。來 5 把詩 2:7 與 110:4 並列來談大祭司的任命。把供物用鹽與人人被火醃並讀。賽 53 承擔罪與贖價可能呼應，沒有指名收取贖價者。禱告時饒恕，不用來替犯錯者免責。愛神愛鄰的分量、立約的血、祭物與罪得赦分開說。賽 53:12 在路 22:37 明引，可 15:28 有抄本差別。從贖價到為許多人流血。雅各立石、許願與後來築壇要分段觀察。區分立約後的獻祭同席、示劍的壇、伯特利的石柱與澆酒祭，勿由墓碑反推儀式。求醫治、赦免與使人回轉，各有動詞和人稱。雅 5:20 的靈魂與遮蓋的罪，古抄本和解釋均有差異。別是巴獻祭指明父親的上帝，未說是贖罪。猶大請求代替未付贖價。",
+        "claim": "皮衣未敘述獻祭。兩份供物同名，利 2 有穀物，來 11 從信心重讀。太 18 談饒恕，同數字對照報復。創 7 明說留種，創 8 才有獻祭，敘事未述利未程序。祭司察看、人子赦罪、祭司交餅各自處理。可 2:26 保留年代困難。各耳板關於原可供養父母的禮物，不能據以概括獻祭。麥基洗德的祝福和十分之一，分辨希伯來敘事、希臘本列名與來 7 的祭司論證。切開牲畜另參耶 34。燔祭與公綿羊代替兒子。第 12 節先喝止，第 13 節看見羊，誓言另說明聽從的意義。彌 6 談獻長子不構成對創 22 的註釋。來 5 把詩 2:7 與 110:4 並列來談大祭司的任命。把供物用鹽與人人被火醃並讀。賽 53 承擔罪與贖價可能呼應，沒有指名收取贖價者。禱告時饒恕，不用來替犯錯者免責。愛神愛鄰的分量、立約的血、祭物與罪得赦分開說。賽 53:12 在路 22:37 明引，可 15:28 有抄本差別。從贖價到為許多人流血。雅各立石、許願與後來築壇要分段觀察。區分立約後的獻祭同席、示劍的壇、伯特利的石柱與澆酒祭，勿由墓碑反推儀式。求醫治、赦免與使人回轉，各有動詞和人稱。雅 5:20 的靈魂與遮蓋的罪，古抄本和解釋均有差異。別是巴獻祭指明父親的上帝，未說是贖罪。猶大請求代替未付贖價。獻祭時要帶甚麼牲畜曾是爭執焦點。逾越節門前的血與不可折骨先按當夜的儀節讀。林前 5 明指基督，約 19 的應驗語可與兩種經文相連。",
         "revisit": [
           {
             "day": 193,
@@ -88261,10 +90259,22 @@
             "range": "24"
           },
           {
+            "day": 278,
+            "id": 10275,
+            "book": "民數記",
+            "range": "9"
+          },
+          {
             "day": 322,
             "id": 10318,
             "book": "申命記",
             "range": "12"
+          },
+          {
+            "day": 326,
+            "id": 10322,
+            "book": "申命記",
+            "range": "16"
           },
           {
             "day": 455,
@@ -88331,6 +90341,18 @@
             "id": 11143,
             "book": "路加福音",
             "range": "22:24–38"
+          },
+          {
+            "day": 1230,
+            "id": 11232,
+            "book": "哥林多前書",
+            "range": "5"
+          },
+          {
+            "day": 1344,
+            "id": 11346,
+            "book": "約翰福音",
+            "range": "19:31–42"
           }
         ],
         "question": "先讀利 16 潔淨聖所，再看來 9–10 對祭物與良心的論證。"
@@ -88589,15 +90611,27 @@
             "id": 10158,
             "book": "出埃及記",
             "range": "3"
+          },
+          {
+            "day": 160,
+            "id": 10159,
+            "book": "出埃及記",
+            "range": "4"
           }
         ],
-        "claim": "創 1:31–2:3 與出 39:32、43 和 40:33 共享語序，但祝福的時點和受者不同。守通往樹的路與在施恩座兩端展翅各有場景。亞述王宮守衛像不能還原基路伯。創 9:27 帳棚主語有爭議。瑪 3 主入殿，可 1 組合引文並未引入全段場景。諸天與幔子裂開屬同卷呼應。挪伯餅的規定另讀利 24。海面上的經過可與約伯的話並讀。單憑「是我」不能斷定直接引用神名。示劍的顯現和築壇、回到舊壇、帳棚門口的顯現各按場景讀。上帝與在曠野長大的兒子同在，外族君王也見證上帝與父親同在。代下 3:1 另述建殿地點。詩集的應答形式未能證實特定儀式。太 21 問殿中孩子的讚美，詩 29 有天上宮殿與地上敬拜兩種讀法。雲彩中的聲音、進殿察看、行動與先知引語，詩 118 殿中的祝福與房角石。馬可和約翰的次序分讀。從銀庫對面到聖殿對面。拆殿的見證，幔裂的審判與通路兩讀。分辨百夫長與讀者可見的範圍。坐在右邊仍同工，天與幔裂開，王稱見同在，雅各醒來知道而仍上路。約 1 的人子與梯子意象。上帝鑒察，兩營、兩次見面和伯特利再顯現。雅各說看見哥哥的面像見上帝的面，是蒙接納之比。耶和華與他同在，在被買和入獄之後各有敘述。重讀羅 8 保留哀歌的呼求。創 26 與 46 的同行應許和命令分讀。重看徒 7 上帝與被賣者同在。出 3 的同在先給受差的摩西，山上的事奉卻屬「你們」。導論以 29:45 和 40:34 預留同住與帳幕的問題。",
+        "claim": "創 1:31–2:3 與出 39:32、43 和 40:33 共享語序，但祝福的時點和受者不同。守通往樹的路與在施恩座兩端展翅各有場景。亞述王宮守衛像不能還原基路伯。創 9:27 帳棚主語有爭議。瑪 3 主入殿，可 1 組合引文並未引入全段場景。諸天與幔子裂開屬同卷呼應。挪伯餅的規定另讀利 24。海面上的經過可與約伯的話並讀。單憑「是我」不能斷定直接引用神名。示劍的顯現和築壇、回到舊壇、帳棚門口的顯現各按場景讀。上帝與在曠野長大的兒子同在，外族君王也見證上帝與父親同在。代下 3:1 另述建殿地點。詩集的應答形式未能證實特定儀式。太 21 問殿中孩子的讚美，詩 29 有天上宮殿與地上敬拜兩種讀法。雲彩中的聲音、進殿察看、行動與先知引語，詩 118 殿中的祝福與房角石。馬可和約翰的次序分讀。從銀庫對面到聖殿對面。拆殿的見證，幔裂的審判與通路兩讀。分辨百夫長與讀者可見的範圍。坐在右邊仍同工，天與幔裂開，王稱見同在，雅各醒來知道而仍上路。約 1 的人子與梯子意象。上帝鑒察，兩營、兩次見面和伯特利再顯現。雅各說看見哥哥的面像見上帝的面，是蒙接納之比。耶和華與他同在，在被買和入獄之後各有敘述。重讀羅 8 保留哀歌的呼求。創 26 與 46 的同行應許和命令分讀。重看徒 7 上帝與被賣者同在。出 3 的同在先給受差的摩西，山上的事奉卻屬「你們」。導論以 29:45 和 40:34 預留同住與帳幕的問題。出 3 與摩西同在的應許在出 4 落到摩西和亞倫的口，兄弟倆都需要指教。",
         "revisit": [
           {
             "day": 178,
             "id": 10177,
             "book": "詩篇",
             "range": "105"
+          },
+          {
+            "day": 185,
+            "id": 10184,
+            "book": "出埃及記",
+            "range": "18"
           },
           {
             "day": 186,
@@ -89150,16 +91184,52 @@
             "id": 10156,
             "book": "出埃及記",
             "range": "1"
-          }
-        ],
-        "claim": "光體與人受命管理，動詞、對象有別。古代君王作背景。向女人描述支配、拉麥自行誇說報復與任意娶妻，三者都未獲授權。創 6 的君王說仍為假說。寧錄、巴別工程和王國須分開。可 1 好消息由旁白轉到耶穌宣講。國近的宣告先於回應。神國的奧祕、撒種、收成和鳥蔭按語境辨別。希律黨人身分有待細辨。兩席的命令與交付各有後果。王權記憶和彼得實際所言分開。法老、撒冷王及所多瑪王的發言不同。創 17:16 君王出於撒拉或孩子，分列希伯來代詞和希臘中性代詞。先知的代求和外族君王的責問並存。要求起誓的人同樣要面對井被奪的爭議。上帝立王、把尊榮賜人、坐在眾水以上。戰馬無法保證得救。啟 2:27 的治理沿希臘本用詞。神國帶着能力來臨，孩子和富人，大衛之子與受苦的人子。求位者先受服事，凱撒所能要求的有限。誰坐在右邊，誰被授權。希律、彼拉多的責任及士兵嘲弄王號，王的救贖放回人子交命。右邊、抱孩童、爭先和兄弟的長幼，另看王對寄居者的權力。父親不能立兩人互作主人。長幼和主僕稱呼翻轉，應許的君王與以東諸王先後，名單沒有明言繼承方式。亞述儀式劍只作對照。雅 2:5 的承受國度與聚會中的窮人有關。第 8 節「君王的律法」所指須看愛鄰的引文。少年夢中沒有王位一詞，哥哥先談統治。王的印戒、糧倉、拘禁權在危機中的用途尚要細察。主人控制席次、銀杯和奴僕身分，王調車又託付牲畜。王是否決定賣糧條件尚要看 47:13–26。糧政使田集中到法老手上。猶大的杖表達統治，埃及新王則從假想戰事推到徵役和殺嬰。",
-        "revisit": [
+          },
           {
             "day": 161,
             "id": 10160,
             "book": "出埃及記",
             "range": "5"
           },
+          {
+            "day": 163,
+            "id": 10162,
+            "book": "出埃及記",
+            "range": "7"
+          },
+          {
+            "day": 164,
+            "id": 10163,
+            "book": "出埃及記",
+            "range": "8"
+          },
+          {
+            "day": 165,
+            "id": 10164,
+            "book": "出埃及記",
+            "range": "9"
+          },
+          {
+            "day": 166,
+            "id": 10165,
+            "book": "出埃及記",
+            "range": "10"
+          },
+          {
+            "day": 167,
+            "id": 10166,
+            "book": "出埃及記",
+            "range": "11"
+          },
+          {
+            "day": 169,
+            "id": 10168,
+            "book": "出埃及記",
+            "range": "12:29–51"
+          }
+        ],
+        "claim": "光體與人受命管理，動詞、對象有別。古代君王作背景。向女人描述支配、拉麥自行誇說報復與任意娶妻，三者都未獲授權。創 6 的君王說仍為假說。寧錄、巴別工程和王國須分開。可 1 好消息由旁白轉到耶穌宣講。國近的宣告先於回應。神國的奧祕、撒種、收成和鳥蔭按語境辨別。希律黨人身分有待細辨。兩席的命令與交付各有後果。王權記憶和彼得實際所言分開。法老、撒冷王及所多瑪王的發言不同。創 17:16 君王出於撒拉或孩子，分列希伯來代詞和希臘中性代詞。先知的代求和外族君王的責問並存。要求起誓的人同樣要面對井被奪的爭議。上帝立王、把尊榮賜人、坐在眾水以上。戰馬無法保證得救。啟 2:27 的治理沿希臘本用詞。神國帶着能力來臨，孩子和富人，大衛之子與受苦的人子。求位者先受服事，凱撒所能要求的有限。誰坐在右邊，誰被授權。希律、彼拉多的責任及士兵嘲弄王號，王的救贖放回人子交命。右邊、抱孩童、爭先和兄弟的長幼，另看王對寄居者的權力。父親不能立兩人互作主人。長幼和主僕稱呼翻轉，應許的君王與以東諸王先後，名單沒有明言繼承方式。亞述儀式劍只作對照。雅 2:5 的承受國度與聚會中的窮人有關。第 8 節「君王的律法」所指須看愛鄰的引文。少年夢中沒有王位一詞，哥哥先談統治。王的印戒、糧倉、拘禁權在危機中的用途尚要細察。主人控制席次、銀杯和奴僕身分，王調車又託付牲畜。王是否決定賣糧條件尚要看 47:13–26。糧政使田集中到法老手上。猶大的杖表達統治，埃及新王則從假想戰事推到徵役和殺嬰。王能分派勞役、限定誰可敬拜，最終卻請求祝福。太 12、路 11 談趕鬼和上帝國的來臨，有別於埃及術士的認輸。",
+        "revisit": [
           {
             "day": 178,
             "id": 10177,
@@ -89177,6 +91247,12 @@
             "id": 10410,
             "book": "撒母耳記上",
             "range": "全卷"
+          },
+          {
+            "day": 442,
+            "id": 10436,
+            "book": "馬太福音",
+            "range": "12:22–37"
           },
           {
             "day": 447,
@@ -89249,6 +91325,12 @@
             "id": 11065,
             "book": "詩篇",
             "range": "110"
+          },
+          {
+            "day": 1110,
+            "id": 11110,
+            "book": "路加福音",
+            "range": "11:1–28"
           },
           {
             "day": 1423,
@@ -89651,10 +91733,13 @@
             "id": 10157,
             "book": "出埃及記",
             "range": "2"
-          }
-        ],
-        "claim": "上帝聽見血的呼聲，也觀看敗壞的地。約壹從捨命談到財物。此時還未研讀先知書。賽 54 安慰錫安，結 18 問父子罪責，瑪 3 潔淨審判，賽 40 安慰耶路撒冷。賽 42 先看僕人，賽 58 禁食和工人，賽 6 命令與希臘譯本不同，珥 3 是列國受審。約翰責備希律。民 27 是領袖交接，賽 29 有直接引文，賽 35、耶 5、結 12 分辨語詞與處境。牧人爭執、盟友份額和夏甲苦楚顯出不同人能作決定的餘地。留待 18:19 讀公義。耶 29、結 16 和詩 105 以不同處境談全城、窮人和寄居者。不能以代禱取代追究責任。創 18:19 和詩 33:5 同序並列公義和公正，一處託付家人實行，一處說耶和華所喜愛。彌 6:8 在追述拯救後強調行義。聽祂呼應摩西，蟲火回到賽 66，亞 9 論和平，賽 56、耶 7 同置。葡萄園之歌問公義，園戶比喻問拒絕。寡婦、窮人、逃難者和偽證的對象。制度和個別行為分辨，不能把責任轉到猶太民族。瑪拉基對兩族的話，失權者的聲音，正直作證、剋扣與工錢呼喊各有語境。何 12 從角力、哭泣轉向慈愛、公平和天平。伸冤和濟敵並列，保留不由受害者決定的事。從探望、座位、吃穿到欠薪。申 24 工人可以呼求，雅 5 連工價也在呼叫。忍耐的勸告須辨收信人。先知的宣告與禱告處境不同。等候、受威脅和買糧者各有需要，須追問制度與個人責任。雅各求憐憫，約瑟的手足之情在內室流露。查問證詞、歸回與悔改的可見行動分開。從救命後的地權、養活孩子到接生婆違令。法老的女兒認得希伯來孩子仍憐憫他。井旁女子重述時也記下有人替她們打水。",
-        "revisit": [
+          },
+          {
+            "day": 160,
+            "id": 10159,
+            "book": "出埃及記",
+            "range": "4"
+          },
           {
             "day": 161,
             "id": 10160,
@@ -89662,10 +91747,31 @@
             "range": "5"
           },
           {
+            "day": 163,
+            "id": 10162,
+            "book": "出埃及記",
+            "range": "7"
+          },
+          {
+            "day": 165,
+            "id": 10164,
+            "book": "出埃及記",
+            "range": "9"
+          }
+        ],
+        "claim": "上帝聽見血的呼聲，也觀看敗壞的地。約壹從捨命談到財物。此時還未研讀先知書。賽 54 安慰錫安，結 18 問父子罪責，瑪 3 潔淨審判，賽 40 安慰耶路撒冷。賽 42 先看僕人，賽 58 禁食和工人，賽 6 命令與希臘譯本不同，珥 3 是列國受審。約翰責備希律。民 27 是領袖交接，賽 29 有直接引文，賽 35、耶 5、結 12 分辨語詞與處境。牧人爭執、盟友份額和夏甲苦楚顯出不同人能作決定的餘地。留待 18:19 讀公義。耶 29、結 16 和詩 105 以不同處境談全城、窮人和寄居者。不能以代禱取代追究責任。創 18:19 和詩 33:5 同序並列公義和公正，一處託付家人實行，一處說耶和華所喜愛。彌 6:8 在追述拯救後強調行義。聽祂呼應摩西，蟲火回到賽 66，亞 9 論和平，賽 56、耶 7 同置。葡萄園之歌問公義，園戶比喻問拒絕。寡婦、窮人、逃難者和偽證的對象。制度和個別行為分辨，不能把責任轉到猶太民族。瑪拉基對兩族的話，失權者的聲音，正直作證、剋扣與工錢呼喊各有語境。何 12 從角力、哭泣轉向慈愛、公平和天平。伸冤和濟敵並列，保留不由受害者決定的事。從探望、座位、吃穿到欠薪。申 24 工人可以呼求，雅 5 連工價也在呼叫。忍耐的勸告須辨收信人。先知的宣告與禱告處境不同。等候、受威脅和買糧者各有需要，須追問制度與個人責任。雅各求憐憫，約瑟的手足之情在內室流露。查問證詞、歸回與悔改的可見行動分開。從救命後的地權、養活孩子到接生婆違令。法老的女兒認得希伯來孩子仍憐憫他。井旁女子重述時也記下有人替她們打水。亞倫代言，先知的角色可從傳話關係理解。工頭被打、埃及人掘水、奴僕要靠別人接回，三段中決策者不同。",
+        "revisit": [
+          {
             "day": 178,
             "id": 10177,
             "book": "詩篇",
             "range": "105"
+          },
+          {
+            "day": 191,
+            "id": 10190,
+            "book": "出埃及記",
+            "range": "23:1–19"
           },
           {
             "day": 259,
@@ -89750,6 +91856,12 @@
             "id": 10538,
             "book": "馬太福音",
             "range": "27:1–26"
+          },
+          {
+            "day": 613,
+            "id": 10603,
+            "book": "箴言",
+            "range": "22"
           },
           {
             "day": 615,
@@ -90308,15 +92420,45 @@
             "id": 95,
             "book": "創世記",
             "range": "創世記 1:26–31、創世記 9:8–17、創世記 11:27–32、創世記 12:1–9、創世記 47:19–27、創世記 50:15–26、出埃及記 13:19"
+          },
+          {
+            "day": 162,
+            "id": 10161,
+            "book": "出埃及記",
+            "range": "6"
+          },
+          {
+            "day": 165,
+            "id": 10164,
+            "book": "出埃及記",
+            "range": "9"
+          },
+          {
+            "day": 167,
+            "id": 10166,
+            "book": "出埃及記",
+            "range": "11"
+          },
+          {
+            "day": 169,
+            "id": 10168,
+            "book": "出埃及記",
+            "range": "12:29–51"
           }
         ],
-        "claim": "死亡警告、知善惡、歸土、樹受阻及家譜死訊逐步相連。來 11 不以死法衡量信心。死者並非可據以比較罪責。家譜不同版本的死亡句改變敘事節奏。受試探和風暴不等同失去眷顧。逃離捆綁與能夠回家須分清。死訊傳來的時序、先知被殺、約伯無法察覺經過、安葬撒拉的協商各有其聲音。年老無子和衰老後聽見應許，保留當事人的疑問。不可對其他家庭預定日期。有人從災難存活仍要面對傷害。失去親人、哀哭、辦理安葬和付足價可以同時存在。一同安葬與和好須分辨。詩 1、73 的順利和失腳互問，不能憑收成與饑荒判斷人的品行。眾生歸塵、父親為孩子求助、迫害與跟隨、杯和洗、病者自己表達所求及復活後未知的事。冬天的禱告、客西馬尼的憂傷、哀歌的呼求、安葬的目光及墓前害怕。復活消息不抹去哀傷。母親的何必、生命的重量、失落與威脅、失寵與不育不由旁人判決。得勝者跛行，無言者遭遇、奶媽與母親的安葬、父親墓前的兩子。哀傷不是祝福的反面。雅 1 求智慧，雅 3 要看生活結出甚麼。雅 5 談約伯的堅忍，保留他在伯 3 的哀訴。從受託到申訴，從夢的解釋到可更改的方案，受苦與結果子的地方相同。喪子之痛、預期的損失、給父親送終及老人自己的一生。保全生命不可變成旁人替受苦者解釋。「又短又苦」與「牧養我」同出雅各。臨終、歸到族人、安葬、回程分開。約瑟的棺木在卷末仍在埃及。",
+        "claim": "死亡警告、知善惡、歸土、樹受阻及家譜死訊逐步相連。來 11 不以死法衡量信心。死者並非可據以比較罪責。家譜不同版本的死亡句改變敘事節奏。受試探和風暴不等同失去眷顧。逃離捆綁與能夠回家須分清。死訊傳來的時序、先知被殺、約伯無法察覺經過、安葬撒拉的協商各有其聲音。年老無子和衰老後聽見應許，保留當事人的疑問。不可對其他家庭預定日期。有人從災難存活仍要面對傷害。失去親人、哀哭、辦理安葬和付足價可以同時存在。一同安葬與和好須分辨。詩 1、73 的順利和失腳互問，不能憑收成與饑荒判斷人的品行。眾生歸塵、父親為孩子求助、迫害與跟隨、杯和洗、病者自己表達所求及復活後未知的事。冬天的禱告、客西馬尼的憂傷、哀歌的呼求、安葬的目光及墓前害怕。復活消息不抹去哀傷。母親的何必、生命的重量、失落與威脅、失寵與不育不由旁人判決。得勝者跛行，無言者遭遇、奶媽與母親的安葬、父親墓前的兩子。哀傷不是祝福的反面。雅 1 求智慧，雅 3 要看生活結出甚麼。雅 5 談約伯的堅忍，保留他在伯 3 的哀訴。從受託到申訴，從夢的解釋到可更改的方案，受苦與結果子的地方相同。喪子之痛、預期的損失、給父親送終及老人自己的一生。保全生命不可變成旁人替受苦者解釋。「又短又苦」與「牧養我」同出雅各。臨終、歸到族人、安葬、回程分開。約瑟的棺木在卷末仍在埃及。聽不進去可以出於愁煩和苦工。石磨後與牢中兩個位分的改換保留受難者的問題。",
         "revisit": [
           {
             "day": 175,
             "id": 10174,
             "book": "詩篇",
             "range": "77"
+          },
+          {
+            "day": 181,
+            "id": 10180,
+            "book": "詩篇",
+            "range": "136"
           },
           {
             "day": 204,
@@ -90461,6 +92603,12 @@
             "id": 10950,
             "book": "以賽亞書",
             "range": "40"
+          },
+          {
+            "day": 1096,
+            "id": 11096,
+            "book": "詩篇",
+            "range": "9、10"
           },
           {
             "day": 1114,
@@ -90905,9 +93053,51 @@
             "id": 10157,
             "book": "出埃及記",
             "range": "2"
+          },
+          {
+            "day": 160,
+            "id": 10159,
+            "book": "出埃及記",
+            "range": "4"
+          },
+          {
+            "day": 161,
+            "id": 10160,
+            "book": "出埃及記",
+            "range": "5"
+          },
+          {
+            "day": 164,
+            "id": 10163,
+            "book": "出埃及記",
+            "range": "8"
+          },
+          {
+            "day": 166,
+            "id": 10165,
+            "book": "出埃及記",
+            "range": "10"
+          },
+          {
+            "day": 167,
+            "id": 10166,
+            "book": "出埃及記",
+            "range": "11"
+          },
+          {
+            "day": 168,
+            "id": 10167,
+            "book": "出埃及記",
+            "range": "12:1–28"
+          },
+          {
+            "day": 169,
+            "id": 10168,
+            "book": "出埃及記",
+            "range": "12:29–51"
           }
         ],
-        "claim": "詩 148 的天上與地上同聲讚美。第 3 日等候禱告屬應用。給孩子起名後轉向求告。詩 11 和創 6 都有所看見的暴力，基於此為戰亂代禱是今日應用。感恩不排除哀悼。挪亞獻祭後，敘述者寫上帝心裏的話。馬可未寫清早禱告內容。詩 107、拿 1 與門徒的不同反應，詩 66 親自述說。禱告與安靜，嘴唇和心，詩 107 的稱謝與門徒疑問並讀。初次築壇、回到舊壇、詢問、夏甲稱呼和父親代求寫出不同回應。為城求情、為受牽連者代求、寄居地求告與井旁的請求分開。稱謝上帝和請求家人決定都要讀完。家人祝詞、代求、詩集以教導開啟、群體禱告、受造世界的聲音、七次雷聲與新歌。保留未獲安慰的哀求。詩 104 的首尾自勉，父親求助，兩次呼喊，和散那與萬國禱告的殿。把移山放回客西馬尼的祈求旁。長禱告需要察看家產去向，冬天遇險可求，阿爸父的呼喊和詩 22 開頭不可代為消解。祈求、冒稱蒙助、失聲哀哭、立石和許願、稱謝後仍有所求。兩隊是部署也是感恩的見證。求救、與上帝面對面、立柱和哀哭前後相連，晚期飲食條例另辨。求智慧、勒住舌頭、頌讚和妄求同屬一封信。結尾留意禱告的主語。長老來代求，全體彼此代求。詩 44:22 下一節仍在呼求，保羅引此詩論與基督的愛不能隔絕。祈求、流淚、撕衣、獻祭各有主語，沒有把一個動作當成情緒或認罪的證明。床頭、杖頭與來 11:21 的敬拜連祝福。支派詩忽然轉入第一人稱等候。工人的哀聲達到上帝，敘事未保存其禱文。",
+        "claim": "詩 148 的天上與地上同聲讚美。第 3 日等候禱告屬應用。給孩子起名後轉向求告。詩 11 和創 6 都有所看見的暴力，基於此為戰亂代禱是今日應用。感恩不排除哀悼。挪亞獻祭後，敘述者寫上帝心裏的話。馬可未寫清早禱告內容。詩 107、拿 1 與門徒的不同反應，詩 66 親自述說。禱告與安靜，嘴唇和心，詩 107 的稱謝與門徒疑問並讀。初次築壇、回到舊壇、詢問、夏甲稱呼和父親代求寫出不同回應。為城求情、為受牽連者代求、寄居地求告與井旁的請求分開。稱謝上帝和請求家人決定都要讀完。家人祝詞、代求、詩集以教導開啟、群體禱告、受造世界的聲音、七次雷聲與新歌。保留未獲安慰的哀求。詩 104 的首尾自勉，父親求助，兩次呼喊，和散那與萬國禱告的殿。把移山放回客西馬尼的祈求旁。長禱告需要察看家產去向，冬天遇險可求，阿爸父的呼喊和詩 22 開頭不可代為消解。祈求、冒稱蒙助、失聲哀哭、立石和許願、稱謝後仍有所求。兩隊是部署也是感恩的見證。求救、與上帝面對面、立柱和哀哭前後相連，晚期飲食條例另辨。求智慧、勒住舌頭、頌讚和妄求同屬一封信。結尾留意禱告的主語。長老來代求，全體彼此代求。詩 44:22 下一節仍在呼求，保羅引此詩論與基督的愛不能隔絕。祈求、流淚、撕衣、獻祭各有主語，沒有把一個動作當成情緒或認罪的證明。床頭、杖頭與來 11:21 的敬拜連祝福。支派詩忽然轉入第一人稱等候。工人的哀聲達到上帝，敘事未保存其禱文。低頭敬拜、抱怨、代求、守夜與轉述彼此相連。以色列的呼求和埃及的哀號同用 צעקה，詩 136 則從蒙救者的角度稱謝。",
         "revisit": [
           {
             "day": 174,
@@ -90922,6 +93112,12 @@
             "range": "77"
           },
           {
+            "day": 181,
+            "id": 10180,
+            "book": "詩篇",
+            "range": "136"
+          },
+          {
             "day": 251,
             "id": 10249,
             "book": "希伯來書",
@@ -90932,6 +93128,12 @@
             "id": 10285,
             "book": "詩篇",
             "range": "90"
+          },
+          {
+            "day": 347,
+            "id": 10343,
+            "book": "申命記",
+            "range": "31"
           },
           {
             "day": 369,
@@ -91709,9 +93911,27 @@
             "id": 10158,
             "book": "出埃及記",
             "range": "3"
+          },
+          {
+            "day": 160,
+            "id": 10159,
+            "book": "出埃及記",
+            "range": "4"
+          },
+          {
+            "day": 168,
+            "id": 10167,
+            "book": "出埃及記",
+            "range": "12:1–28"
+          },
+          {
+            "day": 169,
+            "id": 10168,
+            "book": "出埃及記",
+            "range": "12:29–51"
           }
         ],
-        "claim": "約 1:1–5、14 呼應創造開首，道已存在並成肉身。羔羊的血、新約的中保、為我們捨命各有語境。腓 2 賜名是主題比較，彼前 3 明說相應，可 1 則合用引文。愛子受洗與試探，人子赦罪且作安息日的主。門徒問風海聽誰，低加坡里的人親口傳揚。兩聲女兒、兩次分餅與渡海、誰在潔淨食物、外邦婦人和彼得的話，按敘事各有分量。來 7 王兼祭司的比較、加 3 基督與外邦人得福、路 1 天使對馬利亞的話各有對象。沒有顧惜自己的兒子是保羅的措辭。井旁求水在約 4 轉到生命的恩賜，不能由婚事推演。徒 4 引詩 2:1–2，太 21 引詩 8:2。可 4 止風與詩 29 有權柄的主題關係，未認定引用。來 1 引詩 104 對照使者與兒子。可 9 到 12 從聽祂到拒絕兒子，相鄰兩個請求照見跟隨。權柄與不知道那時辰、安葬前受膏、遞餅、交出自己，從我是到這人，復活的是被釘的那一位。同工、捨命與復活。約 1:51 談使者在人子身上來往，保留創 28 離鄉者的應許。各耳板爭論中耶穌論及供養父母，勿把兩個女兒當作違背誡命的例子。從僕人的上款、榮耀的主，到等候主來，注意不同位置的聽者。路 4 談撒勒法的寡婦，路 23 回應受刑者求記念。羅 8 在患難中談基督的愛。可 10:45 人子捨命回應爭大。與創 44:33 僅以介詞和代價對讀，非引句。啟 5 將長老宣告的獅子和約翰所見的羔羊連讀。馬可、馬太、路加記耶穌用荊棘篇回應撒都該人，引用出 3:6。",
+        "claim": "約 1:1–5、14 呼應創造開首，道已存在並成肉身。羔羊的血、新約的中保、為我們捨命各有語境。腓 2 賜名是主題比較，彼前 3 明說相應，可 1 則合用引文。愛子受洗與試探，人子赦罪且作安息日的主。門徒問風海聽誰，低加坡里的人親口傳揚。兩聲女兒、兩次分餅與渡海、誰在潔淨食物、外邦婦人和彼得的話，按敘事各有分量。來 7 王兼祭司的比較、加 3 基督與外邦人得福、路 1 天使對馬利亞的話各有對象。沒有顧惜自己的兒子是保羅的措辭。井旁求水在約 4 轉到生命的恩賜，不能由婚事推演。徒 4 引詩 2:1–2，太 21 引詩 8:2。可 4 止風與詩 29 有權柄的主題關係，未認定引用。來 1 引詩 104 對照使者與兒子。可 9 到 12 從聽祂到拒絕兒子，相鄰兩個請求照見跟隨。權柄與不知道那時辰、安葬前受膏、遞餅、交出自己，從我是到這人，復活的是被釘的那一位。同工、捨命與復活。約 1:51 談使者在人子身上來往，保留創 28 離鄉者的應許。各耳板爭論中耶穌論及供養父母，勿把兩個女兒當作違背誡命的例子。從僕人的上款、榮耀的主，到等候主來，注意不同位置的聽者。路 4 談撒勒法的寡婦，路 23 回應受刑者求記念。羅 8 在患難中談基督的愛。可 10:45 人子捨命回應爭大。與創 44:33 僅以介詞和代價對讀，非引句。啟 5 將長老宣告的獅子和約翰所見的羔羊連讀。馬可、馬太、路加記耶穌用荊棘篇回應撒都該人，引用出 3:6。摩西回埃及與耶穌離開埃及措辭相近，方向相反。保羅說基督已被殺獻祭，約翰以士兵沒有打斷耶穌的腿談應驗。",
         "revisit": [
           {
             "day": 197,
@@ -91742,6 +93962,12 @@
             "id": 10252,
             "book": "希伯來書",
             "range": "12:18–29"
+          },
+          {
+            "day": 402,
+            "id": 10396,
+            "book": "馬太福音",
+            "range": "2:13–23"
           },
           {
             "day": 403,
@@ -91900,6 +94126,12 @@
             "range": "4:1–26"
           },
           {
+            "day": 1230,
+            "id": 11232,
+            "book": "哥林多前書",
+            "range": "5"
+          },
+          {
             "day": 1290,
             "id": 11292,
             "book": "羅馬書",
@@ -91910,6 +94142,12 @@
             "id": 31322,
             "book": "腓立比書",
             "range": "2:1–18"
+          },
+          {
+            "day": 1344,
+            "id": 11346,
+            "book": "約翰福音",
+            "range": "19:31–42"
           },
           {
             "day": 1345,
@@ -92132,9 +94370,21 @@
             "id": 10158,
             "book": "出埃及記",
             "range": "3"
+          },
+          {
+            "day": 168,
+            "id": 10167,
+            "book": "出埃及記",
+            "range": "12:1–28"
+          },
+          {
+            "day": 169,
+            "id": 10168,
+            "book": "出埃及記",
+            "range": "12:29–51"
           }
         ],
-        "claim": "來 12:24、約壹 3:16 從灑血和捨命談耶穌，創 3 的皮衣沒有明說是十字架預表。復活敘事仍待主讀。彼前 3 談洗禮以基督復活為據。可 8 先記下稱認後的爭議。裂開的幔子為後讀線索。新郎被帶走、商議除掉和出賣的預敘，未先定比喻每項意思。施洗約翰之死與彼拉多留待比較。人子受難與復活分辨三天後和第三天。羅 4 回述能使死人活過來的上帝。加 3 說基督承擔詛咒，各有進路。來 11 談上帝能使人復活，羅 8:32–34 卻指基督已死而復活，慎分事件和呼應。徒 13:33–34 的宣講、來 2:9 的受死得榮與林前 15:25–28 死亡作最後仇敵，論證分列。三次預告逐步具體，捨命和被交付各有主語。園戶的盤算與被棄的石頭相對，勿把比喻逐字搬成事件。頭上膏抹預備安葬，同席與約定，審問和罪牌，再看左右位置、分衣和哀問。被動復活形式與顯現名單各有功用。區分第 8 節止讀、短結語及長結語。馬利亞和兩位門徒的報信遇拒，與路 24、約 20 同讀。路 23 求記念與約瑟所求相近，理由、求助對象和回答不同。不能因此斷為直接引用。啟 5 看見像被殺的羔羊站着。耶穌引用先祖的上帝論死人復活，要按各段的論題讀。",
+        "claim": "來 12:24、約壹 3:16 從灑血和捨命談耶穌，創 3 的皮衣沒有明說是十字架預表。復活敘事仍待主讀。彼前 3 談洗禮以基督復活為據。可 8 先記下稱認後的爭議。裂開的幔子為後讀線索。新郎被帶走、商議除掉和出賣的預敘，未先定比喻每項意思。施洗約翰之死與彼拉多留待比較。人子受難與復活分辨三天後和第三天。羅 4 回述能使死人活過來的上帝。加 3 說基督承擔詛咒，各有進路。來 11 談上帝能使人復活，羅 8:32–34 卻指基督已死而復活，慎分事件和呼應。徒 13:33–34 的宣講、來 2:9 的受死得榮與林前 15:25–28 死亡作最後仇敵，論證分列。三次預告逐步具體，捨命和被交付各有主語。園戶的盤算與被棄的石頭相對，勿把比喻逐字搬成事件。頭上膏抹預備安葬，同席與約定，審問和罪牌，再看左右位置、分衣和哀問。被動復活形式與顯現名單各有功用。區分第 8 節止讀、短結語及長結語。馬利亞和兩位門徒的報信遇拒，與路 24、約 20 同讀。路 23 求記念與約瑟所求相近，理由、求助對象和回答不同。不能因此斷為直接引用。啟 5 看見像被殺的羔羊站着。耶穌引用先祖的上帝論死人復活，要按各段的論題讀。林前 11 宣告主的死直到他來。約 19:36 連讀逾越節和受苦義人的骨頭，留意主動禁令及被動應許。",
         "revisit": [
           {
             "day": 199,
@@ -92227,6 +94477,12 @@
             "range": "13:26–52"
           },
           {
+            "day": 1238,
+            "id": 11240,
+            "book": "哥林多前書",
+            "range": "11:17–34"
+          },
+          {
             "day": 1242,
             "id": 11244,
             "book": "哥林多前書",
@@ -92243,6 +94499,12 @@
             "id": 11292,
             "book": "羅馬書",
             "range": "8:18–39"
+          },
+          {
+            "day": 1344,
+            "id": 11346,
+            "book": "約翰福音",
+            "range": "19:31–42"
           },
           {
             "day": 1345,
@@ -92399,9 +94661,15 @@
             "id": 77,
             "book": "創世記",
             "range": "41:37–57"
+          },
+          {
+            "day": 164,
+            "id": 10163,
+            "book": "出埃及記",
+            "range": "8"
           }
         ],
-        "claim": "創 1:2 風與靈按搭配、處境考慮。1:26 的複數不足以單獨證明三一。創 6:3 我的靈與罕見動詞連用，三譯正文皆用住，尚不足以建立內住的整套教義。創 8:1 風與水退有關。約旦河與五旬節各待正文。聖靈催促和撒但試探不同。褻瀆警告要讀 3:30 的控告。加 3:14 明說因信領受聖靈，屬保羅申論外邦人得福的語境。加 4 的按聖靈生與徒 11 同得恩賜。彼得重述的同行者與聖靈吩咐分開查。徒 4:31 的聖靈充滿與放膽講道。詩 33:6 口中的氣先按詩句平行處理，與詩 104:29–30 另比。詩 104 的牠們的氣和你的靈同詞異詞尾。先辨賜生命和地面更新，再考察聖靈論。大衛被聖靈感動、受審時賜話、羅 8 和加 4 呼叫阿爸父，主語逐段辨明。聖靈在約旦河降下並催往曠野，長結語列方言等記號，沒有為所有人列一張必備清單。雅 4:5 的靈可作主語或賓語。另有文本異讀，這一節不能單獨決定「靈」所指。創 41:38 法老用「神的靈」指出約瑟有治理的智慧，跟創 1:2、雅 4:5 各守語境。",
+        "claim": "創 1:2 風與靈按搭配、處境考慮。1:26 的複數不足以單獨證明三一。創 6:3 我的靈與罕見動詞連用，三譯正文皆用住，尚不足以建立內住的整套教義。創 8:1 風與水退有關。約旦河與五旬節各待正文。聖靈催促和撒但試探不同。褻瀆警告要讀 3:30 的控告。加 3:14 明說因信領受聖靈，屬保羅申論外邦人得福的語境。加 4 的按聖靈生與徒 11 同得恩賜。彼得重述的同行者與聖靈吩咐分開查。徒 4:31 的聖靈充滿與放膽講道。詩 33:6 口中的氣先按詩句平行處理，與詩 104:29–30 另比。詩 104 的牠們的氣和你的靈同詞異詞尾。先辨賜生命和地面更新，再考察聖靈論。大衛被聖靈感動、受審時賜話、羅 8 和加 4 呼叫阿爸父，主語逐段辨明。聖靈在約旦河降下並催往曠野，長結語列方言等記號，沒有為所有人列一張必備清單。雅 4:5 的靈可作主語或賓語。另有文本異讀，這一節不能單獨決定「靈」所指。創 41:38 法老用「神的靈」指出約瑟有治理的智慧，跟創 1:2、雅 4:5 各守語境。路 11:20 的「神的指頭」和太 12:28 的「神的靈」分列。出 8 的術士沒有在談聖靈論。",
         "revisit": [
           {
             "day": 202,
@@ -92432,6 +94700,12 @@
             "id": 10436,
             "book": "馬太福音",
             "range": "12:22–37"
+          },
+          {
+            "day": 1110,
+            "id": 11110,
+            "book": "路加福音",
+            "range": "11:1–28"
           },
           {
             "day": 1156,
@@ -92936,9 +95210,33 @@
             "id": 10156,
             "book": "出埃及記",
             "range": "1"
+          },
+          {
+            "day": 160,
+            "id": 10159,
+            "book": "出埃及記",
+            "range": "4"
+          },
+          {
+            "day": 162,
+            "id": 10161,
+            "book": "出埃及記",
+            "range": "6"
+          },
+          {
+            "day": 165,
+            "id": 10164,
+            "book": "出埃及記",
+            "range": "9"
+          },
+          {
+            "day": 168,
+            "id": 10167,
+            "book": "出埃及記",
+            "range": "12:1–28"
           }
         ],
-        "claim": "出 16 的信靠表現在按指定的日子保存、拾取和歇工。來 11 以信並論亞伯與以諾，約壹以捨命為愛的準繩。挪亞蒙恩及為義並列。來 11:7 說挪亞信而預備。洪水後存活不能倒推各人信心。回應呼召與回答期限分開。「他們」的信心未數人頭。初受與結果的時間不同。不能以康復量度信心。父母的供養、婦人的話、數字以外的領悟和跟從自己承擔的代價分開。創 15:6 希臘本被動語態和三處直接引用。羅 4 工價與記號，加 3 外邦人，雅 2 信心與行動。信與追問、發笑都留在原有次序。來 6 以起誓勉勵，來 11 談應許與復活，雅 2 談信心同行為。僕人蒙引導仍須分辨。領受引導仍讓當事人回答，喜愛教導與拒絕嘲弄，辨明隱藏的過犯與求攔阻。等候和善用本領並存。不信中的求助、接過一杯水、變賣與跟隨、路上得醫治和信靠中的饒恕。不能用病程衡量信心。寡婦的生活費、警醒所授的權柄、記念美事、睡着、否認、再被召。人的信心不能靠金額或膽量衡量。信與受洗，受責仍蒙差遣，蒙選與行為，信心祝福與拒絕，許願及驗收的界限。求福、祈求時的恐懼、接納和履行責任。雅各家人同心行動並非必然行義。雅 2 引創 15:6，再看創 22 和喇合。羅 4 論工價、割禮，來 11 看憑信，加 5:6 談藉愛起作用的信。分辨不同的問題和稱義的爭議。代求、拒絕、承認需要與提出可修訂的建議，未把無力脫身或長期患病解釋為信心不足。與 38 章一同看失約和作保。路 3 所講結果子涉及衣食與職權。來 11 另有天上家鄉的視野。來 11:22 從約瑟臨終的出走與骸骨囑咐讀信心。接生婆敬畏上帝而保命，不能倒轉為有家室便證明敬畏。",
+        "claim": "出 16 的信靠表現在按指定的日子保存、拾取和歇工。來 11 以信並論亞伯與以諾，約壹以捨命為愛的準繩。挪亞蒙恩及為義並列。來 11:7 說挪亞信而預備。洪水後存活不能倒推各人信心。回應呼召與回答期限分開。「他們」的信心未數人頭。初受與結果的時間不同。不能以康復量度信心。父母的供養、婦人的話、數字以外的領悟和跟從自己承擔的代價分開。創 15:6 希臘本被動語態和三處直接引用。羅 4 工價與記號，加 3 外邦人，雅 2 信心與行動。信與追問、發笑都留在原有次序。來 6 以起誓勉勵，來 11 談應許與復活，雅 2 談信心同行為。僕人蒙引導仍須分辨。領受引導仍讓當事人回答，喜愛教導與拒絕嘲弄，辨明隱藏的過犯與求攔阻。等候和善用本領並存。不信中的求助、接過一杯水、變賣與跟隨、路上得醫治和信靠中的饒恕。不能用病程衡量信心。寡婦的生活費、警醒所授的權柄、記念美事、睡着、否認、再被召。人的信心不能靠金額或膽量衡量。信與受洗，受責仍蒙差遣，蒙選與行為，信心祝福與拒絕，許願及驗收的界限。求福、祈求時的恐懼、接納和履行責任。雅各家人同心行動並非必然行義。雅 2 引創 15:6，再看創 22 和喇合。羅 4 論工價、割禮，來 11 看憑信，加 5:6 談藉愛起作用的信。分辨不同的問題和稱義的爭議。代求、拒絕、承認需要與提出可修訂的建議，未把無力脫身或長期患病解釋為信心不足。與 38 章一同看失約和作保。路 3 所講結果子涉及衣食與職權。來 11 另有天上家鄉的視野。來 11:22 從約瑟臨終的出走與骸骨囑咐讀信心。接生婆敬畏上帝而保命，不能倒轉為有家室便證明敬畏。相信與聽見在出 4、6 的次序和處境有別。埃及臣僕採取防備，來 11 則以信重述摩西守節灑血。",
         "revisit": [
           {
             "day": 203,
@@ -93017,6 +95315,12 @@
             "id": 10534,
             "book": "馬太福音",
             "range": "26:1–16"
+          },
+          {
+            "day": 613,
+            "id": 10603,
+            "book": "箴言",
+            "range": "22"
           },
           {
             "day": 1083,
@@ -93449,9 +95753,27 @@
             "id": 10156,
             "book": "出埃及記",
             "range": "1"
+          },
+          {
+            "day": 161,
+            "id": 10160,
+            "book": "出埃及記",
+            "range": "5"
+          },
+          {
+            "day": 168,
+            "id": 10167,
+            "book": "出埃及記",
+            "range": "12:1–28"
+          },
+          {
+            "day": 169,
+            "id": 10168,
+            "book": "出埃及記",
+            "range": "12:29–51"
           }
         ],
-        "claim": "雅 3:7–10 以受造樣式約束頌讚與咒詛。使命尚待展開。路得對婆婆的承諾、羅馬信徒受勸、彼得問饒恕、約壹指向有需要的弟兄，各有不同對象。徒 2 各人聽懂，回應不同。彼前 3 直接對受洗者說話。同席、家人、同在和奉差遣。保羅的栽種針對分黨，並非重講馬可的比喻。奉差者仍需接待，招待的人也要吃飯。群體的安排可能阻止人履行孝敬父母的責任。羅 4:9–12 談未受割禮的信徒，與創 17 古代家戶內的男丁、加 3:8 的萬國各自分讀。為城求平安留意控訴者，不把款待當作取得回報的途徑。彼得向質疑者重述出行。詩中的會眾、受威嚇後聚集的信徒與新歌中的我們各有語境。聚會和饑荒不混作一事。圈外奉名行事、孩子、家人與僕役。能使用禱告之地和決定分工的人應回看權力。愛鄰舍、向萬民作證、福音與記念、同桌和同杯、婦女的服事與受託傳話。領受報信到傳講，接待小孩，群體記住少有話語的人，聽工人的呼聲。家人的分配與身體記憶，轉向雅各書中散居會眾的說話、行動與和平。信寫給散在各處的人，從引座到衣食、從教師到收割者，群體中有不同的人在聆聽。雅 5 的全體、長老與未具名挽回者分工有別。接創 37 讀兄弟不和，並非信中指稱這群人。羅 12 以申命記和箴言勸信徒放下報復。徒 5 交代使徒為何繼續作見證。約瑟和接生婆是可並讀的敘事，兩段都沒有指名引他們。",
+        "claim": "雅 3:7–10 以受造樣式約束頌讚與咒詛。使命尚待展開。路得對婆婆的承諾、羅馬信徒受勸、彼得問饒恕、約壹指向有需要的弟兄，各有不同對象。徒 2 各人聽懂，回應不同。彼前 3 直接對受洗者說話。同席、家人、同在和奉差遣。保羅的栽種針對分黨，並非重講馬可的比喻。奉差者仍需接待，招待的人也要吃飯。群體的安排可能阻止人履行孝敬父母的責任。羅 4:9–12 談未受割禮的信徒，與創 17 古代家戶內的男丁、加 3:8 的萬國各自分讀。為城求平安留意控訴者，不把款待當作取得回報的途徑。彼得向質疑者重述出行。詩中的會眾、受威嚇後聚集的信徒與新歌中的我們各有語境。聚會和饑荒不混作一事。圈外奉名行事、孩子、家人與僕役。能使用禱告之地和決定分工的人應回看權力。愛鄰舍、向萬民作證、福音與記念、同桌和同杯、婦女的服事與受託傳話。領受報信到傳講，接待小孩，群體記住少有話語的人，聽工人的呼聲。家人的分配與身體記憶，轉向雅各書中散居會眾的說話、行動與和平。信寫給散在各處的人，從引座到衣食、從教師到收割者，群體中有不同的人在聆聽。雅 5 的全體、長老與未具名挽回者分工有別。接創 37 讀兄弟不和，並非信中指稱這群人。羅 12 以申命記和箴言勸信徒放下報復。徒 5 交代使徒為何繼續作見證。約瑟和接生婆是可並讀的敘事，兩段都沒有指名引他們。雅 5 譴責欠薪，林前 5 借除酵回應教內縱容，林前 11 關乎同桌而有人缺乏。羅 12 是倫理並讀。",
         "revisit": [
           {
             "day": 175,
@@ -93548,6 +95870,12 @@
             "id": 11230,
             "book": "哥林多前書",
             "range": "3"
+          },
+          {
+            "day": 1230,
+            "id": 11232,
+            "book": "哥林多前書",
+            "range": "5"
           },
           {
             "day": 1238,
@@ -94882,6 +97210,66 @@
         "passages": "創 50／出 3／可 12:26／太 22:32／路 20:38",
         "relation": "直接引用與平行差異",
         "scope": "荊棘篇所引為第 6 節。希伯來文與可 12 沒有明寫繫詞，希臘古譯與太 22 有，路加另加解釋。"
+      },
+      {
+        "id": 10159,
+        "passages": "創 17／出 4:19–31／太 2:20",
+        "relation": "記號與措辭呼應",
+        "scope": "西坡拉動作有代詞歧義。古譯有主的使者。馬太尋索性命者同用複數，行程方向相反。"
+      },
+      {
+        "id": 10160,
+        "passages": "出 5／出 23:12／雅 5:1–6",
+        "relation": "勞役、安息與欠薪並讀",
+        "scope": "向主申訴和警告富人的方向不同。磚模及文書均不能指認摩西時代的工人。"
+      },
+      {
+        "id": 10161,
+        "passages": "創 12、17／出 2、6／利 25",
+        "relation": "神名張力及救贖用語",
+        "scope": "區分記載用名、認識名的經歷與成書假說。贖回家人的條例另有設定。"
+      },
+      {
+        "id": 10162,
+        "passages": "出 4、7、13:15／詩 78:42–55",
+        "relation": "同字根變換主語，詩歌重述",
+        "scope": "第 7 章使固執的預告與第 13 章回憶由誰主動談起，編修假說有限度。"
+      },
+      {
+        "id": 10163,
+        "passages": "出 8:19、31:18／路 11:20／太 12:28",
+        "relation": "措辭呼應和平行",
+        "scope": "術士談上帝的手指，石版與趕鬼另有語境。路加字面、和修譯法與馬太原文不可混用。"
+      },
+      {
+        "id": 10164,
+        "passages": "出 9:16、33:19／羅 9:14–18／箴 22:3",
+        "relation": "明引及智慧對照",
+        "scope": "希臘古譯保全、保羅興起及原敘事第 17 節的責問同讀。"
+      },
+      {
+        "id": 10165,
+        "passages": "出 10、12／申 31:10–13",
+        "relation": "家庭轉述與公開宣讀",
+        "scope": "希伯來文單數到複數和古譯複數分辨，對照名單的範圍。"
+      },
+      {
+        "id": 10166,
+        "passages": "出 3:7、4:22–23、11、12:30／詩 10、136",
+        "relation": "詞語回聲與不同禱告方向",
+        "scope": "出 3 和 11 同一名詞，轉到受審判的人。不可從摩西離去推論其怒氣所向。"
+      },
+      {
+        "id": 10167,
+        "passages": "出 12:1–28／賽 31:5／申 16／來 11:28／林前 5、11",
+        "relation": "古譯差異、重述和基督論詮釋",
+        "scope": "古譯 13、27 遮護，23 經過。祭牲與除酵的應用、主餐的群體問題各別。"
+      },
+      {
+        "id": 10168,
+        "passages": "出 12:29–51／創 15／加 3:17／民 9／詩 34／約 19:36／羅 12",
+        "relation": "年期異讀及應驗引文可能背景",
+        "scope": "區分一地兩地、四百三十或四百三十五。約翰未指明書名，單數骨頭和被動語態各有線索。"
       }
     ]
   }
