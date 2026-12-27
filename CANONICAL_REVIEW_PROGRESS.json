@@ -2501,11 +2501,11 @@
           "id": 10091,
           "book": "馬可福音",
           "range": "13:24–37",
-          "revision": 5,
-          "fingerprint": "c079c88abdbc4f94ec8b676f7f64eb56e6ede8b240bf2899f772e32090e4cf56",
+          "revision": 6,
+          "fingerprint": "7a67529e6545d8863abf54778f4ea22d1f4090f95e246c257faf5c165c3a0710",
           "minutes": 30,
           "focus": "掌權的人子和被授權的僕人。",
-          "reading": "兩種這一切的範圍，保留世代難題。",
+          "reading": "兩種這一切的範圍，保留世代難題。 分辨道成肉身、再臨確據和「這世代」的解釋難題。",
           "observation": "問題後有選看提示",
           "religion": "羅馬青銅鑰匙只作比較。",
           "comparison": [
@@ -2694,11 +2694,11 @@
           "id": 10098,
           "book": "馬可福音",
           "range": "16:1–8",
-          "revision": 5,
-          "fingerprint": "47f748b67a3976f123e8100b2dd64596e897e4422c000ce7fa1def0bc2dcb2dc",
+          "revision": 6,
+          "fingerprint": "22d3638e85e341c87ef987251b00976432e1903adc8c32aa78775a7febcbf642",
           "minutes": 30,
           "focus": "被釘者復活，加利利的約定仍在。",
-          "reading": "核 Houghton、Lunn 及第 59 日，接回彼得。",
+          "reading": "核 Houghton、Lunn 及第 59 日，接回彼得。 區別馬可結尾的校勘與被釘者身體復活的見證。",
           "observation": "問題後有選看提示",
           "religion": "墓前婦女版畫，直圖待驗。",
           "comparison": [
@@ -11692,6 +11692,28 @@
             "field": "study.2",
             "reason": "交代神蹟與分餅者的角色，不臆測食物增加的機制。",
             "fingerprint": "22751dfeab8bf7a4c1a4eb5e6a630da4a9e69ab1340228e5435581136e49991a"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "build": "aa883322cb564bc4",
+        "changes": [
+          {
+            "day": 92,
+            "id": 10091,
+            "revision": 6,
+            "field": "sections.2.2",
+            "reason": "分辨道成肉身、再臨確據和「這世代」的解釋難題。",
+            "fingerprint": "7a67529e6545d8863abf54778f4ea22d1f4090f95e246c257faf5c165c3a0710"
+          },
+          {
+            "day": 99,
+            "id": 10098,
+            "revision": 6,
+            "field": "sections.1.1",
+            "reason": "區別馬可結尾的校勘與被釘者身體復活的見證。",
+            "fingerprint": "22d3638e85e341c87ef987251b00976432e1903adc8c32aa78775a7febcbf642"
           }
         ]
       }
