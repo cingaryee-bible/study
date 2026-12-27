@@ -16,7 +16,7 @@
     "BOOK_REVIEW_LOG.md",
     "THEOLOGY_INDEX.json"
   ],
-  "status": "year_1_published_verified",
+  "status": "year_1_faith_review",
   "fullTextRead": [
     [
       1,
@@ -52,11 +52,11 @@
           "id": 1,
           "book": "創世記",
           "range": "全卷",
-          "revision": 9,
-          "fingerprint": "a4cf51cabf008d4b44ea324757964e06df3136c7d19053a011e82cd9363d7142",
+          "revision": 10,
+          "fingerprint": "ab8cca70075f8b49faae35a43c125a9433b0ecd871559c266e7e1367d2b260a1",
           "minutes": 18,
           "focus": "全卷從天地走到一家，觀察應許以外還有哪些鄰舍。",
-          "reading": "自選頭五節，地圖先給方向，補釋摩西五經。第 155 日再收三問。",
+          "reading": "自選頭五節，地圖先給方向，補釋摩西五經。第 155 日再收三問。 把作者和編修問題與聖經的默示及用途分開。",
           "observation": "導論自選試讀",
           "religion": "藝術作品，未講古代崇拜。",
           "comparison": [
@@ -11622,5 +11622,29 @@
       "offline": "隔離 Chromium 以正式版 699ec06064e0a385 建立測試筆記、收藏和下載。切換到 79c8be52cc9e2f86 並觸發服務工作程式檢查，頁面自動升級，筆記、收藏和下載保留。斷網重開第 365、7 日，讀到新版。外站經文與圖片不在離線包內。",
       "scope": "按委託人指示，以 Chromium 和 WebKit 手機版連網實測及時間估算作上線條件。實體手機及真人計時留待發佈後。"
     }
-  ]
+  ],
+  "faithReview": {
+    "base": "79c8be52cc9e2f86",
+    "scope": [
+      1,
+      365
+    ],
+    "phase": "reviewing",
+    "batches": [
+      {
+        "number": 1,
+        "build": "ab7dc2c204ac361a",
+        "changes": [
+          {
+            "day": 1,
+            "id": 1,
+            "revision": 10,
+            "field": "guide.authorship.2",
+            "reason": "把作者和編修問題與聖經的默示及用途分開。",
+            "fingerprint": "ab8cca70075f8b49faae35a43c125a9433b0ecd871559c266e7e1367d2b260a1"
+          }
+        ]
+      }
+    ]
+  }
 }
