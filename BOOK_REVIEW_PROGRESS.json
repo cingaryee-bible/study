@@ -139,7 +139,8 @@
         558
       ],
       "build": "7b734043fea679d6",
-      "next": "A2 讀第 559–564 日，核對守門、銅鈸與撒母耳記的轉接。"
+      "next": "A2 讀第 559–564 日，核對守門、銅鈸與撒母耳記的轉接。",
+      "commit": "b8fce18a664a5f69505c309a58681727ed4b0a03"
     },
     {
       "stage": "A2",
@@ -152,7 +153,8 @@
         564
       ],
       "build": "7b734043fea679d6",
-      "next": "A3 讀第 565–570 日和第 571–572 日對接，整理全卷修訂順序。"
+      "next": "A3 讀第 565–570 日和第 571–572 日對接，整理全卷修訂順序。",
+      "commit": "b396bb1a0d5d0718bdf316c12d4d877d412aa015"
     },
     {
       "stage": "A3",
@@ -165,7 +167,8 @@
         570
       ],
       "build": "7b734043fea679d6",
-      "next": "B1 優先修 566、570。其後依次處理導論、家譜、王權、迎櫃、戰事、班次和 572 交界。"
+      "next": "B1 優先修 566、570。其後依次處理導論、家譜、王權、迎櫃、戰事、班次和 572 交界。",
+      "commit": "8d3a71ffe33f14dce6b0f0bf9a7d6e4f1179a854"
     },
     {
       "stage": "B1",
@@ -174,7 +177,8 @@
         570
       ],
       "build": "40684b3e9f0ac153",
-      "next": "B2 第 552 日導論。"
+      "next": "B2 第 552 日導論。",
+      "commit": "e6f8868f1c6be7021ccf08220c50dc57744dc930"
     },
     {
       "stage": "B2",
@@ -182,7 +186,8 @@
         552
       ],
       "build": "e45f7bf64b89778f",
-      "next": "B3 第 553–555 日。"
+      "next": "B3 第 553–555 日。",
+      "commit": "39e2ffc2278664ab1c5388c4bec0a1771898e72d"
     },
     {
       "stage": "B3",
@@ -192,7 +197,8 @@
         555
       ],
       "build": "bf95d9e2b1f80d3d",
-      "next": "B4 第 556–558 日。"
+      "next": "B4 第 556–558 日。",
+      "commit": "a7674b2e5a6cd61fd285499d45c9fbf20c250123"
     },
     {
       "stage": "B4",
@@ -202,7 +208,8 @@
         558
       ],
       "build": "501b2713660f53f6",
-      "next": "B5 第 559–561 日。"
+      "next": "B5 第 559–561 日。",
+      "commit": "537b2f013653cfe53eb27cbb7dce8502ce0018e9"
     },
     {
       "stage": "B5",
@@ -212,7 +219,8 @@
         561
       ],
       "build": "95f1d805aaaf99af",
-      "next": "B6 第 562–564 日。"
+      "next": "B6 第 562–564 日。",
+      "commit": "09501a567af6398aec920e0bd301b7b51eecad1a"
     },
     {
       "stage": "B6",
@@ -222,7 +230,8 @@
         564
       ],
       "build": "d7b39f0b4bf6f6d8",
-      "next": "B7 第 565、567、568 日。"
+      "next": "B7 第 565、567、568 日。",
+      "commit": "6f9617cf31337bad42302e713d394122014279de"
     },
     {
       "stage": "B7",
@@ -232,7 +241,8 @@
         568
       ],
       "build": "064b325979dcacb5",
-      "next": "B8 第 569 日及第 572 日直接銜接。"
+      "next": "B8 第 569 日及第 572 日直接銜接。",
+      "commit": "b260e88154806f3f018471ad3bbb7f88c1c0c311"
     },
     {
       "stage": "B8",
@@ -240,7 +250,8 @@
         569
       ],
       "build": "98835aef16071eb0",
-      "next": "C1 第 552–558 日及上卷交界。"
+      "next": "C1 第 552–558 日及上卷交界。",
+      "commit": "bf315d1eb4fd245560adb4ee2fd904f5a0c06d4e"
     },
     {
       "stage": "C1",
@@ -254,7 +265,8 @@
         558
       ],
       "build": "98835aef16071eb0",
-      "next": "C2 559–564。"
+      "next": "C2 559–564。",
+      "commit": "28f36bd81c7cd29aa83b40e30f9c53ed0c94eea5"
     },
     {
       "stage": "C2",
@@ -273,7 +285,8 @@
         562,
         563,
         564
-      ]
+      ],
+      "commit": "8ac9d9dd1bf953ddc46c3fb21908459ea8a8bef2"
     },
     {
       "stage": "C3",
@@ -292,7 +305,15 @@
         568,
         569,
         570
-      ]
+      ],
+      "commit": "4d9de1ec505be61ad9f05be135ce7a03d1b4953e"
+    },
+    {
+      "stage": "LIVE",
+      "days": [],
+      "build": "e8ba0d7b13069377",
+      "next": "本卷第二輪完成。第三輪按第二年日序覆核。列王紀上首輪狀態另依 REVIEW_PROGRESS.json。",
+      "main": "f851a7ced20cc354d5e397c8be7e402c854075ed"
     }
   ],
   "revised": [
@@ -380,9 +401,9 @@
     "570": "重整客旅和影子的兩段，查希伯來文、三譯及 UBS 29:15，補無望長留／人生無保障兩解，放在賜予與為兒子求全心之間。回收導論，接 571 的內室及 572 名單。"
   },
   "unresolved": [],
-  "completed": false,
-  "published": false,
-  "liveChecked": false,
+  "completed": true,
+  "published": true,
+  "liveChecked": true,
   "testsPassed": true,
   "previousBooks": {
     "Genesis": {
@@ -16327,8 +16348,8 @@
       "handoff": "已核 465、475、476、493、509、523、533、574 的往返銜接。沒有改動他卷，第三輪再按全年語境檢視。"
     }
   },
-  "phase": "C3",
-  "next": "只發佈本次八項網站檔案，核對正式站後記錄。",
+  "phase": "LIVE",
+  "next": "本卷第二輪完成。第三輪按第二年日序覆核。列王紀上首輪狀態另依 REVIEW_PROGRESS.json。",
   "build": "e8ba0d7b13069377",
   "pendingDays": [],
   "pendingRevision": [],
@@ -16356,7 +16377,7 @@
   },
   "accepted": true,
   "editorialComplete": true,
-  "readyToPublish": true,
+  "readyToPublish": false,
   "coverage": {
     "chapters": 29,
     "verseSlots": 942,
@@ -16404,5 +16425,13 @@
     "16:15 傳本，20:2–5 冠冕、居民處境及擊殺者",
     "21:1 激起者與群體死亡，22:2 石匠的身分及意願",
     "28:12 樣式與靈，29:15 影子，29:22 再次立王"
-  ]
+  ],
+  "main": "f851a7ced20cc354d5e397c8be7e402c854075ed",
+  "editorialCommit": "4d9de1ec505be61ad9f05be135ce7a03d1b4953e",
+  "previousMain": "35c8585308563d5858238a7218a0771661b48eb8",
+  "website": "https://study.cingaryee.com/",
+  "deployment": "https://github.com/cingaryee-bible/study/actions/runs/52324758930",
+  "intro": "https://study.cingaryee.com/#read-20545",
+  "bookEnd": "https://study.cingaryee.com/#read-10562",
+  "productionChecks": "GitHub Pages 52324758930 成功。main 與驗收分支 92 個網站檔案一致。8 項變更的常用網址及建置網址逐一比對，16/16 與本地建置完全相同。正式站 WebKit 375 px 由第 552 日逐頁至第 572 日，經 571、570 返回導論。檢查標題、整合靈修、三譯組、展開寬度、導論原圖與第 566 日兩個新譯本異節號。"
 }

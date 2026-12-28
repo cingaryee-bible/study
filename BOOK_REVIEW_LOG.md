@@ -6222,3 +6222,30 @@ C4 連讀發現 520 與 521 的新例子同是義賣，末三篇實踐又同是�
 最終建置 e8ba0d7b13069377。WebKit 模擬手機窄屏、註釋、三譯、試用筆記、逐頁與重溫通過。直接切換 WebKit 離線模式曾有內部錯誤，改為下載後關閉測試伺服器，重新載入可由最近 7 篇讀到未下載的 571、572，再走完全卷 19 篇，未下載的其他書卷按設計提示離線不可取用。外部圖片用館藏下載檔，外部經文、註釋及圖片仍須連線。release、14 組測試、進度與索引同步通過。
 
 接續　只發佈本次八項網站檔案，核對正式站後記錄。
+
+## 2026-12-28｜歷代志上第二輪 LIVE
+
+《歷代志上》19/19 全卷通過。已在驗收後以 f851a7ced20cc354d5e397c8be7e402c854075ed 發佈建置 e8ba0d7b13069377。正式站 https://study.cingaryee.com/#read-20545 。
+GitHub Pages 52324758930 成功。main 與驗收分支 92 個網站檔案一致。8 項變更的常用網址及建置網址逐一比對，16/16 與本地建置完全相同。正式站 WebKit 375 px 由第 552 日逐頁至第 572 日，經 571、570 返回導論。檢查標題、整合靈修、三譯組、展開寬度、導論原圖與第 566 日兩個新譯本異節號。
+
+本次只更新八個網站檔案，保留日序與原有個人資料結構。既有另存的離線內容在有網絡重新載入後更新。
+
+接續　本卷第二輪完成。第三輪按第二年日序覆核。列王紀上首輪狀態另依 REVIEW_PROGRESS.json。
+
+### 歷代志上各批復原點
+
+- [b8fce18a](https://github.com/cingaryee-bible/study/commit/b8fce18a664a5f69505c309a58681727ed4b0a03) 歷代志上第二輪｜A1 讀導論及家譜至第七章，記錄跨卷伏線與日序錯位
+- [b396bb1a](https://github.com/cingaryee-bible/study/commit/b396bb1a0d5d0718bdf316c12d4d877d412aa015) A2 複核兩份名冊、王權交接、兩次迎櫃及約櫃前的歌
+- [8d3a71ff](https://github.com/cingaryee-bible/study/commit/8d3a71ffe33f14dce6b0f0bf9a7d6e4f1179a854) A3 讀至大會散去及列王紀交界，完成十九篇診斷與重複清單
+- [e6f8868f](https://github.com/cingaryee-bible/study/commit/e6f8868f1c6be7021ccf08220c50dc57744dc930) B1 從被數的羊群、奉召的寄居者到大會禱告，補足全卷回望
+- [39e2ffc2](https://github.com/cingaryee-bible/study/commit/39e2ffc2278664ab1c5388c4bec0a1771898e72d) B2 導論分清書序與手帳，留下居民、求問與王位三條問題
+- [a7674b2e](https://github.com/cingaryee-bible/study/commit/a7674b2e5a6cd61fd285499d45c9fbf20c250123) B3 從以東諸王到亞迦和王室三代，接回書 7 及太 1
+- [537b2f01](https://github.com/cingaryee-bible/study/commit/537b2f013653cfe53eb27cbb7dce8502ce0018e9) B4 追問被遷者去向，辨利未人居城及以法蓮家族的代詞
+- [09501a56](https://github.com/cingaryee-bible/study/commit/09501a567af6398aec920e0bd301b7b51eecad1a) B5 辨米力‧巴力的親屬、重讀掃羅全家和牧者的責任
+- [6f9617cf](https://github.com/cingaryee-bible/study/commit/6f9617cf31337bad42302e713d394122014279de) B6 對讀兩次迎櫃的求問，分辨記念之歌的兩種讀法
+- [b260e881](https://github.com/cingaryee-bible/study/commit/b260e88154806f3f018471ad3bbb7f88c1c0c311) B7 從使節的去向到殿裏的物資，辨清誰負責甚麼
+- [bf315d1e](https://github.com/cingaryee-bible/study/commit/bf315d1eb4fd245560adb4ee2fd904f5a0c06d4e) B8 從星辰應許分辨兩次未記數目，修正王上首篇回望的日序
+- [28f36bd8](https://github.com/cingaryee-bible/study/commit/28f36bd81c7cd29aa83b40e30f9c53ed0c94eea5) C1 驗收導論至以法蓮家，核對馬太福音交界
+- [8ac9d9dd](https://github.com/cingaryee-bible/study/commit/8ac9d9dd1bf953ddc46c3fb21908459ea8a8bef2) C2 驗收兩份家譜到建家應許，合併重註並精簡四篇
+- [4d9de1ec](https://github.com/cingaryee-bible/study/commit/4d9de1ec505be61ad9f05be135ce7a03d1b4953e) C3 驗收十九篇，補大衛的「沒有盼望」與接續的代求
+- [f851a7ce](https://github.com/cingaryee-bible/study/commit/f851a7ced20cc354d5e397c8be7e402c854075ed) 發佈 Day 552–570 及 572 銜接、異節號連結和閱讀目錄 e8ba0d7b13069377
