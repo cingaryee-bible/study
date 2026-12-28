@@ -156933,6 +156933,320 @@
         ]
       ],
       "devotionalLength": 274
+    },
+    "10513": {
+      "id": 10513,
+      "day": 520,
+      "book": "撒母耳記下",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "מוֹשֵׁל",
+          "môšēl",
+          "治理的人",
+          "撒下 23:3",
+          "同一分詞出現兩次。第一行說到他治理的對象是人，連着「公義」。下一行重提治理，連着對上帝的敬畏。王面前有受他治理的人，王自己也站在上帝面前。[1][2][4]"
+        ],
+        [
+          "הֲדַם",
+          "hăḏam",
+          "難道是……的血嗎",
+          "撒下 23:17",
+          "疑問詞附在「血」之前，接着才說冒着性命出去的人。原句簡短，中文要從上一節補回水和喝水的情景。三個人活着把水送到，王卻在問，喝下它和喝他們的血有甚麼分別？[1][2][3][4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》撒母耳記下 23",
+          "https://www.bible.com/zh-TW/bible/312/2SA.23.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 23",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》撒母耳記下 23",
+          "https://www.bible.com/zh-TW/bible/40/2SA.23.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 撒母耳記下",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Sam.xml",
+          "希伯來文底本及詞形",
+          "2Sam.23.3、5、13、16–17、39，兩行治理、反問、族稱"
+        ],
+        [
+          "《和合本修訂版・神版》列王紀上 2:1–9",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel, Vol. 2，23:5",
+          "https://tips.translation.bible/story/translation-commentary-on-2-samuel-235/",
+          "UBS，2001，TIPs 版",
+          "反問與我的家"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 7:14–16",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 22:35",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "NET Bible · 2 Samuel 23",
+          "https://www.biblegateway.com/passage/?search=2+Samuel+23&version=NET",
+          "譯註",
+          "23:5、13、17 生發、三與三十、拒飲"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 11:9–17",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 12:9",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "大都會藝術博物館 · Glass jug，91.1.1321",
+          "https://www.metmuseum.org/art/collection/search/245709",
+          "館藏紀錄及原圖"
+        ],
+        [
+          "《和合本修訂版・神版》馬可福音 10:42–45",
+          "https://www.bible.com/zh-TW/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "23:5",
+          "question": "王怎樣把自己的家放進這首詩？",
+          "phrases": [
+            "**不正是這樣嗎**",
+            "**不是如此嗎**",
+            "**不是這樣嗎**"
+          ],
+          "explanation": "原文有否定詞，沒有明寫問號。可讀成承認家中未達理想，仍有約可倚靠。三譯都採反問，與末行的反問互相呼應，讀出對立約者的信心。《中文標準譯本》末行旁註「生發」，還接回雨後嫩草的圖像。[1][2][3][4][6][9]"
+        },
+        {
+          "ref": "23:16",
+          "question": "為甚麼要把水倒掉？",
+          "phrases": [
+            "把水**澆奠**在耶和華面前",
+            "將水**澆**在耶和華面前",
+            "把水**澆奠**在耶和華面前"
+          ],
+          "explanation": "動詞 וַיַּסֵּךְ（wayyassēḵ）指把液體倒出來作奉獻。首尾兩譯用「奠」字表達獻上的意思。《和合本修訂版》保留動作，讀到「在耶和華面前」才知道這水歸給誰。[1][2][3][4]"
+        },
+        {
+          "ref": "23:39",
+          "question": "總數之前怎樣稱呼烏利亞？",
+          "phrases": [
+            "**赫提人**烏利亞",
+            "**赫人**烏利亞",
+            "**赫人**烏利亞"
+          ],
+          "explanation": "兩種譯名都保留 הַחִתִּי（haḥittî）這個族稱。讀者在第十一章聽過這稱呼，如今在王的勇士當中再遇見這個人。他在這裏只有名字，讀過前文的人卻知道他怎樣對待同袍。[1][2][3][4][10]"
+        }
+      ],
+      "themes": [
+        "公義治理與立約",
+        "勇士的生命"
+      ],
+      "history": [
+        "城門旁的井、軍營、奠祭，玻璃壺只供想像。"
+      ],
+      "arguments": [
+        "受言與傳言，兩次全勝，兩個拒絕者，最後的名字。"
+      ],
+      "connections": [
+        "撒下 7、11–12、22，王上 2，可 10。"
+      ],
+      "debates": [
+        "23:5 反問或否定，三與三十不強配，赫人依和修。"
+      ],
+      "applications": [
+        "義賣包裝臨時改動。"
+      ],
+      "faith": "用公義衡量蒙約的王。人子親自捨命。",
+      "range": "23",
+      "focus": [
+        "23:5",
+        "23:16",
+        "23:39"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/245709/532783/main-image",
+          "窄頸鼓腹的玻璃壺，一側有彎曲的把手",
+          "玻璃壺，公元一世紀中葉，吹製加工。借來想像盛水，並非故事中的器皿。",
+          "大都會藝術博物館 91.1.1321，Edward C. Moore Collection，1891 年遺贈，公有領域。",
+          "https://www.metmuseum.org/art/collection/search/245709",
+          "一壺水的分量可以怎樣衡量？第 15 和 16 節兩次提到的地點，怎樣改變你的答案？"
+        ]
+      ],
+      "devotionalLength": 257
+    },
+    "10514": {
+      "id": 10514,
+      "day": 521,
+      "book": "撒母耳記下",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "וַיַּךְ",
+          "wayyaḵ",
+          "擊打",
+          "撒下 24:10",
+          "按原句的次序讀，是「擊打了，大衛的心，他」。心是主語，大衛自己是受詞。第 17 節又用同一字根 נכה（nkh），寫天使正擊打百姓。從王心裏的一擊到落在百姓身上的打擊，王第二次認罪時，多了一句為別人而問的話。[2][4]"
+        ],
+        [
+          "הַצֹּאן",
+          "haṣṣōʾn",
+          "羊群",
+          "撒下 24:17",
+          "「這些」指向眼前的人，隨即用集合名詞羊群來稱呼他們。第五章長老轉述耶和華的話，交給王的是牧養百姓的職分。現在他所看見的羊群，正是先前他想知道數目的百姓。[1][2][4][10]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》撒母耳記下 24",
+          "https://www.bible.com/zh-TW/bible/312/2SA.24.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 24",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》撒母耳記下 24",
+          "https://www.bible.com/zh-TW/bible/40/2SA.24.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 撒母耳記下",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Sam.xml",
+          "希伯來文底本及詞形",
+          "2Sam.24.1、10、13、17、25，激起、擊打與羊群"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 21:1–12、22–25",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel, Vol. 2，24:1",
+          "https://tips.translation.bible/story/translation-commentary-on-2-samuel-241/",
+          "UBS，2001，TIPs 版",
+          "兩段敘事對激動者的表述"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 8:11–12",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》出埃及記 30:12–13",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "大都會藝術博物館 · Man Threshing Wheat，27.81.2(38)",
+          "https://www.metmuseum.org/art/collection/search/371535",
+          "館藏紀錄及原圖"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 5:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel, Vol. 2，24:13",
+          "https://tips.translation.bible/story/translation-commentary-on-2-samuel-2413/",
+          "UBS，2001，TIPs 版",
+          "七年及三年的文本差異"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel, Vol. 2，24:25",
+          "https://tips.translation.bible/story/translation-commentary-on-2-samuel-2425/",
+          "UBS，2001，TIPs 版",
+          "為地祈求及止疫"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 21:9–14",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "24:10",
+          "question": "大衛剛數點了誰？",
+          "phrases": [
+            "數點**軍兵**之後",
+            "數點**百姓**以後",
+            "數點了**人民**以後"
+          ],
+          "explanation": "原文 הָעָם（hāʿām）是百姓，按處境也可指軍隊。《中文標準譯本》接續上節拿刀的勇士。另兩譯保留較廣的稱呼，跟第 15 節百姓中死了七萬人遙相呼應。[1][2][3][4]"
+        },
+        {
+          "ref": "24:13",
+          "question": "饑荒是幾年？",
+          "phrases": [
+            "你要**三年**",
+            "你要國中有**七**",
+            "你要國中**三年**"
+          ],
+          "explanation": "馬所拉文本寫七年，《和合本修訂版》照錄。希臘譯本寫三年，與代上 21:12 相合，另兩譯採用這讀法。三年、三個月、三日讀來工整，卻不能單憑排列整齊就判斷哪個數字較早。[1][2][3][4][5][11]"
+        }
+      ],
+      "themes": [
+        "王權與牧養",
+        "審判及止災"
+      ],
+      "history": [
+        "徵兵、生命贖價、禾場工具與買價。米勒作品衍生木刻。"
+      ],
+      "arguments": [
+        "從但直到別是巴兩次，心擊打王與天使擊打百姓。停手、代求、買地和止疫。"
+      ],
+      "connections": [
+        "撒上 8、出 30、撒下 5、21、代上 21。"
+      ],
+      "debates": [
+        "和修撒但。激起者、饑荒年數與價款不強合。"
+      ],
+      "applications": [
+        "合看各組當值表，避免同人過勞。"
+      ],
+      "faith": "認罪與代求不掩蓋死者，不能用金錢買憐憫。",
+      "range": "24",
+      "focus": [
+        "24:10",
+        "24:13"
+      ],
+      "images": [
+        [
+          "https://images.metmuseum.org/CRDImages/dp/web-large/DP827605.jpg",
+          "男子站在散開的麥稈上，雙臂舉起打麥的工具",
+          "〈打麥的人〉，1853 年，據米勒作品製作的木刻試印。用以想像禾場勞動，非古代工具復原圖。",
+          "據 Jean-François Millet 原作，大都會藝術博物館 27.81.2(38)，Harris Brisbane Dick Fund，1927 年，公有領域。",
+          "https://www.metmuseum.org/art/collection/search/371535",
+          "亞勞拿提出用來燒火的東西，平日要幫他做甚麼？若全都獻出，明天怎樣工作？"
+        ]
+      ],
+      "devotionalLength": 267
     }
   },
   "canonical": {
