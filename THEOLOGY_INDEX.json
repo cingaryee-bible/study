@@ -148295,6 +148295,556 @@
         ]
       ],
       "devotionalLength": 254
+    },
+    "10443": {
+      "id": 10443,
+      "day": 449,
+      "book": "撒母耳記上",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "רָאִיתִי",
+          "rāʾîṯî",
+          "我看見了",
+          "撒上 16:1、18",
+          "兩處都是第一人稱單數完成式。第 1 節耶和華為自己看中一位王，第 18 節僕人見過一個善於彈琴的人。中間第 17 節掃羅向眾人下令「找」，用的是同一動詞的複數命令式 רְאוּ（rəʾû）。三人說的是同一個人，所知卻各有不同。[2][4][11]"
+        ],
+        [
+          "רוּחַ רָעָה",
+          "rûaḥ rāʿâ",
+          "使人受害的靈",
+          "撒上 16:14",
+          "形容詞 רָעָה 可指性質邪惡，也可說明帶來的禍害。緊接着的動作是使掃羅驚恐不安。翻譯若只選其中一義，另一層意思便較難看出。[4][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》撒母耳記上 16",
+          "https://www.bible.com/zh-TW/bible/312/1SA.16.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 16",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》撒母耳記上 16",
+          "https://www.bible.com/zh-TW/bible/40/1SA.16.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 撒母耳記上",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Sam.xml",
+          "希伯來文底本及詞形",
+          "1Sam.10.10、16.1–23"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 15:26–35",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 9:22–24",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 10:10、23–24",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel",
+          "https://tips.translation.bible/story/translation-commentary-on-1-samuel-167/",
+          "UBS 翻譯手冊，2001 年，第一冊",
+          "撒上 16:7"
+        ],
+        [
+          "大都會藝術博物館 · Plate with David Anointed by Samuel，17.190.398",
+          "https://www.metmuseum.org/art/collection/search/464379",
+          "館藏資料及圖像授權"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 5:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel",
+          "https://tips.translation.bible/story/translation-commentary-on-1-samuel-1618/",
+          "UBS 翻譯手冊，2001 年，第一冊",
+          "撒上 16:18"
+        ],
+        [
+          "NET Bible · 1 Samuel 16",
+          "https://www.biblegateway.com/passage/?search=1%20Samuel%2016&version=NET",
+          "翻譯及文本註釋",
+          "16:7、14"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 18:10–11",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》詩篇 78:70–72",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.78.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "16:1",
+          "question": "上帝在耶西的兒子中做了甚麼？",
+          "phrases": [
+            "**選定**了一個王",
+            "已**看中**了一個",
+            "已經**預定**了一個"
+          ],
+          "explanation": "《中文標準譯本》說明選擇已經作出，《新譯本》突出在先知出發之前已經定下來。《和合本修訂版》還保留了「看」，讀到第 6 節撒母耳一看就認定是以利押，可聽見兩種眼光的分別。[1][2][3][4]"
+        },
+        {
+          "ref": "16:12",
+          "question": "讀到這裏，少年有名字了嗎？",
+          "phrases": [
+            "把**他**帶來",
+            "去叫**他**來",
+            "把**大衛**帶回來"
+          ],
+          "explanation": "《新譯本》先讓讀者認出大衛。另兩譯跟着希伯來文用代詞，一直等到第 13 節耶和華的靈臨到他，才在這段故事裏第一次寫出他的名字。[1][2][3][4]"
+        },
+        {
+          "ref": "16:13",
+          "question": "誰主動來到大衛身上？",
+          "phrases": [
+            "大大**臨到**大衛",
+            "大大**感動**大衛",
+            "大大**感動**大衛"
+          ],
+          "explanation": "《和合本修訂版》和《新譯本》的「感動」若只按今天的語感讀，容易讓人想到大衛內心一陣激動。《中文標準譯本》的「臨到」提醒我們看句子的主語。這裏記述耶和華的靈怎樣工作。[1][2][3][4]"
+        },
+        {
+          "ref": "16:14",
+          "question": "哪個譯法先讓人聽見掃羅所受的苦？",
+          "phrases": [
+            "**攪擾之靈**",
+            "**邪靈**",
+            "**惡鬼**"
+          ],
+          "explanation": "《中文標準譯本》着眼於這靈帶來的困擾。《和合本修訂版》和《新譯本》着眼於這靈的性質。三譯都保留了最難解的一句，這靈從耶和華那裏來。[1][2][3][12]"
+        }
+      ],
+      "themes": [
+        "耶和華看人和先知的限度",
+        "受膏與服事掃羅",
+        "耶和華的靈與王權"
+      ],
+      "history": [
+        "獻祭坐席和王宮琴手",
+        "拜占庭銀盤的兩層構圖"
+      ],
+      "arguments": [
+        "看中、找、曾見，16:1、17、18",
+        "13–14 兩王並置，14、23 兩次離開"
+      ],
+      "connections": [
+        "9:22–24，10:10、23–24，15:35，18:10–11，撒下 5:3，詩 78:70–72"
+      ],
+      "debates": [
+        "16:12 譯本提前點名",
+        "16:14 性質或傷害，來源與上帝主權"
+      ],
+      "applications": [
+        "提名前認識較少被看見的肢體"
+      ],
+      "faith": "不以失去王權推斷現代受苦者的病因或救恩，分清暫時舒緩與王權。",
+      "range": "16",
+      "focus": [
+        "16:1",
+        "16:12",
+        "16:13",
+        "16:14"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/464379/947856/main-image",
+          "銀盤中央的少年低頭受膏，下方刻有一頭小牛和祭壇",
+          "撒母耳膏大衛｜拜占庭銀盤，629–630 年",
+          "大都會藝術博物館 17.190.398 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/464379",
+          "從下方的小牛看到上方的角。這幅後世作品怎樣把第 2 和第 13 節放在一起？"
+        ]
+      ],
+      "devotionalLength": 271
+    },
+    "10444": {
+      "id": 10444,
+      "day": 450,
+      "book": "撒母耳記上",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "אִישׁ הַבֵּנַיִם",
+          "ʾîš habbênayim",
+          "走到兩軍之間挑戰的人",
+          "撒上 17:4、23",
+          "這個稱號可譯作「兩陣之間的人」。第 3 節先給出地形，第 8–9 節才由歌利亞解釋他站到中間要做甚麼。第 23 節再用這稱號時，大衛也聽見了他的話。[4][5]"
+        ],
+        [
+          "וַיִּטֹּשׁ",
+          "wayyiṭṭōš",
+          "他留下、交託了",
+          "撒上 17:20、22",
+          "兩次動詞的受詞先是羊，後是隨身的物件，後面都有看守的人。第 28 節哥哥問「你交託誰了」，用同一動詞的第二人稱 נָטַשְׁתָּ（nāṭaštā）。若只聽這句質問，很容易以為大衛擅離職守。[2][4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》撒母耳記上 17",
+          "https://www.bible.com/zh-TW/bible/312/1SA.17.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 17",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》撒母耳記上 17",
+          "https://www.bible.com/zh-TW/bible/40/1SA.17.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 撒母耳記上",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Sam.xml",
+          "希伯來文底本及詞形",
+          "1Sam.16.7、17.1–30"
+        ],
+        [
+          "NET Bible · 1 Samuel 17",
+          "https://www.biblegateway.com/passage/?search=1%20Samuel%2017&version=NET",
+          "翻譯及文本註釋",
+          "17:4、12、18、28–29"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 8:11–20",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 16:6–13、19–23",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel",
+          "https://tips.translation.bible/story/translation-commentary-on-1-samuel-1718/",
+          "UBS 翻譯手冊，2001 年，第一冊",
+          "撒上 17:18"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel",
+          "https://tips.translation.bible/story/translation-commentary-on-1-samuel-1726/",
+          "UBS 翻譯手冊，2001 年，第一冊",
+          "撒上 17:26"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel",
+          "https://tips.translation.bible/story/translation-commentary-on-1-samuel-1728/",
+          "UBS 翻譯手冊，2001 年，第一冊",
+          "撒上 17:28"
+        ],
+        [
+          "大都會藝術博物館 · Plate with the Presentation of David to Saul，17.190.397",
+          "https://www.metmuseum.org/art/collection/search/464378",
+          "館藏資料及圖像授權"
+        ],
+        [
+          "NABRE · 1 Samuel 16",
+          "https://bible.usccb.org/bible/1samuel/16",
+          "經文與文本註釋",
+          "16:14–23"
+        ],
+        [
+          "《和合本修訂版・神版》申命記 20:1–4",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "17:4",
+          "question": "三個身高數字是否來自三種抄本？",
+          "phrases": [
+            "**六肘又一拃**",
+            "**六肘一虎口**",
+            "**三公尺**"
+          ],
+          "explanation": "《中文標準譯本》和《和合本修訂版》用不同的中文名稱表達末尾那段手掌張開的長度。《新譯本》換算成約數，與前兩譯所據的六肘讀法相合。另有古抄本作四肘，這才是底本數字的差異。[1][2][3][4][5]"
+        },
+        {
+          "ref": "17:18",
+          "question": "父親想收到怎樣的回音？",
+          "phrases": [
+            "他們的**信物**",
+            "要個**憑據**",
+            "他們的**家書**"
+          ],
+          "explanation": "《中文標準譯本》讓人想到兄長交來的物件，《和合本修訂版》留下較廣的可能。《新譯本》把報平安的方式具體寫成家書。原文沒有說一定要寫信，也有學者理解為證明已經收到食物的信物。[1][2][3][4][5][8]"
+        },
+        {
+          "ref": "17:25",
+          "question": "王會免去父家甚麼責任？",
+          "phrases": [
+            "**免除賦稅**",
+            "免除他父家**納糧服役**",
+            "**免納稅，免服役**"
+          ],
+          "explanation": "《中文標準譯本》突出財物負擔，《和合本修訂版》和《新譯本》也寫到服役。若想像一戶人家會付出甚麼，可以回讀撒母耳在 8:11–17 警告過的徵用和抽取。那些例子有助理解這份賞賜的分量，不能當成第 25 節明列的條款。[1][2][3][4][6]"
+        },
+        {
+          "ref": "17:28",
+          "question": "哥哥說自己知道多少？",
+          "phrases": [
+            "**狂傲和惡意**",
+            "驕傲和你**心裏的惡意**",
+            "驕傲和你**心裡的惡意**"
+          ],
+          "explanation": "《中文標準譯本》把兩項指控並列，另兩譯保留「心」字。昨天耶和華對先知說的「內心」，和今天哥哥自稱看透的「心」，原文都用 לֵבָב（lēḇāḇ）。這句話先讓我們聽見以利押的判斷。[1][2][3][4][7]"
+        }
+      ],
+      "themes": [
+        "誰的軍隊",
+        "在恐懼中聽見羞辱",
+        "人對動機的判斷"
+      ],
+      "history": [
+        "以拉谷兩軍對峙與代表決鬥",
+        "家人送糧和憑據、父家豁免",
+        "拜占庭宮廷銀盤預示下段"
+      ],
+      "arguments": [
+        "8、26 掃羅的僕人與永生上帝的軍隊",
+        "20、22、28 交託，16:7 對讀 17:28"
+      ],
+      "connections": [
+        "8:11–20，16:6–13、19–23，17:31–32，申 20:1–4"
+      ],
+      "debates": [
+        "17:4 六肘與四肘，17:12–31 長短本",
+        "18 憑據的功能，25 免役的範圍"
+      ],
+      "applications": [
+        "分開照顧的負擔與指控"
+      ],
+      "faith": "不憑身高立論，不以長兄的判斷替上帝宣告大衛心意。",
+      "range": "17:1–30",
+      "focus": [
+        "17:4",
+        "17:18",
+        "17:25",
+        "17:28"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/464378/946296/main-image",
+          "拱門下坐着掃羅，左邊一個較矮的人向他俯身，兩旁有持矛者",
+          "大衛被帶到掃羅面前｜拜占庭銀盤，629–630 年",
+          "大都會藝術博物館 17.190.397 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/464378",
+          "銀盤預先畫了明天才讀到的會面。看王的披風和座位，匠人用自己時代的宮廷服飾表現尊卑。今天結束時，大衛還站在哪裏？"
+        ]
+      ],
+      "devotionalLength": 296
+    },
+    "10445": {
+      "id": 10445,
+      "day": 451,
+      "book": "撒母耳記上",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "וְהִצַּלְתִּי",
+          "wəhiṣṣaltî",
+          "我就救出來",
+          "撒上 17:35、37",
+          "第 35 節用 נצל 的使役式寫大衛救羊。第 37 節同一動詞先是 הִצִּלַנִי（hiṣṣilanî，救了我），再是 יַצִּילֵנִי（yaṣṣîlēnî，必救我）。兩次「我」都成了受詞，耶和華是行動的那一位。[4]"
+        ],
+        [
+          "לַיהוָה הַמִּלְחָמָה",
+          "laYHWH hammilḥāmâ",
+          "這場戰爭屬於耶和華",
+          "撒上 17:47",
+          "這一句沒有明寫動詞，表達所屬的介詞片語放在前頭。後一句才用「交」說明所盼望的結果，也讓在場的會眾聽見他們正是「我們」的一分子。[2][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》撒母耳記上 17",
+          "https://www.bible.com/zh-TW/bible/312/1SA.17.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 17",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》撒母耳記上 17",
+          "https://www.bible.com/zh-TW/bible/40/1SA.17.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 撒母耳記上",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Sam.xml",
+          "希伯來文底本及詞形",
+          "1Sam.17.31–58"
+        ],
+        [
+          "NET Bible · 1 Samuel 17",
+          "https://www.biblegateway.com/passage/?search=1%20Samuel%2017&version=NET",
+          "翻譯及文本註釋",
+          "17:37、39、50、55"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel",
+          "https://tips.translation.bible/story/translation-commentary-on-1-samuel-1740/",
+          "UBS 翻譯手冊，2001 年，第一冊",
+          "撒上 17:40"
+        ],
+        [
+          "《和合本修訂版・神版》士師記 20:16",
+          "https://www.bible.com/zh-TW/bible/2625/JDG.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel",
+          "https://tips.translation.bible/story/translation-commentary-on-1-samuel-1747/",
+          "UBS 翻譯手冊，2001 年，第一冊",
+          "撒上 17:47"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel",
+          "https://tips.translation.bible/story/translation-commentary-on-1-samuel-1750/",
+          "UBS 翻譯手冊，2001 年，第一冊",
+          "撒上 17:50"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 5:6–9",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 18:1–8",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 16:18–23",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "NABRE · 1 Samuel 16",
+          "https://bible.usccb.org/bible/1samuel/16",
+          "經文與文本註釋",
+          "16:14–23"
+        ],
+        [
+          "大都會藝術博物館 · David and Goliath，23.21.8",
+          "https://www.metmuseum.org/art/collection/search/32836",
+          "館藏資料及圖像授權"
+        ],
+        [
+          "《和合本修訂版・神版》詩篇 44:3–10",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 21:8–9",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "17:37",
+          "question": "掃羅送大衛出去時，語氣有多肯定？",
+          "phrases": [
+            "**願**耶和華與你同在",
+            "耶和華**必**與你同在",
+            "**願**耶和華與你同在"
+          ],
+          "explanation": "《中文標準譯本》和《新譯本》讀作祝願，《和合本修訂版》讀作確信。原文 יִהְיֶה（yihyeh）可按語境理解為將來的事，這裏接在吩咐大衛去的話後，也有譯者讀出祝福。三譯都讓人聽見王已經收回第 33 節的阻止。[1][2][3][4][5]"
+        },
+        {
+          "ref": "17:39",
+          "question": "大衛說自己缺少甚麼經驗？",
+          "phrases": [
+            "我**沒有穿過**",
+            "我**沒有試過**",
+            "我**從前沒有穿過**"
+          ],
+          "explanation": "《中文標準譯本》和《新譯本》按戰衣寫出穿戴的動作。《和合本修訂版》保留較廣的「試」，把剛才佩刀的動作也一併讀進去。三譯都沒有替大衛判斷別人應否穿上戰衣。[1][2][3][4]"
+        },
+        {
+          "ref": "17:47",
+          "question": "大衛把甚麼歸給耶和華？",
+          "phrases": [
+            "戰爭的**勝敗**在於耶和華",
+            "戰爭**全在乎**耶和華",
+            "戰爭的**勝敗**在於耶和華"
+          ],
+          "explanation": "《中文標準譯本》和《新譯本》把讀者的目光帶到戰果。《和合本修訂版》讓人聽見整場爭戰的歸屬。放在前一句「使人得勝」之後，這宣告尤其提醒手持刀槍的以色列人，他們靠誰得救。[1][2][3][4][8]"
+        }
+      ],
+      "themes": [
+        "救羊的牧人也是被救的人",
+        "萬軍之耶和華的名",
+        "爭戰的歸屬"
+      ],
+      "history": [
+        "甩石的機弦和便雅憫精兵",
+        "非利士戰士指自己所拜的神明詛咒",
+        "約 1400 年法國羊皮紙彩飾"
+      ],
+      "arguments": [
+        "35、37 拯救主受詞互換，三次從手中",
+        "46、47 全地和會眾，你我至你們我們",
+        "54–58 敘述回到迎戰時"
+      ],
+      "connections": [
+        "16:18–23，18:1–8，21:8–9，士 20:16，撒下 5:6–9，詩 44:3–10"
+      ],
+      "debates": [
+        "37 祝願或確信，50–51 總結及細述",
+        "55–58 父家賞賜與兩種傳統，希臘短本"
+      ],
+      "applications": [
+        "兩行禱告記下努力與受助"
+      ],
+      "faith": "標明歌利亞詛咒的信仰歸屬。用詩 44 校正必勝推論，不把個人勝負等同上帝同在。",
+      "range": "17:31–58",
+      "focus": [
+        "17:37",
+        "17:39",
+        "17:47"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/32836/1352168/main-image",
+          "羊皮紙上左方的人手臂高舉，右方高大的戰士戴盔持長柄兵器",
+          "大衛與歌利亞｜法國，約 1400 年，羊皮紙彩飾",
+          "大都會藝術博物館 23.21.8 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/32836",
+          "這幅中世紀彩飾把兩人畫得一高一矮。找找大衛舉起的手，再讀第 49 節，經文把哪幾個動作連在一起？"
+        ]
+      ],
+      "devotionalLength": 274
     }
   },
   "canonical": {
