@@ -1175,10 +1175,10 @@ const studyExtras=[
   [["希伯來文詞典 BDB · kinnor","https://biblehub.com/bdb/3658.htm"]]],
  ["crown","王冠",[10484],"journey467647","撒母耳記下 12:26–31","2SA/12","拉巴的冠冕",
   "這頂冠冕原先屬於誰？",
-  "攻取拉巴後，大衛取下金冠。第 30 節有一處譯本差異，涉及希伯來文的讀法和古希臘譯本的傳統。NET 譯作「他們的王」，NABRE 則理解為亞捫的神米勒公（Milcom）。兩種讀法影響讀者想像冠冕從誰的頭上取下來。",
+  "攻取拉巴後，大衛取下金冠。第 30 節有一處譯本差異，涉及希伯來文的讀法和古希臘譯本的傳統。NET 譯作「他們的王」，《和合本修訂版》和 NABRE 則讀作亞捫人所敬拜的米勒公（Milcom）。兩種讀法影響讀者想像冠冕從誰的頭上取下來。",
   "第 28 節約押擔心這座城歸在誰的名下？接着看第 30 節，誰戴上了冠冕？",
   "寶石和金色來自經文，冠形是設計。法國中世紀的大衛頭像呈現後世對君王的想像。",
-  [["NET 譯註 · 他們的王","https://classic.net.bible.org/passage.php?passage=2Sa+12%3A29%2C30"],["NABRE · 米勒公","https://bible.usccb.org/bible/2samuel/12"]]],
+  [["NET 譯註 · 他們的王","https://www.biblegateway.com/passage/?search=2+Samuel+12&version=NET"],["NABRE · 米勒公","https://bible.usccb.org/bible/2samuel/12"]]],
  ["taxcat","稅吏旅伴",[10428,10431],"journey436643","馬太福音 9:9–13","MAT/9","從稅關到飯桌",
   "馬太起來後，「稅吏」這個稱呼還在嗎？",
   "耶穌看見一個坐在稅關的人，叫他跟從。下一幕，許多稅吏和罪人跟耶穌和門徒一起吃飯。再翻到十二使徒的名單，馬太的名字旁邊仍然保留着稅吏這個身分。",
@@ -1552,6 +1552,7 @@ function knowledge(i,j=0,present=modal){
  const left=missing(r)
  const museum=exhibits[key].length>2?figure([path,label,label,exhibits[key][2],exhibits[key][3],'']):figure([file,label,label,'The Met · 公有領域 · 查看館藏及出處',obj,''])
  const parallels={
+  crown:['列王紀上 11:5','1KI/11'],
   ark:['出埃及記 40:20–21','EXO/40'],shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
   oilcat:['列王紀下 8:1–6','2KI/8'],pledgecoat:['出埃及記 22:26–27','EXO/22'],figcat:['阿摩司書 7:14–15','AMO/7'],
   lilycat:['何西阿書 6:4–6','HOS/6'],sailcat:['約拿書 2:1–10','JON/2'],eastbooth:['約拿書 3:10','JON/3'],
@@ -1571,7 +1572,7 @@ function knowledge(i,j=0,present=modal){
  present('研讀小知識', '<div class="field-guide"><div class="guide-head">'+drawGift(i)+'<div><h3>'+r[0]+'</h3><small>'+(!collectible(i)?'歷史文化':got(i)?'已收藏　'+esc(dateOf(i)):'可先研讀 · 尚未收藏')+'</small></div></div>'+
  pieces+'<h3 class="guide-q">'+question+'</h3>'+txt(body,'guide-copy')+
  '<div class="soft gap">'+txt(ask,'guide-copy')+'<div class="piece-list">'+scripture([passage,code])+seeAlso+'</div></div>'+
- '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones'].includes(r[2])?religionNotice:'')+
+ '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones','crown'].includes(r[2])?religionNotice:'')+
  '<p class="muted"><b>插畫演繹</b>　'+design+'</p>'+
  (references.length?'<div class="piece-list">'+references.map(([title,url])=>link(url,esc(title)+' ↗','pill')).join('')+'</div>':'')+
  (linked.length?'<details><summary>相關研讀 · '+linked.length+' 篇</summary>'+linked.map(id=>entry(by(id))).join('')+'</details>':'')+
