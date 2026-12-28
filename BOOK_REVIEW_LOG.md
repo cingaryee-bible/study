@@ -6593,3 +6593,17 @@ GitHub Pages 52324758930 成功。main 與驗收分支 92 個網站檔案一致�
 接續　P 僅整合正式站所需六個網站檔案與路線測試，再查正式站。
 
 建置 da46796ffc7931cb。測試方式及差異見同批 REVIEW_LOG。
+
+
+## 2026-12-29　列王紀上第二輪 P｜完成發佈與正式站逐篇核對
+
+
+GitHub Pages 52353712373 成功。main 與驗收分支的 92 個網站檔案逐檔核對。六個改動檔的一般網址及附版本的網址共 12 處，內容全部與驗收版相同。正式網址 Chromium 390 像素逐篇核對 28 篇的標題、開首、靈修、三譯行、註腳數、展開闊度及導論入口，從第 646 日按重溫回到第 571 日，導論圖片已在正式站載入。
+
+驗收 a4c475b6e6f9d74ce81ed85be16c55f05f42528b。以 f851a7ced20cc354d5e397c8be7e402c854075ed 為父提交，在 main 發佈 1ebf0ac9c0c9dcf84fd9a2d6083258509b745631，建置 da46796ffc7931cb。本次僅移入六個網站檔及 test/route.cjs，已核實未替換其他書卷，所有文章 ID、日序和經文範圍不變。
+
+https://github.com/cingaryee-bible/study/actions/runs/52353712373
+
+https://study.cingaryee.com/#read-20563　https://study.cingaryee.com/#read-10635
+
+接續　本卷 A、B、C 及正式站均完成。第三輪按全年日序再作跨卷覆核。
