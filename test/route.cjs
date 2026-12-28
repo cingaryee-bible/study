@@ -90,7 +90,16 @@ for(const [i,l] of all.entries()){
    for(const v of ['312','2625','40'])assert(comp.includes('bible/'+v+'/'+expectedChapter(ref).replace('/','.')+'.'),'comparison link '+l.day+' '+ref)
   }
   for(const ref of full.compareGroups?.map(g=>g.ref)||refs){
-   checkPassage(comp,expectedChapter(ref),ref,['312','2625','40'],l.day)
+   // YouVersion CNV puts 1 Chr 22:1 at 21:31, so the son of peace is in 22:8.
+   if(expectedChapter(ref)==='1CH/22'&&ref==='22:2'){
+    checkPassage(comp,'1CH/22','22:2',['312','2625'],l.day)
+    checkPassage(comp,'1CH/22','22:1',['40'],l.day)
+    assert(comp.includes('新譯本 22:1')&&!comp.includes('/40/1CH.22.2.CNV'))
+   }else if(expectedChapter(ref)==='1CH/22'&&ref==='22:9'){
+    checkPassage(comp,'1CH/22','22:9',['312','2625'],l.day)
+    checkPassage(comp,'1CH/22','22:8',['40'],l.day)
+    assert(comp.includes('新譯本 22:8')&&!comp.includes('/40/1CH.22.9.CNV'))
+   }else checkPassage(comp,expectedChapter(ref),ref,['312','2625','40'],l.day)
   }
   if(i&&![155,175,553].includes(l.day))assert.notEqual(full.image[0],lesson(all[i-1].id).image[0],'repeat image '+l.day)
  }
