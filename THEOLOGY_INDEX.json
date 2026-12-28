@@ -157832,6 +157832,329 @@
         ]
       ],
       "devotionalLength": 262
+    },
+    "10545": {
+      "id": 10545,
+      "day": 553,
+      "book": "歷代志上",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "בְּנֵי",
+          "bənê",
+          "某人的兒子、子孫",
+          "代上 1:5、8、17、43",
+          "同樣的複數名詞接上不同的人名，先後帶出雅弗、含、閃三家。第 43 節連着以色列，所說的是整個族群。要知道一行人名橫跨多少代，單看這個詞還不夠。[2][4]"
+        ],
+        [
+          "גִּבּוֹר",
+          "gibbôr",
+          "強有力的人",
+          "代上 1:10",
+          "剛才還在列古實的兒子，這裏又特別說古實生寧錄，接着用一句話寫他的力量。創 10:8–12 還談到打獵和城邑。歷代志的讀者只聽到這第一句，下一節又回到麥西的後裔。[2][4][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》歷代志上 1",
+          "https://www.bible.com/zh-TW/bible/312/1CH.1.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 1",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》歷代志上 1",
+          "https://www.bible.com/zh-TW/bible/40/1CH.1.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 歷代志上",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Chr.xml",
+          "希伯來文及詞形",
+          "1:1–10、17、24、34、43，並列及家系標題"
+        ],
+        [
+          "《和合本修訂版・神版》創世記 5",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，1:4",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-14/",
+          "UBS，2014，TIPs 版",
+          "世代轉換和古希臘譯文"
+        ],
+        [
+          "大都會藝術博物館 · Hebrew Bible，2018.59",
+          "https://www.metmuseum.org/art/collection/search/773026",
+          "館藏及圖像"
+        ],
+        [
+          "《和合本修訂版・神版》創世記 17",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》創世記 32",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 2",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》創世記 36",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》創世記 10",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "美國天主教主教團 · The First Book of Chronicles",
+          "https://bible.usccb.org/bible/1chronicles/0",
+          "NABRE 導論",
+          "史書取材、第二聖殿處境與分段"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:4",
+          "question": "閃、含和雅弗的關係，在哪裏讀得出來？",
+          "phrases": [
+            "挪亞，**他的兒子**閃、含和雅弗",
+            "挪亞，**閃，含，雅弗**",
+            "挪亞、**挪亞生**閃、含和雅弗"
+          ],
+          "explanation": "《和合本修訂版》保留希伯來文並列的人名。《中文標準譯本》旁註說明「他的兒子」是參照七十士譯本補入的。《新譯本》重提挪亞，添上「生」，讓人聽出三兄弟同屬一代。[1][2][3][4][6]"
+        },
+        {
+          "ref": "1:10",
+          "question": "哪個稱呼最容易令人聯想到值得仿效的人？",
+          "phrases": [
+            "地上第一個**強人**",
+            "地上第一個**勇士**",
+            "世上第一位**英雄**"
+          ],
+          "explanation": "「英雄」容易讓人想到值得敬佩的事，「強人」也可能引起戒心。這一節明說的是寧錄的力量。下一章作者會直接說一個人所做的事在耶和華眼中如何，這裏卻沒有這樣的評語。[1][2][3][10]"
+        }
+      ],
+      "range": "1",
+      "passage": "代上 1",
+      "focus": [
+        "1:4",
+        "1:10"
+      ],
+      "themes": [
+        "萬族與揀選",
+        "鄰邦的歷史"
+      ],
+      "history": [
+        "以東的王、城名及繼位，後世抄本用於辨認行界。"
+      ],
+      "arguments": [
+        "1:4 並列換代，5、8、17 倒序。",
+        "24 重啟閃系，34 個人與 43 群體，2:1 才展開。"
+      ],
+      "connections": [
+        "創 5、10、17、32、36，接 2:1。"
+      ],
+      "debates": [
+        "標準本輔詞與希臘傳統。寧錄力量無善惡評語。王位相繼未必父子。"
+      ],
+      "applications": [
+        "舊地圖、不熟悉的街道和居民。"
+      ],
+      "faith": "創造萬民與以色列的特定家系並讀，不從族源推論政治立場。",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/773026/1803413/main-image",
+          "攤開的希伯來文聖經，兩頁中央的細字外圍都有金彩邊框",
+          "西班牙卡斯蒂利亞的《希伯來文聖經》，約 1300–1350 年。羊皮紙上以墨、蛋彩和金製作，皮革裝訂。",
+          "大都會藝術博物館 2018.59，The Cloisters Collection，2018 年，公有領域。",
+          "https://www.metmuseum.org/art/collection/search/773026",
+          "昨天看兩頁的裝飾，今天試沿着中央密排的小字讀一行。書頁的邊界很清楚，世代之間的分界又可以怎樣認出來？"
+        ]
+      ],
+      "devotionalLength": 260
+    },
+    "10546": {
+      "id": 10546,
+      "day": 554,
+      "book": "歷代志上",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "וּבְנֵי",
+          "ûḇənê",
+          "以及某人的兒子們",
+          "代上 2:31",
+          "第 31 節連用三次這個複數形式，每次卻只列一個名字。它在名單中有引出下一代的作用，不能據此多添幾個兒子。同樣，知道這是家系常用的格式，仍不足以決定亞來的性別。[4][7]"
+        ],
+        [
+          "וַתֵּלֶד",
+          "wattēleḏ",
+          "她生了",
+          "代上 2:35",
+          "上半節示珊作主語，女兒是他嫁出去的人。下半節「生」用陰性單數，女兒成了做這個動作的人。第 36 節起又接連寫父親生兒子。每一句中文都可以用一個「生」字，主語已經換過了。[2][4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》歷代志上 2",
+          "https://www.bible.com/zh-TW/bible/312/1CH.2.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 2",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》歷代志上 2",
+          "https://www.bible.com/zh-TW/bible/40/1CH.2.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 歷代志上",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Chr.xml",
+          "希伯來文及詞形",
+          "2:3–4、31、34–36、55，家系複數與生育動詞"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 5",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》創世記 38",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，2:34",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-234/",
+          "UBS，2014，TIPs 版",
+          "亞來身分的兩說與耶哈的處境"
+        ],
+        [
+          "Raymond Westbrook · Legalistic Glosses in Biblical Narratives",
+          "https://www.cambridge.org/core/journals/israel-law-review/article/abs/legalistic-glosses-in-biblical-narratives/AAFF751E0202CD47ECF5E29BB307329E",
+          "Israel Law Review，網上節錄",
+          "示珊、耶哈與出 21 的婚姻規定"
+        ],
+        [
+          "《和合本修訂版・神版》出埃及記 21",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，2:55",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-255/",
+          "UBS，2014，TIPs 版",
+          "文士或群體專名"
+        ],
+        [
+          "大都會藝術博物館 · Scribe’s Palette and Brushes，14.1.393a–d",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "館藏及圖像"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 16",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 17",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 3",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:31",
+          "question": "示珊與亞來的關係，三譯有不同說法嗎？",
+          "phrases": [
+            "示珊的**兒子**是阿赫萊",
+            "示珊的**兒子**是亞來",
+            "示珊的**兒子**是亞來"
+          ],
+          "explanation": "《中文標準譯本》的阿赫萊就是《和合本修訂版》和《新譯本》的亞來。三譯都用「兒子」，讀到第 34 節同樣會遇到困難。換一個譯名並沒有解決問題。[1][2][3][7]"
+        },
+        {
+          "ref": "2:35",
+          "question": "誰生了孩子？",
+          "phrases": [
+            "給奴僕耶哈為妻，**生下**亞泰歸他",
+            "嫁給僕人耶哈，**她**為他生了亞太",
+            "嫁給僕人耶哈作妻子，**她**給耶哈生了亞太"
+          ],
+          "explanation": "《中文標準譯本》接着上句直寫「生下」。《和合本修訂版》和《新譯本》用「她」標明主語的轉變。《新譯本》還把「他」理解為耶哈，明寫他的名字。[1][2][3][4]"
+        },
+        {
+          "ref": "2:55",
+          "question": "最後一行怎樣稱呼這幾個家族？",
+          "phrases": [
+            "雅比斯的**文士**家族",
+            "雅比斯的**文士**的宗族",
+            "雅比斯的**經學家**的眾家族"
+          ],
+          "explanation": "「經學家」使人想到研習經典的人。「文士」可以泛指從事書寫的人。另有譯者把這個希伯來詞當作族名音譯。這句明列三個群體和住處，沒有說他們專研哪一部書。[1][2][3][10]"
+        }
+      ],
+      "range": "2",
+      "passage": "代上 2",
+      "focus": [
+        "2:31",
+        "2:35",
+        "2:55"
+      ],
+      "themes": [
+        "王室記憶與責任",
+        "女兒和外來奴僕"
+      ],
+      "history": [
+        "Westbrook 的法律推論及出 21 身分限制。埃及書記工具不作雅比斯實物。"
+      ],
+      "arguments": [
+        "三次無子，第三次先說女兒。",
+        "第 31 節複數格式和第 35 節陰性動詞；姊妹與外甥。"
+      ],
+      "connections": [
+        "創 38 她瑪，撒上 16、17，明日大衛兒女，5:1–2。"
+      ],
+      "debates": [
+        "亞來身分未定，七與八未解，文士與專名。"
+      ],
+      "applications": [
+        "懷念長輩及承認受傷可並存，私人禱告。"
+      ],
+      "faith": "不以大衛家譜抹去猶大責任，不以記錄婚姻為主奴權力背書。",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544302/1450424/main-image",
+          "一塊木製調色板和三支蘆葦筆",
+          "書記的調色板與筆，公元前 664–332 年，木、墨及蘆葦。出土於埃及底比斯 MMA 804 墓前院。",
+          "大都會藝術博物館 14.1.393a–d，Rogers Fund，1914 年，公有領域。",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "看看木板上的長槽，再找找旁邊的三支筆。第 55 節在說哪裏的文士？兩地的書寫工具是否一樣，還需要別的證據。"
+        ]
+      ],
+      "devotionalLength": 274
     }
   },
   "canonical": {
