@@ -415,6 +415,11 @@
         522
       ],
       "next": "只整合 docs 七個已驗收檔案，核正式建置、快取與入口。"
+    },
+    {
+      "batch": "正式站驗收",
+      "days": [],
+      "next": "撒母耳記下第二輪完成。下一卷先查最新第一輪進度。"
     }
   ],
   "revised": [
@@ -511,9 +516,9 @@
     "522": "核 13:14、16，21:14、24:25 同形與不同主語，地指以色列。以兩次羊的故事、末三章王家的位置回應導論，轉詩 20。 篇名收窄為禾場，實踐接回第 477、484 日的三行。"
   },
   "unresolved": [],
-  "completed": false,
-  "published": false,
-  "liveChecked": false,
+  "completed": true,
+  "published": true,
+  "liveChecked": true,
   "testsPassed": true,
   "previousBooks": {
     "Genesis": {
@@ -14937,8 +14942,8 @@
       "handoff": "第 466、476 日留第三輪重看舊靈修。第 477–478 日交撒母耳記下新一輪確認譯名、導論及哀悼應用。未擅改他卷。"
     }
   },
-  "phase": "C4",
-  "next": "只整合 docs 七個已驗收檔案，核正式建置、快取與入口。",
+  "phase": "正式站驗收",
+  "next": "撒母耳記下第二輪完成。下一卷先查最新第一輪進度。",
   "pendingDays": [],
   "pendingRevision": [],
   "pendingAcceptance": [],
@@ -15867,5 +15872,72 @@
     ],
     "protected": "ID、日序、經文範圍、個人儲存格式、收藏條件、插圖資產保持原狀",
     "limits": "外部資源需連線。實體手機未測；館藏頁有限流，圖像與資料用館方圖檔、目錄及 API 覆核。"
-  }
+  },
+  "readyToPublish": false,
+  "accepted": true,
+  "publishReady": false,
+  "release": {
+    "base": "a429a3ccb3c80e886f1b106bb4de65504e027640",
+    "review": "7b7d3c0fdfcbe6944956e77d25388b25dd3c9fa8",
+    "commit": "35c8585308563d5858238a7218a0771661b48eb8",
+    "build": "3c7aa7eac63b3469",
+    "workflow": 52306641079,
+    "paths": [
+      "docs/app.js",
+      "docs/index.html",
+      "docs/open.html",
+      "docs/route.js",
+      "docs/study/samuel2.json",
+      "docs/sw.js",
+      "docs/version.json"
+    ],
+    "tests": 14,
+    "widths": [
+      320,
+      390
+    ],
+    "verified": true,
+    "live": "正式站建置 3c7aa7eac63b3469，Pages 52306641079 成功。一般網址和帶版本網址的首頁、七個發佈檔均與驗收版逐位元相同。正式站 WebKit 390px 逐日打開 29 篇，核對標題、靈修、82 組對讀、515 個註釋入口、已核圖檔、王冠小知識和卷末返回導論。測試環境的 WebKit 不信任代理憑證，僅在隔離的公開頁面測試允許該憑證；七檔另用正常 TLS 驗證取回，外站圖用已核的館藏下載檔。未試實體手機。"
+  },
+  "articleRevision": {
+    "477": 3,
+    "478": 4,
+    "479": 4,
+    "480": 4,
+    "481": 4,
+    "482": 4,
+    "483": 4,
+    "484": 4,
+    "485": 4,
+    "486": 4,
+    "487": 4,
+    "488": 4,
+    "489": 4,
+    "490": 4,
+    "491": 4,
+    "492": 4,
+    "510": 4,
+    "511": 4,
+    "512": 4,
+    "513": 4,
+    "514": 4,
+    "515": 4,
+    "516": 4,
+    "517": 4,
+    "518": 4,
+    "519": 4,
+    "520": 4,
+    "521": 5,
+    "522": 5
+  },
+  "coverage": {
+    "articles": 29,
+    "chapters": 24,
+    "verses": 695,
+    "refButtons": 515,
+    "translations": 246
+  },
+  "textAccepted": true,
+  "comparisonsChecked": true,
+  "handoff": "已核 465、475、476、493、509、523、533、574 的往返銜接。沒有改動他卷，第三輪再按全年語境檢視。"
 }
