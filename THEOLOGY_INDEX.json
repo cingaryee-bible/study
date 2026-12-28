@@ -143500,7 +143500,7 @@
       "day": 547,
       "book": "馬太福音",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "Ἠλὶ ἠλὶ／Θεέ μου θεέ μου",
@@ -143622,18 +143622,33 @@
           "《和合本修訂版》林前 15:20–23",
           "https://www.bible.com/zh-TW/bible/2625/1CO.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "經文及旁註"
+        ],
+        [
+          "Charles L. Quarles，太 27:51–53 與以西結的盼望，JETS 59（2016），271–286 頁",
+          "https://etsjets.org/wp-content/uploads/2016/06/files_JETS-PDFs_59_59-2_JETS_59-2_271-286_Quarles.pdf",
+          "研究資料"
+        ],
+        [
+          "Ronald L. Troxel，太 27:51–54 的敘事高潮，New Testament Studies 48（2002），30–47 頁，摘要",
+          "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/matt-27514-reconsidered-its-role-in-the-passion-narrative-meaning-and-origin/EC998FCBF4784C527592C346DDBD4CE2",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版》神版 · 太 28:1–10",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
         ]
       ],
       "compareGroups": [
         {
           "ref": "27:46",
-          "question": "先聽見的是甚麼聲音？",
+          "question": "為甚麼要讓我們聽兩遍？",
           "phrases": [
             "**以利，以利**！",
             "**以利！以利**！",
             "**以利，以利**，"
           ],
-          "explanation": "三譯都先音譯再解釋。試按標點讀出聲，修訂版讓兩次呼喊各停一次。標點幫助朗讀，當時停了多久卻無從得知。[1][2][3][4]"
+          "explanation": "三譯都先留下聲音，才說出意思。只讀譯意，很難明白旁人怎會聽成以利亞。只聽聲音，又可能跟他們一樣，等着看有沒有人來，聽不見耶穌向上帝提出的問題。三譯在譯意裏都保留兩次「我的神」，正好接上詩篇開頭。[1][2][3][4][5]"
         },
         {
           "ref": "27:50",
@@ -143700,14 +143715,16 @@
       ],
       "debates": [
         "幔子位置與象徵",
-        "出墓時序",
-        "士兵對兒子稱號的理解"
+        "哀歌後段是否等於十字架上當下的感受",
+        "墓開與出墓時序",
+        "結 37 的更新盼望與第 54 節的敘事高潮"
       ],
       "applications": [
         "在群體讚美中容納個人的哀告"
       ],
       "faith": "保留耶穌的哀呼和真實死亡。區分幔子的解讀與經文明言，按林前 15 確認基督復活是盼望的根據。",
-      "range": "27:45–56"
+      "range": "27:45–56",
+      "secondReview": "把兩次裂開的動詞、出墓與回到現場的時間分開。核三譯和詩 22，對讀 Quarles 與 Troxel，讓哀哭和復活盼望各有位置。"
     },
     "10541": {
       "id": 10541,
