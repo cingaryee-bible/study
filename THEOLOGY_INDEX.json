@@ -161487,6 +161487,170 @@
         "round": 2,
         "note": "補 29:15「沒有盼望」的對讀，在短暫人生與為後來者代求之間保留張力，刪相鄰兩段重複的影子解釋。"
       }
+    },
+    "20563": {
+      "id": 20563,
+      "day": 571,
+      "book": "列王紀上",
+      "kind": "書卷導論",
+      "revision": 2,
+      "words": [
+        [
+          "לֵב שֹׁמֵעַ",
+          "lēḇ šōmēaʿ",
+          "一顆會聽的心",
+          "王上 3:9",
+          "「聽」在這裏是個分詞，形容所羅門向上帝求的那顆心。聽甚麼呢？讀完這一句，看看他要為誰辨別是非。到第 11 節，上帝親自說出祂聽見所羅門求的是甚麼。[11][12]"
+        ],
+        [
+          "וַיִּשְׁמְעוּ",
+          "wayyišməʿû",
+          "他們聽見了",
+          "王上 3:28",
+          "同一個「聽」字，到章末變成複數動詞。今次輪到全以色列聽見了。等讀完全章，可以回來看看，一個人在夢中向上帝所求的，眾人怎樣有機會知道？[13]"
+        ]
+      ],
+      "sources": [
+        [
+          "John MacArthur｜First Kings，Title",
+          "https://shop.gty.org/library/bible-introductions/MSB11",
+          "上下卷的分合"
+        ],
+        [
+          "Brown–Driver–Briggs｜מֶלֶךְ",
+          "https://biblehub.com/hebrew/4428.htm",
+          "複數 מְלָכִים"
+        ],
+        [
+          "Mark Throntveit｜Outline of 1 Kings",
+          "https://enterthebible.org/courses/1-kings/lessons/outline-of-1-kings/",
+          "王國、先知及上下卷交界"
+        ],
+        [
+          "Mark Throntveit｜Introductory Issues in 1 Kings",
+          "https://enterthebible.org/courses/1-kings/lessons/introductory-issues-in-1-kings/",
+          "正典位置、史料、申命記史觀"
+        ],
+        [
+          "Asbury Bible Commentary｜Kings，II. Authorship, Composition, and Date",
+          "https://www.biblegateway.com/resources/asbury-bible-commentary/ii-authorship-composition-and-date",
+          "拉比傳統、約西亞時期假說和三種記錄"
+        ],
+        [
+          "ESV Global Study Bible｜Introduction to 1–2 Kings",
+          "https://www.esv.org/resources/esv-global-study-bible/introduction-to-1-2-kings/",
+          "年代、亡國和赦免"
+        ],
+        [
+          "Mark Throntveit｜Background of 1 Kings",
+          "https://enterthebible.org/courses/1-kings/lessons/background-of-1-kings/",
+          "兩國先後覆亡與讀者處境"
+        ],
+        [
+          "《和合本修訂版・神版》列王紀上 1",
+          "https://www.bible.com/bible/2625/1KI.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體正文及旁註"
+        ],
+        [
+          "大都會藝術博物館｜猶太傳統的羊角號，或製於十八世紀",
+          "https://www.metmuseum.org/art/collection/search/503949",
+          "大都會藝術博物館 89.4.2899，The Crosby Brown Collection of Musical Instruments, 1889，公有領域"
+        ],
+        [
+          "Christine Hayes｜Yale RLST 145，Lecture 14",
+          "https://oyc.yale.edu/religious-studies/rlst-145/lecture-14",
+          "搜尋 Martin Noth，編修研究的推論及限度"
+        ],
+        [
+          "Bible Hub｜王上 3:9 希伯來文逐詞分析",
+          "https://biblehub.com/text/1_kings/3-9.htm",
+          "分詞與判斷的對象"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁמַע",
+          "https://biblehub.com/hebrew/8085.htm",
+          "聆聽義列王上 3:9"
+        ],
+        [
+          "Bible Hub｜王上 3:28 希伯來文逐詞分析",
+          "https://biblehub.com/text/1_kings/3-28.htm",
+          "複數動詞及主語"
+        ],
+        [
+          "《中文標準譯本》列王紀上 3",
+          "https://www.bible.com/zh-TW/bible/312/1KI.3.CSBT",
+          "繁體正文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》列王紀上 3",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體正文及旁註"
+        ],
+        [
+          "《新譯本》列王紀上 3",
+          "https://www.bible.com/zh-TW/bible/40/1KI.3.CNV",
+          "繁體正文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:9",
+          "question": "王想要一顆怎樣的心？",
+          "phrases": [
+            "一顆**明辨**的心",
+            "**善於了解**的心",
+            "一顆**明辨**的心"
+          ],
+          "explanation": "三譯都先說明「聽」能幫王做甚麼。《和合本修訂版》到第 11 節說「聽訟」，讓人聽出王要了解的，還包括帶到他面前的爭訟。第 9 節的「你的百姓」也值得留意。作王的人正在向那位揀選百姓的上帝求助。[11][12][14][15][16]"
+        },
+        {
+          "ref": "3:28",
+          "question": "誰聽見了王的判決？",
+          "phrases": [
+            "全以色列都**聽說**了",
+            "全以色列**聽見**",
+            "以色列眾人**聽見**"
+          ],
+          "explanation": "《中文標準譯本》的「聽說」讓人想到消息傳了開去。第 9 節是王求一顆能聽的心，這裏是百姓聽見判決。經文接着說他們「看見」了甚麼？讀到全章末了，再想想看不見的智慧怎樣在人前顯明。[13][14][15][16]"
+        }
+      ],
+      "range": "全卷",
+      "passage": "王上 1–22，試讀 3:7–9",
+      "themes": [
+        "君王受託與百姓",
+        "聽訟與垂聽",
+        "亡國後的禱告"
+      ],
+      "history": [
+        "北國及耶路撒冷先後陷落，分開所羅門時代、被擄後讀者及成書問題。",
+        "後世羊角號不能還原基訓現場。"
+      ],
+      "arguments": [
+        "3:7–9 的僕人與你的百姓，3:28 聽的主語轉為百姓。",
+        "11:41 與 14:19、29 分別列舉三份記錄，從選材辨認評價。"
+      ],
+      "connections": [
+        "代上 29:19，申 17，王上 8、12、16、22，王下 25。",
+        "585–632 兩段箴言之間有雅歌，傳道書後 633 重返，646 整合，647 約伯記。"
+      ],
+      "debates": [
+        "拉比傳統、約西亞時期版本與被擄時期整理，書末事件不能逐段定年。"
+      ],
+      "applications": [
+        "由教會當值表已填上的名字看誰能安心敬拜。記下 3:9 兩個稱呼，575 回讀。"
+      ],
+      "faith": "保留成書假說的證據界線。文獻史無法判定上帝能否預告，回到 11:29–39 和 12:15 的先知話語與應驗。",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/503949/2060437/main-image",
+          "一支刻有希伯來字的公綿羊角，右端向上彎曲。",
+          "猶太傳統的羊角號，或製於十八世紀",
+          "大都會藝術博物館 89.4.2899，The Crosby Brown Collection of Musical Instruments, 1889，公有領域",
+          "https://www.metmuseum.org/art/collection/search/503949",
+          "館方指出，角上刻了《詩篇》八十一篇的字句。後世猶太人在節期吹這類號角，跟王上 1:34 宣告立王的場合有何不同？"
+        ]
+      ],
+      "devotionalLength": 268
     }
   },
   "canonical": {
