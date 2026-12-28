@@ -158838,6 +158838,374 @@
         ]
       ],
       "devotionalLength": 255
+    },
+    "10551": {
+      "id": 10551,
+      "day": 559,
+      "book": "歷代志上",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "נֶגֶד אֲחֵיהֶם",
+          "neged ʾaḥêhem",
+          "在他們弟兄的對面",
+          "代上 8:32",
+          "同一句末尾再用 עִם「與……一起」。前面若指位置，讀來像隔鄰而居。若表示對比，兩處「弟兄」就可能指不同的人。[4][6]"
+        ],
+        [
+          "הוֹלִיד",
+          "hôlîd",
+          "生了",
+          "代上 8:33–34",
+          "第 33 節三次用這個使役形動詞串起父子。第 34 節先說「約拿單的兒子是……」，再讓這位兒子作動詞的主語。得知他是誰的孩子之後，還要看他是誰的父親。[4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》歷代志上 8",
+          "https://www.bible.com/zh-TW/bible/312/1CH.8.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 8",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》歷代志上 8",
+          "https://www.bible.com/zh-TW/bible/40/1CH.8.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 歷代志上",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Chr.xml",
+          "希伯來文及詞形",
+          "8:6–7、28–34、38–40，代詞、親屬與生育句式"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 7",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，8:32",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-832/",
+          "UBS，2014，TIPs 版",
+          "名單分句、同住範圍和「對面」兩解"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，8:34",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-834/",
+          "UBS，2014，TIPs 版",
+          "米力‧巴力與撒下 4:4 的異名"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 4",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 9",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "大都會藝術博物館 · Stela of Rehuerdjersen，12.182.1",
+          "https://www.metmuseum.org/art/collection/search/544348",
+          "館藏及圖像"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 9",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 2",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 10",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:7",
+          "question": "誰使人離鄉？",
+          "phrases": [
+            "是**他**使他們遷徙的",
+            "**他**擄了他們",
+            "**基拉**使他們被擄"
+          ],
+          "explanation": "標準譯本和和修版保留單數代詞。新譯本把最接近的名字填進主語的位置，讓我們看見譯者如何判斷。至於「他們」包括誰，三譯都沒有列名。[1][2][3][4]"
+        },
+        {
+          "ref": "8:32",
+          "question": "前一代的名單在哪裏結束？",
+          "phrases": [
+            "米克羅；**米克羅**生了示米亞",
+            "**米基羅**生示米暗",
+            "**米基羅**生示米暗"
+          ],
+          "explanation": "標準譯本在本節連寫兩次，第一次收結上文。新譯本已在 31 節末列名。和修版照希伯來底本只在 32 節列一次，31 節旁註交代希臘譯本的讀法。對照 9:37–38，就明白重複一個名字能幫助讀者接上哪兩代。[1][2][3][4][6][11]"
+        },
+        {
+          "ref": "8:34",
+          "question": "同一個人名怎樣讀？",
+          "phrases": [
+            "**米力巴力**生了米迦",
+            "**米力‧巴力**生米迦",
+            "**米力．巴力**生米迦"
+          ],
+          "explanation": "三譯只有斷詞符號和語氣的差別。希伯來文把名字分作兩部分，第二次出現時接着「生」這個動詞。要辨認撒母耳記中另一個名字，還得比較兩卷的親屬記載。[1][2][3][4][8][9]"
+        }
+      ],
+      "range": "8",
+      "passage": "代上 8",
+      "focus": [
+        "8:7",
+        "8:32",
+        "8:34"
+      ],
+      "themes": [
+        "便雅憫與全以色列",
+        "家系與王權"
+      ],
+      "history": [
+        "迦巴至瑪拿轄、耶路撒冷親族居住。埃及紀念碑僅作構圖對讀。"
+      ],
+      "arguments": [
+        "7:6 與 8:1–2 名單不強配。",
+        "米力‧巴力上下兩代在撒下可互證。亞悉旁支與 9:44 截點。"
+      ],
+      "connections": [
+        "撒下 2、4、9，代上 7、9、10。"
+      ],
+      "debates": [
+        "8:7 代詞，8:31–32 米基羅分節、親族位置，異名成因未定。"
+      ],
+      "applications": [
+        "代禱不以病名代表一生，尊重私隱。"
+      ],
+      "faith": "姓名不足判斷個人敬拜對象。家系與王位有別。",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544348/1081891/main-image",
+          "石碑左邊一人坐着，右邊一人站着，兩人之間有一張擺滿餅的桌子",
+          "Rehuerdjersen 石碑，石灰岩，約公元前 1900–1850 年，據館方推斷來自埃及阿拜多斯。",
+          "大都會藝術博物館 12.182.1，Rogers Fund, 1912，公有領域",
+          "https://www.metmuseum.org/art/collection/search/544348",
+          "先看圖中兩人的位置，再回到第 39 節。家譜用甚麼稱呼把另外一房帶進來？"
+        ]
+      ],
+      "devotionalLength": 283
+    },
+    "10552": {
+      "id": 10552,
+      "day": 560,
+      "book": "歷代志上",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "בְּמַעֲלָם",
+          "bəmaʿălām",
+          "因他們的不忠",
+          "代上 9:1",
+          "末尾指「他們」。10:13 的 בְּמַעֲלוֹ 換上「他」的詞尾，隨即再用同一詞根的動詞，指出掃羅得罪了誰。中文用了不同的詞，原文卻讓一個王和一個群體的遭遇彼此呼應。[7][8][15]"
+        ],
+        [
+          "לִדְרוֹשׁ",
+          "lidrôš",
+          "為要求問",
+          "代上 10:13–14",
+          "第 13 節末是不定詞，接着求問招魂者的行動。下一句的 דָרַשׁ 是同一動詞的完成式，前面加了否定詞。兩次求問緊連着讀，分別就在所求問的對象。[7][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》歷代志上 9",
+          "https://www.bible.com/zh-TW/bible/312/1CH.9.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 9",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》歷代志上 9",
+          "https://www.bible.com/zh-TW/bible/40/1CH.9.CNV",
+          "經文及旁註"
+        ],
+        [
+          "《中文標準譯本》歷代志上 10",
+          "https://www.bible.com/zh-TW/bible/312/1CH.10.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 10",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》歷代志上 10",
+          "https://www.bible.com/zh-TW/bible/40/1CH.10.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 歷代志上",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Chr.xml",
+          "希伯來文及詞形",
+          "9:1–2、27，10:6、13–14，兩個物主詞尾及求問的動詞"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，9:1",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-91/",
+          "UBS，2014，TIPs 版",
+          "家譜與被擄的分段、失信"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，9:27",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-927/",
+          "UBS，2014，TIPs 版",
+          "夜宿與值守、鑰匙和開門"
+        ],
+        [
+          "大都會藝術博物館 · Jérusalem, Porte de Damas, Intérieur，2005.100.373.147",
+          "https://www.metmuseum.org/art/collection/search/287038",
+          "館藏及圖像"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 8",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，10:6",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-106/",
+          "UBS，2014，TIPs 版",
+          "總結句與王朝解讀。關於繼承人的推論須與撒下 2 互校"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 31",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 2",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，10:13",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-1013/",
+          "UBS，2014，TIPs 版",
+          "不忠與未守主言，未指明單一事件"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，10:14",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-1014/",
+          "UBS，2014，TIPs 版",
+          "否定、使他死、王權轉移"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 28",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 11",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "9:1",
+          "question": "猶大為何被擄？",
+          "phrases": [
+            "因**對神不忠**",
+            "因**背叛**",
+            "因為**悖逆**"
+          ],
+          "explanation": "標準譯本明說辜負了誰，另兩譯突出行為。原文在這裏沒有寫出對象，到 10:13 就明說掃羅干犯耶和華。[1][2][3][7]"
+        },
+        {
+          "ref": "9:27",
+          "question": "守衛手裏有甚麼？",
+          "phrases": [
+            "**保管鑰匙**，要每天早晨開門",
+            "負責每日早晨**開門**",
+            "每天早晨要負責**開門**"
+          ],
+          "explanation": "同一個希伯來名詞可從鑰匙或開門的職責來理解。標準譯本把兩層意思都寫出來。三譯都保留每天清早這個細節，卻不足以判斷所有人是否通宵不睡。[1][2][3][9]"
+        },
+        {
+          "ref": "10:13",
+          "question": "王的不忠在哪裏顯明？",
+          "phrases": [
+            "行事**不忠**，不遵守耶和華的話語",
+            "他**干犯**耶和華，沒有遵守耶和華的話",
+            "他**悖逆**耶和華，沒有聽從他的話"
+          ],
+          "explanation": "新譯本重用 9:1 的「悖逆」，和修版上半句先說「不忠」，這裏再用「干犯」。三譯接着都回到上主已經說過的話。問題早於最後一次求問。[4][5][6][15]"
+        },
+        {
+          "ref": "10:14",
+          "question": "王權去了哪裏？",
+          "phrases": [
+            "把**王位**轉歸於耶西的兒子大衛",
+            "把**王國**給了耶西的兒子大衛",
+            "把**國位**轉給耶西的兒子大衛"
+          ],
+          "explanation": "「王國」讓人想到被治理的百姓，「王位」「國位」把焦點放在誰作王。三譯都讓耶和華作主語。明天到希伯崙，再看各支派如何參與其中。[4][5][6][16][18]"
+        }
+      ],
+      "range": "9、10",
+      "passage": "代上 9、10",
+      "focus": [
+        "9:1",
+        "9:27",
+        "10:13",
+        "10:14"
+      ],
+      "themes": [
+        "失信與被擄",
+        "受託的敬拜",
+        "尋求與王權"
+      ],
+      "history": [
+        "9:2 歸回為按上文補意，歷代守衛與換班。1854 城門和聖殿分辨。"
+      ],
+      "arguments": [
+        "9:1 與 10:13 失信詞尾；第九章以家譜回到戰場。",
+        "伏刀、報捷、哀悼和作者的王權判語。"
+      ],
+      "connections": [
+        "代上 8、11，撒上 28、31，撒下 2。"
+      ],
+      "debates": [
+        "10:6 不隨手冊推至無子繼位。10:14 保留撒上 28:6 張力。"
+      ],
+      "applications": [
+        "求職未決與履約，不以忠心換答覆。"
+      ],
+      "faith": "非利士敬拜歸屬與研究說明。不可由沉默、死法斷定他人信仰。",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/287038/603210/main-image",
+          "耶路撒冷城牆內側，拱門上方可見一排城垛",
+          "Auguste Salzmann 攝，耶路撒冷大馬士革門內側，1854 年，紙底片印製的鹽紙照片。",
+          "大都會藝術博物館 2005.100.373.147，Gilman Collection, Gift of The Howard Gilman Foundation, 2005，公有領域",
+          "https://www.metmuseum.org/art/collection/search/287038",
+          "這是後世城門的照片。單看建築，能看出哪些工作？哪些要從 9:24–28 的值勤記錄才知道？"
+        ]
+      ],
+      "devotionalLength": 271
     }
   },
   "canonical": {
