@@ -137,7 +137,16 @@
     "521": "24:1 未解釋希伯來文省主語，24:13 三個短語切斷數年，24:14 的人稱被略。當值表太近 520、522。",
     "522": "導論原是報信、家與受託者三問。覆查 13:16、21:14、24:25 字形與主語、四章結構，補倒臥的勇士與被數算者、小羊與全地。"
   },
-  "bridges": {},
+  "bridges": {
+    "465": "掃羅死訊與雅比葬骨接 478、518。兩城的追思禮記憶和 478 太近，改後者為公開記念一位朋友。",
+    "475": "題署在本日；拉出水與手潔已講，519 應換讀詩的位置及差字。",
+    "476": "燈、外邦人和敗軍求救，明確交代 477、478、519。",
+    "493": "15 章從羊到供養，轉場、日數符合。",
+    "509": "太 22 愛鄰和大衛子孫；回卷警示已設，510 接回。",
+    "523": "詩二十、二十一接禾場，先代求後冠冕，不預設同一戰。",
+    "533": "詩五十一回讀拿單，勿由赦罪直推復職。",
+    "574": "王上 2 接平安、約押兩案、示每和巴西萊，512 與此篇同鑰匙，表示不同出入限制。"
+  },
   "repetition": [
     "477/484 宮殿、幔子、家室及 Met 38.180，保留圖像不同觀察，減解答",
     "478/481 青年，區分供述與王重述",
@@ -159,7 +168,11 @@
     "518/522 應允，前段釐清時間，後段比較受詞",
     "492/520 可 10:42–45 同題，保留一處詳解",
     "520–522 連續義工、當值、事工回顧，改中段",
-    "477/484/520/522 家的應許，保留不同聲音，消除重複結論"
+    "477/484/520/522 家的應許，保留不同聲音，消除重複結論",
+    "465/478 追思照片，改友誼；475/519 給幫助者致謝，改詩歌回應",
+    "512/574 青銅鑰匙，說明不同用途",
+    "多篇用「明天」「願我們」作轉折或句末，按章保留指路，改換推論與回應",
+    "研究重用 OSHB、UBS 及三譯，按節號保留，刪同篇解說重複"
   ],
   "threads": [
     "誰報信、誰聽見、誰知情",
@@ -226,12 +239,29 @@
         522
       ],
       "next": "A6 逐篇核銜接及全卷重複索引"
+    },
+    {
+      "batch": "A6",
+      "days": [
+        465,
+        475,
+        476,
+        493,
+        509,
+        523,
+        533,
+        574
+      ],
+      "next": "B1 第 516–517 日"
     }
   ],
   "revised": [],
   "checked": [],
   "changes": {},
-  "unresolved": [],
+  "unresolved": [
+    "分批處理 diagnosis",
+    "校驗收藏卡、原文及逐節比較，跨卷詩篇舊靈修留原卷。"
+  ],
   "completed": false,
   "published": false,
   "liveChecked": false,
@@ -14658,8 +14688,8 @@
       "handoff": "第 466、476 日留第三輪重看舊靈修。第 477–478 日交撒母耳記下新一輪確認譯名、導論及哀悼應用。未擅改他卷。"
     }
   },
-  "phase": "A5",
-  "next": "A6 逐篇核銜接及全卷重複索引",
+  "phase": "A6",
+  "next": "B1 第 516–517 日",
   "pendingDays": [],
   "pendingRevision": [
     477,
@@ -14723,5 +14753,472 @@
     521,
     522
   ],
-  "build": "368feb089003066c"
+  "build": "368feb089003066c",
+  "repeatInventory": {
+    "sourcesByDays": [
+      [
+        477,
+        484,
+        485,
+        492
+      ],
+      [
+        477,
+        483,
+        484,
+        485,
+        486,
+        490,
+        491,
+        492,
+        519,
+        520,
+        522
+      ],
+      [
+        477,
+        484,
+        485,
+        492
+      ],
+      [
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        510,
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522
+      ],
+      [
+        477,
+        478,
+        519
+      ],
+      [
+        477,
+        478,
+        481,
+        492,
+        515,
+        522
+      ],
+      [
+        477,
+        492
+      ],
+      [
+        477,
+        479,
+        480,
+        481,
+        482,
+        492,
+        512,
+        517
+      ],
+      [
+        477,
+        480,
+        481,
+        482,
+        483,
+        484,
+        487,
+        492,
+        512,
+        521,
+        522
+      ],
+      [
+        477,
+        482,
+        483,
+        484,
+        485,
+        491,
+        492
+      ],
+      [
+        477,
+        519,
+        520,
+        522
+      ],
+      [
+        477,
+        492,
+        510,
+        511,
+        512,
+        522
+      ],
+      [
+        477,
+        484,
+        485
+      ],
+      [
+        477,
+        484
+      ],
+      [
+        477,
+        484
+      ],
+      [
+        478,
+        479
+      ],
+      [
+        478,
+        481,
+        487,
+        492
+      ],
+      [
+        478,
+        480,
+        518
+      ],
+      [
+        478,
+        487
+      ],
+      [
+        479,
+        480,
+        481,
+        482,
+        484,
+        492
+      ],
+      [
+        479,
+        488,
+        489,
+        490,
+        491,
+        492,
+        520,
+        522
+      ],
+      [
+        480,
+        487,
+        490,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517
+      ],
+      [
+        480,
+        483
+      ],
+      [
+        480,
+        487,
+        518,
+        519,
+        521,
+        522
+      ],
+      [
+        480,
+        516,
+        520
+      ],
+      [
+        481,
+        482,
+        486,
+        487,
+        488,
+        492,
+        513,
+        516
+      ],
+      [
+        482,
+        492
+      ],
+      [
+        482,
+        492
+      ],
+      [
+        482,
+        486
+      ],
+      [
+        482,
+        522
+      ],
+      [
+        483,
+        522
+      ],
+      [
+        484,
+        485,
+        492
+      ],
+      [
+        484,
+        485
+      ],
+      [
+        484,
+        520,
+        522
+      ],
+      [
+        485,
+        486,
+        487,
+        488,
+        492
+      ],
+      [
+        487,
+        519
+      ],
+      [
+        487,
+        492,
+        513,
+        515,
+        516,
+        517
+      ],
+      [
+        487,
+        488,
+        489,
+        491,
+        492
+      ],
+      [
+        488,
+        489,
+        490,
+        491,
+        492,
+        510,
+        511,
+        513,
+        519,
+        520
+      ],
+      [
+        489,
+        521
+      ],
+      [
+        490,
+        491,
+        492
+      ],
+      [
+        490,
+        491,
+        492
+      ],
+      [
+        490,
+        491
+      ],
+      [
+        490,
+        491
+      ],
+      [
+        490,
+        521,
+        522
+      ],
+      [
+        491,
+        518
+      ],
+      [
+        491,
+        492
+      ],
+      [
+        492,
+        520
+      ],
+      [
+        510,
+        522
+      ],
+      [
+        510,
+        522
+      ],
+      [
+        510,
+        511,
+        512,
+        515,
+        522
+      ],
+      [
+        511,
+        512,
+        513,
+        514,
+        515,
+        517
+      ],
+      [
+        511,
+        519
+      ],
+      [
+        513,
+        516,
+        517,
+        522
+      ],
+      [
+        513,
+        514,
+        515,
+        516,
+        517
+      ],
+      [
+        515,
+        516,
+        522
+      ],
+      [
+        521,
+        522
+      ],
+      [
+        521,
+        522
+      ],
+      [
+        521,
+        522
+      ]
+    ],
+    "repeatedSentences": {},
+    "images": {
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/467647/1478757/main-image": [
+        477,
+        484
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/555866/1714372/main-image": [
+        478
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/340768/760920/main-image": [
+        479
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/323156/690756/main-image": [
+        480
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/549200/1948177/main-image": [
+        481
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/287038/603210/main-image": [
+        482
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/394225/776684/main-image": [
+        483
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/568211/1426988/main-image": [
+        485
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/549247/2196265/main-image": [
+        486
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544258/1178720/main-image": [
+        487
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/551917/1179290/main-image": [
+        488
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/370737/1644941/main-image": [
+        489
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321825/695526/main-image": [
+        490
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545131/1220764/main-image": [
+        491
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/209292/1353999/main-image": [
+        492
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/428323/1356492/main-image": [
+        510
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/428352/1356533/main-image": [
+        511
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/244238/499059/main-image": [
+        512
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544787/2188149/main-image": [
+        513
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/547755/1221055/main-image": [
+        514
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544581/2208269/main-image": [
+        515
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/555949/1179058/main-image": [
+        516
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321676/1575267/main-image": [
+        517
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/543892/1179399/main-image": [
+        518
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11310/35273/main-image": [
+        519
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/245709/532783/main-image": [
+        520
+      ],
+      "https://images.metmuseum.org/CRDImages/dp/web-large/DP827605.jpg": [
+        521
+      ],
+      "https://collectionapi.metmuseum.org/api/collection/v1/iiif/338104/756641/main-image": [
+        522
+      ]
+    }
+  }
 }
