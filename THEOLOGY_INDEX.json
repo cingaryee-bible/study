@@ -159206,6 +159206,551 @@
         ]
       ],
       "devotionalLength": 271
+    },
+    "10553": {
+      "id": 10553,
+      "day": 561,
+      "book": "歷代志上",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "מִי יַשְׁקֵנִי",
+          "mî yašqēnî",
+          "誰能給我喝呢",
+          "代上 11:17",
+          "疑問詞「誰」接使役形動詞，詞尾指「我」。前面已說大衛渴想，這一問便有了表達心願的意味。沒有指名派誰去，下一句卻有人動身了。[4][6]"
+        ],
+        [
+          "בְּנַפְשׁוֹתָם",
+          "bənapšôtām",
+          "冒着性命危險",
+          "代上 11:19",
+          "同一短語連用兩次，複數詞尾指那些人。前一次緊貼着喝血的反問，後一次解釋他們怎樣取水。大衛用「血」說出他在這水裏看見的代價。[4][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》歷代志上 11",
+          "https://www.bible.com/zh-TW/bible/312/1CH.11.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 11",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》歷代志上 11",
+          "https://www.bible.com/zh-TW/bible/40/1CH.11.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 歷代志上",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Chr.xml",
+          "希伯來文及詞形",
+          "11:2、14、17–19，牧養的受詞、複數動詞、願望與兩次冒死"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 5",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，11:17",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-1117/",
+          "UBS，2014，TIPs 版",
+          "渴想的對象與「誰」表示願望"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，11:18",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-1118/",
+          "UBS，2014，TIPs 版",
+          "闖過敵營和取水動詞"
+        ],
+        [
+          "大都會藝術博物館 · Jug，34.126.46",
+          "https://www.metmuseum.org/art/collection/search/323156",
+          "館藏及圖像"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，11:41",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-1141/",
+          "UBS，2014，TIPs 版",
+          "烏利亞在兩份名冊的位置"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 23",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 11",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，11:19",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-1119/",
+          "UBS，2014，TIPs 版",
+          "喝血反問，奠祭及禁血兩種解釋"
+        ],
+        [
+          "《和合本修訂版・神版》申命記 12",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "11:2",
+          "question": "誰託付王去牧養？",
+          "phrases": [
+            "牧養**我的子民**以色列",
+            "牧養**我的百姓**以色列",
+            "牧養**我的人民**以色列"
+          ],
+          "explanation": "「子民」「百姓」「人民」都帶着同一個「我的」。眾人正在引述耶和華的話，說話者的轉換決定了「我」指誰。[1][2][3][4]"
+        },
+        {
+          "ref": "11:17",
+          "question": "這句話聽起來像甚麼？",
+          "phrases": [
+            "**誰能**把伯利恆城門旁水窖裡的水",
+            "**但願有人**從伯利恆城門旁的井裏打水",
+            "**誰能**把伯利恆城門旁邊池中的水"
+          ],
+          "explanation": "標準譯本和新譯本保留問句的開頭，和修版直接表達願望。三譯對取水之處的稱呼有別，卻都保留了地點。眼前的困難正是那裏已有駐軍。[1][2][3][6]"
+        },
+        {
+          "ref": "11:18",
+          "question": "倒水的動作向着誰？",
+          "phrases": [
+            "把水**澆奠**在耶和華面前",
+            "將水**澆**在耶和華面前",
+            "把水**傾**在耶和華面前"
+          ],
+          "explanation": "標準譯本用「奠」字帶出獻給上主的意味。另兩譯先讓人看見動作，再由「在耶和華面前」理解這個舉動。下一節大衛親自說出理由。[1][2][3][12]"
+        }
+      ],
+      "range": "11",
+      "passage": "代上 11",
+      "focus": [
+        "11:2",
+        "11:17",
+        "11:18"
+      ],
+      "themes": [
+        "牧養與王權",
+        "生命與血"
+      ],
+      "history": [
+        "伯利恆駐軍、亞杜蘭洞、利乏音谷。拉吉陶壺僅作器形觀察。"
+      ],
+      "arguments": [
+        "百姓引述兩次「我的百姓」，9–10 節上主同在與眾人參與。",
+        "願望到行動，兩度拒飲與冒死，名冊越過烏利亞。"
+      ],
+      "connections": [
+        "撒下 5、11、23，申 12。"
+      ],
+      "debates": [
+        "取水者不強配姓名，不斷定鄉愁。奠祭與禁血聯想均有限。"
+      ],
+      "applications": [
+        "活動負責人控制臨時要求。"
+      ],
+      "faith": "不以一次拒飲抹去王對烏利亞之死的責任，亦不藉牧養要求人冒險。",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/323156/690756/main-image",
+          "一件腹部圓鼓、上部兩側有突出部分的陶壺",
+          "拉吉出土的陶壺，約公元前八世紀末至七世紀，館方歸入以色列文化。",
+          "大都會藝術博物館 34.126.46，Gift of Harris D. and H. Dunscombe Colt, 1934，公有領域",
+          "https://www.metmuseum.org/art/collection/search/323156",
+          "看着壺的形狀，重讀取水和帶回來的動作。經文把篇幅用在哪一步？"
+        ]
+      ],
+      "devotionalLength": 270
+    },
+    "10554": {
+      "id": 10554,
+      "day": 562,
+      "book": "歷代志上",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "בְּלֵבָב שָׁלֵם",
+          "bəlēvāv šālēm",
+          "全心",
+          "代上 12:38",
+          "希伯來底本把中文 12:4 分為兩節，這裏是底本 12:39。戰士帶着完整的心來，其餘的人是 לֵב אֶחָד「一顆心」。兩個說法都接着「要立大衛作王」，指向這一件共同的事。[7][10]"
+        ],
+        [
+          "דְרַשְׁנֻהוּ",
+          "dərašnuhû",
+          "我們尋求他或它",
+          "代上 13:3",
+          "動詞的主語是「我們」，末尾是陽性單數受詞。「約櫃」在希伯來文也是陽性，故可理解為尋求或顧念約櫃，也可理解為求問上帝。第 15 章大衛會再用這個詞形。[7][12][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》歷代志上 12",
+          "https://www.bible.com/zh-TW/bible/312/1CH.12.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 12",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》歷代志上 12",
+          "https://www.bible.com/zh-TW/bible/40/1CH.12.CNV",
+          "經文及旁註"
+        ],
+        [
+          "《中文標準譯本》歷代志上 13",
+          "https://www.bible.com/zh-TW/bible/312/1CH.13.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 13",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》歷代志上 13",
+          "https://www.bible.com/zh-TW/bible/40/1CH.13.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 歷代志上",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Chr.xml",
+          "希伯來文及詞形",
+          "12:4–5、18–19、33、39–41 對中文 4、17–18、32、38–40。13:2–4、9–11，15:13"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，12:18",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-1218/",
+          "UBS，2014，TIPs 版",
+          "靈感動與亞瑪撒的回答"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 29",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，12:38",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-1238/",
+          "UBS，2014，TIPs 版",
+          "呼應 23 節，兩個心志短語"
+        ],
+        [
+          "大都會藝術博物館 · Model Saddle Bag for a Donkey，27.3.11",
+          "https://www.metmuseum.org/art/collection/search/556749",
+          "館藏及圖像"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，13:3",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-133-2/",
+          "UBS，2014，TIPs 版",
+          "代詞可指約櫃或上帝。顧念與求問兩解"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，13:9",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-139/",
+          "UBS，2014，TIPs 版",
+          "禾場用途、平行地名"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 6",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，13:11",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-1311/",
+          "UBS，2014，TIPs 版",
+          "動詞與名詞。生氣的對象屬解讀"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 15",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》民數記 4",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 14",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "12:38",
+          "question": "前來的和留下的，怎樣同心？",
+          "phrases": [
+            "**全心**擁立大衛",
+            "**全心**來到希伯崙",
+            "**一心一意**來到希伯崙"
+          ],
+          "explanation": "標準譯本和和修版稍後都轉用「一心」描寫其餘的人。新譯本前後都用「一心一意」，讀來整齊。原文先說來的人心志堅定，再說其餘的人也有同一心志。[1][2][3][7][10]"
+        },
+        {
+          "ref": "13:3",
+          "question": "沒有尋求的對象是誰？",
+          "phrases": [
+            "我們一直沒有**求問神**",
+            "我們沒有去**尋求約櫃**",
+            "我們都沒有**在約櫃前求問　神**"
+          ],
+          "explanation": "標準譯本直接選上帝，和修版正文選約櫃，旁註保留另一解。新譯本把約櫃放在求問的場景裏，將兩者連起來。「在約櫃前」是譯者的解釋，原文只用了一個受詞詞尾。[4][5][6][7][12]"
+        },
+        {
+          "ref": "13:11",
+          "question": "地名留下甚麼記憶？",
+          "phrases": [
+            "向烏撒**怒氣爆發**",
+            "突然**衝出撞死**烏撒",
+            "忽然**殺死**烏撒"
+          ],
+          "explanation": "標準譯本接着上一節的怒氣，新譯本直述結果，和修版保留衝出的動感。原文把「衝破」的動詞和名詞連用，後面的地名又重現這個名詞。經文說大衛生氣，沒有寫明他向誰發怒。[4][5][6][7][15]"
+        }
+      ],
+      "range": "12、13",
+      "passage": "代上 12、13",
+      "focus": [
+        "12:38",
+        "13:3",
+        "13:11"
+      ],
+      "themes": [
+        "全心立王",
+        "尋求上主",
+        "約櫃與聖潔"
+      ],
+      "history": [
+        "洗革拉、希伯崙、草編馱袋模型，禾場用途與異名。"
+      ],
+      "arguments": [
+        "12:4 佔底本兩節。兩種心志同指立王。",
+        "13:3 受詞兩解，眾人同意至禾場中止，死與蒙福並置。"
+      ],
+      "connections": [
+        "撒上 14、29，撒下 6，民 4，代上 15。"
+      ],
+      "debates": [
+        "不強解大衛怒氣對象、烏撒動機。不以沉默證明沒求問。"
+      ],
+      "applications": [
+        "讀經小組保留未解之問。"
+      ],
+      "faith": "上主與約櫃分辨。經文直接交代的審判不套用今日意外。",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/556749/1179241/main-image",
+          "草編的驢用馱袋模型，仍可辨認交錯的草束",
+          "古埃及驢用馱袋模型，約公元前 2051–2000 年，底比斯西岸代爾巴哈里 MMA 101 號墓出土。",
+          "大都會藝術博物館 27.3.11，Rogers Fund, 1927，公有領域",
+          "https://www.metmuseum.org/art/collection/search/556749",
+          "讀 12:40 的食物清單。從預備，到把食物運來，有哪些工作需要人手？"
+        ]
+      ],
+      "devotionalLength": 265
+    },
+    "10555": {
+      "id": 10555,
+      "day": 563,
+      "book": "歷代志上",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "פָּרַץ",
+          "pāraṣ",
+          "衝破、衝擊",
+          "代上 14:11，15:13",
+          "在巴力‧毗拉心，大衛以水沖破為喻，受衝擊的是「我的敵人」。回頭說起迎櫃的事，同一個動詞後面接的卻是 בָּנוּ「向我們」。兩處連起 13:11 的地名，得勝的王也在受審視的人當中。[7][10][17]"
+        ],
+        [
+          "כַּמִּשְׁפָּט",
+          "kammišpāṭ",
+          "按規矩",
+          "代上 15:13",
+          "這個短語放在「我們沒有尋求他」之後，說明尋求的方式。14:10、14 問是否出戰用 שׁאל，這裏用 דרש，詞形跟 13:3 相同。下文照摩西的吩咐肩抬，使「按規矩」有了可以看見的內容。[7][11][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》歷代志上 14",
+          "https://www.bible.com/zh-TW/bible/312/1CH.14.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 14",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》歷代志上 14",
+          "https://www.bible.com/zh-TW/bible/40/1CH.14.CNV",
+          "經文及旁註"
+        ],
+        [
+          "《中文標準譯本》歷代志上 15",
+          "https://www.bible.com/zh-TW/bible/312/1CH.15.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 15",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》歷代志上 15",
+          "https://www.bible.com/zh-TW/bible/40/1CH.15.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 歷代志上",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Chr.xml",
+          "希伯來文及詞形",
+          "14:2、10–15，15:13–15、26、29，兩種求問、衝破及幫助"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，14:2",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-142/",
+          "UBS，2014，TIPs 版",
+          "希蘭與大衛的領會，「他的國」與「他的百姓」"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 5",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 13",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》出埃及記 25",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》民數記 7",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "大都會藝術博物館 · Tablet with Chariot Scene，17.194.2297",
+          "https://www.metmuseum.org/art/collection/search/548483",
+          "館藏及圖像"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 6",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 6",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，15:29",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-1529/",
+          "UBS，2014，TIPs 版",
+          "掃羅的女兒、窗、跳舞和輕視"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on 1–2 Chronicles, Vol. 1，13:11",
+          "https://tips.translation.bible/story/translation-commentary-on-1-chronicles-1311/",
+          "UBS，2014，TIPs 版",
+          "衝破與毗列斯‧烏撒的地名"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "14:11",
+          "question": "水沖破了甚麼？",
+          "phrases": [
+            "如同**洪水沖破堤岸**",
+            "如**水沖破**一樣",
+            "好像**水沖破堤岸**一般"
+          ],
+          "explanation": "原文說「如水的衝破」。標準譯本和新譯本補出堤岸，和修版讓水勢留在眼前。這是大衛形容上帝如何擊敗敵人的比喻，經文沒有說山谷裏真的發了洪水。[1][2][3][7]"
+        },
+        {
+          "ref": "15:13",
+          "question": "上一次缺了甚麼？",
+          "phrases": [
+            "上一次**你們不在場**",
+            "**你們**上一次沒有抬這約櫃",
+            "先前**沒有你們**"
+          ],
+          "explanation": "原文簡短地說「上一次，不是你們」。新譯本保留省略，標準譯本理解為缺席，和修版依第 2、15 節補出沒由他們抬櫃。第十三章曾提出召集利未人，未逐一交代誰在現場。三譯接着都說「我們」。[4][5][6][7][10]"
+        },
+        {
+          "ref": "15:26",
+          "question": "抬櫃的人領受了甚麼？",
+          "phrases": [
+            "神**幫助**那些抬耶和華約櫃的利未人",
+            "神**賜恩給**抬耶和華約櫃的利未人",
+            "神**幫助了**那些抬耶和華約櫃的利未人"
+          ],
+          "explanation": "標準譯本和新譯本貼近「幫助」這個動詞，和修版用「賜恩給」寫出所領受的恩惠。照吩咐預備妥當的人，仍要靠上帝扶持。[4][5][6][7]"
+        }
+      ],
+      "range": "14、15",
+      "passage": "代上 14、15",
+      "focus": [
+        "14:11",
+        "15:13",
+        "15:26"
+      ],
+      "themes": [
+        "王權為百姓",
+        "尋求與遵命",
+        "上帝幫助承擔者"
+      ],
+      "history": [
+        "推羅王的禮遇，埃及園圃馬車和以色列運送聖物分辨。"
+      ],
+      "arguments": [
+        "代上 13–15 與撒下 5–6 次序。三次衝破的對象。",
+        "省略的「你們」與群體的「我們」，照命抬櫃仍受恩助。"
+      ],
+      "connections": [
+        "出 25，民 7，代上 6、13，撒下 5、6。"
+      ],
+      "debates": [
+        "不上推全體利未人缺席，不以敘事次序定年。基遍與迦巴分列。"
+      ],
+      "applications": [
+        "覆診改期，補回別人白請的假。"
+      ],
+      "faith": "非利士敬拜歸屬和研究說明。樹梢聲非通則，服從非控制神恩。",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/548483/1190299/main-image",
+          "藍色釉陶板上，兩匹馬拉着一輛車，右方可見植物",
+          "埃及新王國雙馬拉車圖板，約公元前 1396–1386 年，埃及釉陶。",
+          "大都會藝術博物館 17.194.2297，Gift of J. Pierpont Morgan, 1917，公有領域",
+          "https://www.metmuseum.org/art/collection/search/548483",
+          "先找出圖裏拉車的動物，然後比較 13:7–9 和 15:15。兩次迎櫃，重量分別由甚麼承托？"
+        ]
+      ],
+      "devotionalLength": 282
     }
   },
   "canonical": {
