@@ -144859,7 +144859,7 @@
       "day": 416,
       "book": "撒母耳記上",
       "kind": "書卷導論",
-      "revision": 4,
+      "revision": 5,
       "words": [
         [
           "שֹׁמֵעַ",
@@ -144900,7 +144900,7 @@
         ],
         [
           "Mark Throntveit，Cory Driver 修訂 · Introductory Issues in 1 Samuel",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Sam.xml",
+          "https://enterthebible.org/courses/1-samuel/lessons/introductory-issues-in-1-samuel/",
           "Luther Seminary",
           "Canonical setting、Chronology、Deuteronomistic History、Doublets"
         ],
@@ -144922,10 +144922,10 @@
           "經文及旁註"
         ],
         [
-          "Tzvi Freeman · What Is the Torah?",
-          "https://www.chabad.org/library/article_cdo/aid/1426382/jewish/Torah.htm",
-          "猶太傳統",
-          "Who Wrote the Rest of the Books of the Torah?"
+          "《巴比倫塔木德》Bava Batra 15a",
+          "https://www.sefaria.org/Bava_Batra.15a?lang=bi",
+          "猶太傳統，Sefaria 雙語版",
+          "討論撒母耳的死與迦得、拿單續寫之說"
         ],
         [
           "《和合本修訂版・神版》提摩太後書 3:14–17",
@@ -144934,7 +144934,7 @@
         ],
         [
           "Christine Hayes · The Deuteronomistic History: Prophets and Kings",
-          "https://bible.usccb.org/bible/1samuel/0",
+          "https://oyc.yale.edu/religious-studies/rlst-145/lecture-13",
           "耶魯大學 RLST 145 第 13 講",
           "第 4、5 節，示羅、巡行、求王及不同傳述"
         ],
@@ -144977,6 +144977,41 @@
         [
           "《新譯本》撒母耳記上 8",
           "https://www.bible.com/zh-TW/bible/40/1SA.8.CNV",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 10",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 16",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 1",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 2",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 24",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 26",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 15",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "經文及旁註"
         ]
       ],
@@ -145024,7 +145059,8 @@
       ],
       "arguments": [
         "3:9、10 稱呼有別，敘事者知道呼喚者，不替孩子解釋",
-        "8:7、19 聽與聲音的主客互換，9、22 釐清警告和允准"
+        "8:7、19 聽與聲音的主客互換，9、22 釐清警告和允准",
+        "改正第 5、11 註錯連，以塔木德 15a 原段代替間接引述，核對 ESV 早期說及諾特和後續編修假說。地圖明列回讀日，祭肉與兩次膏立直接引經。"
       ],
       "connections": [
         "士 21:25、得 4:22、太 7:24–27 → 第 415–417 日",
@@ -145034,7 +145070,8 @@
       "debates": [
         "代上 29:29 與拉比續寫傳統",
         "早期寫成及申命記史觀的多階段編修假說",
-        "重複敘事與傳述史"
+        "重複敘事與傳述史",
+        "拉比傳統本身也以撒母耳的死亡反問作者說，與代上 29:29 的史料性質有別。"
       ],
       "applications": [
         "崇拜週刊的講題與熟悉故事的閱讀期待",
