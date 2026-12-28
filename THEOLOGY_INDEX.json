@@ -140412,6 +140412,544 @@
       ],
       "faith": "按 32 節讀父旨意與相信約翰的關係，不將進國解作勞動報酬。批判限於聽眾的回應。",
       "range": "21:23–32"
+    },
+    "10500": {
+      "id": 10500,
+      "day": 507,
+      "book": "馬太福音",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "λαβεῖν／λαβόντες",
+          "labein／labontes",
+          "去收取／拿住了",
+          "太 21:34–35、39",
+          "不定詞說明差派的目的，兩次分詞帶出園戶動手的經過。三處同出於 λαμβάνω（lambanō），但受詞從果子變成僕人，再變成兒子。中文按對象換用不同動詞，很容易讀過這個反差。[2][4]"
+        ],
+        [
+          "ἔθνει ποιοῦντι",
+          "ethnei poiounti",
+          "給一個結果子的群體",
+          "太 21:43",
+          "名詞和修飾它的現在分詞同是中性單數與格，指明上帝把國賜給誰。句末的 αὐτῆς（autēs，它的）是陰性單數，呼應前面的「國」。這群人的特徵在於結出與上帝的統治相稱的果子。[4][12][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》 · 太 21 章",
+          "https://www.bible.com/zh-TW/bible/312/MAT.21.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 太 21 章",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》 · 太 21 章",
+          "https://www.bible.com/zh-TW/bible/40/MAT.21.CNV",
+          "經文及旁註"
+        ],
+        [
+          "MorphGNT · SBL 希臘文新約，馬太福音全卷。首欄為卷、章、節，各兩位數",
+          "https://github.com/morphgnt/sblgnt/blob/master/61-Mt-morphgnt.txt",
+          "希臘文底本及詞形"
+        ],
+        [
+          "《新美國聖經》太 21 章 · 21:41–43，判詞、復活及結果子的民",
+          "https://bible.usccb.org/bible/matthew/21",
+          "經文及註釋"
+        ],
+        [
+          "《和合本修訂版》賽 5:1–7",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine，A Handbook on the Gospel of Matthew，太 21:34，收成和租戶",
+          "https://tips.translation.bible/story/translation-commentary-on-matthew-2134/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "《和合本修訂版》詩 118:19–29",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.118.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine，A Handbook on the Gospel of Matthew，太 21:42，詩篇引文",
+          "https://tips.translation.bible/story/translation-commentary-on-matthew-2142/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "《和合本修訂版》太 28:5–6、18–20",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》太 22:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine，A Handbook on the Gospel of Matthew，太 21:43，群體和果子",
+          "https://tips.translation.bible/story/translation-commentary-on-matthew-2143/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Bible Hub · 太 21:43 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/21-43.htm",
+          "原文工具"
+        ],
+        [
+          "NET Bible · 太 21:44，抄本異讀",
+          "https://www.biblegateway.com/passage/?search=Matthew+21&version=NET",
+          "翻譯及文本註釋"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "21:34",
+          "question": "收成屬誰？",
+          "phrases": [
+            "收取**他的果子**",
+            "去**收果子**",
+            "收取**應該納給他的**果子"
+          ],
+          "explanation": "原文在果子後面有「他的」。《新譯本》把租約的意思說明了。修訂版到第 41 節寫「交果子」，讀到那裏便知道主人來收甚麼。[1][2][3][4]"
+        },
+        {
+          "ref": "21:38",
+          "question": "園戶在兒子身上看見甚麼？",
+          "phrases": [
+            "這是**繼承人**",
+            "這是**承受產業的**",
+            "這是**繼承產業的**"
+          ],
+          "explanation": "「承受產業的」和下半句的「產業」呼應。原文也把兩個同族詞放在一起。園戶認得誰有承受的權利，竟拿這個理由來鼓動彼此殺人。[1][2][3][4]"
+        },
+        {
+          "ref": "21:43",
+          "question": "「民」已經指明是哪一族嗎？",
+          "phrases": [
+            "結**神國果子**的人",
+            "能結果子的**民**",
+            "結果子的**外族人**"
+          ],
+          "explanation": "第一譯把果子與國的關係說明，修訂版保留集合的意思。《新譯本》明確讀成外族。這裏的單數名詞可以指一個民族，單憑詞形卻不能斷定只有外族人。要連着第 45 節辨認受責備的「你們」。[1][2][3][4][12][13]"
+        }
+      ],
+      "focus": "園戶認出了兒子，然後呢？",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/324916/1789506/main-image",
+          "方磚表面開裂，中央有數行楔形文字",
+          "有銘文的磚｜美索不達米亞尼普爾，約公元前 2094–2047 年",
+          "大都會藝術博物館 59.41.87 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/324916",
+          "這塊有釉陶磚只供比較建材。看得見中央的字，單憑磚面卻看不出它放在建築物哪裏。詩人寫的是石頭，讓我們留意的是誰改變了它的位置。"
+        ]
+      ],
+      "themes": [
+        "兒子被棄與復活",
+        "國度的果子"
+      ],
+      "history": [
+        "葡萄園租賃與收成"
+      ],
+      "arguments": [
+        "收取與拿住",
+        "聽眾判案",
+        "被棄的石頭"
+      ],
+      "connections": [
+        "賽 5:1–7",
+        "詩 118:22–26",
+        "太 28:5–6、18–20"
+      ],
+      "debates": [
+        "民與外族人",
+        "44 節異讀"
+      ],
+      "applications": [
+        "分辨託管與佔有，預備交接"
+      ],
+      "faith": "按 45 節限定受責群體，拒絕反猶推論。從馬太結尾交代復活，分清詩歌、比喻與敘事。",
+      "range": "21:33–46"
+    },
+    "10501": {
+      "id": 10501,
+      "day": 508,
+      "book": "馬太福音",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "καλέσαι τοὺς κεκλημένους",
+          "kalesai tous keklēmenous",
+          "去叫那些已獲邀的人",
+          "太 22:3",
+          "前面用不定詞說明僕人去做甚麼，後面的完成式被動分詞指已經接到邀請的人。兩個形式都來自 καλέω（kaleō，呼召、邀請）。第 14 節再用同族的形容詞 κλητοί（klētoi，被召的），讓席間的人也聽見這個稱呼。[4][5]"
+        ],
+        [
+          "ἀπόδοτε",
+          "apodote",
+          "你們要歸還、交付",
+          "太 22:21",
+          "第 17 節用 δοῦναι（dounai，給），回答改用複數命令式。一個動詞帶着兩組對象，中文讀兩次「歸」便能聽清楚。昨天第 41 節，園戶按時交果子也用了這個動詞。兩處都要辨明對方應得甚麼。[4][6][11][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》 · 太 22 章",
+          "https://www.bible.com/zh-TW/bible/312/MAT.22.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 太 22 章",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》 · 太 22 章",
+          "https://www.bible.com/zh-TW/bible/40/MAT.22.CNV",
+          "經文及旁註"
+        ],
+        [
+          "MorphGNT · SBL 希臘文新約，馬太福音全卷。首欄為卷、章、節，各兩位數",
+          "https://github.com/morphgnt/sblgnt/blob/master/61-Mt-morphgnt.txt",
+          "希臘文底本及詞形"
+        ],
+        [
+          "《新美國聖經》太 22 章 · 22:1–21，焚城、禮服與納稅",
+          "https://bible.usccb.org/bible/matthew/22",
+          "經文及註釋"
+        ],
+        [
+          "《和合本修訂版》太 21:33–46",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "NET Bible · 太 22:7、17、20，城、人頭稅與形像",
+          "https://www.biblegateway.com/passage/?search=Matthew+22&version=NET",
+          "翻譯及文本註釋"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine，A Handbook on the Gospel of Matthew，太 22:11，禮服與上下文",
+          "https://tips.translation.bible/story/translation-commentary-on-matthew-2211/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "《和合本修訂版》太 13:47–50",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》太 7:21–23",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine，A Handbook on the Gospel of Matthew，太 22:21，歸還的對象",
+          "https://tips.translation.bible/story/translation-commentary-on-matthew-2221/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Bible Hub · 太 22:21 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/22-21.htm",
+          "原文工具"
+        ],
+        [
+          "《和合本修訂版》創 1:26–27",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》羅 13:6–10",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "22:10",
+          "question": "僕人有沒有先篩選賓客？",
+          "phrases": [
+            "**無論好人壞人**都召集起來",
+            "**不論善惡**都招聚了來",
+            "**不論好人壞人**，都招聚了來"
+          ],
+          "explanation": "三譯都按中文習慣先說好的一方。原文次序相反。無論哪個在前，兩類都在席上，僕人沒有獲授權把其中一類留在路邊。[1][2][3][4]"
+        },
+        {
+          "ref": "22:14",
+          "question": "喜宴的邀請怎樣連到結語？",
+          "phrases": [
+            "**蒙召喚**的人多，而**蒙揀選**的人少",
+            "**被召**的人多，**選上**的人少",
+            "**被召**的人多，**選上**的人少"
+          ],
+          "explanation": "三譯都從赴宴的「請」轉到「召」。請把這句讀給席上的人聽。故事只聚焦一個人，結語卻向眾人發出警告，不能拿席間人數推算得救的比例。[1][2][3][4][5]"
+        },
+        {
+          "ref": "22:17",
+          "question": "他們問哪一種「可以」？",
+          "phrases": [
+            "**可以不可以**呢",
+            "**合不合法**",
+            "**可不可以**呢"
+          ],
+          "explanation": "修訂版讓人留意判斷的準則。羅馬本來就徵收這種稅。第 16 節既說耶穌教導上帝的道，問題就在於按上帝的律法可否繳付。[1][2][3][5][7]"
+        },
+        {
+          "ref": "22:21",
+          "question": "誰要有所行動？",
+          "phrases": [
+            "凱撒的**歸給**凱撒",
+            "凱撒的**歸**凱撒",
+            "凱撒的**應當歸給**凱撒"
+          ],
+          "explanation": "《新譯本》把命令的力度寫了出來。回答要拿着銀幣的人作出判斷和行動，後半句也有同樣的分量。[1][2][3][4][12]"
+        }
+      ],
+      "focus": "赴宴的人坐滿了，王才進來",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/256217/538393/main-image",
+          "深色橢圓底上凸起的淡色側面人像，邊緣鑲金",
+          "奧古斯都玻璃浮雕肖像金戒指｜羅馬，公元一世紀上半葉",
+          "大都會藝術博物館 1995.85.1 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/256217",
+          "館方推測這類飾物有些可能用作贈予支持者的禮物。這是戒指上的皇帝肖像，並非經文中的銀幣。拿着有皇帝肖像的物件，能回答耶穌問題的哪一半？"
+        ]
+      ],
+      "themes": [
+        "恩典與審判",
+        "歸給上帝"
+      ],
+      "history": [
+        "婚宴召請",
+        "公元 70 年作可能背景",
+        "羅馬人頭稅與銀幣"
+      ],
+      "arguments": [
+        "兩批僕人",
+        "招聚後察看",
+        "從給到歸還"
+      ],
+      "connections": [
+        "太 13:47–50、21:41",
+        "創 1:26–27",
+        "羅 13:6–10"
+      ],
+      "debates": [
+        "禮服段來源",
+        "形像是否暗引創世記"
+      ],
+      "applications": [
+        "聚餐時與不熟悉的人同桌"
+      ],
+      "faith": "分清恩典與蒙召後的生命，拒絕從禮服推論功德或用比喻授權暴力。沒有把世政與敬拜劃成互不相干的範圍。",
+      "range": "22:1–22"
+    },
+    "10502": {
+      "id": 10502,
+      "day": 509,
+      "book": "馬太福音",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "τὸ ῥηθὲν ὑμῖν",
+          "to rhēthen hymin",
+          "向你們所說的話",
+          "太 22:31",
+          "冠詞把被動分詞變成可以指稱的內容，後面再指出說話的是上帝。「你們」是複數。當年聽見的人是摩西，耶穌卻把眼前這群讀經的人放在聽話的位置上。[4][7][14]"
+        ],
+        [
+          "κρέμαται",
+          "krematai",
+          "懸掛、繫於",
+          "太 22:40",
+          "原句先說「在這兩條誡命上」，才說有甚麼掛在上面。若只留下兩條誡命，反而看不見掛在上面的內容。兩條誡命托住整體，律法和先知書也讓愛有可辨認的內容。[4][13][15]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》 · 太 22 章",
+          "https://www.bible.com/zh-TW/bible/312/MAT.22.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》神版 · 太 22 章",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》 · 太 22 章",
+          "https://www.bible.com/zh-TW/bible/40/MAT.22.CNV",
+          "經文及旁註"
+        ],
+        [
+          "MorphGNT · SBL 希臘文新約，馬太福音全卷。首欄為卷、章、節，各兩位數",
+          "https://github.com/morphgnt/sblgnt/blob/master/61-Mt-morphgnt.txt",
+          "希臘文底本及詞形"
+        ],
+        [
+          "《新美國聖經》太 22 章 · 22:23–46，撒都該人、復活與三場問答",
+          "https://bible.usccb.org/bible/matthew/22",
+          "經文及註釋"
+        ],
+        [
+          "《和合本修訂版》申 25:5–10",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》出 3:1–10",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "NET Bible · 太 22:30–44，先祖、全人與詩篇",
+          "https://www.biblegateway.com/passage/?search=Matthew+22&version=NET",
+          "翻譯及文本註釋"
+        ],
+        [
+          "《和合本修訂版》太 28:5–10、18–20",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》可 12:28–34",
+          "https://www.bible.com/zh-TW/bible/2625/MRK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》申 6:4–9",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版》利 19:13–18、33–34",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine，A Handbook on the Gospel of Matthew，太 22:40，懸掛與總括",
+          "https://tips.translation.bible/story/translation-commentary-on-matthew-2240/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine，A Handbook on the Gospel of Matthew，太 22:31，復活與反問",
+          "https://tips.translation.bible/story/translation-commentary-on-matthew-2231/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Bible Hub · 太 22:40 希臘文逐詞及詞形",
+          "https://biblehub.com/text/matthew/22-40.htm",
+          "原文工具"
+        ],
+        [
+          "《和合本修訂版》詩 110:1",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.110.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine，A Handbook on the Gospel of Matthew，太 22:44，兩個主的關係",
+          "https://tips.translation.bible/story/translation-commentary-on-matthew-2244/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "《和合本修訂版》太 1:1",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "22:30",
+          "question": "比較的是甚麼？",
+          "phrases": [
+            "**像**天上的天使一樣",
+            "**像**天上的天使一樣",
+            "**像**天上的使者一樣"
+          ],
+          "explanation": "三譯都保留「像」。第 28 節問婚姻，第 30 節就回答嫁娶。讀成「人死後變成天使」，既把比喻的範圍擴大，也把復活的時候換成了死亡的時候。[1][2][3][4]"
+        },
+        {
+          "ref": "22:37",
+          "question": "愛主牽涉人的哪些部分？",
+          "phrases": [
+            "**全心、全靈、全意**",
+            "**盡心、盡性、盡意**",
+            "**全心、全性、全意**"
+          ],
+          "explanation": "中間的 ψυχή（psychē）有「靈」和「性」兩種譯法。對讀申命記的「盡心、盡性、盡力」，留意馬太末項寫的是「意」。三次重複「全」或「盡」，要人整個投入，無須由此劃分人的構造。[1][2][3][4][8][11]"
+        },
+        {
+          "ref": "22:40",
+          "question": "「總綱」與「依據」有何分別？",
+          "phrases": [
+            "以這兩條誡命為**依據**",
+            "一切律法和先知書的**總綱**",
+            "以這兩條誡命作為**根據**"
+          ],
+          "explanation": "修訂版從兩條誡命看整體，另兩譯從整體看它所倚靠的兩條誡命。順着「掛」的圖像，讀者可以來回讀，用愛理解具體吩咐，也用具體吩咐檢視自己所理解的愛。[1][2][3][4][13]"
+        },
+        {
+          "ref": "22:44",
+          "question": "第二個「主」是誰稱呼的？",
+          "phrases": [
+            "主對**我主**說",
+            "主對**我主**說",
+            "主對**我的主**說"
+          ],
+          "explanation": "《新譯本》加一個「的」，方便聽見詩中說話者與第二位的關係。對照詩篇的「耶和華對我主說」，再讀耶穌第 43 節的提問。稱這位受邀就座者為主的，正是大衛。[1][2][3][16][17]"
+        }
+      ],
+      "focus": "上帝仍然提起他們的名字",
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/239519/1812590/main-image",
+          "兩件穹頂形銀飾並排，側邊垂下小鈴",
+          "妥拉卷軸頂飾一對｜格魯吉亞，1895 年，銀製局部鎏金",
+          "大都會藝術博物館 2013.444.1、2013.444.2 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/239519",
+          "會堂裏的妥拉經卷載有摩西五經。館方指出，這對頂飾上的希伯來文引句表達妥拉在猶太人生活中的重要地位。這是後世的敬重方式。今天辯論雙方都引述五經，卻從中聽見甚麼不同的話？"
+        ]
+      ],
+      "themes": [
+        "死人復活",
+        "愛主與愛鄰",
+        "基督是大衛的主"
+      ],
+      "history": [
+        "兄弟留名的責任和申訴途徑",
+        "撒都該人與復活爭議"
+      ],
+      "arguments": [
+        "大能與聖經倒序回答",
+        "一問兩誡",
+        "大衛稱主"
+      ],
+      "connections": [
+        "申 25、出 3",
+        "申 6、利 19",
+        "詩 110、太 1、28",
+        "轉撒下 13，534 日返太 23"
+      ],
+      "debates": [
+        "像天使的範圍",
+        "律法師異讀",
+        "子孫和主"
+      ],
+      "applications": [
+        "及時辦理影響他人收入的工作"
+      ],
+      "faith": "交代身體復活與上帝信實，不從不嫁娶推測與親人重逢方式。按家譜和復活敘事並讀基督的身分。",
+      "range": "22:23–46"
     }
   },
   "canonical": {
