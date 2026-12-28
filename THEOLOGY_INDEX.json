@@ -156625,6 +156625,314 @@
         ]
       ],
       "devotionalLength": 264
+    },
+    "10511": {
+      "id": 10511,
+      "day": 518,
+      "book": "撒母耳記下",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "בֵּית הַדָּמִים",
+          "bêt haddāmîm",
+          "負有血債的家",
+          "撒下 21:1",
+          "「家」連着複數的「血」，下半句以掃羅殺害基遍人說明血債。這句話把一家和過往的暴力連在一起。至於後來被選中的人各自做過甚麼，這裏沒有逐人陳述。[1][2][4]"
+        ],
+        [
+          "וַיֵּעָתֵר",
+          "wayyēʿāṯēr",
+          "他應允了懇求",
+          "撒下 21:14",
+          "動詞的主語是上帝，接着指明為那地，末了才是「此後」。中文把時間移到句首。第 10 節先寫下雨，這裏在收殮和安葬的記述後才說垂聽。經文沒有把雨點寫成上帝宣告王的每一步都正確。[2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》撒母耳記下 21",
+          "https://www.bible.com/zh-TW/bible/312/2SA.21.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 21",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》撒母耳記下 21",
+          "https://www.bible.com/zh-TW/bible/40/2SA.21.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 撒母耳記下",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Sam.xml",
+          "希伯來文底本及詞形",
+          "2Sam.21.1、8、10、14、19，血債、名字與垂聽"
+        ],
+        [
+          "《和合本修訂版・神版》約書亞記 9:15–21",
+          "https://www.bible.com/zh-TW/bible/2625/JOS.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel, Vol. 2，21:10",
+          "https://tips.translation.bible/story/translation-commentary-on-2-samuel-2110/",
+          "UBS，2001，TIPs 版",
+          "母親身分、麻布與守候"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel, Vol. 2，21:14",
+          "https://tips.translation.bible/story/translation-commentary-on-2-samuel-2114/",
+          "UBS，2001，TIPs 版",
+          "葬者名單及希臘文本"
+        ],
+        [
+          "NET Bible · 2 Samuel 21",
+          "https://www.biblegateway.com/passage/?search=2+Samuel+21&version=NET",
+          "譯註",
+          "21:8、19 米拉及伊勒哈難異文問題"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 18:19",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》申命記 24:16–18",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "大都會藝術博物館 · Relief with a billy goat，22.1.20",
+          "https://www.metmuseum.org/art/collection/search/543892",
+          "館藏紀錄及原圖"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 17:4、50",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》歷代志上 20:5",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "21:8",
+          "question": "另五人的母親是誰？",
+          "phrases": [
+            "掃羅的女兒**米拉**",
+            "掃羅的女兒**米拉**",
+            "掃羅的女兒**米拉**"
+          ],
+          "explanation": "三譯都在正文選米拉，旁註讓我們看見馬所拉文本寫米甲。少數希伯來抄本和部分希臘抄本支持米拉，撒上 18:19 也說嫁給亞得列的是米拉。這是抄本間人名有別，跟上文兩個人同名的情況不同。[1][2][3][4][8][9]"
+        },
+        {
+          "ref": "21:10",
+          "question": "磐石上的麻布怎樣用？",
+          "phrases": [
+            "在磐石上為自己**展開**",
+            "用麻布舖在磐石上**搭棚**",
+            "為自己**鋪在磐石上**"
+          ],
+          "explanation": "原文寫她為自己把麻布伸展在磐石那裏。《和合本修訂版》讓人想到遮蔽身體的棚。首尾兩譯沒有指明搭成甚麼形狀。可以確知的，是她為自己預備一處日夜守候的地方。[1][2][3][4][6]"
+        }
+      ],
+      "themes": [
+        "誓言與血債",
+        "喪葬尊嚴與王權"
+      ],
+      "history": [
+        "大麥收割、守護遺體、家墓。埃及公羊圖不作祭祀證據。"
+      ],
+      "arguments": [
+        "兩次求問、兩個米非波設、雨與應允分述。戰場救王接燈。"
+      ],
+      "connections": [
+        "書 9、申 24、撒上 17–18、代上 20。"
+      ],
+      "debates": [
+        "米拉異文、七人葬處與歌利亞記載。"
+      ],
+      "applications": [
+        "喪親家庭的手續與意願。"
+      ],
+      "faith": "不把交人當神諭，不用災禍推斷災民罪責。",
+      "range": "21",
+      "focus": [
+        "21:8",
+        "21:10"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/543892/1179399/main-image",
+          "石灰岩殘片上的公山羊側面，頭部和彎角仍可辨認",
+          "公山羊浮雕，約公元前 2551–2528 年，出土於埃及利什特北部金字塔內。與本章事件無直接關係。",
+          "大都會藝術博物館 22.1.20，Rogers Fund、Edward S. Harkness Gift，1922 年，公有領域。",
+          "https://www.metmuseum.org/art/collection/search/543892",
+          "讀第 3 節，王問的是誰？經文有沒有說圖中這種動物是上主要求的補償？"
+        ]
+      ],
+      "devotionalLength": 271
+    },
+    "10512": {
+      "id": 10512,
+      "day": 519,
+      "book": "撒母耳記下",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "יַמְשֵׁנִי",
+          "yamšēnî",
+          "他把我拉出來",
+          "撒下 22:17",
+          "詞尾的「我」是被拉的人，前一個「抓住我」也是如此。到了第 38 節，「我」開始作追趕的主語。讀完整首戰歌，要記住這個後來可以奔跑的人，起初連自己的身體也拉不出水面。[2][4]"
+        ],
+        [
+          "נֵירִי",
+          "nêrî",
+          "我的燈",
+          "撒下 22:29",
+          "名詞帶着「我的」，前面直接說「你」。21:17 眾人怕以色列的燈熄滅，指大衛可能戰死。詩 18:28 說上主點亮我的燈。這裏更直接，把燈當作稱呼上主的比喻。三處都提燈，發光的和保護燈的各有不同。[2][4][10][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》撒母耳記下 22",
+          "https://www.bible.com/zh-TW/bible/312/2SA.22.CSBT",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 22",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《新譯本》撒母耳記下 22",
+          "https://www.bible.com/zh-TW/bible/40/2SA.22.CNV",
+          "經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible · 撒母耳記下",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Sam.xml",
+          "希伯來文底本及詞形",
+          "2Sam.22.17、24、29、51，主受詞、燈及末句寫法"
+        ],
+        [
+          "NET Bible · 2 Samuel 22",
+          "https://www.biblegateway.com/passage/?search=2+Samuel+22&version=NET",
+          "譯註",
+          "22:21 忠誠與賞賜、51 寫法與讀法"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記上 24:6–7",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 12:9–13",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》羅馬書 12:19–21",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》羅馬書 15:8–9",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》詩篇 18:16–28、49–50",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 21:15–17",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington · A Handbook on the First and Second Books of Samuel, Vol. 2，22:51",
+          "https://tips.translation.bible/story/translation-commentary-on-2-samuel-2251/",
+          "UBS，2001，TIPs 版",
+          "受膏者、大衛和後裔"
+        ],
+        [
+          "《和合本修訂版・神版》撒母耳記下 7:12–16",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文及旁註"
+        ],
+        [
+          "大都會藝術博物館 · Hudson River Scene，07.162",
+          "https://www.metmuseum.org/art/collection/search/11310",
+          "館藏紀錄及原圖"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "22:24",
+          "question": "「完全」和防備罪孽怎樣並列？",
+          "phrases": [
+            "我在他面前是**純全的**",
+            "我在他面前作了**完全人**",
+            "我在他面前作**完全的人**"
+          ],
+          "explanation": "תָמִים（tāmîm）在這裏和向上主忠誠、謹守自己並列。原文下半句在罪孽一詞帶有「我的」詞尾，首尾兩譯明寫出來。這個宣稱自己純全的人，很清楚自己需要防備甚麼。[1][2][3][4][5]"
+        },
+        {
+          "ref": "22:51",
+          "question": "末句回到哪一幅圖畫？",
+          "phrases": [
+            "賜**偉大的救恩**",
+            "賜**極大的救恩**",
+            "賜**極大的救恩**"
+          ],
+          "explanation": "三譯正文都按「使之大」的寫法，歌頌上主所賜的拯救。《中文標準譯本》旁註另有「救恩的高臺」，反映希伯來傳統在這裏另有讀作塔樓的讀音。若讀作高臺，會聽見開頭山寨和碉堡的回聲。[1][2][3][4][5]"
+        }
+      ],
+      "themes": [
+        "拯救與忠誠",
+        "君王和列國"
+      ],
+      "history": [
+        "古代君臣忠誠與報賞、戰歌。哈德遜河借景讀詩。"
+      ],
+      "arguments": [
+        "呼求與雷聲，受救到追敵，兩種呼求。三處燈，結尾轉第三身。"
+      ],
+      "connections": [
+        "詩 18、撒上 24、撒下 7、12、21、羅 12、15。"
+      ],
+      "debates": [
+        "末節寫讀有別。清潔的手與王的認罪同讀。"
+      ],
+      "applications": [
+        "記下作品背後曾給予空間的人。"
+      ],
+      "faith": "基督服事與外邦人頌讚，拒絕以戰歌正當化私怨。",
+      "range": "22",
+      "focus": [
+        "22:24",
+        "22:51"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11310/35273/main-image",
+          "近岸樹木映着遠處山巒，河流在兩岸間展開",
+          "約翰・弗雷德里克・肯塞特〈哈德遜河景〉，1857 年，布本油畫。借景讀詩。",
+          "John Frederick Kensett，大都會藝術博物館 07.162，H. D. Babcock 為紀念父親 S. D. Babcock 於 1907 年捐贈，公有領域。",
+          "https://www.metmuseum.org/art/collection/search/11310",
+          "若站在岸上看水和身陷急流中看水，讀第 5、17 節會有甚麼不同？"
+        ]
+      ],
+      "devotionalLength": 274
     }
   },
   "canonical": {
