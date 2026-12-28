@@ -438,12 +438,14 @@ function translationComparison(l,vbook){
  const prompt=l.compareNote||l.comparePrompt
  const versions=[['中文標準譯本','312'],['和合本修訂版','2625'],['新譯本','40']]
  if(l.compareGroups?.length){
-  const groups=l.compareGroups.map(({ref,question,phrases,explanation,path:crossPath})=>{
+  const groups=l.compareGroups.map(({ref,question,phrases,explanation,path:crossPath,versionRefs})=>{
    // For a comparison in another book keep its full reference and explicit chapter.
    const path=crossPath||code+'/'+ref.split(':')[0]
    const rows=versions.map(([label,id],i)=>{
     const phrase=esc(phrases[i]).replace(/\*\*([^*]+)\*\*/g,'<mark>$1</mark>')
-    return '<tr><th scope="row">'+scripture([label,path],id,ref)+'</th><td>'+phrase+'</td></tr>'
+    const verse=versionRefs?.[id]||ref
+    const name=verse===ref?label:label+' '+verse
+    return '<tr><th scope="row">'+scripture([name,path],id,verse)+'</th><td>'+phrase+'</td></tr>'
    }).join('')
    return '<div class="verse-group"><h3><span>'+esc(crossPath?ref:abbr+' '+ref)+'</span>'+esc(question)+'</h3>'+
     '<table><thead><tr><th scope="col">譯本</th><th scope="col">關鍵用詞（節錄）</th></tr></thead><tbody>'+rows+'</tbody></table>'+
