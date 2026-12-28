@@ -158401,7 +158401,7 @@
       "day": 556,
       "book": "歷代志上",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "בְּכוֹר ／ בְּכֹרָתוֹ",
@@ -158512,7 +158512,7 @@
             "住在**夏甲人的地上**",
             "**佔領了敵人的地方**"
           ],
-          "explanation": "原文 תַחְתֵּיהֶם（taḥtêhem）指在他們的位置上。《中文標準譯本》點出取代，《新譯本》讓人看見戰事，《和合本修訂版》保留先前住在那地的人的名字。三譯都接着寫到被擄。[1][2][3][4]"
+          "explanation": "原文 תַחְתֵּיהֶם（taḥtêhem）指在他們的位置上。《中文標準譯本》和《和合本修訂版》都把代詞所指的人寫明為夏甲人。一個說「取代」，一個說「住在」，讀來力度有別。《新譯本》稱原來的居民為敵人。三譯都接着寫到被擄。[1][2][3][4]"
         },
         {
           "ref": "5:26",
@@ -158542,7 +158542,8 @@
       ],
       "arguments": [
         "1、3 節夾住名分說明。",
-        "6、22、26 預示並回收被擄。"
+        "6、22、26 預示並回收被擄。",
+        "5:22 代詞與夏甲人分明；6、22、26 節先人名後期限與地名，拒以戰績和流徙推斷今日群體。"
       ],
       "connections": [
         "創 35、48、49，申 21，代上 4、6，王下 15。"
@@ -158551,7 +158552,7 @@
         "CNV 網頁把 1 下至 2 置註記，另選 3 節正文。敘事跨代。"
       ],
       "applications": [
-        "年資、權利和當次分工。"
+        "重建報道中尋找搬遷居民的去向。"
       ],
       "faith": "保留上帝在戰事與審判中的主動，禁止由戰果反推今日流離者罪責。宗教說明在第 25 節解說處。",
       "images": [
@@ -158564,14 +158565,18 @@
           "左邊的人手裏拿着甚麼？館方推測這位王可能是亞述那西拔二世。閱讀本章時，請把這幅王宮圖像和經文指名的君王分開。"
         ]
       ],
-      "devotionalLength": 266
+      "devotionalLength": 256,
+      "bookReview": {
+        "round": 2,
+        "note": "5:22 代詞與夏甲人分明；6、22、26 節先人名後期限與地名，拒以戰績和流徙推斷今日群體。"
+      }
     },
     "10549": {
       "id": 10549,
       "day": 557,
       "book": "歷代志上",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "מְשָׁרְתִים",
@@ -158712,7 +158717,8 @@
       ],
       "arguments": [
         "6:1、16 兩起頭，33–47 三家逆溯。",
-        "分家系、供職、安居三種記錄。"
+        "分家系、供職、安居三種記錄。",
+        "6:15/31–32 時間折返，從會幕到建殿，辨分地安排與實際生活情況。"
       ],
       "connections": [
         "導論，撒上 8，書 21，民 35，代上 5、15、25。"
@@ -158734,14 +158740,18 @@
           "試沿着弧形木架找到琴身。這件實物能讓我們看見琴的構造，無法告訴我們希幔當日用哪種樂器。"
         ]
       ],
-      "devotionalLength": 263
+      "devotionalLength": 263,
+      "bookReview": {
+        "round": 2,
+        "note": "6:15/31–32 時間折返，從會幕到建殿，辨分地安排與實際生活情況。"
+      }
     },
     "10550": {
       "id": 10550,
       "day": 558,
       "book": "歷代志上",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "וַיִּתְאַבֵּל",
@@ -158810,7 +158820,7 @@
         ],
         [
           "Doren Snoek · Did an Ephraimite Woman Build Cities?",
-          "https://doi.org/10.1163/15685330-BJA10257",
+          "https://research-portal.st-andrews.ac.uk/en/publications/did-an-ephraimite-woman-build-cities-the-early-and-recent-recepti/",
           "Vetus Testamentum，2026，據作者摘要",
           "只採論文摘要所述早期文本及兩座伯‧和崙"
         ],
@@ -158833,6 +158843,12 @@
           "《和合本修訂版・神版》羅馬書 12",
           "https://www.bible.com/zh-TW/bible/2625/ROM.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "經文及旁註"
+        ],
+        [
+          "Funlola Olojede · Unsung Heroines of the Hebrew Bible",
+          "https://www.researchgate.net/profile/Funlola-Olojede/publication/50369516_Unsung_heroines_of_the_Hebrew_bible_a_contextual_theological_reading_from_the_perspective_of_woman_wisdom/links/0c96052d062d23b83d000000/Unsung-heroines-of-the-Hebrew-bible-a-contextual-theological-reading-from-the-perspective-of-woman-wisdom.pdf#page=156",
+          "研究論文",
+          "代上 7:21 下，註 240，兩種襲擊方向及各家判斷"
         ]
       ],
       "compareGroups": [
@@ -158872,7 +158888,8 @@
       ],
       "arguments": [
         "勇士的數字與父親的多日；家中遭禍與新生。",
-        "父稱代詞與建造動詞確定程度有別。"
+        "父稱代詞與建造動詞確定程度有別。",
+        "7:21 主語及物主詞尾兩解，三譯選擇與原文分開。7:24 保留父稱及古譯的限制。校正 555 日。"
       ],
       "connections": [
         "創 37、46、50，代上 4，羅 12:15。"
@@ -158894,7 +158911,11 @@
           "從這個角度，看得見柱子和樓梯，看不見曾經在屋裏生活的人。今天讀家譜，哪些動作讓你看見一家人怎樣一同生活？"
         ]
       ],
-      "devotionalLength": 255
+      "devotionalLength": 255,
+      "bookReview": {
+        "round": 2,
+        "note": "7:21 主語及物主詞尾兩解，三譯選擇與原文分開。7:24 保留父稱及古譯的限制。校正 555 日。"
+      }
     },
     "10551": {
       "id": 10551,
