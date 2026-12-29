@@ -190222,6 +190222,313 @@
       "faith": "不羞辱身體，不把受災者視作禍因",
       "devotionalLength": 253,
       "range": "4"
+    },
+    "10705": {
+      "id": 10705,
+      "day": 718,
+      "book": "阿摩司書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "דִּרְשׁוּנִי",
+          "diršûnî",
+          "你們要尋求我",
+          "摩 5:4",
+          "命令向一群人發出，詞尾的「我」讓人聽出尋求的對象。第 5 節同一動詞帶着否定和伯特利，第 14 節肯定的命令再響起，受詞已是「善」。[4][6]"
+        ],
+        [
+          "מִשְׁפָּט",
+          "mišpāṭ",
+          "公平、裁斷",
+          "摩 5:24",
+          "第 7 節被弄苦的東西，第 15 節在城門要確立的東西，第 24 節像水滾滾而來的東西，原文三次用同一個名詞。第 15 節讓人看見這股水會流到哪裏。[4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜阿摩司書 5 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/AMO.5.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 5 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜阿摩司書 5 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/AMO.5.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Amos，列寧格勒抄本、詞形及讀寫異文",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜Amos 5，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Amos+5&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Andrew E. Hill｜Amos，The Gospel Coalition，第 5 章",
+          "https://www.thegospelcoalition.org/commentary/amos/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜The Young David Playing the Harp，61.123.2",
+          "https://www.metmuseum.org/art/collection/search/338104",
+          "館藏與圖像"
+        ],
+        [
+          "《和合本修訂版・神版》｜路得記 4:1–12",
+          "https://www.bible.com/zh-TW/bible/2625/RUT.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜馬太福音 23:23–24",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Jon L. Berquist｜Dangerous Waters of Justice and Righteousness，1993，摩 5:18–27，摘要",
+          "https://journals.sagepub.com/doi/10.1177/014610799302300203",
+          "研究資料"
+        ],
+        [
+          "George E. Howard 譯｜NETS，The Twelve Prophets，頁 793，摩 5:25–27",
+          "https://ccat.sas.upenn.edu/nets/edition/32-twelve-nets.pdf",
+          "古希臘譯本英譯"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "5:2",
+          "question": "哀歌把以色列唱成誰？",
+          "phrases": [
+            "**少女**以色列仆倒了",
+            "以色列**民**跌倒",
+            "**童貞女**以色列"
+          ],
+          "explanation": "《和合本修訂版》正文指明群體，旁註才寫「少女」。其餘兩譯讓讀者一開始便看見一個跌倒的人。這個人自己的土地，如今成了無人扶起她的地方。[1][2][3][4]"
+        },
+        {
+          "ref": "5:15",
+          "question": "秉公以後，能保證甚麼？",
+          "phrases": [
+            "**或許**耶和華萬軍之神會恩待",
+            "**或者**耶和華—萬軍之神會施恩",
+            "耶和華萬軍的神**或會**恩待"
+          ],
+          "explanation": "三譯都保留 אוּלַי（ʾûlay）的不確定。前面恨惡、喜愛和秉公的命令很清楚。主是否恩待餘民，卻不是聽眾可以決定的。[1][2][3][4]"
+        },
+        {
+          "ref": "5:24",
+          "question": "水的哪一面最突出？",
+          "phrases": [
+            "公義如**溪水常流**",
+            "公義如**江河滔滔**",
+            "公義好像**河水長流**"
+          ],
+          "explanation": "「常流」「長流」讓人想到不間斷的水，「滔滔」則跟上一行的「滾滾」加在一起，令人感到水勢難擋。若從第 15 節的城門看，這兩種圖像各自挑戰了怎樣的審判？[1][2][3][6]"
+        },
+        {
+          "ref": "5:26",
+          "question": "被抬起的是甚麼？",
+          "phrases": [
+            "**摩洛的帳幕**",
+            "你們的**撒古特君王**",
+            "你們的神**“撒固”王**"
+          ],
+          "explanation": "這是先知指控以色列人崇拜偶像的話。《和合本修訂版》把古希臘譯法列在旁註，《中文標準譯本》在這個短語上跟它相近。《新譯本》和修訂版按希伯來文讀出名字和稱號。幾種讀法都保留了人要親手抬走的諷刺。[1][2][3][5][11]"
+        }
+      ],
+      "passage": "阿摩司書 5",
+      "themes": [
+        "敬拜",
+        "公平",
+        "耶和華的日子"
+      ],
+      "history": [
+        "城門公開處事，少年大衛畫作銜接下一章"
+      ],
+      "arguments": [
+        "從尋求到改變憎恨的對象，追查三次公平"
+      ],
+      "connections": [
+        "717 天色，719 琴與大衛，722 葡萄園"
+      ],
+      "debates": [
+        "Berquist 只引摘要，並列主施審判與群體責任，分辨希臘譯法"
+      ],
+      "applications": [
+        "會議異議與保密"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/338104/756641/main-image",
+          "直幅素描，人物抱琴，紙面留有方格線",
+          "少年大衛彈琴｜Michelangelo Anselmi，約 1548–1550 年，藍紙素描",
+          "The Met · 61.123.2 · Rogers Fund, 1961 · CC0",
+          "https://www.metmuseum.org/art/collection/search/338104",
+          "這幅後世畫作刻畫大衛，並非北國節期的紀錄。第 23 節拒聽琴聲，明天第六章卻有人以大衛自比。先記下兩處是誰在聽，誰在彈。[7]"
+        ]
+      ],
+      "focus": [
+        "5:2",
+        "5:15",
+        "5:24",
+        "5:26"
+      ],
+      "studyFocus": "為何聽自己的哀歌仍受召尋求生路？",
+      "meditation": "從恨惡與靜默回應，不要求閱讀路得記",
+      "faith": "不以秉公換赦免，古代宗教說明跟隨第三個研讀小節",
+      "devotionalLength": 260,
+      "range": "5"
+    },
+    "10706": {
+      "id": 10706,
+      "day": 719,
+      "book": "阿摩司書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "וְרֵאשִׁית שְׁמָנִים",
+          "wərēʾšîṯ šəmānîm",
+          "以及上等的油",
+          "摩 6:6",
+          "第 1 節的「首」和這裏的「上等」用了同一個名詞。第 7 節換用相關的 רֹאשׁ（rōʾš），說他們在被擄者的隊首。從國家的排名到油的等級，最後輪到人排隊。[4][5]"
+        ],
+        [
+          "שֵׁבֶר",
+          "šeḇer",
+          "破裂、崩潰",
+          "摩 6:6",
+          "與「約瑟」連用，前面的動詞可以說人病了。讀作社會已在破裂，第 3 節的殘暴就是例子。讀作將臨的毀滅，則要看第 8 節全城的結局。無論哪一刻，席上的人都無動於衷。[4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜阿摩司書 6 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/AMO.6.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 6 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜阿摩司書 6 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/AMO.6.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Amos，列寧格勒抄本、詞形及讀寫異文",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜Amos 6，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Amos+6&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Andrew E. Hill｜Amos，The Gospel Coalition，第 6 章",
+          "https://www.thegospelcoalition.org/commentary/amos/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Openwork furniture plaque with sphinx，57.80.20",
+          "https://www.metmuseum.org/art/collection/search/324701",
+          "館藏與圖像"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 14:23–27",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜哥林多前書 12:22–26",
+          "https://www.bible.com/zh-TW/bible/2625/1CO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "6:6",
+          "question": "他們沒有為甚麼難過？",
+          "phrases": [
+            "約瑟的**敗亡**",
+            "約瑟所受的**苦難**",
+            "約瑟的**敗落**"
+          ],
+          "explanation": "「敗亡」容易使人想到國家的結局，「敗落」可以有一段過程，「所受的苦難」則讓人注意誰正在受苦。原文把「破裂」和身體的不適放在一起，叫人留意這席享受中缺少的感覺。[1][2][3][4][5]"
+        },
+        {
+          "ref": "6:7",
+          "question": "誰先離席？",
+          "phrases": [
+            "成為**首先**被擄走的人",
+            "這些人必**首先**被擄",
+            "你們將是**最先**被擄去的人"
+          ],
+          "explanation": "三譯都沒有放過「先」字。《和合本修訂版》讓我們回到上文找出「這些人」，《中文標準譯本》和《新譯本》則直接向「你們」發出警告。[1][2][3]"
+        },
+        {
+          "ref": "6:12",
+          "question": "用牛在哪裏耕種？",
+          "phrases": [
+            "牛會在**海中**耕作嗎",
+            "人豈能在**那裏**用牛耕種呢",
+            "人會用牛**耙海**嗎"
+          ],
+          "explanation": "《和合本修訂版》正文從上一行承接巖石，旁註列出海。《中文標準譯本》恰好倒過來。《新譯本》旁註指出分詞的差別。希伯來文 בבקרים 讀成一個詞是「用牛」，分為 בבקר ים，末兩個字母便讀成「海」。兩種讀法都叫人看見這種耕作有多荒唐。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "阿摩司書 6",
+      "themes": [
+        "領袖",
+        "安逸",
+        "失職"
+      ],
+      "history": [
+        "象牙嵌木，羅‧底巴和加寧雙關"
+      ],
+      "arguments": [
+        "遠近、舒身與隊首、以國界量度苦難"
+      ],
+      "connections": [
+        "718 琴與苦味，王下十四海與河區分"
+      ],
+      "debates": [
+        "牛耕巖石或海源於分詞，禁聲原因未明"
+      ],
+      "applications": [
+        "家中座位與優先次序"
+      ],
+      "images": [
+        [
+          "https://images.metmuseum.org/CRDImages/an/web-large/DP110618.jpg",
+          "象牙透雕殘片，留下有翼動物的身軀、腳和花紋",
+          "象牙家具飾板｜新亞述時期，約公元前九至八世紀，可能出自敘利亞的阿爾斯蘭塔什",
+          "The Met · 57.80.20 · Fletcher Fund, 1957 · CC0",
+          "https://www.metmuseum.org/art/collection/search/324701",
+          "飾板高約十厘米，讓人看見木家具可以用小塊象牙裝飾。「象牙床」未必要用整塊象牙做成。館方未能確定這件殘片來自哪張家具，更不能認作撒瑪利亞的床。[7]"
+        ]
+      ],
+      "focus": [
+        "6:6",
+        "6:7",
+        "6:12"
+      ],
+      "studyFocus": "席上居首的人為甚麼又排在隊首？",
+      "meditation": "從 1、3、6 節反省，無須先知地名雙關",
+      "faith": "失職與連帶損失，不把所有享受定罪",
+      "devotionalLength": 254,
+      "range": "6"
     }
   },
   "canonical": {
