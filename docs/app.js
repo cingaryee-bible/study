@@ -33,7 +33,7 @@ const vols=[
  ['song','雅歌','SNG','歌',[38]],
  ['ecclesiastes','傳道書','ECC','傳',[40]],
  ['job','約伯記','JOB','伯',[42,44]],
- ['kings2','列王紀下','2KI','王下',[45]],
+ ['kings2','列王紀下','2KI','王下',[45,50]],
  ['amos','阿摩司書','AMO','摩',[46]],
  ['hosea','何西阿書','HOS','何',[47]],
  ['jonah','約拿書','JON','拿',[48]]
@@ -87,7 +87,7 @@ function fullRoute(){
  '<section class="soft atlas">'+row('<h2>'+yearLabels[i]+'</h2>','<b>'+read+' / 365</b>')+
  txt('Day '+(from+1)+'–'+(from+365)+'　·　全程 1,460 日，66 卷')+
  '<div class="bar"><div style="width:'+100*read/365+'%"></div></div>'+
- txt('每卷首次出現時，先用一日讀導論，再按日程讀專題和經文。Day 1–744 提供完整研讀，Day 745 起提供簡明導論、分段經文及默想提示。','muted gap')+
+ txt('每卷首次出現時，先用一日讀導論，再按日程讀專題和經文。Day 1–744 及 Day 766–779 提供完整研讀。其餘日子可讀簡明導論、分段經文及默想提示。','muted gap')+
  '<form id="jump" class="row"><label for="dayNumber">Day</label><input id="dayNumber" type="number" min="1" max="1460" required inputmode="numeric" placeholder="1–1460"><button type="submit" class="btn">前往</button></form></section>'+
  route.segments.map((s,j)=>{
   const start=Math.max(from+1,s.start),end=Math.min(from+365,s.end)
@@ -151,12 +151,12 @@ function readingCard(l){
   content+=section('簡明導論 · '+l.book,txt('全卷 '+books.find(x=>x.name===l.book).chapters+' 章，分 '+passages.length+' 段研讀。明天開始讀'+passages[0].name+'。')+
    '<details><summary>全卷閱讀次序</summary>'+passages.map(entry).join('')+'</details>','soft','books')
  }else if(l.refs.length)content+=section('先讀經文',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join('')+txt('YouVersion · 中文標準譯本（繁體）')+(l.id===10099?txt('本段是馬可福音的長結尾，部分早期抄本在 16:8 結束。請一併閱讀譯本註腳。','gap')+link('https://bible.usccb.org/bible/mark/16','抄本說明（英文） ↗'):'')+(l.id===10098?txt('下一日會另讀長結尾 16:9–20。','gap'):''),'soft','books')
- else if(topic)content+=section('延伸對讀',scripture(topic)+txt('本日為專題，對讀經文不重複計入進度。'),'soft','books')
+ else if(topic)content+=section('延伸對讀',(l.cardParallel?'<div class="stack">'+scripture(topic)+scripture(l.cardParallel)+'</div>':scripture(topic))+txt('本日為專題，對讀經文不重複計入進度。'),'soft','books')
  else if(l.review){
   const [a,b]=l.review
   content+=section(intro?'準備閱讀':'回顧經文',txt('Day '+pad(a)+'–'+pad(b)+'　·　'+l.book,'accent')+'<details><summary>展開本段經文</summary>'+all.slice(a-1,b).filter(x=>x.book===l.book&&x.refs.length).map(entry).join('')+'</details>','soft','books')
  }
- content+=section(intro?'帶着問題出發':'閱讀提示',paras([prompt]))+section('默想與禱告',paras([intro?'主啊，求祢幫助我細心讀，明白接下來的經文。阿們。':'哪一句話讓你停下來？把它放回原來的處境，再想想今天的生活。你想怎樣向上帝回應？'])+btn('edit:'+l.id,icon('pencil')+'寫在手帳','btn gap'),'soft','quiet')
+ content+=section(intro?'帶着問題出發':'閱讀提示',paras([prompt]))+section('默想與禱告',paras([intro?'主啊，求祢幫助我細心讀，明白接下來的經文。阿們。':l.cardReflection||'哪一句話讓你停下來？把它放回原來的處境，再想想今天的生活。你想怎樣向上帝回應？'])+btn('edit:'+l.id,icon('pencil')+'寫在手帳','btn gap'),'soft','quiet')
  return content+(intro?'':introLink(l,'重溫'+l.book+'導論'))+foot(l)
 }
 $('#symbols').innerHTML=art.defs
@@ -345,7 +345,7 @@ function psalmLibrary(){
 function volumeLibrary(v){
  const current=v.items.includes(focus())?focus():v.items.find(l=>!done(l.id))||v.items[0]
  const later=all.filter(l=>l.book===v.name&&!deep(l))
- return `<div class="soft stack"><div class="spread"><div><h2>${v.name}</h2><p class="muted">${v.code==='2KI'?'1–17 章':'全卷'} · 已完成 ${volProgress(v)} 篇</p></div>${btn('offline',newPins[v.pack-4]||v.code==='LEV'&&newPins[7]?'離線管理':'下載研讀','btn')}</div>
+ return `<div class="soft stack"><div class="spread"><div><h2>${v.name}</h2><p class="muted">全卷 · 已完成 ${volProgress(v)} 篇</p></div>${btn('offline',newPins[v.pack-4]||v.code==='LEV'&&newPins[7]?'離線管理':'下載研讀','btn')}</div>
  <div class="bar"><div style="width:${100*v.items.filter(l=>done(l.id)).length/v.items.length}%"></div></div>
  ${btn('read:'+current.id,'Day '+current.day+' · '+current.title+'　›','mark-start')}</div>`+
  v.steps.map((k,i)=>{
@@ -1471,10 +1471,10 @@ registerStudyExtras([
   [["希伯來文逐字對照 · 列王紀下 4:4","https://biblehub.com/text/2_kings/4-4.htm"]]],
  ["repairbox","修殿銀櫃",[10694],"guide694","列王紀下 12:9–15","2KI/12","櫃蓋上的洞",
   "既然經手銀子的人忠信，為甚麼還要兩個人來數銀子？",
-  "殿的破損多年沒有修好。祭司耶何耶大在櫃蓋上鑽孔，守門的祭司把銀子投入櫃中。銀子多了，王的書記和大祭司一起處理，再交給督工支付工匠和材料費。讀到第 15 節說經手人忠信，要留意銀子已經走過哪些人的手。",
+  "到約阿施在位第二十三年，殿裏損壞的地方仍未修好。祭司耶何耶大在櫃蓋上鑽孔，守門的祭司把銀子投入櫃中。銀子多了，王的書記和大祭司一起處理，再交給督工支付工匠和材料費。讀到第 15 節說經手人忠信，要留意銀子已經走過哪些人的手。",
   "從第 10 節讀到第 15 節，哪一步有人數點，哪一步沒有要求交帳？第 13–14 節又怎樣限制這筆銀子的用途？",
   "小圖畫出櫃蓋的孔和銀塊。館藏的蛙形砝碼讓人看到古代量重的工具，經文沒有說修殿時用過這款砝碼。",
-  [["希伯來文逐字對照 · 列王紀下 12:9","https://biblehub.com/text/2_kings/12-9.htm"]]],
+  [["希伯來文及詞形 · 王下 12:9（希伯來本 12:10）","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml"]]],
  ["eastarrow","東窗的箭",[10695],"guide325370","列王紀下 13:14–19","2KI/13","朝東打開的窗",
   "射出窗外的箭和用來打地的箭，哪一次先有解說？",
   "王來到垂死的以利沙面前哭泣。先知按着王的手，叫他從朝東的窗戶射箭，隨即說明這箭關乎上主使以色列戰勝亞蘭。接着王奉命打地，打了三次就停。直到這時，先知才說出次數與戰果的關係。敘述沒有告訴我們王停手時在想甚麼。",
@@ -1627,7 +1627,7 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
- if(l.day>744)return
+ if(l.day>744&&!volume(l))return
  if(l.segment>=42)return companionIds[({'約伯記':'starcat','詩篇':'deercat','列王紀下':'oilcat','阿摩司書':'figcat','何西阿書':'lilycat','約拿書':'sailcat'})[l.book]]
  const kind=({'利未記':'priestcat','民數記':'scoutcat','申命記':'scrollcat','約書亞記':'horncat',
   '歷代志上':'gatecat','列王紀上':l.segment===41?'prophetcat':'craftcat','箴言':'marketcat','雅歌':'vinecat','傳道書':'seedcat',
@@ -1865,7 +1865,7 @@ function unpack(list){
 const validBook=(list,i)=>Array.isArray(list)&&list.length===bookLists[i].length&&list.every((l,j)=>l.id===bookLists[i][j].id)
 function offline(){
  const section=(m,pinned,title,n)=>'<h3>'+title+' · '+n+(m===0?' 段':' 篇')+'</h3>'+btn('pin:'+m,pinned?'移除'+title+'下載':'下載'+title,'primary wide')+txt(pinned?'✓ 已下載':'尚未下載')
- modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏及註釋連結需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',8)+section(4,newPins[0],'詩篇選讀（二）',7)+section(12,newPins[8],'詩篇選讀（三、四）',12)+section(18,newPins[14],'詩篇選讀（五、六）',22)+section(29,newPins[25],'詩篇選讀（七）',10)+vols.map((v,j)=>section(v.pack,newPins[v.pack-4],v.name+(j===2?' 1–16 章':v.code==='2KI'?' 1–17 章':''),bookLists[v.pack].length)+(j===2?section(11,newPins[7],'利未記 17–27 章',12):'')).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
+ modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏及註釋連結需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',8)+section(4,newPins[0],'詩篇選讀（二）',7)+section(12,newPins[8],'詩篇選讀（三、四）',12)+section(18,newPins[14],'詩篇選讀（五、六）',22)+section(29,newPins[25],'詩篇選讀（七）',10)+vols.map((v,j)=>section(v.pack,newPins[v.pack-4],v.name+(j===2?' 1–16 章':''),bookLists[v.pack].length)+(j===2?section(11,newPins[7],'利未記 17–27 章',12):'')).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
 }
 async function pin(iBook){
  const msg=$('#offlineMsg'),files=bookFiles[iBook],enabled=[state.pinned,markPinned,jamesPinned,psalmPinned,...newPins][iBook]
@@ -2020,7 +2020,11 @@ async function init(){
   const response=await fetch(url,{cache:'no-cache'})
   if(!response.ok)throw Error()
   const list=unpack(await response.json())
-  if(!validBook(list,i))throw Error()
+  if(!validBook(list,i)){
+   // A pinned first edition still has only the introduction and chapters 1–17.
+   if(url==='study/kings2.json'&&Array.isArray(list)&&list.length===18&&list.every((l,j)=>l.id===bookLists[i][j].id))return list
+   throw Error()
+  }
   return list
  }))
  data=results.flatMap(r=>r.status==='fulfilled'?r.value:[])

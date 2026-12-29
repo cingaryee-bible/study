@@ -113,7 +113,8 @@ assert(!validBook(src.filter(isPsalmStudy).slice(0,8).reverse(),3))
 assert(psAll.every(l=>psIndex.includes('read:'+l.id+'"')))
 assert(deep(all[174]));assert.equal(lesson(all[174].id).day,175)
 assert(all.slice(0,365).every(d=>deep(d)&&lesson(d.id).sources.length>0))
-assert.equal(all.filter(deep).length,744)
+assert(all.slice(0,744).every(deep))
+assert.equal(all.filter(deep).length,744+src.filter(l=>l.day>=766&&l.day<=779).length)
 const finishedBefore=finishedBooks()
 for(const [i,d] of psalmItems.slice(1,8).entries()){
  const n=[1,2,8,19,29,33,104][i]
