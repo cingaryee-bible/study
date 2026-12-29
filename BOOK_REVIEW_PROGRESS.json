@@ -829,6 +829,13 @@
       "base": "61bffb074abac4ffa2fae5cd0f3010bbcf644171",
       "note": "全卷 32 篇通過。三譯按章重核 25 章 719 個節位和 144 組短語共 432 則。63 道問題按主經文查核。3 種模擬寬度分別驗排版及操作，實圖快取、手帳、圖像放大、前後篇、導論、712↔766、離線最近記錄和 18→32 下載升級通過。16 組測試於審稿分支和另建 main 候選工作樹分別通過。網站版本 00a6dad1029a2c6c。問題索引及審稿歷史留審稿分支。",
       "next": "只發佈已測試的網站及測試檔，再驗正式站。"
+    },
+    {
+      "batch": "C9",
+      "days": [],
+      "base": "3ed85bb2e33a939886020d11d90158e63b301a78",
+      "note": "正式發佈 fe2757744f68d3cec349c08972123f97368650f0，建置 00a6dad1029a2c6c。以 47487f18410e6863e6930c7c02c165ca7d9c3f55 為父提交，僅發布候選版所列網站與測試檔案。正式網域七個檔案逐位元相符，Chromium 手機模式逐篇開啟全部 32 個識別碼，確認篇名、對讀組數、默想與導論按鈕，實按由 779 返回 695。首輪及總審紀錄保留在 editorial-review。本卷已通過全卷總審及上線驗收。其他書卷的譯名提示見 deferredOutsideBook。",
+      "next": "本卷已通過全卷總審及上線驗收。其他書卷的譯名提示見 deferredOutsideBook。"
     }
   ],
   "unresolved": [],
@@ -20538,13 +20545,13 @@
     }
   },
   "completed": true,
-  "published": false,
-  "liveChecked": false,
+  "published": true,
+  "liveChecked": true,
   "testsPassed": true,
   "previousMain": "47487f18410e6863e6930c7c02c165ca7d9c3f55",
-  "status": "accepted",
-  "phase": "C8",
-  "next": "只發佈已測試的網站及測試檔，再驗正式站。",
+  "status": "published",
+  "phase": "C9",
+  "next": "本卷已通過全卷總審及上線驗收。其他書卷的譯名提示見 deferredOutsideBook。",
   "pendingDays": [],
   "pendingRevision": [],
   "pendingAcceptance": [],
@@ -21065,5 +21072,59 @@
       "Chromium 手機模式，非實機。圖片按原網址使用已讀取的實圖快取。部分館藏網頁有流量限制，已對館藏 API、圖片及藏品號。未保證外站日後可用性。",
       "測試用隔離手帳與模擬同步，未存取讀者個人資料。"
     ]
+  },
+  "main": "fe2757744f68d3cec349c08972123f97368650f0",
+  "release": "fe2757744f68d3cec349c08972123f97368650f0",
+  "acceptedHead": "3ed85bb2e33a939886020d11d90158e63b301a78",
+  "liveVerification": {
+    "url": "https://study.cingaryee.com/",
+    "matched": [
+      "docs/app.js",
+      "docs/index.html",
+      "docs/open.html",
+      "docs/route.js",
+      "docs/study/kings2.json",
+      "docs/sw.js",
+      "docs/version.json"
+    ],
+    "days": [
+      766,
+      695,
+      696,
+      697,
+      698,
+      699,
+      700,
+      701,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      708,
+      709,
+      710,
+      711,
+      712,
+      767,
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774,
+      775,
+      776,
+      777,
+      778,
+      779
+    ],
+    "introReturn": [
+      779,
+      695
+    ],
+    "build": "00a6dad1029a2c6c"
   }
 }
