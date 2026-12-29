@@ -1,0 +1,46 @@
+// Regressions in explicit references. Editors still check unstated dependencies,
+// personal application and prompts for which the reader would need a prior day.
+const fs=require('node:fs'), assert=require('node:assert/strict')
+const dir=__dirname+'/../docs/study/'
+const year=fs.readdirSync(dir).filter(f=>f.endsWith('.json'))
+  .flatMap(f=>JSON.parse(fs.readFileSync(dir+f,'utf8'))).filter(x=>x.day<=365).sort((x,y)=>x.day-y.day)
+const code={創:'GEN',出:'EXO',利:'LEV',民:'NUM',申:'DEU',書:'JOS',詩:'PSA',可:'MRK',雅:'JAS',來:'HEB',
+  太:'MAT',路:'LUK',約:'JHN',約壹:'1JN',徒:'ACT',羅:'ROM',撒上:'1SA',撒下:'2SA',王上:'1KI',王下:'2KI'}
+const book=Object.fromEntries(year.map(x=>[x.book,x.readings[0][1].split('/')[0]]))
+const abbrev={...book,...code}
+const ref=new RegExp('('+Object.keys(abbrev).sort((a,b)=>b.length-a.length).join('|')+')?\\s*(\\d+)[:：](\\d+(?:[–－-]\\d+)?(?:、\\d+(?![\\d:：])(?:[–－-]\\d+)?)*)','g')
+function ranges(s){
+ return s.split('、').map(part=>{const [a,b=a]=part.split(/[–－-]/).map(Number);return [a,b]})
+}
+function check(a,q){
+ const why='Day '+a.day+' · '+q
+ const allowed=a.readings.map(([label,path])=>{
+  const part=label.split(/[:：]/)[1]
+  return [path,part?ranges(part):[[1,Infinity]]]
+ })
+ function verify(path,part){
+  for(const [a,b] of ranges(part)){
+   assert.ok(allowed.some(([p,rs])=>path===p&&rs.some(([l,h])=>l<=a&&a<=b&&b<=h)),why+' ('+path+' '+part+')')
+  }
+ }
+ let target=book[a.book]
+ for(const [,name,ch,part] of q.matchAll(ref)){
+  if(name)target=abbrev[name]
+  verify(target+'/'+ch,part)
+ }
+ if(allowed.length===1){
+  for(const [,part] of q.matchAll(/第\s*([0-9、–－和及至到與 -]+)\s*節/g))
+   verify(allowed[0][0],part.replace(/ /g,'').replace(/[和及與]/g,'、').replace(/[至到]/g,'–'))
+ }
+}
+assert.equal(year.length,365)
+let count=0
+for(const [i,a] of year.entries()){
+ assert.equal(a.day,i+1)
+ assert(a.questions?.length)
+ for(const q of a.questions){check(a,q);count++}
+}
+assert.throws(()=>check(year[8],'比較創 2:1–3 和出 39:32 至 40:33。'),/Day 9 /)
+assert.throws(()=>check(year[8],'先讀創 2:4。'),/Day 9 /)
+assert.throws(()=>check(year[36],'把第 4 節和第 32 節放在一起。'),/Day 37 /)
+console.log('PASS: year 1, '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')
