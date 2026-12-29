@@ -59,6 +59,7 @@
     598,
     599,
     600,
+    601,
     602,
     603,
     604
@@ -85,7 +86,72 @@
     "601": "分清 5:1 兩種受邀者、5:7–8 找到的主客和囑咐的變奏。以 4:7、5:16 整個人的詞尾，對照當面讚美與向旁人述說。",
     "603": "接 6:13 舞步、5:16 的口及 6:11 的園子。分清 7:9 譯者的分角與末行底本。加入門口的三譯差異。補上兩個帶人稱詞尾的「口」。尚未成行的邀請保留未來語氣。"
   },
-  "acceptance": {},
+  "acceptance": {
+    "base": "6aac14cb4929f5b3ebff0ae1a5ce80c34233f092",
+    "reviewedCommit": "f51cf095767fa93e508b272a63e1522651e15016",
+    "build": "659bf58b8582609e",
+    "days": [
+      596,
+      597,
+      598,
+      599,
+      600,
+      601,
+      602,
+      603,
+      604
+    ],
+    "adjacent": [
+      595,
+      605
+    ],
+    "verses": 117,
+    "translations": [
+      "CSBT",
+      "RCUV",
+      "CNV"
+    ],
+    "compareGroups": 30,
+    "matchedPhrases": 90,
+    "sourceEntries": 136,
+    "uniqueURLs": 74,
+    "uniqueImages": 8,
+    "devotionalCharacters": [
+      254,
+      253,
+      256,
+      259,
+      256,
+      257,
+      259,
+      250,
+      257
+    ],
+    "browser": "Chromium 手機模擬，320、390 像素。館藏原圖本機重播。",
+    "tests": [
+      "node release.cjs",
+      "test/*.cjs 14/14",
+      "node tools/review.cjs",
+      "1,460 日逐欄比對，只有第 596 日標題與預計分鐘數改變",
+      "兩種闊度逐篇讀取、全部註釋、三譯、圖片、摺疊、放大、目錄、前後日、導論、筆記、open.html、離線重開"
+    ],
+    "upgrade": {
+      "fromBuild": "9266013645aa07a5",
+      "toBuild": "659bf58b8582609e",
+      "syntheticJournal": true,
+      "progress": 9,
+      "notes": 2,
+      "stars": 2,
+      "prizes": [
+        34,
+        163,
+        173,
+        174
+      ],
+      "collectionDatesPreserved": true,
+      "offline": true
+    }
+  },
   "repetition": [
     "596、604 唯一重圖為金印戒，首看王名，末看磨痕，保留並分寫圖說。598、603、604 與旅伴道具分別聚焦果期、邀請與佩印。",
     "596、597 重提人稱，改由讀法轉向金飾。599、601、604 的找到與誓語保留，第三次看誰代傳。",
@@ -186,6 +252,22 @@
       ],
       "build": "659bf58b8582609e",
       "parent": "479aaf63714fe1cb9f0b88d9879b668419e94c77"
+    },
+    {
+      "stage": "C3",
+      "days": [
+        596,
+        597,
+        598,
+        599,
+        600,
+        601,
+        602,
+        603,
+        604
+      ],
+      "build": "659bf58b8582609e",
+      "parent": "f51cf095767fa93e508b272a63e1522651e15016"
     }
   ],
   "unresolved": [],
@@ -18065,20 +18147,18 @@
       "liveImages": 26
     }
   },
-  "completed": false,
+  "completed": true,
   "published": false,
   "liveChecked": false,
-  "testsPassed": false,
+  "testsPassed": true,
   "phase": "C",
-  "next": "C3 全卷驗收，檢查由原網站升級、保留讀者資料及日序後才決定是否可發佈。",
+  "next": "只整合已驗收的七個網站檔案至 main，核對 Pages 及正式站九篇。",
   "pendingDays": [],
   "pendingRevision": [],
-  "pendingAcceptance": [
-    601
-  ],
+  "pendingAcceptance": [],
   "build": "659bf58b8582609e",
-  "contentAccepted": false,
-  "readyToPublish": false,
+  "contentAccepted": true,
+  "readyToPublish": true,
   "compareGroups": 30,
   "testedWidths": [
     320,
@@ -18096,5 +18176,10 @@
     602,
     603,
     604
+  ],
+  "preservedQuestions": [
+    "題署、成書和統一情節無法單憑王名確定。",
+    "1:4、3:6、5:1、6:10–13、7:9 和 8:5 的聲音及轉換保留不同可能。",
+    "3:10 轎內的愛或皮革、6:12 戰車的句法、8:2 教導者、8:6 神名和 8:10 的他均有解釋界限。"
   ]
 }
