@@ -441,7 +441,7 @@
       "day": 3,
       "range": "1:1–5",
       "kind": "逐段研讀",
-      "revision": 9,
+      "revision": 10,
       "passage": "創 1:1–5",
       "focus": [
         "1:1–5"
@@ -649,7 +649,8 @@
           "explanation": "三譯都在節末寫「第一日」。希伯來文兩處用的都是 יוֹם。先用這個字稱呼光，跟夜相對。再讀完「有晚上，有早晨」，同一個字已把夜也包括在內。中文分開譯，意思清楚了，重複的聲音卻不容易聽見。[6][9]"
         }
       ],
-      "canonicalReading": "在創 1 黑暗得名為夜。約 1 借開頭重讀光與生命，避免等同道德黑暗。"
+      "canonicalReading": "在創 1 黑暗得名為夜。約 1 借開頭重讀光與生命，避免等同道德黑暗。",
+      "studyFocus": "上帝給黑暗起了甚麼名字？"
     },
     "4": {
       "id": 4,
@@ -657,7 +658,7 @@
       "day": 4,
       "range": "1:6–13",
       "kind": "逐段研讀",
-      "revision": 7,
+      "revision": 8,
       "passage": "創 1:6–13",
       "focus": [
         "1:6–8、11–12"
@@ -809,7 +810,8 @@
           "explanation": "第 11 節的破折號和「就是」都提示我們，接下來的草木是「植物」的例子。《新譯本》用頓號把「青草」跟蔬菜、樹木並列。希伯來文第一個名詞的範圍，影響了我們怎樣數算地長出的東西。試按這兩種分法再讀第 12 節。[4][5]"
         }
       ],
-      "canonicalReading": "第 10 節地海已好，第 12 節再肯定植物，洪水的反向呼應留給第 21 日。"
+      "canonicalReading": "第 10 節地海已好，第 12 節再肯定植物，洪水的反向呼應留給第 21 日。",
+      "studyFocus": "乾地露出來以後，還有甚麼好？"
     },
     "5": {
       "id": 5,
@@ -817,7 +819,7 @@
       "day": 5,
       "range": "1:14–19",
       "kind": "逐段研讀",
-      "revision": 8,
+      "revision": 9,
       "passage": "創 1:14–19",
       "focus": [
         "1:14–18"
@@ -986,7 +988,8 @@
           "explanation": "表中是第 17 節。回看第 14、15、17 節，希伯來文三次用 רָקִיעַ。《和合本修訂版》依次譯作「天上」「天空」「天空」。《中文標準譯本》和《新譯本》三次都保留「穹蒼」，讀者一眼就能認出，第二日分開水的地方，到了第四日又有了新的用途。[2][4]"
         }
       ],
-      "canonicalReading": "光體有受託的職分。詩 148 邀日月讚美，利 23 定日期，未教推算。"
+      "canonicalReading": "光體有受託的職分。詩 148 邀日月讚美，利 23 定日期，未教推算。",
+      "studyFocus": "光體有甚麼權柄？"
     },
     "6": {
       "id": 6,
@@ -1364,7 +1367,7 @@
       "day": 8,
       "range": "2:1–3",
       "kind": "逐段研讀",
-      "revision": 8,
+      "revision": 9,
       "passage": "創 2:1–3",
       "focus": [
         "2:1–3"
@@ -1539,7 +1542,8 @@
           "explanation": "《中文標準譯本》和《和合本修訂版》用「到」和「已經」，容易讓人想到進入第七日時工作已經做妥。《新譯本》直接把第七日與完成並列。三譯全節都寫了兩次第七日，希臘文古譯第一處的日數卻是第六日。要分清譯法和底本的差別。[3][5][8]"
         }
       ],
-      "canonicalReading": "蒙福的是一日。曠野的誡命連着供應，並非收入保證。"
+      "canonicalReading": "蒙福的是一日。曠野的誡命連着供應，並非收入保證。",
+      "studyFocus": "「因為」後面，為甚麼又說一次？"
     },
     "9": {
       "id": 9,
@@ -1547,7 +1551,7 @@
       "day": 9,
       "range": "創世記 1:1–31、創世記 2:1–3",
       "kind": "整合研讀",
-      "revision": 8,
+      "revision": 9,
       "passage": "創 1:1–2:3",
       "focus": [
         "1:25、29–31"
@@ -1591,7 +1595,7 @@
         "1:29 上帝向人說話，1:31 敘述者邀讀者觀看全局，動物的口糧在兩者之間。",
         "工作完成後時間蒙福，會幕段落的受福者與先後次序有別。",
         "1:30 承前省略賜予的動詞，與上節同以作食物標明用途。",
-        "出 39:32 交件前及 40:33 立幕後的完成把祝福夾在中間。"
+        "創 2:1–3 把完成、歇工、賜福和分別為聖連起來，沒有交代第七日長度。"
       ],
       "connections": [
         [
@@ -1629,7 +1633,10 @@
         {
           "number": 1,
           "label": "Joseph Scrivner · Commentary on Genesis 1:1—2:4a，古代近東的天地圖景及兩組三日",
-          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/the-holy-trinity/commentary-on-genesis-11-31-21-4a"
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/the-holy-trinity/commentary-on-genesis-11-31-21-4a",
+          "details": [
+            "學術註釋"
+          ]
         },
         {
           "number": 2,
@@ -1644,57 +1651,50 @@
         {
           "number": 4,
           "label": "Open Scriptures · Westminster Leningrad Codex，創世記原文與詞形",
-          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml"
+          "url": "https://github.com/openscriptures/morphhb/blob/master/wlc/Gen.xml",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 5,
           "label": "NET Bible · 創 1:29–31，指示讀者留意眼前事物的 הִנֵּה",
-          "url": "https://www.biblegateway.com/passage/?search=Genesis+1&version=NET"
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+1&version=NET",
+          "details": [
+            "翻譯註釋"
+          ]
         },
         {
           "number": 6,
           "label": "大都會藝術博物館 · Model of a Man Plowing，鉤形犁的用途與牛隻的來源",
-          "url": "https://www.metmuseum.org/art/collection/search/544255"
+          "url": "https://www.metmuseum.org/art/collection/search/544255",
+          "details": [
+            "館藏解說"
+          ]
         },
         {
           "number": 7,
           "label": "Bible Hub · 創 1:29，看哪、種子與賜予",
-          "url": "https://biblehub.com/text/genesis/1-29.htm"
+          "url": "https://biblehub.com/text/genesis/1-29.htm",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 8,
           "label": "Bible Hub · 出 39:43，摩西查看、看哪與祝福",
-          "url": "https://biblehub.com/text/exodus/39-43.htm"
+          "url": "https://biblehub.com/text/exodus/39-43.htm",
+          "details": [
+            "原文工具"
+          ]
         },
         {
           "number": 9,
-          "label": "Bible Hub · 出 40:33，完成工作",
-          "url": "https://biblehub.com/text/exodus/40-33.htm"
-        },
-        {
-          "number": 10,
-          "label": "《中文標準譯本》出埃及記第 39 章，查驗會幕物件",
-          "url": "https://www.bible.com/bible/312/EXO.39.CSBT"
-        },
-        {
-          "number": 11,
-          "label": "《中文標準譯本》出埃及記第 40 章，立起帳幕",
-          "url": "https://www.bible.com/bible/312/EXO.40.CSBT"
-        },
-        {
-          "number": 12,
           "label": "Bible Hub · 創 1:30，承接上節賜糧的動詞",
-          "url": "https://biblehub.com/text/genesis/1-30.htm"
-        },
-        {
-          "number": 13,
-          "label": "Bible Hub · 出 39:32，會幕的工程完成",
-          "url": "https://biblehub.com/text/exodus/39-32.htm"
-        },
-        {
-          "number": 14,
-          "label": "Arie C. Leder · Reading Exodus to Learn and Learning to Read Exodus，頁 18–19",
-          "url": "https://biblicalelearning.org/wp-content/uploads/2022/01/Leder-ExodusLearning-CTJ.htm"
+          "url": "https://biblehub.com/text/genesis/1-30.htm",
+          "details": [
+            "原文工具"
+          ]
         }
       ],
       "translations": {
@@ -1731,7 +1731,7 @@
             "**看哪**，我把",
             "**看哪**！我把"
           ],
-          "explanation": "三譯都讓我們聽見上帝招呼人看祂所賜的食物。第 30 節在希伯來文沒有重複「我賜給」，動物的食物接續上一節同一份賜予。[7][12]"
+          "explanation": "三譯都讓我們聽見上帝招呼人看祂所賜的食物。第 30 節在希伯來文沒有重複「我賜給」，動物的食物接續上一節同一份賜予。[7][9]"
         },
         {
           "ref": "1:31",
@@ -1744,7 +1744,8 @@
           "explanation": "《中文標準譯本》和《和合本修訂版》保留第二聲「看哪」，這次由敘述者帶讀者一起看。《新譯本》用「很」加強語氣。三譯都說到「一切」，眼光已經從地上的動物移到上帝所造的全部。[2][4][5]"
         }
       ],
-      "canonicalReading": "種子從受造物成了食物，兩次看哪的聲音與會幕兩次完工有別。"
+      "canonicalReading": "種子從受造物成了食物，兩次看哪的聲音與會幕兩次完工有別。",
+      "studyFocus": "第七日，在兩欄的哪一邊？"
     },
     "10": {
       "id": 10,
@@ -3997,7 +3998,7 @@
       "day": 20,
       "range": "6:13–22",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "passage": "創 6:13–22",
       "focus": [
         "6:14–16",
@@ -4168,7 +4169,8 @@
           "explanation": "《中文標準譯本》保留「我的」。三本都用單數的「你」。先記住這位聽眾，到了第 9 章再看誰一起聽、誰也在約裏。[1][2][3]"
         }
       ],
-      "canonicalReading": "上帝約的對象與挪亞照料的生命。"
+      "canonicalReading": "上帝約的對象與挪亞照料的生命。",
+      "studyFocus": "有門、有三層，還要預備甚麼？"
     },
     "21": {
       "id": 21,
@@ -4892,7 +4894,7 @@
       "day": 25,
       "range": "10",
       "kind": "逐段研讀",
-      "revision": 7,
+      "revision": 8,
       "passage": "創 10:1–32",
       "focus": [
         "10:4–6",
@@ -5079,7 +5081,8 @@
           "explanation": "「加沙」和「迦薩」所指相同。即使不熟悉這些地方，也可以先找相同的起點和方向。[1]"
         }
       ],
-      "canonicalReading": "族群和城邑同列。"
+      "canonicalReading": "族群和城邑同列。",
+      "studyFocus": "把一座城放進一句話裏"
     },
     "26": {
       "id": 26,
@@ -15363,7 +15366,7 @@
       "day": 119,
       "range": "創世記 32:24–32、創世記 33:1–11、創世記 34:25–31、創世記 35:27–29",
       "kind": "整合研讀",
-      "revision": 8,
+      "revision": 9,
       "passage": "創 32:24–32、33:1–11、34:25–31、35:27–29",
       "focus": [
         "32:30",
@@ -15686,7 +15689,8 @@
           "explanation": "三本同樣先提哥哥。對照 25:9 另一次安葬，兩位兒子的排行和承受應許的次序有甚麼不同？[1][22]"
         }
       ],
-      "canonicalReading": "聽誰的聲音，誰的孩子在名單裏一閃而過？"
+      "canonicalReading": "聽誰的聲音，誰的孩子在名單裏一閃而過？",
+      "studyFocus": "兩兄弟同心，就一定是好事嗎？"
     },
     "71": {
       "id": 71,
@@ -22482,7 +22486,7 @@
       "book": "創世記",
       "kind": "書卷總結",
       "range": "創世記 1:26–31、創世記 9:8–17、創世記 11:27–32、創世記 12:1–9、創世記 47:19–27、創世記 50:15–26、出埃及記 13:19",
-      "revision": 8,
+      "revision": 9,
       "day": 155,
       "passage": "創 1:26–31，9:8–17，11:27–32，12:1–9，47:19–27，50:15–26，出 13:19",
       "focus": [
@@ -22882,7 +22886,8 @@
           "path": "EXO/13"
         }
       ],
-      "canonicalReading": "種子、聆聽和帶上骸骨的應許。"
+      "canonicalReading": "種子、聆聽和帶上骸骨的應許。",
+      "studyFocus": "三個問題，最後留在一副棺木旁"
     },
     "10029": {
       "id": 10029,
@@ -28982,7 +28987,7 @@
       "day": 87,
       "book": "馬可福音",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "11:1–11",
       "passage": "可 11:1–11",
       "focus": [
@@ -29259,7 +29264,8 @@
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/MRK.11.CNV"
         ]
-      }
+      },
+      "studyFocus": "眾人走在前後，誰留下來看？"
     },
     "10087": {
       "id": 10087,
@@ -34215,7 +34221,7 @@
       "day": 75,
       "book": "詩篇",
       "kind": "詩歌研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "2",
       "passage": "詩篇 2",
       "focus": [
@@ -34600,14 +34606,15 @@
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/PSA.2.CNV"
         ]
-      }
+      },
+      "studyFocus": "向王發出的最後一道邀請"
     },
     "10075": {
       "id": 10075,
       "day": 76,
       "book": "詩篇",
       "kind": "詩歌研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "8",
       "passage": "詩篇 8",
       "focus": [
@@ -34944,7 +34951,8 @@
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/PSA.8.CNV"
         ]
-      }
+      },
+      "studyFocus": "從祢的指頭，讀到人的腳下"
     },
     "10076": {
       "id": 10076,
@@ -40673,7 +40681,7 @@
       "range": "2:14–26",
       "passage": "雅 2:14–26",
       "kind": "逐段研讀",
-      "revision": 7,
+      "revision": 8,
       "focus": [
         "2:14",
         "2:16",
@@ -41014,7 +41022,8 @@
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/JAS.2.CNV"
         ]
-      }
+      },
+      "studyFocus": "一個人說自己有信心，誰聽得見？"
     },
     "10124": {
       "id": 10124,
@@ -41289,7 +41298,7 @@
       "range": "3:13–18",
       "passage": "雅 3:13–18",
       "kind": "逐段研讀",
-      "revision": 7,
+      "revision": 8,
       "focus": [
         "3:13",
         "3:14",
@@ -41533,7 +41542,8 @@
         "CNV": [
           "https://www.bible.com/zh-TW/bible/40/JAS.3.CNV"
         ]
-      }
+      },
+      "studyFocus": "從果子往回看，誰在撒種？"
     },
     "10126": {
       "id": 10126,
@@ -43075,7 +43085,7 @@
       "day": 289,
       "book": "詩篇",
       "kind": "詩歌研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "91",
       "passage": "詩篇 91",
       "focus": [
@@ -43474,7 +43484,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/PSA.91.CNV"
         ]
-      }
+      },
+      "studyFocus": "上帝說「與他同在」的時候，那人在哪裏？"
     },
     "10287": {
       "id": 10287,
@@ -44221,7 +44232,7 @@
       "day": 292,
       "book": "詩篇",
       "kind": "詩歌研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "95",
       "passage": "詩篇 95",
       "focus": [
@@ -44554,7 +44565,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/PSA.95.CNV"
         ]
-      }
+      },
+      "studyFocus": "聽見「今日」的，到底是哪一代？"
     },
     "10290": {
       "id": 10290,
@@ -46401,7 +46413,7 @@
       "day": 332,
       "book": "詩篇",
       "kind": "詩歌研讀",
-      "revision": 8,
+      "revision": 9,
       "range": "119:153–176",
       "passage": "詩篇 119:153–176",
       "focus": [
@@ -46709,7 +46721,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/PSA.119.CNV"
         ]
-      }
+      },
+      "studyFocus": "記得誡命，怎會仍然迷路？"
     },
     "10155": {
       "id": 10155,
@@ -52543,7 +52556,7 @@
       "book": "出埃及記",
       "day": 173,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "15:22–27",
       "focus": [
         "15:22",
@@ -52805,14 +52818,15 @@
       "canonicalReading": "瑪拉先得水，再聽命。",
       "followUp": [
         "第 182、306、1269 日核試驗、站名及問答。"
-      ]
+      ],
+      "studyFocus": "水變甜以後，誰還記得苦？"
     },
     "10173": {
       "id": 10173,
       "book": "出埃及記",
       "day": 174,
       "kind": "整合研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "出埃及記 1:8–14、出埃及記 2:1–10、出埃及記 3:7–12、出埃及記 5:15–23、出埃及記 12:26–30、出埃及記 14:30–31、出埃及記 15:20–26",
       "focus": [
         "1:10",
@@ -53174,14 +53188,15 @@
       "canonicalReading": "重拾第 156 日導論，工頭的控訴由誰聽見？",
       "followUp": [
         "第 175 日已接，181、195、224 日再核。"
-      ]
+      ],
+      "studyFocus": "兩次求神察看，相隔多遠？"
     },
     "10181": {
       "id": 10181,
       "book": "出埃及記",
       "day": 182,
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "16:1–21",
       "focus": [
         "16:3",
@@ -53515,14 +53530,15 @@
       "canonicalReading": "從眾生有糧到每個帳棚按人數收集，以量過之後有沒有缺乏為準。",
       "followUp": [
         "第 409、1110、1223、1254 日回到原書。"
-      ]
+      ],
+      "studyFocus": "量過以後，為何還要等到早晨？"
     },
     "10182": {
       "id": 10182,
       "book": "出埃及記",
       "day": 183,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "16:22–36",
       "focus": [
         "16:22",
@@ -53874,14 +53890,15 @@
       "canonicalReading": "三次保存指令各有時限。第七日沒有可撿的食物，家裏卻有足夠的糧。",
       "followUp": [
         "第 187、246、354、580、809 日分場景覆核。"
-      ]
+      ],
+      "studyFocus": "兩份要留下的嗎哪"
     },
     "10183": {
       "id": 10183,
       "book": "出埃及記",
       "day": 184,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "17",
       "focus": [
         "17:1",
@@ -54265,14 +54282,15 @@
       "canonicalReading": "擊石前上帝說站在磐石那裏，舉手前摩西說要站在山頂。手重之後有人讓他坐下。",
       "followUp": [
         "第 202、287、292、341、431、1236 日再查。"
-      ]
+      ],
+      "studyFocus": "甚麼要記下來，甚麼要塗去？"
     },
     "10184": {
       "id": 10184,
       "book": "出埃及記",
       "day": 185,
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "18",
       "focus": [
         "18:1",
@@ -54565,14 +54583,15 @@
       "canonicalReading": "從摩西坐着到百姓站一整天，分擔要顧及聽訟公義。",
       "followUp": [
         "第 280、311、821、1161 日從各處困難讀起。"
-      ]
+      ],
+      "studyFocus": "若摩西坐足一天，百姓要站多久？"
     },
     "10185": {
       "id": 10185,
       "book": "出埃及記",
       "day": 186,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "19",
       "focus": [
         "19:4",
@@ -54903,14 +54922,15 @@
       "canonicalReading": "拯救在先，守約的條件仍須讀完。來到神面前與山下界限並存。",
       "followUp": [
         "第 254、348、967、1391、1421 日核後文。"
-      ]
+      ],
+      "studyFocus": "山腳下，誰聽見誰說話？"
     },
     "10186": {
       "id": 10186,
       "book": "出埃及記",
       "day": 187,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "20:1–17",
       "focus": [
         "20:2",
@@ -55289,14 +55309,15 @@
       "canonicalReading": "從前為奴的聽者有權決定別人的時間。十誡末尾重提鄰舍的家。",
       "followUp": [
         "第 193、216、218、259、315、340、502、1123、1296 日覆讀。"
-      ]
+      ],
+      "studyFocus": "聽見「你」的人，家中還有誰？"
     },
     "10187": {
       "id": 10187,
       "book": "出埃及記",
       "day": 188,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "20:18–26",
       "focus": [
         "20:18",
@@ -55575,7 +55596,8 @@
       "canonicalReading": "百姓站得遠仍承諾聆聽，神要來到人那裏賜福。",
       "followUp": [
         "第 254、314、315 日辨當時聽者。"
-      ]
+      ],
+      "studyFocus": "摩西走近了，神又說誰要來？"
     },
     "10188": {
       "id": 10188,
@@ -56334,7 +56356,7 @@
       "book": "出埃及記",
       "day": 191,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "23:1–19",
       "focus": [
         "23:3",
@@ -56670,14 +56692,15 @@
       "canonicalReading": "司法不偏私不等於路上可以袖手。曾寄居的記憶延伸至誰可歇息。",
       "followUp": [
         "第 215、218、263、324、338、408 日再核。"
-      ]
+      ],
+      "studyFocus": "法庭上不能偏袒，路邊能否走開？"
     },
     "10191": {
       "id": 10191,
       "book": "出埃及記",
       "day": 192,
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "23:20–33",
       "focus": [
         "23:20",
@@ -57056,14 +57079,15 @@
       "canonicalReading": "出發時的保護和抵達時的驅逐並讀，不能從群體應許反推喪子者的信仰。",
       "followUp": [
         "第 217、317、361、366、368、369 日回查。"
-      ]
+      ],
+      "studyFocus": "一句「漸漸」，讓誰有時間？"
     },
     "10192": {
       "id": 10192,
       "book": "出埃及記",
       "day": 193,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "24",
       "focus": [
         "24:3",
@@ -57446,14 +57470,15 @@
       "canonicalReading": "兩次灑血之間有宣讀與回應，神顯現、雲火與同席都在場。",
       "followUp": [
         "第 217、247、542、881、1142、1238 日逐處接讀。"
-      ]
+      ],
+      "studyFocus": "血留在盆裏時，百姓聽見了甚麼？"
     },
     "10193": {
       "id": 10193,
       "book": "出埃及記",
       "day": 194,
       "kind": "歷史文化專題",
-      "revision": 6,
+      "revision": 7,
       "range": "出埃及記 20:1–6、出埃及記 19:3–8、出埃及記 24:3–8",
       "focus": [
         "20:2",
@@ -57785,14 +57810,15 @@
       "canonicalReading": "兩份條約提及埃及的用意和仇敵句式的主語有別。",
       "followUp": [
         "第 347、369 日核公開宣讀和選擇事奉。"
-      ]
+      ],
+      "studyFocus": "同一段往事，先由誰說出來？"
     },
     "10194": {
       "id": 10194,
       "book": "出埃及記",
       "day": 195,
       "kind": "整合研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "出埃及記 16:14–21、出埃及記 24:3–11、出埃及記 17:10–12、出埃及記 18:12–23、出埃及記 19:3–8、出埃及記 22:21–27、出埃及記 23:1–12",
       "focus": [
         "16:18",
@@ -58321,14 +58347,15 @@
       "canonicalReading": "導論三問連回呼聲、停工及神住在誰中間。兩個日落要作不同決定。",
       "followUp": [
         "第 201、209、224 日回手帳。詩 81 全篇第 979 日。"
-      ]
+      ],
+      "studyFocus": "一雙手怎樣才算盡了責任？"
     },
     "10208": {
       "id": 10208,
       "book": "出埃及記",
       "day": 209,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "25",
       "focus": [
         "25:2",
@@ -58731,14 +58758,15 @@
       "canonicalReading": "住在人中間與向摩西說話。法版、櫃蓋、供桌、燈臺分辨器物和用途。",
       "followUp": [
         "第 210–212、221、224、241、245、246、276 日再查。"
-      ]
+      ],
+      "studyFocus": "櫃子裏面，櫃蓋上面"
     },
     "10209": {
       "id": 10209,
       "book": "出埃及記",
       "day": 210,
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "26",
       "focus": [
         "26:6",
@@ -59070,14 +59098,15 @@
       "canonicalReading": "接合的布下仍有內外。讀出 26 的櫃與來 6 的指望，分辨方向和主語。",
       "followUp": [
         "第 220、224、241、246、249 日另查。"
-      ]
+      ],
+      "studyFocus": "連成一個，又分成兩處"
     },
     "10210": {
       "id": 10210,
       "book": "出埃及記",
       "day": 211,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "27",
       "focus": [
         "27:2",
@@ -59339,14 +59368,15 @@
       "canonicalReading": "祭壇有灰要收，燈臺造好還需要油。百姓和祭司各有職責。",
       "followUp": [
         "第 222、264、277 日回查。"
-      ]
+      ],
+      "studyFocus": "量完院子，還有一夜的工夫"
     },
     "10211": {
       "id": 10211,
       "book": "出埃及記",
       "day": 212,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "28",
       "focus": [
         "28:3",
@@ -59647,7 +59677,8 @@
       "canonicalReading": "帶名字、決斷、擔當罪孽要看受詞和目的。",
       "followUp": [
         "第 223、233、241、300 日查胸袋和求問。"
-      ]
+      ],
+      "studyFocus": "誰的名字要帶到耶和華面前？"
     },
     "10212": {
       "id": 10212,
@@ -59978,7 +60009,7 @@
       "book": "出埃及記",
       "day": 214,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "30",
       "focus": [
         "30:6",
@@ -60334,7 +60365,8 @@
       "canonicalReading": "贖價由各人交，為百姓作紀念。甘心禮物與數點時定額有別。",
       "followUp": [
         "第 222、241、270、284、521、529、566 日回查。"
-      ]
+      ],
+      "studyFocus": "數點完了，誰還在神面前被記念？"
     },
     "10214": {
       "id": 10214,
@@ -60670,7 +60702,7 @@
       "book": "出埃及記",
       "day": 216,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "32",
       "focus": [
         "32:1",
@@ -60999,7 +61031,8 @@
       "canonicalReading": "牛犢的製作者和領出埃及者均被重新講述。摩西在場代求也當面追究。",
       "followUp": [
         "第 224、317、319、633、732、1163、1236 日回查。"
-      ]
+      ],
+      "studyFocus": "亞倫省去了哪幾個動作？"
     },
     "10216": {
       "id": 10216,
@@ -61357,7 +61390,7 @@
       "book": "出埃及記",
       "day": 218,
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "34",
       "focus": [
         "34:1",
@@ -61714,14 +61747,15 @@
       "canonicalReading": "神所宣告的慈愛和信實容許再求同行。赦免、追討與重新守約並存。",
       "followUp": [
         "第 319、320、743、923、1249 日回查。"
-      ]
+      ],
+      "studyFocus": "摩西的臉發光，眾人先做了甚麼？"
     },
     "10218": {
       "id": 10218,
       "book": "出埃及記",
       "day": 219,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "35",
       "focus": [
         "35:1",
@@ -62058,14 +62092,15 @@
       "canonicalReading": "會眾先散去，再帶來。紡線的婦女和受教導恩賜的人都在工作。",
       "followUp": [
         "第 220–224、1166、1254 日回查。"
-      ]
+      ],
+      "studyFocus": "從心裏願意，到親手紡成"
     },
     "10219": {
       "id": 10219,
       "book": "出埃及記",
       "day": 220,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "36",
       "focus": [
         "36:2",
@@ -62409,14 +62444,15 @@
       "canonicalReading": "報告有餘後停止備料，按原有尺寸繼續做工。",
       "followUp": [
         "第 278 日再讀雲彩。第 467 日看重圖的分工。"
-      ]
+      ],
+      "studyFocus": "甚麼時候才算夠？"
     },
     "10220": {
       "id": 10220,
       "book": "出埃及記",
       "day": 221,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "37",
       "focus": [
         "37:4",
@@ -62731,7 +62767,8 @@
       "canonicalReading": "由完工到相會仍有距離。",
       "followUp": [
         "第 246、276 日回核座與聲音。"
-      ]
+      ],
+      "studyFocus": "兩張臉，兩個方向"
     },
     "10221": {
       "id": 10221,
@@ -63120,7 +63157,7 @@
       "book": "出埃及記",
       "day": 223,
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "39",
       "focus": [
         "39:3",
@@ -63367,6 +63404,22 @@
           "details": [
             "原文對照"
           ]
+        },
+        {
+          "number": 21,
+          "label": "Bible Hub · 出 39:32，會幕的工程完成",
+          "url": "https://biblehub.com/text/exodus/39-32.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 22,
+          "label": "Arie C. Leder · Reading Exodus to Learn and Learning to Read Exodus，頁 18–19",
+          "url": "https://biblicalelearning.org/wp-content/uploads/2022/01/Leder-ExodusLearning-CTJ.htm",
+          "details": [
+            "學術研究"
+          ]
         }
       ],
       "translations": {
@@ -63476,14 +63529,15 @@
       "canonicalReading": "製衣、交工、察看和祝福分清主語，對照摔版。",
       "followUp": [
         "第 233 日看穿戴次序。第 304 日檢查重圖。"
-      ]
+      ],
+      "studyFocus": "已經完工，為甚麼還要逐件送來？"
     },
     "10223": {
       "id": 10223,
       "book": "出埃及記",
       "day": 224,
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "40",
       "focus": [
         "40:17",
@@ -63885,6 +63939,22 @@
           "details": [
             "經文對讀"
           ]
+        },
+        {
+          "number": 39,
+          "label": "Bible Hub · 出 40:33，完成工作",
+          "url": "https://biblehub.com/text/exodus/40-33.htm",
+          "details": [
+            "原文工具"
+          ]
+        },
+        {
+          "number": 40,
+          "label": "Arie C. Leder · Reading Exodus to Learn and Learning to Read Exodus，頁 18–19",
+          "url": "https://biblicalelearning.org/wp-content/uploads/2022/01/Leder-ExodusLearning-CTJ.htm",
+          "details": [
+            "學術研究"
+          ]
         }
       ],
       "translations": {
@@ -64004,7 +64074,8 @@
       "canonicalReading": "回收導論三問，摩西不能進去，全家仍能看見。",
       "followUp": [
         "第 234、278、580、809、811 日覆讀。"
-      ]
+      ],
+      "studyFocus": "院門掛好了，誰能進去？"
     },
     "10195": {
       "id": 10195,
@@ -71570,7 +71641,7 @@
       "book": "希伯來書",
       "day": 249,
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "10:19–39",
       "focus": [
         "10:19",
@@ -72061,7 +72132,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/HEB.10.CNV"
         ]
-      }
+      },
+      "studyFocus": "誰在勸誰不要退後？"
     },
     "10248": {
       "id": 10248,
@@ -72470,7 +72542,7 @@
       "book": "希伯來書",
       "day": 251,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "11:17–31",
       "focus": [
         "11:17",
@@ -72962,7 +73034,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/HEB.11.CNV"
         ]
-      }
+      },
+      "studyFocus": "約瑟未能同行，為甚麼仍在隊伍裏？"
     },
     "10250": {
       "id": 10250,
@@ -75896,7 +75969,7 @@
       "day": 227,
       "book": "利未記",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "2",
       "focus": [
         "2:1",
@@ -76231,7 +76304,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/LEV.2.CNV"
         ]
-      }
+      },
+      "studyFocus": "一把以外，還有誰的一份？"
     },
     "10226": {
       "id": 10226,
@@ -76941,7 +77015,7 @@
       "day": 230,
       "book": "利未記",
       "kind": "逐段研讀",
-      "revision": 8,
+      "revision": 9,
       "range": "5",
       "focus": [
         "5:1",
@@ -77340,7 +77414,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/LEV.5.CNV"
         ]
-      }
+      },
+      "studyFocus": "先讓帶細麵的人回家"
     },
     "10229": {
       "id": 10229,
@@ -78515,7 +78590,7 @@
       "day": 234,
       "book": "利未記",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "9",
       "focus": [
         "9:6",
@@ -78880,7 +78955,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/LEV.9.CNV"
         ]
-      }
+      },
+      "studyFocus": "門口的兩次祝福"
     },
     "10233": {
       "id": 10233,
@@ -79219,7 +79295,7 @@
       "day": 236,
       "book": "利未記",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "11",
       "focus": [
         "11:3",
@@ -79646,14 +79722,15 @@
         "CNV": [
           "https://www.bible.com/bible/40/LEV.11.CNV"
         ]
-      }
+      },
+      "studyFocus": "餐桌上怎樣記得出埃及？"
     },
     "10235": {
       "id": 10235,
       "day": 237,
       "book": "利未記",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "12",
       "focus": [
         "12:2",
@@ -79993,14 +80070,15 @@
         "CNV": [
           "https://www.bible.com/bible/40/LEV.12.CNV"
         ]
-      }
+      },
+      "studyFocus": "既然提到贖罪祭，她犯了甚麼罪？"
     },
     "10236": {
       "id": 10236,
       "day": 238,
       "book": "利未記",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "13",
       "focus": [
         "13:5",
@@ -80355,7 +80433,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/LEV.13.CNV"
         ]
-      }
+      },
+      "studyFocus": "有人要親口喊出自己的處境"
     },
     "10237": {
       "id": 10237,
@@ -80751,7 +80830,7 @@
       "day": 240,
       "book": "利未記",
       "kind": "逐段研讀",
-      "revision": 7,
+      "revision": 8,
       "range": "15",
       "focus": [
         "15:6",
@@ -81144,7 +81223,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/LEV.15.CNV"
         ]
-      }
+      },
+      "studyFocus": "要等到哪一天才可以開始數？"
     },
     "10239": {
       "id": 10239,
@@ -81920,7 +82000,7 @@
       "day": 258,
       "book": "利未記",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "18",
       "focus": [
         "18:3",
@@ -82361,14 +82441,15 @@
         "CNV": [
           "https://www.bible.com/bible/40/LEV.18.CNV"
         ]
-      }
+      },
+      "studyFocus": "那地也會把誰吐出來？"
     },
     "10257": {
       "id": 10257,
       "day": 259,
       "book": "利未記",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "19",
       "focus": [
         "19:2",
@@ -82883,7 +82964,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/LEV.19.CNV"
         ]
-      }
+      },
+      "studyFocus": "在田邊留下的，到了秤上還算數嗎？"
     },
     "10258": {
       "id": 10258,
@@ -83338,7 +83420,7 @@
       "day": 261,
       "book": "利未記",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "21",
       "focus": [
         "21:1",
@@ -83703,7 +83785,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/LEV.21.CNV"
         ]
-      }
+      },
+      "studyFocus": "沒有記下來的那個回答"
     },
     "10260": {
       "id": 10260,
@@ -85035,7 +85118,7 @@
       "day": 265,
       "book": "利未記",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "25",
       "focus": [
         "25:10",
@@ -85529,7 +85612,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/LEV.25.CNV"
         ]
-      }
+      },
+      "studyFocus": "角聲傳遍全地，誰可以離開？"
     },
     "10264": {
       "id": 10264,
@@ -87706,7 +87790,7 @@
       "day": 271,
       "book": "民數記",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "2",
       "focus": [
         "2:2",
@@ -88067,7 +88151,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/NUM.2.CNV"
         ]
-      }
+      },
+      "studyFocus": "四隊排好了，中間還有誰？"
     },
     "10269": {
       "id": 10269,
@@ -88414,7 +88499,7 @@
       "day": 273,
       "book": "民數記",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "4",
       "focus": [
         "4:3",
@@ -88752,7 +88837,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/NUM.4.CNV"
         ]
-      }
+      },
+      "studyFocus": "每人所做的事，肩上所抬的物"
     },
     "10271": {
       "id": 10271,
@@ -107473,7 +107559,7 @@
       "book": "申命記",
       "day": 341,
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "25",
       "focus": [
         "25:3",
@@ -107871,7 +107957,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/DEU.25.CNV"
         ]
-      }
+      },
+      "studyFocus": "勝利以外還要記得甚麼？"
     },
     "10340": {
       "id": 10340,
@@ -111378,7 +111465,7 @@
       "book": "申命記",
       "day": 334,
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "range": "18",
       "focus": [
         "18:1",
@@ -111725,7 +111812,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/DEU.18.CNV"
         ]
-      }
+      },
+      "studyFocus": "一位，還是一代又一代？"
     },
     "10331": {
       "id": 10331,
@@ -115123,7 +115211,7 @@
       "book": "約書亞記",
       "day": 352,
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "range": "2",
       "focus": [
         "2:1",
@@ -115429,7 +115517,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/JOS.2.CNV"
         ]
-      }
+      },
+      "studyFocus": "兩句話以外，還有一個約定"
     },
     "10348": {
       "id": 10348,
@@ -118302,7 +118391,7 @@
       "book": "約書亞記",
       "day": 362,
       "kind": "逐段研讀",
-      "revision": 7,
+      "revision": 8,
       "range": "15",
       "focus": [
         "15:9",
@@ -118588,7 +118677,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/JOS.15.CNV"
         ]
-      }
+      },
+      "studyFocus": "寫在地界上的名字，能說出多少？"
     },
     "10358": {
       "id": 10358,
@@ -118943,7 +119033,7 @@
       "book": "約書亞記",
       "day": 364,
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "range": "18",
       "focus": [
         "18:1",
@@ -119242,7 +119332,8 @@
         "CNV": [
           "https://www.bible.com/bible/40/JOS.18.CNV"
         ]
-      }
+      },
+      "studyFocus": "名單上又見基遍"
     },
     "10360": {
       "id": 10360,
