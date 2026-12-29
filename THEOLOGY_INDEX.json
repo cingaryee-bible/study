@@ -185590,11 +185590,11 @@
         "首級的雙關不作定論，何 1:4 的常見讀法與 Chisholm 的先例說並列。"
       ],
       "applications": [
-        "對照服事時間與家中分工。"
+        "從奉獻與生計看熱心有沒有變成向上帝索取回報。"
       ],
       "faith": "辨明巴力敬拜歸屬，保留上帝稱許的對象，拒絕以屠殺作今日教會榜樣。",
       "studyFocus": "把原有何西阿專題移入選讀，主體讀 10:15–31 的正、心及兩地。",
-      "meditation": "兩封信和結語各有一題，行動只需 16、31 節。",
+      "meditation": "兩封信、29–31節的稱許與責備，實踐回29–31節。",
       "devotionalLength": 275,
       "bookReview": "分明日限期和次晨問責。10:15三個心按次序讀，10:29–31保留稱許責備。何1仍列異說。靈修改以奉獻求回報為類比，不將虧蝕當作神罰。"
     },
@@ -186021,7 +186021,8 @@
         "王下 11 末至 12 章希伯來本差一節；出 30、王下 22、代下 24。"
       ],
       "debates": [
-        "不推定拖延年數、貪污或行刺動機，分辨收銀人、臣僕異名。"
+        "不推定拖延年數、貪污或行刺動機，分辨收銀人、臣僕異名。",
+        "12:2時間、依循或原因；12:21人名異讀與代下24:26親屬。"
       ],
       "applications": [
         "從籌款回到漏水房間的實況。"
@@ -186037,7 +186038,7 @@
       "day": 708,
       "book": "列王紀下",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "מוֹשִׁיעַ",
@@ -186051,7 +186052,7 @@
           "wayyip̄en ʾălêhem",
           "他轉向他們",
           "王下 13:23",
-          "在施恩和憐憫之後，原文再加上一個有方向的動作。這一節末尾說耶和華仍沒有把他們從自己面前趕走。上帝轉向百姓，百姓仍能在他面前，兩個動作相互呼應。[4][15]"
+          "前兩個動詞說耶和華向他們施恩，憐憫他們。第三個動詞讓人看見一個轉身的動作，אֲלֵיהֶם（ʾălêhem，向他們）指明他轉向誰。上文才說哈薛在約哈斯的年間一直欺壓他們。受欺壓的日子，正是上帝轉向他們的時候。[4][15]"
         ]
       ],
       "sources": [
@@ -186093,8 +186094,9 @@
           "https://www.bible.com/zh-TW/bible/2625/2KI.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         [
-          "Bible Hub｜13:14，臉、呼喊與車馬",
-          "https://biblehub.com/text/2_kings/13-14.htm"
+          "Open Scriptures Hebrew Bible｜13:14，臉、呼喊與車馬",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "《和合本修訂版》王下 2:9–14｜以利沙的呼喊",
@@ -186105,8 +186107,9 @@
           "https://www.metmuseum.org/art/collection/search/249231"
         ],
         [
-          "Bible Hub｜13:17，得勝之箭與亞弗",
-          "https://biblehub.com/text/2_kings/13-17.htm"
+          "Open Scriptures Hebrew Bible｜13:17，得勝之箭與亞弗",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜13:18，打地與停住",
@@ -186117,8 +186120,9 @@
           "https://biblehub.com/text/2_kings/13-21.htm"
         ],
         [
-          "Bible Hub｜13:23，轉向、立約與直到現在",
-          "https://biblehub.com/text/2_kings/13-23.htm"
+          "Open Scriptures Hebrew Bible｜13:23，轉向、立約與直到現在",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜13:25，城邑與三次擊敗",
@@ -186135,6 +186139,11 @@
         [
           "August H. Konkel｜2 Kings，13:14–25，象徵行動與王的戰事",
           "https://www.thegospelcoalition.org/commentary/2-kings/"
+        ],
+        [
+          "《和合本修訂版》王下 17:18–20｜同一動詞不再帶否定",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
         ]
       ],
       "compareGroups": [
@@ -186233,14 +186242,15 @@
       "faith": "保留復活神蹟及先知責備，不建立骸骨儀式或禱告次數公式。",
       "studyFocus": "以 17–19 和 25 的三次與滅盡對照，按 4、23 節指出憐憫根據。",
       "meditation": "事前事後和顧念理由均有本章依據，以一詞禱告。",
-      "devotionalLength": 257
+      "devotionalLength": 257,
+      "bookReview": "辨兩王、兩次我父、箭與骸骨。查13:23和17:20同一動詞的否定與時限。由約和欺壓安慰喪親者，不以禱告次數定罪。"
     },
     "10696": {
       "id": 10696,
       "day": 709,
       "book": "列王紀下",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "וּנְשָׂאֲךָ לִבֶּךָ",
@@ -186288,8 +186298,9 @@
           "https://www.bible.com/zh-TW/bible/2625/2KI.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         [
-          "Bible Hub｜14:6，兇手的兒子與律法",
-          "https://biblehub.com/text/2_kings/14-6.htm"
+          "Open Scriptures Hebrew Bible｜14:6，兇手的兒子與律法",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "《和合本修訂版》申 24:16–18｜刑罰和審判的界線",
@@ -186330,6 +186341,11 @@
         [
           "《和合本修訂版》拿 1:1–3｜亞米太的兒子約拿",
           "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》王下 13:4–6｜沒有寫下名字的拯救者",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
         ]
       ],
       "compareGroups": [
@@ -186391,7 +186407,7 @@
           "羅馬喪葬金冠｜公元一至二世紀",
           "大都會藝術博物館 57.59，Mrs. Wallace Phillips 贈，1957 年，公有領域。",
           "https://www.metmuseum.org/art/collection/search/254968",
-          "看到金冠容易聯想到加冕。這件卻用在喪葬，年代遠晚於兩王。第 16、20 節沒有交代葬禮所用的物件，卻清楚記下兩位王各葬在哪座城。"
+          "這是後世的喪葬金冠。兩位王去世，作者沒有描寫冠冕。第 19–20 節倒讓我們跟着送葬的馬走一段路。亞瑪謝逃到哪裏，又怎樣回到安葬祖先的城？"
         ]
       ],
       "range": "14",
@@ -186422,12 +186438,13 @@
         "野獸未必逐項對應，哈馬口與 28 節歸屬，26 節受苦者稱謂。"
       ],
       "applications": [
-        "代表眾人答應邀請前衡量其承擔。"
+        "追究行刺者責任與保護家屬，反省轉傳兒女資料。"
       ],
       "faith": "處刑條文不解釋所有死亡，救百姓不等於肯定王所有行為。",
       "studyFocus": "原約拿書專題退至延伸，主文比較 7–14 與 24–27 的勝仗與百姓。",
-      "meditation": "挑戰和後果、惡評與拯救兩問均在本章，實踐以 10 節為據。",
-      "devotionalLength": 259
+      "meditation": "5–6、10–14及24–27節。實踐依第6節，無需先讀申命記。",
+      "devotionalLength": 288,
+      "bookReview": "明寫亞瑪謝發出挑戰。14:26–27對讀13:5，沒有替無名拯救者補名。圖說由金冠轉向路程，靈修和行動從14:6談家屬免受牽連，保留兩場戰爭的代價。"
     },
     "10697": {
       "id": 10697,
