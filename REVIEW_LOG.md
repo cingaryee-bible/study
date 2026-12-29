@@ -6150,3 +6150,6 @@ https://study.cingaryee.com/#read-20563　https://study.cingaryee.com/#read-1063
 ## 2026-12-29　箴言第二輪 A3｜第十七章至卷末與全卷優次
 
 詳見 BOOK_REVIEW_LOG.md。建置 a63d0c46a9122cce。接續　B1 先補 613、614 的集子邊界與依據，再按優次覆核全卷。
+## 2026-12-29　箴言第二輪 B1｜第 613、614 日，城門、筵席與前途
+
+覆核及測試見同批 BOOK_REVIEW_LOG.md。建置 be280d2130d9f39f。接續　B2 第 618–619 日。
