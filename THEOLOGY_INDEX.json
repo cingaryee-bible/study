@@ -184914,7 +184914,7 @@
       "day": 703,
       "book": "列王紀下",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "הָשֵׁיב",
@@ -184928,7 +184928,7 @@
           "ḥāyō ṯiḥye",
           "你一定會好",
           "王下 8:10",
-          "原文把不定詞絕對式和同一動詞的限定形式放在一起加強語氣。下半句 מוֹת יָמוּת 也這樣說「他必定會死」。前一個「你」是給病人的回話，後一個「他」是先知向哈薛談論病人。兩句的聽者有別。[4][5][10]"
+          "這裏按傳統誦讀，先讀 לוֹ（lô，對他）。若讀抄本寫下的 לא（lōʾ，不），意思就相反了。原文把不定詞絕對式和同一動詞的限定形式放在一起加強語氣。下半句 מוֹת יָמוּת 也這樣說「他必定會死」。前一個「你」是給病人的回話，後一個「他」是先知向哈薛談論病人。兩句的聽者有別。[4][5][10]"
         ]
       ],
       "sources": [
@@ -184970,8 +184970,9 @@
           "https://biblehub.com/text/2_kings/8-1.htm"
         ],
         [
-          "Bible Hub｜8:6，派官及歸還",
-          "https://biblehub.com/text/2_kings/8-6.htm"
+          "Open Scriptures Hebrew Bible｜8:6，派官及歸還",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜8:10，兩組加強語氣的動詞，異讀另參 NET",
@@ -184986,16 +184987,18 @@
           "https://biblehub.com/text/2_kings/8-13.htm"
         ],
         [
-          "Bible Hub｜8:15，浸水與作王",
-          "https://biblehub.com/text/2_kings/8-15.htm"
+          "Open Scriptures Hebrew Bible｜8:15，浸水與作王",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜8:16，南北王名的長短式",
           "https://biblehub.com/text/2_kings/8-16.htm"
         ],
         [
-          "Bible Hub｜8:19，大衛與燈光",
-          "https://biblehub.com/text/2_kings/8-19.htm"
+          "Open Scriptures Hebrew Bible｜8:19，大衛與燈光",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜8:26，亞她利雅及暗利",
@@ -185127,14 +185130,15 @@
       "faith": "上帝預告哈薛作王沒有授命謀殺，保存大衛家不撤銷對王的惡評。",
       "studyFocus": "從 4、13 節大事看王權如何影響兩代人的家，再回到 28 節交戰。",
       "meditation": "3、6 節可計算歸還範圍，11–13 節可辨哭泣的對象。",
-      "devotionalLength": 254
+      "devotionalLength": 256,
+      "bookReview": "8:6歸還田地及出產，撤去假設收益。8:10分寫讀，8:12四個「他們的」和同一個施暴者，不把預告讀成命令。靈修按4–5節分清王的要求與基哈西講到哪裏。"
     },
     "10691": {
       "id": 10691,
       "day": 704,
       "book": "列王紀下",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "הֲשָׁלוֹם",
@@ -185222,12 +185226,14 @@
           "https://www.bible.com/zh-TW/bible/2625/1KI.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         [
-          "Bible Hub｜9:31，心利和殺主人",
-          "https://biblehub.com/text/2_kings/9-31.htm"
+          "Open Scriptures Hebrew Bible｜9:31，心利和殺主人",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
-          "Bible Hub｜9:33，拋下和踐踏的動詞",
-          "https://biblehub.com/text/2_kings/9-33.htm"
+          "Open Scriptures Hebrew Bible｜9:33，拋下和踐踏的動詞",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "The Met｜Relief fragment: cavalrymen along a stream in mountainous terrain，32.143.16",
@@ -185244,6 +185250,11 @@
         [
           "《和合本修訂版》王下 8:25–29｜登基年份與探病",
           "https://www.bible.com/zh-TW/bible/2625/2KI.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》王下 1:5–6｜折返的使者",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
         ]
       ],
       "compareGroups": [
@@ -185363,7 +185374,8 @@
       "faith": "確認先知宣告的伸冤，不憑耶戶自述認可每項暴力。",
       "studyFocus": "9:21、25–26 的田名和兩道命令，銜接 7 節與窗前的問候。兩段平行記載另收。",
       "meditation": "騎兵與拿伯兩題和行動全由本章回答，毋須找回舊手帳。",
-      "devotionalLength": 259
+      "devotionalLength": 259,
+      "bookReview": "核1:5及9:17–20，借使者與「回來」的否定回收導論。改問守望人視野，保留兩位王的死亡、拿伯眾子及耶洗別的質問。應用仍為已受損者追認署名。"
     },
     "10692": {
       "id": 10692,
