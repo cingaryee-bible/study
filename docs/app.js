@@ -156,7 +156,7 @@ function readingCard(l){
   const [a,b]=l.review
   content+=section(intro?'準備閱讀':'回顧經文',txt('Day '+pad(a)+'–'+pad(b)+'　·　'+l.book,'accent')+'<details><summary>展開本段經文</summary>'+all.slice(a-1,b).filter(x=>x.book===l.book&&x.refs.length).map(entry).join('')+'</details>','soft','books')
  }
- content+=section(intro?'帶着問題出發':'閱讀提示',paras([prompt]))+section('默想與禱告',paras([intro?'主啊，求祢幫助我細心讀，明白接下來的經文。阿們。':'哪一句話讓你停下來？把它放回原來的處境，再想想今天的生活。你想怎樣向上帝回應？'])+btn('edit:'+l.id,icon('pencil')+'寫在手帳','btn gap'),'soft','quiet')
+ content+=section(intro?'帶着問題出發':'閱讀提示',paras([prompt]))+section('默想與禱告',paras([intro?'主啊，求祢幫助我細心讀，明白接下來的經文。阿們。':l.cardReflection||'哪一句話讓你停下來？把它放回原來的處境，再想想今天的生活。你想怎樣向上帝回應？'])+btn('edit:'+l.id,icon('pencil')+'寫在手帳','btn gap'),'soft','quiet')
  return content+(intro?'':introLink(l,'重溫'+l.book+'導論'))+foot(l)
 }
 $('#symbols').innerHTML=art.defs
