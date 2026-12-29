@@ -268,6 +268,23 @@
       ],
       "build": "659bf58b8582609e",
       "parent": "f51cf095767fa93e508b272a63e1522651e15016"
+    },
+    {
+      "stage": "P",
+      "days": [
+        596,
+        597,
+        598,
+        599,
+        600,
+        601,
+        602,
+        603,
+        604
+      ],
+      "build": "659bf58b8582609e",
+      "parent": "121d6229e411268c873f65481dcdd204c28ec6a5",
+      "main": "633505702c3a08eb16c87d204ac595be35027b73"
     }
   ],
   "unresolved": [],
@@ -18148,17 +18165,17 @@
     }
   },
   "completed": true,
-  "published": false,
-  "liveChecked": false,
+  "published": true,
+  "liveChecked": true,
   "testsPassed": true,
-  "phase": "C",
-  "next": "只整合已驗收的七個網站檔案至 main，核對 Pages 及正式站九篇。",
+  "phase": "P",
+  "next": "《雅歌》第二輪已完成及上線。範圍止於第 604 日。第 595、605 日覆讀作銜接，沒有改寫《箴言》。",
   "pendingDays": [],
   "pendingRevision": [],
   "pendingAcceptance": [],
   "build": "659bf58b8582609e",
   "contentAccepted": true,
-  "readyToPublish": true,
+  "readyToPublish": false,
   "compareGroups": 30,
   "testedWidths": [
     320,
@@ -18181,5 +18198,21 @@
     "題署、成書和統一情節無法單憑王名確定。",
     "1:4、3:6、5:1、6:10–13、7:9 和 8:5 的聲音及轉換保留不同可能。",
     "3:10 轎內的愛或皮革、6:12 戰車的句法、8:2 教導者、8:6 神名和 8:10 的他均有解釋界限。"
+  ],
+  "acceptanceBuild": "659bf58b8582609e",
+  "liveBuild": "659bf58b8582609e",
+  "main": "633505702c3a08eb16c87d204ac595be35027b73",
+  "editorialCommit": "121d6229e411268c873f65481dcdd204c28ec6a5",
+  "deployment": "52458108092",
+  "livePages": 9,
+  "liveImages": 9,
+  "liveFiles": [
+    "index.html",
+    "version.json",
+    "app.js",
+    "open.html",
+    "route.js",
+    "sw.js",
+    "study/song.json"
   ]
 }
