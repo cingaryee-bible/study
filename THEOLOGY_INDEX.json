@@ -188038,6 +188038,300 @@
       "applications": [
         "群體道歉與問責"
       ]
+    },
+    "10757": {
+      "id": 10757,
+      "day": 772,
+      "book": "列王紀下",
+      "kind": "經文",
+      "revision": 1,
+      "words": [
+        [
+          "סֵפֶר הַתּוֹרָה",
+          "sēp̄er hattôrâ",
+          "律法書",
+          "王下 22:8",
+          "兩個名詞連在一起，後一個有冠詞，使整組有所指。祭司辨認出書的性質，這個稱呼本身沒有列出書的篇章。[4]"
+        ],
+        [
+          "שָׁמַעְתִּי",
+          "šāmaʿtî",
+          "我聽見了",
+          "王下 22:19",
+          "前面才說「你聽見」，這裏加上強調的「我」和「也」。王聽見上帝論這城的話，上帝也聽見這位王。兩次聽見把本節扣在一起。[5][4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜王下 22，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/2KI.22.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 22，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜王下 22，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/2KI.22.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜2 Kings 22，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=2+Kings+22&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "The Met｜Scribe's Palette and Brushes，14.1.393a–d",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "館藏及圖像"
+        ],
+        [
+          "Working Preacher｜約西亞、戶勒大與宣讀的書",
+          "https://www.workingpreacher.org/commentaries/narrative-lectionary/josiahs-reform-2/commentary-on-2-kings-221-10-14-20-231-3-3",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版・神版》｜申命記 31:24–27",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 12:9–15",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 20:16–21",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "22:8",
+          "question": "發現的是甚麼？",
+          "phrases": [
+            "發現了**律法書**",
+            "發現了**律法書**",
+            "找到了一卷**律法書**"
+          ],
+          "explanation": "《新譯本》明示一卷，《中文標準譯本》《和合本修訂版》直接稱律法書。三譯都讓祭司先說出它的性質，讀者因此比還在等候報告的王早知道一步。[1][2][3]"
+        },
+        {
+          "ref": "22:19",
+          "question": "聽見之後，心怎樣了？",
+          "phrases": [
+            "心裡**柔軟**",
+            "心就**軟化**",
+            "心就**順服**"
+          ],
+          "explanation": "《中文標準譯本》保留觸感，《和合本修訂版》寫出改變，《新譯本》點明順服。下一個動作是謙卑，讓人看見這份柔軟會把王帶到哪裏。[1][2][3]"
+        },
+        {
+          "ref": "22:20",
+          "question": "平安落在哪一句？",
+          "phrases": [
+            "平平安安**歸到**你的墳墓裡",
+            "平安地**進入**墳墓",
+            "平平安安地**葬在**你的墳墓裡"
+          ],
+          "explanation": "《新譯本》點明安葬，《中文標準譯本》《和合本修訂版》用歸回或進入的圖像。三譯隨即說王不會看見那場災禍。這能解釋部分意思，仍留下他怎樣死去的問題。[1][2][3]"
+        }
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544302/1450424/main-image",
+          "狹長木調色板一端有一塊黑墨，旁邊排着三枝細長的蘆葦筆。",
+          "書記的調色板與筆｜埃及，約公元前 664–332 年",
+          "大都會藝術博物館 · 14.1.393a–d · Rogers Fund, 1914 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "埃及書記的筆和墨具讓人看見書寫所需的工具。它們沒有告訴我們希勒家發現的書用哪種材料。從第 8 節到第 11 節，文字怎樣離開書記的手，到了王的耳中？[6]"
+        ]
+      ],
+      "range": "22",
+      "passage": "列王紀下 22",
+      "focus": [
+        "22:8",
+        "22:19",
+        "22:20"
+      ],
+      "devotionalLength": 255,
+      "faith": "垂聽王不抹去居民責任",
+      "studyFocus": "上帝既然垂聽，為甚麼還說憤怒不止息？",
+      "meditation": "傳書路徑及先知判詞",
+      "themes": [
+        "聽與被聽",
+        "聖言"
+      ],
+      "history": [
+        "書記用具與修殿分工"
+      ],
+      "arguments": [
+        "戶勒大兩段答覆對象不同"
+      ],
+      "connections": [
+        "王下 12、20、23"
+      ],
+      "debates": [
+        "申命記聯繫與範圍未定"
+      ],
+      "applications": [
+        "事工報告重讀初衷"
+      ]
+    },
+    "10758": {
+      "id": 10758,
+      "day": 773,
+      "book": "列王紀下",
+      "kind": "經文",
+      "revision": 1,
+      "words": [
+        [
+          "וַיַּעֲמֹד",
+          "wayyaʿămōḏ",
+          "他站立",
+          "王下 23:3",
+          "開頭和結尾是同一動詞。開頭是王站在柱旁，結尾的主語換作集合名詞「全體百姓」，站立的地方竟成了「約中」。[5][4]"
+        ],
+        [
+          "וַיְטַמֵּא",
+          "wayṭammēʾ",
+          "他使之不潔",
+          "王下 23:8",
+          "這個動詞說明行動者改變了場所的禮儀狀態。第 10 節特別補上目的，第 16 節則寫出所用的方法。拆毀之外，還要使原有祭祀不能照舊進行。[7][4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜王下 23，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/2KI.23.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 23，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜王下 23，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/2KI.23.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜2 Kings 23，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=2+Kings+23&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "The Met｜Weavers, Tomb of Khnumhotep，33.8.16",
+          "https://www.metmuseum.org/art/collection/search/548575",
+          "館藏及圖像"
+        ],
+        [
+          "Lauren A. S. Monroe｜約西亞的改革與玷污的儀式，書介",
+          "https://academic.oup.com/book/6457",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀上 13:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀上 13:29–32",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜申命記 12:2–7",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "23:3",
+          "question": "百姓怎樣回應？",
+          "phrases": [
+            "**歸入這約**",
+            "**願遵守所立的約**",
+            "**一同立約**"
+          ],
+          "explanation": "《中文標準譯本》突出歸屬，《和合本修訂版》說明承諾，《新譯本》側重共同參與。三譯都落在當天的回應，往後是否守約還要看下去。[1][2][3]"
+        },
+        {
+          "ref": "23:7",
+          "question": "婦女在織甚麼？",
+          "phrases": [
+            "編織**帳幔**",
+            "編織**衣服**",
+            "編織**袍子**"
+          ],
+          "explanation": "原字通常指房屋。《中文標準譯本》理解為布搭的遮蓋，《和合本修訂版》《新譯本》理解為衣物。物件形狀難定，三譯卻都說明婦女為亞舍拉編織。[5][1][2][3]"
+        },
+        {
+          "ref": "23:18",
+          "question": "王要人怎樣對待骸骨？",
+          "phrases": [
+            "不要讓人**驚動**他的骸骨",
+            "不要**挪移**他的骸骨",
+            "不要讓人**動**他的骨頭"
+          ],
+          "explanation": "《中文標準譯本》突出安息，《和合本修訂版》《新譯本》寫出停止的動作。就在王剛吩咐人取出骸骨之後，這次命令保全了兩人的遺骨。[1][2][3]"
+        }
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/548575/1178614/main-image",
+          "右邊婦女合股捻線，左邊二人在地織機上織布",
+          "織布的婦女｜埃及貝尼哈桑第 3 號墓，原畫約公元前 1897–1878 年，Norman de Garis Davies 於 1931 年臨摹",
+          "大都會藝術博物館 · 33.8.16 · Rogers Fund, 1933 · CC0",
+          "https://www.metmuseum.org/art/collection/search/548575",
+          "埃及墓畫的現代摹本留下婦女捻線和織布的工序。猶大殿裏的婦女究竟在織衣物還是帳幔，單看織機分辨不出。第 7 節仍提醒我們，禮儀背後有日常的勞動。[6]"
+        ]
+      ],
+      "range": "23:1–20",
+      "passage": "列王紀下 23:1–20",
+      "focus": [
+        "23:3",
+        "23:7",
+        "23:18"
+      ],
+      "devotionalLength": 263,
+      "faith": "不授予教會暴力權柄",
+      "studyFocus": "同是丘壇的祭司，誰還可以同席？",
+      "meditation": "立約者、墓與祭司均在 1–20",
+      "themes": [
+        "全民立約與王權",
+        "祭祀暴力"
+      ],
+      "history": [
+        "器物、工序與玷污場所"
+      ],
+      "arguments": [
+        "猶大同席對撒瑪利亞殺祭司"
+      ],
+      "connections": [
+        "王上 13 墓碑預告與保全"
+      ],
+      "debates": [
+        "希臘長讀及織物不確定"
+      ],
+      "applications": [
+        "改制下的勞動者"
+      ]
     }
   },
   "canonical": {
