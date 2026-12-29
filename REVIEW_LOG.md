@@ -6165,3 +6165,6 @@ https://study.cingaryee.com/#read-20563　https://study.cingaryee.com/#read-1063
 ## 2026-12-29　箴言第二輪 B5｜第 589–592 日，守護、衡量與聆聽
 
 覆核及測試見同批 BOOK_REVIEW_LOG.md。建置 9b39e720b5f65588。接續　B6 第 593–594 日。
+## 2026-12-29　箴言第二輪 B6｜第 593、594 日，智慧的聲音與長久的日子
+
+覆核及測試見同批 BOOK_REVIEW_LOG.md。建置 ec0b894702c41918。接續　B7 第 595 日整合。
