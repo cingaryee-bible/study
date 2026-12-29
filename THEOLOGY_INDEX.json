@@ -184092,7 +184092,7 @@
       "day": 699,
       "book": "列王紀下",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "בַּנּוֹתָר ／ וַיּוֹתִרוּ",
@@ -184141,11 +184141,12 @@
         ],
         [
           "Roger Nam｜Working Preacher，2 Kings 4:42–44，全章四段的供應和人的參與",
-          "https://www.bible.com/zh-TW/bible/2625/NEH.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-17-2/commentary-on-2-kings-442-44-4"
         ],
         [
-          "Bible Hub｜4:7，還債與餘下的部分",
-          "https://www.biblegateway.com/passage/?search=2+Kings+4&version=NET"
+          "Open Scriptures Hebrew Bible｜4:7，還債與餘下的部分",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜4:16，婦人的請求",
@@ -184172,12 +184173,14 @@
           "https://biblehub.com/text/2_kings/4-35.htm"
         ],
         [
-          "Bible Hub｜4:44，吃與留下的動詞",
-          "https://biblehub.com/text/2_kings/4-44.htm"
+          "Open Scriptures Hebrew Bible｜4:44，吃與留下的動詞",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
-          "Bible Hub｜4:26，三問一答",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml"
+          "Open Scriptures Hebrew Bible｜4:26，三問一答",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜4:4，關門的吩咐與門內的人",
@@ -184302,14 +184305,15 @@
       "faith": "肯定孩子復活，不許諾可複製的神蹟或將失去歸因於信心。",
       "studyFocus": "將兩位母親的回答與門內的人並讀，另用一節處理 38–44 的兩餐。",
       "meditation": "16、28 和床的用途均能直接回答，可從物件感恩，不要求借出家庭。",
-      "devotionalLength": 255
+      "devotionalLength": 255,
+      "bookReview": "修正Roger Nam註連。從盛湯不能吃到食物不夠分，四次נתן承接「所剩」。借器皿不量信心。默想與行動仍從收留先知的床看主人家的需要。"
     },
     "10687": {
       "id": 10687,
       "day": 700,
       "book": "列王紀下",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "נַעֲרָה קְטַנָּה",
@@ -184369,12 +184373,14 @@
           "https://biblehub.com/text/2_kings/5-14.htm"
         ],
         [
-          "Bible Hub｜5:18，倚靠、俯身和兩個祈求",
-          "https://biblehub.com/text/2_kings/5-18.htm"
+          "Open Scriptures Hebrew Bible｜5:18，倚靠、俯身和兩個祈求",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
-          "Bible Hub｜5:21，追趕與下車迎接",
-          "https://biblehub.com/text/2_kings/5-21.htm"
+          "Open Scriptures Hebrew Bible｜5:21，追趕與下車迎接",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜5:26，下車與反問",
@@ -184499,7 +184505,8 @@
       "faith": "耶和華向外族施恩，不能憑平安的道別肯定兼拜，也不以病論罪。",
       "studyFocus": "兩次傳話的差遣和迎接，用第 26 節重提下車收束。",
       "meditation": "兩名傳話者、兩個誓言和第 19 節足以回應，無須先讀路加。",
-      "devotionalLength": 270
+      "devotionalLength": 289,
+      "bookReview": "核5:18入廟的時間和首尾祈願，限定古代信仰稱謂。分清奉差與冒名，撤去原封帶回的暗示。兩問都可在5章驗證，靈修增經手捐款者的責任。"
     },
     "10688": {
       "id": 10688,
