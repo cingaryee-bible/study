@@ -12213,6 +12213,18 @@
     ],
     "report": "MEDITATION_REVIEW_YEAR1.md",
     "method": "按研讀頁的指定經文逐題檢查，包括導論、整合選段、未標章節的前情和預讀。只調整問題、提示和實踐，保留研讀與跨卷資料。",
-    "pending": []
+    "pending": [],
+    "publication": {
+      "date": "2026-12-29",
+      "editorial": "2a6ae0d208309851617d6e8903f070dc2cf38dae",
+      "main": "2765f00ee750980665a1fb4260ef55e07d646c57",
+      "pagesRun": 52514118926,
+      "build": "7cfbb25a5bfb6d6a",
+      "status": "published_verified",
+      "files": 17,
+      "days": 365,
+      "questions": 783,
+      "physicalDevice": false
+    }
   }
 }
