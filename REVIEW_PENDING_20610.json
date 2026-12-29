@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "articles": {
+    "20610": {
+      "id": 20610,
+      "book": "傳道書",
+      "day": 620,
+      "range": "全卷",
+      "kind": "書卷導論",
+      "passage": "傳 1:1–12:14",
+      "revision": 3,
+      "focus": [
+        "1:1–3"
+      ],
+      "themes": [
+        "勞碌與益處",
+        "虛空的多重語境",
+        "有限的生命",
+        "敬畏上帝",
+        "智慧與不公"
+      ],
+      "words": [
+        [
+          "הֶבֶל",
+          "heḇel",
+          "虛空",
+          "傳 1:2",
+          "這個名詞在本節出現五次（包括單數及複數），有氣息、薄霧的意象。它可按語境指短暫、徒然或令人費解的處境；不必把每處機械地譯作同一概念。[5][7]",
+          "先讀出重複的聲音。明天開始，在每一次出現時留意傳道者剛看見或做過甚麼。"
+        ],
+        [
+          "יִתְרוֹן",
+          "yitrôn",
+          "益處、盈餘",
+          "傳 1:3",
+          "問句使用這個名詞，並把範圍放在人於日光之下的勞碌。原文的勞碌名詞與動詞同源，在同一句互相呼應。[6][7]",
+          "這個問句不等於宣告所有工作毫無價值。暫且把它記下，看看第二章怎樣繼續追問。"
+        ]
+      ],
+      "history": [
+        "傳統所羅門與較晚成書假說分開；波斯借詞作線索，非確定日期。",
+        "希臘化時期是歷史重構，不將格言硬配特定君王。"
+      ],
+      "arguments": [
+        "以箴31 的應得回到傳1:3 問勞碌所得。",
+        "1:2 五個名詞，1:3 名動同源，保留開卷問題。",
+        "12:9–14 的第三人稱與首段題記先作讀前提示，不提前解答。"
+      ],
+      "connections": [
+        "箴31:28–31 接入；王上12:1–15 Day633 重返百姓的重軛；提後3:14–17 區分成書與默示。"
+      ],
+      "debates": [
+        "作者及成書年代；王者角色與實際執筆者；跋語與全書的關係。"
+      ],
+      "applications": [
+        "重複的家務與勞碌，容許未解的問題；手帳記下讀前問題待 Day632 回看。"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437549/795780/main-image",
+          "荷蘭麥田、天空和遠處海面",
+          "麥田（Wheat Fields）｜Jacob van Ruisdael，約 1670 年，布本油畫",
+          "大都會藝術博物館 14.40.623 · Bequest of Benjamin Altman, 1913 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/437549",
+          "這是十七世紀荷蘭風景畫，不是古代猶大的景象。畫家把一刻光線與田野留在畫布上；田野本身卻隨時間和天氣改變。"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》傳道書 1",
+          "https://wd.bible/bible/ecc.1.csbt",
+          "繁體正文"
+        ],
+        [
+          "《和合本修訂版・神版》傳道書 1",
+          "https://wd.bible/bible/ecc.1.rcuvt",
+          "繁體正文"
+        ],
+        [
+          "《新譯本》傳道書 1",
+          "https://wd.bible/bible/ecc.1.cnvt",
+          "繁體正文"
+        ],
+        [
+          "Bible Hub｜傳道書 1:1 希伯來文逐詞對照",
+          "https://biblehub.com/text/ecclesiastes/1-1.htm",
+          "稱號及題記"
+        ],
+        [
+          "Bible Hub｜傳道書 1:2 希伯來文逐詞對照",
+          "https://biblehub.com/text/ecclesiastes/1-2.htm",
+          "單複數及重複"
+        ],
+        [
+          "Bible Hub｜傳道書 1:3 希伯來文逐詞對照",
+          "https://biblehub.com/text/ecclesiastes/1-3.htm",
+          "名詞與動詞"
+        ],
+        [
+          "NET Bible｜Ecclesiastes 1:1–3",
+          "https://www.biblegateway.com/passage/?search=Ecclesiastes+1%3A1-3&version=NET",
+          "1:1–3 文字註釋"
+        ],
+        [
+          "James Limburg；Cameron B. R. Howard 修訂｜Introductory Issues in Ecclesiastes",
+          "https://enterthebible.org/courses/ecclesiastes/lessons/introductory-issues-in-ecclesiastes/",
+          "作者、借詞、跋語"
+        ],
+        [
+          "James Limburg；Cameron B. R. Howard 修訂｜Background of Ecclesiastes",
+          "https://enterthebible.org/courses/ecclesiastes/lessons/background-of-ecclesiastes/",
+          "成書背景與年代假說"
+        ],
+        [
+          "Crossway｜ESV Global Study Bible: Introduction to Ecclesiastes",
+          "https://www.esv.org/resources/esv-global-study-bible/introduction-to-ecclesiastes/",
+          "作者兩說、全書主題"
+        ],
+        [
+          "Enter the Bible｜Outline of Ecclesiastes",
+          "https://enterthebible.org/courses/ecclesiastes/lessons/outline-of-ecclesiastes/",
+          "分段參考"
+        ],
+        [
+          "《和合本修訂版》箴言 31",
+          "https://wd.bible/bible/pro.31.rcuvt",
+          "28–31"
+        ],
+        [
+          "《和合本修訂版》列王紀上 12",
+          "https://wd.bible/bible/1ki.12.rcuvt",
+          "1–15 百姓的重軛"
+        ],
+        [
+          "《和合本修訂版》提摩太後書 3",
+          "https://wd.bible/bible/2ti.3.rcuvt",
+          "14–17 默示與功用"
+        ],
+        [
+          "The Met｜Jacob van Ruisdael, Wheat Fields",
+          "https://www.metmuseum.org/art/collection/search/437549",
+          "14.40.623，Bequest of Benjamin Altman, 1913；公有領域"
+        ],
+        [
+          "《和合本修訂版》傳道書 2",
+          "https://wd.bible/bible/ecc.2.rcuvt",
+          "4–8、18–19 王的工程與繼承"
+        ],
+        [
+          "《和合本修訂版》傳道書 4",
+          "https://wd.bible/bible/ecc.4.rcuvt",
+          "1–3 受欺壓者"
+        ],
+        [
+          "《和合本修訂版》傳道書 8",
+          "https://wd.bible/bible/ecc.8.rcuvt",
+          "11 判決"
+        ],
+        [
+          "《和合本修訂版》傳道書 12",
+          "https://wd.bible/bible/ecc.12.rcuvt",
+          "8–14 卷末聲音"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:3",
+          "question": "三個譯本怎樣讓我們聽見重複的工作？",
+          "phrases": [
+            "他在日光之下的**勞苦**",
+            "他在日光之下的**勞碌**",
+            "他在日光之下的**勞碌**"
+          ],
+          "explanation": "三譯都在上一行先寫人的一切勞苦或勞碌，再重複同一個中文詞。標準本用「勞苦」，和修與新譯本用「勞碌」。原文 עֲמָלוֹ（他的勞碌）與 יַעֲמֹל（他勞碌）出於同一詞根，既寫人付出的工夫，也讓我們聽見這工夫反覆出現的聲音。三譯都問益處；先把問題留下，不急於替教師回答。[1][2][3][6][7]"
+        }
+      ],
+      "devotionalLength": 292,
+      "faith": "聖經默示與作者問題分開；不將虛空理解為生命毫無價值。",
+      "reviewStatus": "partial",
+      "todo": [
+        "導論稿已修；待完整覆核所引全卷脈絡、逐處原文及全部研究來源，核原館藏實圖及圖片連結",
+        "本次連線僅能讀寫 GitHub，未能取得本機完整倉庫；必須執行 release.cjs、所有 test/*.cjs、tools/review.cjs，並以 320/390 像素獨立瀏覽器驗收及核對更新、離線；通過才標 revised",
+        "主索引 THEOLOGY_INDEX.json 上傳時 h2 連線錯誤（約 5.9 MB）；已另存 REVIEW_PENDING_20610.json，待合併 articles[20610]，確認後刪去暫存檔"
+      ]
+    }
+  }
+}

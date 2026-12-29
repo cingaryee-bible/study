@@ -6393,3 +6393,11 @@ https://study.cingaryee.com/#read-20563　https://study.cingaryee.com/#read-1063
 正式版本 659bf58b8582609e。直接從 study.cingaryee.com 下載首頁、open.html、版本檔、服務工作程式、app.js、route.js、study/song.json，七份均與驗收檔逐位元組相同。以獨立 Chromium 390 像素手機視窗讀取 [導論](https://study.cingaryee.com/#read-20587) 至 [卷末](https://study.cingaryee.com/#read-10594)，九篇實際顯示的標題、九處館藏圖片（八張不同）、放大、預設收合、三譯對讀、註釋彈窗、手帳入口、目錄、章節、重溫導論及前後日跳轉均通過。未操作讀者帳戶。實體手機未測，外部圖片及譯本連結仍需網絡。
 
 已讀 9/9、已修 9/9、已驗收 9/9。沒有待修項目。保留的解釋分歧見進度檔 preservedQuestions。《雅歌》第二輪已完成及上線。範圍止於第 604 日。第 595、605 日覆讀作銜接，沒有改寫《箴言》。
+
+## 2026-12-29　傳道書第一輪 A1｜第 620 日導論修訂暫存（partial）
+
+620（20610）第 3 版。實讀舊導論、創世記 1、3、7 的編輯示例、前一日箴 31、下一日傳 1、重返王上 12 的稿件及日序。以箴 31:28–31 對勞動的肯定接入傳 1:3；導論只選讀 1:1–3，主文目標 18 分鐘，未實測。原文 1:1 稱號、1:2 五次名詞及 1:3 名動同源；已逐節對照 CSBT、RCUV、CNV 第 1 章，新增 compareGroups。NET 1:1–3 註、Enter the Bible 的背景及作者爭議、ESV Global Study Bible 導論互核。把成書爭議移入延伸研究，按提後 3:14–17 交代默示，不把後世假說寫成定論。三條讀前問題待卷末回應。靈修 292 字。核 Met 14.40.623 館藏文字、年代、媒材及公有領域，明示荷蘭後世風景畫非猶大實景；尚待實圖及連結驗收。
+
+本次僅有 GitHub 連線，未能 clone 完整倉庫、執行 release.cjs、node tools/review.cjs、各 test/*.cjs 或手機與離線驗收。不虛報完成。原文與三譯焦點已核，其他引文、完整全卷脈絡及研究來源待再核；進度 partial。主索引約 5.9 MB 上傳時連線中斷，20610 索引獨立暫存在 REVIEW_PENDING_20610.json；下次合併回 THEOLOGY_INDEX.json 的 articles 後刪去暫存檔。未更新 build，未發佈 main。用固定 ID 及原稿 fingerprint 核對，JSON 解析及日序 1,460 日通過；未代替正式驗收。
+
+接續　先完成 620 的待辦、合併索引並正式驗收，再進入 621–622。上一分支 head 081b90cad3f6ffbe5dd09c0f163cf1e60875a293。
