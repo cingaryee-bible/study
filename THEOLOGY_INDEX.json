@@ -189936,6 +189936,292 @@
       "faith": "得地不授權奪地，不替女子定性",
       "devotionalLength": 255,
       "range": "2"
+    },
+    "10703": {
+      "id": 10703,
+      "day": 716,
+      "book": "阿摩司書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "יָדַעְתִּי",
+          "yāḏaʿtî",
+          "我認識",
+          "摩 3:2",
+          "第一人稱，受詞「你們」被提到動詞前面，還有「只」加以限定。第 9 節的上主也能調動其他民族來作見證。這裏說的是祂跟這一家獨有的關係。[4][5]"
+        ],
+        [
+          "יִנָּבֵא",
+          "yinnāḇēʾ",
+          "說預言",
+          "摩 3:8",
+          "放在「誰不」之後，反問人怎能不作先知發言。上一行是聽見獅吼的人害怕。第二行指出宣講有另一個起因，就是主已經說話。[4][6]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜阿摩司書 3 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/AMO.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 3 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜阿摩司書 3 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/AMO.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Amos，列寧格勒抄本、詞形及讀寫異文",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜Amos 3，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Amos+3&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Andrew E. Hill｜Amos，The Gospel Coalition，第 3 章",
+          "https://www.thegospelcoalition.org/commentary/amos/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Panel with striding lion，31.13.1",
+          "https://www.metmuseum.org/art/collection/search/322585",
+          "館藏與圖像"
+        ],
+        [
+          "《和合本修訂版・神版》｜出埃及記 22:10–13",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜路加福音 12:41–48",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:2",
+          "question": "哪一份關係帶來追究？",
+          "phrases": [
+            "只**揀選**了你們",
+            "只**認識**你們",
+            "只**揀選**了你"
+          ],
+          "explanation": "「揀選」指出與萬族分別之處，「認識」則保留跟第 10 節的回聲。三譯都用「因此」，懲罰正從這份關係說起。[1][2][3][4]"
+        },
+        {
+          "ref": "3:3",
+          "question": "兩個人為甚麼走在一起？",
+          "phrases": [
+            "二人若不**同心**",
+            "二人若不**同心**",
+            "二人如果沒有**約定**"
+          ],
+          "explanation": "נוֹעָדוּ（nôʿāḏû）可指相約會合。「同心」容易讓人想到共同的志向，「約定」把焦點收窄到同行之前。這一句要讀者找出同行的緣由，接下來才問先知發言有何緣由。[1][2][3][4][5]"
+        },
+        {
+          "ref": "3:12",
+          "question": "獅口下的「救」剩下多少？",
+          "phrases": [
+            "被**搶救**出的只是床榻的一角",
+            "以色列人**得救**也是如此",
+            "以色列人**獲救**也是這樣"
+          ],
+          "explanation": "《中文標準譯本》兩次寫「搶救」，容易聽出牧人主動搶救和後面被動獲救的呼應。末句的寢具名稱難定，三譯卻都留下極少的部分。先看剩下多少，才知道這句話的分量。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "阿摩司書 3",
+      "themes": [
+        "揀選",
+        "先知責任",
+        "審判"
+      ],
+      "history": [
+        "受託牲畜殘肢作證，後期巴比倫釉磚"
+      ],
+      "arguments": [
+        "認識與不懂、吼前與吼後、搶回與失去"
+      ],
+      "connections": [
+        "714 吼聲及 715 出埃及，717 撿回的柴"
+      ],
+      "debates": [
+        "床具末詞不確，未推算生還人數"
+      ],
+      "applications": [
+        "資助申請與同一準則"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/322585/1629474/main-image",
+          "藍綠釉磚上張口向左邁步的獅子",
+          "行走的獅子｜巴比倫，約公元前 604–562 年，釉磚",
+          "The Met · 31.13.1 · Fletcher Fund, 1931 · CC0",
+          "https://www.metmuseum.org/art/collection/search/322585",
+          "釉磚定格在獅子張口的一刻。第 4 節叫我們往前想，第 8 節叫我們往後想。這幅晚於阿摩司的巴比倫圖像幫助觀察姿態，無從得知先知曾見過甚麼圖像。[7]"
+        ]
+      ],
+      "focus": [
+        "3:2",
+        "3:3",
+        "3:12"
+      ],
+      "studyFocus": "只認識為何帶來追究？",
+      "meditation": "兩題由 1、2、9 節回答，實踐區分親疏",
+      "faith": "不從個別災禍推論罪責或用同行定擇偶條件",
+      "devotionalLength": 251,
+      "range": "3"
+    },
+    "10704": {
+      "id": 10704,
+      "day": 717,
+      "book": "阿摩司書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "שַׁבְתֶּם",
+          "šaḇtem",
+          "你們回轉",
+          "摩 4:6、8–11",
+          "五次都有否定詞，後面還有 עָדַי（ʿāḏay），指明目的地是「我這裏」。經文寫到人頻頻前往聖所，卻說人一直沒有走到上主面前。[4]"
+        ],
+        [
+          "הִכּוֹן",
+          "hikkôn",
+          "你要預備",
+          "摩 4:12",
+          "這是一道單數命令。先前上主一再向「你們」說話，現在兩次叫出以色列的名字，像把整個民族叫到面前。要見的是「你的神」。[4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜阿摩司書 4 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/AMO.4.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 4 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜阿摩司書 4 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/AMO.4.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Amos，列寧格勒抄本、詞形及讀寫異文",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜Amos 4，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Amos+4&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Andrew E. Hill｜Amos，The Gospel Coalition，第 4 章",
+          "https://www.thegospelcoalition.org/commentary/amos/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Model Cattle stable from the tomb of Meketre，20.3.9",
+          "https://www.metmuseum.org/art/collection/search/544254",
+          "館藏與圖像"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 5:4–6",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜以賽亞書 58:3–7",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.58.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "4:1",
+          "question": "她們向誰要酒？",
+          "phrases": [
+            "對**丈夫**說",
+            "對**主人**說",
+            "對自己的**丈夫**說"
+          ],
+          "explanation": "原文的稱謂可以指主人，也可用來稱丈夫。《和合本修訂版》讓人聽見身分與動作的反差，稱為主的人在聽候吩咐。譯作丈夫，則把這句話放進家中。兩種讀法都不能漏掉先說的兩項欺壓。[1][2][3][4][5]"
+        },
+        {
+          "ref": "4:8",
+          "question": "人從幾座城湧來，到了就夠喝嗎？",
+          "phrases": [
+            "兩三個城市的人**漂泊**到一個城市",
+            "兩三城的人**擠到**一個城",
+            "兩三個城的居民**擠到**一個城"
+          ],
+          "explanation": "「漂泊」讓人看見找水的路程，「擠到」讓人看見抵達時的擁迫。原句從兩三座城收窄到一座，接下來連着兩個否定，喝不夠，也沒有轉回。[1][2][3][4]"
+        },
+        {
+          "ref": "4:12",
+          "question": "現在要預備見誰？",
+          "phrases": [
+            "預備好**迎見**你的神吧",
+            "你當預備**迎見**你的神",
+            "你應當預備**迎見**你的神"
+          ],
+          "explanation": "三譯都保留「你的神」。第 5 節說到你們喜愛的祭，第 12 節卻由上主決定何時見面。第 13 節才給這一位完整的稱號。[1][2][3]"
+        }
+      ],
+      "passage": "阿摩司書 4",
+      "themes": [
+        "回轉",
+        "創造",
+        "審判"
+      ],
+      "history": [
+        "祭所的反諷與牛舍模型的勞動分區"
+      ],
+      "arguments": [
+        "酒與水、五次拒絕與單數迎見"
+      ],
+      "connections": [
+        "716 搶回，718 天色及聖所"
+      ],
+      "debates": [
+        "鈎子或容器皆指無從選擇"
+      ],
+      "applications": [
+        "教會清場、尾班車及休息"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544254/1210335/main-image",
+          "木製牛舍分成兩格，一邊是牛，另一邊有人和容器",
+          "牛舍模型｜埃及底比斯梅克特拉墓，約公元前 1981–1975 年",
+          "The Met · 20.3.9 · Rogers Fund and Edward S. Harkness Gift, 1920 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544254",
+          "留意模型特地分出一格安放照料牲畜的人。從餵養所需的勞動，想想第 1 節一句吩咐牽涉哪些人。這是埃及墓葬模型，沒有呈現巴珊的牛種或撒瑪利亞的家居。[7]"
+        ]
+      ],
+      "focus": [
+        "4:1",
+        "4:8",
+        "4:12"
+      ],
+      "studyFocus": "走到聖所為何不算回來？",
+      "meditation": "主文、兩題及行動從酒、水與祭物出發",
+      "faith": "不羞辱身體，不把受災者視作禍因",
+      "devotionalLength": 253,
+      "range": "4"
     }
   },
   "canonical": {
