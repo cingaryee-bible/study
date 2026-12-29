@@ -183460,7 +183460,7 @@
       "day": 696,
       "book": "列王紀下",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "אַתֶּם הֹלְכִים ／ אַתָּה שֹׁלֵחַ",
@@ -183536,8 +183536,9 @@
           "https://biblehub.com/text/2_kings/1-6.htm"
         ],
         [
-          "Bible Hub｜1:12，神的火",
-          "https://www.biblegateway.com/passage/?search=2+Kings+1&version=NET"
+          "Open Scriptures Hebrew Bible｜1:12，神的火",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "《和合本修訂版》王下 8:16｜南國登基年及異讀",
@@ -183643,14 +183644,15 @@
       "faith": "求問神諭與求醫分開；不猜兵士的罪，不以天火授權報復。",
       "studyFocus": "從床到山追查下降的主語和命令來源。路 9 移至選讀。",
       "meditation": "13–15 節可分辨請求、受安慰者和同路人，默想不依賴路加。",
-      "devotionalLength": 259
+      "devotionalLength": 259,
+      "bookReview": "按1:15單數尾綴修正怕誰和未知的心情，讓軍官的求情與先知的同行相接。兩問保留無名兵士，分辨路9的門徒和先知。"
     },
     "10684": {
       "id": 10684,
       "day": 697,
       "book": "列王紀下",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "פִּי־שְׁנַיִם",
@@ -183718,32 +183720,36 @@
           "https://biblehub.com/text/2_kings/2-22.htm"
         ],
         [
-          "Bible Hub｜2:23，年齡用語和上去",
-          "https://www.biblegateway.com/passage/?search=2+Kings+2&version=NET"
+          "Open Scriptures Hebrew Bible｜2:23，年齡用語和上去",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜2:24，詛咒、撕裂與部分用語",
           "https://biblehub.com/text/2_kings/2-24.htm"
         ],
         [
-          "Bible Hub｜2:9，兩份與你的靈",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml"
+          "Open Scriptures Hebrew Bible｜2:9，兩份與你的靈",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "《和合本修訂版》申 21:15–17｜長子的雙分",
           "https://www.bible.com/zh-TW/bible/2625/DEU.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         [
-          "Bible Hub｜申 21:17，長子的分額",
-          "https://biblehub.com/text/deuteronomy/21-17.htm"
+          "Open Scriptures Hebrew Bible｜申 21:17，長子的分額",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Deut.xml",
+          "希伯來文"
         ],
         [
-          "Bible Hub｜2:19，土地與陰性分詞",
-          "https://biblehub.com/text/2_kings/2-19.htm"
+          "Open Scriptures Hebrew Bible｜2:19，土地與陰性分詞",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Brian P. Irwin｜The Curious Incident of the Boys and the Bears，Tyndale Bulletin 67.1（2016），23–35 頁，尤見利 26:22 的論證",
-          "https://www.tyndalebulletin.org/article/29406-the-curious-incident-of-the-boys-and-the-bears-2-kings-2-and-the-prophetic-authority-of-elisha/attachment/75805.pdf",
+          "https://www.tyndalebulletin.org/article/29406-the-curious-incident-of-the-boys-and-the-bears-2-kings-2-and-the-prophetic-authority-of-elisha.pdf",
           "研究論文"
         ],
         [
@@ -183845,7 +183851,8 @@
       "faith": "不否定升天與醫治；不把孩童改寫成暴徒，保留不相稱的疑問。",
       "studyFocus": "從第 9 節的請求追到見證和兩城後果，盟約比較收合。",
       "meditation": "10–13、21–24 節都能回應。第 14 節可直接化為禱告。",
-      "devotionalLength": 254
+      "devotionalLength": 254,
+      "bookReview": "2:14兩次寫打水，分清去回程與同一節重述的可能。重核申21:17、2:23–24詞形及Irwin論文。留喪別與承繼，沒有推算孩童死數。"
     },
     "10685": {
       "id": 10685,
