@@ -151,7 +151,7 @@ function readingCard(l){
   content+=section('簡明導論 · '+l.book,txt('全卷 '+books.find(x=>x.name===l.book).chapters+' 章，分 '+passages.length+' 段研讀。明天開始讀'+passages[0].name+'。')+
    '<details><summary>全卷閱讀次序</summary>'+passages.map(entry).join('')+'</details>','soft','books')
  }else if(l.refs.length)content+=section('先讀經文',l.readings.map((r,i)=>row(scripture(r),btn('versions:'+i,'譯本對照','sm'))).join('')+txt('YouVersion · 中文標準譯本（繁體）')+(l.id===10099?txt('本段是馬可福音的長結尾，部分早期抄本在 16:8 結束。請一併閱讀譯本註腳。','gap')+link('https://bible.usccb.org/bible/mark/16','抄本說明（英文） ↗'):'')+(l.id===10098?txt('下一日會另讀長結尾 16:9–20。','gap'):''),'soft','books')
- else if(topic)content+=section('延伸對讀',scripture(topic)+txt('本日為專題，對讀經文不重複計入進度。'),'soft','books')
+ else if(topic)content+=section('延伸對讀',(l.cardParallel?'<div class="stack">'+scripture(topic)+scripture(l.cardParallel)+'</div>':scripture(topic))+txt('本日為專題，對讀經文不重複計入進度。'),'soft','books')
  else if(l.review){
   const [a,b]=l.review
   content+=section(intro?'準備閱讀':'回顧經文',txt('Day '+pad(a)+'–'+pad(b)+'　·　'+l.book,'accent')+'<details><summary>展開本段經文</summary>'+all.slice(a-1,b).filter(x=>x.book===l.book&&x.refs.length).map(entry).join('')+'</details>','soft','books')
