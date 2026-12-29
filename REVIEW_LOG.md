@@ -6156,3 +6156,6 @@ https://study.cingaryee.com/#read-20563　https://study.cingaryee.com/#read-1063
 ## 2026-12-29　箴言第二輪 B2｜第 618、619 日，亞古珥的問題與卷末城門
 
 覆核及測試見同批 BOOK_REVIEW_LOG.md。建置 01634390f8549b3f。接續　B3 第 585 日導論。
+## 2026-12-29　箴言第二輪 B3｜第 585 日，讓初讀者試解一道謎
+
+覆核及測試見同批 BOOK_REVIEW_LOG.md。建置 3cbce9687e2d44f1。接續　B4 第 586–588 日。
