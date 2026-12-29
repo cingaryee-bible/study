@@ -163,7 +163,27 @@
       "14 個 test/*.cjs、release、review、git diff --check"
     ],
     "upgradeFrom": "659bf58b8582609e",
-    "contentCommit": "988064613a22a0b0772d73166321bca320f21a33"
+    "contentCommit": "988064613a22a0b0772d73166321bca320f21a33",
+    "base": "ace9861b6be31a8bea9b1439b1122018f964ea22",
+    "reviewedCommit": "4c2399ff7b8b9ad177022b775242b6305d78e782",
+    "days": [
+      620,
+      621,
+      622,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      629,
+      630,
+      631,
+      632
+    ],
+    "build": "dc6fd451c2d60a45",
+    "liveWorkerAssets": 49,
+    "docsTree": "799056971b49eeb79766ef22bb1ea95a086ac624"
   },
   "repetition": [
     "620/623《麥田》重圖，行人比例與光影各有作用。622/626 兩籃非同物，須分開食物與陪葬物的證據。",
@@ -370,6 +390,13 @@
       ],
       "build": "dc6fd451c2d60a45",
       "parent": "988064613a22a0b0772d73166321bca320f21a33"
+    },
+    {
+      "stage": "P",
+      "days": [],
+      "readOnly": [],
+      "build": "dc6fd451c2d60a45",
+      "parent": "4c2399ff7b8b9ad177022b775242b6305d78e782"
     }
   ],
   "unresolved": [],
@@ -18591,13 +18618,13 @@
       ]
     }
   },
-  "completed": false,
-  "published": false,
-  "liveChecked": false,
+  "completed": true,
+  "published": true,
+  "liveChecked": true,
   "testsPassed": true,
   "previousMain": "633505702c3a08eb16c87d204ac595be35027b73",
-  "phase": "C",
-  "next": "待對照 main 分支，再發佈同一建置和回查正式站。",
+  "phase": "complete",
+  "next": "《傳道書》第二輪完成並上線。範圍止於第 632 日，前後書卷只覆讀銜接，未改動。",
   "pendingDays": [],
   "pendingRevision": [],
   "pendingAcceptance": [],
@@ -18615,5 +18642,47 @@
     "死後經歷與衰老詩每個意象所指"
   ],
   "contentAccepted": true,
-  "readyToPublish": true
+  "readyToPublish": false,
+  "main": "a2f84cd5605e13e9333b758b49fb75edb419b18d",
+  "editorialCommit": "4c2399ff7b8b9ad177022b775242b6305d78e782",
+  "deployment": "52509144003",
+  "website": "https://study.cingaryee.com/",
+  "compareGroups": 42,
+  "testedWidths": [
+    320,
+    390
+  ],
+  "physicalDevice": false,
+  "proofs": [
+    620,
+    621,
+    622,
+    623,
+    624,
+    625,
+    626,
+    627,
+    628,
+    629,
+    630,
+    631,
+    632
+  ],
+  "liveBuild": "dc6fd451c2d60a45",
+  "acceptanceBuild": "dc6fd451c2d60a45",
+  "livePages": 13,
+  "liveImages": 13,
+  "distinctLiveImages": 12,
+  "liveFiles": [
+    "version.json",
+    "index.html",
+    "route.js",
+    "study/ecclesiastes.json",
+    "sw.js",
+    "open.html",
+    "app.js",
+    "app.css",
+    "updates.js",
+    "/"
+  ]
 }
