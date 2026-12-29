@@ -188778,6 +188778,331 @@
       "applications": [
         "派飯以外的人"
       ]
+    },
+    "10762": {
+      "id": 10762,
+      "day": 777,
+      "book": "列王紀下",
+      "kind": "歷史文化專題",
+      "revision": 1,
+      "words": [
+        [
+          "וַיִּשְׁלַח",
+          "wayyišlaḥ",
+          "他差遣",
+          "王下 18:17",
+          "同一詞形已見於第 14 節。先是希西家差人去拉吉，後是亞述王從拉吉派人。兩次方向相反的差遣，在賽 36:1–2 只讀到第二次。[10][4]"
+        ],
+        [
+          "הֲמִבַּלְעֲדֵי",
+          "hămibbalʿăḏê",
+          "難道離了……？",
+          "王下 18:25",
+          "問句開頭帶有「沒有、離開」的意思。將軍先用反問排除自己擅自進軍的可能，接着才說上帝對他講了甚麼。賽 36:10 同樣保留這個次序。[10][4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜王下 18，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/2KI.18.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 18，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜王下 18，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/2KI.18.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜2 Kings 18，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=2+Kings+18&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "The Met｜Cuneiform cylinder: inscription of Sennacherib describing his third campaign，86.11.197",
+          "https://www.metmuseum.org/art/collection/search/321775",
+          "館藏及圖像"
+        ],
+        [
+          "《中文標準譯本》｜賽 36，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.36.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜賽 36，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜賽 36，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/ISA.36.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isa，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜Isaiah 36，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Isaiah+36&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "Fordham University｜西拿基立戰役記錄，701 BCE",
+          "https://sourcebooks.web.fordham.edu/ancient/701sennach.asp",
+          "研究資料"
+        ],
+        [
+          "Sennacherib’s Campaign against Judah｜第十章，兩卷的先後問題",
+          "https://www.cambridge.org/core/books/abs/sennacheribs-campaign-against-judah/question-of-the-priority-of-isaiah-3637-vs-2-kings-18131937/D5186DBE13F05CB2BE7D924BBB73606A",
+          "研究資料"
+        ],
+        [
+          "Editorial fatigue and the relationship between 2 Kings 18–20 and Isaiah 36–39｜摘要",
+          "https://journals.sagepub.com/doi/abs/10.1177/03090892231185163",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版・神版》｜以賽亞書 7:1–9",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 19:20–28",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "18:17",
+          "question": "金銀送出後，怎樣接下一句？",
+          "phrases": [
+            "**但**亞述王**還是**派遣",
+            "亞述王從拉吉**差遣**",
+            "亞述王從拉吉**派**"
+          ],
+          "explanation": "《中文標準譯本》用「但」「還是」說明讀者的意外。《和合本修訂版》《新譯本》讓兩趟差遣的結果自行對照。希伯來文在這裏用接續敘事的動詞。[1][2][3]"
+        },
+        {
+          "ref": "賽 36:2",
+          "question": "誰站在水溝旁？",
+          "phrases": [
+            "將軍站在上池的**溝渠**旁",
+            "將軍站在上池的**水溝**旁",
+            "他站在上池的**水溝**旁"
+          ],
+          "explanation": "《中文標準譯本》《和合本修訂版》重提將軍，《新譯本》用「他」。三譯一致用單數，對照王下 18:17 的「他們」，可見這卷把焦點放在發言者。[7][8][9]",
+          "path": "ISA/36"
+        },
+        {
+          "ref": "賽 36:10",
+          "question": "誰說有上帝的意思？",
+          "phrases": [
+            "難道不是**出於耶和華**嗎",
+            "豈不是**出於耶和華**嗎",
+            "豈沒有**耶和華的意思**嗎"
+          ],
+          "explanation": "《新譯本》寫意旨，《中文標準譯本》《和合本修訂版》寫來源。三種問法都預期聽者點頭，沒有一種將這句話移到敘事者口中。[7][8][9]",
+          "path": "ISA/36"
+        }
+      ],
+      "images": [
+        [
+          "https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_197.jpg",
+          "泥上刻有多行楔形文字，照片只見部分銘文",
+          "西拿基立的戰役銘文泥筒｜亞述，約公元前 704–681 年",
+          "大都會藝術博物館 · 86.11.197 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321775",
+          "西拿基立第三次戰役銘文的局部。亞述王也記錄了希西家進貢。他的戰功記述有自己的聽眾，不能替耶路撒冷城外的對話作逐字記錄。[12][6]"
+        ]
+      ],
+      "range": "以賽亞書 36:1–10、列王紀下 18:13–25",
+      "passage": "以賽亞書 36:1–10、列王紀下 18:13–25",
+      "focus": [
+        "18:17",
+        "賽 36:2",
+        "賽 36:10"
+      ],
+      "devotionalLength": 264,
+      "faith": "分辨代言宣稱",
+      "studyFocus": "少了進貢的三節，讀者少了甚麼，又更容易看見甚麼？",
+      "meditation": "兩段均列先讀，逐一定位",
+      "themes": [
+        "平行敘事與權威"
+      ],
+      "history": [
+        "亞述銘文與上池外交"
+      ],
+      "arguments": [
+        "兩趟差遣對一次，問題獲不同分量"
+      ],
+      "connections": [
+        "賽 7 與王下 19"
+      ],
+      "debates": [
+        "依存方向不由缺文定案"
+      ],
+      "applications": [
+        "照護紀錄與倉卒判斷"
+      ]
+    },
+    "10763": {
+      "id": 10763,
+      "day": 778,
+      "book": "列王紀下",
+      "kind": "歷史文化專題",
+      "revision": 1,
+      "words": [
+        [
+          "הַנִּשְׁאָרִים",
+          "hannišʾārîm",
+          "那些剩下來的人",
+          "王下 25:11",
+          "分詞以複數描述「在城裏」仍在的人。別急着把這稱呼當作最終身分。讀到句子的動詞，他們也被擄走了。[4]"
+        ],
+        [
+          "הִשְׁאִיר",
+          "hišʾîr",
+          "他使人留下",
+          "王下 25:12、25:22",
+          "同一字根轉為使役。第 12 節的主語是護衛長，第 22 節是巴比倫王。作者讓我們看見一個決定怎樣從帝王延伸到農戶。[4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜王下 25，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/2KI.25.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 25，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜王下 25，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/2KI.25.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜2 Kings 25，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=2+Kings+25&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "The Met｜Sickle，1977.234.23",
+          "https://www.metmuseum.org/art/collection/search/326254",
+          "館藏及圖像"
+        ],
+        [
+          "Oded Lipschits｜巴比倫時期的猶大與耶路撒冷",
+          "https://www.tau.ac.il/sites/personal.tau.ac.il/files/media_server/1304/untitled%20folder/Lipschits_O._2001._Judah_Jerusalem_and_t.pdf#page=5",
+          "研究資料"
+        ],
+        [
+          "Marianne Grohmann｜公元前六世紀猶大聚落與農村生活，第 4 頁",
+          "https://bibliographie.uni-tuebingen.de/xmlui/bitstream/handle/10900/148261/Grohmann_045.pdf?sequence=1#page=4",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版・神版》｜耶利米書 39:9–10",
+          "https://www.bible.com/zh-TW/bible/2625/JER.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜耶利米書 40:7–12",
+          "https://www.bible.com/zh-TW/bible/2625/JER.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "25:11",
+          "question": "剩下的人是否都能留鄉？",
+          "phrases": [
+            "城中**殘留**的其餘民眾",
+            "城裏**剩下**的百姓",
+            "城中**剩下**的人民"
+          ],
+          "explanation": "《中文標準譯本》的「殘留」和《和合本修訂版》《新譯本》的「剩下」都指當時仍在城中的人。把整句讀完，去向才清楚。[1][2][3]"
+        },
+        {
+          "ref": "25:12",
+          "question": "留下的人要做甚麼？",
+          "phrases": [
+            "作**葡萄園丁**和耕田的農夫",
+            "叫他們**修整葡萄園**，耕種田地",
+            "去**修理葡萄園**和耕種田地"
+          ],
+          "explanation": "《中文標準譯本》用職業稱呼，《和合本修訂版》《新譯本》從工作說明身分。沒有一譯在這裏寫他們取得土地所有權。[1][2][3]"
+        },
+        {
+          "ref": "25:22",
+          "question": "管理者怎樣產生？",
+          "phrases": [
+            "**指派**",
+            "**立了**",
+            "**委派**"
+          ],
+          "explanation": "《中文標準譯本》《新譯本》把職務寫成管理，《和合本修訂版》稱省長。三譯都說任命出於巴比倫王，與猶大百姓從前膏立自己的王有別。[1][2][3]"
+        }
+      ],
+      "images": [
+        [
+          "https://images.metmuseum.org/CRDImages/an/web-large/ME1977_234_23.jpg",
+          "彎曲的金屬刀身，末端收窄",
+          "鐮刀｜館方歸入以東文化，公元前第一千紀",
+          "大都會藝術博物館 · 1977.234.23 · Purchase, H. Dunscombe Colt Gift, 1977 · CC0",
+          "https://www.metmuseum.org/art/collection/search/326254",
+          "這把鐵鐮刀，館方歸入以東文化。它能幫助我們想像割取作物時手裏拿着甚麼，不能辨認猶大農夫的工具。第 12 節寫得很清楚的是工作，沒有說明工具、田契和收成歸誰。[6]"
+        ]
+      ],
+      "range": "列王紀下 25:8–22",
+      "passage": "列王紀下 25:8–22",
+      "focus": [
+        "25:11",
+        "25:12",
+        "25:22"
+      ],
+      "devotionalLength": 268,
+      "faith": "區別帝國委任及神的心意",
+      "studyFocus": "「猶大人被擄」究竟說了多大的事？",
+      "meditation": "三類去向按 11–22 分辨",
+      "themes": [
+        "強遷與留下",
+        "土地"
+      ],
+      "history": [
+        "便雅憫聚落延續的限度"
+      ],
+      "arguments": [
+        "同根的剩下先指被擄者，再指耕種者"
+      ],
+      "connections": [
+        "耶 39、40 對讀"
+      ],
+      "debates": [
+        "去留不等同地權或獎懲"
+      ],
+      "applications": [
+        "留下的照顧者"
+      ]
     }
   },
   "canonical": {
