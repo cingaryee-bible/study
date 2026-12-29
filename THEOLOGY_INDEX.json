@@ -190529,6 +190529,308 @@
       "faith": "失職與連帶損失，不把所有享受定罪",
       "devotionalLength": 254,
       "range": "6"
+    },
+    "10707": {
+      "id": 10707,
+      "day": 720,
+      "book": "阿摩司書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "אֲנָךְ",
+          "ʾănāḵ",
+          "常譯鉛垂線，也可能指錫",
+          "摩 7:7–8",
+          "這個詞在希伯來聖經只見於這兩節。牆和手持的物件使量度的解釋很自然，但阿卡德語近似詞 annaku 指錫。若直接讀作金屬，牆與手中的錫象徵甚麼，便不易確定。兩種讀法都要讓第 8 節下半解釋異象。[4][5][6]"
+        ],
+        [
+          "נָבִיא",
+          "nāḇîʾ",
+          "先知",
+          "摩 7:14",
+          "「不是先知」和「不是先知的門徒」兩句沒有寫出帶時態的「是」。先知的「兒子」在這裏可以指隸屬先知群體的人。說話者正回答靠甚麼過活的質問。[4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜阿摩司書 7 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/AMO.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 7 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜阿摩司書 7 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/AMO.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Amos，列寧格勒抄本、詞形及讀寫異文",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜Amos 7，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Amos+7&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Andrew E. Hill｜Amos，The Gospel Coalition，第 7 章",
+          "https://www.thegospelcoalition.org/commentary/amos/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Esneh, Dattiers, Sycomore et Café Sur le Bord du Nil，1976.607.72",
+          "https://www.metmuseum.org/art/collection/search/261874",
+          "館藏與圖像"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 15:8–12",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜出埃及記 32:7–14",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:3",
+          "question": "上主的回答範圍有多大？",
+          "phrases": [
+            "**這事**不會發生了",
+            "**這災**可以免了",
+            "**這事**不會發生"
+          ],
+          "explanation": "《和合本修訂版》用「災」指明所見之事，另外兩譯用「事」保留指示語。到第 6 節，相似的回答又指着另一個異象。兩次都是對眼前代求的回應。[1][2][3][4]"
+        },
+        {
+          "ref": "7:9",
+          "question": "刀要攻擊誰？",
+          "phrases": [
+            "用刀劍攻擊**耶羅波安家**",
+            "用刀攻擊**耶羅波安的家**",
+            "用刀擊殺**耶羅波安家**"
+          ],
+          "explanation": "即使《新譯本》用更強烈的「擊殺」，也沒有略去「家」。這一字讓我們分得清王朝與王本人。[1][2][3]"
+        },
+        {
+          "ref": "7:11",
+          "question": "在祭司的報告裏，誰會死？",
+          "phrases": [
+            "**耶羅波安**將死在刀下",
+            "**耶羅波安**必被刀殺",
+            "**耶羅波安**必死在刀下"
+          ],
+          "explanation": "三譯都改由王本人作主語。比較上一組時，也要留意第 9 節那個宣告要起來的「我」，在報告中消失了。[1][2][3][4]"
+        },
+        {
+          "ref": "7:14",
+          "question": "哪個字把讀者帶回蒙召以前？",
+          "phrases": [
+            "我**原**不是先知",
+            "我**原**不是先知",
+            "我**原**不是先知"
+          ],
+          "explanation": "三譯都從第 15 節回望阿摩司早年的工作。若按現在理解，則是在說他並不以先知為職業，正好回應第 12 節的吃飯問題。不論採哪個時間，差遣的根據都在第 15 節上主親自發出的命令。[1][2][3][5]"
+        }
+      ],
+      "passage": "阿摩司書 7",
+      "themes": [
+        "代求",
+        "差遣",
+        "王權"
+      ],
+      "history": [
+        "王的收割可能為稅，桑樹不是資產證明"
+      ],
+      "arguments": [
+        "兩次代求對讀這地不能承擔，分辨王家與王本人"
+      ],
+      "connections": [
+        "713 見與說、721 再問、723 兩道去"
+      ],
+      "debates": [
+        "錫或垂線、先知現在或過去、祭司動機未定"
+      ],
+      "applications": [
+        "群組截圖與轉述"
+      ],
+      "images": [
+        [
+          "https://images.metmuseum.org/CRDImages/ph/web-large/DP138588.jpg",
+          "尼羅河沿岸高直的棕樹與樹冠寬闊的大樹",
+          "埃及埃斯納的棕樹、桑樹與河邊咖啡館｜Félix Teynard，1851–52 年攝，1853–54 年印",
+          "The Met · 1976.607.72 · Purchase, Lila Acheson Wallace Gift, 1976 · CC0",
+          "https://www.metmuseum.org/art/collection/search/261874",
+          "《和合本修訂版》譯「桑樹」，《中文標準譯本》指明是西克莫無花果樹。這張埃及鹽紙照片讓人觀察樹冠，沒有拍下阿摩司工作的猶大園地，亦無從判斷他擁有多少田產。[1][2][5][7]"
+        ]
+      ],
+      "focus": [
+        "7:3",
+        "7:9",
+        "7:11",
+        "7:14"
+      ],
+      "studyFocus": "替群體求情的先知怎會被控謀反？",
+      "meditation": "報告、代求和刀劍兩問均限本章",
+      "faith": "保留上主回應與審判，家人所受傷害並非授權",
+      "devotionalLength": 259,
+      "range": "7"
+    },
+    "10708": {
+      "id": 10708,
+      "day": 721,
+      "book": "阿摩司書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "קָיִץ",
+          "qāyiṣ",
+          "夏季、夏果",
+          "摩 8:1–2",
+          "「一筐」使我們知道這裏指當季收成。這是停頓處的讀法。兩節都把這個詞放在一小句的末尾，第二次由阿摩司親口說出。[4][5]"
+        ],
+        [
+          "הַקֵּץ",
+          "haqqēṣ",
+          "那結局",
+          "摩 8:2",
+          "除去冠詞，קֵץ（qēṣ）跟夏果近音。北方口音是否使兩者完全同音，難以確定。這是用相似的聲音轉入宣告，並不表示兩詞意思相同。[4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜阿摩司書 8 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/AMO.8.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 8 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜阿摩司書 8 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/AMO.8.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Amos，列寧格勒抄本、詞形及讀寫異文",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜Amos 8，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Amos+8&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Andrew E. Hill｜Amos，The Gospel Coalition，第 8 章",
+          "https://www.thegospelcoalition.org/commentary/amos/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Basket with Lid，22.3.65a, b",
+          "https://www.metmuseum.org/art/collection/search/552485",
+          "館藏與圖像"
+        ],
+        [
+          "《和合本修訂版・神版》｜利未記 19:35–37",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 4:6–8",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 2:6",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:3",
+          "question": "哪裏的歌聲停了？",
+          "phrases": [
+            "**聖殿**的歌聲必變為哀號",
+            "**宮殿**裏的詩歌要變為哀號",
+            "**聖殿**的歌聲必變為哀號"
+          ],
+          "explanation": "הֵיכָל（hêḵāl）可以指王宮或聖殿。《和合本修訂版》旁註另提到唱歌的女子。若聽成宮廷的歌，第六章的宴樂猶在耳邊。若聽成聖殿的歌，第五章被拒聽的琴聲便近了。無論在哪裏，第 10 節已把範圍擴到一切歌曲。[1][2][3][5]"
+        },
+        {
+          "ref": "8:5",
+          "question": "賣糧與收銀，哪一邊動了手腳？",
+          "phrases": [
+            "**縮小量斗，加重秤砣**",
+            "把**伊法變小，把舍客勒變大**",
+            "把**升斗弄小**，收銀子卻用**加重了的法碼**"
+          ],
+          "explanation": "《和合本修訂版》保留兩個度量單位，《中文標準譯本》說出工具，《新譯本》再分清交易的兩步。動詞都是使東西改變，表面的單價即使沒變，窮人也已兩頭受損。[1][2][3][4]"
+        },
+        {
+          "ref": "8:11",
+          "question": "人拒絕聽，還是想聽也聽不到？",
+          "phrases": [
+            "**聽不到**耶和華的話語",
+            "**不聽**耶和華的話",
+            "**聽不見**耶和華的話"
+          ],
+          "explanation": "希伯來文寫的是「為要聽」而有的飢荒。「不聽」單獨讀來容易像是拒絕，下一節卻說他們奔跑尋找也找不着。這次的苦在於聽不到。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "阿摩司書 8",
+      "themes": [
+        "饑荒",
+        "交易",
+        "忽略主言"
+      ],
+      "history": [
+        "伊法與舍客勒區分，館藏籃直徑六厘米"
+      ],
+      "arguments": [
+        "兩個方向的量器、兩次起誓、從當聽到找不到"
+      ],
+      "connections": [
+        "715 鞋與銀、717 同一奔走動詞、720 再問"
+      ],
+      "debates": [
+        "宮殿或聖殿、起誓的路不強解"
+      ],
+      "applications": [
+        "報價透明及付出與所得"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/552485/1229286/main-image",
+          "小籃的蓋子略為隆起，外壁可見密集的編織紋",
+          "有蓋小籃｜埃及底比斯，約公元前 721–525 年，棕櫚纖維與蘆葦",
+          "The Met · 22.3.65a, b · Rogers Fund and Edward S. Harkness Gift, 1922 · CC0",
+          "https://www.metmuseum.org/art/collection/search/552485",
+          "館藏小籃直徑只有六厘米。它能讓我們看清編織紋，卻不能拿來估計異象中一筐果子的分量，更不能把它當作第 5 節量糧的伊法。[7]"
+        ]
+      ],
+      "focus": [
+        "8:3",
+        "8:5",
+        "8:11"
+      ],
+      "studyFocus": "等候開市為何走到饑荒？",
+      "meditation": "從第 5 節試算，4 與 12 節試答",
+      "faith": "以色列人誓詞有歸屬，喪子意象不套在個人身上",
+      "devotionalLength": 256,
+      "range": "8"
     }
   },
   "canonical": {
