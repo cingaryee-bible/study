@@ -6904,3 +6904,14 @@ https://study.cingaryee.com/#read-20563　https://study.cingaryee.com/#read-1063
 驗證　與基線對照，1–31 章各納入一天，日序、範圍、ID、所有獎勵及使用者資料邏輯不變。全站 106 個 docs/test 檔對 main 僅七個差異，目錄差異僅 613 題。node release.cjs、14 組測試及 tools/review.cjs 全過。
 
 建置 9266013645aa07a5。接續　僅整合已驗收的七個網站檔案，核對正式站入口、全文及版本。
+
+
+## 2026-12-29　箴言第二輪 P1｜正式版 9266013645aa07a5 上線驗收
+
+驗證　發佈前 editorial-review 5257de1ff4eeee965e1f6ec3fcc431dceaa09b91，main 由 1ebf0ac9c0c9dcf84fd9a2d6083258509b745631 更新至 6aac14cb4929f5b3ebff0ae1a5ce80c34233f092。GitHub Pages 52443375560 部署成功。核對 main 內 106 個網站與測試檔案，跟驗收版完全相同。
+
+驗證　https://study.cingaryee.com/ 以預設和帶版本網址各取一次，兩次 7/7 檔案逐位元相同。Chromium 390 像素模擬正式站逐篇開啟 26 頁，26 幅圖片載入，81 組對讀、註號、收合、放大和重溫入口通過。雙向點按 584↔585、595↔596、604↔605、619↔620。未用實體手機，未在正式站寫入筆記。
+
+驗證　https://study.cingaryee.com/#read-10576　https://study.cingaryee.com/#read-10586　https://study.cingaryee.com/#read-10595　https://study.cingaryee.com/#read-10609
+
+建置 9266013645aa07a5。接續　《箴言》第二輪已完成。第 620 日僅銜接句校正，《傳道書》仍待獨立研讀。

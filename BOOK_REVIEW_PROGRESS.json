@@ -452,6 +452,12 @@
         619
       ],
       "build": "9266013645aa07a5"
+    },
+    {
+      "batch": "P1",
+      "title": "正式版 9266013645aa07a5 上線驗收",
+      "days": [],
+      "build": "9266013645aa07a5"
     }
   ],
   "unresolved": [],
@@ -17827,19 +17833,19 @@
       ]
     }
   },
-  "completed": false,
-  "published": false,
-  "liveChecked": false,
+  "completed": true,
+  "published": true,
+  "liveChecked": true,
   "testsPassed": true,
-  "phase": "C",
-  "next": "僅整合已驗收的七個網站檔案，核對正式站入口、全文及版本。",
+  "phase": "P",
+  "next": "《箴言》第二輪已完成。第 620 日僅銜接句校正，《傳道書》仍待獨立研讀。",
   "pendingDays": [],
   "pendingRevision": [],
   "pendingAcceptance": [],
   "build": "9266013645aa07a5",
   "contentAccepted": true,
   "acceptanceBuild": "9266013645aa07a5",
-  "readyToPublish": true,
+  "readyToPublish": false,
   "compareGroups": 81,
   "testedWidths": [
     320,
@@ -17858,5 +17864,13 @@
     "day": 620,
     "status": "pending",
     "edit": "箴 31:28–31 的銜接首句"
-  }
+  },
+  "main": "6aac14cb4929f5b3ebff0ae1a5ce80c34233f092",
+  "previousMain": "1ebf0ac9c0c9dcf84fd9a2d6083258509b745631",
+  "editorialCommit": "5257de1ff4eeee965e1f6ec3fcc431dceaa09b91",
+  "website": "https://study.cingaryee.com/",
+  "deployment": "52443375560",
+  "liveBuild": "9266013645aa07a5",
+  "livePages": 26,
+  "liveImages": 26
 }
