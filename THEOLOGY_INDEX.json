@@ -188332,6 +188332,305 @@
       "applications": [
         "改制下的勞動者"
       ]
+    },
+    "10759": {
+      "id": 10759,
+      "day": 774,
+      "book": "列王紀下",
+      "kind": "經文",
+      "revision": 1,
+      "words": [
+        [
+          "שָׁב",
+          "šāḇ",
+          "他轉回",
+          "王下 23:25",
+          "動詞後用 אֶל 指明方向，約西亞轉向耶和華。接連三個「盡」指出這位王把甚麼都帶進這次轉向。[5][4]"
+        ],
+        [
+          "לֹא שָׁב",
+          "lōʾ šāḇ",
+          "祂沒有轉回",
+          "王下 23:26",
+          "同一動詞加上否定，主語換成耶和華，後接表示離開的介詞。王轉向主，主卻沒有從烈怒轉回。希伯來文把兩句扣得比中文更緊。[5][4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜王下 23，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/2KI.23.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 23，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜王下 23，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/2KI.23.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜2 Kings 23，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=2+Kings+23&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "The Met｜Lamp，34.126.63",
+          "https://www.metmuseum.org/art/collection/search/323173",
+          "館藏及圖像"
+        ],
+        [
+          "Livius｜巴比倫編年史 ABC 3，埃及渡河援軍",
+          "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 22:18–20",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 18:5–6",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜申命記 6:4–9",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜出埃及記 12:24–27",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "23:22",
+          "question": "從未守過節嗎？",
+          "phrases": [
+            "像**這樣**的逾越節",
+            "**這樣**的逾越節",
+            "像**這次**的逾越節"
+          ],
+          "explanation": "《中文標準譯本》《和合本修訂版》的「這樣」和《新譯本》的「這次」都限定了比較範圍。不能由此斷言自士師以來無人守過節。[1][2][3]"
+        },
+        {
+          "ref": "23:26",
+          "question": "上帝的怒氣怎樣了？",
+          "phrases": [
+            "沒有**收回**",
+            "仍不**止息**",
+            "並沒有把他向猶大所發的烈怒**消除**"
+          ],
+          "explanation": "《中文標準譯本》《新譯本》把動作歸給上帝，《和合本修訂版》讓人聽見怒氣持續。三譯接着都提瑪拿西，並未取消上一節的讚許。[1][2][3]"
+        },
+        {
+          "ref": "23:29",
+          "question": "法老來做甚麼？",
+          "phrases": [
+            "**攻打幼發拉底河那裡的亞述王**",
+            "**到亞述王那裏**",
+            "**幫助亞述王**"
+          ],
+          "explanation": "《和合本修訂版》保留行軍方向。《中文標準譯本》解作攻打，《新譯本》解作援助。原文這組動詞與介詞可以用於攻擊，但編年史記下埃及大軍跟亞述王渡河進攻哈蘭。就軍事形勢而言，援助較可信。[5][7][1][2][3]"
+        }
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/323173/690772/main-image",
+          "淺身陶燈，左前方的口沿向內捏攏，形成一道窄槽",
+          "拉吉的陶燈｜約公元前八世紀末至七世紀",
+          "大都會藝術博物館 · 34.126.63 · Gift of Harris D. and H. Dunscombe Colt, 1934 · CC0",
+          "https://www.metmuseum.org/art/collection/search/323173",
+          "拉吉出土的日用陶燈，燈口有一道安放燈芯的槽。它沒有標記是哪一戶人家所用。當經文從全地的貢額寫到「各人」，試想一項國家的支出如何走進普通人家的日常用度。[6]"
+        ]
+      ],
+      "range": "23:21–37",
+      "passage": "列王紀下 23:21–37",
+      "focus": [
+        "23:22",
+        "23:26",
+        "23:29"
+      ],
+      "devotionalLength": 254,
+      "faith": "歸回不由國運驗證",
+      "studyFocus": "如果結果沒有改變，守節還有甚麼用？",
+      "meditation": "兩次無可比和三項代價",
+      "themes": [
+        "歸回與烈怒",
+        "逾越節"
+      ],
+      "history": [
+        "埃及援亞述與本地徵收"
+      ],
+      "arguments": [
+        "兩個轉回主語有別，出埃及與死在埃及"
+      ],
+      "connections": [
+        "18 倚靠、22 平安下葬"
+      ],
+      "debates": [
+        "23:29 三譯與 ABC 3"
+      ],
+      "applications": [
+        "舊債與已發生的改變"
+      ]
+    },
+    "10760": {
+      "id": 10760,
+      "day": 775,
+      "book": "列王紀下",
+      "kind": "經文",
+      "revision": 1,
+      "words": [
+        [
+          "אָבָה",
+          "ʾāḇâ",
+          "願意",
+          "王下 24:4",
+          "前有否定詞，後有「赦免」的不定詞。句子指向上帝對剛提到的血債所作的決定。若把「不願」讀成「沒有能力」，意思就變了。[5][4]"
+        ],
+        [
+          "וְהִגְלָה",
+          "wǝhiḡlâ",
+          "他使人離鄉",
+          "王下 24:14",
+          "使役形指明有人迫使別人離開。中文常把事件稱為「被擄」，回到這句話，先追問主語是誰，便看見下令遷移的人。[4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜王下 24，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/2KI.24.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 24，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜王下 24，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/2KI.24.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜2 Kings 24，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=2+Kings+24&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "The Met｜Cuneiform cylinder: inscription of Nebuchadnezzar II describing the construction of the outer city wall of Babylon，86.11.60",
+          "https://www.metmuseum.org/art/collection/search/321676",
+          "館藏及圖像"
+        ],
+        [
+          "Livius｜巴比倫編年史 ABC 5，背面 11–13 行",
+          "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle?level=2",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 21:10–16",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 20:12–18",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜耶利米書 24:1–7",
+          "https://www.bible.com/zh-TW/bible/2625/JER.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "24:4",
+          "question": "怎樣讀這句拒絕？",
+          "phrases": [
+            "**不願赦免**",
+            "**不願赦免**",
+            "**決不赦免**"
+          ],
+          "explanation": "《中文標準譯本》《和合本修訂版》寫意願，《新譯本》強調決斷。三譯都在這句之前兩度提起無辜人的血，為拒絕指出具體緣由。[1][2][3]"
+        },
+        {
+          "ref": "24:14",
+          "question": "一萬人的範圍清楚嗎？",
+          "phrases": [
+            "**包括**所有的木匠和鐵匠",
+            "**連同**所有的木匠和鐵匠",
+            "**還有**工匠、鐵匠"
+          ],
+          "explanation": "《中文標準譯本》明確歸入一萬，《和合本修訂版》並列，《新譯本》較易令人另計。下一段又列部分相同的職業，數字要連同敘述層次考慮。[1][2][3]"
+        },
+        {
+          "ref": "24:16",
+          "question": "哪些人能打仗？",
+          "phrases": [
+            "全是**能作戰**的",
+            "全是**能上陣**的勇士",
+            "全都是**能作戰**的勇士"
+          ],
+          "explanation": "《和合本修訂版》的「上陣」和《中文標準譯本》《新譯本》的「作戰」都接在工匠之後。這份清單也在交代一座城失去了哪些力量。[1][2][3]"
+        }
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321676/1575267/main-image",
+          "楔形文字泥圓柱，記載巴比倫王尼布甲尼撒的城牆工程",
+          "巴比倫外城牆銘文｜尼布甲尼撒二世時期，約公元前 604–562 年，陶泥",
+          "大都會藝術博物館 · 86.11.60 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321676",
+          "尼布甲尼撒二世以泥圓柱銘文記述巴比倫外城牆的建造。這是君王為自己的工程留下的記錄。與第 14 節並看，誰能動員人手，誰失去了工匠？銘文不能證明這批猶大人參與過這項工程。[6]"
+        ]
+      ],
+      "range": "24",
+      "passage": "列王紀下 24",
+      "focus": [
+        "24:4",
+        "24:14",
+        "24:16"
+      ],
+      "devotionalLength": 259,
+      "faith": "被擄者身分不是品行評級",
+      "studyFocus": "為甚麼已經寫了「全耶路撒冷」，還要再列一次？",
+      "meditation": "兩度血和工匠皆可找到",
+      "themes": [
+        "血債與強遷",
+        "兩次背叛"
+      ],
+      "history": [
+        "ABC 5 與 597 紀年"
+      ],
+      "arguments": [
+        "重報王與母親顯示兩份名單可能重疊"
+      ],
+      "connections": [
+        "21 血債與 25 再圍"
+      ],
+      "debates": [
+        "數目和年數不強合"
+      ],
+      "applications": [
+        "社區技藝及工價"
+      ]
     }
   },
   "canonical": {
