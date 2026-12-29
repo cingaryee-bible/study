@@ -6147,3 +6147,6 @@ https://study.cingaryee.com/#read-20563　https://study.cingaryee.com/#read-1063
 ## 2026-12-29　箴言第二輪 A2｜智慧的筵席、雅歌轉場與首批短詩
 
 詳見 BOOK_REVIEW_LOG.md。建置 a63d0c46a9122cce。接續　A3 第 610–619 日，評定弱篇及重複處。
+## 2026-12-29　箴言第二輪 A3｜第十七章至卷末與全卷優次
+
+詳見 BOOK_REVIEW_LOG.md。建置 a63d0c46a9122cce。接續　B1 先補 613、614 的集子邊界與依據，再按優次覆核全卷。
