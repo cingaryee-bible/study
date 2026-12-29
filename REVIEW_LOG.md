@@ -6171,3 +6171,6 @@ https://study.cingaryee.com/#read-20563　https://study.cingaryee.com/#read-1063
 ## 2026-12-29　箴言第二輪 B7｜第 595 日，從兩席宴飲回看前九章
 
 覆核及測試見同批 BOOK_REVIEW_LOG.md。建置 882dc059e4f05904。接續　B8 第 605–607 日。
+## 2026-12-29　箴言第二輪 B8｜第 605–607 日，兩張口、兩種得人與未到的願望
+
+覆核及測試見同批 BOOK_REVIEW_LOG.md。建置 9906a7334055a161。接續　B9 第 608–610 日。
