@@ -502,6 +502,7 @@ function article(){
  if(g)out+=(g.pair?prose(g.pair):'')+prose(g.themes)+prose(g.cautions)+section('帶着問題出發',paras(g.explore))
  else out+=prose(l.study)+(l.parallel?section('經文對讀',scripture(l.parallel)+paras([l.parallel[2]])):'')
  if(g&&l.parallel)out+=section('經文對讀',scripture(l.parallel)+paras([l.parallel[2]]))
+ if(l.studyNotes)out+=section('延伸研究 · '+l.studyNotes[0],paras(l.studyNotes.slice(1)),'research','books',false)
  if(l.recap)out+=prose(l.recap)
  out+=section((intro?'讀前預備':'整合靈修')+' · '+l.devotion[0],paras(l.devotion.slice(1)),'soft','paw')+section('留一點時間默想',paras(l.questions)+btn('edit:'+l.id,icon('journal')+('寫在手帳'),'btn'))+section(intro?'讀經前的禱告':'回應禱告',paras([l.prayer]),'soft','quiet')+section('今日實踐',paras([l.action]))
  if(guided){
