@@ -190831,6 +190831,180 @@
       "faith": "以色列人誓詞有歸屬，喪子意象不套在個人身上",
       "devotionalLength": 256,
       "range": "8"
+    },
+    "10709": {
+      "id": 10709,
+      "day": 722,
+      "book": "阿摩司書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "אָקִים",
+          "ʾāqîm",
+          "我要使它立起",
+          "摩 9:11",
+          "同一形式出現兩次，由上主作主語。五章的哀歌說無人扶起跌倒的以色列，這裏同一詞根卻有了行動者。兩幅圖不宜完全重疊，先前跌倒的是少女形象的以色列，現在立起的是大衛的帳幕。[4][8]"
+        ],
+        [
+          "וּנְטַעְתִּים",
+          "ûnəṭaʿtîm",
+          "我要栽植他們",
+          "摩 9:15",
+          "第 14 節「他們」是栽葡萄園的人，第 15 節動詞末尾的「他們」成了被栽下的對象。前一句還在談收成，下一句已在談耕種的人能否留下。[4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜阿摩司書 9 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/AMO.9.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 9 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜阿摩司書 9 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/AMO.9.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Amos，列寧格勒抄本、詞形及讀寫異文",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜Amos 9，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Amos+9&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Andrew E. Hill｜Amos，The Gospel Coalition，第 9 章",
+          "https://www.thegospelcoalition.org/commentary/amos/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Grapevine，1985.328.23",
+          "https://www.metmuseum.org/art/collection/search/544064",
+          "館藏與圖像"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 5:2、10–12",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜使徒行傳 15:12–21",
+          "https://www.bible.com/zh-TW/bible/2625/ACT.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "George E. Howard 譯｜NETS，The Twelve Prophets，頁 795，摩 9:11–12",
+          "https://ccat.sas.upenn.edu/nets/edition/32-twelve-nets.pdf",
+          "古希臘譯本英譯"
+        ],
+        [
+          "W. Edward Glenny｜The Septuagint and Apostolic Hermeneutic，BBR 22，2012，摘要",
+          "https://www.galaxie.com/article/bbr22-1-01",
+          "研究資料"
+        ],
+        [
+          "Jason Radine｜The Book of Amos: A Retrospect on the Fall of Israel，書末的增補說",
+          "https://thetorah.com/article/the-book-of-amos-a-retrospect-on-the-fall-of-israel",
+          "研究資料"
+        ],
+        [
+          "Stephen J. Bramer｜The Structure of Amos 9:7–15，1999，開篇論證",
+          "https://www.galaxie.com/article/bsac156-623-02?highlight=remnant",
+          "研究資料"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "9:1",
+          "question": "「頭」指領袖，還是眾人的頭？",
+          "phrases": [
+            "砸落在他們所有人**頭上**",
+            "剪除眾人當中**為首的**",
+            "落在眾人的**頭上**"
+          ],
+          "explanation": "《和合本修訂版》正文把「為首的」與「最後的」對舉，旁註保留建築倒下的讀法。《中文標準譯本》《新譯本》都延續柱頂受擊的畫面。兩種理解最後都落在無人能逃。[1][2][3][5]"
+        },
+        {
+          "ref": "9:8",
+          "question": "否定的是哪一種結局？",
+          "phrases": [
+            "不會把雅各家**徹底**除滅",
+            "不將雅各家滅絕**淨盡**",
+            "不把雅各家**完全**除滅"
+          ],
+          "explanation": "三譯都特別標出程度。原文在否定詞後重複同一動詞的兩種形式，強調不會滅盡雅各家。上半句對有罪國度的宣告仍然在。[1][2][3][4]"
+        },
+        {
+          "ref": "9:12",
+          "question": "以東剩下的，譯文說到哪一步？",
+          "phrases": [
+            "獲得以東的**餘剩之地**",
+            "接管以東**所剩餘的**",
+            "獲得以東**所餘剩的**"
+          ],
+          "explanation": "希伯來文寫「以東的餘剩」，沒有另寫「地」。《中文標準譯本》從疆域理解，《和合本修訂版》《新譯本》讓人也能想到居民。三譯同樣以以東為被接管的一方。[1][2][3][4][5]"
+        },
+        {
+          "ref": "9:15",
+          "question": "人被栽在哪裏？",
+          "phrases": [
+            "栽種在**自己的土地**上",
+            "栽植於**本地**",
+            "栽於**他們自己的土地**"
+          ],
+          "explanation": "原文兩次提「他們的土地」，接着說是上主賜的。讀到「本地」，要跟上一節歸回、居住和收成的百姓連起來。這塊地是可以繼續生活下去的家園。[1][2][3][4]"
+        }
+      ],
+      "passage": "阿摩司書 9",
+      "themes": [
+        "餘民",
+        "大衛帳幕",
+        "歸回"
+      ],
+      "history": [
+        "篩孔與農事相接，埃及浮雕按館頁改年"
+      ],
+      "arguments": [
+        "眼目所向、國與家、三對動作到栽植人"
+      ],
+      "connections": [
+        "718 不得住與喝，徒十五留延伸，723 回看誰的地"
+      ],
+      "debates": [
+        "末段成書與希臘譯法分問，篩留石或穀"
+      ],
+      "applications": [
+        "搬屋、寄存與等待"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544064/1162339/main-image",
+          "彩繪石灰岩殘塊，枝條伸向一串葡萄",
+          "葡萄藤｜埃及新王國，約公元前 1347–1330 年，可能原屬阿瑪納",
+          "The Met · 1985.328.23 · Gift of Norbert Schimmel, 1985 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544064",
+          "畫面只留下一段枝子和果實。第 14 節卻在栽植之後多加一個動詞。要等到誰能喝到酒，這幅農事圖才算完整？這是埃及浮雕，無法說明北國葡萄園的產量。[7]"
+        ]
+      ],
+      "focus": [
+        "9:1",
+        "9:8",
+        "9:12",
+        "9:15"
+      ],
+      "studyFocus": "無人能逃怎能又不滅盡？",
+      "meditation": "兩題在 8、10、14 節，毋須讀使徒行傳",
+      "faith": "不否定預告，不從接管列國授權擴張或保證續租",
+      "devotionalLength": 251,
+      "range": "9"
     }
   },
   "canonical": {
