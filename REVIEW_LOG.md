@@ -6168,3 +6168,6 @@ https://study.cingaryee.com/#read-20563　https://study.cingaryee.com/#read-1063
 ## 2026-12-29　箴言第二輪 B6｜第 593、594 日，智慧的聲音與長久的日子
 
 覆核及測試見同批 BOOK_REVIEW_LOG.md。建置 ec0b894702c41918。接續　B7 第 595 日整合。
+## 2026-12-29　箴言第二輪 B7｜第 595 日，從兩席宴飲回看前九章
+
+覆核及測試見同批 BOOK_REVIEW_LOG.md。建置 882dc059e4f05904。接續　B8 第 605–607 日。
