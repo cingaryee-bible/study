@@ -6186,3 +6186,6 @@ https://study.cingaryee.com/#read-20563　https://study.cingaryee.com/#read-1063
 ## 2026-12-29　箴言第二輪 C1｜驗收第 585–593 日，課程與邀請
 
 覆核及測試見同批 BOOK_REVIEW_LOG.md。建置 f65f6dd7e01a4bee。接續　C2 重讀第 594–595、605–610 日與雅歌銜接，分開兩次錢囊的用途。
+## 2026-12-29　箴言第二輪 C2｜驗收第 594–595、605–610 日，兩席及重返
+
+覆核及測試見同批 BOOK_REVIEW_LOG.md。建置 37f68f213bd4fe98。接續　C3 第 611–619 日及卷末銜接。
