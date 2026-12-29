@@ -191005,6 +191005,186 @@
       "faith": "不否定預告，不從接管列國授權擴張或保證續租",
       "devotionalLength": 251,
       "range": "9"
+    },
+    "10710": {
+      "id": 10710,
+      "day": 723,
+      "book": "阿摩司書",
+      "kind": "整合研讀",
+      "revision": 3,
+      "words": [
+        [
+          "מִקְדַּשׁ מֶלֶךְ",
+          "miqdaš meleḵ",
+          "王的聖所",
+          "摩 7:13",
+          "兩個名詞相連，把聖所跟君王的權柄連起來。在亞瑪謝口中，這一層關係成了判斷誰可以在伯特利開口的理由。下一節換成先知回答，先說的竟是自己怎樣維生。[4][5]"
+        ],
+        [
+          "עַמִּי",
+          "ʿammî",
+          "我的子民",
+          "摩 7:15、9:14",
+          "詞尾表明「我的」。第一次出現在阿摩司轉述差遣的話裏，第二次緊接在歸回的應許中。「我」指向同一位主，祂差人去說話，也親自帶人回來。[4][6]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜阿摩司書 7 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/AMO.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 7 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜阿摩司書 7 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/AMO.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Amos，列寧格勒抄本、詞形及讀寫異文",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜Amos 7，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Amos+7&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Andrew E. Hill｜Amos，The Gospel Coalition，導論、分段與逐章釋經",
+          "https://www.thegospelcoalition.org/commentary/amos/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Man Threshing Wheat，27.81.2(38)",
+          "https://www.metmuseum.org/art/collection/search/371535",
+          "館藏與圖像"
+        ],
+        [
+          "《中文標準譯本》｜阿摩司書 9 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/AMO.9.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 9 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜阿摩司書 9 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/AMO.9.CNV",
+          "繁體經文"
+        ],
+        [
+          "NET Bible｜Amos 9，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Amos+9&version=NET",
+          "文本與語境"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 5:21–24",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜何西阿書 1:8–10",
+          "https://www.bible.com/zh-TW/bible/2625/HOS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 1:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:13",
+          "question": "祭司怎樣形容伯特利？",
+          "phrases": [
+            "是**國家宮殿**",
+            "有**王的宮殿**",
+            "是**王國的聖殿**"
+          ],
+          "explanation": "原文後半把「家」和「王國」連在一起。《新譯本》按聖所的功能譯「聖殿」，《中文標準譯本》《和合本修訂版》譯「宮殿」。三譯都把祭司的禁令和王權相連，不能據這兩行便在地圖上另畫一座宮殿。[1][2][3][4]"
+        },
+        {
+          "ref": "7:15",
+          "question": "上主吩咐先知到誰那裏？",
+          "phrases": [
+            "向**我的子民**以色列",
+            "向**我子民**以色列",
+            "向**我民**以色列"
+          ],
+          "explanation": "上主說「我的」，說的卻是人。與前面兩次描述建築的歸屬連讀，才明白阿摩司為甚麼不能讓祭司決定去哪裏傳話。[1][2][3]"
+        },
+        {
+          "ref": "9:14",
+          "question": "歸回的應許怎樣稱呼同一群人？",
+          "phrases": [
+            "我流亡的**子民以色列**",
+            "以色列**被擄的子民**",
+            "我的**子民以色列**被擄的人"
+          ],
+          "explanation": "《和合本修訂版》把以色列放在前面，以「被擄」交代子民的遭遇。《新譯本》清楚保留「我的」，讀者更容易認出跟 7:15 相同的希伯來詞。被擄改變了住處，沒有取消上主認領他們的話。[4][8][9][10]"
+        },
+        {
+          "ref": "9:15",
+          "question": "全卷最後，誰對誰說話？",
+          "phrases": [
+            "這是**你的神**耶和華說的",
+            "這是耶和華—**你的神**說的",
+            "這是耶和華**你的神**說的"
+          ],
+          "explanation": "三譯都由「他們」轉到「你」。前面上主稱群體為自己的子民，末句則從另一邊說出關係，祂是「你的神」。聽眾再不能只在旁邊聽別人的事。[4][8][9][10]"
+        }
+      ],
+      "passage": "阿摩司書 7:10–17、阿摩司書 9:11–15",
+      "themes": [
+        "歸屬",
+        "差遣",
+        "土地",
+        "應許"
+      ],
+      "history": [
+        "王室聖所與量繩，木刻補原作者和刻工"
+      ],
+      "arguments": [
+        "第七章由一家到全國，第九章從帳幕列國到一戶人，禁止傳話與栽下百姓相照"
+      ],
+      "connections": [
+        "回收 713 三問，724 羅‧阿米留延伸"
+      ],
+      "debates": [
+        "王的宮殿不作考古推斷，未補家人結局"
+      ],
+      "applications": [
+        "教會空間、輪椅及初訪者"
+      ],
+      "images": [
+        [
+          "https://images.metmuseum.org/CRDImages/dp/web-large/DP827605.jpg",
+          "木刻中一人雙手舉起農具，腳邊鋪着禾稈",
+          "打穀的人｜Jacques-Adrien Lavieille 據 Jean-François Millet 原作刻製，1853 年",
+          "The Met · 27.81.2(38) · Harris Brisbane Dick Fund, 1927 · CC0",
+          "https://www.metmuseum.org/art/collection/search/371535",
+          "畫面把一個動作停下來。第九章的農事卻一道緊接一道。先看木刻裏出力的人，再讀第 14 節，勞動以後，誰可以坐下來享用收成？這是十九世紀的作品，並非古代打穀工具的考證。[7]"
+        ]
+      ],
+      "focus": [
+        "7:13",
+        "7:15",
+        "9:14",
+        "9:15"
+      ],
+      "studyFocus": "土地承受不了先知的話，何以能承載歸回的人？",
+      "meditation": "兩段當日選讀都列明，手帳重訪自選，未要求另讀第一、五章",
+      "faith": "先知受差遣與王權有別，不用復興抹去個別苦難",
+      "devotionalLength": 257,
+      "range": "阿摩司書 7:10–17、阿摩司書 9:11–15"
     }
   },
   "canonical": {
