@@ -185556,6 +185556,421 @@
       "studyFocus": "把原有何西阿專題移入選讀，主體讀 10:15–31 的正、心及兩地。",
       "meditation": "兩封信和結語各有一題，行動只需 16、31 節。",
       "devotionalLength": 253
+    },
+    "10693": {
+      "id": 10693,
+      "day": 706,
+      "book": "列王紀下",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "וַתִּגְנֹב",
+          "wattignōḇ",
+          "她偷了出來",
+          "王下 11:2",
+          "動詞是陰性單數，行動的是約示巴。下半節「他們把他藏起來」轉為複數，卻沒有列出所有參與的人。經文只用很短的一句交代結果，這孩子沒有被殺。[4][6]"
+        ],
+        [
+          "הָעֵדוּת",
+          "hāʿēḏûṯ",
+          "見證、憑證",
+          "王下 11:12",
+          "這個名詞和冠冕同受「放在他身上」支配。有人據此想到象徵王權的佩飾，有人按立約的背景理解為載明王權和責任的文書。「見證」這個詞本身不足以決定物件的形制。[5][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜王下 11，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/2KI.11.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 11，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜王下 11，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/2KI.11.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Kgs.11，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜2 Kings 11，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=2+Kings+11&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "Bible Hub｜11:2，約示巴偷救和藏匿的主語",
+          "https://biblehub.com/text/2_kings/11-2.htm"
+        ],
+        [
+          "Robin Gallaher Branch｜Athaliah, a treacherous queen，王下 11 與代下 22–23 的敘事研究，摘要",
+          "https://indieskriflig.org.za/index.php/skriflig/article/view/448"
+        ],
+        [
+          "Bible Hub｜11:3，跟她一起和六年",
+          "https://biblehub.com/text/2_kings/11-3.htm"
+        ],
+        [
+          "Bible Hub｜11:4，立約、起誓和看見",
+          "https://biblehub.com/text/2_kings/11-4.htm"
+        ],
+        [
+          "《和合本修訂版》王下 8:16–19｜大衛的燈光",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "Bible Hub｜11:12，冠冕與見證",
+          "https://biblehub.com/text/2_kings/11-12.htm"
+        ],
+        [
+          "Bible Hub｜11:14，柱、號筒及兩聲謀反",
+          "https://biblehub.com/text/2_kings/11-14.htm"
+        ],
+        [
+          "《和合本修訂版》民 10:1–8｜號筒",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "Bible Hub｜王下 9:13，另一次擁立中的角號",
+          "https://biblehub.com/text/2_kings/9-13.htm"
+        ],
+        [
+          "The Met｜Shofar，89.4.373",
+          "https://www.metmuseum.org/art/collection/search/500995"
+        ],
+        [
+          "Bible Hub｜11:17，立約和反覆出現的雙方",
+          "https://biblehub.com/text/2_kings/11-17.htm"
+        ],
+        [
+          "《和合本修訂版》申 17:18–20｜王的律法書",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》代下 23:16｜立約的平行記載",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》代下 22:10–12｜約示巴與耶何耶大",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "11:2",
+          "question": "孩子被救出時，殺戮進行到哪一步？",
+          "phrases": [
+            "從**即將被處死**的王子們當中",
+            "從**被殺**的王子中",
+            "從**正要被殺**的王子中"
+          ],
+          "explanation": "首尾兩譯明說即將發生在這孩子身上的事。《和合本修訂版》保留原文簡短的描述。作者沒有交代次序，卻用末句把約阿施的下場跟其餘王子分開。[1][2][3][6]"
+        },
+        {
+          "ref": "11:3",
+          "question": "六年裏誰陪着他？",
+          "phrases": [
+            "與他的**乳母**",
+            "和他的**奶媽**",
+            "和他的**乳母**"
+          ],
+          "explanation": "三譯都按上文補出照顧他的女子。原文只說「和她一起」，並沒有在這裏再寫一次職分或名字。約示巴和奶媽之後各自做了甚麼，經文沒有逐年交代。[5][8]"
+        },
+        {
+          "ref": "11:4",
+          "question": "百夫長在看到孩子以前做了甚麼？",
+          "phrases": [
+            "與他們**結盟**",
+            "與他們**立約**",
+            "和他們**立約**"
+          ],
+          "explanation": "《中文標準譯本》的「結盟」突出了這一次的軍事處境。原文用的「約」在第 17 節再次出現，參與的人和所承擔的關係卻不同了。[9][16]"
+        },
+        {
+          "ref": "11:12",
+          "question": "除了冠冕，王還收到甚麼？",
+          "phrases": [
+            "把**律法書**交給他",
+            "把**律法書**交給他",
+            "把**約書**交給他"
+          ],
+          "explanation": "三譯都理解為一份文書。頭兩譯令人想到王也要誦讀律法，《新譯本》讓人想到第 17 節的約。兩個聯想都有助思考王的責任，不能用來斷定那天交給他的是哪一卷書。[5][11][17]"
+        },
+        {
+          "ref": "11:14",
+          "question": "亞她利雅為這一幕起了甚麼名字？",
+          "phrases": [
+            "**謀反了**！謀反了",
+            "**反了**！反了",
+            "**反了**！反了"
+          ],
+          "explanation": "原文重複兩次同一個名詞 קֶשֶׁר，指謀叛。三譯都保留了這聲音。亞她利雅沒有跟着眾人說願王萬歲，她把自己所見的稱為一場叛變。[4][12]"
+        }
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/500995/2060443/main-image",
+          "淺褐色動物角製成的角號，一端細長，另一端彎曲向上。",
+          "歐洲猶太角號｜十九世紀，動物角製成",
+          "大都會藝術博物館 89.4.373，The Crosby Brown Collection of Musical Instruments，1889 年，公有領域。",
+          "https://www.metmuseum.org/art/collection/search/500995",
+          "這是另一種號，原文名稱與王下 9:13 的角號相同。第 14 節用的是號筒一詞。亞她利雅是先聽到聲音，還是先看見王？"
+        ]
+      ],
+      "range": "11",
+      "passage": "王下 11:1–21",
+      "focus": [
+        "11:2",
+        "11:3",
+        "11:4",
+        "11:12",
+        "11:14"
+      ],
+      "themes": [
+        "保存大衛家",
+        "王與子民立約",
+        "王權的界限",
+        "照顧孩子"
+      ],
+      "history": [
+        "安息日護衛換班，文書或佩飾，分辨號筒和館藏角號。"
+      ],
+      "arguments": [
+        "藏匿、指給人看、出來、進宮，兩次立約的參與者。"
+      ],
+      "connections": [
+        "王下 8:19，9:13，民 10，申 17，代下 22–23。"
+      ],
+      "debates": [
+        "她的指涉、見證物、17 節末重文、希伯來本 12:1 對中文 11:21。"
+      ],
+      "applications": [
+        "記念成長背後重複的照顧。"
+      ],
+      "faith": "政變中的暴力不成為教會授權，見證上帝保守大衛家的應許。",
+      "studyFocus": "以 4、8、17、19 節由護王讀到王也立約，結於坐上王位。",
+      "meditation": "兩個年數與兩次立約都在本章，實踐只需回看第 3 節。",
+      "devotionalLength": 253
+    },
+    "10694": {
+      "id": 10694,
+      "day": 707,
+      "book": "列王紀下",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "אֲרוֹן",
+          "ʾărôn",
+          "櫃子",
+          "王下 12:9",
+          "經文接着提到櫃蓋、洞口、擺放的位置，還說誰往裏面投銀子。這些動作比單看「櫃」字更能說明它的用途。這裏沒有提到約櫃。希伯來本編作 12:10。[4][8]"
+        ],
+        [
+          "בֶּאֱמֻנָה",
+          "beʾĕmūnā",
+          "誠實地",
+          "王下 12:15",
+          "介詞連着表示信實的名詞，說明這些人辦事的方式。直接承接的是一群接過銀子、負責支付工錢的人。希伯來本編作 12:16。[4][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜王下 12，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/2KI.12.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 12，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜王下 12，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/2KI.12.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜王下 12:2–22 對應中文 12:1–21",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜2 Kings 12，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=2+Kings+12&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "August H. Konkel｜2 Kings，The Repair of the Temple，收入、工程與哈薛",
+          "https://www.thegospelcoalition.org/commentary/2-kings/"
+        ],
+        [
+          "Bible Hub｜12:5，收取的人與破壞之處",
+          "https://biblehub.com/text/2_kings/12-5.htm"
+        ],
+        [
+          "Bible Hub｜12:9，櫃子及守門祭司",
+          "https://biblehub.com/text/2_kings/12-9.htm"
+        ],
+        [
+          "Bible Hub｜12:10，包紮與數點",
+          "https://biblehub.com/text/2_kings/12-10.htm"
+        ],
+        [
+          "Bible Hub｜12:11，秤過的銀子和督工",
+          "https://biblehub.com/text/2_kings/12-11.htm"
+        ],
+        [
+          "The Met｜Weight in shape of frog，1988.301",
+          "https://www.metmuseum.org/art/collection/search/327369"
+        ],
+        [
+          "Bible Hub｜12:13，未購置的器皿",
+          "https://biblehub.com/text/2_kings/12-13.htm"
+        ],
+        [
+          "Bible Hub｜12:16，兩類銀子的歸屬",
+          "https://biblehub.com/text/2_kings/12-16.htm"
+        ],
+        [
+          "Bible Hub｜12:18，聖物及兩處庫房",
+          "https://biblehub.com/text/2_kings/12-18.htm"
+        ],
+        [
+          "Bible Hub｜12:21，兩組父名和人名",
+          "https://biblehub.com/text/2_kings/12-21.htm"
+        ],
+        [
+          "Bible Hub｜12:15，經手的人及誠實",
+          "https://biblehub.com/text/2_kings/12-15.htm"
+        ],
+        [
+          "《和合本修訂版》出 30:12–16｜數點與生命的贖價",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》王下 22:3–7｜約西亞的工程",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》代下 24:8–25｜餘款、國事與遇害",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "12:4",
+          "question": "第一項收入怎樣收取？",
+          "phrases": [
+            "**人口統計時**收取的銀子",
+            "人的**贖價**",
+            "各**被數點**之人的贖價"
+          ],
+          "explanation": "原文有經過、越過的意思，常聯繫到數點時逐一過去的人。《中文標準譯本》明寫統計，《和合本修訂版》着重贖價，《新譯本》兼顧兩者。出埃及記記下數點和生命贖價的關係，這裏沒有列明每人繳交的數額。[1][2][3][5][17]"
+        },
+        {
+          "ref": "12:5",
+          "question": "起初從誰手中收銀？",
+          "phrases": [
+            "從**管事的人**那裡收取",
+            "從**認識的人**收取",
+            "向自己**熟悉的人**收取"
+          ],
+          "explanation": "מַכָּר 在這裏很難確定。兩譯從相識的關係理解。烏加列文獻中有相近的詞出現在神廟人員名單裏，因而也有學者理解為管理款項的人。比較材料提供了一個可能，未能還原這位猶大人的職銜。[5][7]"
+        },
+        {
+          "ref": "12:9",
+          "question": "銀子放在哪裏？",
+          "phrases": [
+            "一個**箱櫃**",
+            "一個**櫃子**",
+            "一個**箱子**"
+          ],
+          "explanation": "同一名詞可以用不同的容器名翻譯。三譯一致交代只有一個，與前文的「各自」連起來看，原先分散收取的銀子如今集中在一處。[4][8]"
+        },
+        {
+          "ref": "12:10",
+          "question": "包好和數點，哪個先寫？",
+          "phrases": [
+            "裝在袋子裡加以**數算**",
+            "**數點**了，包起來",
+            "就**數點**在耶和華殿裡所得的銀子"
+          ],
+          "explanation": "希伯來文先說包紮，後說數點。《和合本修訂版》和《新譯本》換了敘述次序。《中文標準譯本》較接近原來的排列。誰負責清點十分清楚，實際如何分包則難以復原。[5][9]"
+        },
+        {
+          "ref": "12:15",
+          "question": "毋須算賬的是哪一環？",
+          "phrases": [
+            "他們**不必算帳**",
+            "支付工人的人**算賬**",
+            "轉付工匠的人**交代帳目**"
+          ],
+          "explanation": "《中文標準譯本》先寫銀子的用途，再說「他們」。《和合本修訂版》和《新譯本》讓人讀到受託人的工作才讀完這句。三譯都沒有把不用算賬擴大到收進來的銀子。[1][2][3][16]"
+        },
+        {
+          "ref": "12:21",
+          "question": "示米押的兒子叫甚麼？",
+          "phrases": [
+            "示米押的兒子**約撒卡**",
+            "示米押的兒子**約撒拔**",
+            "示米押的兒子**約撒甲**"
+          ],
+          "explanation": "《和合本修訂版》旁註保留「約撒甲」的古卷讀法。另兩譯的人名末音和這個讀法較接近。留意經文還有另一個父名，才不會把行刺的兩人合成一人。[2][4][15]"
+        }
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/327369/715221/main-image",
+          "一件深灰色石製砝碼，外形像一隻四肢屈曲的蛙。",
+          "蛙形砝碼｜兩河流域，古巴比倫時期，約公元前 2000–1600 年",
+          "大都會藝術博物館 1988.301，Leon Levy、Shelby White、Rogers Fund 及 Nathaniel Spear Jr. 資助購藏，1988 年，公有領域。",
+          "https://www.metmuseum.org/art/collection/search/327369",
+          "這件石砝碼比約阿施早得多。請把第 10 和 11 節連起來讀。銀子除了要數點，交給督工前還經過哪一道工序？"
+        ]
+      ],
+      "range": "12",
+      "passage": "王下 12:1–21",
+      "focus": [
+        "12:4",
+        "12:5",
+        "12:9",
+        "12:10",
+        "12:15",
+        "12:21"
+      ],
+      "themes": [
+        "受教與問責",
+        "奉獻與修理",
+        "經手人的誠實",
+        "戰爭與聖物"
+      ],
+      "history": [
+        "人口數點，經手人的身分，兩河流域砝碼，書記與大祭司。"
+      ],
+      "arguments": [
+        "第 7 節問題，10 與 15 的經手者、13 與 16 的用途界線，18 節金子。"
+      ],
+      "connections": [
+        "王下 11 末至 12 章希伯來本差一節；出 30、王下 22、代下 24。"
+      ],
+      "debates": [
+        "不推定拖延年數、貪污或行刺動機，分辨收銀人、臣僕異名。"
+      ],
+      "applications": [
+        "從籌款回到漏水房間的實況。"
+      ],
+      "faith": "誠實與共同點算並行，不把經文變成免核數指令。",
+      "studyFocus": "依經手者與動詞區分收入與轉付，並讀王自己的決定，核修殿銀櫃。",
+      "meditation": "收取、投入、點算、工料皆在 7–15 節，毋須比較歷代志。",
+      "devotionalLength": 260
     }
   },
   "canonical": {
