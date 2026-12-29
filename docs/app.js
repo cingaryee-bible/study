@@ -37,8 +37,8 @@ const vols=[
  ['amos','阿摩司書','AMO','摩',[46]],
  ['hosea','何西阿書','HOS','何',[47]],
  ['jonah','約拿書','JON','拿',[48]]
-].map(([slug,name,code,abbr,steps],i)=>({slug,name,code,abbr,steps,lib:i+6,pack:i<6?i+5:i<11?i+7:i+8,items:all.filter(l=>steps.includes(l.segment)&&(l.segment!==50||l.minutes))}))
-const volume=l=>vols.find(v=>v.name===l?.book&&v.steps.includes(l.segment)&&(l.segment!==50||l.minutes))
+].map(([slug,name,code,abbr,steps],i)=>({slug,name,code,abbr,steps,lib:i+6,pack:i<6?i+5:i<11?i+7:i+8,items:all.filter(l=>steps.includes(l.segment))}))
+const volume=l=>vols.find(v=>v.name===l?.book&&v.steps.includes(l.segment))
 const volProgress=v=>v.items.filter(l=>done(l.id)).length+' / '+v.items.length
 const volLinks=()=>vols.map(v=>btn(v.slug,v.name+' · '+volProgress(v)+' 篇　›','btn wide top')).join('')
 const newPins=Array(vols.length+5).fill(false)
@@ -87,7 +87,7 @@ function fullRoute(){
  '<section class="soft atlas">'+row('<h2>'+yearLabels[i]+'</h2>','<b>'+read+' / 365</b>')+
  txt('Day '+(from+1)+'–'+(from+365)+'　·　全程 1,460 日，66 卷')+
  '<div class="bar"><div style="width:'+100*read/365+'%"></div></div>'+
- txt('每卷首次出現時，先用一日讀導論，再按日程讀專題和經文。Day 1–744 及 Day 766–778 提供完整研讀。其餘日子可讀簡明導論、分段經文及默想提示。','muted gap')+
+ txt('每卷首次出現時，先用一日讀導論，再按日程讀專題和經文。Day 1–744 及 Day 766–779 提供完整研讀。其餘日子可讀簡明導論、分段經文及默想提示。','muted gap')+
  '<form id="jump" class="row"><label for="dayNumber">Day</label><input id="dayNumber" type="number" min="1" max="1460" required inputmode="numeric" placeholder="1–1460"><button type="submit" class="btn">前往</button></form></section>'+
  route.segments.map((s,j)=>{
   const start=Math.max(from+1,s.start),end=Math.min(from+365,s.end)
@@ -345,7 +345,7 @@ function psalmLibrary(){
 function volumeLibrary(v){
  const current=v.items.includes(focus())?focus():v.items.find(l=>!done(l.id))||v.items[0]
  const later=all.filter(l=>l.book===v.name&&!deep(l))
- return `<div class="soft stack"><div class="spread"><div><h2>${v.name}</h2><p class="muted">${v.code==='2KI'&&v.items.length<32?'已收錄 '+v.items.length+' 篇':'全卷'} · 已完成 ${volProgress(v)} 篇</p></div>${btn('offline',newPins[v.pack-4]||v.code==='LEV'&&newPins[7]?'離線管理':'下載研讀','btn')}</div>
+ return `<div class="soft stack"><div class="spread"><div><h2>${v.name}</h2><p class="muted">全卷 · 已完成 ${volProgress(v)} 篇</p></div>${btn('offline',newPins[v.pack-4]||v.code==='LEV'&&newPins[7]?'離線管理':'下載研讀','btn')}</div>
  <div class="bar"><div style="width:${100*v.items.filter(l=>done(l.id)).length/v.items.length}%"></div></div>
  ${btn('read:'+current.id,'Day '+current.day+' · '+current.title+'　›','mark-start')}</div>`+
  v.steps.map((k,i)=>{
