@@ -87,7 +87,7 @@ function fullRoute(){
  '<section class="soft atlas">'+row('<h2>'+yearLabels[i]+'</h2>','<b>'+read+' / 365</b>')+
  txt('Day '+(from+1)+'–'+(from+365)+'　·　全程 1,460 日，66 卷')+
  '<div class="bar"><div style="width:'+100*read/365+'%"></div></div>'+
- txt('每卷首次出現時，先用一日讀導論，再按日程讀專題和經文。Day 1–744 及 Day 766–767 提供完整研讀。其餘日子可讀簡明導論、分段經文及默想提示。','muted gap')+
+ txt('每卷首次出現時，先用一日讀導論，再按日程讀專題和經文。Day 1–744 及 Day 766–769 提供完整研讀。其餘日子可讀簡明導論、分段經文及默想提示。','muted gap')+
  '<form id="jump" class="row"><label for="dayNumber">Day</label><input id="dayNumber" type="number" min="1" max="1460" required inputmode="numeric" placeholder="1–1460"><button type="submit" class="btn">前往</button></form></section>'+
  route.segments.map((s,j)=>{
   const start=Math.max(from+1,s.start),end=Math.min(from+365,s.end)

@@ -187466,6 +187466,290 @@
       "applications": [
         "安置資訊與知情"
       ]
+    },
+    "10753": {
+      "id": 10753,
+      "day": 768,
+      "book": "列王紀下",
+      "kind": "經文",
+      "revision": 1,
+      "words": [
+        [
+          "אוּלַי",
+          "ʾûlay",
+          "或許",
+          "王下 19:4",
+          "放在「耶和華聽見」之前，保留懇求者的不確定。這個「或許」並未阻止他隨即託付一個很具體的禱告。[5][4]"
+        ],
+        [
+          "וַיִּפְרְשֵׂהוּ",
+          "wayyip̄reśēhû",
+          "他把它展開",
+          "王下 19:14",
+          "詞尾指向單數的「它」，前面收取和讀的卻用複數。部分古譯支持單數，抄傳中也可能有重寫字母的情況。不能憑這個變化重建究竟有多少封信。[5][4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜王下 19，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/2KI.19.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 19，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜王下 19，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/2KI.19.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜2 Kings 19，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=2+Kings+19&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "The Met｜Cuneiform tablet: private letter，66.245.1",
+          "https://www.metmuseum.org/art/collection/search/325842",
+          "館藏及圖像"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 18:28–37",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀上 8:37–43",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜以賽亞書 37:14–20",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "19:3",
+          "question": "誰沒有力量？",
+          "phrases": [
+            "**我們**卻沒有力氣",
+            "**卻沒有力氣生產**",
+            "**卻沒有力量生產**"
+          ],
+          "explanation": "《中文標準譯本》讓求助者直接說「我們」。《和合本修訂版》《新譯本》把人留在生產的圖畫中。下一節才聽出危急中的群體是誰。[1][2][3]"
+        },
+        {
+          "ref": "19:4",
+          "question": "要為誰代求？",
+          "phrases": [
+            "倖存的**餘剩之民**",
+            "倖存的**餘民**",
+            "這裡**餘剩的人**"
+          ],
+          "explanation": "《新譯本》使人想到就在眼前的人。《和合本修訂版》《中文標準譯本》明說倖存。這些人已經歷損失，解圍也無法抹去那些日子。[1][2][3]"
+        },
+        {
+          "ref": "19:16",
+          "question": "求上帝怎樣看？",
+          "phrases": [
+            "睜眼**看**",
+            "睜眼**而看**",
+            "睜眼**垂顧**"
+          ],
+          "explanation": "《中文標準譯本》《和合本修訂版》保留眼和耳並列的動作，《新譯本》把期待的關懷也譯出來。書信可以攤開給人看，王卻又請主聽見信裏的話。[1][2][3]"
+        }
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/325842/1744567/main-image",
+          "一塊棕色長方泥版，圓角，表面密列楔形文字",
+          "商人寫給三位兄弟的私人信件｜古亞述，約主前二十至十九世紀",
+          "大都會藝術博物館 · 66.245.1 · Gift of Mr. and Mrs. J. J. Klejman, 1966 · CC0",
+          "https://www.metmuseum.org/art/collection/search/325842",
+          "這封古亞述私人書信寫在泥版上，早於這次戰事逾千年。信件可以是拿在手裏的一塊泥版。經文只寫希西家怎樣處理來信，沒有說用甚麼材料製成。[6]"
+        ]
+      ],
+      "range": "19:1–19",
+      "passage": "列王紀下 19:1–19",
+      "focus": [
+        "19:3",
+        "19:4",
+        "19:16"
+      ],
+      "devotionalLength": 260,
+      "faith": "不以禱告否定已發生的災難",
+      "studyFocus": "「果然」兩字，怎樣改變這篇禱告？",
+      "meditation": "稱呼及推論由 4、11–19 試答",
+      "themes": [
+        "創造主與萬國",
+        "餘民"
+      ],
+      "history": [
+        "古亞述私人信件與書信材質限制"
+      ],
+      "arguments": [
+        "果然承認摧城，拒絕把創造主等同木石"
+      ],
+      "connections": [
+        "兩次撕衣與所羅門禱告"
+      ],
+      "debates": [
+        "信件數量及風聲所指保留"
+      ],
+      "applications": [
+        "覆診與未知"
+      ]
+    },
+    "10754": {
+      "id": 10754,
+      "day": 769,
+      "book": "列王紀下",
+      "kind": "經文",
+      "revision": 1,
+      "words": [
+        [
+          "וַהֲשִׁבֹתִיךָ",
+          "wahăšiḇōṯîḵā",
+          "我必使你轉回",
+          "王下 19:28",
+          "使役詞形裏有兩個人。上帝是使事情發生的「我」，亞述王成了被帶回的「你」。到第 33 節再說他原路回去，讀者已知道誰在決定方向。[4]"
+        ],
+        [
+          "לְמָטָּה",
+          "lǝmaṭṭâ",
+          "往下",
+          "王下 19:30",
+          "與下半句「往上」相對。根伸進土裏，果子才在地上可見。詩句把看不見的生長也算進餘民的將來。[4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜王下 19，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/2KI.19.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 19，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜王下 19，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/2KI.19.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜2 Kings 19，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=2+Kings+19&version=NET",
+          "經文及註釋"
+        ],
+        [
+          "The Met｜Ripe barley，1985.328.24",
+          "https://www.metmuseum.org/art/collection/search/544065",
+          "館藏及圖像"
+        ],
+        [
+          "Fordham University｜西拿基立戰役記錄，701 BCE",
+          "https://sourcebooks.web.fordham.edu/ancient/701sennach.asp",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版・神版》｜撒母耳記下 7:12–16",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 20:5–6",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "19:25",
+          "question": "誰籌劃，誰毀城？",
+          "phrases": [
+            "讓你把**堅固的城**變為荒廢的石堆",
+            "讓你去毀壞**堅固的城鎮**",
+            "你使**設防城**變成亂堆"
+          ],
+          "explanation": "《中文標準譯本》《和合本修訂版》的「讓你」並列兩個行動者。《新譯本》用「你使」清楚指向執行的人。下文仍要追究他的狂傲。[1][2][3]"
+        },
+        {
+          "ref": "19:29",
+          "question": "究竟要等幾年？",
+          "phrases": [
+            "第三年你們將**播種**",
+            "後年，你們就要**耕種**",
+            "第三年要**撒種**"
+          ],
+          "explanation": "《和合本修訂版》從今年往後數，《中文標準譯本》《新譯本》按第一、二、三年排列。同一段等待，從人何時可以再次下種來衡量。[1][2][3]"
+        },
+        {
+          "ref": "19:30",
+          "question": "誰還能扎根？",
+          "phrases": [
+            "殘留的**倖存者**",
+            "所逃脫**剩餘的**",
+            "逃脫的**餘民**"
+          ],
+          "explanation": "《和合本修訂版》讓逃脫和剩下兩個動作並列，《中文標準譯本》《新譯本》給這群人一個稱呼。第 4 節代求的對象，如今成了應許裏有將來的人。[1][2][3]"
+        }
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544065/1151788/main-image",
+          "長方形石塊上有多枝彎垂的麥穗",
+          "成熟的大麥｜埃及阿瑪納時期，約公元前 1347–1330 年，彩繪石灰岩",
+          "大都會藝術博物館 · 1985.328.24 · Gift of Norbert Schimmel, 1985 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544065",
+          "這些彎下來的麥穗出自埃及石刻。經文沒有指明作物品種。試從一粒落到土裏的穀粒想起，若今年來不及播種，下一季靠甚麼維生？[6]"
+        ]
+      ],
+      "range": "19:20–37",
+      "passage": "列王紀下 19:20–37",
+      "focus": [
+        "19:25",
+        "19:29",
+        "19:30"
+      ],
+      "devotionalLength": 263,
+      "faith": "承認神的行動，不授權仿效屠殺",
+      "studyFocus": "毀城在上帝的計劃中，亞述王還要負責嗎？",
+      "meditation": "按地點和植物對讀",
+      "themes": [
+        "上帝掌權與帝國責任",
+        "餘民"
+      ],
+      "history": [
+        "701 戰事與 681 遇刺有間隔"
+      ],
+      "arguments": [
+        "諸城不等於這城，草枯對扎根"
+      ],
+      "connections": [
+        "19:4、20:6"
+      ],
+      "debates": [
+        "使者施行方式未述"
+      ],
+      "applications": [
+        "災後生計"
+      ]
     }
   },
   "canonical": {
