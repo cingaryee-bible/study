@@ -12,7 +12,20 @@ vm.runInContext(`
 data=src;loaded=true
 const batch=all.slice(541,744)
 assert.equal(batch.length,203)
-assert.equal(src.length,744)
+const tail=src.filter(l=>l.day>=766&&l.day<=779)
+assert.equal(src.length,744+tail.length)
+assert(!deep(all[764])&&!deep(all[779]))
+for(const [i,l] of tail.entries()){
+ assert.equal(l.day,766+i)
+ assert.equal(l.id,10751+i)
+ assert(deep(all[l.day-1])&&trailCompanion(l)===companionIds.oilcat)
+ location.hash='#read-'+l.id;routing(true)
+ const body=article()
+ for(const x of ['read:'+all[l.day-2].id,'read:'+all[l.day].id,'read:20683',l.image[0],esc(l.image[5].split('[')[0]),'今日實踐','寫在手帳'])assert(body.includes(x),l.day+' '+x)
+ for(const pair of [...l.readings,l.parallel,l.further])assert(body.includes(scripture(pair)),l.day+' '+pair)
+ assert(l.words.length===2&&l.questions.length===2&&l.compareGroups.length>=3)
+}
+assert.equal(new Set(src.filter(l=>l.book==='列王紀下'&&l.day!==695).map(l=>l.image[4])).size,17+tail.length)
 assert.equal(bookFiles.length,30)
 assert.equal(bookLists.length,bookFiles.length)
 for(const [i,[file]] of bookFiles.entries()){

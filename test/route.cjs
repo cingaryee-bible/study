@@ -53,7 +53,7 @@ for(const [i,l] of all.entries()){
  assert(!/undefined|NaN|\\[object Object\\]/.test(html),'render '+l.day)
  assert(html.includes('禱告')&&html.includes('完成今日研讀'))
  assert(html.includes('下一日')===(l.day<1460))
- if(l.day<=744){
+ if(l.day<=744||l.segment===50&&deep(l)){
   const full=lesson(l.id)
   // Figure references must work independently of the book or article layout.
   const caption=html.split('<figcaption>')[1]?.split('</figcaption>')[0]
@@ -80,7 +80,7 @@ for(const [i,l] of all.entries()){
   const code=({'創世記':'GEN','馬可福音':'MRK','雅各書':'JAS','詩篇':'PSA'})[l.book]||volume(l).code
   const refs=full.compareRefs||[full.words[0][3].match(/[0-9]+:[0-9]+/)[0]]
   // Expectations come from the verse label, independently of the renderer and group.path.
-  const expectedChapter=ref=>ref.startsWith('出 ')?'EXO/'+ref.slice(2).split(':')[0]:code+'/'+ref.split(':')[0]
+  const expectedChapter=ref=>ref.startsWith('賽 ')?'ISA/'+ref.slice(2).split(':')[0]:ref.startsWith('出 ')?'EXO/'+ref.slice(2).split(':')[0]:code+'/'+ref.split(':')[0]
   if(l.day===155){
    assert(full.compareGroups.some(g=>g.ref==='出 13:19'&&g.path==='EXO/13'))
    assert(!comp.includes('/GEN.13.19.'))
@@ -101,7 +101,7 @@ for(const [i,l] of all.entries()){
     assert(comp.includes('新譯本 22:8')&&!comp.includes('/40/1CH.22.9.CNV'))
    }else checkPassage(comp,expectedChapter(ref),ref,['312','2625','40'],l.day)
   }
-  if(i&&![155,175,553].includes(l.day))assert.notEqual(full.image[0],lesson(all[i-1].id).image[0],'repeat image '+l.day)
+  if(i&&deep(all[i-1])&&![155,175,553].includes(l.day))assert.notEqual(full.image[0],lesson(all[i-1].id).image[0],'repeat image '+l.day)
  }
  if(l.gen){
    assert.equal(lesson(l.id).title,l.title)
