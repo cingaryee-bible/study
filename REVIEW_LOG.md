@@ -6144,3 +6144,6 @@ https://study.cingaryee.com/#read-20563　https://study.cingaryee.com/#read-1063
 ## 2026-12-29　箴言第二輪 A1｜導論至第七章，誰有資格教導
 
 詳見 BOOK_REVIEW_LOG.md。建置 a63d0c46a9122cce。接續　A2 第 593–595、605–609 日，對讀雅歌轉場。
+## 2026-12-29　箴言第二輪 A2｜智慧的筵席、雅歌轉場與首批短詩
+
+詳見 BOOK_REVIEW_LOG.md。建置 a63d0c46a9122cce。接續　A3 第 610–619 日，評定弱篇及重複處。
