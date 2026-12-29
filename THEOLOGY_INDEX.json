@@ -185811,7 +185811,7 @@
       "day": 707,
       "book": "列王紀下",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "אֲרוֹן",
@@ -185863,8 +185863,9 @@
           "https://biblehub.com/text/2_kings/12-5.htm"
         ],
         [
-          "Bible Hub｜12:9，櫃子及守門祭司",
-          "https://biblehub.com/text/2_kings/12-9.htm"
+          "Open Scriptures Hebrew Bible｜中文 12:9，櫃子及守門祭司（希伯來本本章節號加一）",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜12:10，包紮與數點",
@@ -185879,8 +185880,9 @@
           "https://www.metmuseum.org/art/collection/search/327369"
         ],
         [
-          "Bible Hub｜12:13，未購置的器皿",
-          "https://biblehub.com/text/2_kings/12-13.htm"
+          "Open Scriptures Hebrew Bible｜中文 12:13，未購置的器皿（希伯來本本章節號加一）",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜12:16，兩類銀子的歸屬",
@@ -185891,7 +185893,7 @@
           "https://biblehub.com/text/2_kings/12-18.htm"
         ],
         [
-          "Bible Hub｜12:21，兩組父名和人名",
+          "Bible Hub｜12:21，兩位臣僕及其親屬",
           "https://biblehub.com/text/2_kings/12-21.htm"
         ],
         [
@@ -185907,8 +185909,18 @@
           "https://www.bible.com/zh-TW/bible/2625/2KI.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
         ],
         [
-          "《和合本修訂版》代下 24:8–25｜餘款、國事與遇害",
+          "《和合本修訂版》代下 24:2、8–26｜餘款、國事與遇害",
           "https://www.bible.com/zh-TW/bible/2625/2CH.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "Omanson、Ellington｜A Handbook on 1–2 Kings，卷二，UBS 2008，12:2 的三種句法理解",
+          "https://tips.translation.bible/story/translation-commentary-on-2-kings-122/",
+          "翻譯研究"
+        ],
+        [
+          "《和合本修訂版》王下 11:17｜尚未坐上王座時的約",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
         ]
       ],
       "compareGroups": [
@@ -185970,7 +185982,7 @@
             "示米押的兒子**約撒拔**",
             "示米押的兒子**約撒甲**"
           ],
-          "explanation": "《和合本修訂版》旁註保留「約撒甲」的古卷讀法。另兩譯的人名末音和這個讀法較接近。留意經文還有另一個父名，才不會把行刺的兩人合成一人。[2][4][15]"
+          "explanation": "《和合本修訂版》旁註保留「約撒甲」的古卷讀法。另兩譯的人名末音和這個讀法較接近。「某人的兒子」未必列出父名。代下 24:26 明說示米押是亞捫婦人，那裏稱她的兒子為撒拔，另一位則是摩押婦人示米利的兒子約薩拔。兩卷記下的名字並不完全相同。[2][4][15][19]"
         }
       ],
       "images": [
@@ -186017,7 +186029,8 @@
       "faith": "誠實與共同點算並行，不把經文變成免核數指令。",
       "studyFocus": "依經手者與動詞區分收入與轉付，並讀王自己的決定，核修殿銀櫃。",
       "meditation": "收取、投入、點算、工料皆在 7–15 節，毋須比較歷代志。",
-      "devotionalLength": 260
+      "devotionalLength": 260,
+      "bookReview": "王民之約接到王與祭司。第2節限時、依循、原因三讀另收。10節按三譯列點算次序。21節刪父名推斷，代下24:26明列兩位婦人，保留人名差異。行動不預設竣工，銀櫃小知識同步修年期與原文節號。"
     },
     "10695": {
       "id": 10695,
