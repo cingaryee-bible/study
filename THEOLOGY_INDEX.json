@@ -189635,6 +189635,307 @@
       "faith": "分清默示和未署名的編排過程",
       "devotionalLength": 256,
       "range": "全卷"
+    },
+    "10701": {
+      "id": 10701,
+      "day": 714,
+      "book": "阿摩司書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "וְאָבְלוּ",
+          "wəʾāḇəlû",
+          "哀傷、衰萎",
+          "摩 1:2",
+          "複數動詞接着複數主語「牧人的草場」。下一行的枯乾讓人看見地貌，哀傷的讀法則讓人彷彿聽見草場也有聲音。[4][5]"
+        ],
+        [
+          "בְּרִית אַחִים",
+          "bərîṯ ʾaḥîm",
+          "弟兄的盟約",
+          "摩 1:9",
+          "古代近東的締約雙方可以兄弟相稱。第 9 節說忘了盟約，第 11 節的兄弟卻被追殺。兩處用上同一親屬稱呼，無須假設兩段在講同一份條約。[4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜阿摩司書 1 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/AMO.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 1 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜阿摩司書 1 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/AMO.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Amos，列寧格勒抄本、詞形及讀寫異文",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜Amos 1，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Amos+1&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Andrew E. Hill｜Amos，The Gospel Coalition，第 1 章",
+          "https://www.thegospelcoalition.org/commentary/amos/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Scarab with a Lion Hunting Horned Animals，30.8.903",
+          "https://www.metmuseum.org/art/collection/search/556502",
+          "館藏與圖像"
+        ],
+        [
+          "《和合本修訂版・神版》｜列王紀下 13:1–7",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜箴言 30:18–19",
+          "https://www.bible.com/zh-TW/bible/2625/PRO.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "The Met｜藏品資料庫 556502，年代欄與館頁不同",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/556502",
+          "館藏資料"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:2",
+          "question": "草場怎樣回應吼聲？",
+          "phrases": [
+            "草場就**荒蕪**",
+            "草場**哀傷**",
+            "草場因此**悲哀**"
+          ],
+          "explanation": "《中文標準譯本》把兩行都寫成草木的變化。《新譯本》加上「因此」，把哀傷和吼聲連起來。《和合本修訂版》讓兩個動作緊接出現。這使第一節那位牧人的工作忽然跟眼前的警告連在一起。[1][2][3][5]"
+        },
+        {
+          "ref": "1:3",
+          "question": "基列被當作甚麼？",
+          "phrases": [
+            "用**鐵碾滾軋**基列",
+            "以**鐵的打穀機擊打**基列",
+            "用打穀的鐵器**蹂躪**基列"
+          ],
+          "explanation": "「滾軋」突出動作，「打穀機」交代用途，「蹂躪」點出人所受的傷害。原文用打穀的動作直接帶出基列，並沒有把它寫成一次普通收割。[1][2][3][4][5]"
+        },
+        {
+          "ref": "1:9",
+          "question": "哪個稱呼加重了背約的指控？",
+          "phrases": [
+            "不顧念**兄弟盟約**",
+            "不顧念**弟兄的盟約**",
+            "並不記念**與兄弟所立的盟約**"
+          ],
+          "explanation": "《新譯本》展開了立約的雙方。《中文標準譯本》稱這城為「提爾」，《和合本修訂版》《新譯本》作「推羅」。三譯都讓我們在讀到刀劍之前先聽見家人的稱呼。[1][2][3]"
+        }
+      ],
+      "passage": "阿摩司書 1",
+      "themes": [
+        "列國審判",
+        "盟約",
+        "戰禍"
+      ],
+      "history": [
+        "打穀板與締約親稱，石印只取雙方共通年代"
+      ],
+      "arguments": [
+        "基列首尾照應，以東由接收者到持刀者"
+      ],
+      "connections": [
+        "713 牧人，715 受審者改變"
+      ],
+      "debates": [
+        "農具形象不能確證使用刑具"
+      ],
+      "applications": [
+        "戰區地圖與孕婦的需要"
+      ],
+      "images": [
+        [
+          "https://images.metmuseum.org/CRDImages/eg/web-large/D_903_bottom.jpg",
+          "橢圓石印的底面，獅子與有角動物擠在一起",
+          "獅子獵食紋石印｜埃及東三角洲，公元前第二千紀",
+          "The Met · 30.8.903 · Theodore M. Davis Collection, Bequest of Theodore M. Davis, 1915 · CC0",
+          "https://www.metmuseum.org/art/collection/search/556502",
+          "館方認出印面上有獅子和獵物。詩句卻讓我們聽見吼聲，接着看草場。兩者各自讓人留意危險的哪一面？館頁與資料庫對這枚聖甲蟲形印章的斷代有出入，這裏只取共同的大致年代。[10][7]"
+        ]
+      ],
+      "focus": [
+        "1:2",
+        "1:3",
+        "1:9"
+      ],
+      "studyFocus": "關乎以色列，為何先數五個鄰邦？",
+      "meditation": "兩題和代禱均落在基列與被擄者",
+      "faith": "保留刑罰的可怕及審判主權，不授權報復",
+      "devotionalLength": 257,
+      "range": "1"
+    },
+    "10702": {
+      "id": 10702,
+      "day": 715,
+      "book": "阿摩司書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "צַדִּיק",
+          "ṣaddîq",
+          "義人、有理的人",
+          "摩 2:6",
+          "這個詞是「賣」的受詞。下一行省去動詞，用「窮人」跟他平行。讀到審案的情境，可以指理應勝訴的一方。這裏沒有要求窮人先證明品格完美才值得公平對待。[4][5][11]"
+        ],
+        [
+          "חֲבֻלִים",
+          "ḥăḇulîm",
+          "被取作抵押的",
+          "摩 2:8",
+          "這個複數被動分詞修飾衣服，說明它怎樣到了別人手裏。第 7 節使道路偏斜，第 8 節伸展身體，原文兩次寫 יַטּוּ。同樣的動詞，配上不同的受詞和介詞，讓一方受阻與另一方舒展緊靠在一起。[4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜阿摩司書 2 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/AMO.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 2 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜阿摩司書 2 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/AMO.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Amos，列寧格勒抄本、詞形及讀寫異文",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜Amos 2，譯註及研讀註",
+          "https://www.biblegateway.com/passage/?search=Amos+2&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Andrew E. Hill｜Amos，The Gospel Coalition，第 2 章",
+          "https://www.thegospelcoalition.org/commentary/amos/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Pair of sandals from the Burial of Amenhotep，36.3.159a, b",
+          "https://www.metmuseum.org/art/collection/search/545129",
+          "館藏與圖像"
+        ],
+        [
+          "《和合本修訂版・神版》｜出埃及記 22:25–27",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜阿摩司書 8:4–6",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜民數記 6:1–4",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Christine Hayes｜耶魯大學 RLST 145，第 16 講第四節，摩 2:6–8",
+          "https://oyc.yale.edu/religious-studies/rlst-145/lecture-16",
+          "研究資料"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:7",
+          "question": "困苦的人失去了甚麼？",
+          "phrases": [
+            "屈枉卑微人的**義行**",
+            "阻礙困苦人的**道路**",
+            "把困苦人應有的**權益**奪去"
+          ],
+          "explanation": "原句有「路」。保留意象，讀者能想像被迫繞道。譯作「義行」或「權益」，則要進一步判斷，究竟是人的行為被曲解，還是他本應得到的待遇被奪。前文的出賣使這個分別跟人的自由連在一起。[1][2][3][4]"
+        },
+        {
+          "ref": "2:8",
+          "question": "杯裏的酒牽涉誰？",
+          "phrases": [
+            "喝**沒收所得**的酒",
+            "喝**受罰之人**的酒",
+            "飲用拿**剝削回來的錢**所買的酒"
+          ],
+          "explanation": "希伯來文把酒和受罰者連起來。《和合本修訂版》保留人的位置。《中文標準譯本》着眼於沒收，《新譯本》補出錢再買酒的過程。可以確定飲宴者從別人的處罰中獲益，難以據此還原收款的每一步。[1][2][3][4][5]"
+        },
+        {
+          "ref": "2:13",
+          "question": "滿車禾捆帶來甚麼感覺？",
+          "phrases": [
+            "我要**重壓**你們",
+            "我要把你們**壓下去**",
+            "我要使你腳下的地**搖蕩**"
+          ],
+          "explanation": "本節兩次出現罕用的動詞，解作重壓，讀者感到車的重量。解作震動，則感到腳下站不穩。第 14–16 節一再說到人無法脫身，足以說明圖像的作用，仍不足以單獨裁定詞義。[1][2][3][5]"
+        }
+      ],
+      "passage": "阿摩司書 2",
+      "themes": [
+        "出埃及",
+        "抵押",
+        "聖名"
+      ],
+      "history": [
+        "禁酒與日落還衣各按民六、出二十二"
+      ],
+      "arguments": [
+        "他們轉你們，先知與拿細耳人倒序，衣服對赤身"
+      ],
+      "connections": [
+        "714 至本章前五節合共七次火，721 買與賣"
+      ],
+      "debates": [
+        "欠債或枉判、女子身分及車的動詞留界限"
+      ],
+      "applications": [
+        "活動墊支、周轉金及歸還"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545129/1682003/main-image",
+          "兩隻紅褐色皮鞋並排，鞋面有幼帶",
+          "一雙皮涼鞋｜埃及底比斯，約公元前 1473–1458 年",
+          "The Met · 36.3.159a, b · Rogers Fund, 1936 · CC0",
+          "https://www.metmuseum.org/art/collection/search/545129",
+          "這雙鞋在墓葬的棺內近腳處出土。兩隻鞋可以成為一件隨身物，摩 2:6 竟把鞋放在人的對面。這件埃及藏品不能用來推算北國的鞋價或債額。[7]"
+        ]
+      ],
+      "focus": [
+        "2:7",
+        "2:8",
+        "2:13"
+      ],
+      "studyFocus": "輪到以色列，為何火換成一輛車？",
+      "meditation": "以衣酒與第十一至十二節試答，毋須另讀律例",
+      "faith": "得地不授權奪地，不替女子定性",
+      "devotionalLength": 255,
+      "range": "2"
     }
   },
   "canonical": {

@@ -1411,7 +1411,7 @@ Object.assign(exhibits,{
  guide686:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/249533/531233/main-image","雙耳玻璃油瓶｜羅馬，公元一至二世紀","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/249533"],
  guide694:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/327369/715221/main-image","古巴比倫蛙形砝碼","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/327369"],
  guide325370:["https://images.metmuseum.org/CRDImages/an/web-large/DP-37496-001.jpg","青銅箭頭｜伊朗，公元前第三千紀","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/325370"],
- guide664:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/444332/853687/main-image","長衣殘片｜可能來自埃及，公元五至六世紀","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/444332"],
+ guide664:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/444332/853687/main-image","長衣殘片｜可能來自埃及，公元五至六世紀","The Met · 90.5.854 · Gift of George F. Baker, 1890 · CC0","https://www.metmuseum.org/art/collection/search/444332"],
  guide706:["https://images.metmuseum.org/CRDImages/an/web-large/DP110618.jpg","象牙透雕家具飾板｜亞述，約公元前九至八世紀","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/324701"],
  guide708:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/552485/1229286/main-image","有蓋小籃｜埃及後期，約公元前 712–525 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/552485"],
  guide717:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image","釀酒、製餅和屠宰木模型｜埃及梅爾（Meir）出土，約公元前 2030–1640 年，11.150.12","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/555953"],
