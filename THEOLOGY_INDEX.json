@@ -185382,7 +185382,7 @@
       "day": 705,
       "book": "列王紀下",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "בְּקִנְאָתִי",
@@ -185442,8 +185442,9 @@
           "https://biblehub.com/text/2_kings/10-15.htm"
         ],
         [
-          "Bible Hub｜10:16，熱心及同行",
-          "https://biblehub.com/text/2_kings/10-16.htm"
+          "Open Scriptures Hebrew Bible｜10:16，熱心及同行",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "《和合本修訂版》王上 16:29–33｜亞哈引進的敬拜",
@@ -185466,8 +185467,9 @@
           "https://www.metmuseum.org/art/collection/search/324691"
         ],
         [
-          "Bible Hub｜10:30，正、心意和四代",
-          "https://biblehub.com/text/2_kings/10-30.htm"
+          "Open Scriptures Hebrew Bible｜10:30，正、心意和四代",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文"
         ],
         [
           "Bible Hub｜10:32，切割與攻擊",
@@ -185593,14 +185595,15 @@
       "faith": "辨明巴力敬拜歸屬，保留上帝稱許的對象，拒絕以屠殺作今日教會榜樣。",
       "studyFocus": "把原有何西阿專題移入選讀，主體讀 10:15–31 的正、心及兩地。",
       "meditation": "兩封信和結語各有一題，行動只需 16、31 節。",
-      "devotionalLength": 253
+      "devotionalLength": 275,
+      "bookReview": "分明日限期和次晨問責。10:15三個心按次序讀，10:29–31保留稱許責備。何1仍列異說。靈修改以奉獻求回報為類比，不將虧蝕當作神罰。"
     },
     "10693": {
       "id": 10693,
       "day": 706,
       "book": "列王紀下",
       "kind": "逐段研讀",
-      "revision": 3,
+      "revision": 4,
       "words": [
         [
           "וַתִּגְנֹב",
@@ -185698,6 +185701,11 @@
         [
           "《和合本修訂版》代下 22:10–12｜約示巴與耶何耶大",
           "https://www.bible.com/zh-TW/bible/2625/2CH.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+        ],
+        [
+          "《和合本修訂版》王下 8:18–19｜大衛與子孫的燈光",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
         ]
       ],
       "compareGroups": [
@@ -185795,7 +185803,8 @@
       "faith": "政變中的暴力不成為教會授權，見證上帝保守大衛家的應許。",
       "studyFocus": "以 4、8、17、19 節由護王讀到王也立約，結於坐上王位。",
       "meditation": "兩個年數與兩次立約都在本章，實踐只需回看第 3 節。",
-      "devotionalLength": 253
+      "devotionalLength": 258,
+      "bookReview": "改明猶大。分清約示巴和奶媽、11:3代詞和三譯補語。由約蘭一家追8:19，對照立約的先後，保留護幼與流血。默想按六年與七歲。"
     },
     "10694": {
       "id": 10694,
