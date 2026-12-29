@@ -362,7 +362,8 @@
     "690/691": "驗收見兩日都從路旁窗前觀察，690改寫不以人為中心的感恩禱告，691保留觀鳥。",
     "物件與空間": "656代管長輩的錢、663共有物分配、676服務按金。三篇各有不同權利人。保留經文從手到家戶的重複。",
     "3至42章的反問": "角色屢問誰與何時，為問答詩的推進。人物評語、答覆、禱告、默想及實踐核過逐篇情境，未見整段照搬。",
-    "語句與圖像": "38篇開場、默想、禱告、實踐均無整欄相同。第647、649日圖檔及館藏資料相同，說明角度不同。保留詩行反問與刻意回聲。"
+    "語句與圖像": "38篇開場、默想、禱告、實踐均無整欄相同。第647、649日圖檔及館藏資料相同，說明角度不同。保留詩行反問與刻意回聲。",
+    "前後段落": "保留1:9、2:3、9:17、22:6的無故及2:11、42:11安慰。原文的重複隨說話者與動詞對象發展。原封不動的整欄起筆、默想、禱告、實踐逐一排除。"
   },
   "threads": {
     "辨聲": [
@@ -804,12 +805,16 @@
       "parent": "7e3eb2ff619987ccd1cb4e20724d17bc77c69c8c",
       "build": "a9bb8e56c977f5db",
       "summary": "驗收旋風中的話和末章，38篇均通過。兩寬收展、圖與入口、建置及16組測試通過"
+    },
+    {
+      "batch": "P",
+      "days": [],
+      "parent": "d358ea185b1a4608fe4b2fc1f315aa6cd96a4c81",
+      "build": "a9bb8e56c977f5db",
+      "summary": "已發佈。main 由 87edea60bd5a4ea9c3ed0ac056da5f7566ef237a 至 47487f18410e6863e6930c7c02c165ca7d9c3f55，GitHub Pages 52558334075 成功"
     }
   ],
-  "unresolved": [
-    "保留經文開放的問題，包括第三輪分段、28章聲音、19:25–27、42:6及以利戶未被點名。",
-    "詩篇十日按轉場核讀，舊稿問題留詩篇及全年審稿。"
-  ],
+  "unresolved": [],
   "previousBooks": {
     "Genesis": {
       "book": "創世記",
@@ -19499,12 +19504,12 @@
     }
   },
   "completed": true,
-  "published": false,
-  "liveChecked": false,
+  "published": true,
+  "liveChecked": true,
   "testsPassed": true,
   "previousMain": "87edea60bd5a4ea9c3ed0ac056da5f7566ef237a",
-  "phase": "C",
-  "next": "核對當前正式分支，只帶入已驗收的網站檔，再測試及發佈。",
+  "phase": "P",
+  "next": "本卷第二輪完成。詩篇666–675的舊稿另記待審，未改詩篇及列王紀。",
   "pendingDays": [],
   "pendingRevision": [],
   "pendingAcceptance": [],
@@ -19665,5 +19670,36 @@
     "retained": "以利戶未獲點名、19章盼望、28章聲音、42:6仍容許異讀。不要替約伯虛構知悉天上對話。",
     "faith": "經文所記不全是榜樣。保留哀訴，基督徒復活確據依林前15，未以財物解釋敬虔。",
     "limits": "實機未測。C按日序重核，後段實踐再次修訂後已重跑C4、C5，整合後另測全套。"
-  }
+  },
+  "status": "published",
+  "editorialAcceptance": "d358ea185b1a4608fe4b2fc1f315aa6cd96a4c81",
+  "main": "47487f18410e6863e6930c7c02c165ca7d9c3f55",
+  "docsTree": "ddeec821ccddff83eb01be03347a5529aba28fc3",
+  "pagesRun": 52558334075,
+  "site": "https://study.cingaryee.com/",
+  "liveResults": {
+    "build": "a9bb8e56c977f5db",
+    "filesCompared": 11,
+    "pages": 38,
+    "mobileWidths": [
+      320,
+      390
+    ],
+    "serviceWorkerShell": 49,
+    "recentOffline": 694,
+    "recovery": 647,
+    "imageChecksLive": [
+      647,
+      665,
+      676,
+      694
+    ],
+    "simulation": "本機用舊版約伯稿及日程建立獨立測試資料，切換新版重開，694個完成標記、3篇測試筆記與書籤、146項收藏及日期相同。沒有存取任何個人資料。"
+  },
+  "retainedQuestions": [
+    "保留經文開放的問題，包括第三輪分段、28章聲音、19:25–27、42:6及以利戶未被點名。"
+  ],
+  "deferredOutsideJob": [
+    "詩篇十日按轉場核讀，舊稿問題留詩篇及全年審稿。"
+  ]
 }
