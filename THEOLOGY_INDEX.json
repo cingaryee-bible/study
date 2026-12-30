@@ -218482,6 +218482,403 @@
       "meditation": "果子、守口、仰望、光明、兩次踐踏，毋須辨認仇敵身分。",
       "faith": "赦罪出於上主信實，承認自己的罪不可變作替施害者辯護。太 10 分辨跟從代價和主動傷害。",
       "range": "7"
+    },
+    "10772": {
+      "id": 10772,
+      "book": "彌迦書",
+      "day": 786,
+      "kind": "整合",
+      "revision": 2,
+      "words": [
+        [
+          "נַחֲלָתוֹ",
+          "naḥălāṯô",
+          "他的產業",
+          "彌 2:2、7:14、18",
+          "נַחֲלָה（naḥălâ）這個陰性名詞在全卷出現三次。二章 2 節和七章 18 節都是單數附屬形，接第三人稱陽性單數詞尾，讀作「他的」。中間一次，七章 14 節是 נַחֲלָתֶךָ（naḥălāṯeḵā），接的是「你的」。第二章那個家有田有屋。到了第七章，禱告的人對上主說，這一群人屬於祢。[5][14][16][17][18][21][28][29]"
+        ],
+        [
+          "שִׁמְעוּ",
+          "šimʿû",
+          "你們要聽",
+          "彌 1:2、7:7、16",
+          "卷首的「聽」是基本式（Qal）第二人稱陽性複數命令，呼喚萬民來聽。動詞 שָׁמַע（šāmaʿ）最後一次出現，是七章 7 節的 יִשְׁמָעֵנִי（yišmāʿēnî），第三人稱陽性單數未完成式，末尾的「我」成了蒙垂聽的人。至於第 16 節，和修說列國「掩耳不聽」，原文卻換了另一個動詞，描寫耳朵聽不見了。[2][14][16][17][35][36][37][39]"
+        ],
+        [
+          "שְׁאֵרִית",
+          "šəʾērîṯ",
+          "留下來的人",
+          "彌 2:12、7:18",
+          "在這兩節，這個陰性單數名詞都放在另一個名詞前面。先是「以色列」的餘民，後來是「他產業」中的餘民。再看句子說上主為他們做甚麼。聚回來是一回事，能怎樣重新與祂相處，還有過犯要面對。[5][14][16][17][24][27][29]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜彌迦書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/MIC.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜彌迦書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜彌迦書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/MIC.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜彌迦書第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/MIC.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜彌迦書第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜彌迦書第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/MIC.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜彌迦書第 3 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/MIC.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜彌迦書第 3 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜彌迦書第 3 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/MIC.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜彌迦書第 4 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/MIC.4.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜彌迦書第 4 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜彌迦書第 4 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/MIC.4.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜彌迦書第 7 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/MIC.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜彌迦書第 7 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜彌迦書第 7 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/MIC.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Mic.xml，Mic.1–7，追聽與產業的全部用例，核 2:1–4、12，3:5–8，4:2–4，7:3、7、14–20 的詞形與次序",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mic.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，命令式、未完成式、名詞的雙數、附屬形與人稱詞尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "形態標記"
+        ],
+        [
+          "Brown–Driver–Briggs｜נַחֲלָה，承受的產業、以色列為上主的產業，彌 7:14、18 及詩 28:9，Bible Hub H5159",
+          "https://biblehub.com/hebrew/5159.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חֵלֶק，分得的地，彌 2:4，Bible Hub H2506",
+          "https://biblehub.com/hebrew/2506.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אֵל，彌 2:1 手中有能力的慣用語，Bible Hub H410",
+          "https://biblehub.com/hebrew/410.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，2:2，田與家，奪取的具體手段未明",
+          "https://tips.translation.bible/tip_verse/mic-22/",
+          "翻譯手冊"
+        ],
+        [
+          "Blessing O. Boloje｜Reading Micah in Nigeria，SBL Press，2023，頁 46、50–52、88–89，責備與赦免、家庭土地及過犯",
+          "https://www.sbl-site.org/wp-content/uploads/2025/01/9781628373257_OA.pdf#page=66",
+          "先知書研究"
+        ],
+        [
+          "NET Bible｜Micah 2，1–4 節的手、田地和哀歌，9–13 節的羊及帶領者",
+          "https://www.biblegateway.com/passage/?search=Micah+2&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，2:12，餘民、羊圈或波斯拉及兩個比喻",
+          "https://tips.translation.bible/tip_verse/mic-212/",
+          "翻譯手冊"
+        ],
+        [
+          "T. K. Cheyne｜Cambridge Bible for Schools and Colleges，Micah 2:11–13，介紹並反駁討好人的假先知之說",
+          "https://biblehub.com/commentaries/cambridge/micah/2.htm",
+          "釋經分歧"
+        ],
+        [
+          "Blessing O. Boloje｜Micah’s shepherd-king (Mi 2:12–13)，Verbum et Ecclesia 41（2020），The shepherd flock，神諭的轉折與上主招聚",
+          "https://scielo.org.za/scielo.php?pid=S2074-77052020000100029&script=sci_arttext",
+          "先知書研究"
+        ],
+        [
+          "Brown–Driver–Briggs｜שְׁאֵרִית，以色列餘民，彌 2:12、7:18，Bible Hub H7611",
+          "https://biblehub.com/hebrew/7611.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，7:14，牧人的羊群、百姓與產業",
+          "https://tips.translation.bible/tip_verse/mic-714/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，7:18，產業回指 14 節，餘民蒙赦免與上主的慈愛",
+          "https://tips.translation.bible/tip_verse/mic-718/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，4:4，各人樹下安居，享受自己所勞碌的成果",
+          "https://tips.translation.bible/tip_verse/mic-44/",
+          "翻譯手冊"
+        ],
+        [
+          "NET Bible｜Micah 3，5–8 節先知口中的食物、作戰、沉默與領受的能力",
+          "https://www.biblegateway.com/passage/?search=Micah+3&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，3:7，先見及占卜者所得不到的答覆",
+          "https://tips.translation.bible/tip_verse/mic-37/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，3:8，雅各和以色列兩行的平行關係",
+          "https://tips.translation.bible/tip_verse/mic-38/",
+          "翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜מַעֲנֶה，向神求指示所得的回應，彌 3:7，Bible Hub H4617",
+          "https://biblehub.com/hebrew/4617.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁמַע，Qal，聽、專注聆聽與聽從，Bible Hub H8085",
+          "https://biblehub.com/hebrew/8085.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "SIL Translator’s Notes on Micah｜7:7，最後一句的聆聽與應允",
+          "https://tips.translation.bible/tip_verse/mic-77/",
+          "翻譯註釋"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָרַשׁ，耳朵聽不見，彌 7:16，Bible Hub H2790",
+          "https://biblehub.com/hebrew/2790.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פֶּשַׁע，過犯，彌 1:5、3:8，Bible Hub H6588",
+          "https://biblehub.com/hebrew/6588.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "NET Bible｜Micah 7，3、7–10、14–20 節，手與仰望、敵人的陰性稱呼、羊群及人稱轉換",
+          "https://www.biblegateway.com/passage/?search=Micah+7&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "Bruce K. Waltke｜Micah，7:7–10，仰望者與行惡者、耶路撒冷及尼尼微的讀法",
+          "https://www.thegospelcoalition.org/commentary/micah/",
+          "福音派註釋"
+        ],
+        [
+          "NABRE｜Micah 7，註 7:8–10、10、14–17、18–20，敵城擬人、列國、餘民與列祖",
+          "https://bible.usccb.org/bible/micah/7",
+          "註釋及分段"
+        ],
+        [
+          "和合本修訂版・神版｜詩 28:1–9，垂聽、拯救、賜福及牧養",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Ps.xml，Ps.28.6、9，聽與你的產業，牧養的對象",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜拿 3:4–10，尼尼微所聽見的宣告、命令與行動",
+          "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Jonah.xml，Jonah.3.8，掌中的殘暴",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Brown–Driver–Briggs｜כַּף，手掌與雙數形式，Bible Hub H3709",
+          "https://biblehub.com/hebrew/3709.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "The Met｜收羊憑據泥版的封套 57.16.8b，與內頁 57.16.8a 的分別，出處、時期、尺寸及公有領域",
+          "https://www.metmuseum.org/art/collection/search/328906",
+          "館藏原頁"
+        ],
+        [
+          "The Met｜ME57_16_8b.jpg",
+          "https://images.metmuseum.org/CRDImages/an/web-large/ME57_16_8b.jpg",
+          "館方圖檔"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 使用條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "和合本修訂版・神版｜鴻 1:1，下一卷題記點名的城市",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "下卷預告"
+        ],
+        [
+          "和合本修訂版・神版｜鴻 3:18–19，先留一問，第 790 日合讀",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "下卷預告"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:2",
+          "question": "從家裏承受了甚麼？",
+          "phrases": [
+            "人的**繼業**",
+            "他的**產業**",
+            "人的**產業**"
+          ],
+          "explanation": "《中文標準譯本》的「繼」讓我們想到從上一代接過來的東西。這樣讀，佔去田地，連這家人原來可以傳給下一代的也給拿走了。至於怎樣奪去，先知沒有給我們看一份交易紀錄。[4][5][6][18][21][22]"
+        },
+        {
+          "ref": "2:4",
+          "question": "這裏的「產業」跟剛才一樣嗎？",
+          "phrases": [
+            "子民的**繼業**",
+            "我百姓的**產業**",
+            "我子民分內的**產業**"
+          ],
+          "explanation": "三譯都沿用第 2 節的譯詞。原文卻換了 חֵלֶק（ḥēleq），指分得的一份。《新譯本》加上「分內的」，把這一點也說了出來。回看哀歌末尾，現在輪到「我們的田地」給人瓜分了。[4][5][6][16][19][23]"
+        },
+        {
+          "ref": "3:7",
+          "question": "先知缺少甚麼？",
+          "phrases": [
+            "得不到神的**回應**",
+            "神不**應允**他們",
+            "沒有神的**答覆**"
+          ],
+          "explanation": "原文是「沒有神的答覆」。מַעֲנֶה（maʿăneh）是個名詞。他們本來要把從神領來的話傳給人，現在還能憑甚麼開口？緊接着，彌迦就說出自己怎樣有力量向雅各說真話。[7][8][9][16][31][32][33][34]"
+        },
+        {
+          "ref": "7:7",
+          "question": "上主肯做甚麼？",
+          "phrases": [
+            "我的神必**垂聽**我",
+            "我的神必**應允**我",
+            "我的神必**應允**我"
+          ],
+          "explanation": "和修的「應允」跟三章 7 節一樣。《中文標準譯本》讓我們聽見卷首的動詞。周圍的人已經不能放心交談，還有一位肯聽。仰望祂的人深信祂會回應，仍然用「等候」來說自己現在做的事。[1][2][13][14][15][16][35][36]"
+        },
+        {
+          "ref": "7:14",
+          "question": "羊群和產業有甚麼關係？",
+          "phrases": [
+            "你的產業、**你的羊群**",
+            "你產業中的**羊羣**",
+            "你產業的**羊群**"
+          ],
+          "explanation": "《中文標準譯本》把兩個稱呼排在一起。和修和《新譯本》保留兩個名詞一前一後連在一起的關係。三譯都先提到百姓。禱告的人求上主牧養的，就是祂自己的百姓。[13][14][15][16][18][28]"
+        },
+        {
+          "ref": "7:18",
+          "question": "這一次是對誰說的？",
+          "phrases": [
+            "**你**產業餘剩之民",
+            "**他**產業中餘民",
+            "產業之**餘民**"
+          ],
+          "explanation": "原文先問「誰像你」，隨後說起「他的產業」。和修保留這個轉換。《中文標準譯本》繼續向神說「你」。《新譯本》沒有在「產業」前添上人稱。接着讀，喜愛施恩的是誰，就知道餘民屬於誰了。[13][14][15][16][29][39]"
+        }
+      ],
+      "passage": "彌迦書整合",
+      "focus": [
+        "2:2",
+        "2:4",
+        "3:7",
+        "7:7",
+        "7:14",
+        "7:18"
+      ],
+      "images": [
+        [
+          "micah-sheep.jpg",
+          "灰色近方形的泥封套，四周有一行行楔形筆畫，中間還看得見較淺的印痕。",
+          "收羊憑據的泥封套｜美索不達米亞，烏爾第三王朝，約主前 2060 年",
+          "The Met · 57.16.8b · Gift of Mrs. Henry E. Coe, 1957 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/328906",
+          "這件印了滾筒印章的泥封套，長闊各 3.8 厘米。記下收到羊隻的泥版編號是 57.16.8a。館方對出土地也保留問號。這是比彌迦早了一千多年的記錄方式。試想想，一張憑據能寫下一個人收了甚麼。再讀七章 14 節，禱告的人盼望擁有羊群的那一位，為羊群做甚麼？[14][47][48][49]"
+        ]
+      ],
+      "devotionalLength": 290,
+      "themes": [
+        "手與家業",
+        "產業的主人",
+        "平安與上主的口",
+        "誰聽誰",
+        "同一個雅各",
+        "餘民與赦免"
+      ],
+      "history": [
+        "家庭土地與承繼，未指明交易方式。烏爾第三王朝收羊泥版的封套 57.16.8b（內件 a），出土城市存疑，僅比照收取和牧養。"
+      ],
+      "arguments": [
+        "2:2 和 7:18 同一「他的產業」，7:14 換第二人稱，2:4 中文相同另用分得的一份。",
+        "1:2 要萬民聽，7:7 最後一次是上主聽我，對 3:7 另一詞。2:12 和 3:8 雅各、以色列次序，7:18 過犯與餘民相遇，20 重提雅各。"
+      ],
+      "connections": [
+        "回 780 手帳，781 萬民，782 土地與眾先知，783 樹下，785 蒙憐憫。詩 28 手、平安、垂聽、產業。744 拿 3:8 與彌 7:3 雙手，留 787、790 聽見和拍手。"
+      ],
+      "debates": [
+        "2:10 誰走？2:12 討好人的話或上主真應許，7:14、18 支持牧養而不定最初場合。7:8–10 敵城無名。"
+      ],
+      "applications": [
+        "替家人整理抽屜時，讓他決定保留甚麼。"
+      ],
+      "studyFocus": "把先知要指出的過犯和牧者所赦免的過犯一起讀，受責備和受招聚的都是雅各家。",
+      "meditation": "五組明列選段可答產業、口與家、禱告。無手帳也能新畫。",
+      "faith": "分清群體和個人。赦免不抹煞具體奪地的責任，不由禱告等候的時間論罪。",
+      "range": "彌迦書 1:1–2、彌迦書 2:1–4、9–13、彌迦書 3:5–8、彌迦書 4:1–4、彌迦書 7:1–10、14–20"
     }
   },
   "canonical": {
