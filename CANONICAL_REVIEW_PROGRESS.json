@@ -24,7 +24,7 @@
     ],
     [
       366,
-      505
+      515
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      505
+      515
     ]
   ],
   "pendingFullText": [
     [
-      506,
+      516,
       730
     ]
   ],
   "next": {
-    "day": 506,
-    "id": 10499,
-    "book": "馬太福音",
-    "range": "21:23–32"
+    "day": 516,
+    "id": 10509,
+    "book": "撒母耳記下",
+    "range": "19"
   },
   "queue": [
-    [
-      506,
-      515
-    ],
     [
       516,
       525
@@ -15253,6 +15249,291 @@
           "506–509、太 25–28、可 11、林前 7、弗 2、雅 2 及先知書再比。"
         ]
       }
+    },
+    {
+      "range": [
+        506,
+        515
+      ],
+      "date": "2026-12-30",
+      "theme": "哪一個人有機會親口說？從聖殿辯論回到大衛的家。",
+      "base": "a170a5447e547a5a239570457732942ff558f82c",
+      "build": "666689e95e7c6e27",
+      "entries": [
+        {
+          "day": 506,
+          "id": 10499,
+          "book": "馬太福音",
+          "range": "21:23–32",
+          "passage": "馬太福音 21:23–32",
+          "revision": 4,
+          "fingerprint": "30d01d0cf7b6d652601ca17e1088aadb5f384e0ac1d243991e612b1d5b24fd0d",
+          "minutes": 20,
+          "focus": "領袖能判斷誰遵命，卻未因看見別人相信而改變。",
+          "reading": "從第 27 到 31 節，抄本三種讀法另收。",
+          "observation": "不知道和不告訴。",
+          "meditation": "看見別人的後來。",
+          "religion": "波斯期租田文書與父子關係分開。",
+          "comparison": [
+            "21:25",
+            "21:29",
+            "21:30",
+            "21:32"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 268,
+          "example": "公開更正",
+          "response": "補做推辭過的事",
+          "open": [],
+          "acceptedBuild": "666689e95e7c6e27"
+        },
+        {
+          "day": 507,
+          "id": 10500,
+          "book": "馬太福音",
+          "range": "21:33–46",
+          "passage": "馬太福音 21:33–46",
+          "revision": 5,
+          "fingerprint": "4ebb760ee04c6a9679afe27deeb8fcc9fd44a4913b52e5681f802b3c1e550528",
+          "minutes": 20,
+          "focus": "棄石蒙接納，聽眾對園戶的判斷反照己身。",
+          "reading": "41、43、45–46 節，44 節異文另收。",
+          "observation": "回答者與明白的聽眾。",
+          "meditation": "託管與佔有。",
+          "religion": "尼普爾磚只供比較。",
+          "comparison": [
+            "21:34",
+            "21:38",
+            "21:43"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 258,
+          "example": "工作交接",
+          "response": "依權限說明步驟",
+          "open": [],
+          "acceptedBuild": "666689e95e7c6e27"
+        },
+        {
+          "day": 508,
+          "id": 10501,
+          "book": "馬太福音",
+          "range": "22:1–22",
+          "passage": "馬太福音 22:1–22",
+          "revision": 5,
+          "fingerprint": "d58369d5e031d4a2d3178853f8df356a9c950fffee673488533745f5f07e7fca",
+          "minutes": 25,
+          "focus": "王察看賓客，耶穌讓提問者面對當歸給上帝的。",
+          "reading": "沉默與驚訝，形像和愛鄰移延伸。",
+          "observation": "三次差人與道、稅。",
+          "meditation": "拿銀幣的人也要回應。",
+          "religion": "奧古斯都肖像戒指非稅幣。",
+          "comparison": [
+            "22:10",
+            "22:14",
+            "22:17",
+            "22:21"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "展覽攝影與署名",
+          "response": "轉介原作",
+          "open": [],
+          "acceptedBuild": "666689e95e7c6e27"
+        },
+        {
+          "day": 509,
+          "id": 10502,
+          "book": "馬太福音",
+          "range": "22:23–46",
+          "passage": "馬太福音 22:23–46",
+          "revision": 5,
+          "fingerprint": "9d40c0aabcd9ff64ca875a73559805c42e6936fd8149901b12bdd4706b9b7953",
+          "minutes": 25,
+          "focus": "活人的上帝能使人復活，耶穌從被問到反問大衛的主。",
+          "reading": "三問的主動權，提示 510 和 534。",
+          "observation": "摩西的話與向你們說。",
+          "meditation": "三個名字，記念和復活分清。",
+          "religion": "妥拉頂飾屬後世。",
+          "comparison": [
+            "22:30",
+            "22:37",
+            "22:40",
+            "22:44"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "舊相簿名錄",
+          "response": "記念掛念的人",
+          "open": [],
+          "acceptedBuild": "666689e95e7c6e27"
+        },
+        {
+          "day": 510,
+          "id": 10503,
+          "book": "撒母耳記下",
+          "range": "13",
+          "passage": "撒母耳記下 13",
+          "revision": 5,
+          "fingerprint": "17f2077d5b247ff04a33a23738f4746283af96ad780e033991c11096c5206592",
+          "minutes": 33,
+          "focus": "拒絕與不肯聽，君王的憤怒未能代替保護。",
+          "reading": "14、16、21 的聽，19、31 的撕衣和兩場哭聲。",
+          "observation": "兩次不要放在心上。",
+          "meditation": "拒絕已足夠，沉默也不等於同意。",
+          "religion": "版畫題名安慰與噤聲須分。",
+          "comparison": [
+            "13:12",
+            "13:21",
+            "13:39"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 269,
+          "example": "聆聽披露",
+          "response": "可不記錄，另找求助途徑",
+          "open": [],
+          "acceptedBuild": "666689e95e7c6e27"
+        },
+        {
+          "day": 511,
+          "id": 10504,
+          "book": "撒母耳記下",
+          "range": "14",
+          "passage": "撒母耳記下 14",
+          "revision": 5,
+          "fingerprint": "4e2dccbc09ee6181918d847e29e7de99ea908f49244294cbb26169e365574e33",
+          "minutes": 28,
+          "focus": "回城、見面、追究責任是三件事。",
+          "reading": "從一根頭髮到一個吻，33 節沒有宣判。",
+          "observation": "誓言與兩年不見。",
+          "meditation": "一次通話由當事人決定下一步。",
+          "religion": "邀宴圖回望上章。",
+          "comparison": [
+            "14:7",
+            "14:14",
+            "14:33"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "家人恢復通話",
+          "response": "保留其他參與方式",
+          "open": [],
+          "acceptedBuild": "666689e95e7c6e27"
+        },
+        {
+          "day": 512,
+          "id": 10505,
+          "book": "撒母耳記下",
+          "range": "15",
+          "passage": "撒母耳記下 15",
+          "revision": 5,
+          "fingerprint": "d7f16a90254e626dbf0d0b9eb5cbc75f263b840101bd11e1dc5b82aa235d06d1",
+          "minutes": 29,
+          "focus": "以太的選擇、二百人的不知情和留下的女子分讀。",
+          "reading": "山上求告和戶篩回城的代價。",
+          "observation": "敘述者與王子評語。",
+          "meditation": "不以出席當授權。",
+          "religion": "羅馬鑰匙只作出入聯想。",
+          "comparison": [
+            "15:6",
+            "15:7",
+            "15:25"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 266,
+          "example": "居民簽到表",
+          "response": "分列出席和表決",
+          "open": [],
+          "acceptedBuild": "666689e95e7c6e27"
+        },
+        {
+          "day": 513,
+          "id": 10506,
+          "book": "撒母耳記下",
+          "range": "16",
+          "passage": "撒母耳記下 16",
+          "revision": 5,
+          "fingerprint": "4d9066ac690e81d3b72772018cfcc1735d961848e231a1d33d3ea188fa4f68ac",
+          "minutes": 26,
+          "focus": "洗巴兼作證人和受益人，謀士的聲望不等同神諭。",
+          "reading": "20–23 節只問誰壯膽，日後證詞與結局另收。",
+          "observation": "兩次稱王與誰聲稱奉命。",
+          "meditation": "報恩不能動用別人的產業。",
+          "religion": "泥驢看馱載。",
+          "comparison": [
+            "16:10",
+            "16:22"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 261,
+          "example": "恩情與家庭產業",
+          "response": "請無利害者核對",
+          "open": [],
+          "acceptedBuild": "666689e95e7c6e27"
+        },
+        {
+          "day": 514,
+          "id": 10507,
+          "book": "撒母耳記下",
+          "range": "17",
+          "passage": "撒母耳記下 17",
+          "revision": 5,
+          "fingerprint": "b0b08094c120247f0a055f67c4e4868e7ca4fb20299ac284f55efd17cc9e6721",
+          "minutes": 28,
+          "focus": "計謀落空以後仍要有人到井邊、河邊傳話。",
+          "reading": "14–22 決策、掩護、傳達、渡河。",
+          "observation": "第 4、14 節的兩組人。",
+          "meditation": "物資與使用條件。",
+          "religion": "陶罐非復原器。",
+          "comparison": [
+            "17:14",
+            "17:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 271,
+          "example": "颱風後需要熟食",
+          "response": "按實際需要捐助",
+          "open": [],
+          "acceptedBuild": "666689e95e7c6e27"
+        },
+        {
+          "day": 515,
+          "id": 10508,
+          "book": "撒母耳記下",
+          "range": "18",
+          "passage": "撒母耳記下 18",
+          "revision": 5,
+          "fingerprint": "aa729a2066a0419e7bea44fa6032e44244a70ed60a04d8a8548a1ec28bb61041",
+          "minutes": 28,
+          "focus": "王口中的年輕人從軍令到詢問，最後成了我兒。",
+          "reading": "門旁、兩門間、門樓的稱呼。",
+          "observation": "王令和士兵的複述。",
+          "meditation": "不替受傷者決定哀悼。",
+          "religion": "棕樹摹本非戰場。",
+          "comparison": [
+            "18:9",
+            "18:33"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "家人對死訊的不同感受",
+          "response": "尊重悼念自主",
+          "open": [],
+          "acceptedBuild": "666689e95e7c6e27"
+        }
+      ],
+      "translationGroups": 30,
+      "phraseChecks": 90,
+      "sourceCount": 181,
+      "checks": {
+        "scope": "核 SBL、OSHB、Swete、三譯及旁註、福音平行、徒 2、代上 2、UBS。",
+        "reader": "兩入口測固定馬太及撒下後的離線和手帳。",
+        "readingTime": "估 20–33 分，510–515 連續較重，510 可停與詩 10 並讀，513 可在 14 節停。長篇延伸另收。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "516、517、522、534、554 及詩 110 和保羅書信再讀。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -15262,7 +15543,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 506–730 日全文及主題覆核",
+      "第 516–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -16662,12 +16943,12 @@
     "fullTextRead": [
       [
         366,
-        505
+        515
       ]
     ],
     "pending": [
       [
-        506,
+        516,
         730
       ]
     ],
@@ -16703,7 +16984,6 @@
       ]
     ],
     "turnsToCheck": [
-      510,
       523,
       534,
       552,
