@@ -14,7 +14,7 @@ const batch=all.slice(541,744)
 assert.equal(batch.length,203)
 const tail=src.filter(l=>l.day>=766&&l.day<=779)
 assert.equal(src.length,744+tail.length+src.filter(l=>l.book==="以賽亞書").length)
-assert(!deep(all[764])&&!deep(all[779]))
+assert(deep(all[764])&&!deep(all[779]))
 for(const [i,l] of tail.entries()){
  assert.equal(l.day,766+i)
  assert.equal(l.id,10751+i)
