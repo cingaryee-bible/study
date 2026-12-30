@@ -16,7 +16,7 @@
     "BOOK_REVIEW_LOG.md",
     "THEOLOGY_INDEX.json"
   ],
-  "status": "year_2_in_progress",
+  "status": "year_2_text_reviewed_annual_checks",
   "fullTextRead": [
     [
       1,
@@ -24,7 +24,7 @@
     ],
     [
       366,
-      721
+      730
     ]
   ],
   "revised": [
@@ -34,27 +34,12 @@
     ],
     [
       366,
-      721
-    ]
-  ],
-  "pendingFullText": [
-    [
-      722,
       730
     ]
   ],
-  "next": {
-    "day": 722,
-    "id": 10709,
-    "book": "阿摩司書",
-    "range": "9"
-  },
-  "queue": [
-    [
-      722,
-      730
-    ]
-  ],
+  "pendingFullText": [],
+  "next": null,
+  "queue": [],
   "batches": [
     {
       "range": [
@@ -21637,16 +21622,283 @@
           "摩 9、何 1、6、徒 7、15 及王下 25。"
         ]
       }
+    },
+    {
+      "range": [
+        722,
+        730
+      ],
+      "date": "2026-12-30",
+      "theme": "誰的子民，誰在路上聽見上主的話？",
+      "base": "9dbe878b37a924c1e7ddd5cfa2cdac53638f97a4",
+      "build": "17407ef625a52463",
+      "entries": [
+        {
+          "day": 722,
+          "id": 10709,
+          "book": "阿摩司書",
+          "range": "9",
+          "passage": "阿摩司書 9",
+          "revision": 5,
+          "fingerprint": "2ed68f9016b8d196c5f74d652c9e7c470b81565cd4b0030ecc7d4a0d6f5bc1ac",
+          "minutes": 27,
+          "focus": "從種葡萄到上主栽下人",
+          "reading": "保留審判與不滅絕，豐收有享用的人。",
+          "observation": "誰看誰、誰種誰",
+          "meditation": "收成與居住",
+          "religion": "埃及葡萄殘件不能推算產量。",
+          "comparison": [
+            "9:1",
+            "9:8",
+            "9:9",
+            "9:12",
+            "9:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 251,
+          "example": "搬家和盆栽",
+          "response": "為待安頓的人騰位置",
+          "open": [],
+          "acceptedBuild": "17407ef625a52463"
+        },
+        {
+          "day": 723,
+          "id": 10710,
+          "book": "阿摩司書",
+          "range": "阿摩司書 7:10–17、阿摩司書 9:11–15",
+          "passage": "阿摩司書 7:10–17、阿摩司書 9:11–15",
+          "revision": 6,
+          "fingerprint": "f8c9323e4488cbbccf64bf38c7c8a47103456617c2725901ed70913ee27a5421",
+          "minutes": 26,
+          "focus": "誰可以說我的",
+          "reading": "亞瑪謝一家結局保持未明，回收導論三問。",
+          "observation": "兩道命令和離開的人",
+          "meditation": "先知的差遣與失去土地的人",
+          "religion": "十九世紀打穀木刻。",
+          "comparison": [
+            "7:13",
+            "7:15",
+            "7:16",
+            "9:13",
+            "9:14",
+            "9:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 262,
+          "example": "市集散場",
+          "response": "共用地方的決策",
+          "open": [],
+          "acceptedBuild": "17407ef625a52463"
+        },
+        {
+          "day": 724,
+          "id": 20711,
+          "book": "何西阿書",
+          "range": "全卷",
+          "passage": "何西阿書 1:1",
+          "revision": 5,
+          "fingerprint": "89729925e25268478fda004e3c4d8d31070ae5161e17bca1fed6bd6bdf4a67fc",
+          "minutes": 18,
+          "focus": "一個國家和一家人的名字",
+          "reading": "先由一句試讀定位，聲音和成書各有問題。",
+          "observation": "一句話中的兩個兒子",
+          "meditation": "尚待認識的家庭",
+          "religion": "大麥殘件看不見耕作者。",
+          "comparison": [
+            "1:1"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 308,
+          "example": "書末工作人員",
+          "response": "留一行記錄稱呼",
+          "open": [],
+          "acceptedBuild": "17407ef625a52463"
+        },
+        {
+          "day": 725,
+          "id": 10711,
+          "book": "何西阿書",
+          "range": "1",
+          "passage": "何西阿書 1",
+          "revision": 6,
+          "fingerprint": "9209ae07aa5250a1bcdce1e5f7939b59175e521afa829ff40681d220391f8a44",
+          "minutes": 25,
+          "focus": "兩個家與一個頭",
+          "reading": "否定語、海沙、一個頭。先聽以色列與猶大。",
+          "observation": "命名後的聽者",
+          "meditation": "原處的稱呼與合一",
+          "religion": "尼尼微攻城殘件較晚。",
+          "comparison": [
+            "1:2",
+            "1:4",
+            "1:9",
+            "1:10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 283,
+          "example": "義工交接",
+          "response": "更正失實評語",
+          "open": [],
+          "acceptedBuild": "17407ef625a52463"
+        },
+        {
+          "day": 726,
+          "id": 10712,
+          "book": "何西阿書",
+          "range": "2",
+          "passage": "何西阿書 2",
+          "revision": 5,
+          "fingerprint": "82411a0eaf7c699876affd8473ae2a789abc75324007570e561dc7e177e6ef6f",
+          "minutes": 30,
+          "focus": "從她不知道到人終於回應",
+          "reading": "逐層應允，說明誰供應，拒絕以比喻控制伴侶。",
+          "observation": "五次應允",
+          "meditation": "安然躺臥的條件",
+          "religion": "埃及織工與巴力信仰分清。",
+          "comparison": [
+            "2:1",
+            "2:8",
+            "2:14",
+            "2:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 272,
+          "example": "暫住處地址",
+          "response": "保護住址",
+          "open": [],
+          "acceptedBuild": "17407ef625a52463"
+        },
+        {
+          "day": 727,
+          "id": 10713,
+          "book": "何西阿書",
+          "range": "3",
+          "passage": "何西阿書 3",
+          "revision": 6,
+          "fingerprint": "fd94da0265617ac3bbc5cb81dda0b27a93b2277b59d467e886ec1eb3a50ccbb7",
+          "minutes": 23,
+          "focus": "等候後尋求的是誰",
+          "reading": "從多日到歸回，不能要求受傷的配偶復合。",
+          "observation": "居留及歸回",
+          "meditation": "等候與婦人的沉默",
+          "religion": "泥版正文與外封分開，儀式不詳。",
+          "comparison": [
+            "3:1",
+            "3:2",
+            "3:3",
+            "3:5"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 255,
+          "example": "聚會重開",
+          "response": "留一分鐘安靜",
+          "open": [],
+          "acceptedBuild": "17407ef625a52463"
+        },
+        {
+          "day": 728,
+          "id": 10714,
+          "book": "何西阿書",
+          "range": "4",
+          "passage": "何西阿書 4",
+          "revision": 5,
+          "fingerprint": "c7888fdba49d10105fd94edc4bb606eb6cee22c7821680f374a8081178e71a56",
+          "minutes": 28,
+          "focus": "本應教導的人期待甚麼",
+          "reading": "罪與贖罪祭，按律法釐清祭司的責任。",
+          "observation": "吃和得不到滿足",
+          "meditation": "利益與過失",
+          "religion": "埃及祭司銅像不重建北國。",
+          "comparison": [
+            "4:4",
+            "4:6",
+            "4:8"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "服務統計",
+          "response": "為不再需幫忙的人感恩",
+          "open": [],
+          "acceptedBuild": "17407ef625a52463"
+        },
+        {
+          "day": 729,
+          "id": 10715,
+          "book": "何西阿書",
+          "range": "5",
+          "passage": "何西阿書 5",
+          "revision": 6,
+          "fingerprint": "550989dfe5e1826b448382247b07abdf8396e3f2141515dcd0aad3fc618bc262",
+          "minutes": 27,
+          "focus": "誰看見傷，誰面對罪",
+          "reading": "兩次尋求、兩個歸向，保留罪責的讀法。",
+          "observation": "尋求與前往",
+          "meditation": "傷害和罪責",
+          "religion": "西拿基立銘文較晚。",
+          "comparison": [
+            "5:4",
+            "5:11",
+            "5:13",
+            "5:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 267,
+          "example": "帶隊認路",
+          "response": "需要和責任分開",
+          "open": [],
+          "acceptedBuild": "17407ef625a52463"
+        },
+        {
+          "day": 730,
+          "id": 10716,
+          "book": "何西阿書",
+          "range": "6",
+          "passage": "何西阿書 6",
+          "revision": 5,
+          "fingerprint": "c60f204bfcc32ebe074517c43deb6e7e89afe0cab4f4d26fc5b3314e330a0187",
+          "minutes": 25,
+          "focus": "朝露、慈愛和示劍的路",
+          "reading": "何 6:4–9 上主喜愛的和祭司所做的。另設年終回顧。",
+          "observation": "兩方清晨的水",
+          "meditation": "慈愛與路人",
+          "religion": "大麥再看時間，百合指向何 14。",
+          "comparison": [
+            "6:2",
+            "6:4",
+            "6:6",
+            "6:7"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "留時間休息",
+          "response": "持續照顧的時段",
+          "open": [],
+          "acceptedBuild": "17407ef625a52463"
+        }
+      ],
+      "translationGroups": 35,
+      "phraseChecks": 105,
+      "sourceCount": 163,
+      "checks": {
+        "scope": "OSHB、三譯、Swete、NETS、NET、Snyman、Radine、Bramer、Glenny、Tully、Couey、Chisholm、Jacobson／Mayfield、Magyar、Bird、Nysse、UBS 手冊、希臘文引句、館藏。",
+        "reader": "723 市集、724 版權頁、729 帶隊。730 由示劍回到年初，另串三處聽。",
+        "readingTime": "估 18–30 分。年末增加短回顧，重要引文逐句放延伸。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "Bird 書介經搜尋，Jacobson／Mayfield 網頁重開。",
+          "銜接 731 只看首段，738、739、766 等待下一年。"
+        ]
+      }
     }
   ],
   "acceptance": {
     "annualComplete": false,
     "editorialComplete": false,
-    "fullTextComplete": false,
+    "fullTextComplete": true,
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 722–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -23046,15 +23298,10 @@
     "fullTextRead": [
       [
         366,
-        721
-      ]
-    ],
-    "pending": [
-      [
-        722,
         730
       ]
     ],
+    "pending": [],
     "boundary": "第一年及第二年交界連讀書 19–20。年末在何 6，下一年何 7。",
     "schedule": {
       "totalDays": 1460,
@@ -23086,9 +23333,7 @@
         675
       ]
     ],
-    "turnsToCheck": [
-      724
-    ],
-    "afterYear": "何 7–14、列王紀下餘段、未完成詩篇、保羅書信等只按日程或選讀追蹤，待實稿再核。"
+    "turnsToCheck": [],
+    "afterYear": "何 7–14、約拿及王下 18–25 已有稿，今輪不作第三年結論。其他計劃日待成稿重讀。"
   }
 }
