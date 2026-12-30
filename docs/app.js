@@ -40,11 +40,12 @@ const vols=[
  ['isaiah','以賽亞書','ISA','賽',[49,52,63,65],true],
  ['micah','彌迦書','MIC','彌',[51],true],
  ['nahum','那鴻書','NAM','鴻',[51],true],
- ['chronicles2','歷代志下','2CH','代下',[53,55],true]
+ ['chronicles2','歷代志下','2CH','代下',[53,55],true],
+ ['zephaniah','西番雅書','ZEP','番',[54],true]
 ].map(([slug,name,code,abbr,steps,staged=false],i)=>{
  // Psalm group 7 owns slot 29. Append all new books after it.
  const pack=i<6?i+5:i<11?i+7:i<21?i+8:i+9
- // Micah and Nahum share a journey segment, but have separate reading packs.
+ // Segments 51 and 54 each contain two books with independent shelves and downloads.
  const schedule=all.filter(l=>l.book===name&&steps.includes(l.segment))
  const items=staged?schedule.filter(l=>l.studyFile===slug):schedule
  return {slug,name,code,abbr,steps,lib:i+6,pack,items,schedule,staged}
@@ -2047,7 +2048,7 @@ function act(command){
  const [a,arg]=command.split(':'),n=Number(arg)
  if(pages.includes(a)){lib=notetab=mode=cat=0;yearIndex=openSegment=-1;return go(a)}
  switch(a){
- case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':case 'nahum':case 'chronicles2':lib=vols.find(v=>v.slug===a).lib;return go('bible')
+ case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':case 'nahum':case 'chronicles2':case 'zephaniah':lib=vols.find(v=>v.slug===a).lib;return go('bible')
  case 'psalms':lib=5;return go('bible')
  case 'james':lib=4;return go('bible')
  case 'mark':lib=3;return go('bible')
