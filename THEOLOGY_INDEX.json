@@ -218121,6 +218121,367 @@
       "meditation": "按當日出埃及、同行、城中量器和末節順從，能答誰說我、兩處油與兩條路。",
       "faith": "救贖在先，不以功德換取。獻長子是反問，申 12 禁止。交代巴力為亞哈所奉，不由今日匱乏反推罪責。",
       "range": "6"
+    },
+    "10771": {
+      "id": 10771,
+      "book": "彌迦書",
+      "day": 785,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אֲצַפֶּה",
+          "ʾăṣappeh",
+          "我要守望",
+          "彌 7:4、7",
+          "第 4 節，《中文標準譯本》和《新譯本》提到守望者。原文 מְצַפֶּיךָ（məṣappeḵā）是加強式（Piel）的陽性複數分詞，末尾有「你的」。和修譯成「你守候的日子」。到了第 7 節，同一個動詞用第一人稱單數未完成式。先前一直守望的日子到了，還有甚麼可等？彌迦把他守望的對象放在動詞前面，正是耶和華。[1][2][3][4][5][8][13][27]"
+        ],
+        [
+          "יָרִיב רִיבִי",
+          "yārîḇ rîḇî",
+          "他為我辯護",
+          "彌 7:9",
+          "第一個字是基本式（Qal）第三人稱陽性單數未完成式，指他要爭辯。第二個字是同根的名詞，末尾加上「我的」，就是「我的案件」。回到六章 1、2 節，也有這個動詞和名詞。當時眾山要聽耶和華怎樣控告自己的百姓。如今說話的人竟敢把自己的案件託給祂。第 9 節緊接着說，要由祂為我伸冤。[2][4][5][8][9][17][28][45]"
+        ],
+        [
+          "חֶסֶד",
+          "ḥeseḏ",
+          "慈愛",
+          "彌 7:18、20",
+          "和修第 18 節說上主「喜愛施恩」，第 20 節說祂向亞伯拉罕「施慈愛」。這兩處用的是同一個名詞，跟六章 8 節「好憐憫」的「憐憫」也是同一個字。當時問的是祂向人要甚麼。到這裏，百姓稱頌祂自己所喜愛的，又在祂對列祖守信的事上認出了這份慈愛。[1][2][4][9][24][32][38]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜彌迦書第 7 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/MIC.7.CSBT",
+          "中文譯本"
+        ],
+        [
+          "和合本修訂版・神版｜彌迦書第 7 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "中文譯本"
+        ],
+        [
+          "新譯本｜彌迦書第 7 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/MIC.7.CNV",
+          "中文譯本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Mic.xml，Mic.6.1–2、6.8、6.16、7.1–20，詞形、語序、人稱及意象",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mic.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Micah 7，7:1–7 的果子與守望，8–13 的敵人、伸冤和荒地，14–20 的牧養、答覆、人稱及異讀",
+          "https://www.biblegateway.com/passage/?search=Micah+7&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "Bruce K. Waltke｜Micah，Jerusalem’s Social Structure Breaks Apart 及 Third Cycle: Oracle of Salvation，7:1–20，兩座城、上主辯護、出埃及的回聲",
+          "https://www.thegospelcoalition.org/commentary/micah/",
+          "福音派註釋"
+        ],
+        [
+          "NABRE｜Micah 7，註 7:8–20、8–10、10、11–13、14–17、18–20，擬人、敵城、歸回、敬拜和應許",
+          "https://bible.usccb.org/bible/micah/7",
+          "研讀註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，動詞、名詞、分詞及人稱後綴",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文詞形"
+        ],
+        [
+          "和合本修訂版・神版｜彌 6:1–2、8、15–16，指控、憐憫、收成與羞辱",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "David J. Clark 等及 SIL Translator’s Notes on Micah，7:1，初熟果子、收割後的葡萄，哀歌的兩個「我」",
+          "https://tips.translation.bible/tip_verse/mic-71/",
+          "翻譯註釋"
+        ],
+        [
+          "Brown–Driver–Briggs｜בִּכּוּרָה，彌 7:1，初熟的無花果，Bible Hub H1063",
+          "https://biblehub.com/hebrew/1063.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "SIL Translator’s Notes on Micah，7:3，心裏的慾望與有權勢的人勾結",
+          "https://tips.translation.bible/tip_verse/mic-73/",
+          "翻譯及研讀註"
+        ],
+        [
+          "David J. Clark 等及 SIL Translator’s Notes on Micah，7:4，荊棘的比喻、守望者與懲罰的日子",
+          "https://tips.translation.bible/tip_verse/mic-74/",
+          "翻譯註釋"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，7:5，從鄰舍到妻子和守住口的比喻",
+          "https://tips.translation.bible/tip_verse/mic-75/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，7:6，家人敵對和福音書的引用",
+          "https://tips.translation.bible/tip_verse/mic-76/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 等及 SIL Translator’s Notes on Micah，7:8，「我」的身分、陰性仇敵、跌倒起來與暗中有光",
+          "https://tips.translation.bible/tip_verse/mic-78/",
+          "翻譯註釋"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，7:9，認罪的句序、伸冤與法庭比喻",
+          "https://tips.translation.bible/tip_verse/mic-79/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "SIL Translator’s Notes on Micah，7:10，眼看仇敵敗落與街上泥土的比喻",
+          "https://tips.translation.bible/tip_verse/mic-710/",
+          "翻譯及研讀註"
+        ],
+        [
+          "SIL Translator’s Notes on Micah，7:11，對耶路撒冷說話，圍牆與城牆",
+          "https://tips.translation.bible/tip_verse/mic-711/",
+          "翻譯及研讀註"
+        ],
+        [
+          "David J. Clark 等及 SIL Translator’s Notes on Micah，7:12，來者和「你」的身分，亞述、埃及與大河",
+          "https://tips.translation.bible/tip_verse/mic-712/",
+          "翻譯註釋"
+        ],
+        [
+          "David J. Clark 等及 SIL Translator’s Notes on Micah，7:13，荒涼的地域與行為所結的果子",
+          "https://tips.translation.bible/tip_verse/mic-713/",
+          "翻譯註釋"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，7:14，羊羣、杖、迦密和草場",
+          "https://tips.translation.bible/tip_verse/mic-714/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 等及 SIL Translator’s Notes on Micah，7:15，上主的答覆和延續禱告兩種讀法",
+          "https://tips.translation.bible/tip_verse/mic-715/",
+          "翻譯註釋"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，7:18，反問、餘民、上主的赦罪與慈愛",
+          "https://tips.translation.bible/tip_verse/mic-718/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，7:19，制伏罪孽與踐踏仇敵的關係、投進海中",
+          "https://tips.translation.bible/tip_verse/mic-719/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "T. K. Cheyne｜The Cambridge Bible for Schools and Colleges: Micah，7:8–13、18–20，被壓者的案件、牆、荒涼與出埃及的呼應",
+          "https://biblehub.com/commentaries/cambridge/micah/7.htm",
+          "歷史註釋"
+        ],
+        [
+          "Brown–Driver–Briggs｜צָפָה，Piel，彌 7:4、7，守望者與仰望，Bible Hub H6822",
+          "https://biblehub.com/hebrew/6822.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רִיב，第 3 義，彌 6:2、7:9，指控、爭訟和我的案件，Bible Hub H7379",
+          "https://biblehub.com/hebrew/7379.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָשָׂא，Qal 2d 忍受，3c 赦免，出 34:7 與彌 7:18，Blue Letter Bible H5375",
+          "https://www.blueletterbible.org/lexicon/h5375/kjv/wlc/0-1/",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מִרְמָס，第 2 義，彌 7:10，遭踐踏，Bible Hub H4823",
+          "https://biblehub.com/hebrew/4823.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כָּבַשׁ，Qal 第 3 義，彌 7:19，比喻制伏罪孽，Bible Hub H3533",
+          "https://biblehub.com/hebrew/3533.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חֶסֶד，彌 6:8、7:18、20，慈愛、守約與信實，Bible Hub H2617",
+          "https://biblehub.com/hebrew/2617.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "H. B. Swete 編｜The Old Testament in Greek，第 3 冊，彌 7:19 末的「我們的」",
+          "https://biblehub.com/sepd/micah/7.htm",
+          "七十士譯本"
+        ],
+        [
+          "和合本修訂版・神版｜出 15:1–5、11，法老的戰車、深處與「誰能像你」",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 34:5–7，慈愛、信實、赦免和罪責",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Exod.xml，Exod.15.4–5、15.11、34.6–7，海的深處、誰能像你及赦免罪孽",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Exod.xml",
+          "希伯來文對讀"
+        ],
+        [
+          "Brown–Driver–Briggs｜מְצוּלָה，複數，出 15:5 深處，彌 7:19 深海，Bible Hub H4688",
+          "https://biblehub.com/hebrew/4688.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Joel Barker｜From Where Does My Hope Come? Theodicy and the Character of YHWH in Allusions to Exodus 34:6–7 in the Book of the Twelve，JETS 61.4（2018），頁 711–712，彌 7:18–20 所用的出埃及記詞語",
+          "https://archive.etsjets.org/files/JETS-PDFs/61/61-4/JETS_61.4_697-715_Barker.pdf#page=15",
+          "福音派舊約研究"
+        ],
+        [
+          "和合本修訂版・神版｜太 10:32–39，耶穌引彌 7:6 談跟從祂的代價",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Cleophus J. LaRue｜Commentary on Matthew 10:24–39，Working Preacher，跟從耶穌與家人反對",
+          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-12/commentary-on-matthew-1024-39-5",
+          "新約釋經"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Bowl of Figs，27.3.415，陶碗、無花果、年代、尺寸、神廟奠基埋藏和公有領域標記",
+          "https://www.metmuseum.org/art/collection/search/548795",
+          "館藏原頁"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Image and Data Resources，Open Access policy，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/policies/image-resources",
+          "圖像使用條款"
+        ],
+        [
+          "The Metropolitan Museum of Art｜27.3.415，Bowl of Figs，俯視",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/27.3.415_top.jpg",
+          "館方原圖"
+        ],
+        [
+          "Brown–Driver–Briggs｜נֶפֶשׁ，彌 7:1，心中渴想，Bible Hub H5315",
+          "https://biblehub.com/hebrew/5315.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רִיב，Qal 第 3 義，爭訟與陳詞，參彌 6:1，Bible Hub H7378",
+          "https://biblehub.com/hebrew/7378.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜זַעַף，第 1 義，彌 7:9，耶和華的惱怒，Bible Hub H2197",
+          "https://biblehub.com/hebrew/2197.htm",
+          "希伯來文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:1",
+          "question": "想吃的是哪一種無花果？",
+          "phrases": [
+            "我渴望的**初熟**無花果",
+            "我心所渴想**初熟**的無花果",
+            "我心所想望**早熟**的無花果"
+          ],
+          "explanation": "בִּכּוּרָה（bikkûrâ）是一個陰性單數名詞，指早熟的無花果，是人愛吃的美味。三譯都讓我們聽見說話的人多麼想吃。等讀到第 2 節，聽他歎息找不到正直的人，才明白這個人為甚麼會為一顆果子歎息。[1][2][3][4][10][11]"
+        },
+        {
+          "ref": "7:9",
+          "question": "「我得罪了他」這句話，放在哪裏？",
+          "phrases": [
+            "**因為**我對他犯了罪",
+            "**因**我得罪了他",
+            "**因為**我得罪了他"
+          ],
+          "explanation": "和修把認罪的話放在「為我伸冤」之後。《中文標準譯本》和《新譯本》依原文次序，剛說完承受惱怒，就交代原因，接下來才是「直到」。這樣讀，我們清楚聽見，因為得罪了上主，這個人要承受祂的惱怒。當他盼望上主為他伸冤，盼望的又是甚麼？讀下去，還有仇敵的所作所為要處理。[1][2][3][4][5][17]"
+        },
+        {
+          "ref": "7:13",
+          "question": "「行事」後面跟着甚麼？",
+          "phrases": [
+            "他們行為所結的**果實**",
+            "他們行事的**結果**",
+            "他們行為的**惡果**"
+          ],
+          "explanation": "原文的 פְּרִי（pərî）就是「果子」。《中文標準譯本》保留了結果子的畫面。和修把「結果」跟居民的行事連起來。《新譯本》加上一個「惡」字，指出這果子帶來荒涼。回想第 3 節，位高的人說出心裏想要的，能叫人一起動手去做。這些事做成了，地上留下甚麼？[1][2][3][4][5][21]"
+        },
+        {
+          "ref": "7:15",
+          "question": "是誰在說話？",
+          "phrases": [
+            "**我必向他**顯明奇妙的事",
+            "**我要**顯奇事給他們看",
+            "把奇事顯給**我們**看"
+          ],
+          "explanation": "馬所拉文本的 אַרְאֶנּוּ（ʾarʾennû）是使役式（Hiphil）第一人稱單數，接着一個單數的「他」，可以指整個以色列。《中文標準譯本》保留「他」，和修用「他們」，都聽見上主親自回答。《新譯本》把這個讀法放在旁註，正文把上一節的禱告繼續下去，後面也連着幾句「願」。依現有的希伯來文讀，禱告的人才說「像古時一樣」，上主已經接着說出是哪一段往事。[1][2][3][4][5][8][23]"
+        },
+        {
+          "ref": "7:19",
+          "question": "投到海裏的是誰的罪？",
+          "phrases": [
+            "你會把**我們**",
+            "你必將**他們**",
+            "又把**我們**"
+          ],
+          "explanation": "和修保留馬所拉文本 חַטֹּאותָם（ḥaṭṭōʾṯām）最後的「他們的」。上一節才提過上主產業中的餘民，從這裏可以回望他們。希臘文七十士譯本的 ἡμῶν（hēmōn）是「我們的」。《中文標準譯本》和《新譯本》都在旁註交代所據。別漏讀上半節，三譯都先說「我們的罪孽」。禱告的人一早已經把自己算在需要憐憫的人當中。[1][2][3][4][5][24][25][33]"
+        }
+      ],
+      "passage": "彌迦書 7",
+      "focus": [
+        "7:1",
+        "7:9",
+        "7:13",
+        "7:15",
+        "7:19"
+      ],
+      "images": [
+        [
+          "micah-figs.jpg",
+          "從上望下去，圓形陶碗呈紅褐色，碗底中央有一小堆皺縮的深褐色果實。",
+          "盛着無花果的陶碗｜埃及底比斯，約主前十五世紀",
+          "The Met · 27.3.415 · Rogers Fund, 1927 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/548795",
+          "這個碗直徑 13 厘米。碗中央那一小堆，單看形狀，你還認得是甚麼嗎？館方把它們辨認為無花果。考古人員在古埃及人興建神廟時埋下的奠基物中發現這個碗。這批果子比彌迦的年代早得多，單看照片，分辨不出是否初熟。回看第 1 節，先知卻說得很仔細，哪一種無花果是他最想吃的？[2][11][41][42][43]"
+        ]
+      ],
+      "devotionalLength": 287,
+      "themes": [
+        "找不到的果子",
+        "守口與守望",
+        "承受與赦免",
+        "為我辯護",
+        "罪被制伏",
+        "列祖的應許"
+      ],
+      "history": [
+        "葡萄採收和初熟無花果，巴珊與基列牧地。底比斯神廟奠基坑陶碗與無花果 The Met 27.3.415，不能辨別是否初熟。"
+      ],
+      "arguments": [
+        "7:1、3 心所渴想的反差，7:13 行事所結的果子。7:5 家中守口與 16 列國摀口。",
+        "7:9 自承有罪仍盼伸冤，6:1–2 耶和華的案件變成我的案件。承受與赦免同動詞，仇敵與罪孽遭踐踏用不同字。"
+      ],
+      "connections": [
+        "784 控告與同行，6:8、7:18、20 的慈愛。出 15:5、11 和 34:6–7。太 10:32–39。786 留敵城與產業，787 那鴻才明點尼尼微。"
+      ],
+      "debates": [
+        "採果或果子、勾結或扭曲、誰在發言、敵人陰性而未具名。11–13 牆與荒涼、來者身分，15 祈求或答應，19 我們或他們。"
+      ],
+      "applications": [
+        "公共圖書館與家中的兩種安靜，找一個安心的地方禱告。"
+      ],
+      "studyFocus": "同一位上主向人發怒和為人伸冤如何並存，9–10、18–20 的主語和受詞。",
+      "meditation": "果子、守口、仰望、光明、兩次踐踏，毋須辨認仇敵身分。",
+      "faith": "赦罪出於上主信實，承認自己的罪不可變作替施害者辯護。太 10 分辨跟從代價和主動傷害。",
+      "range": "7"
     }
   },
   "canonical": {
