@@ -24,7 +24,7 @@
     ],
     [
       366,
-      585
+      595
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      585
+      595
     ]
   ],
   "pendingFullText": [
     [
-      586,
+      596,
       730
     ]
   ],
   "next": {
-    "day": 586,
-    "id": 10577,
-    "book": "箴言",
-    "range": "1"
+    "day": 596,
+    "id": 20587,
+    "book": "雅歌",
+    "range": "全卷"
   },
   "queue": [
-    [
-      586,
-      595
-    ],
     [
       596,
       605
@@ -17579,6 +17575,286 @@
           "595、619 回看，633 王國分裂，王下 25、代下 2–9、先知和新約相關篇章。"
         ]
       }
+    },
+    {
+      "range": [
+        586,
+        595
+      ],
+      "date": "2026-12-30",
+      "theme": "智慧人還要聽誰的話？從第一句招呼聽到兩席的結局。",
+      "base": "6703836e8216bb8991b9d7c2b9fe086eddcc4b48",
+      "build": "23ca2d9a33376dcd",
+      "entries": [
+        {
+          "day": 586,
+          "id": 10577,
+          "book": "箴言",
+          "range": "1",
+          "passage": "箴言 1",
+          "revision": 5,
+          "fingerprint": "0a8d2943aae71aa9637e9b7945222241148aa58982cb8c30c16c9163453fae5c",
+          "minutes": 26,
+          "focus": "群體承諾分享，埋伏的人和被害者終於換位。",
+          "reading": "你們、他們與最後一位聽者。",
+          "observation": "邀請與反向呼求。",
+          "meditation": "錢囊沒有包括被搶的人。",
+          "religion": "吹號者殘件非智慧肖像。",
+          "comparison": [
+            "1:18",
+            "1:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 251,
+          "example": "群組相片",
+          "response": "顧及不在場的人",
+          "open": [],
+          "acceptedBuild": "23ca2d9a33376dcd"
+        },
+        {
+          "day": 587,
+          "id": 10578,
+          "book": "箴言",
+          "range": "2",
+          "passage": "箴言 2",
+          "revision": 5,
+          "fingerprint": "2cc6bc517d8ebddb35682401999287127040bfac21198ea63eef26e272bb5476",
+          "minutes": 23,
+          "focus": "兩次脫離危險導向認識上主、與善人同行。",
+          "reading": "三個目的句指向可以同行的人。",
+          "observation": "兩個明白間的賜予者。",
+          "meditation": "用側耳和呼求取代昨日先備。",
+          "religion": "屋大維銀幣不作當時形制。",
+          "comparison": [
+            "2:4",
+            "2:16"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "研究用品的樂趣",
+          "response": "循重複的詞禱告",
+          "open": [],
+          "acceptedBuild": "23ca2d9a33376dcd"
+        },
+        {
+          "day": 588,
+          "id": 10579,
+          "book": "箴言",
+          "range": "3",
+          "passage": "箴言 3",
+          "revision": 6,
+          "fingerprint": "0f2a0c794e0eb611a21a453b7cd9f83e860cf5acca07ecd9a53c954ad698627f",
+          "minutes": 26,
+          "focus": "專心仰賴也要謹守智謀，安居有鄰舍在旁。",
+          "reading": "第 5、13、19、21 節與有能力的人。",
+          "observation": "兩個安穩各指誰。",
+          "meditation": "自己的餘裕可能叫人多墊一天。",
+          "religion": "泥版收據只論交收。",
+          "comparison": [
+            "3:5",
+            "3:27"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 265,
+          "example": "已墊支的貨款",
+          "response": "及時辦好待批項目",
+          "open": [],
+          "acceptedBuild": "23ca2d9a33376dcd"
+        },
+        {
+          "day": 589,
+          "id": 10580,
+          "book": "箴言",
+          "range": "4",
+          "passage": "箴言 4",
+          "revision": 5,
+          "fingerprint": "62d15b10deb81c4b5dc59abc21a8b3867521728a2af2d78f96dab3f085d6a3f9",
+          "minutes": 24,
+          "focus": "教導的人也聽過教導，所守會傳到下一代。",
+          "reading": "教子的人也曾被教導。",
+          "observation": "從三次跌倒到眼口腳。",
+          "meditation": "用眼的兩次出場。",
+          "religion": "童鞋與父親幼年回望。",
+          "comparison": [
+            "4:7",
+            "4:13",
+            "4:26"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 262,
+          "example": "睡前挖苦人的字句",
+          "response": "慢讀想學的話",
+          "open": [],
+          "acceptedBuild": "23ca2d9a33376dcd"
+        },
+        {
+          "day": 590,
+          "id": 10581,
+          "book": "箴言",
+          "range": "5",
+          "passage": "箴言 5",
+          "revision": 5,
+          "fingerprint": "406620d15a1a457b57a0b7562374c8f6af8f3ea72942c9f82d7186344d684536",
+          "minutes": 24,
+          "focus": "現在肯聽，便可重新選擇對親密的回應。",
+          "reading": "同一動詞從迷戀到走迷。",
+          "observation": "側耳在不同時間出現。",
+          "meditation": "嘆息仍在父親的話裏。",
+          "religion": "樹下水罐不能代表井。",
+          "comparison": [
+            "5:6",
+            "5:19",
+            "5:21"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 264,
+          "example": "被人欣賞",
+          "response": "守約與安全",
+          "open": [],
+          "acceptedBuild": "23ca2d9a33376dcd"
+        },
+        {
+          "day": 591,
+          "id": 10582,
+          "book": "箴言",
+          "range": "6",
+          "passage": "箴言 6",
+          "revision": 5,
+          "fingerprint": "21741666162f935a6ce719f3292215ff7a03745450d3342f515aeda07d5cad25",
+          "minutes": 26,
+          "focus": "詩人藉睡眠問明時機，亦容人安睡。",
+          "reading": "季節和片時兩種時鐘。",
+          "observation": "三組睡眠各有對象。",
+          "meditation": "夏日和收割都是時候。",
+          "religion": "麥種不是經文指定。",
+          "comparison": [
+            "6:22",
+            "6:26"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 262,
+          "example": "風季前維修",
+          "response": "為期限預留時段",
+          "open": [],
+          "acceptedBuild": "23ca2d9a33376dcd"
+        },
+        {
+          "day": 592,
+          "id": 10583,
+          "book": "箴言",
+          "range": "7",
+          "passage": "箴言 7",
+          "revision": 5,
+          "fingerprint": "964708864a9d051fbfd0e2f810b6875422afb4cf43ad4ab0223699f9ffcd03fe",
+          "minutes": 24,
+          "focus": "眼看得見腳步，看不見心中的預期。",
+          "reading": "過巷和立刻跟隨之間。",
+          "observation": "誰從窗格往外看。",
+          "meditation": "由廣告轉回未聽邀請已在行走。",
+          "religion": "黃昏畫無法定時。",
+          "comparison": [
+            "7:7",
+            "7:22"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 251,
+          "example": "遷就相遇的走路時間",
+          "response": "分述腳步和期待",
+          "open": [],
+          "acceptedBuild": "23ca2d9a33376dcd"
+        },
+        {
+          "day": 593,
+          "id": 10584,
+          "book": "箴言",
+          "range": "8",
+          "passage": "箴言 8",
+          "revision": 6,
+          "fingerprint": "88f536f64e90723576121c49cc472fcada1a4dc30adec699ed204987b1069bee",
+          "minutes": 27,
+          "focus": "公義、受造與喜樂都在智慧的自述裏。",
+          "reading": "由海界回到王與路人，另核 8:31。",
+          "observation": "兩個天天與門口換人。",
+          "meditation": "初學的人也獲邀。",
+          "religion": "想像山谷不作復原圖。",
+          "comparison": [
+            "8:22",
+            "8:30",
+            "8:30",
+            "8:31"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 266,
+          "example": "水彩暈染",
+          "response": "為受造之美感恩",
+          "open": [],
+          "acceptedBuild": "23ca2d9a33376dcd"
+        },
+        {
+          "day": 594,
+          "id": 10585,
+          "book": "箴言",
+          "range": "9",
+          "passage": "箴言 9",
+          "revision": 5,
+          "fingerprint": "e701a658ddb1fde13d4c3dcaa9538fedcaaced01992e5c60287d538e7af7db63",
+          "minutes": 22,
+          "focus": "兩席中間的受教是辨認邀請的關鍵。",
+          "reading": "兩段邀請之間，學生怎樣改變？",
+          "observation": "招呼相同，結局誰說。",
+          "meditation": "意見要衡量，不要求忍受羞辱。",
+          "religion": "圓餅對照與卡片核文。",
+          "comparison": [
+            "9:4",
+            "9:11",
+            "9:17"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "重看作品評語",
+          "response": "試改一處",
+          "open": [],
+          "acceptedBuild": "23ca2d9a33376dcd"
+        },
+        {
+          "day": 595,
+          "id": 10586,
+          "book": "箴言",
+          "range": "箴言 1:10、箴言 9:10",
+          "passage": "箴言 1:10、箴言 9:10",
+          "revision": 6,
+          "fingerprint": "43c7603cb7b044e4173afebb6d4ca7158d1c17a9855532b2f70672a662ae1180",
+          "minutes": 23,
+          "focus": "不可隨從和智慧的起點可用當日兩節互讀。",
+          "reading": "只需兩節。明示第 605 日回父母，第 619 日重溫。",
+          "observation": "只靠 1:10 及 9:10 即可回答。",
+          "meditation": "由兩席改為跟從與敬畏，留白可重新開始。",
+          "religion": "紙莎草鞋與後葬者分開。",
+          "comparison": [
+            "1:10",
+            "9:10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "投影片取用插畫",
+          "response": "記下一件仍值得學的事",
+          "open": [],
+          "acceptedBuild": "23ca2d9a33376dcd"
+        }
+      ],
+      "translationGroups": 25,
+      "phraseChecks": 75,
+      "sourceCount": 144,
+      "checks": {
+        "scope": "三譯、OSHB、Swete、希臘新約、NET、NABRE、De Silva、Common Worship、Met。",
+        "reader": "以單章為主，跨卷和希臘本詳情分層。第 595 日兩節獨立可讀，保留首九章回顧。",
+        "readingTime": "估 22–27 分。第 593 日增一組翻譯，595 不要求讀者重讀兩章或另找筆記。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "雅歌及箴言餘篇、傳道書、約伯記和後續新約書信。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -17588,7 +17864,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 586–730 日全文及主題覆核",
+      "第 596–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -18988,12 +19264,12 @@
     "fullTextRead": [
       [
         366,
-        585
+        595
       ]
     ],
     "pending": [
       [
-        586,
+        596,
         730
       ]
     ],

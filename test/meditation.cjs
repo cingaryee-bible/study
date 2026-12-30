@@ -118,4 +118,8 @@ if(reviewed>=475){
  assert.throws(()=>check(year[474],'請把第 24 至 27 節一起讀。'),/Day 475 /)
  assert.throws(()=>check(year[474],'詩 18:24 和 18:25 有何不同？'),/Day 475 /)
 }
+if(reviewed>=595){
+ check(year[594],'重讀箴 1:10、9:10。')
+ assert.throws(()=>check(year[594],'先讀 1:5、7:21、9:9。'),/Day 595 /)
+}
 console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')

@@ -72,6 +72,7 @@ if(audit.year2){
  assert.deepEqual(yearRows.map(x=>x.day),active.fullTextRead.flatMap(span))
  assert.deepEqual(active.pending.flatMap(span),audit.queue.flatMap(span))
  for(const r of yearRows){
+  assert.equal(articles[r.id].devotionalLength,r.chars,'Devotion length Day '+r.day)
   assert(r.meditation&&r.reading&&r.response,'review Day '+r.day)
   assert((r.chars>=250&&r.chars<=350)||r.lengthNote,'document length exception Day '+r.day)
  }
