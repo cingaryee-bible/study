@@ -1664,7 +1664,17 @@ registerStudyExtras([
   "這件展品用雪花石膏雕出地毯的花樣。亞述宮殿的門口人來人往，石頭比織物耐磨，開採、搬運和雕刻卻很費工。小圖借了相鄰的兩朵大花和小花邊，把紋樣簡化，顏色、斜看的角度和缺角由畫者設計。經文沒有指明門檻的材質，也無從認定照片中的就是詩人所說的那一塊。",
   [["和修神版 · 番 1:8–9，誰使房屋充滿","https://www.bible.com/zh-TW/bible/2625/ZEP.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["和修神版 · 番 2:13–15，聲音與門檻，另見 14 節註","https://www.bible.com/zh-TW/bible/2625/ZEP.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["中文標準譯本 · 番 1:9，躍過門檻","https://www.bible.com/zh-TW/bible/312/ZEP.1.CSBT"],["新譯本 · 番 2:14，門檻上必有荒涼","https://www.bible.com/zh-TW/bible/40/ZEP.2.CNV"],["Open Scriptures Hebrew Bible · Zeph.1.9、2.14，介詞與名詞","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zeph.xml"],["Bible Hub · 番 1:9，兩個 עַל，及 הַמִּפְתָּן","https://biblehub.com/text/zephaniah/1-9.htm"],["Bible Hub · 番 2:14，窗戶與 בַּסַּף","https://biblehub.com/text/zephaniah/2-14.htm"],["Brown–Driver–Briggs · מִפְתָּן，H4670","https://biblehub.com/hebrew/4670.htm"],["Brown–Driver–Briggs · סַף，H5592","https://biblehub.com/hebrew/5592.htm"],["Clark、Hatton · UBS Handbook，番 1:9，跳過門檻的幾種解釋","https://tips.translation.bible/tip_verse/zeph-19/"],["Clark、Hatton · UBS Handbook，番 2:14，荒涼、鳥鳴與門口","https://tips.translation.bible/tip_verse/zeph-214/"],["Swete · 希臘文舊約，番 2:14，κόρακες 及門道","https://biblehub.com/sepd/zephaniah/2.htm"],["The Met · X.153，仿地毯的石門檻、材質及殘存紋樣","https://www.metmuseum.org/art/collection/search/328745"],["The Met · Open Access，公有領域圖像 CC0","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill'])
+palDescriptions.pausecat="戴着珊瑚色菱紋紫斗篷的玳瑁色德文卷毛貓，金棕斑紋，停步回頭，側着大耳朵"
+exhibits.habEar=["habakkuk-ear.jpg","埃及的石耳｜Ramessumerysutekh 的耳朵模型，新王國時期，約主前 1300 至 1200 年，高 29.4 厘米。看看耳廓裏的刻字和下方較淺的痕跡。館方參照埃及人獻在神廟的耳形石碑，推想這些耳朵使人想到祈求被聽見。","The Met · 59.99.1 · Rogers Fund, 1959 · Anna-Marie Kellen 攝影 · 公有領域 CC0","https://www.metmuseum.org/art/collection/search/549526"]
+registerStudyExtras([
+ ["pausecat","歇步旅伴",[10812,10815],"habEar","西番雅書 3:17","ZEP/3","他靜默，你為何沉默？",
+  "哪一個字母，讓詩句變成了當面的提問？",
+  "先看和修本的「他在愛中靜默」，再看「為何你保持沉默呢」。在希伯來文裏，這兩個動詞同出於 חרשׁ。把字排在一起，由右往左看。西番雅寫 יַחֲרִישׁ（yaḥărîš），開頭是 י，面向錫安說「他」。哈巴谷寫 תַּחֲרִישׁ（taḥărîš），開頭換了 ת，轉向上主說「你」。兩處都是使役式的未完成式，這裏可以讀作保持安靜。換字母所改變的是人稱。使第二句成為質問的「為何」，在原文前半句已經出現了。這個對照按希伯來文本來讀，古希臘譯本在西番雅那一行卻讀作祂要在愛中更新你。",
+  "把「靜默」前後兩行也讀出來。誰因誰歡喜？再回到哈巴谷那裏，先知眼見誰在吞滅誰？若把上一卷寫給錫安的安慰，直接拿來回答這一次的呼救，我們會漏聽甚麼？",
+  "貓咪走着走着，抬起一隻前掌，回頭側耳聽。石耳啟發了這個動作，讓我們留意說話的方向。這是另一個時代的埃及宗教文物，兩位先知都沒有提到它。德文卷毛貓的大耳朵、玳瑁斑紋和紫斗篷是插畫設計。",
+  [["和合本修訂版．神版 · 番 3:14–18","https://www.bible.com/zh-TW/bible/2625/ZEP.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["中文標準譯本 · 番 3:17，沉默","https://www.bible.com/zh-TW/bible/312/ZEP.3.CSBT"],["新譯本 · 番 3:17，默然愛你","https://www.bible.com/zh-TW/bible/40/ZEP.3.CNV"],["和合本修訂版．神版 · 哈 1:2–4、12–13","https://www.bible.com/zh-TW/bible/2625/HAB.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["中文標準譯本 · 哈 1:13，緘默","https://www.bible.com/zh-TW/bible/312/HAB.1.CSBT"],["新譯本 · 哈 1:13，緘默","https://www.bible.com/zh-TW/bible/40/HAB.1.CNV"],["OSHB · 番 3:17，兩處歡喜之間的動詞","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zeph.xml"],["OSHB · 哈 1:13，疑問詞和兩個第二人稱動詞","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hab.xml"],["OSHB · Hebrew Morphology Codes，動詞人稱","https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html"],["Bible Hub · 番 3:17，Hiphil 第三人稱","https://biblehub.com/text/zephaniah/3-17.htm"],["Bible Hub · 哈 1:13，Hiphil 第二人稱","https://biblehub.com/text/habakkuk/1-13.htm"],["Brown–Driver–Briggs · חרשׁ，H2790，沉默","https://biblehub.com/hebrew/2790.htm"],["Clark、Hatton · UBS Handbook，番 3:17，靜默與更新兩種讀法","https://tips.translation.bible/story/translation-commentary-on-zephaniah-317/"],["Swete · 希臘文舊約，番 3:17，καινιεῖ σε","https://biblehub.com/sepd/zephaniah/3.htm"],["Clark、Hatton · UBS Handbook，哈 1:13，吞滅比自己公義的人","https://tips.translation.bible/story/translation-commentary-on-habakkuk-113/"],["The Met · Open Access，公有領域圖像 CC0","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -1695,6 +1705,7 @@ function knowledge(i,j=0,present=modal){
   crown:['列王紀上 11:5','1KI/11'],
   ark:['出埃及記 40:20–21','EXO/40'],shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
   oilcat:['列王紀下 8:1–6','2KI/8'],pledgecoat:['出埃及記 22:26–27','EXO/22'],figcat:['阿摩司書 7:14–15','AMO/7'],
+  pausecat:['哈巴谷書 1:13','HAB/1'],
   stonesill:['西番雅書 2:13–15','ZEP/2'],
   palmscat:['歷代志下 7:3、6','2CH/7'],
   framedrum:['以賽亞書 30:29–32','ISA/30'],
@@ -1718,7 +1729,7 @@ function knowledge(i,j=0,present=modal){
  present('研讀小知識', '<div class="field-guide"><div class="guide-head">'+drawGift(i)+'<div><h3>'+r[0]+'</h3><small>'+(!collectible(i)?'歷史文化':got(i)?'已收藏　'+esc(dateOf(i)):'可先研讀 · 尚未收藏')+'</small></div></div>'+
  pieces+'<h3 class="guide-q">'+question+'</h3>'+txt(body,'guide-copy')+
  '<div class="soft gap">'+txt(ask,'guide-copy')+'<div class="piece-list">'+scripture([passage,code])+seeAlso+'</div></div>'+
- '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones','crown'].includes(r[2])?religionNotice:'')+
+ '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones','crown','pausecat'].includes(r[2])?religionNotice:'')+
  '<p class="muted"><b>插畫演繹</b>　'+design+'</p>'+
  (references.length?'<div class="piece-list">'+references.map(([title,url])=>link(url,esc(title)+' ↗','pill')).join('')+'</div>':'')+
  (linked.length?'<details><summary>相關研讀 · '+linked.length+' 篇</summary>'+linked.map(id=>entry(by(id))).join('')+'</details>':'')+
@@ -1770,6 +1781,7 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
+ if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
  if(l.book==='彌迦書'&&got(companionIds.surveyorcat))return companionIds.surveyorcat
  if(l.book==='以賽亞書'&&got(companionIds.troughcat))return companionIds.troughcat
@@ -2036,12 +2048,16 @@ function offline(){
  modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏及註釋連結需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',8)+section(4,newPins[0],'詩篇選讀（二）',7)+section(12,newPins[8],'詩篇選讀（三、四）',12)+section(18,newPins[14],'詩篇選讀（五、六）',22)+section(29,newPins[25],'詩篇選讀（七）',10)+vols.map((v,j)=>section(v.pack,newPins[v.pack-4],v.name+(j===2?' 1–16 章':''),bookLists[v.pack].length)+(j===2?section(11,newPins[7],'利未記 17–27 章',12):'')).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
 }
 async function pin(iBook){
- const msg=$('#offlineMsg'),files=bookFiles[iBook],enabled=[state.pinned,markPinned,jamesPinned,psalmPinned,...newPins][iBook]
+ const msg=$('#offlineMsg'),files=bookFiles[iBook],pins=[state.pinned,markPinned,jamesPinned,psalmPinned,...newPins],enabled=pins[iBook]
  const buttons=$$('dialog [data-a^="pin:"]')
  buttons.forEach(b=>b.disabled=true)
  try{
   const cache=await caches.open(cacheName)
-  if(enabled)await Promise.all(files.map(f=>cache.delete(f)))
+  if(enabled){
+   // A collection image may belong to more than one pinned book.
+   const keep=new Set(bookFiles.flatMap((group,j)=>j!==iBook&&pins[j]?group:[]))
+   await Promise.all(files.filter(f=>!keep.has(f)).map(f=>cache.delete(f)))
+  }
   else{
    msg.textContent='正在下載…'
    const responses=await Promise.all(files.map(f=>fetch(f,{cache:'no-store',redirect:'error'})))
