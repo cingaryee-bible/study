@@ -37,11 +37,13 @@ const vols=[
  ['amos','阿摩司書','AMO','摩',[46]],
  ['hosea','何西阿書','HOS','何',[47]],
  ['jonah','約拿書','JON','拿',[48]],
- ['isaiah','以賽亞書','ISA','賽',[49,52,63,65],true]
+ ['isaiah','以賽亞書','ISA','賽',[49,52,63,65],true],
+ ['micah','彌迦書','MIC','彌',[51],true]
 ].map(([slug,name,code,abbr,steps,staged=false],i)=>{
  // Psalm group 7 owns slot 29. Append all new books after it.
  const pack=i<6?i+5:i<11?i+7:i<21?i+8:i+9
- const schedule=all.filter(l=>steps.includes(l.segment))
+ // Micah and Nahum share a journey segment, but have separate reading packs.
+ const schedule=all.filter(l=>l.book===name&&steps.includes(l.segment))
  const items=staged?schedule.filter(l=>l.studyFile===slug):schedule
  return {slug,name,code,abbr,steps,lib:i+6,pack,items,schedule,staged}
 })
@@ -356,9 +358,10 @@ function volumeLibrary(v){
  <div class="bar"><div style="width:${100*v.items.filter(l=>done(l.id)).length/v.items.length}%"></div></div>
  ${btn('read:'+current.id,'Day '+current.day+' · '+current.title+'　›','mark-start')}</div>`+
  v.steps.filter(k=>v.items.some(l=>l.segment===k)).map((k,i)=>{
-  const s=route.segments[k]
+  const s=route.segments[k],part=v.schedule.filter(l=>l.segment===k)
+  const label=part.length===s.end-s.start+1?s.label:v.name
   const bridge=i?route.segments.slice(v.steps[i-1]+1,k).map(g=>btn('read:'+all[g.start-1].id,'穿插研讀 · Day '+g.start+'–'+g.end+'　'+g.label+'　›','wide top muted')).join(''):''
-  return bridge+'<h3 class="mark-part">'+s.title+'</h3><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small><div class="paper unit psalm-list gap">'+v.items.filter(l=>l.segment===k).map(entry).join('')+'</div>'
+  return bridge+'<h3 class="mark-part">'+s.title+'</h3><small>Day '+part[0].day+'–'+part.at(-1).day+' · '+label+'</small><div class="paper unit psalm-list gap">'+v.items.filter(l=>l.segment===k).map(entry).join('')+'</div>'
  }).join('')+(later.length?'<details class="paper unit segment top"><summary>其他經文分段與手帳</summary>'+later.map(entry).join('')+'</details>':'')
 }
 function library(){
@@ -367,7 +370,11 @@ function library(){
 }
 function booklist(){return eras.map((e,i)=>`<details class="unit paper" ${!i?'open':''}><summary>${pad(i+1)}　${e.title}</summary><p class="muted">${e.focus}</p><div class="row wrap gap">${e.books.map(b=>btn('book:'+books.indexOf(b),b.name,'pill')).join('')}</div></details>`).join('')}
 
-const lesson=n=>deep(by(n))?data.find(l=>l.id===+n):by(n)
+// The initial hash check also receives the old IDs of combined readings.
+const lesson=n=>{
+ const d=by(n)
+ return deep(d)?data.find(l=>l.id===d.id):d
+}
 // Reading labels carry the exact verses. Keep full chapters in YouVersion's chapter reader.
 const chapterEnds=new Map(route.days.flatMap(d=>d.refs.map(([,path,,,last])=>[path,last])))
 function scripture([name,path],id='312',ref=name){
@@ -1936,7 +1943,10 @@ function unpack(list){
   return [{...preface,...intro,readings:preface.readings},row]
  })
 }
-const validBook=(list,i)=>Array.isArray(list)&&list.length===bookLists[i].length&&list.every((l,j)=>l.id===bookLists[i][j].id)
+const validBook=(list,i)=>Array.isArray(list)&&list.length===bookLists[i].length&&list.every((l,j)=>{
+ const d=bookLists[i][j]
+ return l?.id===d.id&&(!d.studyFile||l.book===d.book&&l.kind===d.kind)
+})
 // A reader may reopen an earlier download offline, or get a newer pack
 // just before a shell upgrade. Only accept an exact prefix of this book.
 function stagedPack(list,i){
@@ -1974,7 +1984,7 @@ function act(command){
  const [a,arg]=command.split(':'),n=Number(arg)
  if(pages.includes(a)){lib=notetab=mode=cat=0;yearIndex=openSegment=-1;return go(a)}
  switch(a){
- case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':lib=vols.find(v=>v.slug===a).lib;return go('bible')
+ case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':lib=vols.find(v=>v.slug===a).lib;return go('bible')
  case 'psalms':lib=5;return go('bible')
  case 'james':lib=4;return go('bible')
  case 'mark':lib=3;return go('bible')
