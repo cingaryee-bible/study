@@ -227655,6 +227655,1008 @@
       "meditation": "3–6 建殿用意，11、17–18 監工聽信。7、13–14 一門手藝。",
       "faith": "不可由建殿推出甘心。區分當時人敬拜的對象與希蘭所說的創造主，不斷言他的歸信。",
       "range": "2"
+    },
+    "10795": {
+      "id": 10795,
+      "book": "歷代志下",
+      "day": 808,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "כַּנְפֵי",
+          "kanp̄ê",
+          "翅膀",
+          "代下 3:11、13",
+          "這是 כָּנָף（kānāp̄）的雙數連屬形，接着說是基路伯的翅膀。第 11、12 節分開量，每次改用單數，一個接一個。二十肘是兩個基路伯合起來的翼展。[2][7][8][24][25][52]"
+        ],
+        [
+          "דְּבֵקָה",
+          "dəḇēqāh",
+          "緊貼着",
+          "代下 3:12",
+          "這個陰性單數形容詞說的是最後一個翅膀。前面幾次說伸到牆邊，或碰到另一個翅膀，用的是 נָגַע（nāḡaʿ）的分詞。寫到中間兩翼如何相接，作者最後換了一個詞，讓我們看見它們貼在一起。[2][7][8][53][54]"
+        ],
+        [
+          "לְרָחְצָה",
+          "lərāḥṣāh",
+          "用來洗滌",
+          "代下 4:6",
+          "介詞加不定詞，交代用途。這個說法在一節內出現兩次，分別說到盆和銅海。中間另有一個動詞 יָדִיחוּ（yāḏîḥû），「他們沖洗」，說明哪些東西要在盆裏洗。[5][7][8][35][55][56]"
+        ],
+        [
+          "כְּמִשְׁפָּטָם、כַּמִּשְׁפָּט",
+          "kəmišpāṭām、kammišpāṭ",
+          "按它們的規定、照定例",
+          "代下 4:7、20",
+          "兩處都有 מִשְׁפָּט（mišpāṭ）。第 7 節加上複數詞尾，說製造燈臺要按規定。第 20 節帶定冠詞，說點燈也有規定。《和合本修訂版》先說「照所定的樣式」，後說「照定例」。[5][7][8][36][47][59]"
+        ],
+        [
+          "פֶּרַח",
+          "peraḥ",
+          "花",
+          "代下 4:5、21",
+          "第 5 節這個名詞後面還有百合花的名稱，讓人認出銅海的口沿像甚麼。第 21 節又有這個字，這次是燈臺上的花。經文沒有再說是哪種花。[5][7][34][48][62]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜歷代志下第 3 章",
+          "https://www.bible.com/zh-TW/bible/312/2CH.3.CSBT",
+          "繁體經文及旁註"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下第 3 章",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文及旁註"
+        ],
+        [
+          "新譯本｜歷代志下第 3 章",
+          "https://www.bible.com/zh-TW/bible/40/2CH.3.CNV",
+          "繁體經文及旁註"
+        ],
+        [
+          "中文標準譯本｜歷代志下第 4 章",
+          "https://www.bible.com/zh-TW/bible/312/2CH.4.CSBT",
+          "繁體經文及旁註"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下第 4 章",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文及旁註"
+        ],
+        [
+          "新譯本｜歷代志下第 4 章",
+          "https://www.bible.com/zh-TW/bible/40/2CH.4.CNV",
+          "繁體經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜歷代志下 3:1–17、4:1–22，含詞形及誦讀異式",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，接續式、分詞、不定詞及人稱",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文詞形"
+        ],
+        [
+          "NET Bible｜2 Chronicles 3，顯現、古肘、走廊、翅膀、柱子及鏈子",
+          "https://www.biblegateway.com/passage/?search=2+Chronicles+3&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "NET Bible｜2 Chronicles 4，銅海、戶蘭、盆座、重量與供餅",
+          "https://www.biblegateway.com/passage/?search=2+Chronicles+4&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "Richard L. Pratt Jr.，Solomon’s Temple Building Project｜3:1–5:1，殿址、基路伯、洗滌和聖殿器皿",
+          "https://nexus.thirdmill.org/en/magazine/article/ot-pratt-chronicles-5-4",
+          "福音派註釋"
+        ],
+        [
+          "Roddy L. Braun，The Message of Chronicles: Rally ’Round the Temple，Concordia Theological Monthly｜頁 507，開工記述與大衛的經歷",
+          "https://ctsfw.net/media/pdfs/BraunMessageChroniclesRallyRoundTemple.pdf",
+          "歷代志研究"
+        ],
+        [
+          "H. B. Swete 編，The Old Testament in Greek｜代下 3:1–4、15–16，顯現、開工日期、走廊高度和柱子",
+          "https://biblehub.com/sepd/2_chronicles/3.htm",
+          "七十士譯本"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:1",
+          "https://tips.translation.bible/tip_verse/2chr-31/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:2",
+          "https://tips.translation.bible/tip_verse/2chr-32/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:3",
+          "https://tips.translation.bible/tip_verse/2chr-33/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:4",
+          "https://tips.translation.bible/tip_verse/2chr-34/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:5",
+          "https://tips.translation.bible/tip_verse/2chr-35/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:6",
+          "https://tips.translation.bible/tip_verse/2chr-36/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:7",
+          "https://tips.translation.bible/tip_verse/2chr-37/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:8",
+          "https://tips.translation.bible/tip_verse/2chr-38/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:9",
+          "https://tips.translation.bible/tip_verse/2chr-39/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:10",
+          "https://tips.translation.bible/tip_verse/2chr-310/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:11",
+          "https://tips.translation.bible/tip_verse/2chr-311/page/2/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:12",
+          "https://tips.translation.bible/tip_verse/2chr-312/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:13",
+          "https://tips.translation.bible/tip_verse/2chr-313/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:14",
+          "https://tips.translation.bible/tip_verse/2chr-314/page/2/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:16",
+          "https://tips.translation.bible/tip_verse/2chr-3-16/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜3:17",
+          "https://tips.translation.bible/tip_verse/2chr-317/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:1",
+          "https://tips.translation.bible/tip_verse/2chr-41/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:2",
+          "https://tips.translation.bible/tip_verse/2chr-42/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:3",
+          "https://tips.translation.bible/tip_verse/2chr-43/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:4",
+          "https://tips.translation.bible/tip_verse/2chr-44/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:5",
+          "https://tips.translation.bible/tip_verse/2chr-45/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:6",
+          "https://tips.translation.bible/tip_verse/2chr-46/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:7",
+          "https://tips.translation.bible/tip_verse/2chr-47/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:9",
+          "https://tips.translation.bible/tip_verse/2chr-49/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:10",
+          "https://tips.translation.bible/tip_verse/2chr-410/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:11",
+          "https://tips.translation.bible/tip_verse/2chr-411/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:12",
+          "https://tips.translation.bible/tip_verse/2chr-412/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:13",
+          "https://tips.translation.bible/tip_verse/2chr-413/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:14",
+          "https://tips.translation.bible/tip_verse/2chr-414/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:16",
+          "https://tips.translation.bible/tip_verse/2chr-416/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:17",
+          "https://tips.translation.bible/tip_verse/2chr-417/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:18",
+          "https://tips.translation.bible/tip_verse/2chr-418/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:19",
+          "https://tips.translation.bible/tip_verse/2chr-419/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:20",
+          "https://tips.translation.bible/tip_verse/2chr-420/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:21",
+          "https://tips.translation.bible/tip_verse/2chr-421/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜4:22",
+          "https://tips.translation.bible/tip_verse/2chr-422/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָשָׂה，造、做",
+          "https://biblehub.com/hebrew/6213.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צָפָה，包覆、貼上",
+          "https://biblehub.com/hebrew/6823.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כָּנָף，翅膀",
+          "https://biblehub.com/hebrew/3671.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָגַע，觸及，代下 3:11–12",
+          "https://biblehub.com/hebrew/5060.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דָּבֵק，緊貼，代下 3:12",
+          "https://biblehub.com/hebrew/1695.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָחַץ，洗滌，代下 4:6",
+          "https://biblehub.com/hebrew/7364.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דּוּחַ，沖洗，代下 4:6",
+          "https://biblehub.com/hebrew/1740.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כִּיּוֹר，洗濯用的盆",
+          "https://biblehub.com/hebrew/3595.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜סִיר，鍋、盆",
+          "https://biblehub.com/hebrew/5518.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מִשְׁפָּט，規定、慣例",
+          "https://biblehub.com/hebrew/4941.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מְנוֹרָה，燈臺",
+          "https://biblehub.com/hebrew/4501.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נֵר，燈",
+          "https://biblehub.com/hebrew/5216.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פֶּרַח，花，代下 4:5、21",
+          "https://biblehub.com/hebrew/6525.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 21:14–18、25–30，阿珥楠的禾場",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 22:1，大衛指明殿與壇",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 28:11–19，燈臺的重量及用途",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 18:8，銅海和銅柱用料的來歷",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 2:11–14、17–18，推羅王、師父戶蘭和服役的外邦人",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 22:2、14，摩利亞地和山",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀上 6:1–3、19–28，日期、殿高、內殿與基路伯",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀上 7:15–26、38–50，銅柱、野瓜、銅海容量及器皿",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出埃及記 25:18–22，櫃蓋兩端的基路伯",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利未記 1:8–9，洗燔祭牲的內臟和小腿",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出埃及記 30:17–21，會幕的洗濯盆與祭司",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 5:1–8，明日再讀翅膀底下的地方",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Bronze lampstand，74.51.5683，年代、材質、署名及公有領域標示",
+          "https://www.metmuseum.org/art/collection/search/244561",
+          "館藏原頁"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access，公有領域藏品圖像按 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像使用條款"
+        ],
+        [
+          "The Metropolitan Museum of Art｜74.51.5683，DP20145.jpg",
+          "https://images.metmuseum.org/CRDImages/gr/web-large/DP20145.jpg",
+          "館方原圖"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:4",
+          "question": "走廊有多高？",
+          "phrases": [
+            "高也是**二十肘**",
+            "高**一百二十肘**",
+            "高**九公尺**"
+          ],
+          "explanation": "《和合本修訂版》保留馬索拉文本的一百二十，斯威特編的希臘本也這樣讀。《中文標準譯本》和《新譯本》採用另一種古譯讀法，作二十肘。《新譯本》再換算成公尺。九公尺和一百二十肘的差距，光靠換單位解釋不了。[1][2][3][7][9][13][17]"
+        },
+        {
+          "ref": "3:12",
+          "question": "兩邊相接的是甚麼？",
+          "phrases": [
+            "與前一個基路伯的**翅膀相連**",
+            "與這基路伯的**翅膀相接**",
+            "和前一個基路伯的**翅膀相接**"
+          ],
+          "explanation": "第 11 節量完第一個基路伯，第 12 節換到另一個。三譯都在句末帶我們回看先前那一個。兩個基路伯各向另一個伸出一翼，碰到的是對方的翅膀。[1][2][3][7][24][25]"
+        },
+        {
+          "ref": "3:13",
+          "question": "基路伯站着，臉朝哪裏？",
+          "phrases": [
+            "面向**正殿**",
+            "臉面向**殿**",
+            "面向**殿內**站立"
+          ],
+          "explanation": "原文說「他們的臉朝向殿」。《中文標準譯本》把方向說得更明確，從至聖所面向外邊的正殿。《和合本修訂版》保留「殿」這個較寬的說法。《新譯本》寫「殿內」，不必因為兩翼相接，便想像兩個基路伯彼此對望。[1][2][3][7][9][26]"
+        },
+        {
+          "ref": "3:16",
+          "question": "造鏈子時，怎麼又回到裏面？",
+          "phrases": [
+            "**在內殿**做的鏈條裝飾",
+            "造鏈子**在內殿裏**",
+            "又做了**像項鍊**"
+          ],
+          "explanation": "前後都在說殿前的柱子，馬索拉文本卻有 בַּדְּבִיר（baddəḇîr），「在內殿」。《新譯本》旁註說明譯者懷疑傳抄有誤，正文改讀成形狀像項鍊。無論怎樣讀，三譯最後都把鏈子安在柱頂。[1][2][3][7][9][13][28]"
+        },
+        {
+          "ref": "4:3",
+          "question": "圍着銅海的牛紋怎樣數？",
+          "phrases": [
+            "**每肘十個**",
+            "有**十肘**",
+            "**每四十五公分十個**"
+          ],
+          "explanation": "原文在「十」之後有一個帶介詞的「肘」。《和合本修訂版》讀作長度，《中文標準譯本》和《新譯本》讀作每段長度有多少圖案。先分清環繞銅海的兩行牛紋和底下的十二頭牛，就不會把這個十也加進去。[4][5][6][7][10][32][33]"
+        },
+        {
+          "ref": "4:6",
+          "question": "五個盆在甚麼的右邊？",
+          "phrases": [
+            "五個放在**右側**",
+            "五個放在**右邊**",
+            "五個放在**銅海的右邊**"
+          ],
+          "explanation": "《新譯本》按上文補明銅海。原文只說右邊和左邊，《中文標準譯本》和《和合本修訂版》都保留這一點。到了第 10 節才有東南方這個線索，說的是那一個銅海的位置。[4][5][6][7][35][38]"
+        },
+        {
+          "ref": "4:11",
+          "question": "又讀到「盆」，還是剛才那十個嗎？",
+          "phrases": [
+            "做了**鍋**、鏟子",
+            "造了**盆**、鏟子",
+            "做了**鍋**、鏟"
+          ],
+          "explanation": "第 6 節的盆是 כִּיּוֹרִים（kiyyôrîm），第 11、16 節跟鏟子並列的卻是 סִירוֹת（sîrôṯ），可以盛載爐灰。《和合本修訂版》兩處都用「盆」。第 14 節說到盆座和上面的盆，才又讀到第 6 節那個詞。[4][5][6][7][39][42][57][58]"
+        },
+        {
+          "ref": "4:20",
+          "question": "燈盞在哪裏點？",
+          "phrases": [
+            "在**內殿前**點燃",
+            "點在**內殿前**",
+            "在**內殿門前**燃點"
+          ],
+          "explanation": "原文寫的是在內殿前。《新譯本》添上「門」字，讓人想到進入內殿的地方。讀到章末的門扇，回看這一節，便可以分清燈臺、燈盞和裏面的至聖所。[4][5][6][7][47][49][60][61]"
+        }
+      ],
+      "passage": "歷代志下 3–4",
+      "focus": [
+        "3:4",
+        "3:12",
+        "3:13",
+        "3:16",
+        "4:3",
+        "4:6",
+        "4:11",
+        "4:20"
+      ],
+      "images": [
+        [
+          "chronicles2-lampstand.jpg",
+          "青綠色燈臺，上端有圓環和向外捲曲的支條，中間有花瓣形的紋飾。",
+          "塞浦路斯青銅燈臺，約主前 750–480 年，高 28.6 厘米。",
+          "大都會藝術博物館 74.51.5683。The Cesnola Collection, Purchased by subscription, 1874–76。公有領域，CC0。",
+          "https://www.metmuseum.org/art/collection/search/244561",
+          "看看燈臺頂端的圓環。若只有一個架子，還缺甚麼才可以點燈？在 4:20 找找文中分開說的兩樣東西。這件青銅器只供辨認燈臺的用途，所羅門殿裏記的是金燈臺，形狀未必相同。[5][47][75][76][77]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "從禾場到內殿",
+        "為約櫃留下的地方",
+        "看得見的工夫",
+        "洗滌與點燈",
+        "誰造的"
+      ],
+      "history": [
+        "古時的肘、罷特和銅器。The Met 74.51.5683 塞浦路斯青銅燈臺，架與燈分辨。"
+      ],
+      "arguments": [
+        "3:1–2 兩個開始，3:11–13 外兩翼靠牆、中間兩翼相接，3:7、10、14 三種做法。",
+        "4:6–8 各五成對，盆與海用途有別。4:7、20 造與點。"
+      ],
+      "connections": [
+        "創 22 摩利亞、出 25、代上 21–22、28–29，566、570、578–579。807 要人要木，809 翼下抬入約櫃。"
+      ],
+      "debates": [
+        "走廊 120 或 20，柱長 35 如何讀，牛或野瓜、每肘或十肘，二千與三千罷特不強解。"
+      ],
+      "applications": [
+        "絲帶夾着很久沒再讀下去的那頁。"
+      ],
+      "studyFocus": "3:8–4:10 十三次 וַיַּעַשׂ 和 3:10 複數動詞。4:11 戶蘭、4:17–19 所羅門和沒有名字的人。",
+      "meditation": "3:7、10、14 基路伯與 4:7、20 燈臺。用書籤留下一處。",
+      "faith": "不以數目推出象徵，不以祭牲買回生命。",
+      "range": "3、4"
+    },
+    "10796": {
+      "id": 10796,
+      "book": "歷代志下",
+      "day": 809,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יַקְהֵיל、וַיִּקָּהֲלוּ",
+          "yaqhēl、wayyiqqāhălû",
+          "他召集、他們聚集",
+          "代下 5:2–3",
+          "同一動詞，先用使役式（Hiphil）第三人稱陽性單數，以王為主語。再用另一種詞形（Niphal）第三人稱陽性複數接續敘事，讓我們看見百姓聚在一起。王要把約櫃接到殿裏，這一路先把以色列人聚集起來了。[1][2][3][4][5][34]"
+        ],
+        [
+          "וַיֵּרָאוּ、יֵרָאוּ",
+          "wayyērāʾû、yērāʾû",
+          "看得見、看得見（前有否定詞）",
+          "代下 5:9",
+          "兩處都是同一動詞的被動用法（Niphal），第三人稱陽性複數，主語是槓頭。第一處接續敘事，第二處用未完成式，前面多了一個「不」字。看得見、看不見，分別就在從哪裏看。[1][2][3][4][5][10][36][49]"
+        ],
+        [
+          "עֹמְדִים、לַעֲמוֹד",
+          "ʿōməḏîm、laʿămôḏ",
+          "站着、要站立",
+          "代下 5:12、14",
+          "先是基本式（Qal）陽性複數主動分詞，說明歌唱的人站在哪裏。後來換成同一動詞的不定詞，跟在「不能」之後，還有一個不定詞「供職」接着。不能做的是祭司站立事奉的工作。這裏沒有描寫在場的人全都跌倒了。[1][2][3][4][5][6][38][39][50][52]"
+        ],
+        [
+          "בִּמְצִלְתַּיִם、וּבִמְצִלְתַּיִם",
+          "bimṣiltayim、ûḇimṣiltayim",
+          "用鈸、又用鈸",
+          "代下 5:12–13",
+          "這個樂器的名字用雙數，像一對配在一起的東西。兩節都有介詞，第二次前面多了連詞。和修先寫「鈸」，後寫「鐃鈸」，原文同一個詞。從樂手手上的樂器，一路讀到眾人一同揚聲時的伴奏。[1][2][3][4][5][46][50][51]"
+        ],
+        [
+          "לְהַשְׁמִיעַ קוֹל אֶחָד",
+          "ləhašmîaʿ qôl ʾeḥāḏ",
+          "要使人聽見一個聲音",
+          "代下 5:13",
+          "「聽」用使役式不定詞，帶有讓人聽見的意思。前面先說吹號和歌唱的人合而為一，這裏又說「一個聲音」。回想第 9 節，槓頭從外面看不見。如今有一件事，歌唱和吹號的人要一同讓人聽見。[1][2][3][4][5][6][12][40][41][51]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜歷代志下第 5 章，正文",
+          "https://www.bible.com/zh-TW/bible/312/2CH.5.CSBT",
+          "中文譯本"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志下第 5 章，正文",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "中文譯本"
+        ],
+        [
+          "新譯本｜歷代志下第 5 章，正文及第 11 節旁註",
+          "https://www.bible.com/zh-TW/bible/40/2CH.5.CNV",
+          "中文譯本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜代下 5:1–14，特別是 5、7、9、11–14 節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures｜希伯來文詞形代碼，分詞、不定詞、主動與使役",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "語法"
+        ],
+        [
+          "NET Bible｜代下 5:2–14，七月、槓、祭司出來的時間句與同一聲音",
+          "https://www.biblegateway.com/passage/?search=2+Chronicles+5&version=NET",
+          "譯註"
+        ],
+        [
+          "William Emery Barnes｜The Books of Chronicles，Cambridge Bible for Schools and Colleges，代下 5:2–5、9、11–14",
+          "https://biblehub.com/commentaries/cambridge/2_chronicles/5.htm",
+          "註釋"
+        ],
+        [
+          "H. B. Swete 編｜七十士譯本，代下 5:5、9、13–14，兩個稱呼、聖所、槓和雲彩",
+          "https://biblehub.com/sepd/2_chronicles/5.htm",
+          "希臘文"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，2014，代下 5:5，會幕從何處來，祭司與利未人之間有沒有「和」",
+          "https://tips.translation.bible/story/translation-commentary-on-2-chronicles-55/",
+          "譯經手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，2014，代下 5:9，槓頭、聖所、約櫃及「直到今日」",
+          "https://tips.translation.bible/story/translation-commentary-on-2-chronicles-59/",
+          "譯經手冊"
+        ],
+        [
+          "James Duguid｜Knowing the Bible: 1–2 Chronicles，Week 6，建殿、雲彩與神同在",
+          "https://www.thegospelcoalition.org/course/knowing-the-bible-1-2-chronicles/",
+          "研經"
+        ],
+        [
+          "Gabriele G. Braun｜The Connection between God’s Praise and God’s Presence，North-West University 博士論文，2017，頁 95–97，5:11–14 長句、讚美和神同在的關係",
+          "https://repository.nwu.ac.za/server/api/core/bitstreams/0bf33041-4283-4497-92ed-8bb9dc55ebea/content#page=103",
+          "專論"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志下 1:3–5，基遍的會幕、耶路撒冷的約櫃",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志下 3:10–13，至聖所的基路伯和翅膀",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志下 6:1–3，王開口及全會眾站立",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志上 13:9–14，約櫃在半途停下",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志上 15:12–17，利未子孫肩抬、歌唱奏樂",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志上 16:34–39，約櫃前的稱謝和基遍的事奉",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志上 24:1–19，祭司供職的班次",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志上 25:1–8，亞薩、希幔、耶杜頓和子孫",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜列王紀上 8:3–11，祭司接櫃、槓頭及雲彩",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜出埃及記 40:33–35，完工、會幕、雲彩與榮光",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜申命記 10:1–5，摩西把兩塊版放入櫃裏",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜出埃及記 16:33–34，嗎哪、見證及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜民數記 17:10–11，亞倫的杖放在法櫃前",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜希伯來書 9:1–5，會幕和櫃裏所列之物",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜利未記 23:34–35，七月的住棚節",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜王上 8:4、8、10–11，聖所、複數動詞及祭司出來時",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜代上 16:34，稱謝與慈愛",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Chr.xml",
+          "希伯來文"
+        ],
+        [
+          "NET Bible｜來 9:4–5，「在其中」所指",
+          "https://www.biblegateway.com/passage/?search=Hebrews+9&version=NET",
+          "譯註"
+        ],
+        [
+          "F. W. Farrar｜Cambridge Bible for Schools and Colleges，來 9:4，the golden pot，帳幕和聖殿要分辨",
+          "https://biblehub.com/commentaries/cambridge/hebrews/9.htm",
+          "註釋"
+        ],
+        [
+          "Bible Hub｜Greek Text Analysis，來 9:4，ἐν ᾗ",
+          "https://biblehub.com/text/hebrews/9-4.htm",
+          "希臘文"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁלֵם，工程完成，H7999",
+          "https://biblehub.com/hebrew/7999.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קָהַל，召集與聚集，H6950",
+          "https://biblehub.com/hebrew/6950.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בַּד，抬櫃的槓，H905",
+          "https://biblehub.com/hebrew/905.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָאָה，看見與被看見，H7200",
+          "https://biblehub.com/hebrew/7200.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קָדַשׁ，使自己分別為聖，H6942",
+          "https://biblehub.com/hebrew/6942.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָמַד，站立，接不定詞，H5975",
+          "https://biblehub.com/hebrew/5975.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁרַת，祭司供職，H8334",
+          "https://biblehub.com/hebrew/8334.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁמַע，使人聽見，H8085",
+          "https://biblehub.com/hebrew/8085.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קוֹל，聲音，H6963",
+          "https://biblehub.com/hebrew/6963.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חֶסֶד，慈愛，H2617",
+          "https://biblehub.com/hebrew/2617.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מָלֵא，基本式第一及第二義，滿了與充滿，H4390",
+          "https://biblehub.com/hebrew/4390.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָנָן，雲彩，H6051",
+          "https://biblehub.com/hebrew/6051.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כָּבוֹד，榮光，H3519",
+          "https://biblehub.com/hebrew/3519.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מְצִלְתַּיִם，鈸，H4700",
+          "https://biblehub.com/hebrew/4700.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חֲצֹצְרָה，號，H2689",
+          "https://biblehub.com/hebrew/2689.htm",
+          "詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，代下 5:7，四次表示方向的介詞",
+          "https://biblehub.com/text/2_chronicles/5-7.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，代下 5:9，看得見和看不見",
+          "https://biblehub.com/text/2_chronicles/5-9.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，代下 5:12，站着的人與樂器",
+          "https://biblehub.com/text/2_chronicles/5-12.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，代下 5:13，使人聽見、齊聲、殿裏滿了雲",
+          "https://biblehub.com/text/2_chronicles/5-13.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，代下 5:14，站立供職及榮光充滿殿",
+          "https://biblehub.com/text/2_chronicles/5-14.htm",
+          "詞形"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Pair of bronze cymbals，13.225.5a, b，造型、環扣及銘文",
+          "https://www.metmuseum.org/art/collection/search/248755",
+          "館藏"
+        ],
+        [
+          "The Met Collection API｜248755，主圖及公有領域確認",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/248755",
+          "圖片資料"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access at The Met，公有領域圖像 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "5:5",
+          "question": "這裏說一班人，還是兩班人？",
+          "phrases": [
+            "**利未人祭司**",
+            "祭司**和**利未人",
+            "祭司**和**利未人"
+          ],
+          "explanation": "馬索拉文本的兩個稱呼之間沒有「和」，可以讀作利未支派的祭司。另有希伯來文抄本和七十士譯本讀出「和」，王上 8:4 也有。把第 4 節和第 7 節留在眼前，就能分清哪一句特別寫利未人，哪一句特別寫祭司。誰在甚麼地方接手，經文沒有說。[1][2][3][4][7][8][9][21][28]"
+        },
+        {
+          "ref": "5:9",
+          "question": "從哪裏看不見？",
+          "phrases": [
+            "從**外面**就看不見",
+            "從**外面**卻看不見",
+            "在**殿外**卻看不見"
+          ],
+          "explanation": "標準譯本和和修留下「外面」，新譯本把地點說得更清楚。原文只說在外面。究竟是哪一道界線以外，仍有不同理解。無論怎樣理解，這一節只提到有人看見槓頭，沒有說整個約櫃都露在外面。[1][2][3][4][6][10][49]"
+        },
+        {
+          "ref": "5:11",
+          "question": "哪一句先帶出時間？",
+          "phrases": [
+            "祭司們從聖所裡**出來的時候**",
+            "祭司從聖所**出來的時候**",
+            "眾祭司從聖所裡**出來的時候**"
+          ],
+          "explanation": "標準譯本和和修先交代在場的祭司不分班次都已分別為聖，才說「出來的時候」。新譯本正文由「出來的時候」開始，把不分班次、全都自潔放在旁註。希伯來文在時間句後插入這個說明。讀過樂手和他們唱的話，才回到殿裏發生的事。[1][2][3][4][6][12][37]"
+        },
+        {
+          "ref": "5:13",
+          "question": "兩班人怎樣一起讚美？",
+          "phrases": [
+            "**和諧地齊聲**",
+            "**合一齊聲**",
+            "**一致同聲**"
+          ],
+          "explanation": "希伯來文先寫眾人「如同一個」，再說「一個聲音」。三譯都保留了一起發聲的意思。仔細聽，先前才分開來說的號聲、鈸聲，到了下半節仍然辨認得出來。[1][2][3][4][6][12][41][46][47]"
+        },
+        {
+          "ref": "5:13",
+          "question": "先說殿，還是先說雲？",
+          "phrases": [
+            "**雲霧**充滿了聖殿",
+            "**耶和華的殿**充滿了雲彩",
+            "**雲彩**充滿了那殿"
+          ],
+          "explanation": "和修先讓人看殿裏滿了甚麼，較貼近這一句的希伯來文次序。標準譯本和新譯本把雲放在前面。三譯都讀得出，眾人還在揚聲讚美，主的殿裏已有雲了。[1][2][3][4][6][43][44][51]"
+        },
+        {
+          "ref": "5:14",
+          "question": "祭司不能做甚麼？",
+          "phrases": [
+            "不能**事奉供職**",
+            "不能**站立供職**",
+            "不能**侍立供職**"
+          ],
+          "explanation": "標準譯本把重點放在事奉中止。和修和新譯本保留那個「立」字。回看第 12 節的「站」，兩次都寫到人的姿勢，這一次還告訴我們，祭司為了甚麼要站在那裏。[1][2][3][4][6][38][39][52]"
+        },
+        {
+          "ref": "5:14",
+          "question": "誰充滿誰？",
+          "phrases": [
+            "**耶和華的榮耀**充滿了神的殿",
+            "**耶和華的榮光**充滿了　神的殿",
+            "**神的殿**充滿了耶和華的榮光"
+          ],
+          "explanation": "這一次，標準譯本和和修都由耶和華的榮耀說起。新譯本先提殿。希伯來文特別在「神的殿」之前放了一個小字，說明殿在這裏是受詞。再讀上一節，兩次「充滿」在原文有甚麼不同？[1][2][3][4][5][43][45][52]"
+        }
+      ],
+      "passage": "歷代志下 5",
+      "focus": [
+        "5:5",
+        "5:9",
+        "5:11",
+        "5:13",
+        "5:13",
+        "5:14",
+        "5:14"
+      ],
+      "images": [
+        [
+          "chronicles2-cymbal.jpg",
+          "一面帶綠色銅鏽的圓鈸，中央隆起，扁平的邊沿可見一列刻字。",
+          "古希臘青銅鈸一對中的一面，直徑 9.8 厘米，主前五至四世紀。",
+          "The Met · 13.225.5a, b · Rogers Fund, 1913 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/248755",
+          "這對鈸屬希臘伯羅奔尼撒地區的作品。圖中只見一面，留意中央凸起的部分和邊沿的希臘字母。館方說原有的手柄已失去。這是較晚、異地的鈸，只供觀察形狀，不能用它推算聖殿裏的鈸有多大。回到第 12、13 節，先找誰手上有鈸，再讀鈸聲跟哪些聲音一起響起。[1][2][3][46][53][54][55]"
+        ]
+      ],
+      "devotionalLength": 277,
+      "themes": [
+        "約櫃與立約",
+        "召集與聚集",
+        "敬拜的聲音",
+        "主的臨在"
+      ],
+      "history": [
+        "七月節期、祭司班次、兩地會合。The Met 13.225.5a, b 較晚希臘銅鈸一對，圖見一面。"
+      ],
+      "arguments": [
+        "4、7 抬與請進，7 四次到，9 外面不見，10 只有兩版。",
+        "11–13 祭司出來後延長時間句，一百二十位號手與歌唱的利未人。12、14 站和不能站。"
+      ],
+      "connections": [
+        "出 40、王上 8、代上 15–16、來 9。562–563、567–568、580、806、808，接 810 王開口。"
+      ],
+      "debates": [
+        "5 祭司和利未人，9 單數複數、今日指何時，10 金罐及杖。歌聲與雲的相連及因果。"
+      ],
+      "applications": [
+        "幾代人帶着不同鄉音讀一句，按最慢的人的速度。"
+      ],
+      "studyFocus": "13 殿為主語，14 受詞標記指殿。兩個 מָלֵא 和「因為」的解釋對象。",
+      "meditation": "9、13 看不見與聽得見，11、14 預備好仍須停下。抄 13 讚詞。",
+      "faith": "敬拜與神同在，不能把禮儀當作引發顯現的條件，不能站立供職也沒有說眾人倒地。",
+      "range": "5"
     }
   },
   "canonical": {
