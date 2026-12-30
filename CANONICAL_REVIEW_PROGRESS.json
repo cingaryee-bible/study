@@ -24,7 +24,7 @@
     ],
     [
       366,
-      555
+      565
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      555
+      565
     ]
   ],
   "pendingFullText": [
     [
-      556,
+      566,
       730
     ]
   ],
   "next": {
-    "day": 556,
-    "id": 10548,
+    "day": 566,
+    "id": 10558,
     "book": "歷代志上",
-    "range": "5"
+    "range": "21、22"
   },
   "queue": [
-    [
-      556,
-      565
-    ],
     [
       566,
       575
@@ -16727,6 +16723,292 @@
           "代上 5–29、王上 1、代下、路加、約翰、使徒行傳、林前 15、以賽亞書再核。"
         ]
       }
+    },
+    {
+      "range": [
+        556,
+        565
+      ],
+      "date": "2026-12-30",
+      "theme": "從支派失地、歸回守門和王的求問到為王建家的應許。",
+      "base": "9f77ab459114a43cc9048805a7ccf0a599d6168c",
+      "build": "1c0b4673364fb7a6",
+      "entries": [
+        {
+          "day": 556,
+          "id": 10548,
+          "book": "歷代志上",
+          "range": "5",
+          "passage": "歷代志上 5",
+          "revision": 5,
+          "fingerprint": "457d5cf9fd0e356a0564fd3af4386597d2bdf8f18e5c81376b4127d47415ea64",
+          "minutes": 24,
+          "focus": "呂便仍是長子，得勝的支派也有失地的一天。",
+          "reading": "先記備拉，再回掃羅。",
+          "observation": "同稱長子和被擄三處。",
+          "meditation": "改舊址為未有新地址。",
+          "religion": "尼姆魯德圖非本王，敬拜別神按作者說明。",
+          "comparison": [
+            "5:3",
+            "5:22",
+            "5:26"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "搬家紙箱暫存",
+          "response": "列明可給的實際協助",
+          "open": [],
+          "acceptedBuild": "1c0b4673364fb7a6"
+        },
+        {
+          "day": 557,
+          "id": 10549,
+          "book": "歷代志上",
+          "range": "6",
+          "passage": "歷代志上 6",
+          "revision": 5,
+          "fingerprint": "58b3ab5cace7c6dcfc62822b3d6e8ea42ea1c4c16aa61bfad733ea76e73b1497",
+          "minutes": 37,
+          "focus": "三支歌者和祭司家庭的居所分布各支派。",
+          "reading": "從各支派分地看河東。",
+          "observation": "由歌者倒追利未。",
+          "meditation": "照顧練習後的回程。",
+          "religion": "埃及豎琴與以色列樂器分開。",
+          "comparison": [
+            "6:28",
+            "6:32",
+            "6:55"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "趕尾班車",
+          "response": "預留收拾時間",
+          "open": [],
+          "acceptedBuild": "1c0b4673364fb7a6"
+        },
+        {
+          "day": 558,
+          "id": 10550,
+          "book": "歷代志上",
+          "range": "7",
+          "passage": "歷代志上 7",
+          "revision": 5,
+          "fingerprint": "26bce939c8889c422411c800c1e8236069077a39f23bfe9dbc5214ba9943f6fe",
+          "minutes": 28,
+          "focus": "以法蓮家有喪親的時間和建城的記憶。",
+          "reading": "多日相對勇士總數。",
+          "observation": "以謝和以列、兄弟、比利亞與舍伊拉。",
+          "meditation": "尊重悲哀和孩子的一生。",
+          "religion": "里法墓葬模型只看空間。",
+          "comparison": [
+            "7:22",
+            "7:24"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 255,
+          "example": "家中添孩子",
+          "response": "可先離席或安靜休息",
+          "open": [],
+          "acceptedBuild": "1c0b4673364fb7a6"
+        },
+        {
+          "day": 559,
+          "id": 10551,
+          "book": "歷代志上",
+          "range": "8",
+          "passage": "歷代志上 8",
+          "revision": 6,
+          "fingerprint": "a0c2de69b991b2cca0e3c9c000e94dee432458e33f808079e75dd59370c719cc",
+          "minutes": 28,
+          "focus": "米力‧巴力既是兒子又是父親。",
+          "reading": "父子換位與以設。",
+          "observation": "跟着約拿單一房。",
+          "meditation": "移去撒下 9 和代禱簿前提。",
+          "religion": "由兄弟立碑看另一房親屬。",
+          "comparison": [
+            "8:7",
+            "8:32",
+            "8:34"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 278,
+          "example": "代禱表只見病名",
+          "response": "為朋友所珍惜的感恩",
+          "open": [],
+          "acceptedBuild": "1c0b4673364fb7a6"
+        },
+        {
+          "day": 560,
+          "id": 10552,
+          "book": "歷代志上",
+          "range": "9、10",
+          "passage": "歷代志上 9、歷代志上 10",
+          "revision": 5,
+          "fingerprint": "0e08e1f590c2466551d096d0ca6063027bc8a71576d96e789f16a2c59643e6be",
+          "minutes": 34,
+          "focus": "先讀受託的人，再看作者怎樣評王。",
+          "reading": "聖殿守職與王未守主話。",
+          "observation": "背叛和不忠。",
+          "meditation": "禱告等待的長短不量忠心。",
+          "religion": "大袞廟與勝報，1854 年城門非殿門。",
+          "comparison": [
+            "9:1",
+            "9:27",
+            "10:13",
+            "10:14"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 285,
+          "example": "款項未到如實交代",
+          "response": "等候中履行承諾",
+          "open": [],
+          "acceptedBuild": "1c0b4673364fb7a6"
+        },
+        {
+          "day": 561,
+          "id": 10553,
+          "book": "歷代志上",
+          "range": "11",
+          "passage": "歷代志上 11",
+          "revision": 5,
+          "fingerprint": "f33760a7bd8b26d3a9efabfe8e72e15cd7693062c541ba6da3bb147d2d10f8aa",
+          "minutes": 29,
+          "focus": "想喝水的王要牧養冒死取水的人。",
+          "reading": "辨別說話者和最後評語。",
+          "observation": "心願、取水、拒喝。",
+          "meditation": "分辨心願成為指示的時刻。",
+          "religion": "拉吉陶壺只看器形。",
+          "comparison": [
+            "11:2",
+            "11:17",
+            "11:18"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 270,
+          "example": "臨時剪片",
+          "response": "刪去非必要趕工",
+          "open": [],
+          "acceptedBuild": "1c0b4673364fb7a6"
+        },
+        {
+          "day": 562,
+          "id": 10554,
+          "book": "歷代志上",
+          "range": "12、13",
+          "passage": "歷代志上 12、歷代志上 13",
+          "revision": 6,
+          "fingerprint": "13b93dad671419f8ff0d07138fd3893864a24c826ac88de0b1e4b0879b05f49b",
+          "minutes": 31,
+          "focus": "眾人同意以後，王在禾場獨自發問。",
+          "reading": "由我們到我，兩次在神面前。",
+          "observation": "眾人同心與第二個問題。",
+          "meditation": "撤去預讀第十五章的要求。",
+          "religion": "草袋模型和糧運。",
+          "comparison": [
+            "12:38",
+            "13:3",
+            "13:11"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 272,
+          "example": "小組結束前的疑惑",
+          "response": "並排兩次說話",
+          "open": [],
+          "acceptedBuild": "1c0b4673364fb7a6"
+        },
+        {
+          "day": 563,
+          "id": 10555,
+          "book": "歷代志上",
+          "range": "14、15",
+          "passage": "歷代志上 14、歷代志上 15",
+          "revision": 6,
+          "fingerprint": "f4db7365aacd99c31b571a6bf6296e3ccc34b2bd066c7cac8b4a6c1b7daf0acb",
+          "minutes": 29,
+          "focus": "第二次求問和重新照吩咐抬櫃。",
+          "reading": "衝擊臨到誰，分希伯來文和中譯次序。",
+          "observation": "利乏音谷兩役與重述。",
+          "meditation": "具體分擔下次覆診。",
+          "religion": "焚燒偶像依敘述，埃及雙馬車不同於牛車。",
+          "comparison": [
+            "14:11",
+            "15:13",
+            "15:26"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 295,
+          "example": "陪診改期",
+          "response": "核對通知對象",
+          "open": [],
+          "acceptedBuild": "1c0b4673364fb7a6"
+        },
+        {
+          "day": 564,
+          "id": 10556,
+          "book": "歷代志上",
+          "range": "16、17",
+          "passage": "歷代志上 16、歷代志上 17",
+          "revision": 6,
+          "fingerprint": "4b6657e64e7447923fe07a191a9a1f95969cde7438319303b88a05b3a7835d81",
+          "minutes": 37,
+          "focus": "歌詞教眾人求聚集，應許給大衛祈求的膽量。",
+          "reading": "先唱再求，先聽再求。",
+          "observation": "百姓阿們與大衛祈求。",
+          "meditation": "換掉 554 的舊相例。",
+          "religion": "列國神明置於讚美詩，水彩非會幕復原。",
+          "comparison": [
+            "16:4",
+            "16:15",
+            "17:14"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 279,
+          "example": "跨時區吃飯",
+          "response": "把稱謝和求救連讀",
+          "open": [],
+          "acceptedBuild": "1c0b4673364fb7a6"
+        },
+        {
+          "day": 565,
+          "id": 10557,
+          "book": "歷代志上",
+          "range": "18、19、20",
+          "passage": "歷代志上 18、歷代志上 19、歷代志上 20",
+          "revision": 5,
+          "fingerprint": "03be06820dc1880c546a9393cc8ab4e149b5c6840f74ebc47999ea3ea06018b1",
+          "minutes": 29,
+          "focus": "王施恩、使者受辱，戰報仍要讀到被征服的人。",
+          "reading": "居民放在何種工具下。",
+          "observation": "差派與返回。",
+          "meditation": "改轉傳影像為重返工作。",
+          "religion": "米勒公與王異讀，亞述私函非外交文書。",
+          "comparison": [
+            "18:14",
+            "19:5",
+            "20:2",
+            "20:3"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 284,
+          "example": "受辱後再次當值",
+          "response": "輪班支援保留私隱",
+          "open": [],
+          "acceptedBuild": "1c0b4673364fb7a6"
+        }
+      ],
+      "translationGroups": 31,
+      "phraseChecks": 93,
+      "sourceCount": 188,
+      "checks": {
+        "scope": "三譯、OSHB、Swete、UBS、Frankel、Olojede 註 240、Snoek 摘要、Met 館藏。",
+        "reader": "家譜以稱謂、動詞、人稱切入。守門旅伴接 568，銅鈸接 557。",
+        "readingTime": "估 24–37 分，557 在 53 節、564 在第十六章末分讀，較長校勘收起。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "續查代上 21–29、王上及詩 96、105、106，路 1、尼 11、代下 3 待有全文復核。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -16736,7 +17018,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 556–730 日全文及主題覆核",
+      "第 566–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -18136,12 +18418,12 @@
     "fullTextRead": [
       [
         366,
-        555
+        565
       ]
     ],
     "pending": [
       [
-        556,
+        566,
         730
       ]
     ],
