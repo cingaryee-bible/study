@@ -218,6 +218,20 @@
       "base": "9aded7daaa2ee2ff7664ddb2f6692a3068165e71",
       "build": "91c3c67700ac430f",
       "result": "六篇及兩項收藏通過，驗收舊版更新及離線閱讀"
+    },
+    {
+      "batch": "P1",
+      "days": [
+        739,
+        740,
+        741,
+        742,
+        743,
+        744
+      ],
+      "base": "c99c4b4f6ed7fa1eaa81ce0384dd5c2fe6d79ea7",
+      "build": "91c3c67700ac430f",
+      "result": "正式站七檔一致，六篇及導論回程實測通過"
     }
   ],
   "weakest": "最優先。2:9 細讀稱約拿能說明還甚麼願，與深入研讀相反。2:4 仍要仰望寫成已望見。需重讀感恩詩人稱、還願與水手、禱告到達的敘事層次。",
@@ -22163,11 +22177,11 @@
     }
   },
   "completed": true,
-  "published": false,
-  "liveChecked": false,
+  "published": true,
+  "liveChecked": true,
   "testsPassed": true,
-  "phase": "C",
-  "status": "全卷通過，待發佈",
+  "phase": "complete",
+  "status": "第二輪全卷通過，已發佈並核實",
   "unresolved": [],
   "openReadings": [
     "文體與成書、感恩詩形成",
@@ -22176,7 +22190,7 @@
     "4:4、9 怒氣、4:11 問句、分辨與沉默"
   ],
   "build": "91c3c67700ac430f",
-  "next": "僅將驗收的 docs 整合到 main，再核對公開版本及導論入口。",
+  "next": "約拿書第二輪結案。日程接第 745 日《以賽亞書》導論，第一輪工作按逐篇紀錄續辦。",
   "pendingDays": [],
   "pendingRevision": [],
   "pendingAcceptance": [],
@@ -22195,5 +22209,35 @@
     "4:4、9 怒氣、4:11 問句、分辨與沉默"
   ],
   "acceptedContent": "9aded7daaa2ee2ff7664ddb2f6692a3068165e71",
-  "acceptedDocs": "e2b397fd9e4d7467bb37f9f655297b5623a330a3"
+  "acceptedDocs": "e2b397fd9e4d7467bb37f9f655297b5623a330a3",
+  "acceptedHead": "c99c4b4f6ed7fa1eaa81ce0384dd5c2fe6d79ea7",
+  "main": "eacd4373f522e27c515dd742ba9652c952f9eb90",
+  "release": "91c3c67700ac430f",
+  "verifiedLiveDays": [
+    739,
+    740,
+    741,
+    742,
+    743,
+    744
+  ],
+  "verifiedLiveFiles": [
+    "app.js",
+    "index.html",
+    "open.html",
+    "route.js",
+    "study/jonah.json",
+    "sw.js",
+    "version.json"
+  ],
+  "verifiedLiveSha256": {
+    "app.js": "2f533d23d38ade0724af6b3603d5912e006bd2f584cfce8c4702be5c7fe51d07",
+    "index.html": "ea12c0322812ddbd1775f40ee322c12f1073f6417d1768ae988a46a300ec518b",
+    "open.html": "61738b516bddb00ae133ab58fe171f6d9ee136ba41316176ba1d0f1f7aa480ee",
+    "route.js": "364e95500178b38c428d539dab250e1086c0b211833c3d2ffeb4d1dd0306d85e",
+    "study/jonah.json": "bf08cbfe52a3616ea3cedb1b5c077a7b942188e9eddc39d2dcdb46efe9971663",
+    "sw.js": "87775433b54139ce3b3bf32a4ca4dd663692793281a34395b3ce786a5f1b1898",
+    "version.json": "40e87ec3a4a0c2da5f4eb5af6230300bcd9896ec2f103fb26aa26d5135a974f8"
+  },
+  "verifiedLiveUrl": "https://study.cingaryee.com/#read-10725"
 }
