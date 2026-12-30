@@ -24,7 +24,7 @@
     ],
     [
       366,
-      375
+      385
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      375
+      385
     ]
   ],
   "pendingFullText": [
     [
-      376,
+      386,
       730
     ]
   ],
   "next": {
-    "day": 376,
-    "id": 10370,
+    "day": 386,
+    "id": 10380,
     "book": "士師記",
-    "range": "5"
+    "range": "16"
   },
   "queue": [
-    [
-      376,
-      385
-    ],
     [
       386,
       395
@@ -11481,6 +11477,284 @@
           "第 375–376 日戰事與戰歌待下一批"
         ]
       }
+    },
+    {
+      "range": [
+        376,
+        385
+      ],
+      "date": "2026-12-30",
+      "theme": "蒙拯救的人如何對待自己的同胞",
+      "base": "90ec71ea922f6564b75a0f2ea2fdb88a10adac81",
+      "build": "8c4ae2b1511d77a1",
+      "entries": [
+        {
+          "day": 376,
+          "id": 10370,
+          "book": "士師記",
+          "range": "5",
+          "passage": "士師記 5",
+          "revision": 5,
+          "fingerprint": "52b119b71c1f25514997f3b81ce33c6dd39bef811f65f1318b21fac282ec648b",
+          "minutes": 30,
+          "focus": "大道、打水處和窗前的聲音，從不同位置唱勝利。",
+          "reading": "第 31 節由祈願轉為太平年數。",
+          "observation": "第 6、10–11 節和窗前的等候。",
+          "meditation": "稱頌、戰利品中的女子及回復平安的跡象。",
+          "religion": "埃及園圃雙馬車，只借形狀。",
+          "comparison": [
+            "5:2",
+            "5:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 265,
+          "example": "深夜回家和照明",
+          "response": "為平安感恩，報修街燈",
+          "open": [],
+          "acceptedBuild": "8c4ae2b1511d77a1"
+        },
+        {
+          "day": 377,
+          "id": 10371,
+          "book": "士師記",
+          "range": "6",
+          "passage": "士師記 6",
+          "revision": 5,
+          "fingerprint": "509065053e910419778c8552a4e2166d40cf27daf9b5ec0aae47b62fbae6b48a",
+          "minutes": 30,
+          "focus": "同一段出埃及的記憶，先知與基甸分別怎樣結尾。",
+          "reading": "約阿施的宗族先後露面，不假定索命與應召的人完全相同。",
+          "observation": "你與我們，兩座為上主築的壇和父家的壇。",
+          "meditation": "神蹟與羊毛所求各異，責任和所需支援。",
+          "religion": "明指父家宗教的壇和亞舍拉，圖後說明。",
+          "comparison": [
+            "6:11",
+            "6:25",
+            "6:34"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "認錯及更正帳項",
+          "response": "關心失收者，為糧食感恩",
+          "open": [],
+          "acceptedBuild": "8c4ae2b1511d77a1"
+        },
+        {
+          "day": 378,
+          "id": 10372,
+          "book": "士師記",
+          "range": "7",
+          "passage": "士師記 7",
+          "revision": 5,
+          "fingerprint": "36742bfc25c182daf7613940d0afba545665906d1aaae44ca379411faf7d0604",
+          "minutes": 25,
+          "focus": "三百人手拿火把與角，刀在誰手裏？",
+          "reading": "保留喊聲與行動的落差，希臘譯本及保羅引經另摺。",
+          "observation": "第 2、14–15、20–22 節的手。",
+          "meditation": "夢的轉述、其後加入者與人少也自誇。",
+          "religion": "歐洲角號、旅伴羊角號、陶燈、拉吉陶壺分開。",
+          "comparison": [
+            "7:2",
+            "7:20"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "聚會後收拾",
+          "response": "當值輪班及減輕分工",
+          "open": [],
+          "acceptedBuild": "8c4ae2b1511d77a1"
+        },
+        {
+          "day": 379,
+          "id": 10373,
+          "book": "士師記",
+          "range": "8",
+          "passage": "士師記 8",
+          "revision": 5,
+          "fingerprint": "f07b19afdd98b0a407aabfee1e9c29d2e4a2d166612bc7c4392dc620d893c685",
+          "minutes": 30,
+          "focus": "否定世襲之後，百姓交出金耳環。",
+          "reading": "最後一次全地太平，承接次日對基甸家的追討。",
+          "observation": "從手中、手裏和脫離誰的手辨認說話者。",
+          "meditation": "兩次質疑和最後兩節中拯救與善待的關係。",
+          "religion": "以弗得圖為後世祭司服想像。巴力‧比利土歸於當地信仰。",
+          "comparison": [
+            "8:23",
+            "8:27"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 258,
+          "example": "合資和核數",
+          "response": "交代餘款安排",
+          "open": [],
+          "acceptedBuild": "8c4ae2b1511d77a1"
+        },
+        {
+          "day": 380,
+          "id": 10374,
+          "book": "士師記",
+          "range": "9",
+          "passage": "士師記 9",
+          "revision": 5,
+          "fingerprint": "e1acc35a52e13443dbf90e9f84214098f4ea3735a1e85ded5475bd9c68780525",
+          "minutes": 35,
+          "focus": "出錢和立王的人也在約坦質問之列。",
+          "reading": "寓言雙向的火與末段磨石。把示劍對讀放延伸。",
+          "observation": "誰稱誰為弟兄，兩次的火向哪裏燒。",
+          "meditation": "第 18 節的你們和第 15 節的真心。",
+          "religion": "廟庫與崇拜歸屬在首段說明。葉形墜飾僅觀輪廓。",
+          "comparison": [
+            "9:15",
+            "9:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 286,
+          "example": "具名支持一項指控",
+          "response": "署名前查證",
+          "open": [],
+          "acceptedBuild": "8c4ae2b1511d77a1"
+        },
+        {
+          "day": 381,
+          "id": 10375,
+          "book": "士師記",
+          "range": "10、11",
+          "passage": "士師記 10、士師記 11",
+          "revision": 5,
+          "fingerprint": "ddf960688745dd3f449d0f4b344f905188c53ec139b887b98e761243d125a59b",
+          "minutes": 35,
+          "focus": "上主的靈先臨到，父親其後才許願。",
+          "reading": "女兒的回應不能追認父親的許願。把地權爭議另收合。",
+          "observation": "求助、上主的行動與父女的說話分列。",
+          "meditation": "11:29–30 的先後，35、37 節兩種悲痛。",
+          "religion": "亞捫王聽到基抹，交代摩押背景與不確定之處。",
+          "comparison": [
+            "10:16",
+            "11:31",
+            "11:40"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 261,
+          "example": "替人作主的代價",
+          "response": "收回替人作出的承諾",
+          "open": [],
+          "acceptedBuild": "8c4ae2b1511d77a1"
+        },
+        {
+          "day": 382,
+          "id": 10376,
+          "book": "士師記",
+          "range": "12",
+          "passage": "士師記 12",
+          "revision": 5,
+          "fingerprint": "3cd051ad1d95c53893ea9f4416bfa15bcb0bda83818b1f4a66af31302ff0adcd",
+          "minutes": 20,
+          "focus": "爭戰的申述不能確證，渡口的殺戮卻有細節。",
+          "reading": "聚焦以法蓮人從守渡口變成逃亡者。",
+          "observation": "攻擊性的稱呼和判定發音的權力。",
+          "meditation": "刪須另讀第七章的題，用 12:1–6 的爭論與盤問。",
+          "religion": "想像風景未指認為約旦河。",
+          "comparison": [
+            "12:5",
+            "12:6"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 268,
+          "example": "鄉音與語音留言",
+          "response": "讓報名另有途徑",
+          "open": [],
+          "acceptedBuild": "8c4ae2b1511d77a1"
+        },
+        {
+          "day": 383,
+          "id": 10377,
+          "book": "士師記",
+          "range": "13",
+          "passage": "士師記 13",
+          "revision": 5,
+          "fingerprint": "b1b4ec6eee278242a010f84be8b8b37cb6ee0adf4356fd5c9c0e78ec8e9e13d6",
+          "minutes": 25,
+          "focus": "母親先聽見，再用上主已做的事辨認祂的意思。",
+          "reading": "「開始」為參孫的結局及掃羅的使命留問。",
+          "observation": "第一次、轉述和再次吩咐的對象。",
+          "meditation": "第 9 節垂聽與使者到訪，22–23 節看見與聽見。",
+          "religion": "埃及剃刀作器物參考。",
+          "comparison": [
+            "13:5",
+            "13:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "家庭中領禱的人也需要提醒",
+          "response": "分兩遍讀夫婦對話",
+          "open": [],
+          "acceptedBuild": "8c4ae2b1511d77a1"
+        },
+        {
+          "day": 384,
+          "id": 10378,
+          "book": "士師記",
+          "range": "14",
+          "passage": "士師記 14",
+          "revision": 5,
+          "fingerprint": "b137f91f548f28020d8c70d824c2292e8e816db7b5dd19f5a381ba61fefdc5b8",
+          "minutes": 25,
+          "focus": "敘事披露的威嚇在夫妻對話之前。",
+          "reading": "兩次耶和華的靈與恐嚇、殺戮分清。",
+          "observation": "不知道與沒告訴分開。",
+          "meditation": "婦人的處境，得衣與失去性命的三十人。",
+          "religion": "伊什塔爾只屬巴比倫釉磚背景，圖後有說明。",
+          "comparison": [
+            "14:3",
+            "14:4",
+            "14:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 269,
+          "example": "一小段錄音",
+          "response": "顧及受威脅者的選擇和安全",
+          "open": [],
+          "acceptedBuild": "8c4ae2b1511d77a1"
+        },
+        {
+          "day": 385,
+          "id": 10379,
+          "book": "士師記",
+          "range": "15",
+          "passage": "士師記 15",
+          "revision": 5,
+          "fingerprint": "44014c007ab9c0ee1611b7d4e9f134c7818fbccd935e598b65275b1fef769c3c",
+          "minutes": 25,
+          "focus": "兩邊的報復牽連旁人，利希也留下求救者的記憶。",
+          "reading": "腮骨諧音與希臘動詞重複，二十年結語留待下章。",
+          "observation": "兩邊先動手的說法，16、18 節自稱。",
+          "meditation": "第 6 節改問死者，兩地名怎樣記念參孫。",
+          "religion": "後世荷蘭麥田只示空間。",
+          "comparison": [
+            "15:11",
+            "15:16"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "家人輪流照顧長輩",
+          "response": "接手和補償",
+          "open": [],
+          "acceptedBuild": "8c4ae2b1511d77a1"
+        }
+      ],
+      "translationGroups": 23,
+      "phraseChecks": 69,
+      "sourceCount": 139,
+      "checks": {
+        "scope": "士 5–15。三譯短語、Swete 士 8、14、15 及耶 9。十張原圖和勇士旅伴、火把、瓦瓶。",
+        "reader": "本機 Chromium 與 WebKit，320 主入口、390 復原入口。固定士師記後停服重開。原圖以下載副本驗排版。",
+        "readingTime": "估 20–35 分鐘，380–381 連續兩篇長讀。381 在 11:28 分段，跨經補充另收。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "第 385–386 日兩個二十年結語待連讀"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -11490,7 +11764,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 376–730 日全文及主題覆核",
+      "第 386–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -12890,12 +13164,12 @@
     "fullTextRead": [
       [
         366,
-        375
+        385
       ]
     ],
     "pending": [
       [
-        376,
+        386,
         730
       ]
     ],

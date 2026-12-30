@@ -24,6 +24,16 @@ function check(a,q){
    assert.ok(allowed.some(([p,rs])=>path===p&&rs.some(([l,h])=>l<=a&&a<=b&&b<=h)),why+' ('+path+' '+part+')')
   }
  }
+ // 第七章 and 第 7 章 can hide the same dependency without a verse number.
+ for(const [,part] of q.matchAll(/第\s*([零〇一二三四五六七八九十百兩\d]+)\s*章/g)){
+  const digits='零一二三四五六七八九'
+  let total=0,unit=0
+  for(const c of part){
+   if(c==='百'||c==='十'){total+=(unit||1)*(c==='百'?100:10);unit=0}
+   else unit=unit*10+(c==='〇'?0:c==='兩'?2:digits.includes(c)?digits.indexOf(c):Number(c))
+  }
+  assert(allowed.some(([p])=>p===book[a.book]+'/'+(total+unit)),why+' (章 '+part+')')
+ }
  let target=book[a.book]
  for(const [,name,ch,part] of q.matchAll(ref)){
   if(name)target=abbrev[name]
@@ -47,4 +57,8 @@ assert.throws(()=>check(year[8],'先讀創 2:4。'),/Day 9 /)
 assert.throws(()=>check(year[36],'把第 4 節和第 32 節放在一起。'),/Day 37 /)
 assert.throws(()=>check(year[369],'先看書 2:10，再讀書 4:21。'),/Day 370 /)
 assert.throws(()=>check(year[372],'重讀書 24:31。'),/Day 373 /)
+if(reviewed>=382){
+ assert.throws(()=>check(year[381],'把第七章和第十二章的渡口對讀，誰的位置改變了？'),/Day 382 /)
+ check(year[381],'第十二章記下甚麼？')
+}
 console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')
