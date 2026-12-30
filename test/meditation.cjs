@@ -50,8 +50,12 @@ function check(a,q){
   }
  }
  let target=book[a.book]
- for(const [,name,ch,part] of q.matchAll(ref)){
-  if(name)target=abbrev[name]
+ for(const match of q.matchAll(ref)){
+  const [,name,ch,part]=match
+  // In 找出 4:8 the final 出 belongs to the verb. An explicit 出 4:8
+  // (including 找出出 4:8) still identifies Exodus.
+  const verb=name==='出' && /找$/.test(q.slice(0,match.index))
+  if(name&&!verb)target=abbrev[name]
   verify(target+'/'+ch,part)
  }
  if(allowed.length===1){
@@ -121,5 +125,15 @@ if(reviewed>=475){
 if(reviewed>=595){
  check(year[594],'重讀箴 1:10、9:10。')
  assert.throws(()=>check(year[594],'先讀 1:5、7:21、9:9。'),/Day 595 /)
+}
+if(reviewed>=655){
+ check(year[650],'找出 4:8 和 5:27。')
+ assert.throws(()=>check(year[650],'先找出 4:8，再讀出埃及記 4:8。'),/Day 651 /)
+ assert.throws(()=>check(year[650],'找出出 4:8。'),/Day 651 /)
+ assert.throws(()=>check(year[650],'對照出 4:8。'),/Day 651 /)
+ check(year[645],'重讀王上 3:9 和 22:28。')
+ assert.throws(()=>check(year[645],'再看 3:28、8:30。'),/Day 646 /)
+ assert.throws(()=>check(year[644],'讀 22:17，再看 22:36。'),/Day 645 /)
+ assert.throws(()=>check(year[651],'先讀伯 5:2。'),/Day 652 /)
 }
 console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')

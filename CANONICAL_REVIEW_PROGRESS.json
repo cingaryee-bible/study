@@ -24,7 +24,7 @@
     ],
     [
       366,
-      645
+      655
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      645
+      655
     ]
   ],
   "pendingFullText": [
     [
-      646,
+      656,
       730
     ]
   ],
   "next": {
-    "day": 646,
-    "id": 10635,
-    "book": "列王紀上",
-    "range": "列王紀上 3:9、列王紀上 22:28"
+    "day": 656,
+    "id": 10644,
+    "book": "約伯記",
+    "range": "11"
   },
   "queue": [
-    [
-      646,
-      655
-    ],
     [
       656,
       665
@@ -19292,6 +19288,298 @@
           "伯 1–2 再核語境。"
         ]
       }
+    },
+    {
+      "range": [
+        646,
+        655
+      ],
+      "date": "2026-12-30",
+      "theme": "知道了甚麼，還欠甚麼才能判斷？",
+      "base": "58d51f3c363cd6a3b021abbfef12f6a9cd62713e",
+      "build": "a59cb381df1a424b",
+      "entries": [
+        {
+          "day": 646,
+          "id": 10635,
+          "book": "列王紀上",
+          "range": "列王紀上 3:9、列王紀上 22:28",
+          "passage": "列王紀上 3:9、列王紀上 22:28",
+          "revision": 6,
+          "fingerprint": "8c85c2e240a26c4e0a9a26bc012b9c4eb5e35d1921f01e8e9ffc1055a6da6137",
+          "minutes": 24,
+          "focus": "王求的心與先知的聽眾。",
+          "reading": "僕人、百姓、你與你們。",
+          "observation": "只用兩節核條件",
+          "meditation": "才能為誰而求",
+          "religion": "大衛祈禱圖、基抹摩洛另註。",
+          "comparison": [
+            "3:9",
+            "3:11",
+            "22:28"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "手帳抄到哪裏",
+          "response": "記下受決定影響的人",
+          "open": [],
+          "acceptedBuild": "a59cb381df1a424b"
+        },
+        {
+          "day": 647,
+          "id": 20636,
+          "book": "約伯記",
+          "range": "全卷",
+          "passage": "約伯記 1:1–5",
+          "revision": 5,
+          "fingerprint": "82df86d49357fa11157d46c2bb0e0d5cf37ad6dbc0ec10c50f7232cbfbe960b5",
+          "minutes": 18,
+          "focus": "先聽哪一位介紹約伯。",
+          "reading": "分辨故事、對話及引述。",
+          "observation": "自選五節",
+          "meditation": "先介紹為人",
+          "religion": "題名和手勢分讀。",
+          "comparison": [
+            "1:1",
+            "1:8"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "名片與職銜",
+          "response": "三條讀前問題",
+          "open": [],
+          "acceptedBuild": "a59cb381df1a424b"
+        },
+        {
+          "day": 648,
+          "id": 10636,
+          "book": "約伯記",
+          "range": "1",
+          "passage": "約伯記 1",
+          "revision": 5,
+          "fingerprint": "e9f871079878d828a1f88ecaa0431490c54774b2c189ba8d8ba16a1cbabd3a65",
+          "minutes": 27,
+          "focus": "父親的恐怕和控告者的斷言。",
+          "reading": "稱頌與背棄。",
+          "observation": "四個報信人",
+          "meditation": "哀痛與敬拜",
+          "religion": "布萊克把全家同畫。",
+          "comparison": [
+            "1:5",
+            "1:9",
+            "1:16",
+            "1:22"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "追思禮停頓",
+          "response": "先停在撕袍",
+          "open": [],
+          "acceptedBuild": "a59cb381df1a424b"
+        },
+        {
+          "day": 649,
+          "id": 10637,
+          "book": "約伯記",
+          "range": "2",
+          "passage": "約伯記 2",
+          "revision": 5,
+          "fingerprint": "5ad5bdf95bcc0b835c6322bb5c7ba2b9ecb7f2b7b3f5c8a555859b2d79c772cc",
+          "minutes": 24,
+          "focus": "上主肯定、妻子問、朋友看見。",
+          "reading": "當事人沒有聽見的話。",
+          "observation": "保住性命和傷痛",
+          "meditation": "七日陪伴",
+          "religion": "重看手勢與瓦片。",
+          "comparison": [
+            "2:3",
+            "2:4",
+            "2:9"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "病人終能入睡",
+          "response": "探訪可縮短",
+          "open": [],
+          "acceptedBuild": "a59cb381df1a424b"
+        },
+        {
+          "day": 650,
+          "id": 10638,
+          "book": "約伯記",
+          "range": "3",
+          "passage": "約伯記 3",
+          "revision": 5,
+          "fingerprint": "617f093dd7c5641d2efd52192e6ad0358924599d16ab61ecd5fe273dd6df3e10",
+          "minutes": 27,
+          "focus": "沒有光與不得安息。",
+          "reading": "兩個攪擾和安息倒序。",
+          "observation": "那日那夜與那裏",
+          "meditation": "不得安息",
+          "religion": "力威亞探和創造版畫。",
+          "comparison": [
+            "3:6",
+            "3:23",
+            "3:24"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 267,
+          "example": "難過的日期",
+          "response": "帶一個詞禱告",
+          "open": [],
+          "acceptedBuild": "a59cb381df1a424b"
+        },
+        {
+          "day": 651,
+          "id": 10639,
+          "book": "約伯記",
+          "range": "4、5",
+          "passage": "約伯記 4、約伯記 5",
+          "revision": 5,
+          "fingerprint": "7f655282ca2bc208ad4640d37481bf4e52ced978e975b2196e5f3d6b2feaaa6a",
+          "minutes": 34,
+          "focus": "不能查透卻替人斷言。",
+          "reading": "考察和管教的限度。",
+          "observation": "個人到群體",
+          "meditation": "誰來扶持",
+          "religion": "異象形狀與版畫分開。",
+          "comparison": [
+            "4:5",
+            "4:17",
+            "5:3",
+            "5:24",
+            "5:27"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 291,
+          "example": "常補位的名字",
+          "response": "承擔一次當值",
+          "open": [],
+          "acceptedBuild": "a59cb381df1a424b"
+        },
+        {
+          "day": 652,
+          "id": 10640,
+          "book": "約伯記",
+          "range": "6",
+          "passage": "約伯記 6",
+          "revision": 5,
+          "fingerprint": "6a02b5ea4ae9621c51c696f8701e8a49adabf5c2112946031a0603d64d6db336",
+          "minutes": 30,
+          "focus": "沉重的痛與友誼。",
+          "reading": "口味和辨別，聽與看。",
+          "observation": "他們和你們",
+          "meditation": "河道失信",
+          "religion": "河床非提瑪實景。",
+          "comparison": [
+            "6:14",
+            "6:18",
+            "6:26",
+            "6:30"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 266,
+          "example": "搬書時借不到手推車",
+          "response": "聽清真正需要",
+          "open": [],
+          "acceptedBuild": "a59cb381df1a424b"
+        },
+        {
+          "day": 653,
+          "id": 10641,
+          "book": "約伯記",
+          "range": "7",
+          "passage": "約伯記 7",
+          "revision": 5,
+          "fingerprint": "3aaed19d44e7418d1c60a8d8c1de3213fb6869a2bca8333ae7f0a68167484245",
+          "minutes": 28,
+          "focus": "既求記得也求轉眼。",
+          "reading": "眼光和尋找。",
+          "observation": "等候與不在",
+          "meditation": "一口氣",
+          "religion": "夢境及大魚。",
+          "comparison": [
+            "7:2",
+            "7:7",
+            "7:18",
+            "7:20"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "夜裏看鐘",
+          "response": "睡前容許刪去的祈求",
+          "open": [],
+          "acceptedBuild": "a59cb381df1a424b"
+        },
+        {
+          "day": 654,
+          "id": 10642,
+          "book": "約伯記",
+          "range": "8",
+          "passage": "約伯記 8",
+          "revision": 5,
+          "fingerprint": "27439bc3c30b95ab001e98365194836fc14bee31db303964e9f34848be0a268f",
+          "minutes": 28,
+          "focus": "相信公義與推想兒女的結局。",
+          "reading": "從口到口與倒房。",
+          "observation": "笑聲與狂風",
+          "meditation": "給家人說名字的自由",
+          "religion": "畫中的報信與友人推斷。",
+          "comparison": [
+            "8:4",
+            "8:14",
+            "8:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "聽到家庭噩耗",
+          "response": "分辨報道和推想",
+          "open": [],
+          "acceptedBuild": "a59cb381df1a424b"
+        },
+        {
+          "day": 655,
+          "id": 10643,
+          "book": "約伯記",
+          "range": "9、10",
+          "passage": "約伯記 9、約伯記 10",
+          "revision": 5,
+          "fingerprint": "df77e2711fd965572c9adcb171a1ae7249f61bc6e5ea9f4e10225d98be490bec",
+          "minutes": 37,
+          "focus": "沒有仲裁，仍在申辯。",
+          "reading": "生命蒙看守又受監視。",
+          "observation": "手與容許發言",
+          "meditation": "安心開口",
+          "religion": "拉哈伯與史料所見見證人。",
+          "comparison": [
+            "9:15",
+            "9:20",
+            "9:33",
+            "10:8",
+            "10:16"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 278,
+          "example": "申訴表署名",
+          "response": "找獨立途徑",
+          "open": [],
+          "acceptedBuild": "a59cb381df1a424b"
+        }
+      ],
+      "translationGroups": 36,
+      "phraseChecks": 108,
+      "sourceCount": 194,
+      "checks": {
+        "scope": "三譯、OSHB、Swete、希臘新約、NET、NABRE、Hayes、Ash、Schifferdecker、Keulen、Newsom 導言、Burnight 摘要、館藏。",
+        "reader": "646 不必翻舊筆記，647／649 保留圖像回訪。核瓦片和星宿。",
+        "readingTime": "估 18–37 分。651、655 提示中途可停，650、652、653 預告哀痛。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "牛津與 SAGE 網頁經搜尋核公開文字，直接下載受限，未取付費全文。",
+          "伯 11–42、詩 39、73、王下 1 待依次覆核。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -19301,7 +19589,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 646–730 日全文及主題覆核",
+      "第 656–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -20701,12 +20989,12 @@
     "fullTextRead": [
       [
         366,
-        645
+        655
       ]
     ],
     "pending": [
       [
-        646,
+        656,
         730
       ]
     ],
@@ -20742,7 +21030,6 @@
       ]
     ],
     "turnsToCheck": [
-      647,
       666,
       676,
       695,
