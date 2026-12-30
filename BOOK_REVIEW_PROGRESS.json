@@ -358,6 +358,14 @@
       "note": "何 8–14 及約拿導論交接逐日驗收。原先斷開的跨年收割與爐餅、卷末死亡與歸回均有逐節承接。第 735 日覆驗後重跑全卷，前八篇內容與 C1 相同。全卷 197 節、50 組三譯 150 段節錄與節址相符。Chromium 模擬 320、390 像素，15 篇收合及展開，館藏原圖快取放大、來源、導論及目錄、筆記、三組收藏、723–739 往返均通過。從舊版模擬更新及離線重讀十五篇通過。建置與 16 組測試通過。",
       "next": "比對正式分支，僅發佈核准網站檔案，核對線上版本、入口及各日。",
       "build": "8bae74ab4a204e35"
+    },
+    {
+      "batch": "P1",
+      "days": [],
+      "base": "9f699c9e21468cbb3bcd0fd55109fe24bc185e5c",
+      "note": "正式分支 40808f6443b8aa72bd49246ab458b74df3a33151，驗收版本 9f699c9e21468cbb3bcd0fd55109fe24bc185e5c。沿用原有 1,460 日、66 個導論入口、98 個單元和所有文章識別碼。發佈前在正式版重跑建置與 16 組測試。待網站換版後，比對 study.cingaryee.com 直接網址的七份檔案，內容與核准版完全相同。由正式站書卷導論進入第 724 日，核對 15 篇研讀、目錄、150 個對讀節址、三項收藏的小知識、筆記入口，以及第 723–739 日雙向銜接。手機試讀採 Chromium 模擬，站外圖片以已核對的館藏原圖快取載入。",
+      "next": "何西阿書第二輪及正式站驗收完結。第 739 日約拿書導論只驗證銜接，下一卷須獨立審閱。",
+      "build": "8bae74ab4a204e35"
     }
   ],
   "unresolved": [],
@@ -21859,16 +21867,16 @@
     }
   },
   "completed": true,
-  "published": false,
-  "liveChecked": false,
+  "published": true,
+  "liveChecked": true,
   "testsPassed": true,
   "previousMain": "ecd8ba40ea62d0862dcf3169da0fc9efd21f44ab",
-  "phase": "C",
-  "status": "全卷通過，待發佈",
+  "phase": "complete",
+  "status": "已發佈並核實",
   "pendingDays": [],
   "pendingRevision": [],
   "pendingAcceptance": [],
-  "next": "比對正式分支，僅發佈核准網站檔案，核對線上版本、入口及各日。",
+  "next": "何西阿書第二輪及正式站驗收完結。第 739 日約拿書導論只驗證銜接，下一卷須獨立審閱。",
   "weakest": "731 跨年懸問和應用重複；738 結尾過早把禱詞當答覆；728 以程序取代利益衝突。",
   "retainedQuestions": [
     "耶戶與流血、歌篾與無名女子",
@@ -21899,5 +21907,35 @@
     "images": "Met 原圖快取",
     "offlineUpgradeFrom": "9da8610d015ba66f",
     "offlineRead": 15
-  }
+  },
+  "acceptedHead": "9f699c9e21468cbb3bcd0fd55109fe24bc185e5c",
+  "main": "40808f6443b8aa72bd49246ab458b74df3a33151",
+  "release": "40808f6443b8aa72bd49246ab458b74df3a33151",
+  "verifiedLiveFiles": [
+    "index.html",
+    "open.html",
+    "version.json",
+    "app.js",
+    "sw.js",
+    "route.js",
+    "study/hosea.json"
+  ],
+  "verifiedLiveDays": [
+    724,
+    725,
+    726,
+    727,
+    728,
+    729,
+    730,
+    731,
+    732,
+    733,
+    734,
+    735,
+    736,
+    737,
+    738
+  ],
+  "verifiedLiveUrl": "https://study.cingaryee.com/#read-20711"
 }
