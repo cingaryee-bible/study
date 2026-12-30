@@ -6,14 +6,14 @@ const ctx=vm.createContext({document:node,window:node,location,history:{pushStat
  localStorage:{getItem(){return '{"positions":{"1":550,"10029":2000}}'},setItem(k,v){this.raw=v}},
  innerHeight:800,scrollY:1000,scrollTo(x,y){ctx.scrollY=y},requestAnimationFrame:fn=>fn(),
  sessionStorage:{getItem(){return JSON.stringify({hash:location.hash,y:890,open:[2]})},removeItem(){}},
- console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
+ console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
 const batch=all.slice(541,744)
 assert.equal(batch.length,203)
 const tail=src.filter(l=>l.day>=766&&l.day<=779)
-assert.equal(src.length,744+tail.length)
+assert.equal(src.length,744+tail.length+src.filter(l=>l.book==="以賽亞書").length)
 assert(!deep(all[764])&&!deep(all[779]))
 for(const [i,l] of tail.entries()){
  assert.equal(l.day,766+i)
@@ -26,7 +26,7 @@ for(const [i,l] of tail.entries()){
  assert(l.words.length===2&&l.questions.length===2&&l.compareGroups.length>=3)
 }
 assert.equal(new Set(src.filter(l=>l.book==='列王紀下'&&l.day!==695).map(l=>l.image[4])).size,17+tail.length)
-assert.equal(bookFiles.length,30)
+assert.equal(bookFiles.length,31)
 assert.equal(bookLists.length,bookFiles.length)
 for(const [i,[file]] of bookFiles.entries()){
  const group=bookLists[i].map(d=>lesson(d.id))
@@ -64,7 +64,7 @@ assert.equal(pictures.size,95)
 for(let k=44;k<52;k++)legPage(k)
 for(const v of vols.slice(16)){
  assert(bookFiles[v.pack][0]==='study/'+v.slug+'.json')
- assert.equal(got(bookId(v.name)),v.code!=='2KI')
+ assert.equal(got(bookId(v.name)),!['2KI','ISA'].includes(v.code))
  act(v.slug);assert.equal(lib,v.lib)
 }
 assert(!got(191)&&!got(118))
@@ -72,8 +72,8 @@ for(const d of all.slice(365,646))state.done[d.id]=today
 unlock()
 assert(got(191)&&!got(118))
 assert(validate(JSON.parse(JSON.stringify(state))).prizes.includes(191))
-assert(deep(all[743])&&!deep(all[744]))
+assert(deep(all[743])&&deep(all[744])&&!deep(all[779]))
 assert(itinerary().includes('Day 647–744'))
 offline()
-console.log('PASS: 203 articles, 95 distinct collections, 30 reading packs, second year completion and unaltered book stamps')
+console.log('PASS: 203 articles, 95 distinct collections, 31 reading packs, second year completion and unaltered book stamps')
 `,ctx)
