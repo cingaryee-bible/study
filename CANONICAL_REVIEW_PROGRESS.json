@@ -24,7 +24,7 @@
     ],
     [
       366,
-      485
+      495
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      485
+      495
     ]
   ],
   "pendingFullText": [
     [
-      486,
+      496,
       730
     ]
   ],
   "next": {
-    "day": 486,
-    "id": 10479,
-    "book": "撒母耳記下",
-    "range": "8"
+    "day": 496,
+    "id": 10489,
+    "book": "馬太福音",
+    "range": "16:13–28"
   },
   "queue": [
-    [
-      486,
-      495
-    ],
     [
       496,
       505
@@ -14674,6 +14670,295 @@
           "詩篇上線供圖待查。487、489、505、518–520、560、574、代上 17、羅 15 再核。"
         ]
       }
+    },
+    {
+      "range": [
+        486,
+        495
+      ],
+      "date": "2026-12-30",
+      "theme": "誰的手可以調動人？從王取去的羊到門徒拿着的餅。",
+      "base": "657c4d8964708abe1a8a303f384bf3c2c2c32c5a",
+      "build": "efd46736cd1b0c3a",
+      "entries": [
+        {
+          "day": 486,
+          "id": 10479,
+          "book": "撒母耳記下",
+          "range": "8",
+          "passage": "撒母耳記下 8",
+          "revision": 5,
+          "fingerprint": "ddfbc271ea9fac40a148935408bbb0a23354e3895e851755c4413da493f24386",
+          "minutes": 30,
+          "focus": "王的戰果、對摩押人的手段與國內公義分開衡量。",
+          "reading": "兩繩、一繩與公平公義的人群。",
+          "observation": "駐軍、進貢與禮物。",
+          "meditation": "從奉獻追查金錢來處。",
+          "religion": "普塔為古埃及信仰，宰相石碑不證王子職務。",
+          "comparison": [
+            "8:4",
+            "8:12",
+            "8:18"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 262,
+          "example": "奉獻金銀與欠薪",
+          "response": "核單還欠",
+          "open": [],
+          "acceptedBuild": "efd46736cd1b0c3a"
+        },
+        {
+          "day": 487,
+          "id": 10480,
+          "book": "撒母耳記下",
+          "range": "9",
+          "passage": "撒母耳記下 9",
+          "revision": 5,
+          "fingerprint": "620a1087a0a872b26d4576b6103990229b0810afbdf3a7d9f59834203748ce94",
+          "minutes": 28,
+          "focus": "盟約的恩慈包括歸還祖業，也要聽受惠者說話。",
+          "reading": "第 6、8 節說話者與第 11 節答覆者。",
+          "observation": "名字、田地和飯桌。",
+          "meditation": "讓身有殘疾者主動參與。",
+          "religion": "埃及工場非王宮廚房。",
+          "comparison": [
+            "9:1",
+            "9:9",
+            "9:11"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 272,
+          "example": "餐桌的座位和款待",
+          "response": "核無障礙出入口",
+          "open": [],
+          "acceptedBuild": "efd46736cd1b0c3a"
+        },
+        {
+          "day": 488,
+          "id": 10481,
+          "book": "撒母耳記下",
+          "range": "10",
+          "passage": "撒母耳記下 10",
+          "revision": 5,
+          "fingerprint": "afdc543bf6d3963fe917a59d574354bc10078af0658f32350047d35d89d5f53a",
+          "minutes": 27,
+          "focus": "慰問被說成刺探，援助有承諾和實況之分。",
+          "reading": "兩個若與亞蘭不再幫忙。",
+          "observation": "差遣目的與撤走的軍隊。",
+          "meditation": "提供時間，不催趕當事人。",
+          "religion": "紡錘及衣物。",
+          "comparison": [
+            "10:5",
+            "10:12",
+            "10:18"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "受辱者重返聚會",
+          "response": "接替工作與保密",
+          "open": [],
+          "acceptedBuild": "efd46736cd1b0c3a"
+        },
+        {
+          "day": 489,
+          "id": 10482,
+          "book": "撒母耳記下",
+          "range": "11",
+          "passage": "撒母耳記下 11",
+          "revision": 5,
+          "fingerprint": "0498a062a8eb2cdc0f0e26ee85c720aa7a85905c9e8108c29c2a049ae66ddb38",
+          "minutes": 32,
+          "focus": "王的命令與使者的戰報不可混為一談。",
+          "reading": "先聽 25、26、27 節，再看明日的差遣。",
+          "observation": "派人、提名和不再點名。",
+          "meditation": "追究調動而保護申訴者。",
+          "religion": "跪姿為畫家選擇。",
+          "comparison": [
+            "11:2",
+            "11:4",
+            "11:25"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 271,
+          "example": "申訴與調職",
+          "response": "三行分清命令和執行，容許暫停",
+          "open": [],
+          "acceptedBuild": "efd46736cd1b0c3a"
+        },
+        {
+          "day": 490,
+          "id": 10483,
+          "book": "撒母耳記下",
+          "range": "12:1–15",
+          "passage": "撒母耳記下 12:1–15",
+          "revision": 5,
+          "fingerprint": "a29bc147b108d84de24795de8bdc201b89396929671b23ea744927a35fd35c7d",
+          "minutes": 30,
+          "focus": "王的認罪回到赫人烏利亞和他的妻子。",
+          "reading": "赦免之後還要聽第 14–15 節。",
+          "observation": "刀、你、誰要死。",
+          "meditation": "留心家人珍惜的半天。",
+          "religion": "泥版山羊與羊羔分開。",
+          "comparison": [
+            "12:6",
+            "12:9",
+            "12:14"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 274,
+          "example": "家人的陪診時間",
+          "response": "分擔一次照顧",
+          "open": [],
+          "acceptedBuild": "efd46736cd1b0c3a"
+        },
+        {
+          "day": 491,
+          "id": 10484,
+          "book": "撒母耳記下",
+          "range": "12:16–31",
+          "passage": "撒母耳記下 12:16–31",
+          "revision": 5,
+          "fingerprint": "a419a13efa2be925cc256da4709978201b85d567f313957108fcfa23948a69c2",
+          "minutes": 30,
+          "focus": "停止禁食與失落共存。",
+          "reading": "臣僕問為何要吃，未答孩子為何死。",
+          "observation": "止於 16–31 節內的飲食和稱呼。",
+          "meditation": "不替人訂哀傷期限。",
+          "religion": "墓中食物、米勒公和王冠 10484。",
+          "comparison": [
+            "12:18",
+            "12:22",
+            "12:24",
+            "12:30"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 267,
+          "example": "喪親後一餐",
+          "response": "另約關心日期或自顧",
+          "open": [],
+          "acceptedBuild": "efd46736cd1b0c3a"
+        },
+        {
+          "day": 492,
+          "id": 10485,
+          "book": "撒母耳記下",
+          "range": "撒母耳記下 5:1–5、撒母耳記下 7:8–16、撒母耳記下 12:1–13",
+          "passage": "撒母耳記下 5:1–5、撒母耳記下 7:8–16、撒母耳記下 12:1–13",
+          "revision": 5,
+          "fingerprint": "29e23daa8c3706b6a8db687fd279c2673e91554c211593696358abcf505183ee",
+          "minutes": 30,
+          "focus": "眾支派所託、羊圈所召和窮人所失。",
+          "reading": "牧養上主的百姓，其他章回顧可收合。",
+          "observation": "三組說話者和親屬。",
+          "meditation": "把取捨交還物主。",
+          "religion": "住宅玻璃以王為詩人。",
+          "comparison": [
+            "5:2",
+            "7:8",
+            "12:3"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 272,
+          "example": "整理舊物的杯子",
+          "response": "兩句經文及一個人名",
+          "open": [],
+          "acceptedBuild": "efd46736cd1b0c3a"
+        },
+        {
+          "day": 493,
+          "id": 10486,
+          "book": "馬太福音",
+          "range": "15:1–20",
+          "passage": "馬太福音 15:1–20",
+          "revision": 5,
+          "fingerprint": "9b771fa7f3c7570659e40c85839c4f7cdedec9d94a905eed8614135ee4898660",
+          "minutes": 25,
+          "focus": "誡命和奉獻宣告的代價由誰承擔？",
+          "reading": "先讀門徒的手、子女的口和心。",
+          "observation": "誰教、誰說、誰聽？",
+          "meditation": "照顧家人及承認限度。",
+          "religion": "玻璃壺不證禮儀使用。",
+          "comparison": [
+            "15:5",
+            "15:6",
+            "15:12",
+            "15:18"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 273,
+          "example": "家用與奉獻",
+          "response": "歸還代墊家用",
+          "open": [],
+          "acceptedBuild": "efd46736cd1b0c3a"
+        },
+        {
+          "day": 494,
+          "id": 10487,
+          "book": "馬太福音",
+          "range": "15:21–39",
+          "passage": "馬太福音 15:21–39",
+          "revision": 5,
+          "fingerprint": "6a539436cd7b543463a80e1331ecbf1639a2c9f6b071a57c87d00ad6b2362d12",
+          "minutes": 25,
+          "focus": "一位母親的懇求與眾人回程前的需要。",
+          "reading": "從婦人在身後呼叫到眾人獲餅後才散去。",
+          "observation": "打發的三個位置。",
+          "meditation": "不能由等候倒算信心。",
+          "religion": "45 同畫，此處看姿勢與稱許。",
+          "comparison": [
+            "15:22",
+            "15:25",
+            "15:27",
+            "15:36"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 275,
+          "example": "照顧者的代禱",
+          "response": "留下自己的名字",
+          "open": [],
+          "acceptedBuild": "efd46736cd1b0c3a"
+        },
+        {
+          "day": 495,
+          "id": 10488,
+          "book": "馬太福音",
+          "range": "16:1–12",
+          "passage": "馬太福音 16:1–12",
+          "revision": 4,
+          "fingerprint": "14bc1f4e109eb6660dd5bbed488f9a5205f5835bf9f5af846bbfd2a85ead4d46",
+          "minutes": 20,
+          "focus": "忘了帶餅與未能辨認教訓不同。",
+          "reading": "從第 1 節要求記號到第 12 節辨認教導。",
+          "observation": "兩派名稱及數字。",
+          "meditation": "承認疏忽仍能聆聽。",
+          "religion": "46 同圖，手與餅的先後。",
+          "comparison": [
+            "16:3",
+            "16:7",
+            "16:10",
+            "16:12"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 273,
+          "example": "出錯以後的工作郵件",
+          "response": "分清要求和推想",
+          "open": [],
+          "acceptedBuild": "efd46736cd1b0c3a"
+        }
+      ],
+      "translationGroups": 34,
+      "phraseChecks": 102,
+      "sourceCount": 216,
+      "checks": {
+        "scope": "核希伯來文、Swete、SBL、代上 18–20、賽 29、35，馬可和路加，三級引述及直接引文。",
+        "reader": "兩入口逐篇測已固定撒下及馬太的離線、各註和手帳。",
+        "readingTime": "估 20–32 分。489–491 可停讀，492 跨章回顧另收，494 保留兩次餵飽研究。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "510、513–518、520、533、565、740–742、1103 再比。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -14683,7 +14968,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 486–730 日全文及主題覆核",
+      "第 496–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -16083,12 +16368,12 @@
     "fullTextRead": [
       [
         366,
-        485
+        495
       ]
     ],
     "pending": [
       [
-        486,
+        496,
         730
       ]
     ],
@@ -16124,7 +16409,6 @@
       ]
     ],
     "turnsToCheck": [
-      493,
       510,
       523,
       534,
