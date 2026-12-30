@@ -24,7 +24,7 @@
     ],
     [
       366,
-      575
+      585
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      575
+      585
     ]
   ],
   "pendingFullText": [
     [
-      576,
+      586,
       730
     ]
   ],
   "next": {
-    "day": 576,
-    "id": 10567,
-    "book": "列王紀上",
-    "range": "4"
+    "day": 586,
+    "id": 10577,
+    "book": "箴言",
+    "range": "1"
   },
   "queue": [
-    [
-      576,
-      585
-    ],
     [
       586,
       595
@@ -17295,6 +17291,294 @@
           "王上餘卷及插讀書卷、王下 25、代下 1–3、路 1、林前 14、林後 9。"
         ]
       }
+    },
+    {
+      "range": [
+        576,
+        585
+      ],
+      "date": "2026-12-30",
+      "theme": "王與百姓的兩張飯桌，誰有智慧，誰還肯聽？",
+      "base": "022025695cd0dde8abe9644c85f06deeab50ccf0",
+      "build": "764ffc90fb715e36",
+      "entries": [
+        {
+          "day": 576,
+          "id": 10567,
+          "book": "列王紀上",
+          "range": "4",
+          "passage": "列王紀上 4",
+          "revision": 5,
+          "fingerprint": "9a53898a7244b2101b0527bb8dc1a13c00eb49486f2f9550fffedd776629d5ae",
+          "minutes": 24,
+          "focus": "百姓與王的心如海沙，供應王室按月輪替。",
+          "reading": "從兩張桌子查問誰能被點算。",
+          "observation": "安居的圖畫與所需的分量。",
+          "meditation": "按日計食物，按月計責任。",
+          "religion": "牛舍模型見供養工夫。",
+          "comparison": [
+            "4:7",
+            "4:26",
+            "4:29"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 262,
+          "example": "安排一頓飯",
+          "response": "連收拾一併分擔",
+          "open": [],
+          "acceptedBuild": "764ffc90fb715e36"
+        },
+        {
+          "day": 577,
+          "id": 10568,
+          "book": "列王紀上",
+          "range": "5",
+          "passage": "列王紀上 5",
+          "revision": 6,
+          "fingerprint": "0b4a16677937c7ebff63d243c4a508ea85bfc960990e0449ccf36a866291b218",
+          "minutes": 23,
+          "focus": "兩王能協議的事，徵來的人能否選擇？",
+          "reading": "立約和徵役緊接，未錄工人答覆。",
+          "observation": "王有議價與派遣的權力。",
+          "meditation": "看見留在家中的人。",
+          "religion": "農事圖是摹本。",
+          "comparison": [
+            "5:4",
+            "5:11",
+            "5:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 270,
+          "example": "離港後家人陪診",
+          "response": "接手接送或採購",
+          "open": [],
+          "acceptedBuild": "764ffc90fb715e36"
+        },
+        {
+          "day": 578,
+          "id": 10569,
+          "book": "列王紀上",
+          "range": "6",
+          "passage": "列王紀上 6",
+          "revision": 6,
+          "fingerprint": "54ba12d0ff2134e9fc7691572c9c465ff2edc6452ca2ff957ef86620bbd26cc2",
+          "minutes": 25,
+          "focus": "上主對王的話從建殿轉到與百姓同住。",
+          "reading": "牆內、行在其中及住在民中。",
+          "observation": "工具與材料只需本章。",
+          "meditation": "工作的結束與持續的責任。",
+          "religion": "石肘尺殘件與收藏木尺分開。",
+          "comparison": [
+            "6:7",
+            "6:12",
+            "6:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 272,
+          "example": "聚會後的道歉",
+          "response": "善後並尊重距離",
+          "open": [],
+          "acceptedBuild": "764ffc90fb715e36"
+        },
+        {
+          "day": 579,
+          "id": 10570,
+          "book": "列王紀上",
+          "range": "7",
+          "passage": "列王紀上 7",
+          "revision": 5,
+          "fingerprint": "21f3951f64cabffd0ec4a28a100307fd624c2bf46d097b885c0006970cbbdae7",
+          "minutes": 29,
+          "focus": "銅匠和君王各有完工的報告。",
+          "reading": "十座規格相同，分辨委託與製作。",
+          "observation": "柱頂上下數量及完工者。",
+          "meditation": "用手認識材料的智慧。",
+          "religion": "石榴形瓶看果頂，卡片正名戶蘭。",
+          "comparison": [
+            "7:14",
+            "7:21",
+            "7:51"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 292,
+          "example": "小冊子裝訂",
+          "response": "給試做留時間",
+          "open": [],
+          "acceptedBuild": "764ffc90fb715e36"
+        },
+        {
+          "day": 580,
+          "id": 10571,
+          "book": "列王紀上",
+          "range": "8:1–30",
+          "passage": "列王紀上 8:1–30",
+          "revision": 5,
+          "fingerprint": "357bd05ded37341b905da80293b389a29a58d996cbf86927d3d05417a99c69bc",
+          "minutes": 23,
+          "focus": "人手安放約櫃，天也容不下立約的主。",
+          "reading": "祭司、會眾與王三次站立。",
+          "observation": "兩次口和手，轉換對象。",
+          "meditation": "可以禱告也容得下掛念。",
+          "religion": "十九世紀相片觀察視角。",
+          "comparison": [
+            "8:11",
+            "8:27",
+            "8:30"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 271,
+          "example": "懷念舊座位",
+          "response": "在現處感恩或坦白難過",
+          "open": [],
+          "acceptedBuild": "764ffc90fb715e36"
+        },
+        {
+          "day": 581,
+          "id": 10572,
+          "book": "列王紀上",
+          "range": "8:31–66",
+          "passage": "列王紀上 8:31–66",
+          "revision": 5,
+          "fingerprint": "ac455c894fa6e851eacf243f9280fdddbcc7c9cce4b96918708b1a4ad3875ee0",
+          "minutes": 28,
+          "focus": "承認有罪的人也可求伸張正義。",
+          "reading": "遠征、被擄、每日的公道。",
+          "observation": "七次垂聽各有請求。",
+          "meditation": "不把糾紛一律各打五十大板。",
+          "religion": "遠近旅人對應出行與被擄。",
+          "comparison": [
+            "8:32",
+            "8:43",
+            "8:49",
+            "8:61"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "收回晾衣架",
+          "response": "歸還借來的東西",
+          "open": [],
+          "acceptedBuild": "764ffc90fb715e36"
+        },
+        {
+          "day": 582,
+          "id": 10573,
+          "book": "列王紀上",
+          "range": "9",
+          "passage": "列王紀上 9",
+          "revision": 5,
+          "fingerprint": "bcddd2a61d9c8682e6d678038e2fc8cd779e0e8afc4b8824511e4e03c5058f36",
+          "minutes": 25,
+          "focus": "工程和敬拜的兩端，記下勞役奴僕與臣僕。",
+          "reading": "由祖先到今日，分辨兩種服事。",
+          "observation": "單複數與過路者。",
+          "meditation": "一年三次獻祭與平日的跟從。",
+          "religion": "泥磚王名不能重建殿牆。",
+          "comparison": [
+            "9:3",
+            "9:6",
+            "9:8",
+            "9:21"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 269,
+          "example": "周刊主題與會議決議",
+          "response": "查一項曾立下的目標",
+          "open": [],
+          "acceptedBuild": "764ffc90fb715e36"
+        },
+        {
+          "day": 583,
+          "id": 10574,
+          "book": "列王紀上",
+          "range": "10",
+          "passage": "列王紀上 10",
+          "revision": 5,
+          "fingerprint": "0373549bdbb26b392ac99defc23781ec771356d6235c31b95c8bf556d2264d4d",
+          "minutes": 26,
+          "focus": "女王識別王位的目的，財物並非判斷的全部。",
+          "reading": "先聽她給王的評語，再看全地來聽。",
+          "observation": "誰能聽又為誰行義。",
+          "meditation": "熟悉的名字會否影響評選。",
+          "religion": "晚期金錠無法換算他連得。",
+          "comparison": [
+            "10:5",
+            "10:8",
+            "10:9",
+            "10:14"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 267,
+          "example": "評選作品",
+          "response": "同一準則看每份申請",
+          "open": [],
+          "acceptedBuild": "764ffc90fb715e36"
+        },
+        {
+          "day": 584,
+          "id": 10575,
+          "book": "列王紀上",
+          "range": "11",
+          "passage": "列王紀上 11",
+          "revision": 5,
+          "fingerprint": "a4ed4a9723e701c1ad3bc9698f4fb428bafa0b1778193484c7da99f811a8a752",
+          "minutes": 31,
+          "focus": "所羅門的心偏離，另一位掌權者仍須聽。",
+          "reading": "三次轉換王家，燈光與應許。",
+          "observation": "受影響和建造的主語。",
+          "meditation": "第 38 節聆聽的責任。",
+          "religion": "衣料不等於先知新衣，保留宗教說明。",
+          "comparison": [
+            "11:4",
+            "11:33",
+            "11:36",
+            "11:38"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 277,
+          "example": "平台標題與苦難",
+          "response": "改正扭曲的圖文",
+          "open": [],
+          "acceptedBuild": "764ffc90fb715e36"
+        },
+        {
+          "day": 585,
+          "id": 10576,
+          "book": "箴言",
+          "range": "全卷",
+          "passage": "箴言 1:1–7",
+          "revision": 6,
+          "fingerprint": "edb6d6df144cf4f1aa182091609182d47ac6e219f4ff1d52c1ae08959bfa68eb",
+          "minutes": 18,
+          "focus": "王也需要當學生，公義是智慧的功課。",
+          "reading": "導論試讀和可選題記分開。",
+          "observation": "兩類學生都可從試讀找出。",
+          "meditation": "讓熟悉的句子放回前後文。",
+          "religion": "埃及習字板只比較學習。",
+          "comparison": [
+            "1:5",
+            "25:1"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "熟悉的書籤",
+          "response": "第 5 節留白，595、619 再回看",
+          "open": [],
+          "acceptedBuild": "764ffc90fb715e36"
+        }
+      ],
+      "translationGroups": 33,
+      "phraseChecks": 99,
+      "sourceCount": 211,
+      "checks": {
+        "scope": "逐組三譯及註釋，核 Swete、OSHB、NET、NABRE、Konkel、Franklin、Novick、Müller 等、Enter the Bible、Met。",
+        "reader": "殿與宮工程按工人和委託者分讀。584 收起衣片與行程詳解，585 僅試讀箴 1:1–7。",
+        "readingTime": "估 18–31 分，584 最長，翌日轉短導論。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "595、619 回看，633 王國分裂，王下 25、代下 2–9、先知和新約相關篇章。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -17304,7 +17588,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 576–730 日全文及主題覆核",
+      "第 586–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -18704,12 +18988,12 @@
     "fullTextRead": [
       [
         366,
-        575
+        585
       ]
     ],
     "pending": [
       [
-        576,
+        586,
         730
       ]
     ],
@@ -18745,7 +19029,6 @@
       ]
     ],
     "turnsToCheck": [
-      585,
       596,
       605,
       620,

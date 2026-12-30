@@ -49,6 +49,7 @@ for(let i=131;i<rewards.length;i++){
  assert(!/undefined|NaN|\\[object Object\\]/.test(dialog.innerHTML))
  assert(!Object.keys(state.done).length)
  assert(dialog.innerHTML.includes('https://www.metmuseum.org/art/collection/search/'))
+ if(r[2]==='pomcap')assert(dialog.innerHTML.includes('銅匠戶蘭')&&!dialog.innerHTML.includes('希蘭所做'))
  const code=notesFor(i)[0][4]
  assert(ids.some(n=>by(n).refs.some(x=>x[1]===code)),code)
  for(const n of ids){
