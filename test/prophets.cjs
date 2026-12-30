@@ -43,7 +43,7 @@ for(const d of batch){
  assert.equal(l.questions.length,d.id>=20000?1:2)
  assert(l.sources.length>=6&&l.readings.length,d.day)
  assert(l.guide||l.sections.length>=2,d.day)
- for(const part of [l.image[0],esc(l.image[5]),'三譯本對讀','今日實踐','延伸閱讀','寫在手帳','lang="'+(d.day<=551?'grc':'he')+'"','read:'+all[d.day].id,'read:'+all[d.day-2].id])assert(html.includes(part),d.day+' '+part)
+ for(const part of [l.image[0],paras([l.image[5]]),'三譯本對讀','今日實踐','延伸閱讀','寫在手帳','lang="'+(d.day<=551?'grc':'he')+'"','read:'+all[d.day].id,'read:'+all[d.day-2].id])assert(html.includes(part),d.day+' '+part)
  if(d.day>=647){
   pictures.add(l.image[4])
   assert(l.compareNote.includes('《新譯本》')&&l.compareNote.includes('《和合本修訂版》')&&l.compareNote.includes('《中文標準譯本》'),d.day)
