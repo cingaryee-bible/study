@@ -99,10 +99,10 @@ for(cat=0;cat<=3;cat++)assert(!/undefined|NaN/.test(bag()))
 console.log('PASS: 66 paired stamps, 8 transitions, 7 Psalms, milestone, backup dates, legacy awards, out-of-order reading, all gift views')
 `,ctx)
 vm.runInContext(`
-assert.equal(guides.length,91)
-assert.equal(guides.filter(i=>rewards[i][4]).length,30)
-assert.equal(guides.filter(i=>!rewards[i][4]&&i!==0).length,60)
-assert.equal(guides.flatMap(notesFor).length,104)
+assert.equal(guides.length,93)
+assert.equal(guides.filter(i=>rewards[i][4]).length,31)
+assert.equal(guides.filter(i=>!rewards[i][4]&&i!==0).length,61)
+assert.equal(guides.flatMap(notesFor).length,106)
 for(const earned of [true,false]){
  if(!earned)state=initial()
  const before=JSON.stringify(state)
@@ -116,6 +116,13 @@ for(const earned of [true,false]){
   if(rewards[i][4]){
    assert.equal(drawGift(i).includes(' silhouette'),!earned)
    assert.equal(dialog.innerHTML.includes(' silhouette'),!earned)
+  }
+  if(!earned&&[210,211].includes(i)){
+   const [label,[id],key,passage,code,question]=notesFor(i)[0]
+   assert(dialog.innerHTML.includes('怎樣收藏')&&dialog.innerHTML.includes('read:'+id+'"'))
+   assert(!dialog.innerHTML.includes(question)&&!dialog.innerHTML.includes(exhibits[key][0]))
+   assert(!shelf.includes(question)&&!shelf.includes(label)&&!articleGuides(id).includes(asGuide(i)))
+   continue
   }
   for(const [part,[label,ids,key,passage,code,question]] of notesFor(i).entries()){
    page='bag';act(asGuide(i,part))
@@ -134,12 +141,13 @@ for(const earned of [true,false]){
  }
  assert.equal(JSON.stringify(state),before)
 }
+state.prizes.push(210,211)
 data=[]
 for(const i of guides){
  act(asGuide(i))
  assert(dialog.innerHTML.includes('研讀小知識')&&/館藏(版畫|實物)?對照/.test(dialog.innerHTML))
 }
-console.log('PASS: 104 field notes, linked from '+topicsByLesson.size+' studies, locked/unlocked and offline text, no personal state change')
+console.log('PASS: 106 field notes, linked from '+topicsByLesson.size+' studies, locked/unlocked and offline text, no personal state change')
 `,ctx)
 
 vm.runInContext(`
@@ -148,9 +156,9 @@ assert(home().includes('pals/reader.webp'))
 assert(!home().includes(' silhouette'))
 assert(itinerary().includes('pals/guide.webp')&&!itinerary().includes(' silhouette'))
 cat=1
-assert.equal(bag().split(' silhouette').length-1,30)
+assert.equal(bag().split(' silhouette').length-1,31)
 cat=4
-assert.equal(bag().split(' silhouette').length-1,90)
+assert.equal(bag().split(' silhouette').length-1,92)
 state.last=30
 assert(itinerary().includes('pals/guide.webp'))
 for(const d of all.slice(0,dayOf(30)-1))state.done[d.id]=today
@@ -163,6 +171,6 @@ unlock()
 assert(!journey().includes('travel-locked'))
 delete state.done[30]
 assert(itinerary().includes('pals/travel.webp')&&!itinerary().includes(' silhouette'))
-assert.equal(bag().split(' silhouette').length-1,90-guides.filter(i=>i!==0&&got(i)).length)
+assert.equal(bag().split(' silhouette').length-1,92-guides.filter(i=>i!==0&&got(i)).length)
 console.log('PASS: locked and earned illustrations, guide, knowledge, map, home and retained collections')
 `,ctx)

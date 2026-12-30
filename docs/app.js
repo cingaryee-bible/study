@@ -755,6 +755,7 @@ function drawGift(i){
   ivorybed:'<path fill="#a06142" d="M11 30H22V80H11ZM111 60H123V96H111ZM27 63H39V96H27ZM102 20H113V72H102Z"/><path d="M11 48L106 40L127 58V76H27L11 66Z" fill="#ffebbf"/><path fill="#6bb6ab" d="M11 42Q22 35 102 35L127 51Q134 60 121 61H32Q15 58 11 42Z"/><path d="M27 68H126" stroke="#ad7856" stroke-width="4" stroke-dasharray="5 6"/><path d="M26 41Q35 12 51 24L71 41Q71 48 52 49Z" fill="#ffcf6a"/>',
   flatcake:'<ellipse cx="70" cy="70" rx="59" ry="26" fill="#b76846"/><ellipse cx="70" cy="64" rx="59" ry="26" fill="#ffe1a0"/><path d="M13 67Q21 10 63 13Q110 13 127 59Q75 27 13 67Z" fill="#a36340"/><path d="M15 61Q68 13 126 55" fill="none" stroke="#dc9754" stroke-width="5"/><g fill="#6d412a" stroke="none"><ellipse cx="45" cy="35" rx="8" ry="4"/><ellipse cx="70" cy="24" rx="7" ry="5"/><circle cx="91" cy="31" r="4"/></g><path d="M39 71Q45 67 49 70M65 57L74 56M86 76L94 73M103 62L111 64M54 78L61 77" stroke="#cb904d" stroke-width="5"/>',
   fieldplough:'<path d="M15 88Q55 76 123 87L126 98H10Z" fill="#c48a54"/><path fill="#e1a558" d="M12 19L18 9L98 75L88 84Z"/><path d="M114 8L123 13L101 73L82 80Z" fill="#c98b45"/><path d="M57 12L67 8L94 70L82 75Z" fill="#e7b86a"/><path fill="#847469" d="M46 94L81 65L105 68L115 82Z"/><path stroke="#93562d" stroke-width="4" d="M76 52L65 65M71 47L60 60M100 49L112 54"/>',
+  vinehook:'<path d="M64 79Q94 69 116 45M91 67Q97 79 113 82" stroke-width="5" stroke="#835335" fill="none"/><ellipse cx="116" cy="45" rx="5" ry="3.5" fill="#ffd191" transform="rotate(34 116 45)"/><path d="M92 68Q90 56 98 52L99 57Q110 51 107 45Q92 36 87 51L81 43Q72 63 92 68Z" fill="#b9d271"/><path d="M96 73Q110 62 119 69L114 73Q123 72 128 80L122 82L126 91L110 89L109 95Q94 89 96 73Z" fill="#8bba77"/><path d="M97 74L114 82" stroke="#527046"/><path fill="#c0dada" d="M41 61C54 28 73 6 98 9Q116 11 121 31Q104 18 85 34Q68 46 55 71Z"/><path d="M50 59Q76 15 103 21" stroke-width="5" stroke="#f2fffa" fill="none"/><path d="M40 55L60 69L36 100Q28 105 19 98Q11 92 17 82Z" fill="#d78c49"/><path d="M22 86L39 65" stroke-width="4" stroke="#ffce80"/><circle cx="27" cy="92" r="3" fill="#ffdf80"/><path d="M38 58L45 49L65 63L59 73Z" fill="#f4c968"/>',
   eastbooth:'<path fill="#b77943" d="M26 40H35V98H26ZM103 36H112V98H103ZM70 37H78V79H70Z"/><path d="M12 51L35 18L104 24L126 54Z" fill="#e0aa59"/><path fill="none" stroke="#995827" d="M43 24L30 44M55 25L46 45M69 25V47M80 26L87 47M94 31L104 47"/><path d="M109 92Q132 60 112 32Q97 9 62 18" stroke="#5e854d" fill="none" stroke-width="5"/><path fill="#8eb95b" d="M83 16Q58 -4 45 15Q56 35 83 16ZM102 23Q96 2 123 7Q128 22 102 23ZM119 38Q120 20 136 22Q140 39 119 38ZM110 31Q90 19 86 34Q95 45 110 31Z"/>',
   cymbals:'<g transform="rotate(-24 45 57)"><ellipse cx="45" cy="57" rx="27" ry="40" fill="#e2a14d"/><ellipse cx="48" cy="56" rx="23" ry="37" fill="#ffda7b"/><ellipse cx="48" cy="56" rx="12" ry="19" fill="#e6a749"/><path d="M44 48Q56 43 52 58" fill="none" stroke="#fff3c4" stroke-width="4"/></g><g transform="rotate(24 96 58)"><ellipse cx="96" cy="58" rx="23" ry="40" fill="#f9cf76"/><path d="M97 38C124 29 124 85 97 78Q106 57 97 38Z" fill="#e89d4a"/><path d="M115 50Q135 57 115 67" fill="none"/></g><path d="M67 18V7M58 21L51 13M76 21L84 12" stroke="#d5892e" stroke-width="4"/>',
   cubitrod:'<g transform="rotate(-25 70 54)"><path d="M12 41H128V67L121 73H5V47Z" fill="#c77a46"/><path d="M5 47H121V73H5Z" fill="#ffcc81"/><path d="M5 47L12 41H128L121 47Z" fill="#ffedbd"/><path d="M17 48V65M25 48V55M33 48V55M41 48V65M49 48V55M57 48V55M65 48V65M73 48V55M81 48V55M89 48V65M97 48V55M105 48V55M113 48V65" fill="none"/></g>',
@@ -1405,6 +1406,7 @@ Object.assign(palDescriptions,{
  "oilcat": "戴珊瑚色頭巾、往陶罐倒油的小貓",
  "figcat": "戴着葉冠、抱着一籃夏果的橘虎斑貓",
  "lilycat": "披淡紫色披肩、捧着白百合的小白貓",
+ "troughcat": "繫青綠領巾的淺橘虎斑貓，拿着乾草在飼料槽旁側頭豎耳",
  "sailcat": "繫藍頭巾、手握木槳，腳邊有小魚的三色貓"
 })
 Object.assign(exhibits,{
@@ -1537,6 +1539,27 @@ registerStudyExtras([
   "插畫的枝架和棚頂是想像的搭法。館方介紹說，盒底刻着約拿向城民宣講的一幕。換成第四章第 5 節，要把他移到哪裏？",
   [["希伯來文逐字對照 · 約拿書 4:5","https://biblehub.com/text/jonah/4-5.htm"]]]
 ])
+// Append after the original 210 reward slots. A new reader can see the
+// silhouette and reading condition without the answer to the day's question.
+Object.assign(exhibits,{
+ isaTrough:['isaiah-donkey.jpg','陶驢側身站立，背上有小環。埃及底比斯，約主前 1550–1300 年，長九厘米。','The Met · 12.181.273 · Rogers Fund, 1912 · 公有領域','https://www.metmuseum.org/art/collection/search/554340'],
+ isaFlint:['isaiah-flint.jpg','收割鐮刀的一片燧石刃，下緣有小齒。埃及孟斐斯地區，約主前 1200–1080 年。','The Met · 09.180.1378 · Rogers Fund, 1909 · 公有領域','https://www.metmuseum.org/art/collection/search/568292']
+})
+registerStudyExtras([
+ ["troughcat","豎耳旅伴",[10731],"isaTrough","以賽亞書 1:2–3","ISA/1","兩個「主人」",
+  "牛和驢各有一個「主人」，希伯來文也重複用了同一個詞嗎？",
+  "把和修第 3 節兩個「主人」圈起來。牛認得的是 קֹנֵהוּ（qōnēhû），用一個分詞指擁有牠的那一位。到了驢，跟在「槽」後面的是 בְּעָלָיו（bəʿālāyw），這次用名詞說牠的主人。兩個詞在這裏都可以譯作主人。詩人換了說法，卻把「認識」這個動詞留給兩隻動物合用。讀到以色列，這個動詞再出現，前面多了哪個字？",
+  "再由第 2 節讀到第 4 節。上主說起人和自己的關係，先說「兒女」，又說「我的民」。第 4 節末了，這群人把背向着誰？",
+  "館藏小陶驢讓人看見古埃及人如何塑造驢身，沒有畫出先知說的食槽。貓的耳朵回應第 2 節的呼喚。領巾、乾草和木槽的形狀由畫者設計，並非猶大飼養牲畜的考古復原。",
+  [["原文底本 · OSHB 賽 1:2–4","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · 分詞與擁有者","https://biblehub.com/hebrew/7069.htm"],["BDB · 驢的主人","https://biblehub.com/hebrew/1167.htm"],["NET · 賽 1:3 省略的動詞","https://www.biblegateway.com/passage/?search=Isaiah+1&version=NET"]]],
+ ["vinehook","修枝的鐮刀",[10732],"isaFlint","以賽亞書 2:3–4","ISA/2","一個「打」字，兩件工具",
+  "讀到第二件兵器時，詩人有沒有再寫一次「打」字？",
+  "中文說把刀打成犁頭，把槍打成鐮刀。希伯來文在兩組兵器之前只寫一次 וְכִתְּתוּ（wəḵittəṯû，他們要打製）。讀到第二組，口裏雖然沒有再讀這個動詞，心裏已把那一下接上了。往後讀到第 20 節，又有兩件東西共用一個動詞，這回是金偶像和銀偶像。",
+  "把第 4 節的兵器和第 20 節的偶像分成兩行。哪一行要動手改造，哪一行要拋掉？第 8 節特別提到誰的手指？",
+  "第 4 節寫出兩件農具，沒有畫出刀形。彎鉤和內刃參照 NET 第 4 節的修枝刀說明。木柄、鉚釘和剪下的綠枝是想像。館藏的燧石片原屬埃及收割穀物的鐮刀，數片嵌入木柄。它讓我們比較另一種鐮刀，不能用來復原經文的修枝刀。",
+  [["原文底本 · OSHB 賽 2:4、8、20","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · 打製","https://biblehub.com/hebrew/3807.htm"],["BDB · 修枝刀","https://biblehub.com/hebrew/4211.htm"],["NET · 賽 2:4 農具形制","https://www.biblegateway.com/passage/?search=Isaiah+2&version=NET"]]]
+])
+const afterReading=i=>['troughcat','vinehook'].includes(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
 for(const i of guides)notesFor(i).forEach(([label,ids],part)=>{
@@ -1547,14 +1570,15 @@ for(const i of guides)notesFor(i).forEach(([label,ids],part)=>{
 })
 function asGuide(i,j=0){return 'learn:'+i+'-'+j}
 function articleGuides(id){
- const list=topicsByLesson.get(id)
- if(!list)return ''
+ const list=topicsByLesson.get(id)?.filter(([i])=>!afterReading(i))
+ if(!list?.length)return ''
  return '<aside class="lesson-guides"><b>'+icon('books')+'研讀小知識</b><div class="piece-list">'+list.map(([i,j,t])=>btn(asGuide(i,j),t,'pill')).join('')+'</div></aside>'
 }
 function knowledge(i,j=0,present=modal){
  const r=rewards[i],cards=notesFor(i)
  if(!cards?.[j])return
  const [part,ids,key,passage,code,question,body,ask,references=[]]=cards[j]
+ if(afterReading(i))return present('研讀小知識',row(drawGift(i),'<b>'+r[0]+'</b>')+'<h3>怎樣收藏？</h3>'+txt('完成以下研讀，就可以打開這份小知識。')+ids.map(id=>entry(by(id))).join(''))
  const [path,label]=exhibits[key],obj='https://www.metmuseum.org/art/collection/search/'+path.split('/')[0]
  const file='https://collectionapi.metmuseum.org/api/collection/v1/iiif/'+path+'/main-image'
  const design=costumes[r[2]]||'小圖為手帳插畫。館藏照片來自紐約大都會藝術博物館，供比較實物。'
@@ -1565,6 +1589,7 @@ function knowledge(i,j=0,present=modal){
   crown:['列王紀上 11:5','1KI/11'],
   ark:['出埃及記 40:20–21','EXO/40'],shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
   oilcat:['列王紀下 8:1–6','2KI/8'],pledgecoat:['出埃及記 22:26–27','EXO/22'],figcat:['阿摩司書 7:14–15','AMO/7'],
+  troughcat:['以賽亞書 1:4','ISA/1'],vinehook:['以賽亞書 2:20','ISA/2'],
   lilycat:['何西阿書 6:4–6','HOS/6'],sailcat:['約拿書 2:1–10','JON/2'],eastbooth:['約拿書 3:10','JON/3'],
   gatecat:['歷代志上 26:12–19','1CH/26'],craftcat:['列王紀上 5:13–18','1KI/5'],vinecat:['雅歌 2:10–15','SNG/2'],
   marketcat:['箴言 20:10、23','PRO/20'],seedcat:['傳道書 3:1–2','ECC/3'],prophetcat:['列王紀上 19:4–8','1KI/19'],
@@ -1590,14 +1615,14 @@ function knowledge(i,j=0,present=modal){
  (page==='read'?btn('close',present===modal?'返回原文':'返回收藏','btn wide top'):'')+'</div>')
 }
 function guideShelf(){
- return '<div class="guide-shelf">'+txt('服飾、工具與日常生活 · 點選物件，對照經文、館藏實物和後世畫作。全部可隨時閱讀。','muted')+
+ return '<div class="guide-shelf">'+txt('服飾、工具與日常生活 · 點選物件，對照經文、館藏實物和後世畫作。標有「讀後開啟」的小知識會在完成相關研讀後出現。','muted')+
  [true,false].map(companion=>{
   const list=guides.filter(i=>!!rewards[i][4]===companion)
   return '<h2 class="top">'+(companion?'旅伴的衣着與行裝':'歷史道具與印章')+'</h2>'+list.map(i=>{
    const r=rewards[i],cards=notesFor(i)
    return '<div class="paper top guide-row">'+btn(asGuide(i),drawGift(i)+'<span class="sr-text">'+r[0]+'小知識</span>','guide-icon')+
     '<div class="stretch"><b>'+r[0]+'</b>'+(collectible(i)&&got(i)?'<small>　✓ 已收藏</small>':'')+
-    (companion?'<div class="piece-list">'+cards.map(([name],j)=>btn(asGuide(i,j),name,'pill')).join('')+'</div>':btn(asGuide(i),cards[0][5],'guide-link'))+'</div></div>'
+    (afterReading(i)?btn(asGuide(i),'讀後開啟 · 第 '+dayOf(cards[0][1][0])+' 日','guide-link'):companion?'<div class="piece-list">'+cards.map(([name],j)=>btn(asGuide(i,j),name,'pill')).join('')+'</div>':btn(asGuide(i),cards[0][5],'guide-link'))+'</div></div>'
   }).join('')
  }).join('')+'</div>'
 }
@@ -1618,10 +1643,10 @@ function bag(){
  const group=i=>rewards[i][4]?1:2
  const grid=n=>{
   const list=ids.filter(i=>!['leg','book'].includes(rewards[i][2])&&group(i)===n).sort((a,b)=>Math.max(...needed(rewards[a]).map(dayOf))-Math.max(...needed(rewards[b]).map(dayOf)))
-  return '<h3 class="top collection-heading">'+['','旅伴造型','歷史道具'][n]+'　'+list.filter(got).length+' / '+list.length+'</h3><div class="rewardgrid gap'+(n===1?' pal-grid':'')+'">'+list.map(i=>btn('gift:'+i,drawGift(i)+rewards[i][0]+'<small>'+(got(i)?'✓ 已收藏':'看小知識')+'</small>','collect paper '+(got(i)?'':'unfilled'))).join('')+'</div>'
+  return '<h3 class="top collection-heading">'+['','旅伴造型','歷史道具'][n]+'　'+list.filter(got).length+' / '+list.length+'</h3><div class="rewardgrid gap'+(n===1?' pal-grid':'')+'">'+list.map(i=>btn('gift:'+i,drawGift(i)+rewards[i][0]+'<small>'+(got(i)?'✓ 已收藏':afterReading(i)?'讀後開啟':'看小知識')+'</small>','collect paper '+(got(i)?'':'unfilled'))).join('')+'</div>'
  }
  let out=menu+row('<b>已收藏 '+state.prizes.filter(collectible).length+' 組</b>',btn('journey','前往旅程'))
- if(!cat||cat===1||cat===2)out+=btn('cat:4',icon('books')+'研讀小知識 · 未收藏也可閱讀','btn wide top')
+ if(!cat||cat===1||cat===2)out+=btn('cat:4',icon('books')+'研讀小知識 · 查看圖鑑','btn wide top')
  if(!cat||cat===3){
   out+='<section class="passport top">'+row('<h2>貓咪郵票與護照</h2>','<b>'+albumCount()+' / 66 卷</b>')+
   txt('讀齊一卷的主讀經文，郵票便會上色。段數不包括導論、專題和回顧。輕按郵票，查看護照章或補讀。','muted gap')+
@@ -1634,6 +1659,7 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
+ if(l.book==='以賽亞書'&&got(companionIds.troughcat))return companionIds.troughcat
  if(l.day>744&&!volume(l))return
  if(l.segment>=42)return companionIds[({'約伯記':'starcat','詩篇':'deercat','列王紀下':'oilcat','阿摩司書':'figcat','何西阿書':'lilycat','約拿書':'sailcat'})[l.book]]
  const kind=({'利未記':'priestcat','民數記':'scoutcat','申命記':'scrollcat','約書亞記':'horncat',
@@ -1854,7 +1880,18 @@ async function recent(id){
  }catch{}
 }
 const markAssets=['study/mark.json'],jamesAssets=['study/james.json'],psalmAssets=['study/psalms.json']
-const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6,11).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json'],...vols.slice(11,21).map(v=>['study/'+v.slug+'.json']),['study/psalms5.json'],...vols.slice(21).map(v=>['study/'+v.slug+'.json',...v.items.filter(l=>l.localImage).map(l=>'study/'+l.localImage)])]
+function stagedFiles(v){
+ const files=['study/'+v.slug+'.json']
+ for(const l of v.items){
+  if(l.localImage)files.push('study/'+l.localImage)
+  for(const [i,j] of topicsByLesson.get(l.id)||[]){
+   const [file]=exhibits[notesFor(i)[j][2]]
+   if(!file.includes('/'))files.push('study/'+file)
+  }
+ }
+ return [...new Set(files)]
+}
+const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6,11).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json'],...vols.slice(11,21).map(v=>['study/'+v.slug+'.json']),['study/psalms5.json'],...vols.slice(21).map(stagedFiles)]
 const bookLists=[items,markItems,jamesItems,psalmItems.slice(0,8),psalmItems.slice(8,15),...vols.slice(0,6).map(v=>v.code==='LEV'?v.items.slice(0,17):v.items),vols[2].items.slice(17),psalmItems.slice(15,27),...vols.slice(6,11).map(v=>v.items),psalmItems.slice(27,49),...vols.slice(11,21).map(v=>v.items),psalmItems.slice(49),...vols.slice(21).map(v=>v.items)]
 // Pinned copies from the previous release stored a full introduction inside
 // the first reading. Split it when offline, using the same keys as fresh packs.
@@ -2062,7 +2099,8 @@ async function init(){
   warning('未能載入部分書卷。現可閱讀本機已保留的篇章。')
  }
  loaded=true
- unlock()
+ const restored=unlock()
+ if(restored.some(i=>['troughcat','vinehook'].includes(rewards[i][2])))save(false)
  if(window.caches)try{
   const cache=await caches.open(cacheName)
   state.pinned=!!await cache.match(assets[0]);markPinned=!!await cache.match(markAssets[0]);jamesPinned=!!await cache.match(jamesAssets[0]);psalmPinned=!!await cache.match(psalmAssets[0]);for(let j=0;j<newPins.length;j++)newPins[j]=!!await cache.match(bookFiles[j+4][0])
