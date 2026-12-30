@@ -1641,7 +1641,18 @@ registerStudyExtras([
   "《中文標準譯本》寫「搖鈴鼓」，但從這件陶像看不出鼓邊有沒有金屬鈴片。小圖參考她手中薄薄的鼓框，把鼓轉過來，讓你看見鼓面。圓形是框鼓的一種做法，藍綠色的邊、花紋和兩旁的震動線由畫者設計。看這件塞浦路斯陶像，只能幫助我們想像持鼓的姿勢。",
   [["和修神版 · 賽 24:7–9，擊鼓之樂和彈琴之樂","https://www.bible.com/zh-TW/bible/2625/ISA.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["和修神版 · 賽 30:29–32，歌聲和「節奏」","https://www.bible.com/zh-TW/bible/2625/ISA.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 賽 30:29–32，「聲音」","https://www.bible.com/zh-TW/bible/40/ISA.30.CNV"],["中文標準譯本 · 賽 30:29–32，搖鈴鼓、彈豎琴","https://www.bible.com/zh-TW/bible/312/ISA.30.CSBT"],["OSHB · Isa.24.8 及 Isa.30.32，兩種樂器、單複數和字首的介詞","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["Brown–Driver–Briggs · תֹּף，鼓，H8596","https://biblehub.com/hebrew/8596.htm"],["Brown–Driver–Briggs · כִּנּוֹר，琴，H3658","https://biblehub.com/hebrew/3658.htm"],["Ogden 及 Sterk · A Handbook on Isaiah，24:8，三行詩的排法","https://tips.translation.bible/tip_verse/isa-248/"],["Ogden 及 Sterk · 同書 30:31，亞述聽見的聲音","https://tips.translation.bible/tip_verse/isa-3031/"],["Ogden 及 Sterk · 同書 30:32，節拍或歡慶的讀法。另見頁內 Human-made Things in the Bible 的框鼓條目","https://tips.translation.bible/tip_verse/isa-3032/"],["NET · 賽 30:32，樂器前的「伴着」","https://www.biblegateway.com/passage/?search=Isaiah+30&version=NET"],["The Met · 持鼓女子陶像原圖，74.51.1678","https://images.metmuseum.org/CRDImages/gr/web-large/DP101732.jpg"],["The Met · 公有領域圖像的開放使用","https://www.metmuseum.org/policies/image-resources"],["CC0 1.0 · 使用條款","https://creativecommons.org/publicdomain/zero/1.0/"]]]
 ])
-const postReadingKinds=new Set(['troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum'])
+// Append after the Isaiah drum so existing journal IDs stay unchanged.
+palDescriptions.palmscat="藍灰色的俄羅斯藍貓穿淡黃綠邊闊袖袍，跪在方臺上，仰起臉，兩隻前掌向上攤開"
+exhibits.chrPalms=["chronicles2-palms.jpg","Jan Luyken《所羅門獻殿》，1700 年，蝕刻試印。往畫面右邊找跪在高臺上的王，再看左下角俯伏的人。畫家讓我們一眼看見兩種姿勢。經文先後在甚麼時候寫到它們？","Rijksmuseum · RP-P-OB-44.906 · Jan Luyken · 公有領域","https://www.rijksmuseum.nl/en/collection/object/Inwijding-van-de-tempel-van-Salomo--6f61611a125ea1efadb36f938b30f8c4"]
+registerStudyExtras([
+ ["palmscat","舉手旅伴",[10797,10798],"chrPalms","歷代志下 6:12–13","2CH/6","手向天，臉向地",
+  "王的手朝哪裏伸？眾人俯伏的時候，臉又向着哪裏？",
+  "獻殿時，所羅門在全會眾面前跪下，雙手向天。原文 הַשָּׁמַיְמָה（haššāmaymâ）末了的 ה，說明手向哪裏伸。等到王禱告完畢，眾人看見火降下來，便在石板地俯伏。和修一個「俯伏」，原文還說到臉朝哪裏。אַרְצָה（ʾarṣâ），向着地，也有同一個指方向的字尾。王的手向上，眾人的臉向下，他們敬拜的是同一位主。",
+  "再讀七章 3、6 節。剛才俯伏的人，聽見祭司吹號時是甚麼姿勢？在兩節裏找找，哪一句關於主慈愛的話又出現了？",
+  "六章 13 節的銅臺有多長就有多寬。旅伴也跪在方臺上，露出兩個小肉墊，提醒我們「舉手」也可以譯作「張開雙手」。下圖是後來畫家想像的場面。藍灰毛色、綠腰帶、袖口和矮矮的臺座都是插畫設計，沒有依照古人衣飾或銅臺比例復原。",
+  [["和修神版 · 代下 6:12–13","https://www.bible.com/zh-TW/bible/2625/2CH.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 代下 6:13，張開雙手","https://www.bible.com/zh-TW/bible/40/2CH.6.CNV"],["和修神版 · 代下 7:1–6","https://www.bible.com/zh-TW/bible/2625/2CH.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["中文標準譯本 · 代下 7:3，臉伏於地","https://www.bible.com/zh-TW/bible/312/2CH.7.CSBT"],["OSHB · 2Chr.6.13、7.3，兩處 Sd","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml"],["Open Scriptures · Suffix types，方向字尾","https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html"],["Omanson、Ellington · 代下 6:13，臺上的王","https://tips.translation.bible/tip_verse/2chr-613/"],["Omanson、Ellington · 代下 7:3，臉、地與鋪石","https://tips.translation.bible/tip_verse/2chr-73/"],["Rijksmuseum · Inwijding van de tempel van Salomo，作品與權利","https://www.rijksmuseum.nl/en/collection/object/Inwijding-van-de-tempel-van-Salomo--6f61611a125ea1efadb36f938b30f8c4"],["Rijksmuseum · RP-P-OB-44.906，館藏原圖","https://iiif.micr.io/pDrRR/full/960,/0/default.jpg"]]]
+])
+const postReadingKinds=new Set(['troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -1672,6 +1683,7 @@ function knowledge(i,j=0,present=modal){
   crown:['列王紀上 11:5','1KI/11'],
   ark:['出埃及記 40:20–21','EXO/40'],shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
   oilcat:['列王紀下 8:1–6','2KI/8'],pledgecoat:['出埃及記 22:26–27','EXO/22'],figcat:['阿摩司書 7:14–15','AMO/7'],
+  palmscat:['歷代志下 7:3、6','2CH/7'],
   framedrum:['以賽亞書 30:29–32','ISA/30'],
   brickmould:['那鴻書 3:15','NAM/3'],
   surveyorcat:['彌迦書 2:2','MIC/2'],scantephah:['彌迦書 6:11','MIC/6'],
@@ -1745,6 +1757,7 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
+ if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
  if(l.book==='彌迦書'&&got(companionIds.surveyorcat))return companionIds.surveyorcat
  if(l.book==='以賽亞書'&&got(companionIds.troughcat))return companionIds.troughcat
  if(l.day>744&&!volume(l))return

@@ -228657,6 +228657,805 @@
       "meditation": "9、13 看不見與聽得見，11、14 預備好仍須停下。抄 13 讚詞。",
       "faith": "敬拜與神同在，不能把禮儀當作引發顯現的條件，不能站立供職也沒有說眾人倒地。",
       "range": "5"
+    },
+    "10797": {
+      "id": 10797,
+      "book": "歷代志下",
+      "day": 810,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אֶת־הָאָדָם",
+          "ʾeṯ-hāʾāḏām",
+          "與世人",
+          "代下 6:18",
+          "אֶת 在這裏是「與」的意思，後面接一個有定冠詞的陽性單數名詞，泛指人類。所羅門問起神與人同住。第 30 節說起惟有神知道的事，又出現 הָאָדָם，這次前面加了「子孫」，合起來仍是說世人。第 36 節換成不帶冠詞的 אָדָם，說的是沒有一個人不犯罪。[11][15][29][35][36][37]"
+        ],
+        [
+          "יֵדְעוּ … יָדַעְתָּ",
+          "yēḏəʿû … yāḏaʿtā",
+          "他們知道，祢知道",
+          "代下 6:29–30、33",
+          "同一個動詞，先用基本式（Qal）第三人稱陽性複數未完成式，說眾人各自知道自己的痛苦。第 30 節末換成第二人稱陽性單數完成式，向神說「祢知道」。這個表示認識的動詞，完成式也可指現在的情況。到第 33 節，第一個詞形又出現了。這次，誰會知道甚麼？[11][12][23][25][35][38]"
+        ],
+        [
+          "חָטָאנוּ הֶעֱוִינוּ וְרָשָׁעְנוּ",
+          "ḥāṭāʾnû heʿĕwînû wərāšāʿnû",
+          "我們犯了罪，行事不正，做了惡事",
+          "代下 6:37",
+          "三個完成式都用第一人稱複數。頭尾用基本式（Qal），中間用使役式（Hiphil），在這裏指自己行得乖謬。讀最後的音節 nû，三次都聽得到「我們」。第 36 節王說人人都犯罪，到了第 37 節，流亡的人把自己也說了進去。[1][5][6][11][30][35][39][40][41]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜歷代志下 6，全章及 28 節旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜代下 5:7–14，約櫃、石版和雲彩",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:1，幽暗與雲彩",
+          "https://tips.translation.bible/tip_verse/2chr-61/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:2，殿宇與居所",
+          "https://tips.translation.bible/tip_verse/2chr-62/",
+          "翻譯手冊"
+        ],
+        [
+          "中文標準譯本｜歷代志下 6，全章及 13、24、42 節旁註",
+          "https://www.bible.com/zh-TW/bible/312/2CH.6.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜歷代志下 6，全章，尤其 36 節網頁旁註",
+          "https://www.bible.com/zh-TW/bible/40/2CH.6.CNV",
+          "繁體經文"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:5，揀選城與領袖",
+          "https://tips.translation.bible/tip_verse/2chr-65/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:6，耶路撒冷與大衛",
+          "https://tips.translation.bible/tip_verse/2chr-66/",
+          "翻譯手冊"
+        ],
+        [
+          "USCCB｜2 Chronicles 6，6、13 節註，耶路撒冷和大衛、銅臺",
+          "https://bible.usccb.org/bible/2chronicles/6",
+          "經文背景"
+        ],
+        [
+          "和合本修訂版・神版｜代上 17:10–14，誰建殿，誰建立王位",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Chr.6 全章，另核 2:5、5:13–14、6:26–40、7:1–22",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜2 Chronicles 6，翻譯、文本及研讀註，特別是 16、18、21、28–30、32–33、37–42 節",
+          "https://www.biblegateway.com/passage/?search=2%20Chronicles%206&version=NET",
+          "釋經與文本"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:13，第 13 節補述銅臺和王的動作",
+          "https://tips.translation.bible/tip_verse/2chr-613/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜代下 2:6、17，天不能容納，寄居的工人",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:18，反問、世人與居住",
+          "https://tips.translation.bible/tip_verse/2chr-618/",
+          "翻譯手冊"
+        ],
+        [
+          "Joshua E. Williams｜Creation in Chronicles，Southeastern Theological Review 10.2（2019）頁 91–94，天、殿和神所留意的禱告",
+          "https://www.sebts.edu/wp-content/uploads/2023/06/STR10_2-Joshua_Williams.pdf",
+          "福音派研究"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:20，向此處禱告",
+          "https://tips.translation.bible/tip_verse/2chr-620/",
+          "翻譯手冊"
+        ],
+        [
+          "The Met｜Relief fragment of an Asiatic raising his hands in adoration，12.182.40，館題、年代、材料和傳出土地",
+          "https://www.metmuseum.org/art/collection/search/548441",
+          "館藏原頁"
+        ],
+        [
+          "The Met｜picture18.jpg，石灰岩浮雕殘片、手勢與殘缺部分",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/picture18.jpg",
+          "館藏展示圖"
+        ],
+        [
+          "Cambridge Bible for Schools and Colleges｜2 Chronicles 6，1–2、12–42 節分段、18 節古譯及詩 132",
+          "https://biblehub.com/commentaries/cambridge/2_chronicles/6.htm",
+          "歷史註釋"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:22，鄰舍要求起誓",
+          "https://tips.translation.bible/tip_verse/2chr-622/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:26，不下雨和離開罪",
+          "https://tips.translation.bible/tip_verse/2chr-626/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:29，個人、全體和各自的困苦",
+          "https://tips.translation.bible/tip_verse/2chr-629/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:32，遠客和寄居者、單複數",
+          "https://tips.translation.bible/tip_verse/2chr-632/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:33，垂聽和萬民認識神的名",
+          "https://tips.translation.bible/tip_verse/2chr-633/",
+          "翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָכְרִי，外國的、外邦人，Bible Hub H5237",
+          "https://biblehub.com/hebrew/5237.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:34，奉差遣出戰的方向",
+          "https://tips.translation.bible/tip_verse/2chr-634/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:35，為出征者伸張正義",
+          "https://tips.translation.bible/tip_verse/2chr-635/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:36，沒有人不犯罪",
+          "https://tips.translation.bible/tip_verse/2chr-636/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 6:37，被擄者的引語和回轉",
+          "https://tips.translation.bible/tip_verse/2chr-637/",
+          "翻譯手冊"
+        ],
+        [
+          "Sunwoo Hwang｜The Hope for the Restoration of the Davidic Kingdom in the Light of the Davidic Covenant in Chronicles，愛丁堡大學博士論文，2011，頁 136–141，詩 132 與「大衛的慈愛」兩種讀法",
+          "https://era.ed.ac.uk/server/api/core/bitstreams/ca325bca-494c-428f-83ea-1e3d621a85c9/content",
+          "學術研究"
+        ],
+        [
+          "The Met Collection API｜548441，館號、Rogers Fund, 1912、物件記錄及公有領域標記",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/548441",
+          "館藏記錄"
+        ],
+        [
+          "The Met｜Image and Data Resources，Open Access 公有領域圖像使用政策",
+          "https://www.metmuseum.org/policies/image-resources",
+          "使用條款"
+        ],
+        [
+          "Creative Commons｜CC0 1.0，公眾領域貢獻宣告",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "使用條款"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，動詞詞幹、人稱、詞性和字尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜אֵת，與、和，Bible Hub H854",
+          "https://biblehub.com/hebrew/854.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אָדָם，人、人類，Bible Hub H120",
+          "https://biblehub.com/hebrew/120.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָדַע，知道、認識，Bible Hub H3045",
+          "https://biblehub.com/hebrew/3045.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָטָא，犯罪，Bible Hub H2398",
+          "https://biblehub.com/hebrew/2398.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָוָה，行事乖僻，Bible Hub H5753",
+          "https://biblehub.com/hebrew/5753.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָשַׁע，作惡，Bible Hub H7561",
+          "https://biblehub.com/hebrew/7561.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חֶסֶד，忠誠與慈愛，Bible Hub H2617",
+          "https://biblehub.com/hebrew/2617.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 132:8–16，安歇、寶座和祭司的衣服",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.132.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Ps.132.8–10、16，祭司披上公義、救恩及受膏者",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜尼 1:1、4–9，尼希米在書珊城的禱告",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王上 8:22–27、46–54，地上居住、被擄者和禱告結尾",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜1Kgs.8.27，與代下 6:18 對照",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Kgs.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Lancelot C. L. Brenton｜Septuagint Translation，1 Kings 8:27，古希臘譯本的英譯保留「與人」",
+          "https://biblehub.com/sep/1_kings/8.htm",
+          "古譯對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "6:18",
+          "question": "問題裏有哪些人？",
+          "phrases": [
+            "會**與人**同住在地上嗎",
+            "果真**與世人**同住在地上嗎",
+            "真的要**和人**住在地上嗎"
+          ],
+          "explanation": "把三譯的「人」讀重一點。第 2 節王說建殿給神居住，第 18 節除了問神怎會住在地上，還問祂怎會和這地上的人同住。人要怎樣跟祂說話？下一節就聽見王求神俯聽。[1][5][6][11][15]"
+        },
+        {
+          "ref": "6:21",
+          "question": "兩邊都說到地方，方向一樣嗎？",
+          "phrases": [
+            "願你**從天上的居所**垂聽",
+            "求你**從天上你的居所**垂聽",
+            "求你**從天上，從你的居所**垂聽"
+          ],
+          "explanation": "新譯本把兩個「從」都讀出來。原文先說「從你的居所」，再說「從天上」。這一節剛剛才提到人向着「這地方」禱告。留意所羅門怎樣分清，人在何處求，主從何處聽。[1][5][6][11][12][16]"
+        },
+        {
+          "ref": "6:29",
+          "question": "身在同一場災難裏，誰知道痛的是哪裏？",
+          "phrases": [
+            "因**深感**自己的憂傷和痛苦",
+            "**自覺**災禍困苦",
+            "**自知**自己的災禍和痛苦"
+          ],
+          "explanation": "「深感」讓我們稍稍停在受苦人的處境裏。「自知」讓我們預備好再讀一個「知道」。到了下一節，誰才知道每個人的心？[1][5][6][11][12][23][38]"
+        },
+        {
+          "ref": "6:32",
+          "question": "哪些人也在王的禱告裏？",
+          "phrases": [
+            "那些不屬於你子民以色列的**外邦人**",
+            "不屬你百姓以色列的**外邦人**",
+            "在你的子民以色列以外的**外族人**"
+          ],
+          "explanation": "原文先用單數的「外邦人」和「他來」，到本節末卻用複數的「他們來」和「他們禱告」。中文標準譯本一開始就說「那些」，讓人想到有許多這樣的訪客。[1][5][6][11][24][26][35]"
+        },
+        {
+          "ref": "6:35",
+          "question": "出征的人盼望怎樣的幫助？",
+          "phrases": [
+            "聽取他們的**申訴**",
+            "為他們**伸張正義**",
+            "使他們**得勝**"
+          ],
+          "explanation": "新譯本把軍隊得勝寫成這件事的結果。中文標準譯本和和修讓我們聽到有人向審判者申訴。若把「得勝」換到第 39 節被擄的人身上，會讀出甚麼困難？[1][5][6][11][12][28]"
+        },
+        {
+          "ref": "6:39",
+          "question": "被擄的人又要怎樣的幫助？",
+          "phrases": [
+            "聽取他們的**申訴**，赦免",
+            "為他們**伸張正義**，赦免",
+            "為他們**伸冤**，赦免"
+          ],
+          "explanation": "第 35、39 節這一句希伯來文完全相同。這次新譯本用了「伸冤」，把我們帶回需要公道的人身邊。王緊接着為他們求赦免，兩件事可以一同求。[1][5][6][11][12][28]"
+        },
+        {
+          "ref": "6:42",
+          "question": "最後，王請上主記住誰的慈愛？",
+          "phrases": [
+            "你**對僕人大衛**的慈愛",
+            "**向你僕人大衛**所施的慈愛",
+            "你**向你僕人大衛**所施的慈愛"
+          ],
+          "explanation": "三個正文都讀成神對大衛的慈愛。中文標準譯本旁註卻還有「你僕人大衛的忠誠」。回讀第 14–16 節，誰守約施慈愛？誰曾走在上主面前？兩個讀法，各有可以接上去的地方。[1][5][6][11][31][42]"
+        }
+      ],
+      "passage": "歷代志下 6",
+      "focus": [
+        "6:18",
+        "6:21",
+        "6:29",
+        "6:32",
+        "6:35",
+        "6:39",
+        "6:42"
+      ],
+      "images": [
+        [
+          "chronicles2-hands.jpg",
+          "淺褐色浮雕上，一名長髮男子側臉向右，手臂向前伸出，屈肘舉高手掌，指尖附近的石面已殘缺。",
+          "舉手的人｜埃及第十九王朝，約主前 1290–1224 年",
+          "The Met · 12.182.40 · Rogers Fund, 1912 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/548441",
+          "沿着這個人的肩膊看到手指，石頭在上方就斷了。手前還有誰？只看這塊殘片，很難知道。這塊石灰岩高 48.3 厘米，相傳來自尼羅河三角洲東部的胡爾貝特。館方把人物辨作來自亞洲、舉手敬拜的人。這是古埃及的雕刻，我們不知道他口裏說甚麼，更不能認定他敬拜的是耶和華。回看第 29–30 節，所羅門知道一個受苦的人會伸手，他把哪一件事留給上主？[1][18][19][23][32][33][34]"
+        ]
+      ],
+      "devotionalLength": 272,
+      "themes": [
+        "殿與居所",
+        "知道人心的神",
+        "外邦人的禱告",
+        "遠地歸向",
+        "向大衛的慈愛"
+      ],
+      "history": [
+        "銅臺與壇。The Met 12.182.40，較早埃及舉手男子浮雕，手勢不能辨明禱告對象。"
+      ],
+      "arguments": [
+        "轉身祝福與舉手的方向，2、18–21 人向殿、神從天聽。七個處境各求甚麼。",
+        "32–39 來到與仍在遠地的人，三次我們。40–42 從天垂聽、安歇、大衛。"
+      ],
+      "connections": [
+        "580–582 王上 8–9，詩 132 祭司衣服，尼 1。805、807、809 和 811，明天再聽眼目和耳朵。"
+      ],
+      "debates": [
+        "18 與人及古希臘本。29 痛苦與認罪。35、39 同一句如何伸張正義。42 慈愛方向及受膏者單複數。"
+      ],
+      "applications": [
+        "周刊代禱名單和私隱。"
+      ],
+      "studyFocus": "29–33 五次 ידע，受災各人知道自己的困苦，獨神知人心，地上萬民因遠客禱告認識祂。",
+      "meditation": "21、23、27 分清求甚麼。32–33 代求界線與 29–30 實行。",
+      "faith": "聖殿不能限制主。第 33 節是祈求。不可把病痛說成某件錯事的結果。",
+      "range": "6"
+    },
+    "10798": {
+      "id": 10798,
+      "book": "歷代志下",
+      "day": 811,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְיָשֻׁבוּ … תְּשׁוּבוּן",
+          "wəyāšûḇû … təšûḇûn",
+          "他們轉離，你們轉去",
+          "代下 7:14、19",
+          "同一個字根 שׁוּב（šûḇ），兩次都是基本式（Qal）未完成式。第 14 節用第三人稱陽性複數，後面有「從他們惡的道路」。第 19 節換成第二人稱陽性複數，還把代詞 אַתֶּם（ʾattem，你們）也寫出來。這次要再往下看「離棄」和「事奉」，才知道他們轉往哪裏。[1][6][7][14][29][30][37]"
+        ],
+        [
+          "וְאֶרְפָּא אֶת־אַרְצָם",
+          "wəʾerpāʾ ʾeṯ-ʾarṣām",
+          "我必醫治他們的地",
+          "代下 7:14",
+          "動詞 רָפָא（rāp̄āʾ，醫治）用基本式（Qal）第一人稱單數未完成式，與「垂聽」、「赦免」並列。這裏明說醫治的對象是土地，「他們的」是名詞後的複數字尾。第 13 節從天不下雨說起。到第 14 節，蒙赦免的人還要在這塊地上生活。[1][14][20][24][37][38][39]"
+        ],
+        [
+          "אַדְמָתִי",
+          "ʾaḏmāṯî",
+          "我的土地",
+          "代下 7:20",
+          "這是陰性單數名詞 אֲדָמָה（ʾăḏāmāh，土地），帶着第一人稱單數字尾「我的」。第 14 節「他們的地」用另一個名詞 אֶרֶץ（ʾereṣ，地）。兩個名詞本身都可以指土地。這裏最值得聽清楚的，是誰說「我的」，又說自己把地賜給了誰。[14][31][37][39][40]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜歷代志下 7，全章",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜代下 6:18、26–33、40–42，容納、雨水、蟲災、眼和耳",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:1，禱告完畢、天降火",
+          "https://tips.translation.bible/tip_verse/2chr-71/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜代下 5:13–14，同聲讚美、雲彩和祭司",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:2，祭司不能進殿",
+          "https://tips.translation.bible/tip_verse/2chr-72/",
+          "翻譯手冊"
+        ],
+        [
+          "中文標準譯本｜歷代志下 7，全章及 10 節旁註",
+          "https://www.bible.com/zh-TW/bible/312/2CH.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜歷代志下 7，全章",
+          "https://www.bible.com/zh-TW/bible/40/2CH.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "Cambridge Bible for Schools and Colleges｜2 Chronicles 7，1–10 節火與節期、11–22 節顯現及警告",
+          "https://biblehub.com/commentaries/cambridge/2_chronicles/7.htm",
+          "歷史註釋"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:3，所見和感謝",
+          "https://tips.translation.bible/tip_verse/2chr-73/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜代上 21:25–27，大衛築壇求告，火從天降",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Wikimedia Commons｜The terrible plague of locusts in Palestine, March–June 1915，Close-up of same tree, showing the locusts feasting，Matson Collection，matpc.01903，原片說明及權利記錄",
+          "https://commons.wikimedia.org/wiki/File%3AThe_terrible_plague_of_locusts_in_Palestine%2C_March-June_1915._Close-up_of_same_tree%2C_showing_the_locusts_feasting._LOC_matpc.01903.jpg",
+          "照片檔案"
+        ],
+        [
+          "Library of Congress，Prints & Photographs Division｜LC-DIG-matpc-01903，原館黑白雙幅影像，1024 × 750 像素",
+          "https://tile.loc.gov/storage-services/service/pnp/matpc/01900/01903v.jpg",
+          "館藏展示圖"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:5，牲畜、奉獻禮與平安祭",
+          "https://tips.translation.bible/tip_verse/2chr-75/",
+          "翻譯手冊"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Chr.7 全章，另核 2:5、5:13–14、6:26–40、7:1–22",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Brown–Driver–Briggs｜כּוּל，容納，Bible Hub H3557",
+          "https://biblehub.com/hebrew/3557.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:8，節期與地域",
+          "https://tips.translation.bible/tip_verse/2chr-78/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:9，兩個七日和第八日",
+          "https://tips.translation.bible/tip_verse/2chr-79/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:10，遣散日期和帳棚",
+          "https://tips.translation.bible/tip_verse/2chr-710/",
+          "翻譯手冊"
+        ],
+        [
+          "USCCB｜2 Chronicles 7，9–10 節曆法註與 1–3 節經文旁參",
+          "https://bible.usccb.org/bible/2chronicles/7",
+          "經文背景"
+        ],
+        [
+          "NET Bible｜2 Chronicles 7，翻譯、文本及研讀註，特別是 8–10、13–22 節",
+          "https://www.biblegateway.com/passage/?search=2%20Chronicles%207&version=NET",
+          "釋經與文本"
+        ],
+        [
+          "和合本修訂版・神版｜王上 9:1–9，殿和王宮、顯現與王位的條件",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:12，聽了禱告、選擇獻祭的地方",
+          "https://tips.translation.bible/tip_verse/2chr-712/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:13，不下雨與蝗災的假設",
+          "https://tips.translation.bible/tip_verse/2chr-713/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:14，子民的四個動作與土地的復原",
+          "https://tips.translation.bible/tip_verse/2chr-714/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:15，現在、睜眼與側耳",
+          "https://tips.translation.bible/tip_verse/2chr-715/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:16，揀選與分別為聖",
+          "https://tips.translation.bible/tip_verse/2chr-716/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:17，單數的「你」及條件句",
+          "https://tips.translation.bible/tip_verse/2chr-717/",
+          "翻譯手冊"
+        ],
+        [
+          "Sunwoo Hwang｜The Hope for the Restoration of the Davidic Kingdom in the Light of the Davidic Covenant in Chronicles，愛丁堡大學博士論文，2011，頁 145–149，代下 7:17–18 與王上 9:4–5 及雙關的可能",
+          "https://era.ed.ac.uk/server/api/core/bitstreams/ca325bca-494c-428f-83ea-1e3d621a85c9/content",
+          "學術研究"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:19，複數的「你們」和離棄",
+          "https://tips.translation.bible/tip_verse/2chr-719/",
+          "翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜שׁוּב，轉向與轉離，Bible Hub H7725",
+          "https://biblehub.com/hebrew/7725.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:20，「他們」、「我的地」及殿的結局",
+          "https://tips.translation.bible/tip_verse/2chr-720/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:21，高大和荒堆兩種讀法",
+          "https://tips.translation.bible/tip_verse/2chr-721/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 7:22，回應過路人的話",
+          "https://tips.translation.bible/tip_verse/2chr-722/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜代下 8:1，兩項工程的年數",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Library of Congress｜G. Eric and Edith Matson Photograph Collection，Rights and Restrictions Information，發表、署名與彩色幻燈片的例外",
+          "https://wwws.loc.gov/rr/print/res/258_mats.html",
+          "使用條款"
+        ],
+        [
+          "Library of Congress｜The American Colony in Jerusalem，The Locust Plague，1915 年攝影工作、農作與糧食損害",
+          "https://www.loc.gov/exhibits/americancolony/amcolony-locust.html",
+          "照片歷史背景"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，動詞詞幹、人稱、詞性和字尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָפָא，醫治、復原，Bible Hub H7495",
+          "https://biblehub.com/hebrew/7495.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אֶרֶץ，土地、地區，Bible Hub H776",
+          "https://biblehub.com/hebrew/776.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אֲדָמָה，土壤、土地，Bible Hub H127",
+          "https://biblehub.com/hebrew/127.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָגָב，蝗蟲或蚱蜢，Bible Hub H2284",
+          "https://biblehub.com/hebrew/2284.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּנִים，臉與面前，Bible Hub H6440",
+          "https://biblehub.com/hebrew/6440.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜利 26:14–20、40–45，土地、悔改與記念立約",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王上 8:63–66，平安祭和遣散日期",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 9:22–24，榮光與祭壇上的火",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 23:33–36，七月住棚節與第八日",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Brown–Driver–Briggs｜כָּרַת，立約、剪除，Bible Hub H3772",
+          "https://biblehub.com/hebrew/3772.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מָשַׁל，治理，Bible Hub H4910",
+          "https://biblehub.com/hebrew/4910.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מָשָׁל，俗諺、笑柄，Bible Hub H4912",
+          "https://biblehub.com/hebrew/4912.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Lian Mung｜“I Will Heal Their Land”，Spiritus 4.2（2019），原刊公開摘要，7:13–16 中土地復原與全卷悔改、復興的關係",
+          "https://digitalshowcase.oru.edu/spiritus/vol4/iss2/8/",
+          "研究摘要"
+        ],
+        [
+          "Steve Bateman｜How to Apply 2 Chronicles 7:14，The Gospel Coalition，2024 年 7 月 4 日，第 1、2 節，所羅門的約境和教會的悔改",
+          "https://www.thegospelcoalition.org/article/god-promise-bless-america/",
+          "福音派釋經"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:10",
+          "question": "人離開節期的會場，回到哪裏？",
+          "phrases": [
+            "回自己的**帳篷**",
+            "回自己的**帳棚**",
+            "遣散眾民**回家**"
+          ],
+          "explanation": "中文標準譯本的旁註也列出「家」。原文說各回自己的帳棚，是離開大會各自歸家的說法。接下去，王要聽見跟家家戶戶都有關的事。[1][6][7][14][18]"
+        },
+        {
+          "ref": "7:13",
+          "question": "蝗蟲吞吃了甚麼？",
+          "phrases": [
+            "吩咐蚱蜢吞吃**這地**",
+            "使蝗蟲吃**這地的出產**",
+            "吩咐蝗蟲吞吃**這地的土產**"
+          ],
+          "explanation": "原文直接說「吃這地」。想起照片裏給啃掉了一部分的樹葉，便懂得和修和新譯本為甚麼把地裏長出來的東西也說出來。「這地」緊接着就成了需要醫治的地方。[1][6][7][12][14][20][23][41]"
+        },
+        {
+          "ref": "7:14",
+          "question": "誰才是要先轉身的人？",
+          "phrases": [
+            "轉離**自己邪惡的道路**",
+            "轉離**他們的惡行**",
+            "轉離**他們的惡行**"
+          ],
+          "explanation": "原文寫「從他們惡的道路」。中文標準譯本保留了腳下的路，另兩譯讓我們看見這條路是人一直在做的事。回頭找那四個動作共同的主語，看看需要回轉的是哪些人。[1][6][7][14][24][30]"
+        },
+        {
+          "ref": "7:15",
+          "question": "眼和耳是誰的？",
+          "phrases": [
+            "現在我必**眼睛睜開**，側耳聽",
+            "我必**睜眼看**，側耳聽",
+            "現在**我的眼睛**必張開，我的耳朵必垂聽"
+          ],
+          "explanation": "和修讓我們一口氣讀出兩個動作。新譯本把原文的「我的」說了兩次。第 6 章 40 節王禱告的原文說「你的眼」、「你的耳」。把兩句連起來讀，就知道上主在回答哪一項祈求。[1][2][6][7][14][20][25]"
+        },
+        {
+          "ref": "7:19",
+          "question": "從哪裏轉開？",
+          "phrases": [
+            "但如果**你們轉離**",
+            "倘若**你們轉去**",
+            "可是，如果**你們轉離我**"
+          ],
+          "explanation": "新譯本補出離開的那一位。希伯來文先說「你們轉去」，沒有緊接着寫「我」。到了第 22 節，誰是他們所離棄的，已經說得明明白白。[1][6][7][14][29][33]"
+        },
+        {
+          "ref": "7:20",
+          "question": "誰賜地，誰給拔了出來？",
+          "phrases": [
+            "把**以色列人**從我所賜給他們的土地上拔出來",
+            "把**以色列人**從我賜給他們的地上連根拔起",
+            "把**以色列人**從我賜給他們的土地上拔出來"
+          ],
+          "explanation": "三譯都說明給拔起來的是以色列人。原文在這裏從直接稱呼「你們」轉為說「他們」。還有一個很短的「我的」，藏在「土地」這個字的末尾。[1][6][7][14][20][31][40]"
+        },
+        {
+          "ref": "7:21",
+          "question": "誰在回望這座殿？",
+          "phrases": [
+            "這**曾經至高**的殿宇",
+            "這殿**雖然崇高**",
+            "這殿**雖然高大**"
+          ],
+          "explanation": "後兩譯讓我們站在今天，抬頭看高大的殿。第一譯卻好像已經站在路人那邊，回望這殿曾經有多尊貴。第 21 節給我們聽見的，是將來經過的人會問的話。[1][6][7][14][20][32]"
+        }
+      ],
+      "passage": "歷代志下 7",
+      "focus": [
+        "7:10",
+        "7:13",
+        "7:14",
+        "7:15",
+        "7:19",
+        "7:20",
+        "7:21"
+      ],
+      "images": [
+        [
+          "chronicles2-locusts.jpg",
+          "黑白照片並排兩幅相近的樹梢近景，枝頭仍有闊葉，也有只剩葉脈和碎葉的部分。",
+          "蝗群取食時的樹梢｜巴勒斯坦，1915 年 3 至 6 月",
+          "Library of Congress, Prints & Photographs Division · G. Eric and Edith Matson Photograph Collection · LC-DIG-matpc-01903 · 館方未列已知發表限制",
+          "https://commons.wikimedia.org/wiki/File%3AThe_terrible_plague_of_locusts_in_Palestine%2C_March-June_1915._Close-up_of_same_tree%2C_showing_the_locusts_feasting._LOC_matpc.01903.jpg",
+          "先看左下的葉子，再看最上面的枝梢。這兩幅畫面很相似，連斜伸出去的樹枝都對得上。這張底片留下的是蝗群取食的近景，左右兩幅並非受災前後的對照。1915 年巴勒斯坦一帶發生蝗災，耶路撒冷的美國僑民社群受託拍下災情。當時糧食供應已經緊張，田間再受侵害，人靠甚麼過日子？借這張近代照片讀第 13 節的「這地的出產」，請勿拿所羅門聽見的話去判斷照片中那場災害的成因。[1][11][12][35][36]"
+        ]
+      ],
+      "devotionalLength": 292,
+      "themes": [
+        "榮光與火",
+        "求與答",
+        "轉離惡道",
+        "土地與聖殿",
+        "王所行的"
+      ],
+      "history": [
+        "獻壇與守節。美國國會圖書館 LC-DIG-matpc-01903，1915 年蝗災，雙幅同景。"
+      ],
+      "arguments": [
+        "1–10 全民看見與稱謝。11、16 王心與主心。",
+        "14、19 往兩個方向轉。17 單數的你、19 你們、20 他們。21–22 在場與經過。"
+      ],
+      "connections": [
+        "代上 21、利 9、23、26，王上 8–9 及 582。809–810 和 812，14、19 兩方向留 814、817 及 842。"
+      ],
+      "debates": [
+        "銅壇和天都容不下。七日與第八日，遣散之日有別。18、20 可能諧音，20 誰成笑柄，21 崇高或廢墟。"
+      ],
+      "applications": [
+        "陪孩子禱告以後派試卷，停止比較。"
+      ],
+      "studyFocus": "13–14、20 從他們的地到我的地，14、17、19、20 面，捨棄的是殿，被拔起的是人。",
+      "meditation": "11–17 工程結束與王的腳步。14、19 回轉。14 四個動作。",
+      "faith": "分清以色列的地與今日教會的悔改，不以禱告換災害終止，不責怪災民。",
+      "range": "7"
     }
   },
   "canonical": {
