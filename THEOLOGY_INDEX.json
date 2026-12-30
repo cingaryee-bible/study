@@ -236743,6 +236743,773 @@
       "meditation": "根據 3、13、14–17 節的目光與動作回答，不用先讀第二章。",
       "faith": "上主興起迦勒底人，亦追究崇拜自己力量的人。不可把我們不死讀成個人保命。",
       "range": "1"
+    },
+    "10816": {
+      "id": 10816,
+      "book": "哈巴谷書",
+      "day": 829,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "חַכֵּה־לוֹ",
+          "ḥakkēh-lô",
+          "要等候它",
+          "哈 2:3",
+          "這是一個給單數「你」的吩咐。第 2、3 節都提到「異象」，和修本譯作「默示」。這個詞，原文是陽性單數，末尾那個「它」可以接回這個名詞。還沒到所定的日子，先知要等候這異象實現。[1][2][3][4][5][6][17]"
+        ],
+        [
+          "בֶּאֱמוּנָתוֹ",
+          "beʾĕmûnāṯô",
+          "因他的信",
+          "哈 2:4",
+          "開頭的介詞可譯作「因」，末尾有一個「他的」。中間的名詞可以說一個人堅定、可靠。和修本正文用「信」，註腳也保留了「信實」的讀法。這個人在惡人包圍之中，依然信靠那位向他說話的上主。[2][4][5][7][14][18][26]"
+        ],
+        [
+          "הוֹי",
+          "hôy",
+          "禍哉",
+          "哈 2:6、9、12、15、19",
+          "這聲感嘆把眾人的嘲諷一句句唱下去。頭四次都出現在三節一段的開頭。最後一次，先問了偶像有何益處，才向喚醒木石的人喊出來。[1][2][3][4][7][20]"
+        ],
+        [
+          "הַס",
+          "has",
+          "肅靜",
+          "哈 2:20，番 1:7",
+          "這聲叫人安靜的感嘆，西番雅放在上主的日子臨近之前。這裏先說耶和華在祂的聖殿，接着發出這一聲，直到最後兩個字，才說明要安靜的是誰。全地。[2][4][5][25][28][34]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜哈巴谷書第 2 章",
+          "https://www.bible.com/zh-TW/bible/312/HAB.2.CSBT",
+          "繁體經文及旁註"
+        ],
+        [
+          "和合本修訂版・神版｜哈巴谷書第 2 章",
+          "https://www.bible.com/zh-TW/bible/2625/HAB.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文及旁註"
+        ],
+        [
+          "新譯本｜哈巴谷書第 2 章",
+          "https://www.bible.com/zh-TW/bible/40/HAB.2.CNV",
+          "繁體經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜哈巴谷書 1:1–4、6、9、13–17，2:1–20，3:1",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hab.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，動詞、人稱、代詞後綴",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文詞形"
+        ],
+        [
+          "NET Bible｜Habakkuk 2，守望、異象、義人與五禍的翻譯及研讀註",
+          "https://www.biblegateway.com/passage/?search=Habakkuk+2&version=NET",
+          "翻譯與研讀註"
+        ],
+        [
+          "David Firth，Habakkuk，TGC Bible Commentary｜1:12–2:1、2:2–5、2:6–20，信靠上主、五禍、全地肅靜",
+          "https://www.thegospelcoalition.org/commentary/habakkuk/",
+          "福音派註釋"
+        ],
+        [
+          "Gert T. M. Prinsloo，Habakkuk 2:5a: Denouncing ‘wine’ or ‘wealth’?，HTS 72/4（2016）｜頁 3、7–8，兩種讀本的上下文",
+          "https://scielo.org.za/scielo.php?script=sci_arttext&pid=S0259-94222016000400126",
+          "文本研究"
+        ],
+        [
+          "Qumran-Digital，1QpHab｜《哈巴谷書註釋》第八欄第 3 行，財富",
+          "https://lexicon.qumran-digital.org/transcriptions/1QpHab/2026-11-25/index.html",
+          "死海古卷釋經作品轉錄"
+        ],
+        [
+          "H. B. Swete 編，The Old Testament in Greek｜哈 2:3–5、16、17",
+          "https://biblehub.com/sepd/habakkuk/2.htm",
+          "七十士譯本"
+        ],
+        [
+          "Abner Chou，‘Unless Someone Guides Me?’，The Master’s Seminary Journal 35/1（2024）｜頁 22–23、註 72–74，新約引述哈 2:4",
+          "https://tms.edu/wp-content/uploads/2024/11/TMSJ-35.1-rev.11.24.pdf#page=24",
+          "福音派釋經研究"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Habakkuk（1989）｜2:1",
+          "https://tips.translation.bible/story/translation-commentary-on-habakkuk-21/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Habakkuk（1989）｜2:2",
+          "https://tips.translation.bible/story/translation-commentary-on-habakkuk-22/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Habakkuk（1989）｜2:4",
+          "https://tips.translation.bible/story/translation-commentary-on-habakkuk-24/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Habakkuk（1989）｜2:6",
+          "https://tips.translation.bible/story/translation-commentary-on-habakkuk-26/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Habakkuk（1989）｜2:7",
+          "https://tips.translation.bible/story/translation-commentary-on-habakkuk-27/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָכָה，等候，哈 2:3",
+          "https://biblehub.com/hebrew/2442.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אֱמוּנָה，堅定、信實，哈 2:4",
+          "https://biblehub.com/hebrew/530.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׂבַע，飽足，哈 2:5、16",
+          "https://biblehub.com/hebrew/7646.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜הוֹי，禍哉，哈 2:6、9、12、15、19",
+          "https://biblehub.com/hebrew/1945.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָשַׁךְ，咬、收取利息，哈 2:7",
+          "https://biblehub.com/hebrew/5391.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כָּבוֹד，榮耀，哈 2:14、16",
+          "https://biblehub.com/hebrew/3519.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כָּסָה，遮蓋，哈 2:14、17",
+          "https://biblehub.com/hebrew/3680.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָמָס，暴力，哈 2:8、17",
+          "https://biblehub.com/hebrew/2555.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜הַס，肅靜，番 1:7、哈 2:20",
+          "https://biblehub.com/hebrew/2013.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜哈巴谷書 1:1–9、13–17，第一次呼求和被擄的人",
+          "https://www.bible.com/zh-TW/bible/2625/HAB.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜哈巴谷書 3:1，先知的禱告",
+          "https://www.bible.com/zh-TW/bible/2625/HAB.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜西番雅書 1:7，肅靜",
+          "https://www.bible.com/zh-TW/bible/2625/ZEP.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 11:1–9，公義和滿地認識耶和華",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅馬書 1:16–17，福音與信",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜加拉太書 3:10–14，律法與信",
+          "https://www.bible.com/zh-TW/bible/2625/GAL.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜希伯來書 10:32–39，被搶掠的人",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 24:1、10–14，巴比倫王尼布甲尼撒",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜西番雅書 1:7，肅靜",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zeph.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Bible Hub，Greek Interlinear｜羅馬書 1:17",
+          "https://biblehub.com/interlinear/romans/1-17.htm",
+          "希臘文及詞形"
+        ],
+        [
+          "Bible Hub，Greek Interlinear｜加拉太書 3:11",
+          "https://biblehub.com/interlinear/galatians/3-11.htm",
+          "希臘文及詞形"
+        ],
+        [
+          "Bible Hub，Greek Interlinear｜希伯來書 10:38",
+          "https://biblehub.com/interlinear/hebrews/10-38.htm",
+          "希臘文及詞形"
+        ],
+        [
+          "The Metropolitan Museum of Art，Cuneiform cylinder: inscription of Nebuchadnezzar II describing work done on a wall and moat｜86.11.58，新巴比倫時期，Public Domain",
+          "https://www.metmuseum.org/art/collection/search/321674",
+          "藏品原頁及照片"
+        ],
+        [
+          "The Metropolitan Museum of Art，Image and Data Resources｜Open Access policy，公眾領域藏品照片採用 CC0",
+          "https://www.metmuseum.org/policies/image-resources",
+          "圖片使用條款"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:1",
+          "question": "先知等着說甚麼？",
+          "phrases": [
+            "我又如何**回應對我的責備**",
+            "我可用甚麼話向他**訴冤**",
+            "怎樣使我**答覆自己的怨訴**"
+          ],
+          "explanation": "原文的動詞是「我要回答」。緊接的名詞可以指他所提出的申訴，也可以指他所受的責備。三譯都讓我們聽見，他在等上主說話的時候，也在想自己還能說甚麼。[1][2][3][4][5][12]"
+        },
+        {
+          "ref": "2:2",
+          "question": "誰會讀這塊看板？",
+          "phrases": [
+            "好讓**宣讀的人**讀得順暢",
+            "使人**容易朗讀**",
+            "使讀的人**容易明白**"
+          ],
+          "explanation": "和修本註腳有一個「跑」字。原文把跑和讀連在一起，可以想成讀的人讀得流暢，也有人想到讀了便跑去報信的使者。無論是哪一種，上主吩咐先知把話寫得清楚。[1][2][3][4][6][7][13]"
+        },
+        {
+          "ref": "2:4",
+          "question": "誰在信靠？",
+          "phrases": [
+            "但義人將**因信**而活",
+            "惟義人必**因他的信**得生",
+            "然而義人必**因信**得生"
+          ],
+          "explanation": "和修本保留了原文末尾的「他的」。新譯本把「他的信實」放在註腳。回頭看上半節，只有新譯本把那自高的人指明為迦勒底人。希伯來文在這一節沒有寫出族名。[1][2][3][4][5][6][14][18]"
+        },
+        {
+          "ref": "2:5",
+          "question": "狂妄人跟甚麼扯上關係？",
+          "phrases": [
+            "**財富**",
+            "他因**酒**詭詐",
+            "**財富**"
+          ],
+          "explanation": "馬索拉文本寫「酒」，死海古卷《哈巴谷書註釋》第八欄引述的卻是「財富」。兩個字各有下文呼應。看第 6 節他堆積了甚麼，再看第 15、16 節他給人喝甚麼，自己又接過了甚麼。[1][2][3][4][6][8][9]"
+        },
+        {
+          "ref": "2:7",
+          "question": "誰會突然起來？",
+          "phrases": [
+            "**收取你利息**的人",
+            "**咬傷**你的",
+            "你的**債主**"
+          ],
+          "explanation": "「咬」這個動詞也可以用在收取利息上。上一節剛說到抵押品，將它譯作債主或收利息的人，就保留了借貸的畫面。和修本正文的「咬傷」，卻讓人一下子感到這一回輪到誰吃苦了。[1][2][3][4][6][16][21]"
+        }
+      ],
+      "passage": "哈巴谷書 2",
+      "focus": [
+        "2:1",
+        "2:2",
+        "2:4",
+        "2:5",
+        "2:7"
+      ],
+      "images": [
+        [
+          "habakkuk-moat.jpg",
+          "黑白照片，一塊弧面的泥質殘件，幾行楔形文字橫過表面，右邊的刻痕較清楚。",
+          "巴比倫王尼布甲尼撒二世記述牆和護城河工程的泥圓筒，主前約 604 至 562 年。",
+          "紐約大都會藝術博物館，Purchase, 1886，86.11.58。公共領域，CC0。",
+          "https://www.metmuseum.org/art/collection/search/321674",
+          "看右面幾行字，再看左面已經磨損的部分。《列王紀下》第 24 章說到的巴比倫王尼布甲尼撒，留下了記錄工程的銘文。這件藏品說到牆和護城河。單憑它，我們認不出哈巴谷所說的城。請再讀第 12、13 節。假如由諷刺歌裏的人執筆，他們會把誰的辛勞也記下來？[2][33][38][39]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "義人因信得生",
+        "等候與追討",
+        "五禍",
+        "全地肅靜"
+      ],
+      "history": [
+        "牆和護城河銘文 The Met 86.11.58，不能指認為同一座城。拿撒勒村現代重建內院參照石木。"
+      ],
+      "arguments": [
+        "聚集俘虜卻聽見眾人同問幾時。",
+        "永不滿足者飽受羞辱，兩次榮耀和兩次遮蓋。"
+      ],
+      "connections": [
+        "番 1:7，哈 1:2、4、9，賽 11，羅 1、加 3、來 10。2:20 後進入禱告。222 牆石與木。"
+      ],
+      "debates": [
+        "回答者、跑讀、義人的信與主的信實。2:5 馬索拉酒及 1QpHab 財富，7 咬與收息。"
+      ],
+      "applications": [
+        "搬走後等候退回按金，誰該歸還？"
+      ],
+      "studyFocus": "深入 2:5、14、16–17，從他到你，榮耀和受辱。",
+      "meditation": "默想從 3、6 的聽者和 18–20 的聲音作答，不靠選讀。",
+      "faith": "不把持守當賺取稱義，也不用等候向受屈者施壓。",
+      "range": "2"
+    },
+    "10817": {
+      "id": 10817,
+      "book": "哈巴谷書",
+      "day": 830,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שָׁמַעְתִּי",
+          "šāmaʿtî",
+          "我聽見",
+          "哈 3:2、16",
+          "兩次都是 Qal 完成式第一人稱單數。第 2 節隨即接上同根的名詞 שִׁמְעֲךָ（šimʿăḵā），關於你的傳聞。到第 16 節，一說聽見，就寫身體的反應。[4][5][13][20][21][38][47]"
+        ],
+        [
+          "חַיֵּיהוּ",
+          "ḥayyēhû",
+          "求你使它活過來",
+          "哈 3:2",
+          "Piel 陽性單數命令式，禱告中用來懇求。末尾的「它」指向前面的「你的作為」。這樣讀，求復興就有了清楚的內容，下一行還求上主使人知道這作為。[2][4][5][6][22][38]"
+        ],
+        [
+          "יִרְגְּזוּן",
+          "yirgəzûn",
+          "它們動搖",
+          "哈 3:7",
+          "Qal 未完成式第三人稱陽性複數，末有延長的 n 音。第 16 節先是 וַתִּרְגַּז（wattirgaz），第三人稱陰性單數，接「我的腹部」，再是 אֶרְגָּז（ʾergāz），第一人稱單數「我戰兢」。同一個動詞，從遠處的幔子寫到自己。第 2 節的「發怒」則用了同根名詞，也可指激動不安。[4][5][7][8][23][24][40][47]"
+        ],
+        [
+          "לְיֵשַׁע",
+          "ləyēšaʿ",
+          "為了拯救",
+          "哈 3:13",
+          "介詞接陽性單數名詞，兩次說明上主出來的目的。第 8 節戰車的「得勝」是同根的另一個名詞，中文標準譯本旁註作「拯救」。第 18 節又聽見第 13 節這個名詞，這次帶着「我的」詞尾，יִשְׁעִי（yišʿî）。[1][2][4][7][26][27][41][44][48]"
+        ],
+        [
+          "אָנוּחַ",
+          "ʾānûaḥ",
+          "我安靜等候",
+          "哈 3:16",
+          "通常按 נוּחַ（nûaḥ，安歇）讀作 Qal 未完成式第一人稱單數。第 2 章第 3 節吩咐人「等候」用的是另一個動詞。這裏連安靜的意思也有人質疑，NET 譯註提出另一個少有證據的字根，讀成嘆息。三個中譯本都聽出靜候。[1][2][3][4][5][6][15][28][47]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜哈巴谷書第 3 章，正文及第 6、8、13 節旁註",
+          "https://www.bible.com/zh-TW/bible/312/HAB.3.CSBT",
+          "中文譯本"
+        ],
+        [
+          "和合本修訂版．神版｜哈巴谷書第 3 章，正文及第 2、4、6、9–10、13–14、16 節旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HAB.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "中文譯本"
+        ],
+        [
+          "新譯本｜哈巴谷書第 3 章，正文及第 9、13 節旁註",
+          "https://www.bible.com/zh-TW/bible/40/HAB.3.CNV",
+          "中文譯本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜哈巴谷書 3:1–19，對讀 2:3、20",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hab.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，動詞、名詞、詞尾和人稱",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "語法"
+        ],
+        [
+          "NET Bible｜Habakkuk 3，尤其 2、6–10、13–16、18–19 節譯註，代詞、弓箭、受膏者、腳步及另一讀法",
+          "https://www.biblegateway.com/passage/?search=Habakkuk+3&version=NET",
+          "譯註"
+        ],
+        [
+          "Gert T. M. Prinsloo｜Reading Habakkuk 3 in the light of ancient unit delimiters，HTS 69/1，2013，表 1 及結論前各段，分段傳統、人稱轉換、戰兢和拯救",
+          "https://hts.org.za/index.php/hts/article/view/1975/3730",
+          "研究"
+        ],
+        [
+          "David Firth｜Habakkuk，The Gospel Coalition Bible Commentary，The Fifth Woe、Habakkuk’s Psalm，南方來臨、海水首尾呼應與群體禱告",
+          "https://www.thegospelcoalition.org/commentary/habakkuk/",
+          "註釋"
+        ],
+        [
+          "Thomas L. Constable｜Notes on Habakkuk，2026，頁 43–45，受膏者、等候入侵與失收",
+          "https://www.soniclight.com/tcon/notes/pdf/habakkuk.pdf#page=43",
+          "註釋"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Habakkuk，1989，哈 3:1，流離歌",
+          "https://tips.translation.bible/story/translation-commentary-on-habakkuk-31/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Habakkuk，1989，哈 3:9，發誓、箭與弓弦",
+          "https://tips.translation.bible/story/translation-commentary-on-habakkuk-39/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Habakkuk，1989，哈 3:13，受膏者、房屋和首領",
+          "https://tips.translation.bible/story/translation-commentary-on-habakkuk-313/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Habakkuk，1989，哈 3:16，全身發抖、腳步異讀、兩種等候",
+          "https://tips.translation.bible/story/translation-commentary-on-habakkuk-316/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Habakkuk，1989，哈 3:19，母鹿、行在高處與樂註",
+          "https://tips.translation.bible/story/translation-commentary-on-habakkuk-319/",
+          "譯經手冊"
+        ],
+        [
+          "和合本修訂版．神版｜哈巴谷書 2:3、6–8、17、20，等候、掠奪者與肅靜",
+          "https://www.bible.com/zh-TW/bible/2625/HAB.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜申命記 33:1–3，摩西祝福與巴蘭山",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜詩篇 77:7–20，發怒、憐憫、眾水與腳蹤",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.77.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜撒母耳記下 22:1、33–38，母鹿的腳、開弓的手",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜詩篇 4 題記，聖詠團長和絲弦",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁמַע，聽見，H8085",
+          "https://biblehub.com/hebrew/8085.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שֵׁמַע，傳聞、消息，H8088",
+          "https://biblehub.com/hebrew/8088.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָיָה，活，Piel 使活，H2421",
+          "https://biblehub.com/hebrew/2421.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רֹגֶז，激動、發怒，H7267",
+          "https://biblehub.com/hebrew/7267.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָגַז，動搖、戰兢，H7264",
+          "https://biblehub.com/hebrew/7264.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜סֶלָה，細拉的諸種解釋，H5542",
+          "https://biblehub.com/hebrew/5542.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יֵשַׁע，拯救，特列哈 3:13 兩次，H3468",
+          "https://biblehub.com/hebrew/3468.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יְשׁוּעָה，拯救、得勝，哈 3:8，H3444",
+          "https://biblehub.com/hebrew/3444.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נוּחַ，安歇，哈 3:16 語意有爭議，H5117",
+          "https://biblehub.com/hebrew/5117.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דָּרַךְ，踏，哈 3:15、19 兩個動詞形式，H1869",
+          "https://biblehub.com/hebrew/1869.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אַיָּלָה，母鹿，H355",
+          "https://biblehub.com/hebrew/355.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שִׁגָּיוֹן，詩題，意義未定，H7692",
+          "https://biblehub.com/hebrew/7692.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָצַח，分詞指領班，H5329",
+          "https://biblehub.com/hebrew/5329.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נְגִינָה，弦樂，H5058",
+          "https://biblehub.com/hebrew/5058.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מָשִׁיחַ，受膏者，H4899",
+          "https://biblehub.com/hebrew/4899.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜גּוּד，襲擊，H1464",
+          "https://biblehub.com/hebrew/1464.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָלָה，上去，H5927",
+          "https://biblehub.com/hebrew/5927.htm",
+          "詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:1，禱告與曲調",
+          "https://biblehub.com/text/habakkuk/3-1.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:2，聽見、作為、復興、憐憫",
+          "https://biblehub.com/text/habakkuk/3-2.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:3，細拉",
+          "https://biblehub.com/text/habakkuk/3-3.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:7，我見和幔子動搖",
+          "https://biblehub.com/text/habakkuk/3-7.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:8，問句和戰車",
+          "https://biblehub.com/text/habakkuk/3-8.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:9，弓與誓言",
+          "https://biblehub.com/text/habakkuk/3-9.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:10，山嶺戰抖、深淵舉手",
+          "https://biblehub.com/text/habakkuk/3-10.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:13，兩次拯救和受膏者",
+          "https://biblehub.com/text/habakkuk/3-13.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:14，驅散我的詞尾",
+          "https://biblehub.com/text/habakkuk/3-14.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:15，你踐踏",
+          "https://biblehub.com/text/habakkuk/3-15.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:16，兩個戰兢、我安靜等候、上來侵犯我們",
+          "https://biblehub.com/text/habakkuk/3-16.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:18，我和兩個願望式",
+          "https://biblehub.com/text/habakkuk/3-18.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，哈 3:19，母鹿、祂使我行走和樂註",
+          "https://biblehub.com/text/habakkuk/3-19.htm",
+          "詞形"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Bronze doe，07.286.106，希臘青銅母鹿，年代及尺寸",
+          "https://www.metmuseum.org/art/collection/search/247984",
+          "館藏"
+        ],
+        [
+          "The Met Collection API｜247984，公有領域圖檔 DP20966.jpg",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/247984",
+          "圖片資料"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access at The Met，公有領域圖像 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:1",
+          "question": "開頭交代怎樣唱嗎？",
+          "phrases": [
+            "用**流離歌**的曲調",
+            "調用**流離歌**",
+            "配**激動**的音調"
+          ],
+          "explanation": "שִׁגְיֹנוֹת（šiḡyōnôṯ）看來是個音樂用語，準確意思已難確定。「激動」是理解曲調的一種嘗試，今天無從照着這個詞把旋律唱出來。[1][2][3][4][8][10][31][37]"
+        },
+        {
+          "ref": "3:7",
+          "question": "米甸的帳棚怎樣了？",
+          "phrases": [
+            "幔帳**顫抖**",
+            "幔子**動搖**",
+            "帳幕**驚惶**"
+          ],
+          "explanation": "前兩譯讓人看見布在搖，第三譯已經讓人感到驚怕。第 16 節寫到人體，也用同一動詞。試把兩處接起來讀。[1][2][3][4][7][24][40][47]"
+        },
+        {
+          "ref": "3:9",
+          "question": "張開的弓旁邊，有沒有一句誓言？",
+          "phrases": [
+            "**誓言**如箭發出",
+            "箭是**發誓**的言語",
+            "你的箭**上弦**"
+          ],
+          "explanation": "希伯來文在弓後面連放三個詞，涉及誓言、杖或箭桿、話語，關係難定。新譯本旁註承認原意不明。和修本旁註也保留箭在弦上待命的讀法，還列出一個希臘文抄本的箭袋。第 11 節才清楚說到箭射出的光芒。[1][2][3][4][6][11][42]"
+        },
+        {
+          "ref": "3:13",
+          "question": "被打破的是甚麼？",
+          "phrases": [
+            "惡人之家的**首領**",
+            "惡人之家的**頭**",
+            "惡人的**房頂**"
+          ],
+          "explanation": "「家」有「頭」，下面是「根基」，再讀又有「頸項」。讀成首領，會接到下一節戰士的頭。讀成房頂，便看見房屋從頂到底都被揭開。中文標準譯本把後者留在旁註。和修本保留了這兩幅圖畫交錯的語言。[1][2][3][4][6][12][44]"
+        },
+        {
+          "ref": "3:14",
+          "question": "受襲的是幾個人？",
+          "phrases": [
+            "要把**我**驅散",
+            "將**我**颳散",
+            "把**我們**驅散"
+          ],
+          "explanation": "לַהֲפִיצֵנִי（lahăp̄îṣēnî）的賓語詞尾是第一人稱單數。先知可以代表一群人說話，和修本旁註與新譯本正文讓這一點更明顯。[1][2][3][4][5][6][45]"
+        },
+        {
+          "ref": "3:16",
+          "question": "是誰站不穩？",
+          "phrases": [
+            "**我的腳步**顫抖",
+            "在**所立之處**戰兢",
+            "我在**站立之地**戰兢"
+          ],
+          "explanation": "按傳下來的希伯來文，動詞是「我戰兢」，接下來的一個連接詞卻不好處理。有人把它改讀成「我的腳步」，連前面的動詞也一併改作複數。和修本旁註有腳步，正文則到第 19 節才明說「我的腳」。[1][2][3][4][6][13][47]"
+        },
+        {
+          "ref": "3:16",
+          "question": "誰要面對災難來到的那一天？",
+          "phrases": [
+            "患難的日子**臨到那侵犯我們的民**",
+            "災難之日**臨到那上來侵犯我們的民**",
+            "災難之日，**犯境的民上來**"
+          ],
+          "explanation": "原句有「上來」、有「民」、有「侵犯我們」。若把「上來」連着災難的日子讀，便是災難臨到侵略者。若上來的是那民，災難就臨到先知這一方。和修本末一條旁註跟新譯本走得很近。[1][2][3][4][9][13][35][36][47]"
+        },
+        {
+          "ref": "3:19",
+          "question": "母鹿的腳好在哪裏？",
+          "phrases": [
+            "我的腳**如母鹿的蹄**",
+            "我的腳**快如母鹿**",
+            "我的腳**快如母鹿的蹄**"
+          ],
+          "explanation": "原句把腳比作母鹿，沒有另用一個詞說「快」。鹿可以跑得快。若把下一行一併讀，在高處每一步踏得穩，恐怕也很重要。[1][2][3][4][6][14][30][49]"
+        }
+      ],
+      "passage": "哈巴谷書 3",
+      "focus": [
+        "3:1",
+        "3:7",
+        "3:9",
+        "3:13",
+        "3:14",
+        "3:16",
+        "3:16",
+        "3:19"
+      ],
+      "images": [
+        [
+          "habakkuk-standing-doe.jpg",
+          "青銅母鹿側身站在方座上，頭略向右轉，兩隻前腳一前一後。",
+          "古希臘青銅母鹿，約主前五世紀後半，高 10.8 厘米。",
+          "The Metropolitan Museum of Art · 07.286.106 · Rogers Fund, 1907 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/247984",
+          "這隻鹿靜靜站着。只看一雙纖細的腿，怎樣知道牠跑得多快？第 19 節多給我們一個線索，牠踏足的是高處。這件希臘小像借來看鹿的姿態，不能用來辨認先知所見的鹿種或山地。[2][14][30][50][51][52]"
+        ]
+      ],
+      "devotionalLength": 267,
+      "themes": [
+        "聽見與戰兢",
+        "記念憐憫",
+        "受膏者",
+        "拯救與腳步"
+      ],
+      "history": [
+        "南方顯現與巴蘭，絲弦樂註。The Met 07.286.106 希臘青銅母鹿只比姿態。"
+      ],
+      "arguments": [
+        "兩次我聽見包住先知講述與呼求。帳幔動到人的戰兢。",
+        "上主踏過海，也使人踏上高處。"
+      ],
+      "connections": [
+        "哈 2:20，申 33，詩 4。預留 1:11、15–16 和 3:17–19 給 831。"
+      ],
+      "debates": [
+        "詩段分界、量或震動、受膏者、16 等誰遇難，樂註與細拉。"
+      ],
+      "applications": [
+        "超市把食物逐樣放回，留意缺糧家庭。"
+      ],
+      "studyFocus": "深入 3:15、19 דרך 的人稱及詞幹，兩次落腳中間是誰在發抖。",
+      "meditation": "8、12–14、16–19 可答，單從 16 和 18 實踐。",
+      "faith": "神救遭吞吃者，詩中的武力並非個人復仇命令。不要用歡欣催逼受苦者。",
+      "range": "3"
     }
   },
   "canonical": {
