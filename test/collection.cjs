@@ -51,6 +51,8 @@ for(let i=131;i<rewards.length;i++){
  assert(dialog.innerHTML.includes('https://www.metmuseum.org/art/collection/search/'))
  if(r[2]==='pomcap')assert(dialog.innerHTML.includes('銅匠戶蘭')&&!dialog.innerHTML.includes('希蘭所做'))
  if(r[2]==='feastbread')assert(dialog.innerHTML.includes('暗藏的餅')&&dialog.innerHTML.includes('暗中吃餅'))
+ if(r[2]==='marketcat')assert(dialog.innerHTML.includes('公平的法碼')&&dialog.innerHTML.includes('兩樣的法碼'))
+ if(r[2]==='twopans')assert(dialog.innerHTML.includes('法碼')&&!dialog.innerHTML.includes('砝碼'))
  const code=notesFor(i)[0][4]
  assert(ids.some(n=>by(n).refs.some(x=>x[1]===code)),code)
  for(const n of ids){

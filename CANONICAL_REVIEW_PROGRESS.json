@@ -24,7 +24,7 @@
     ],
     [
       366,
-      605
+      615
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      605
+      615
     ]
   ],
   "pendingFullText": [
     [
-      606,
+      616,
       730
     ]
   ],
   "next": {
-    "day": 606,
-    "id": 10596,
+    "day": 616,
+    "id": 10606,
     "book": "箴言",
-    "range": "11、12"
+    "range": "27"
   },
   "queue": [
-    [
-      606,
-      615
-    ],
     [
       616,
       625
@@ -18140,6 +18136,296 @@
           "箴言後半、傳道書、約伯記、約翰福音、以弗所書及彼得前書。"
         ]
       }
+    },
+    {
+      "range": [
+        606,
+        615
+      ],
+      "date": "2026-12-30",
+      "theme": "誰有權說話、秤量、裁決？格言、先知與書信。",
+      "base": "04477c21eb3ff758a62689a3a714d98c8a2f5124",
+      "build": "b5edb7bfe8309f83",
+      "entries": [
+        {
+          "day": 606,
+          "id": 10596,
+          "book": "箴言",
+          "range": "11、12",
+          "passage": "箴言 11、箴言 12",
+          "revision": 6,
+          "fingerprint": "1decd28b5819dedc3446bc8d294fd46190dea4728a6a4a42ad0e7d2a114f03e7",
+          "minutes": 32,
+          "focus": "同一對喜惡，從足重的石頭到行事誠實的人。",
+          "reading": "法碼、證供和舌頭。",
+          "observation": "11:1、20 及 12:22。",
+          "meditation": "療傷要顧及當事人。",
+          "religion": "埃及五德本及市集旅伴。",
+          "comparison": [
+            "11:1",
+            "11:26",
+            "11:30",
+            "12:18"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 251,
+          "example": "群組的更正",
+          "response": "向原收件人更正",
+          "open": [],
+          "acceptedBuild": "b5edb7bfe8309f83"
+        },
+        {
+          "day": 607,
+          "id": 10597,
+          "book": "箴言",
+          "range": "13",
+          "passage": "箴言 13",
+          "revision": 6,
+          "fingerprint": "cb3d44089c68173825771c9b925fa174896dbfd5fdc1964869e116ac5e01753b",
+          "minutes": 24,
+          "focus": "願望能帶來生命，剝奪收成卻不能歸咎等候的人。",
+          "reading": "使臣和等候者。",
+          "observation": "兩處願望實現和不同動詞。",
+          "meditation": "沒有康復時限。",
+          "religion": "印度棉布畫不復原生命樹。",
+          "comparison": [
+            "13:12",
+            "13:19",
+            "13:23",
+            "13:24"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 266,
+          "example": "復元時一段短路",
+          "response": "抄成兩行留白",
+          "open": [],
+          "acceptedBuild": "b5edb7bfe8309f83"
+        },
+        {
+          "day": 608,
+          "id": 10598,
+          "book": "箴言",
+          "range": "14、15",
+          "passage": "箴言 14、箴言 15",
+          "revision": 5,
+          "fingerprint": "65e504d4de591c567b113ad88a3b5ef49f1e36c1c4c38a3ba92d56d15c64b212",
+          "minutes": 34,
+          "focus": "冷待鄰舍涉及造物主，窮乏人的位置也關乎敬拜。",
+          "reading": "鄰舍、尊敬和相愛。",
+          "observation": "按和修比較強如。",
+          "meditation": "素菜與肥牛不是貧窮浪漫化。",
+          "religion": "拉吉出土，非特定宴席。",
+          "comparison": [
+            "14:31",
+            "15:1",
+            "15:4",
+            "15:17"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 250,
+          "example": "朋友聚餐的價錢",
+          "response": "列出低開支選擇",
+          "open": [],
+          "acceptedBuild": "b5edb7bfe8309f83"
+        },
+        {
+          "day": 609,
+          "id": 10599,
+          "book": "箴言",
+          "range": "16",
+          "passage": "箴言 16",
+          "revision": 5,
+          "fingerprint": "7d676bdeb315c1f602ebbe7c1ac05d3a876a1e511fe58ff1b900587c71e64406",
+          "minutes": 26,
+          "focus": "計劃、腳步、國位都在上主衡量之下。",
+          "reading": "同根的三句。",
+          "observation": "人心、收入及方向。",
+          "meditation": "交託連到較少的收益。",
+          "religion": "木槌奠基禮按埃及文化，天平據科普特實物。",
+          "comparison": [
+            "16:3",
+            "16:6",
+            "16:10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 251,
+          "example": "預算漏算照顧時間",
+          "response": "核實支出和時間",
+          "open": [],
+          "acceptedBuild": "b5edb7bfe8309f83"
+        },
+        {
+          "day": 610,
+          "id": 10600,
+          "book": "箴言",
+          "range": "17、18",
+          "passage": "箴言 17、箴言 18",
+          "revision": 5,
+          "fingerprint": "2e968af8e2ee7f21cfb26e4e3f29aca21a9f2c965a3008f9400f1a5ac2d6441a",
+          "minutes": 30,
+          "focus": "保守別人的私隱與調查冤情並行。",
+          "reading": "止爭、定罪和聽完才答。",
+          "observation": "查問和裁判分清。",
+          "meditation": "哪一種聲音像美食？",
+          "religion": "古亞述證人泥版，與借款不同。",
+          "comparison": [
+            "17:9",
+            "18:17",
+            "18:19"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "相聚時舊事重提",
+          "response": "停止拿舊事作談資",
+          "open": [],
+          "acceptedBuild": "b5edb7bfe8309f83"
+        },
+        {
+          "day": 611,
+          "id": 10601,
+          "book": "箴言",
+          "range": "19",
+          "passage": "箴言 19",
+          "revision": 5,
+          "fingerprint": "aa123c55065864e4561f87e05d68f995f3cc621960600be3c97e2a311a4198f6",
+          "minutes": 25,
+          "focus": "給窮人的恩惠記在上主名下，窮人不欠人情。",
+          "reading": "朋友的離去和能否回禮。",
+          "observation": "借出和償還。",
+          "meditation": "不求公開見證。",
+          "religion": "古亞述六米那約三公斤，收割時限。",
+          "comparison": [
+            "19:7",
+            "19:17",
+            "19:22"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 253,
+          "example": "物資照片與私隱",
+          "response": "按需要捐贈",
+          "open": [],
+          "acceptedBuild": "b5edb7bfe8309f83"
+        },
+        {
+          "day": 612,
+          "id": 10602,
+          "book": "箴言",
+          "range": "20、21",
+          "passage": "箴言 20、箴言 21",
+          "revision": 5,
+          "fingerprint": "0bf2c260ca2372e70f0cde25b81ca1a57013b44afeaac2383f266fa60634c971",
+          "minutes": 33,
+          "focus": "耳朵能聽呼求，君王的心也要受衡量。",
+          "reading": "耳目、求告及祭物。",
+          "observation": "誰汲水、誰轉向。",
+          "meditation": "不倒推無人回應的原因。",
+          "religion": "羅馬壺非井具，市集旅伴回讀。",
+          "comparison": [
+            "20:5",
+            "21:1",
+            "21:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "申請表退件",
+          "response": "改一項指引",
+          "open": [],
+          "acceptedBuild": "b5edb7bfe8309f83"
+        },
+        {
+          "day": 613,
+          "id": 10603,
+          "book": "箴言",
+          "range": "22",
+          "passage": "箴言 22",
+          "revision": 5,
+          "fingerprint": "8db12aad1a0d3cbf2a1a17ef1d3bae61605276fcb4f898ae70bc34ca827047eb",
+          "minutes": 25,
+          "focus": "託人據實回報的老師也提醒學生留神自己學會誰的脾氣。",
+          "reading": "聽、嘴唇、差派。",
+          "observation": "第 2 節場景留白。",
+          "meditation": "從會議紀錄改為第 24、25 節。",
+          "religion": "羅馬時期埃及蘆葦筆。",
+          "comparison": [
+            "22:2",
+            "22:20",
+            "22:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 268,
+          "example": "教初學者",
+          "response": "改催促為提示",
+          "open": [],
+          "acceptedBuild": "b5edb7bfe8309f83"
+        },
+        {
+          "day": 614,
+          "id": 10604,
+          "book": "箴言",
+          "range": "23、24",
+          "passage": "箴言 23、箴言 24",
+          "revision": 5,
+          "fingerprint": "bd764cb8a65f576c976780ce6660ac8ccd74f9382177a8898474f43aa4cc2b39",
+          "minutes": 35,
+          "focus": "田界、孤兒和被帶走的人，催促旁觀者承擔自己可做的事。",
+          "reading": "兩塊田，拿走甚麼。",
+          "observation": "轉到 24:10–12 的你。",
+          "meditation": "不逼和解。",
+          "religion": "西帕爾租約不能復原以色列地界。",
+          "comparison": [
+            "23:1",
+            "23:10",
+            "23:14",
+            "24:12"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "面對仇敵失勢",
+          "response": "保護受屈者",
+          "open": [],
+          "acceptedBuild": "b5edb7bfe8309f83"
+        },
+        {
+          "day": 615,
+          "id": 10605,
+          "book": "箴言",
+          "range": "25、26",
+          "passage": "箴言 25、箴言 26",
+          "revision": 5,
+          "fingerprint": "0cdcfbcae5fa4f569e7c408e9481708809746d9d6539084ec4d4aa855ff032f4",
+          "minutes": 31,
+          "focus": "如何回答取決於兩重風險。敵人有需要，給水不能變成報復。",
+          "reading": "火堆和甜言。",
+          "observation": "兩個免得、三次自視。",
+          "meditation": "寒日被脫去衣服。",
+          "religion": "書記調色板不等於王室實物。",
+          "comparison": [
+            "25:1",
+            "26:4",
+            "26:5"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "喪親者和不合時的安慰",
+          "response": "分擔日常事務",
+          "open": [],
+          "acceptedBuild": "b5edb7bfe8309f83"
+        }
+      ],
+      "translationGroups": 34,
+      "phraseChecks": 102,
+      "sourceCount": 208,
+      "checks": {
+        "scope": "OSHB、Swete、希臘新約、三譯、NET、NABRE、Ruffle、Schipper、De Silva、Howard、世界衞生組織及 Met。",
+        "reader": "將單獨的書信和舊約詳解收合。修市集旅伴及雙盤天平。獨立覆核保密、求助和兒童保護。",
+        "readingTime": "估 24–35 分。614、615 連續兩章各逾半小時，保留兩塊田、兩個免得為主線。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "NET 箴 16:3 的希臘讀法所據抄本未明。Ruffle 以期刊全文檢索核，直接取件受限。",
+          "箴 28、29、摩 8 及後續書信的全段。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -18149,7 +18435,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 606–730 日全文及主題覆核",
+      "第 616–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -19549,12 +19835,12 @@
     "fullTextRead": [
       [
         366,
-        605
+        615
       ]
     ],
     "pending": [
       [
-        606,
+        616,
         730
       ]
     ],
