@@ -292,3 +292,6 @@ article .observe{margin:1em 0 .3em;padding-top:.85em;border-top:1px solid var(--
 article details.reread{margin:.65em 0 0;padding:0;border:0;background:none;box-shadow:none}
 article .reread>summary{color:var(--green);font-size:.94em}
 article .reread>p{margin:.15em 0 .65em;padding-left:.8em;border-left:3px solid var(--line)}
+
+/* Give linked footnotes a wrap opportunity after closing punctuation at large text sizes. */
+article sup::before{content:"\200b"}
