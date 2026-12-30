@@ -235307,6 +235307,591 @@
       "meditation": "3 的稱呼和吩咐，4、7、14–15 的時辰、地方、對象。",
       "faith": "判詞不授權侵奪土地、將判決投向同名城市或譏笑受苦者。",
       "range": "2"
+    },
+    "10812": {
+      "id": 10812,
+      "book": "西番雅書",
+      "day": 825,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "בְקִרְבָּהּ、מִקִּרְבֵּךְ、בְקִרְבֵּךְ",
+          "ḇəqirbāh、miqqirbēḵ、ḇəqirbēḵ",
+          "在她中間、從你中間、在你中間",
+          "番 3:3、5、11–12、15、17",
+          "「中間」這個名詞，開首兩次帶着第三人稱陰性單數的詞尾，說的是「她」，那座城。到第 11 節，換上第二人稱陰性單數的詞尾，聽起來就是當面對城說話了。再看前面的介詞。上主「從」城中除掉高傲的人，卻「在」城中留下困苦的百姓，祂自己也在他們中間。[1][2][3][4][5][24][25][37][64][66][70][71][74][76]"
+        ],
+        [
+          "בַּבֹּקֶר בַּבֹּקֶר、הִשְׁכִּימוּ",
+          "babbōqer babbōqer、hiškîmû",
+          "每早晨、他們一早起來",
+          "番 3:5、7",
+          "第 5 節，「在早晨」連寫兩次，讀起來是日復一日，每一個清晨。第 7 節換了動詞，用使役式（Hiphil）的第三人稱複數完成式說「他們早起」，接着便說他們敗壞自己的行為。把兩個動詞連讀，也可以聽出他們做這些事何等殷勤。[1][2][3][4][5][6][18][20][40][41][66][67]"
+        ],
+        [
+          "חַכּוּ לִי",
+          "ḥakkû lî",
+          "你們要等候我",
+          "番 3:8",
+          "前一個詞是第二人稱陽性複數的命令式（Piel），後一個詞是介詞連上「我」。等候誰，說得清清楚楚。至於聽命的人，從單數轉成複數，卻沒有把他們的名字說出來。這句話既帶着警告，也給仍在等候上主主持公道的人留下盼望。[1][2][3][4][5][6][9][21][43][68]"
+        ],
+        [
+          "יַחֲרִישׁ בְּאַהֲבָתוֹ",
+          "yaḥărîš bəʾahăḇāṯô",
+          "他在愛中靜默",
+          "番 3:17",
+          "按傳下來的希伯來文，動詞是 Hiphil 式第三人稱陽性單數未完成式。這個形式常用來說主語自己保持沉默，句中沒有另寫誰被叫停。「愛」字後面還有「他的」。讀作「他在愛中靜默」，靜下來的就是那位因你歡呼的主。[1][2][3][4][5][6][8][56][76]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜西番雅書第 3 章，正文及第 8、10、17、20 節旁註",
+          "https://www.bible.com/zh-TW/bible/312/ZEP.3.CSBT",
+          "中文譯本"
+        ],
+        [
+          "和合本修訂版．神版｜西番雅書第 3 章，正文及第 3、7、8、10、14、18 節旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ZEP.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "中文譯本"
+        ],
+        [
+          "新譯本｜西番雅書第 3 章，正文及第 8、14 節旁註",
+          "https://www.bible.com/zh-TW/bible/40/ZEP.3.CNV",
+          "中文譯本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜西番雅書 3:1–20，對讀 1:1、2:3、7、14–15",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zeph.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，詞性、性數、詞尾及動詞形式",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "語法"
+        ],
+        [
+          "NET Bible｜Zephaniah 3，逐節譯註，特別留意 1、3–4、7–10、12、17–20 的不同讀法",
+          "https://www.biblegateway.com/passage/?search=Zephaniah+3&version=NET",
+          "譯註"
+        ],
+        [
+          "H. B. Swete 編｜七十士譯本，西番雅書 3:3、7–8、16–18，作證、更新、節期及羞辱",
+          "https://biblehub.com/sepd/zephaniah/3.htm",
+          "希臘文"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，番 3:1–4、17–19，耶路撒冷、靜默、節期與被逐者",
+          "https://biblehub.com/commentaries/cambridge/zephaniah/3.htm",
+          "註釋"
+        ],
+        [
+          "Jason S. DeRouchie｜Zephaniah，The Gospel Coalition，2022，頁 13–17，審判、等候、喜樂和第 18 節的另一讀法",
+          "https://jasonderouchie.us-southeast-1.linodeobjects.com/uploads/2022/03/2022-Zephaniah-TGC-Essays-DeRouchie.pdf#page=13",
+          "研經"
+        ],
+        [
+          "S. D. Snyman｜Chiasm in Zephaniah 3:14–17 – A New Proposal，Acta Theologica，2024，尤其第 5、5.1 和 6 節，詩行對應、分段和歷史推測",
+          "https://www.scielo.org.za/j/at/a/rGtDrXkCZX7tHw8kpwbXyHz/?lang=en",
+          "研究"
+        ],
+        [
+          "Wojciech Węgrzyniak｜Problemy tekstualne, egzegetyczne i translatorskie So 3,18，Collectanea Theologica 87/4，2017，頁 101–104，聚集的對象、節期和代詞的困難",
+          "https://czasopisma.uksw.edu.pl/ct/article/download/2552/2428#page=11",
+          "文本研究"
+        ],
+        [
+          "Nathan Hays｜Humility and Instruction in Zephaniah 3.1–7，2020，公開摘要，從尼尼微到耶路撒冷的轉折",
+          "https://journals.sagepub.com/doi/abs/10.1177/0309089219862823",
+          "研究摘要"
+        ],
+        [
+          "Thomas L. Constable｜Notes on Zephaniah，2026 年版，頁 34–35、40–42，第 8 節的分段和歡樂、歸聚",
+          "https://www.soniclight.com/tcon/notes/pdf/zephaniah.pdf#page=34",
+          "研經"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:1，城何時才有名字",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-31/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:2，四個否定句",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-32/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:3，領袖、審判官和狼",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-33/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:4，祭司如何對待律法",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-34/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:5，早晨與公義",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-35/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:6，第一人稱的起點",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-36/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:7，勸戒和早起",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-37/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:8，命令的對象和作證",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-38/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:9，清潔的嘴唇與一個肩膀",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-39/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:10，古實河外的敬拜者",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-310/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:11，對城說話，高傲的人",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-311/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:12，貧寒和謙卑",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-312/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:13，餘民和躺臥的圖畫",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-313/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:14，女子與城中的居民",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-314/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:15，可以歡樂的原因",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-315/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:16，對城說話的人和發軟的手",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-316/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:17–18，靜默、更新、歡呼、聚集和節期",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-317/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:19，瘸腿、被趕出的與受辱者",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-319/",
+          "譯經手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，1989，番 3:20，稱讚和名聲、應許與結語",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-320/",
+          "譯經手冊"
+        ],
+        [
+          "和合本修訂版．神版｜西番雅書 1:1、4、12，受話的人和城名",
+          "https://www.bible.com/zh-TW/bible/2625/ZEP.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜西番雅書 2:3、7、12–15，謙卑人、古實、躺臥和歡樂的城",
+          "https://www.bible.com/zh-TW/bible/2625/ZEP.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜彌迦書 4:4、6–7，無人使他們驚嚇、瘸腿的及被趕逐的",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 12:1–6，求告祂的名與錫安的歡呼",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "Brown–Driver–Briggs｜קֶרֶב，中間，H7130",
+          "https://biblehub.com/hebrew/7130.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מוּסָר，管教、訓誨，H4148",
+          "https://biblehub.com/hebrew/4148.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָמַס，以強暴對待，H2554",
+          "https://biblehub.com/hebrew/2554.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בֹּקֶר，清晨，H1242",
+          "https://biblehub.com/hebrew/1242.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁכַם，早起、殷勤，H7925",
+          "https://biblehub.com/hebrew/7925.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עַוְלָה，非義，參番 3:5、13，H5766",
+          "https://biblehub.com/hebrew/5766.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָכָה，等候，H2442",
+          "https://biblehub.com/hebrew/2442.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עַד，獵物、掠物，H5706",
+          "https://biblehub.com/hebrew/5706.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עֵד，見證人，H5707",
+          "https://biblehub.com/hebrew/5707.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שְׁכֶם，肩膀，參番 3:9，H7926",
+          "https://biblehub.com/hebrew/7926.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָנִי，貧困、受苦、卑微，H6041",
+          "https://biblehub.com/hebrew/6041.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דַּל，低微、貧寒，H1800",
+          "https://biblehub.com/hebrew/1800.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָבַץ，躺臥，H7257",
+          "https://biblehub.com/hebrew/7257.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עַלִּיז，歡樂的，參番 2:15 和 3:11，H5947",
+          "https://biblehub.com/hebrew/5947.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָלַז，歡喜，參番 3:14，H5937",
+          "https://biblehub.com/hebrew/5937.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָנַן，歡唱，H7442",
+          "https://biblehub.com/hebrew/7442.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רִנָּה，歡呼，H7440",
+          "https://biblehub.com/hebrew/7440.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׂמַח，歡喜，H8055",
+          "https://biblehub.com/hebrew/8055.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שִׂמְחָה，喜樂，H8057",
+          "https://biblehub.com/hebrew/8057.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָרַשׁ，靜默，參番 3:17，H2790",
+          "https://biblehub.com/hebrew/2790.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָדַשׁ，更新，H2318",
+          "https://biblehub.com/hebrew/2318.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָגָה，愁煩，參番 3:18，H3013",
+          "https://biblehub.com/hebrew/3013.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אָסַף，聚集、收去，H622",
+          "https://biblehub.com/hebrew/622.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מַשְׂאֵת，重擔及其他解釋，H4864",
+          "https://biblehub.com/hebrew/4864.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שֵׁם，名字和名聲，H8034",
+          "https://biblehub.com/hebrew/8034.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜תְּהִלָּה，稱讚，H8416",
+          "https://biblehub.com/hebrew/8416.htm",
+          "詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:2，四個否定詞",
+          "https://biblehub.com/text/zephaniah/3-2.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:3，城中的領袖",
+          "https://biblehub.com/text/zephaniah/3-3.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:4，強暴對待律法",
+          "https://biblehub.com/text/zephaniah/3-4.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:5，兩次早晨、不行非義",
+          "https://biblehub.com/text/zephaniah/3-5.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:7，訓誨、早起",
+          "https://biblehub.com/text/zephaniah/3-7.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:8，等候的命令及擄掠",
+          "https://biblehub.com/text/zephaniah/3-8.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:9，嘴唇、名字和肩膀",
+          "https://biblehub.com/text/zephaniah/3-9.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:11，從你中間、狂喜高傲",
+          "https://biblehub.com/text/zephaniah/3-11.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:12，在你中間、貧困及投靠",
+          "https://biblehub.com/text/zephaniah/3-12.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:13，不行非義、躺臥",
+          "https://biblehub.com/text/zephaniah/3-13.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:14，單數與複數的命令、錫安女子",
+          "https://biblehub.com/text/zephaniah/3-14.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:15，君王在城中、免去審判",
+          "https://biblehub.com/text/zephaniah/3-15.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:16，有話、不要懼怕",
+          "https://biblehub.com/text/zephaniah/3-16.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:17，因你、靜默及歡呼",
+          "https://biblehub.com/text/zephaniah/3-17.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:18，愁煩的人、聚集、詞尾",
+          "https://biblehub.com/text/zephaniah/3-18.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:19，拯救、稱讚與名聲",
+          "https://biblehub.com/text/zephaniah/3-19.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 3:20，你們、名聲與稱讚",
+          "https://biblehub.com/text/zephaniah/3-20.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，番 2:15，形容歡樂之城",
+          "https://biblehub.com/text/zephaniah/2-15.htm",
+          "詞形"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Female Musicians，1985.328.12，樂師、手勢與歌者的推測",
+          "https://www.metmuseum.org/art/collection/search/548507",
+          "館藏"
+        ],
+        [
+          "The Met Collection API｜548507，館藏資料和公有領域圖檔 1985.328.12_01.jpg",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/548507",
+          "圖片資料"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access at The Met，公有領域圖像 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:4",
+          "question": "祭司怎樣對待律法？",
+          "phrases": [
+            "**踐踏**律法",
+            "**強解**律法",
+            "**違犯**律法"
+          ],
+          "explanation": "原文的動詞有以暴力對待的意思，受詞竟是律法。中文標準譯本的「踐踏」叫人看見動作，新譯本指明他們自己違犯，和修本讓人想到他們怎樣曲解律法。這樣的人若替別人解釋律法，會叫誰吃虧？[1][2][3][4][6][17][39][65]"
+        },
+        {
+          "ref": "3:7",
+          "question": "句子末了說他們多早，還是多起勁？",
+          "phrases": [
+            "從**一大早**就開始",
+            "**從早起來**就在各樣事上敗壞自己",
+            "他們**殷勤**行惡"
+          ],
+          "explanation": "和修本和中文標準譯本保留清早的畫面，跟第 3、5 節的早晨連在一起。新譯本把一早就起來做的事，譯成他們熱心去做的事。三譯都在「然而」或「可是」之後交代這個叫人失望的反應。[1][2][3][4][6][20][41][67]"
+        },
+        {
+          "ref": "3:8",
+          "question": "上主興起要做甚麼？",
+          "phrases": [
+            "興起一個**擄奪**的日子",
+            "興起**擄掠**的日子",
+            "起來**指證**的日子"
+          ],
+          "explanation": "希伯來文的 עַד（ʿaḏ）可指掠物。同樣的輔音換一個元音，עֵד（ʿēḏ）就是證人。古希臘譯本讀作見證。新譯本把這個讀法放在正文，和修本和中文標準譯本放在旁註。兩幅圖畫不同，接着都說列國要面對上主的判決。[1][2][3][4][6][7][21][44][45][68]"
+        },
+        {
+          "ref": "3:12",
+          "question": "留下來的人，生活和心境如何？",
+          "phrases": [
+            "**卑微貧苦**的百姓",
+            "**困苦貧寒**的百姓",
+            "**謙虛卑微**的人"
+          ],
+          "explanation": "原文的兩個形容詞可以說人貧寒、受苦、地位低微。和修本讓人先看見他們的處境，新譯本讓人想到他們跟上一節自高的人有何分別。中文標準譯本把卑微和貧苦並列。他們在困苦中投靠誰？經文特意再說這一點，免得我們只憑貧富便斷定一個人是否信靠神。[1][2][3][4][6][25][47][48][71]"
+        },
+        {
+          "ref": "3:14",
+          "question": "第 14 節怎樣稱呼歌唱的人？",
+          "phrases": [
+            "**女子**錫安哪",
+            "**錫安**",
+            "錫安的**居民**"
+          ],
+          "explanation": "原文稱呼「錫安女子」，下半節又叫「耶路撒冷女子」。中文標準譯本讓我們聽見有人把城當作女子呼喚。和修本正文直接叫城名，新譯本指明城中的人。這兩個譯本都在旁註留下「女子」的說法。[1][2][3][4][6][27][73]"
+        },
+        {
+          "ref": "3:17",
+          "question": "讀正文，誰靜下來？",
+          "phrases": [
+            "他是**在愛中沉默**",
+            "他**在愛中靜默**",
+            "必**默然愛你**"
+          ],
+          "explanation": "三個中譯的正文都保留安靜的意思。新譯本讓人聽見愛的對象是「你」。中文標準譯本的旁註另外列出「以他的愛使你安穩」，又讓我們知道古希臘譯本讀作「以他的愛更新你」。後兩種解釋，一種涉及動詞怎樣用，另一種涉及可能不同的底本。[1][2][3][4][6][7][10][30][56][57][76]"
+        },
+        {
+          "ref": "3:18",
+          "question": "「你」跟愁煩的人有甚麼關係？",
+          "phrases": [
+            "從**你們中間**招聚",
+            "他們曾**遠離你**",
+            "那些**屬你**"
+          ],
+          "explanation": "「從你」這個短語在「我聚集」之後，緊接着是「他們是」或「他們曾是」。中文標準譯本接上文，說從你們中間招聚。和修本用來說他們離開了這座城，新譯本用來說他們原屬這座城。同一個短語，接在哪裏，會影響整句怎樣讀。[1][2][3][4][6][11][30][77]"
+        },
+        {
+          "ref": "3:20",
+          "question": "上主要領誰回來？",
+          "phrases": [
+            "使你們的**擄民回歸**",
+            "使你們**被擄之人歸回**",
+            "使你們**被擄的人歸回**"
+          ],
+          "explanation": "三譯都聽見被擄的人要回來。中文標準譯本旁註也列「復興你們的家業」。原來這個說法還可以廣指恢復往日光景。這裏緊接着領回和召集的應許，三譯正文都讓我們看見人回來了。[1][2][3][4][6][32][79]"
+        }
+      ],
+      "passage": "西番雅書 3",
+      "focus": [
+        "3:4",
+        "3:7",
+        "3:8",
+        "3:12",
+        "3:14",
+        "3:17",
+        "3:18",
+        "3:20"
+      ],
+      "images": [
+        [
+          "zephaniah-musicians.jpg",
+          "一塊長方形石灰岩浮雕，五名女子的頭部不在殘片上，可見不同的手勢，左邊有一排直立的琴弦。",
+          "古埃及樂師浮雕殘片｜約主前 1347–1330 年",
+          "The Met · 1985.328.12 · Gift of Norbert Schimmel, 1985 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/548507",
+          "看不見嘴巴，還能從甚麼地方猜想誰在唱歌？館方留意到右起第二個人被琴遮去一部分，看不出她手持樂器，推想她可能是歌者。按館方解說，這是古埃及宮廷生活的圖像，跟西番雅筆下的錫安相隔很遠。回到第 14、17 節，詩句怎樣讓我們知道，是誰發出歡呼？[2][10][81][82][83]"
+        ]
+      ],
+      "devotionalLength": 276,
+      "themes": [
+        "誰在城中",
+        "每早晨",
+        "餘民與不義",
+        "喜樂與驕傲",
+        "愛中的靜默"
+      ],
+      "history": [
+        "城中治理者、聖所、古實河外、失去節期。The Met 1985.328.12 埃及樂師殘片，或有歌者。"
+      ],
+      "arguments": [
+        "1–7 未點名的城，四不與三個早晨。8–13 萬民、口舌、餘民。",
+        "14–17 歌者與被歌唱者，18–20 他們到你們。"
+      ],
+      "connections": [
+        "1:12 巡查。2:7、14、15 躺臥；彌 4 瘸腿，賽 12 求告與歡呼。822 手帳接 826。"
+      ],
+      "debates": [
+        "8 掠物或見證，10 誰來，12 貧寒或卑微，17 馬索拉本靜默與古希臘更新，18 愁煩、重擔與羞辱，末段年代及分法。"
+      ],
+      "applications": [
+        "球場歡呼和取笑，叫停並修復。"
+      ],
+      "studyFocus": "11 與 14 同根兩種歡樂，14、17 歌唱歡喜倒序。5、13 不行不義。",
+      "meditation": "3、5、7 早晨有誰在做甚麼？11、14、17 三次歡喜，選一句尊重人的話。",
+      "faith": "上主審斷欺壓並召回受辱者。不能從貧富推算信仰，也不從靜默揣度未說的動機。",
+      "range": "3"
     }
   },
   "canonical": {
