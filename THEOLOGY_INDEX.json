@@ -215220,6 +215220,346 @@
       "meditation": "只讀 21 可指出聽見看見、兩次傾倒和兩聲夜問、水餅和刀弓。默想著眼收到消息者和仍在等候的人。",
       "faith": "區分先知異象和編年史，啟示錄為後來重讀。保留夜問的含混，不用詩代人保證困境期限。",
       "range": "21"
+    },
+    "10747": {
+      "id": 10747,
+      "book": "以賽亞書",
+      "day": 762,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַתַּבֵּט … וְלֹא הִבַּטְתֶּם",
+          "wattabbēṭ … wəlōʾ hibbaṭtem",
+          "你望向……你們卻沒有望向",
+          "賽 22:8、11",
+          "兩次都是 נבט 的使役式，後面同樣用 אֶל 指出目光的方向。第 8 節連續式動詞用第二人稱陽性單數。第 11 節換成複數完成式，前面加了「不」。把兩次目光的落點放在一起，才聽見先知對全城的質問。[2][4][26][27][28]"
+        ],
+        [
+          "רְאִיתֶם … לֹא רְאִיתֶם",
+          "rəʾîṯem … lōʾ rəʾîṯem",
+          "你們看見……你們沒有看見",
+          "賽 22:9、11",
+          "兩次都是 ראה 基本式完成式，第二人稱陽性複數。第 9 節看見大衛城的缺口，第 11 節說他們沒有看見那位早已定意的主。和修第二次譯「不顧念」，讓我們想到，一座城可以怎樣把祂撇在一旁。[2][4][28][29]"
+        ],
+        [
+          "מַשָּׂא … הַמַּשָּׂא",
+          "maśśāʾ … hammaśśāʾ",
+          "默示……那重擔",
+          "賽 22:1、25",
+          "同樣的輔音和讀音，末節還有定冠詞。放在標題，是一篇要宣講的信息。放在釘子上，是掛着的重物。有學者留意到這一首一尾的回聲。若把第 1 節讀成「重擔」，反會錯過這兩處各自的用法。[2][4][20][30]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書第 22 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.22.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書第 22 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書第 22 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/ISA.22.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isa.xml，按 Isa.22.1–25，兩次捆綁、兩組看、這裏那裏、開關、釘子、默示與重擔 查詞形與語序",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Isaiah 22，1–25 節，歧義、代詞、誓言、職銜與角色變化",
+          "https://www.biblegateway.com/passage/?search=Isaiah+22&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "Cambridge Bible for Schools and Colleges｜Isaiah 22，1–14、15–25 節，眼目、計劃、墓地與釘子的兩解",
+          "https://biblehub.com/commentaries/cambridge/isaiah/22.htm",
+          "歷史及語法"
+        ],
+        [
+          "和合本修訂版・神版｜賽 21:2、5–9、15，以攔、盾和弓",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "同卷經文"
+        ],
+        [
+          "Brown–Driver–Briggs｜שעה，賽 22:4 移開目光，Bible Hub H8159",
+          "https://biblehub.com/hebrew/8159.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "NABRE｜Isaiah 22，1–14、15–25 註，繫年、森林庫、造城者和釘子",
+          "https://bible.usccb.org/bible/isaiah/22",
+          "研讀註"
+        ],
+        [
+          "和合本修訂版・神版｜王上 7:2，黎巴嫩林宮的木柱",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王上 10:16–17，放在林宮的盾牌",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Ray Ortlund｜Isaiah，22:1–25，沒有看見上主、兩位總管與大衛的後裔",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "Brown–Driver–Briggs｜כפר，賽 22:14 未蒙赦免的判語，Bible Hub H3722",
+          "https://biblehub.com/hebrew/3722.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חצב，賽 22:16 鑿墓，Bible Hub H2672",
+          "https://biblehub.com/hebrew/2672.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 9:6–7，肩上的政權",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "同卷經文"
+        ],
+        [
+          "Brown–Driver–Briggs｜מַפְתֵּחַ，賽 22:22，鑰匙，Bible Hub H4668",
+          "https://biblehub.com/hebrew/4668.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שְׁכֶם，肩負管治責任，Bible Hub H7926",
+          "https://biblehub.com/hebrew/7926.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָתֵד，掛物的釘和橛子，Bible Hub H3489",
+          "https://biblehub.com/hebrew/3489.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אמן，賽 22:23、25 穩固的地方，Bible Hub H539",
+          "https://biblehub.com/hebrew/539.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מַשָּׂא，賽 22:25 釘上的重物與先知宣告，Bible Hub H4853",
+          "https://biblehub.com/hebrew/4853.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Posen Library｜The Tomb Inscription of the Royal Steward，約主前 700 年，文字殘缺及補讀依據",
+          "https://www.posenlibrary.com/entry/tomb-inscription-royal-steward",
+          "銘文譯讀"
+        ],
+        [
+          "Biblical Archaeology Society｜Isaiah’s Ire，The Tomb of the Royal Steward，兩塊銘文、職銜和墓室",
+          "https://library.biblicalarchaeology.org/sidebar/isaiahs-ire-the-tomb-of-the-royal-steward/",
+          "考古背景"
+        ],
+        [
+          "Mustafaa｜Silwan-inscr.jpg，British Museum WA 125205，CC BY-SA 3.0",
+          "https://commons.wikimedia.org/wiki/File:Silwan-inscr.jpg",
+          "照片原頁"
+        ],
+        [
+          "Wikimedia Commons｜Silwan-inscr.jpg，2272 × 681，原圖",
+          "https://upload.wikimedia.org/wikipedia/commons/7/74/Silwan-inscr.jpg",
+          "照片"
+        ],
+        [
+          "Royal Steward Inscription｜Israel Observer，館藏 1871,1107.1 及照片字痕位置",
+          "https://israelobserver.org/artifacts/royal-steward-inscription/",
+          "圖版對照"
+        ],
+        [
+          "Brown–Driver–Briggs｜נבט，賽 22:8、11 指望，Bible Hub H5027",
+          "https://biblehub.com/hebrew/5027.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Isaiah 22:8，第二人稱單數",
+          "https://biblehub.com/interlinear/isaiah/22-8.htm",
+          "逐詞語法"
+        ],
+        [
+          "Bible Hub｜Isaiah 22:11，做和定的詞尾與兩次否定",
+          "https://biblehub.com/interlinear/isaiah/22-11.htm",
+          "逐詞語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜ראה，賽 22:9 看見，Bible Hub H7200",
+          "https://biblehub.com/hebrew/7200.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Csaba Balogh｜The Stele of YHWH in Egypt，頁 184–185，官職與 22:1、25 回聲",
+          "https://proteo.cj.edu.ro/sites/default/files/documents/publications/2009/1338913762.pdf#page=204",
+          "學術研究"
+        ],
+        [
+          "Brown–Driver–Briggs｜אסר，賽 22:3 兩次被捆綁，Bible Hub H631",
+          "https://biblehub.com/hebrew/631.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יצר，賽 22:11 及 37:26，預先定意，Bible Hub H3335",
+          "https://biblehub.com/hebrew/3335.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "拉施｜以賽亞書 22:23–25 註，舍伯那及倚仗他的人，Chabad 收錄",
+          "https://www.chabad.org/library/bible_cdo/aid/15953/showrashi/true",
+          "猶太釋經傳統"
+        ],
+        [
+          "Brown–Driver–Briggs｜תקע，賽 22:23、25 釘牢與被釘，Bible Hub H8628",
+          "https://biblehub.com/hebrew/8628.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 36:2–3，宮廷總管和書記",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "同卷經文"
+        ],
+        [
+          "Brown–Driver–Briggs｜שֶׁבְנָא，賽 22:15、36:3 的姓名形式，Bible Hub H7644",
+          "https://biblehub.com/hebrew/7644.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜啟 3:7–8，非拉鐵非、大衛的鑰匙和敞開的門",
+          "https://www.bible.com/zh-TW/bible/2625/REV.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王下 18:13–16，猶大諸城和納貢",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王下 20:20，希西家造池引水",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜代下 32:2–8，水、城牆、兵器和倚靠",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜林前 15:19–23、32–34，基督復活與吃喝",
+          "https://www.bible.com/zh-TW/bible/2625/1CO.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "22:3",
+          "question": "弓在誰手上？",
+          "phrases": [
+            "**弓未拉開**就被抓住",
+            "**不用弓箭**就被捆綁",
+            "因**沒有弓箭**而被俘擄"
+          ],
+          "explanation": "מִקֶּשֶׁת（miqqešeṯ）裏只有一個介詞和「弓」。可以理解為還未動用弓箭，或官長沒有弓可用。和修旁註還保留被弓箭手捆綁的讀法。原句連着兩次說被捆綁，立刻打斷了人想逃到遠方的念頭。[1][2][3][4][5][31]"
+        },
+        {
+          "ref": "22:8",
+          "question": "哪一件事吸引了目光？",
+          "phrases": [
+            "**指望**林宮裡的兵器",
+            "**指望**森林庫裏的兵器",
+            "**仰望**“林宮”裡的武器"
+          ],
+          "explanation": "「林宮」讓人想起所羅門的建築，「森林庫」讓人想到裏面存放的東西。請記住譯本用的那個「望」字。下一組同一個動詞，後面跟着的卻是一位行事者。[1][2][3][9][26]"
+        },
+        {
+          "ref": "22:11",
+          "question": "他們沒有望向誰？",
+          "phrases": [
+            "沒有**指望**行這事的",
+            "不**仰望**成就這事的主",
+            "不**仰望**作這事的主"
+          ],
+          "explanation": "《中文標準譯本》兩次都用指望，《新譯本》都用仰望。和修把目光的方向從指望兵器轉到仰望上主。原文說到「這事」，兩次都要從詞尾去找，究竟指哪一件事，值得慢慢讀。[1][2][3][4][5][28]"
+        },
+        {
+          "ref": "22:16",
+          "question": "先知在問權利，還是在問關係？",
+          "phrases": [
+            "在這裡有**什麼人**",
+            "在這裏**靠誰**",
+            "在這裡有**甚麼人**"
+          ],
+          "explanation": "第一句問「甚麼」，第二句問「誰」。若是問舍伯那在城中有甚麼親人，便牽涉他為何選這裏安葬。和修的「靠誰」更叫人想到他的倚仗。原句沒有列出一個人的名字，也不足以證明他一定來自外地。[1][2][3][4][5][6]"
+        },
+        {
+          "ref": "22:23",
+          "question": "哪一種釘子可以把東西掛上去？",
+          "phrases": [
+            "像**橛子**一樣釘在牢固的地方",
+            "像**釘子**釘在堅固的地方",
+            "像**釘子**釘在穩固的地方"
+          ],
+          "explanation": "יָתֵד（yāṯēḏ）可以是固定帳棚的橛子，也可以是掛東西的釘。下一句寫器皿，幫助我們想像家裏那種伸出來、掛得住物件的釘。經文沒有交代它用哪種材料做成。[1][2][3][6][18]"
+        }
+      ],
+      "passage": "以賽亞書 22",
+      "focus": [
+        "22:3",
+        "22:8",
+        "22:11",
+        "22:16",
+        "22:23"
+      ],
+      "images": [
+        [
+          "isaiah-steward.jpg",
+          "狹長灰褐色石塊，淺色字痕排成幾行，靠右上方一大片表面凹陷，文字中斷。",
+          "宮廷總管的墓門銘文｜耶路撒冷西爾灣，約主前 700 年",
+          "British Museum · WA 125205 · Mustafaa，Silwan-inscr.jpg，CC BY-SA 3.0，原圖未改",
+          "https://commons.wikimedia.org/wiki/File:Silwan-inscr.jpg",
+          "先找字痕中斷的地方。考古學者可以讀到職銜「掌管家務的」，卻讀不到完整的名字。學者參考以賽亞書二十二章 15–16 節，推測這裏可能原來刻着舍伯那的全名。既然補名已經用到這段經文，便不能用補回來的名字，反過來證明墓主就是他。這張照片讓我們看見，當時有官員把職銜刻在墓門上。[21][22][23][24][25]",
+          "https://creativecommons.org/licenses/by-sa/3.0/"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "異象谷",
+        "耶路撒冷的眼目",
+        "哀哭和筵席",
+        "舍伯那",
+        "以利亞敬",
+        "大衛家的鑰匙",
+        "父家",
+        "釘子和重擔"
+      ],
+      "history": [
+        "主前 701 年解圍與較晚圍城的背景，王上 7、10 林宮，王下 18、20 引水不定池址。西爾灣墓門銘文 WA 125205，補名曾參考賽 22，非獨立確證。"
+      ],
+      "arguments": [
+        "城在歡呼先知哀哭，三次這裏兩次那裏，交出你的袍與權柄，猶大家的父到他父家。",
+        "題記的默示和結尾的重擔同音，23、25 釘在堅固處重複。"
+      ],
+      "connections": [
+        "21 兩章的吃喝、以攔與弓，9:6 肩上政權，36:3 職銜，37:26 從古時定意。",
+        "代下 32:2–8 仍能倚靠，林前 15:20、32 復活，啟 3:7–8 基督掌鑰匙。"
+      ],
+      "debates": [
+        "官長與弓，池、城或整件事，14 句式，舍伯那家世不可確指。拉施指舊總管，從重複語句傾向新總管，家族任用與編纂假說不作傳記。"
+      ],
+      "applications": [
+        "辦妥喪事之後，留一段安靜容許哀哭。"
+      ],
+      "studyFocus": "22:8–14 同序兩組看，否定前同根做池和行事者，呼召哀哭與耳中的回話。",
+      "meditation": "只讀本章可分辨兩種聲音、所望對象、三次這裏、釘子、掛上去的器皿和父家的份量。",
+      "faith": "審判對當時的城說，死亡不能替人贖罪。基督向非拉鐵非教會說話，分開以利亞敬的職權和基督的應許。",
+      "range": "22"
     }
   },
   "canonical": {
