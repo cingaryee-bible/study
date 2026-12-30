@@ -3,6 +3,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const read=f=>fs.readFileSync('docs/'+f,'utf8')
 const checks=[
  [215,'surveyorcat',30766,782,'micah-rope.jpg','12.181.219',554338,'2.4-5','2.2','לְךָ'],
+ [216,'scantephah',10770,784,'micah-granary.jpg','11.150.3',555954,'6.10','6.11','רֶשַׁע'],
 ]
 const key='my-study-journal.beta.1'
 async function launch(journal,hash='#bag'){
