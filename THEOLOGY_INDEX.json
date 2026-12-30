@@ -214913,6 +214913,313 @@
       "meditation": "只讀當日可指出呼求者、受辱者、兩處仰望的人及沿海居民的問話。",
       "faith": "列國同蒙福，以色列仍為產業，外邦信徒不可自誇。不代受苦者解釋苦因，不將被擄者蒙羞歸責受辱者。",
       "range": "19、20"
+    },
+    "10746": {
+      "id": 10746,
+      "book": "以賽亞書",
+      "day": 761,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הַמְצַפֶּה … שֹׁמֵר",
+          "hamṣappeh … šōmēr",
+          "瞭望的人……守夜的人",
+          "賽 21:6、11",
+          "前一個是 צפה 的加強式主動分詞，有定冠詞，受命向遠處看。後一個是 שמר 的基本式主動分詞，用在呼喚之中。兩個都是陽性單數。若只留意他們站在哪裏，容易忘了第 11 節根本沒有提到樓，只讓我們聽見有人在找他。[2][4][14][15]"
+        ],
+        [
+          "וְהִקְשִׁיב קֶשֶׁב רַב־קָשֶׁב",
+          "wəhiqšîḇ qešeḇ raḇ-qāšeḇ",
+          "他要十分留心",
+          "賽 21:7",
+          "先是一個使役式第三人稱陽性單數的動詞，接着用同根名詞作受詞，再添上表示「多」的字，末了又來一次那個名詞。讀到這裏不妨慢一點，聽聽和修怎樣讓「聽」字也響起兩次。[2][4][10][22]"
+        ],
+        [
+          "מַה־מִּלַּיְלָה … מַה־מִּלֵּיל",
+          "mah-millaylâ … mah-millêl",
+          "夜裏如何……夜裏如何",
+          "賽 21:11",
+          "兩次都是疑問詞，接着是介詞 מִן 和「夜」。第一次的夜讀 laylâ，第二次讀 lêl。同一個問題，第二次收短了一個音節。沒有回答插在兩句之間。讀者也跟着多等了一會。[2][4][11][23]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書第 21 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.21.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書第 21 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書第 21 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/ISA.21.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isa.xml，按 Isa.21.1–17，動詞、分詞、夜的長短讀音和四次介詞 查詞形與語序",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Isaiah 21，1–17 節，題記、聽看、油、騎兵、古卷、禾場和夜",
+          "https://www.biblegateway.com/passage/?search=Isaiah+21&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "Cambridge Bible for Schools and Colleges｜Isaiah 21，導言及 1–17 節，兩次戰役的解釋、守望、夜問、商隊和餅",
+          "https://biblehub.com/commentaries/cambridge/isaiah/21.htm",
+          "歷史及語法"
+        ],
+        [
+          "和合本修訂版・神版｜賽 13:1、8、17–18，陣痛及瑪代",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "同卷經文"
+        ],
+        [
+          "NABRE｜Isaiah 21，1–5、11–16 節註，主前 539 年、盾牌、綠洲和基達",
+          "https://bible.usccb.org/bible/isaiah/21",
+          "研讀註"
+        ],
+        [
+          "和合本修訂版・神版｜撒下 1:21，掃羅的盾牌",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Brown–Driver–Briggs｜קֶשֶׁב，賽 21:7 同根受詞，Bible Hub H7182",
+          "https://biblehub.com/hebrew/7182.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜לַיְלָה，夜的兩種形式和複數，Bible Hub H3915",
+          "https://biblehub.com/hebrew/3915.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Ray Ortlund｜Isaiah，21:1–10，驚恐、禾場與啟示錄",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "和合本修訂版・神版｜創 36:8–9，西珥和以東",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Brown–Driver–Briggs｜צפה，賽 21:6 瞭望的人，Bible Hub H6822",
+          "https://biblehub.com/hebrew/6822.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שמר，賽 21:11–12 守夜者，Bible Hub H8104",
+          "https://biblehub.com/hebrew/8104.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עֲרָב，賽 21:13 北阿拉伯草原，Bible Hub H6152",
+          "https://biblehub.com/hebrew/6152.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נדד，賽 21:14–15 逃難，Bible Hub H5074",
+          "https://biblehub.com/hebrew/5074.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 16:13–14，摩押和雇工的年數",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "同卷經文"
+        ],
+        [
+          "Brown–Driver–Briggs｜קֶשֶׁת，賽 21:17 以弓指弓箭手，Bible Hub H7198",
+          "https://biblehub.com/hebrew/7198.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "The Met｜Plaque fragment with battle scene，52.23.7，尼姆魯德西北宮、戰車及駕車人",
+          "https://www.metmuseum.org/art/collection/search/324204",
+          "館藏原頁"
+        ],
+        [
+          "The Met｜DP110566.jpg",
+          "https://images.metmuseum.org/CRDImages/an/web-large/DP110566.jpg",
+          "館方圖檔"
+        ],
+        [
+          "Bible Hub｜Isaiah 21:7，留意的動詞及名詞",
+          "https://biblehub.com/interlinear/isaiah/21-7.htm",
+          "逐詞語法"
+        ],
+        [
+          "Bible Hub｜Isaiah 21:11，兩種夜的讀音",
+          "https://biblehub.com/interlinear/isaiah/21-11.htm",
+          "逐詞語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜רֶכֶב，賽 21:7、9 車輛或騎乘者，Bible Hub H7393",
+          "https://biblehub.com/hebrew/7393.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צֶמֶד，賽 21:7、9 一對，Bible Hub H6776",
+          "https://biblehub.com/hebrew/6776.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Isaiah 21:12，來、又有黑夜與命令式",
+          "https://biblehub.com/interlinear/isaiah/21-12.htm",
+          "逐詞語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜נגד，向人傳報，賽 21:2 被動式，Bible Hub H5046",
+          "https://biblehub.com/hebrew/5046.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "A. K. Grayson 譯，Livius 修訂｜ABC 7，Nabonidus Chronicle，iii.12–22，戰役、進城和神廟",
+          "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle?level=3",
+          "巴比倫編年史"
+        ],
+        [
+          "和合本修訂版・神版｜啟 14:8，第二位天使",
+          "https://www.bible.com/zh-TW/bible/2625/REV.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟 18:2–3，大城和列國",
+          "https://www.bible.com/zh-TW/bible/2625/REV.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Swete’s Septuagint｜Isaiah 21:11，Ἰδουμαίας",
+          "https://biblehub.com/sepd/isaiah/21.htm",
+          "希臘古譯"
+        ],
+        [
+          "Bible Hub｜Isaiah 21:14，提水和迎接的詞形",
+          "https://biblehub.com/interlinear/isaiah/21-14.htm",
+          "逐詞語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜קדם，賽 21:14，申 23:5 希伯來文節號，帶東西迎接，Bible Hub H6923",
+          "https://biblehub.com/hebrew/6923.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜申 23:3–5，亞捫、摩押和路上的食物",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Bible Hub｜Deuteronomy 23:4，קִדְּמוּ、餅和水",
+          "https://biblehub.com/interlinear/deuteronomy/23-4.htm",
+          "逐詞語法"
+        ],
+        [
+          "和合本修訂版・神版｜哈 2:1–3，站立與等候",
+          "https://www.bible.com/zh-TW/bible/2625/HAB.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 130:5–8，兩次等候天亮",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.130.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "21:7",
+          "question": "一對，指馬還是騎兵？",
+          "phrases": [
+            "**駢馬的戰車**",
+            "一對一對**騎着馬的軍隊**",
+            "**騎兵一對一對**而來"
+          ],
+          "explanation": "רֶכֶב（reḵeḇ）常指車輛或戰車，這裏又連用在驢和駱駝身上。若指整隊騎乘的人，צֶמֶד（ṣemeḏ，一對）就可以指兩名騎兵。三譯各自把第 7 節交代的隊形帶到第 9 節，讓人一眼認出等候已久的訊號。[1][2][3][4][5][24][25]"
+        },
+        {
+          "ref": "21:8",
+          "question": "是誰喊？還是怎樣喊？",
+          "phrases": [
+            "**守望者**呼喊",
+            "他**如獅子般**吼叫",
+            "**守望者**"
+          ],
+          "explanation": "馬所拉文本有 אַרְיֵה（ʾaryēh，獅子），沒有明寫「如」。和修把獅子理解為形容喊聲。按《新譯本》旁註和 NET 譯註，死海古卷及敘利亞古譯支持讀成「看見的人」，這樣就說明了喊話者的身分。下一句是他親口說自己守了多久。[1][2][3][4][5]"
+        },
+        {
+          "ref": "21:10",
+          "question": "消息是說給誰聽的？",
+          "phrases": [
+            "在打穀場上的**我的子民**",
+            "**我禾場上的穀物**啊",
+            "**我禾場上的穀**啊"
+          ],
+          "explanation": "原句下半個稱呼直譯是「我禾場的兒子」。《中文標準譯本》把比喻中的人說了出來。另兩譯留住穀粒的模樣。讀到句末的「你們」，禾場上的穀物才成了正在聽先知說話的人。[1][2][3][4][5][6]"
+        },
+        {
+          "ref": "21:12",
+          "question": "黑夜一定在早晨之後再來嗎？",
+          "phrases": [
+            "黑夜還會**再來**",
+            "黑夜**將臨**",
+            "黑夜也會**再來**"
+          ],
+          "explanation": "希伯來文只用一次「來」，說完早晨，又加上 וְגַם־לָיְלָה（wəḡam-lāylâ，也有黑夜）。三個譯本都補上動詞，把早晨和黑夜排成先後。若照原文的短句停一停，我們會聽到守夜的人同時報出兩樣，仍未報時。[1][2][3][4][6][26]"
+        }
+      ],
+      "passage": "以賽亞書 21",
+      "focus": [
+        "21:7",
+        "21:8",
+        "21:10",
+        "21:12"
+      ],
+      "images": [
+        [
+          "isaiah-chariot.jpg",
+          "狹長的象牙殘片上有細線刻出兩個向右的人頭，左下方有半個車輪，右邊可見舉起的手臂。",
+          "戰車上的兩個人｜尼姆魯德，約主前九世紀",
+          "The Met · 52.23.7 · Rogers Fund, 1952 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/324204",
+          "先找左下角的輪輻，再沿着線條往上看。館方辨認出車上有兩個亞述人，一個拉着韁繩，一個舉弓。整塊殘片只有 7.7 厘米長。車上的一雙人、拉車的兩匹馬和各騎一匹馬的兩個人，是三幅不同的畫面。這件象牙刻片讓我們練習分辨，不能替第 7 節選定譯法，也沒有記下這一仗的地名。[20][21]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "海邊曠野",
+        "巴比倫傾倒",
+        "禾場",
+        "守望與夜問",
+        "度瑪和西珥",
+        "底但和提瑪",
+        "基達"
+      ],
+      "history": [
+        "尼姆魯德戰車象牙刻片 52.23.7，車上二人不裁決第 7 節。主前 710 年或 539 年，ABC 7 第三欄入城與神廟禮儀。"
+      ],
+      "arguments": [
+        "領受者的陣痛。第 7、9 節隊伍之間複數的夜。兩次傾倒接兩次夜問，兩個守望用詞。",
+        "一個逃、四次從面前，弓與弓箭手。"
+      ],
+      "connections": [
+        "13:8、17 陣痛和瑪代，撒下 1:21 抹油的盾，創 36:8 西珥。16:14 雇工三年和一年。",
+        "申 23:4 餅和水，哈 2:1–3 看和聽，詩 130:5–8 守夜，啟 14:8、18:2–3 重讀兩次傾倒。22 章再讀吃喝。"
+      ],
+      "debates": [
+        "聽和看是痛的原因或結果。戰車或騎兵，獅子或看見者，禾場的兒子，度瑪或以東，早晨也有黑夜，迎接的完成式和呼籲。"
+      ],
+      "applications": [
+        "不眠之夜，為仍在等待的事再禱告。"
+      ],
+      "studyFocus": "21:2、6、10 同根揭示、報告、告訴，先知先領受，再有守望者，最後傳達所聽。",
+      "meditation": "只讀 21 可指出聽見看見、兩次傾倒和兩聲夜問、水餅和刀弓。默想著眼收到消息者和仍在等候的人。",
+      "faith": "區分先知異象和編年史，啟示錄為後來重讀。保留夜問的含混，不用詩代人保證困境期限。",
+      "range": "21"
     }
   },
   "canonical": {
