@@ -24,7 +24,7 @@
     ],
     [
       366,
-      415
+      425
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      415
+      425
     ]
   ],
   "pendingFullText": [
     [
-      416,
+      426,
       730
     ]
   ],
   "next": {
-    "day": 416,
-    "id": 10410,
+    "day": 426,
+    "id": 10420,
     "book": "撒母耳記上",
-    "range": "全卷"
+    "range": "10"
   },
   "queue": [
-    [
-      416,
-      425
-    ],
     [
       426,
       435
@@ -12622,6 +12618,295 @@
           "416–417 以利、432 下山、468 詩 6、501 休書、538 油燈、668 詩 37"
         ]
       }
+    },
+    {
+      "range": [
+        416,
+        425
+      ],
+      "date": "2026-12-30",
+      "theme": "從誰在聽到誰作王",
+      "base": "3a17a85acc4dff6050d642cc453e7ce168876c32",
+      "build": "8c50f4a5bc11ab22",
+      "entries": [
+        {
+          "day": 416,
+          "id": 10410,
+          "book": "撒母耳記上",
+          "range": "全卷",
+          "passage": "撒母耳記上 3:8–10",
+          "revision": 7,
+          "fingerprint": "e9a18a62ef8083081d48fac4838b54514a60a9804cbcabe5a10027068ee8f182",
+          "minutes": 20,
+          "focus": "太 7 的聽與行帶出王要聽誰，先到示羅看以利學會辨認。",
+          "reading": "導論預讀，重返 419、424、431、449，未知的作者身分與上帝默示分述。",
+          "observation": "只以 3:8–10 試讀，留意兩句的稱呼。",
+          "meditation": "第三次的「才」，師生都要聆聽。",
+          "religion": "拉吉陶燈比故事晚數百年。",
+          "comparison": [
+            "3:10",
+            "8:7",
+            "8:19"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 266,
+          "example": "崇拜週刊和熟悉的講題",
+          "response": "記下一句到 419 重讀",
+          "open": [],
+          "acceptedBuild": "8c50f4a5bc11ab22"
+        },
+        {
+          "day": 417,
+          "id": 10411,
+          "book": "撒母耳記上",
+          "range": "1",
+          "passage": "撒母耳記上 1",
+          "revision": 5,
+          "fingerprint": "ed08d9cb5cb5f022010ee7a550b8bdb8368085e6a40ec98f433186684d7b626b",
+          "minutes": 25,
+          "focus": "以利見嘴唇動，哈拿說出委屈，等到帶孩子回來才解釋當年所求。",
+          "reading": "哈拿第一次和再到以利面前，賜與求重現。",
+          "observation": "誰聽到祈求，誰只聽見解釋。",
+          "meditation": "祝福與成就隔了一段時間，不承諾生育。",
+          "religion": "拉吉碗只看形狀。",
+          "comparison": [
+            "1:5",
+            "1:13",
+            "1:19"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 270,
+          "example": "代禱時保留私事",
+          "response": "按當事人意願使用資料",
+          "open": [],
+          "acceptedBuild": "8c50f4a5bc11ab22"
+        },
+        {
+          "day": 418,
+          "id": 10412,
+          "book": "撒母耳記上",
+          "range": "2",
+          "passage": "撒母耳記上 2",
+          "revision": 5,
+          "fingerprint": "6532963802d238ad0e05ac07da957a209b83a61a063f428646f0e125847260f5",
+          "minutes": 30,
+          "focus": "讚歌中的飽足者求食，落到享用祭物的以利一家。",
+          "reading": "祭肉與求餅，忠心祭司與穩固之家。",
+          "observation": "角、肉和餅在誰手裏。",
+          "meditation": "責備兒子與分享好處可以並存。",
+          "religion": "以東陶紡輪，操作說明另件。",
+          "comparison": [
+            "2:5",
+            "2:12",
+            "2:29"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 273,
+          "example": "看不見的加班",
+          "response": "補上預備和善後的工時",
+          "open": [],
+          "acceptedBuild": "8c50f4a5bc11ab22"
+        },
+        {
+          "day": 419,
+          "id": 10413,
+          "book": "撒母耳記上",
+          "range": "3",
+          "passage": "撒母耳記上 3",
+          "revision": 5,
+          "fingerprint": "6a501547da8a5d352aa3e59cd752f188805c012a3797d5387a440698f5f7b773",
+          "minutes": 25,
+          "focus": "撒母耳未認識，以利知情，百姓認出先知。",
+          "reading": "從話稀少到耶和華再顯現，察驗留選讀。",
+          "observation": "兩次我在這裏。",
+          "meditation": "不要把揭發的風險全交給孩子。",
+          "religion": "第二盞拉吉燈與照管燈火。",
+          "comparison": [
+            "3:13",
+            "3:13",
+            "3:19"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 292,
+          "example": "向權責者陳述惡行",
+          "response": "找獨立投訴途徑",
+          "open": [],
+          "acceptedBuild": "8c50f4a5bc11ab22"
+        },
+        {
+          "day": 420,
+          "id": 10414,
+          "book": "撒母耳記上",
+          "range": "4",
+          "passage": "撒母耳記上 4",
+          "revision": 5,
+          "fingerprint": "6606825044e5f88c7abcad88169314c81554042b44e9119cb38b9c123f794dd3",
+          "minutes": 25,
+          "focus": "戰場上盼獲救，示羅傳來三次次序有別的死訊。",
+          "reading": "4:20–22 從沒有回答到兩次提起榮耀離開。",
+          "observation": "約櫃在三個消息中的位置。",
+          "meditation": "哀傷未因喜訊消失。",
+          "religion": "意大利畫迎入聖殿，另有異教言語提示。",
+          "comparison": [
+            "4:3",
+            "4:8",
+            "4:22"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 269,
+          "example": "新生和喪親同時發生",
+          "response": "容讓記念逝者的安靜",
+          "open": [],
+          "acceptedBuild": "8c50f4a5bc11ab22"
+        },
+        {
+          "day": 421,
+          "id": 10415,
+          "book": "撒母耳記上",
+          "range": "5",
+          "passage": "撒母耳記上 5",
+          "revision": 5,
+          "fingerprint": "08cb0864f6846be44c00dceff4ef10410bdd169d3e23f9d29097551a57b9ce5f",
+          "minutes": 20,
+          "focus": "先有兩隻折斷的手，終有敵城傳到天上的呼聲。",
+          "reading": "哀聲上達之後，兩段結尾所說不同。",
+          "observation": "兩個清晨與兩次召領袖。",
+          "meditation": "跟到接收的一方。",
+          "religion": "十六世紀大袞廟版畫，宗教說明。",
+          "comparison": [
+            "5:4",
+            "5:6",
+            "5:10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 272,
+          "example": "棄置傢俬阻路",
+          "response": "安排運送與費用",
+          "open": [],
+          "acceptedBuild": "8c50f4a5bc11ab22"
+        },
+        {
+          "day": 422,
+          "id": 10416,
+          "book": "撒母耳記上",
+          "range": "6",
+          "passage": "撒母耳記上 6",
+          "revision": 5,
+          "fingerprint": "7320091d77548410376cc3890efc1ff27ce63c96f0eca271f859a77cc354b5b9",
+          "minutes": 25,
+          "focus": "非利士人看牛車的方向，伯‧示麥人從歡喜變為哀哭。",
+          "reading": "三次觀看與尚未答完的兩個問題。",
+          "observation": "車、母牛、觀看者。",
+          "meditation": "不要求第五章或雅各書，見到機會仍須衡量。",
+          "religion": "埃及浮雕不顯示母牛揀選條件，另有占卜提示。",
+          "comparison": [
+            "6:5",
+            "6:19",
+            "6:19",
+            "6:20"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 291,
+          "example": "有人退修留下學額",
+          "response": "辨別願望與已知事實",
+          "open": [],
+          "acceptedBuild": "8c50f4a5bc11ab22"
+        },
+        {
+          "day": 423,
+          "id": 10417,
+          "book": "撒母耳記上",
+          "range": "7",
+          "passage": "撒母耳記上 7",
+          "revision": 5,
+          "fingerprint": "0b9b058d5e7f02d8116fd1d9e79da7377e4c3aa5d85afe066708d43203d9e92e",
+          "minutes": 25,
+          "focus": "百姓認罪、求代禱、承認蒙幫助，士師仍要年年巡行。",
+          "reading": "從 12 到 16 節再到拉瑪。13 章問題另列。",
+          "observation": "三次我們。",
+          "meditation": "記念幫助也記念改正。",
+          "religion": "帕爾米拉還願壇，不當米斯巴紀念石。",
+          "comparison": [
+            "7:2",
+            "7:8",
+            "7:12",
+            "7:16"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 267,
+          "example": "周年特刊回憶甚麼",
+          "response": "記下實際修正",
+          "open": [],
+          "acceptedBuild": "8c50f4a5bc11ab22"
+        },
+        {
+          "day": 424,
+          "id": 10418,
+          "book": "撒母耳記上",
+          "range": "8",
+          "passage": "撒母耳記上 8",
+          "revision": 5,
+          "fingerprint": "9e341a850d3264c2a33c03bf45ae4cbda506a2da9b776f843c273f203dbabf06",
+          "minutes": 25,
+          "focus": "收賄的申訴有根據，立王代價要各家承受。",
+          "reading": "上帝三次吩咐聽從，百姓卻不肯聽。",
+          "observation": "長老與百姓兩次提要求。",
+          "meditation": "跑在車前的是兒子，烤餅的是女兒。",
+          "religion": "古王國磨穀人像只存頭及部分軀幹。",
+          "comparison": [
+            "8:3",
+            "8:11",
+            "8:16",
+            "8:21"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 270,
+          "example": "團年飯的廚房",
+          "response": "讓平常招待的人入席",
+          "open": [],
+          "acceptedBuild": "8c50f4a5bc11ab22"
+        },
+        {
+          "day": 425,
+          "id": 10419,
+          "book": "撒母耳記上",
+          "range": "9",
+          "passage": "撒母耳記上 9",
+          "revision": 5,
+          "fingerprint": "d608e0222d68227b5e8ac2d2f6684a36fcbbfce1bc47b226085f53fec13ff3e3",
+          "minutes": 25,
+          "focus": "讀者先聽見任命，掃羅還在問路。王要救上帝所稱為我的百姓的人。",
+          "reading": "第 16 節三次我的百姓與第 17 節治理，區別昨日和今日的呼求。",
+          "observation": "城門口向先見的第一句。",
+          "meditation": "尊重尋驢者當時所知。",
+          "religion": "埃及陶驢讓人看動物的造型。",
+          "comparison": [
+            "9:1",
+            "9:8",
+            "9:16",
+            "9:20"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 277,
+          "example": "舊相中的未知",
+          "response": "記念後來明白的幫助",
+          "open": [],
+          "acceptedBuild": "8c50f4a5bc11ab22"
+        }
+      ],
+      "translationGroups": 34,
+      "phraseChecks": 102,
+      "sourceCount": 205,
+      "checks": {
+        "scope": "導論與撒上 1–9，核希伯來文本、古譯、詩歌、平行陳述、照片及三譯正文與註。",
+        "reader": "本機 Chromium、WebKit 320、390 逐篇試讀。固定撒上後停服重開。圖為預取原圖。",
+        "readingTime": "導論、短章 20 分，較長 25 分，第二章估 30 分。另收古卷與跨卷材料。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "撒上 13、15、16、31，代上 10、13、15 和王上 12。代下、路加待主讀。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -12631,7 +12916,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 416–730 日全文及主題覆核",
+      "第 426–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -14031,12 +14316,12 @@
     "fullTextRead": [
       [
         366,
-        415
+        425
       ]
     ],
     "pending": [
       [
-        416,
+        426,
         730
       ]
     ],
@@ -14072,7 +14357,6 @@
       ]
     ],
     "turnsToCheck": [
-      416,
       432,
       449,
       466,

@@ -78,4 +78,9 @@ if(reviewed>=415){
  check(year[410],'第 31 和第 32 節。')
  check(year[414],'讀 7:21–29。')
 }
+if(reviewed>=425){
+ assert.throws(()=>check(year[421],'第 5 章的讀者又憑甚麼知道？'),/Day 422 /)
+ assert.throws(()=>check(year[421],'讀雅 1:5。'),/Day 422 /)
+ check(year[421],'比較第 2 節和第 20 節。')
+}
 console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')
