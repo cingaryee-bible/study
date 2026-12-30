@@ -191300,6 +191300,167 @@
       "faith": "不假定祭司聽過末段，不以共同歸回填補受害家屬的結局。",
       "devotionalLength": 259,
       "range": "阿摩司書 7:10–17、阿摩司書 9:11–15"
+    },
+    "20711": {
+      "id": 20711,
+      "day": 724,
+      "book": "何西阿書",
+      "kind": "書卷導論",
+      "revision": 2,
+      "words": [
+        [
+          "דְּבַר־יְהוָה",
+          "dəḇar YHWH",
+          "耶和華的話",
+          "何 1:1、4:1",
+          "三個中文譯本都先報年代。希伯來文最先讓我們聽見的，卻是「耶和華的話」。到了第四章，這幾個字又出現了。第一次交代誰領受這話，第二次請一群人聽。試看看這話從一個人那裏傳到了誰的耳中。[1][2][3][4][12]"
+        ],
+        [
+          "הוֹשֵׁעַ",
+          "hôšēaʿ",
+          "何西阿",
+          "何 1:1",
+          "這名字跟「拯救」有關。讀到「救」字，不妨在旁邊記下是誰救誰。從一個名字可以學會問這個問題，答案卻要聽完整句話才知道（1:7、14:3）。[4][10][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜何西阿書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/HOS.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜何西阿書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HOS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜何西阿書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/HOS.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hos.xml，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hos.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Hosea 1，逐節譯註與研讀註",
+          "https://www.biblegateway.com/passage/?search=Hosea+1&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Eric J. Tully｜Hosea，The Gospel Coalition，導論與分段",
+          "https://www.thegospelcoalition.org/commentary/hosea/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Ripe barley，1985.328.24",
+          "https://www.metmuseum.org/art/collection/search/544065",
+          "館藏原頁"
+        ],
+        [
+          "《和合本修訂版・神版》｜摩 7:13–15",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 17:1–6",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Brown–Driver–Briggs｜הוֹשֵׁעַ，第 2、3 義，君王與先知",
+          "https://biblehub.com/hebrew/1954.htm",
+          "辭典"
+        ],
+        [
+          "Rolf A. Jacobson、Michael J. Chan｜Introducing the Old Testament，Hosea 章摘要，分段與文士整理",
+          "https://bakeracademic.com/pages/jacobson-chan-introducing-the-old-testament-esources-pt-2",
+          "研究資料"
+        ],
+        [
+          "Eric J. Tully｜Hosea: A Handbook on the Hebrew Text，頁 17–26，標題、婚姻與名字（試閱）",
+          "https://api.pageplace.de/preview/DT0400.9781481302814_A42531022/preview-9781481302814_A42531022.pdf",
+          "希伯來文句法"
+        ],
+        [
+          "NABRE｜The Book of Hosea，北國稱呼、政治環境與宣講年代",
+          "https://bible.usccb.org/bible/hosea/0",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 14:23–29",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 15:8–15",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Rolf A. Jacobson，Tyler Mayfield 修訂｜Introductory Issues in Hosea，家庭、暴力與歷史處境",
+          "https://enterthebible.org/courses/hosea/lessons/introductory-issues-in-hosea/",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版・神版》｜拿 1:1–2",
+          "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:1",
+          "question": "聽到哪幾個字，才知道先知是誰的兒子？",
+          "phrases": [
+            "耶和華的話語臨到了**貝爾里**的兒子何西阿",
+            "耶和華的話臨到**備利**的兒子何西阿",
+            "耶和華的話臨到**備利**的兒子何西阿"
+          ],
+          "explanation": "《中文標準譯本》的「貝爾里」就是另外兩譯的「備利」。同節的「希西加」也就是希西家。三譯都把先知放在句末，讀到最後才知道上主的話臨到誰。希伯來文在列王名以前就已把領受者和父親的名字並排寫出來。[1][2][3][4][12]"
+        }
+      ],
+      "range": "全卷",
+      "passage": "何西阿書 1:1、何西阿書 6:4–6、何西阿書 14:1–5",
+      "focus": [
+        "1:1"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544065/1151788/main-image",
+          "淺色石塊上，飽滿的麥穗向一邊傾斜。",
+          "成熟的大麥｜埃及阿瑪爾納時期，約公元前 1347–1330 年，彩繪石灰岩",
+          "The Met · 1985.328.24 · Gift of Norbert Schimmel, 1985 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/544065",
+          "這塊殘件可能原在阿瑪爾納。看得見麥穗，卻看不到誰在耕種。館方也未能確定原來整幅畫的內容。它比何西阿早了幾個世紀，借這幅圖想想，從一份收成能看出多少背後的照料？[7]"
+        ]
+      ],
+      "devotionalLength": 265,
+      "themes": [
+        "先知蒙召",
+        "命名與歸屬",
+        "回轉"
+      ],
+      "history": [
+        "八世紀北國與猶大王表，亞述興起"
+      ],
+      "arguments": [
+        "1:1 兩組父子，按稱呼辨角色，王表作年代背景"
+      ],
+      "connections": [
+        "723 摩 7 的所屬；725 命名；730、738 歸回；739 拿 1:1"
+      ],
+      "debates": [
+        "王表與整理地、宣講結束與生卒不同問題"
+      ],
+      "applications": [
+        "堂會週刊、記念常被職務遮蓋的人"
+      ],
+      "studyFocus": "何以先列王名又轉到一個孩子？",
+      "meditation": "本頁兩對父子與孩子的名字即可回應，試讀自選",
+      "faith": "把先知傳述和整理過程與卷首宣稱分清楚。保留哀痛與安全界線。"
     }
   },
   "canonical": {
