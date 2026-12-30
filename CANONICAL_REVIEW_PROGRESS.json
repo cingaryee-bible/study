@@ -24,7 +24,7 @@
     ],
     [
       366,
-      385
+      395
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      385
+      395
     ]
   ],
   "pendingFullText": [
     [
-      386,
+      396,
       730
     ]
   ],
   "next": {
-    "day": 386,
-    "id": 10380,
-    "book": "士師記",
-    "range": "16"
+    "day": 396,
+    "id": 10390,
+    "book": "路得記",
+    "range": "4"
   },
   "queue": [
-    [
-      386,
-      395
-    ],
     [
       396,
       405
@@ -11755,6 +11751,298 @@
           "第 385–386 日兩個二十年結語待連讀"
         ]
       }
+    },
+    {
+      "range": [
+        386,
+        395
+      ],
+      "date": "2026-12-30",
+      "theme": "從各人回家到一家人寄居，誰可以作決定？",
+      "base": "0e0b703720976b68a7f04a8872cbf12014d6e8fc",
+      "build": "7647f91ccbe58f40",
+      "entries": [
+        {
+          "day": 386,
+          "id": 10380,
+          "book": "士師記",
+          "range": "16",
+          "passage": "士師記 16",
+          "revision": 5,
+          "fingerprint": "44349ab725f880fd92af324d4bc1de49680c26bca4b0c656e1f648d27c37eb83",
+          "minutes": 30,
+          "focus": "參孫自信脫身，末了承認需要牽引和力量。",
+          "reading": "禱告、柱子和安葬留主文。第 252 日經文的生死對照另收。",
+          "observation": "誰不知道，誰看出實情。重讀二十年另列。",
+          "meditation": "三次離開和最後懇求都在本章。",
+          "religion": "大袞是非利士人敬奉的神明，圖中腮骨是畫家安排。",
+          "comparison": [
+            "16:20",
+            "16:28"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "熟練的手藝與禱告",
+          "response": "工作前記下不願越過的界線",
+          "open": [],
+          "acceptedBuild": "7647f91ccbe58f40"
+        },
+        {
+          "day": 387,
+          "id": 10381,
+          "book": "士師記",
+          "range": "17、18",
+          "passage": "士師記 17、士師記 18",
+          "revision": 5,
+          "fingerprint": "0cd2fb50b3d407c2ec72f00aee96caa48ae878427024bda39bf256882fdac96d",
+          "minutes": 30,
+          "focus": "受聘者的回答、探子的報告和拉億無人救。",
+          "reading": "兩種時限不能相等。比較家堂與示羅，不把人物的話當保證。",
+          "observation": "兩份條件與三人的肯定分開。",
+          "meditation": "按 17:13 與 18:7、28 辨斷言和距離。",
+          "religion": "家中神像和自立祭司，版畫為拉班找尋，另加歸屬。",
+          "comparison": [
+            "17:13",
+            "18:6",
+            "18:19",
+            "18:28"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 267,
+          "example": "租得場地後發通告",
+          "response": "為孤立者代禱，留心分配",
+          "open": [],
+          "acceptedBuild": "7647f91ccbe58f40"
+        },
+        {
+          "day": 388,
+          "id": 10382,
+          "book": "士師記",
+          "range": "19",
+          "passage": "士師記 19",
+          "revision": 6,
+          "fingerprint": "37b748fa45e3c99d7d1e5f47fbcd18f980ab99a877508b8ccf8d5cd2bfe1e05a",
+          "minutes": 25,
+          "focus": "門口的款待沒有護住女子，辨兩次抓住。",
+          "reading": "兩個動詞和詞尾支持丈夫說，保留 Ryan 主張及閱讀停點。",
+          "observation": "稱謂與去留。",
+          "meditation": "第 3、28 節打算與實言，接待如何縮窄。",
+          "religion": "晚期修院門柱只作視線參照。",
+          "comparison": [
+            "19:2",
+            "19:25",
+            "19:27",
+            "19:29"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 274,
+          "example": "聚會後誰需要地方停留",
+          "response": "安排有私隱的等候處，可停筆",
+          "open": [],
+          "acceptedBuild": "7647f91ccbe58f40"
+        },
+        {
+          "day": 389,
+          "id": 10383,
+          "book": "士師記",
+          "range": "20",
+          "passage": "士師記 20",
+          "revision": 5,
+          "fingerprint": "1192749476924d23abcf3a7ea61747552413dce8358b601c15b016ce92faf246",
+          "minutes": 35,
+          "focus": "一份證詞之後的同心、問責與失控。",
+          "reading": "非尼哈家系提示篇序未必就是年代。施害者責任與集體報復分辨。",
+          "observation": "只用 20:3–7、18、23、28，撤去必讀上章。",
+          "meditation": "由丈夫自己交代的行動找空白，不要求重讀侵害。",
+          "religion": "曠野安營圖非米斯巴集會。",
+          "comparison": [
+            "20:8",
+            "20:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 277,
+          "example": "會議紀錄",
+          "response": "保護措施與查證責任分列",
+          "open": [],
+          "acceptedBuild": "7647f91ccbe58f40"
+        },
+        {
+          "day": 390,
+          "id": 10384,
+          "book": "士師記",
+          "range": "21",
+          "passage": "士師記 21",
+          "revision": 5,
+          "fingerprint": "a2de9b5008e9822bfd978f5aacfdcd25498e8b885dc60642632d1b6a1a60e645",
+          "minutes": 25,
+          "focus": "兩誓讓長老費心保護發誓者。",
+          "reading": "守誓的代價被轉嫁。保留閱讀停點。",
+          "observation": "第 10、20 節的發令人和兩種回家。",
+          "meditation": "改以本章 13、20–24 節講和與埋伏追問。",
+          "religion": "埃及神廟慶典舞者和示羅的節期分開，註明背景。",
+          "comparison": [
+            "21:15",
+            "21:23",
+            "21:25"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 277,
+          "example": "家庭聚餐與選擇",
+          "response": "保留不出席的自由",
+          "open": [],
+          "acceptedBuild": "7647f91ccbe58f40"
+        },
+        {
+          "day": 391,
+          "id": 10385,
+          "book": "士師記",
+          "range": "士師記 1:1–3、士師記 2:16–19、士師記 20:18–23、士師記 21:23–25",
+          "passage": "士師記 1:1–3、士師記 2:16–19、士師記 20:18–23、士師記 21:23–25",
+          "revision": 6,
+          "fingerprint": "48aeda95739b4b34e7d0d0e07ad94aab76649e52f061259bab80d8c6c1791733",
+          "minutes": 20,
+          "focus": "弟兄從身旁到對面，蒙救的人參與搶人。",
+          "reading": "主文按四段，渡口、施救、太平和王權集中於延伸。接 371 並開 392。",
+          "observation": "兩次求問，兩處搶奪情節。",
+          "meditation": "撤需讀 21:6、15 和舊筆記的兩題，改用列出四段。",
+          "religion": "新亞述王宮浮雕，只據冠服和構圖。",
+          "comparison": [
+            "1:3",
+            "2:18",
+            "20:18",
+            "21:24"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 277,
+          "example": "搬遷安置名單",
+          "response": "直接寫今日兩欄，核有否遺漏",
+          "open": [],
+          "acceptedBuild": "7647f91ccbe58f40"
+        },
+        {
+          "day": 392,
+          "id": 10386,
+          "book": "路得記",
+          "range": "全卷",
+          "passage": "路得記 1:1–2",
+          "revision": 7,
+          "fingerprint": "870a7d890634e07537b07dad5906e7fcb3f97a1182c77f11d8778399421694cf",
+          "minutes": 18,
+          "focus": "士師年代先介紹要出門寄居的伯利恆人。",
+          "reading": "用伯利恆出發回應士師結尾。成書與三譯收合，保留默示和作者問題。",
+          "observation": "導論試讀僅 1:1–2，四章地圖和兩種祝福。",
+          "meditation": "導論已說明四人的需要，不必先讀結尾。",
+          "religion": "阿瑪爾納大麥只供看作物。",
+          "comparison": [
+            "1:1",
+            "1:1"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 283,
+          "example": "移居後買菜",
+          "response": "記誰出門和誰接待",
+          "open": [],
+          "acceptedBuild": "7647f91ccbe58f40"
+        },
+        {
+          "day": 393,
+          "id": 10387,
+          "book": "路得記",
+          "range": "1",
+          "passage": "路得記 1",
+          "revision": 5,
+          "fingerprint": "8f6f49431c54946c4c436d4f6ba7fcdba938eac16c6923af862ec8fb4724b3d1",
+          "minutes": 25,
+          "focus": "指向兩個故鄉的回去，並存的空與滿。",
+          "reading": "讓主角親口哀訴，下一章的監工只預告。",
+          "observation": "共同回答、獨自說話和目的地。",
+          "meditation": "離別以前的肯定，自己的哀禱。",
+          "religion": "俄珥巴的去處按拿娥米轉述。山水畫不是路線圖。",
+          "comparison": [
+            "1:5",
+            "1:9",
+            "1:13",
+            "1:14",
+            "1:21"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "團圓時悼念離世家人",
+          "response": "刪去抵銷哀傷的慰問",
+          "open": [],
+          "acceptedBuild": "7647f91ccbe58f40"
+        },
+        {
+          "day": 394,
+          "id": 10388,
+          "book": "路得記",
+          "range": "2",
+          "passage": "路得記 2",
+          "revision": 5,
+          "fingerprint": "965e84dedd5386779d2e538c11f916c0418e6ab50517333964af9e157b33a4d0",
+          "minutes": 25,
+          "focus": "律法所留下的穀物與工人受命抽出的莊稼。",
+          "reading": "保護吩咐在祝福之前，報償不是勤勞保證。",
+          "observation": "先前的吩咐、後加的安排和兩樣食物。",
+          "meditation": "波阿斯向誰說，誰才可以安心工作。",
+          "religion": "拾穗旅伴與第 259 日連讀，十九世紀雕像非古代服飾。",
+          "comparison": [
+            "2:3",
+            "2:9",
+            "2:17",
+            "2:20",
+            "2:21"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 278,
+          "example": "替更與申訴保障",
+          "response": "列可繞過當事主管的求助途徑",
+          "open": [],
+          "acceptedBuild": "7647f91ccbe58f40"
+        },
+        {
+          "day": 395,
+          "id": 10389,
+          "book": "路得記",
+          "range": "3",
+          "passage": "路得記 3",
+          "revision": 5,
+          "fingerprint": "a1867b31ca1325012e6c57c6c09fad632ffdd22f2666c76bf7422da578cee852",
+          "minutes": 25,
+          "focus": "禾場上的請求、至親的次序與有條件的承諾。",
+          "reading": "不從風險推演性行為或要求赴約。空手和坐下分別回望與預告。",
+          "observation": "由誰吩咐到誰請求，不靠旁註。",
+          "meditation": "3:5、11 互照，13、18 起誓後仍須等候。",
+          "religion": "兩件埃及木鏟只說明揚穀，區分年代。",
+          "comparison": [
+            "3:4",
+            "3:9",
+            "3:15",
+            "3:16",
+            "3:18"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 265,
+          "example": "家人復康安排",
+          "response": "留待本人選擇",
+          "open": [],
+          "acceptedBuild": "7647f91ccbe58f40"
+        }
+      ],
+      "translationGroups": 36,
+      "phraseChecks": 108,
+      "sourceCount": 207,
+      "checks": {
+        "scope": "士 16–21、四段整合、路得記導論及 1–3。核 Swete 士 18、19、得 1、3 和 Krisel 希臘 A、B 對讀。十圖和第 259、394 日解鎖條件。",
+        "reader": "本機 Chromium 與 WebKit，320 主入口、390 復原入口。固定士師記及路得記後停服重開。原圖按已下載檔案驗收。",
+        "readingTime": "18–35 分鐘估算。389、390 可暫停，391 另收回顧，392 保留兩節試讀。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "第 396–399 日贖地、祝福與家譜",
+          "第 416 日重回撒母耳時代"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -11764,7 +12052,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 386–730 日全文及主題覆核",
+      "第 396–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -13164,12 +13452,12 @@
     "fullTextRead": [
       [
         366,
-        385
+        395
       ]
     ],
     "pending": [
       [
-        386,
+        396,
         730
       ]
     ],
@@ -13205,7 +13493,6 @@
       ]
     ],
     "turnsToCheck": [
-      392,
       398,
       416,
       432,
