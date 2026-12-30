@@ -1596,7 +1596,19 @@ registerStudyExtras([
   "約拿書只說船上有貨物。雙耳和尖底取材自館藏陶罐。地中海東部的沉船遺址曾發現同類器物。綠帶、水花和傾側的角度是插畫演繹，無法知道水手拋下的是哪種貨物。",
   [["拿 1:5 · 水手拋貨的目的，OSHB","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml"],["賽 23:9 · 降卑尊貴者，OSHB","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["Brown–Driver–Briggs · קלל，使役式兩義，拿 1:5 和賽 23:9","https://biblehub.com/hebrew/7043.htm"],["NABRE · 拿 1:3–5，往他施的船","https://bible.usccb.org/bible/jonah/1"],["The Met · New Perspectives on Phoenician Sailing，沉船和貨物","https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/phoenician-sailing"]]]
 ])
-const afterReading=i=>['troughcat','vinehook','brokenyoke','reedboat','cargoamphora'].includes(rewards[i]?.[2])&&!got(i)
+// Append Micah after the five Isaiah additions. Saved reward numbers never move.
+palDescriptions.surveyorcat='繫青綠領巾的橘白貓伏低身子，一爪按着繩圈，另一爪拉住繫在木樁上的繩'
+exhibits.micRope=['micah-rope.jpg','看右邊的繩結，再沿着一股股纖維繞回中間。這段繩直徑一厘米，出土於埃及底比斯，約主前 1550–1300 年。館方推測可能用棕櫚纖維製成。','The Met · 12.181.219 · Rogers Fund, 1912 · 公有領域 · CC0','https://www.metmuseum.org/art/collection/search/554338']
+registerStudyExtras([
+ ["surveyorcat","量地旅伴",[30766],"micRope","彌迦書 2:4–5","MIC/2","繩子為誰拉開？",
+  "哀歌還在唱「我們的田地」，歌聲一停，彌迦怎樣稱呼聽歌的人？",
+  "先在第四節開頭找「你們」。עֲלֵיכֶם（ʿălêḵem）末尾的「你們」是複數。聽完哀歌，再看第五節的 לְךָ（ləḵā，為你），這次是單數。在和修「你必無人」後面停一停。沒有人為你做甚麼？和修寫「抽籤拉繩」，旁註解作「劃地為界」。那根量繩本來可以在眾人面前劃出你的一份。如今，竟沒有人為你拉開它了。",
+  "回到第二節，看看誰有本事把別人的田佔去。再讀第五節，試把「為你」放在「抽籤拉繩」前面。這一次，誰連自己的一份也分不到？",
+  "旅伴按着繩圈，伸爪拉直一段繩，讓我們看見第五節說沒有人來做的事。繩股扭合和盤繞的模樣可跟下圖比較。館方只稱這件埃及藏品為繩，沒有說它曾用來量地。經文沒有提到木樁。把繩的一端繫在樁上，配上橘白貓和青綠領巾，都是畫者的想像。",
+  [["和修神版 · 彌 2:2、4–5 及「抽籤拉繩」旁註","https://www.bible.com/zh-TW/bible/2625/MIC.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["OSHB · 彌 2:4–5，兩個人稱詞尾","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mic.xml"],["逐詞對照 · 彌 2:4 的複數","https://biblehub.com/text/micah/2-4.htm"],["逐詞對照 · 彌 2:5 的單數","https://biblehub.com/text/micah/2-5.htm"],["Brown–Driver–Briggs · חֶבֶל 第二義，量繩","https://biblehub.com/hebrew/2256.htm"],["NET · 彌 2:5，分地與失去份額","https://www.biblegateway.com/passage/?search=Micah+2&version=NET"],["The Met · Rope，原圖","https://images.metmuseum.org/CRDImages/eg/web-large/12.181.219.jpg"],["The Met · 圖像開放使用","https://www.metmuseum.org/hubs/open-access"],["CC0 1.0 · 使用條款","https://creativecommons.org/publicdomain/zero/1.0/"]]]
+])
+const postReadingKinds=new Set(['troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat'])
+const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
 for(const i of guides)notesFor(i).forEach(([label,ids],part)=>{
@@ -1626,6 +1638,7 @@ function knowledge(i,j=0,present=modal){
   crown:['列王紀上 11:5','1KI/11'],
   ark:['出埃及記 40:20–21','EXO/40'],shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
   oilcat:['列王紀下 8:1–6','2KI/8'],pledgecoat:['出埃及記 22:26–27','EXO/22'],figcat:['阿摩司書 7:14–15','AMO/7'],
+  surveyorcat:['彌迦書 2:2','MIC/2'],
   troughcat:['以賽亞書 1:4','ISA/1'],vinehook:['以賽亞書 2:20','ISA/2'],brokenyoke:['以賽亞書 10:24–27','ISA/10'],reedboat:['出埃及記 2:3–5','EXO/2'],cargoamphora:['約拿書 1:3–5','JON/1'],
   lilycat:['何西阿書 6:4–6','HOS/6'],sailcat:['約拿書 2:1–10','JON/2'],eastbooth:['約拿書 3:10','JON/3'],
   gatecat:['歷代志上 26:12–19','1CH/26'],craftcat:['列王紀上 5:13–18','1KI/5'],vinecat:['雅歌 2:10–15','SNG/2'],
@@ -1696,6 +1709,7 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
+ if(l.book==='彌迦書'&&got(companionIds.surveyorcat))return companionIds.surveyorcat
  if(l.book==='以賽亞書'&&got(companionIds.troughcat))return companionIds.troughcat
  if(l.day>744&&!volume(l))return
  if(l.segment>=42)return companionIds[({'約伯記':'starcat','詩篇':'deercat','列王紀下':'oilcat','阿摩司書':'figcat','何西阿書':'lilycat','約拿書':'sailcat'})[l.book]]
@@ -2140,7 +2154,7 @@ async function init(){
  }
  loaded=true
  const restored=unlock()
- if(restored.some(i=>['troughcat','vinehook','brokenyoke','reedboat','cargoamphora'].includes(rewards[i][2])))save(false)
+ if(restored.some(i=>postReadingKinds.has(rewards[i][2])))save(false)
  if(window.caches)try{
   const cache=await caches.open(cacheName)
   state.pinned=!!await cache.match(assets[0]);markPinned=!!await cache.match(markAssets[0]);jamesPinned=!!await cache.match(jamesAssets[0]);psalmPinned=!!await cache.match(psalmAssets[0]);for(let j=0;j<newPins.length;j++)newPins[j]=!!await cache.match(bookFiles[j+4][0])
