@@ -61,4 +61,9 @@ if(reviewed>=382){
  assert.throws(()=>check(year[381],'把第七章和第十二章的渡口對讀，誰的位置改變了？'),/Day 382 /)
  check(year[381],'第十二章記下甚麼？')
 }
+if(reviewed>=404){
+ assert.throws(()=>check(year[400],'第 13 節才揭露甚麼？'),/Day 401 /)
+ assert.throws(()=>check(year[403],'詩 91:15 說甚麼？'),/Day 404 /)
+ check(year[403],'比較第 6 和 11 節。')
+}
 console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')

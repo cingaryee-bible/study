@@ -24,7 +24,7 @@
     ],
     [
       366,
-      395
+      405
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      395
+      405
     ]
   ],
   "pendingFullText": [
     [
-      396,
+      406,
       730
     ]
   ],
   "next": {
-    "day": 396,
-    "id": 10390,
-    "book": "路得記",
-    "range": "4"
+    "day": 406,
+    "id": 10400,
+    "book": "馬太福音",
+    "range": "5:1–16"
   },
   "queue": [
-    [
-      396,
-      405
-    ],
     [
       406,
       415
@@ -12043,6 +12039,299 @@
           "第 416 日重回撒母耳時代"
         ]
       }
+    },
+    {
+      "range": [
+        396,
+        405
+      ],
+      "date": "2026-12-30",
+      "theme": "誰被記在家譜裏，誰被稱為兒子？",
+      "base": "47fb1f056b7e795cae310270b3b95b893ea810cb",
+      "build": "30e9794d1935fd77",
+      "entries": [
+        {
+          "day": 396,
+          "id": 10390,
+          "book": "路得記",
+          "range": "4",
+          "passage": "路得記 4",
+          "revision": 5,
+          "fingerprint": "5cc1fb039ab498cf473ed8f37651ca773b71cb06d69ad1053d185365babafad2",
+          "minutes": 25,
+          "focus": "至親承擔產業與留名，家譜並未替婦女決定誰能奉養拿娥米。",
+          "reading": "4:13、17、21 追認母親、祖母和父親。保留波阿斯與孩子的不同角色。",
+          "observation": "第 5、6、10 節指認產業，不虛構至親姓名。",
+          "meditation": "婦女說孩子的母親愛婆婆。承諾回到作證者。",
+          "religion": "埃及紙莎草鞋非城門實物。草鞋道具對讀兩次脫鞋。",
+          "comparison": [
+            "4:5",
+            "4:5",
+            "4:8",
+            "4:10",
+            "4:14"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "書簿津貼早發晚發",
+          "response": "由使用日倒數預備和送遞",
+          "open": [],
+          "acceptedBuild": "30e9794d1935fd77"
+        },
+        {
+          "day": 397,
+          "id": 10391,
+          "book": "路得記",
+          "range": "路得記 1:6–9、路得記 2:10–13、路得記 3:8–13、路得記 4:11–22",
+          "passage": "路得記 1:6–9、路得記 2:10–13、路得記 3:8–13、路得記 4:11–22",
+          "revision": 6,
+          "fingerprint": "db6f4ab9571d66448659f08fc3bbf091f6f5be07ef61956a4902ec9737b40798",
+          "minutes": 25,
+          "focus": "祝福由拿娥米口中回到身旁，名單沒有收齊家裏的聲音。",
+          "reading": "以法勒斯祝福及 4:21 未列母親接太 1。創 11 與士 21 另收。",
+          "observation": "四段各找祝福及聽者。舊手帳可選。",
+          "meditation": "1:8–9 兩人與 4:14–15 的一人不對稱，不由家庭結果定恩典。",
+          "religion": "版畫手勢與文字記述分開。",
+          "comparison": [
+            "1:8",
+            "2:12",
+            "3:10",
+            "4:12",
+            "4:17"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "無下文的代禱",
+          "response": "重讀你們，為久無消息者感恩",
+          "open": [],
+          "acceptedBuild": "30e9794d1935fd77"
+        },
+        {
+          "day": 398,
+          "id": 10392,
+          "book": "馬太福音",
+          "range": "全卷",
+          "passage": "馬太福音 1:1",
+          "revision": 9,
+          "fingerprint": "9e68d0f14606f90fa6ee676ca6bd85e8f26f1737c0d4350c2bb8194c7e32bdd4",
+          "minutes": 20,
+          "focus": "大衛結束一份家譜，又在介紹基督時出現。",
+          "reading": "先解受膏者，保留成書早晚和安提阿的限度。",
+          "observation": "試讀一節，分出四段日程與五篇講論。",
+          "meditation": "只用第一節的稱號發問。",
+          "religion": "畫家合併牧羊人與降生傳統，須辨來源。",
+          "comparison": [
+            "1:1",
+            "20:30",
+            "28:19"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "向誰呼求",
+          "response": "記稱呼，415 再讀",
+          "open": [],
+          "acceptedBuild": "30e9794d1935fd77"
+        },
+        {
+          "day": 399,
+          "id": 10393,
+          "book": "馬太福音",
+          "range": "1:1–17",
+          "passage": "馬太福音 1:1–17",
+          "revision": 5,
+          "fingerprint": "b0e94b9f564ce96bf6160b6ae32878c8c70cadb38aa3ad6d0611a7b23ab9bd7d",
+          "minutes": 25,
+          "focus": "三組十四以被擄作分界，約瑟處改句法。",
+          "reading": "把大衛家失位放在第 17 節三組之內，指向 484、489。",
+          "observation": "找兄弟、王、母親及第 16 節動詞。",
+          "meditation": "只由第 3、5、6 節可指出記名與關係，不須先讀撒下 11。",
+          "religion": "西班牙希伯來文聖經示分卷，非馬太的底本。",
+          "comparison": [
+            "1:6",
+            "1:11",
+            "1:16"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 278,
+          "example": "離開一地的前後",
+          "response": "為留居及離開者禱告",
+          "open": [],
+          "acceptedBuild": "30e9794d1935fd77"
+        },
+        {
+          "day": 400,
+          "id": 10394,
+          "book": "馬太福音",
+          "range": "1:18–25",
+          "passage": "馬太福音 1:18–25",
+          "revision": 4,
+          "fingerprint": "257e669107408917e6980d2c9296d19feb9fdd04c8f7eb5e94d3cfa0272b91ed",
+          "minutes": 20,
+          "focus": "約瑟按吩咐起名，眾人稱以馬內利。",
+          "reading": "童貞女生子循 18、20、25 節敘事立論。",
+          "observation": "第 18 與 20 節消息交給誰。",
+          "meditation": "19、24 節兩次顧念馬利亞，保護私隱。",
+          "religion": "文藝復興前期浮雕，無法據以重構夢境。",
+          "comparison": [
+            "1:19",
+            "1:21",
+            "1:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "限制資料流傳",
+          "response": "相片分享前確認收件人",
+          "open": [],
+          "acceptedBuild": "30e9794d1935fd77"
+        },
+        {
+          "day": 401,
+          "id": 10395,
+          "book": "馬太福音",
+          "range": "2:1–12",
+          "passage": "馬太福音 2:1–12",
+          "revision": 5,
+          "fingerprint": "fea89554989778c17105c735de67ada100bf20f42060a14cf8d3de55b75e5cdf",
+          "minutes": 20,
+          "focus": "遠客獻禮之後仍需分辨聽誰指示。",
+          "reading": "第 12 節夢中指示與離開的路。",
+          "observation": "兩個地點問題與暗問時間。",
+          "meditation": "第 2、8、11、12 節可答。移走翌日殺令。",
+          "religion": "畫中三位不能換算訪客人數，記星象不教占星。",
+          "comparison": [
+            "2:1",
+            "2:2",
+            "2:6",
+            "2:11"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 287,
+          "example": "貨單驗收",
+          "response": "只確認親自查過的數量",
+          "open": [],
+          "acceptedBuild": "30e9794d1935fd77"
+        },
+        {
+          "day": 402,
+          "id": 10396,
+          "book": "馬太福音",
+          "range": "2:13–23",
+          "passage": "馬太福音 2:13–23",
+          "revision": 5,
+          "fingerprint": "2b5ba5ed6009e96b0d7a03a65c2f35d58214609f42fd17e743cfa84a7fa7e400",
+          "minutes": 20,
+          "focus": "馬太把出埃及的回憶和被擄者的哀歌放在幼年故事裏。",
+          "reading": "拿撒勒是定居處。枝子只是提議。",
+          "observation": "兩次動身之間，誰下令，誰哭。",
+          "meditation": "第 18 節不讓一家的歸回代替他家的孩子。",
+          "religion": "逃難版畫與敘事留白區分。",
+          "comparison": [
+            "2:13",
+            "2:17",
+            "2:18",
+            "2:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "喪親哀哭",
+          "response": "留白或停讀",
+          "open": [],
+          "acceptedBuild": "30e9794d1935fd77"
+        },
+        {
+          "day": 403,
+          "id": 10397,
+          "book": "馬太福音",
+          "range": "3",
+          "passage": "馬太福音 3",
+          "revision": 5,
+          "fingerprint": "ec19fd9a52843820d11d6fa4af0b6908ad5a68c0ed779278a8e3d337812af32b",
+          "minutes": 20,
+          "focus": "上帝的兒子請約翰施洗，回轉的果子不能以家世取代。",
+          "reading": "由約翰見證到父親自介紹，接明日愛子受試探。",
+          "observation": "河裏誰認罪，誰要求施洗。",
+          "meditation": "看約翰容許和悔改果子。",
+          "religion": "受洗版畫不能證明在場者都聽見。",
+          "comparison": [
+            "3:7",
+            "3:12",
+            "3:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "家人重說舊事",
+          "response": "讓說話者說完",
+          "open": [],
+          "acceptedBuild": "30e9794d1935fd77"
+        },
+        {
+          "day": 404,
+          "id": 10398,
+          "book": "馬太福音",
+          "range": "4:1–11",
+          "passage": "馬太福音 4:1–11",
+          "revision": 4,
+          "fingerprint": "c6f011691538d1812455c9fc620a4a90b3a4747bd1963fee139da3b6e3296ecf",
+          "minutes": 20,
+          "focus": "引經者在詩篇前加了甚麼命令？誰叫試探者退去？",
+          "reading": "本段最後命令及天使服侍。兩座山另列。",
+          "observation": "聖靈引領，魔鬼試探，天使來伺候。",
+          "meditation": "只按第 6 與 11 節，另讀詩篇不再是條件。",
+          "religion": "濕壁畫是藝術詮釋，經文沒有殿頂高度。",
+          "comparison": [
+            "4:4",
+            "4:7",
+            "4:10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 261,
+          "example": "照顧者吃飯",
+          "response": "接受照顧並感恩",
+          "open": [],
+          "acceptedBuild": "30e9794d1935fd77"
+        },
+        {
+          "day": 405,
+          "id": 10399,
+          "book": "馬太福音",
+          "range": "4:12–25",
+          "passage": "馬太福音 4:12–25",
+          "revision": 4,
+          "fingerprint": "befc03aee4795c23ac2f900cb1391b6ab2d11ff5a1ddec85dad8fab15dc1584f",
+          "minutes": 20,
+          "focus": "耶穌宣講，四人跟從，有人帶病人來。",
+          "reading": "留在得人和看耶穌待人。第 9、10 章另收。",
+          "observation": "改看第 12、17、20、22、25 節。",
+          "meditation": "18–25 誰帶誰來，門徒的回應有別於群眾。",
+          "religion": "埃及漁網重看收納，另核門徒旅伴。",
+          "comparison": [
+            "4:12",
+            "4:17",
+            "4:19"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 262,
+          "example": "聚會入口",
+          "response": "試走無梯級路線",
+          "open": [],
+          "acceptedBuild": "30e9794d1935fd77"
+        }
+      ],
+      "translationGroups": 36,
+      "phraseChecks": 108,
+      "sourceCount": 207,
+      "checks": {
+        "scope": "得 4 和整合、太導論及 1–4。希伯來文、古希臘譯本、SBLGNT、三譯本、圖與獎勵。",
+        "reader": "Chromium、WebKit 320 與 390，固定得與太後重開主入口。外圖按副本。",
+        "readingTime": "20–25 分鐘估算。得 4 與整合較密，397、398、402、404、405 分層。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "415、416 山上結語與換卷",
+          "484、489、735 返查大衛與何西阿",
+          "耶 31 希臘抄本待原卷再核"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -12052,7 +12341,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 396–730 日全文及主題覆核",
+      "第 406–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -13452,12 +13741,12 @@
     "fullTextRead": [
       [
         366,
-        395
+        405
       ]
     ],
     "pending": [
       [
-        396,
+        406,
         730
       ]
     ],
@@ -13493,7 +13782,6 @@
       ]
     ],
     "turnsToCheck": [
-      398,
       416,
       432,
       449,
