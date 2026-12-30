@@ -232667,6 +232667,861 @@
       "meditation": "7、8 倚靠誰，9、10 遭虐待的人。事成後仍看見受影響的人。",
       "faith": "病中沒有尋求上主，不可解作拒醫或以病情衡量信心。",
       "range": "16"
+    },
+    "10806": {
+      "id": 10806,
+      "book": "歷代志下",
+      "day": 819,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַיִּגְבַּהּ לִבּוֹ",
+          "wayyiḡbah libbô",
+          "他的心高了起來",
+          "代下 17:6",
+          "動詞 גָּבַהּ（gāḇah，高）用基本式（Qal）敘事未完成式第三人稱陽性單數，後面接主語「他的心」。在烏西雅的故事裏，「心高」是驕傲。約沙法的心怎樣高起來，卻要連下半句「在耶和華的道上」一起讀，才明白這裏為甚麼可以譯作「樂意」。[2][5][14][33][34][35][36]"
+        ],
+        [
+          "לְלַמֵּד … וַיְלַמְּדוּ",
+          "ləlammēḏ … wayəlamməḏû",
+          "為要教導……他們便教導",
+          "代下 17:7、9",
+          "同一個字根 למד（lmd）用加強式（Piel），在這裏是教人學習。第 7 節在不定詞前加介詞，交代差派的目的。第 9 節兩次用敘事未完成式第三人稱陽性複數，先說「在猶大」教導，末了再說「在百姓中」教導。讀到這裏，才看見王的吩咐實行了。[2][5][16][19][33][37]"
+        ],
+        [
+          "סֵפֶר תּוֹרַת יְהוָה",
+          "sēp̄er tôraṯ YHWH",
+          "耶和華的律法書",
+          "代下 17:9",
+          "「書」是陽性單數，「律法」是陰性單數，兩者都用附屬形，讓我們沿着「書、律法、耶和華」一路讀下去。這班人奉王命出發，所帶的書卻以耶和華的名來稱呼。[2][5][17][19][33][38][39]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜代下 16:7–14，先見、尋求及亞撒晚年",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 17，全章及第 3 節「大衛」的旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:1，防備以色列",
+          "https://tips.translation.bible/tip_verse/2chr-171/",
+          "翻譯手冊"
+        ],
+        [
+          "Richard L. Pratt Jr.｜Judah During the Divided Kingdom，The Reign of Jehoshaphat，第一部分，頁 386–392，國力、教導與軍兵",
+          "https://reformedperspectives.org/articles/ric_pratt/OT.Pratt.2Chr.17.1-19.pdf",
+          "福音派註釋"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Chr.17.1–19，另核 15.3、18.1、20.33、26.16",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜代下 15:1–8，祭司、律法與以法蓮的城",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:2，駐軍與地方官兩說",
+          "https://tips.translation.bible/tip_verse/2chr-172/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:3，行走、尋求、父親及大衛的異文",
+          "https://tips.translation.bible/tip_verse/2chr-173/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:4，尋求和遵行",
+          "https://tips.translation.bible/tip_verse/2chr-174/",
+          "翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜דָּרַשׁ，尋求，Bible Hub H1875",
+          "https://biblehub.com/hebrew/1875.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Cambridge Bible for Schools and Colleges｜2 Chronicles 17，3、6–9、13–19 節，古譯差異、教導和軍隊",
+          "https://biblehub.com/commentaries/cambridge/2_chronicles/17.htm",
+          "歷史註釋"
+        ],
+        [
+          "和合本修訂版・神版｜代下 14:3–8，丘壇、城鎮和兩隊軍兵",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:5，貢物和財富",
+          "https://tips.translation.bible/tip_verse/2chr-175/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:6，心高和方向",
+          "https://tips.translation.bible/tip_verse/2chr-176/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 14:3，亞舍拉及祭祀物",
+          "https://tips.translation.bible/tip_verse/2chr-143/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:7，官員與名字的異讀",
+          "https://tips.translation.bible/tip_verse/2chr-177/",
+          "翻譯手冊"
+        ],
+        [
+          "Yeong Seon Kim｜The Temple Administration and the Levites in Chronicles，頁 14 註 22、16，律法書的所指、利未人的教導和人數",
+          "https://api.pageplace.de/preview/DT0400.9781666787368_A49608068/preview-9781666787368_A49608068.pdf",
+          "學術研究"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:8，利未人和祭司的名字",
+          "https://tips.translation.bible/tip_verse/2chr-178/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:9，他們、教導和律法書",
+          "https://tips.translation.bible/tip_verse/2chr-179/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:11，四鄰的禮物",
+          "https://tips.translation.bible/tip_verse/2chr-1711/",
+          "翻譯手冊"
+        ],
+        [
+          "NET Bible｜2 Chronicles 17，翻譯、文本及研讀註，特別是 3、6–9、11、13、16、19 節",
+          "https://www.biblegateway.com/passage/?search=2%20Chronicles%2017&version=NET",
+          "釋經與文本"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:12，堡壘和儲貨城",
+          "https://tips.translation.bible/tip_verse/2chr-1712/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:13，工程和物資兩說",
+          "https://tips.translation.bible/tip_verse/2chr-1713/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:14，按家族登記",
+          "https://tips.translation.bible/tip_verse/2chr-1714/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:16，自願奉獻的亞瑪斯雅",
+          "https://tips.translation.bible/tip_verse/2chr-1716/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:18，預備作戰的隊伍",
+          "https://tips.translation.bible/tip_verse/2chr-1718/",
+          "翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָדַב，自願，代下 17:16，Bible Hub H5068",
+          "https://biblehub.com/hebrew/5068.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 17:19，堅固城的駐軍另算",
+          "https://tips.translation.bible/tip_verse/2chr-1719/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜代下 18:1，財富和尊榮",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "British Library｜Add MS 4707，Pentateuch，材質、木軸、欄數、年代和可能產地",
+          "https://searcharchives.bl.uk/catalog/032-003353900",
+          "館藏目錄"
+        ],
+        [
+          "The S.S. Teacher’s Edition: The Holy Bible（紐約，Henry Frowde，1896），圖版十｜Wikimedia Commons，Torah2.jpg 的版畫說明、來源與公有領域標記",
+          "https://commons.wikimedia.org/wiki/File:Torah2.jpg",
+          "圖像及權利"
+        ],
+        [
+          "Wikimedia Commons｜Torah2.jpg，展卷刻圖，圖版十",
+          "https://upload.wikimedia.org/wikipedia/commons/b/b2/Torah2.jpg",
+          "展示圖"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，動詞詞幹、人稱、詞性和字尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜גָּבַהּ，高舉，代下 17:6，Bible Hub H1361",
+          "https://biblehub.com/hebrew/1361.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜代下 26:16，烏西雅強盛以後",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "C. F. Keil、F. Delitzsch｜Biblical Commentary on the Old Testament，代下 17:6–9，王的心、差派和教導者",
+          "https://biblehub.com/commentaries/kad/2_chronicles/17.htm",
+          "釋經與文本"
+        ],
+        [
+          "Brown–Driver–Briggs｜לָמַד，學習與教導，Bible Hub H3925",
+          "https://biblehub.com/hebrew/3925.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜סֵפֶר，書卷、文件，Bible Hub H5612",
+          "https://biblehub.com/hebrew/5612.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜תּוֹרָה，教導、律法，Bible Hub H8451",
+          "https://biblehub.com/hebrew/8451.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "中文標準譯本｜歷代志下 17，全章及第 13 節「工程」的旁註",
+          "https://www.bible.com/zh-TW/bible/312/2CH.17.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜歷代志下 17，全章",
+          "https://www.bible.com/zh-TW/bible/40/2CH.17.CNV",
+          "繁體經文"
+        ],
+        [
+          "Brown–Driver–Briggs｜מְלָאכָה，工作、財物，代下 17:13，Bible Hub H4399",
+          "https://biblehub.com/hebrew/4399.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עִם，跟、與，特別是代下 17:14–18，Bible Hub H5973",
+          "https://biblehub.com/hebrew/5973.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜申 17:14–20，給王的吩咐",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Deut.17.18–20，律法書在王那裏",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Deut.xml",
+          "希伯來文底本"
+        ],
+        [
+          "L. C. L. Brenton 英譯七十士譯本（1851）｜2 Chronicles 17:3–4、7–9，大衛之名和首位官員",
+          "https://biblehub.com/sep/2_chronicles/17.htm",
+          "古譯對照"
+        ],
+        [
+          "和合本修訂版・神版｜代下 20:31–33，約沙法一生和丘壇",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王上 22:41–46，約沙法與父親、丘壇、兩國關係",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 31:9–13，住棚節聚集的百姓",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "17:3",
+          "question": "哪一個時候的大衛？",
+          "phrases": [
+            "他走他先祖大衛**先前**的道路",
+            "他行他祖先大衛**從前**所行的道",
+            "他遵行了他祖先大衛**最初**所行的道路"
+          ],
+          "explanation": "三譯正文都保留了「大衛」和時間的限定。新譯本的「最初」更容易令人想到大衛早年。作者沒有在這裏挑出大衛哪一件事作例子，倒是馬上說出約沙法沒有尋求誰。[2][5][8][40][41]"
+        },
+        {
+          "ref": "17:6",
+          "question": "「心高」在這裏怎樣讀？",
+          "phrases": [
+            "他心中**尊崇**耶和華的道",
+            "他**樂意**遵行耶和華的道",
+            "他**勇敢地**遵行耶和華的道路"
+          ],
+          "explanation": "中文標準譯本用了「尊崇」，和修用了「樂意」，新譯本讓人看出勇氣。三譯都讀成正面的意思。下一句除掉祭祀設施的舉動，讓我們看見這顆心推動他做甚麼。[2][5][14][21][34][40][41]"
+        },
+        {
+          "ref": "17:8",
+          "question": "兩位祭司怎樣加入名單？",
+          "phrases": [
+            "**與他們同去的**還有祭司以利沙瑪和約蘭",
+            "**跟他們一同的**又有以利沙瑪和約蘭二位祭司",
+            "兩位祭司**和他們同去**"
+          ],
+          "explanation": "頭一次「同去」連起官員和利未人，第二次又加上祭司。新譯本把第二次「同去」放到句末，十六個人名讀完，讀者才又聽見這幾個字。[2][5][16][17][18][40][41]"
+        },
+        {
+          "ref": "17:9",
+          "question": "書在誰身邊？",
+          "phrases": [
+            "**隨身帶著**耶和華的律法書",
+            "**帶着**耶和華的律法書",
+            "他們**帶著**耶和華的律法書"
+          ],
+          "explanation": "中文標準譯本的「隨身」，把原文「跟他們在一起」的意思帶出來。新譯本先讓我們看見書，然後才說這班人在猶大教訓人。[2][5][19][40][41]"
+        },
+        {
+          "ref": "17:13",
+          "question": "各城裏有甚麼？",
+          "phrases": [
+            "在猶大各城還有**許多工程**",
+            "他在猶大城鎮中有**許多工程**",
+            "他在猶大各城中**儲備了大批物資**"
+          ],
+          "explanation": "מְלָאכָה（məlāʾḵâ）可以指工作，也可以指財物。上一節有「建造」，也有「儲貨城」。和修接着寫工程，新譯本接着寫物資。中文標準譯本把另一種可能放在旁註。[2][5][21][22][23][40][41][42]"
+        },
+        {
+          "ref": "17:16",
+          "question": "忽然多了一句怎樣的介紹？",
+          "phrases": [
+            "他是**甘願奉獻**給耶和華的人",
+            "他是一個**自願奉獻**給耶和華的人",
+            "他是個**甘願獻身**給耶和華的人"
+          ],
+          "explanation": "原文用分詞形容亞瑪斯雅，說他甘心奉獻給耶和華。新譯本讀作把自己獻上。原句沒有另列奉獻了甚麼，三譯都讓人先注意他是甘心的。[2][5][25][27][33][40][41]"
+        },
+        {
+          "ref": "17:19",
+          "question": "還有哪些人要另算？",
+          "phrases": [
+            "**不包括**王派駐在全猶大各堡壘城的軍兵",
+            "還有王在全猶大的堅固城所安置的**不在其內**",
+            "還有王在猶大全地各設防城裡安置的，**沒有計算在內**"
+          ],
+          "explanation": "讀了第 14–18 節，手上已經有五隊人馬的數字。第 19 節沒有補上第六個數字，卻提醒我們回看第 2 節，還有誰一早就給派出去了。[2][5][7][28][40][41]"
+        }
+      ],
+      "passage": "歷代志下 17",
+      "focus": [
+        "17:3",
+        "17:6",
+        "17:8",
+        "17:9",
+        "17:13",
+        "17:16",
+        "17:19"
+      ],
+      "images": [
+        [
+          "chronicles2-scroll.jpg",
+          "版畫中兩根木軸之間展開書卷，中央一欄的文字分成幾段，行中留有空白。",
+          "十五世紀希伯來文五經書卷的版畫｜1896 年，圖版十",
+          "The S.S. Teacher’s Edition: The Holy Bible · Henry Frowde, New York, 1896 · Plate X · 刻者未詳 · Wikimedia Commons · 公有領域",
+          "https://commons.wikimedia.org/wiki/File:Torah2.jpg",
+          "順着兩旁的木軸看，中央展開的只佔書卷的一部分。據圖版說明，圖中所畫的是現藏英國圖書館的 Add MS 4707。館方記錄，這卷書用了七十張羊皮紙，共二百六十八欄，產地或在西班牙。看一卷書如何展開，有助我們想像「帶着」這個動作。約沙法差人帶去的律法書有多長，用甚麼材料，本章都沒有說。[2][30][31][32]"
+        ]
+      ],
+      "devotionalLength": 275,
+      "themes": [
+        "防衛與教導",
+        "同在",
+        "王與律法",
+        "甘心奉獻",
+        "誰與誰同行"
+      ],
+      "history": [
+        "駐軍、官員及利未人。1896 圖版十描繪英國圖書館 Add MS 4707，十五世紀五經卷。"
+      ],
+      "arguments": [
+        "1–6 安置軍兵，不尋求和只尋求。7–9 五位官員、九位利未人及兩位祭司。",
+        "10–13 四鄰懼怕及禮物。14–19 一百一十六萬另計守城者，亞瑪斯雅自願。"
+      ],
+      "connections": [
+        "申 17、31，王上 22，817 缺少訓誨，818 囚先見。18:1 財富，20:33 丘壇。"
+      ],
+      "debates": [
+        "3 有無大衛，6 心高與丘壇，7 名字或勇士，9 誰教導及書卷內容，13 工程或物資，軍數。"
+      ],
+      "applications": [
+        "查經時打開經文，方便初來的人看見和翻查。"
+      ],
+      "studyFocus": "8、9 的 ועמּהם 三次，第三次跟着書。14–18 與軍官同在的軍兵五次，和修作率領。",
+      "meditation": "2、9、19 哪些城、誰同行、未入數的兵。6、16 兩顆樂意的心，9 留經文出處。",
+      "faith": "教導後的和平有其時間和地方，不可當普遍保證。",
+      "range": "17"
+    },
+    "10807": {
+      "id": 10807,
+      "book": "歷代志下",
+      "day": 820,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שִׁמְעוּ",
+          "šimʿû",
+          "你們要聽",
+          "代下 18:18、27",
+          "動詞 שָׁמַע（šāmaʿ，聽）的基本式（Qal）命令形第二人稱陽性複數。米該雅向眾人說話的時候，約沙法也在場。第 22 節宣告災禍的「你」卻是單數，指亞哈。聽見判語的人，多於判語所指的那個人。[2][12][20][26][31][44][45]"
+        ],
+        [
+          "רוּחַ שֶׁקֶר",
+          "rûaḥ šeqer",
+          "謊言的靈",
+          "代下 18:21–22",
+          "「靈」用單數附屬形，跟後面「虛謊」這個名詞相連。第 21 節，那靈自己說要成為甚麼。第 22 節，先知用同一個詞組說明眾先知的話從何而來。從異象轉回城門前，說話的人已經換了。[2][12][24][26][44][46]"
+        ],
+        [
+          "וַיְסִיתֵהוּ … וַיְסִיתֵם",
+          "wayəsîṯēhû … wayəsîṯēm",
+          "他勸他……祂使他們轉離",
+          "代下 18:2、31",
+          "兩處都是 סוּת（sûṯ）的使役式（Hiphil）敘事未完成式第三人稱陽性單數。動詞末尾的受詞字尾，一個是「他」，另一個是「他們」。第 2 節後接「上去」，第 31 節後面有「離開他」。要連着誰受推動、向哪裏走一起讀，才知道怎樣譯。[2][5][12][34][44][47]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜代下 17:1–6、14–19，防備以色列、財富和尊榮、軍隊",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 18，全章",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜王上 22:4–5、15–23、28–35，兩王、先知與戰車長",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:1，兩王的關係",
+          "https://tips.translation.bible/tip_verse/2chr-181/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:2，款待和勸說",
+          "https://tips.translation.bible/tip_verse/2chr-182/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:3，我的子民和軍兵",
+          "https://tips.translation.bible/tip_verse/2chr-183/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:4，求問耶和華的話",
+          "https://tips.translation.bible/tip_verse/2chr-184/",
+          "翻譯手冊"
+        ],
+        [
+          "NET Bible｜2 Chronicles 18，翻譯、文本及研讀註，特別是 3–5、14、20–21、27、29、33 節",
+          "https://www.biblegateway.com/passage/?search=2%20Chronicles%2018&version=NET",
+          "釋經與文本"
+        ],
+        [
+          "Richard L. Pratt Jr.｜Judah During the Divided Kingdom，The Reign of Jehoshaphat，第二部分，頁 393–400，結親、異象和戰場上兩王的結局",
+          "https://reformedperspectives.org/articles/ric_pratt/OT.Pratt.2Chr.18.1-19.3.pdf",
+          "福音派註釋"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:5，四百位先知與王的問題",
+          "https://tips.translation.bible/tip_verse/2chr-185/page/2/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:7，音拉的兒子和王的判斷",
+          "https://tips.translation.bible/tip_verse/2chr-187/page/2/",
+          "翻譯手冊"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Chr.18.1–34，兩王的對話、先知的複數命令和兩個使役動詞",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:9，王座、王服和禾場",
+          "https://tips.translation.bible/tip_verse/2chr-189/page/2/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:10，鐵角和示範",
+          "https://tips.translation.bible/tip_verse/2chr-1810/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:12，使者的要求",
+          "https://tips.translation.bible/tip_verse/2chr-1812/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:13，米該雅的誓言",
+          "https://tips.translation.bible/tip_verse/2chr-1813/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:14，向兩王作答",
+          "https://tips.translation.bible/tip_verse/2chr-1814/",
+          "翻譯手冊"
+        ],
+        [
+          "Cambridge Bible for Schools and Colleges｜2 Chronicles 18:14–22、31–33，反語、聽眾、引誘和戰車長",
+          "https://biblehub.com/commentaries/cambridge/2_chronicles/18.htm",
+          "歷史註釋"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:16，沒有牧人的羊",
+          "https://tips.translation.bible/tip_verse/2chr-1816/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:18，你們要聽和天上的萬軍",
+          "https://tips.translation.bible/tip_verse/2chr-1818/",
+          "翻譯手冊"
+        ],
+        [
+          "Thomas L. Constable｜Notes on 2 Chronicles，2026 版，頁 53–54，兩個寶座場面與不同結局",
+          "https://www.soniclight.com/tcon/notes/pdf/2chronicles.pdf",
+          "福音派註釋"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:19，引誘和陣亡",
+          "https://tips.translation.bible/tip_verse/2chr-1819/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:20，那靈的提議",
+          "https://tips.translation.bible/tip_verse/2chr-1820/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:21，說話者與謊言的靈",
+          "https://tips.translation.bible/tip_verse/2chr-1821/",
+          "翻譯手冊"
+        ],
+        [
+          "Gregory H. Harris｜Does God Deceive? The “Deluding Influence” of Second Thessalonians 2:11，The Master’s Seminary Journal 16.1（2005），頁 79–81，王上 22 的審判和謊言的靈",
+          "https://tms.edu/wp-content/uploads/2021/09/tmsj16d.pdf",
+          "福音派研究"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:22，回到米該雅向王說話",
+          "https://tips.translation.bible/tip_verse/2chr-1822/",
+          "翻譯手冊"
+        ],
+        [
+          "The Gospel Coalition｜Read the Bible，1 Kings 22，第 1–3 點，亞哈所聽見的真話與審判",
+          "https://www.thegospelcoalition.org/devotionals/read-the-bible/1-kings-22-1-thessalonians-5-daniel-4-psalms-108-109/",
+          "福音派解讀"
+        ],
+        [
+          "和合本修訂版・神版｜多 1:1–3，無謊言的神和永生的應許",
+          "https://www.bible.com/zh-TW/bible/2625/TIT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "信仰對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:23，西底家的一巴掌和質問",
+          "https://tips.translation.bible/tip_verse/2chr-1823/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:26，監禁和食物",
+          "https://tips.translation.bible/tip_verse/2chr-1826/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:27，驗證的條件和聽眾",
+          "https://tips.translation.bible/tip_verse/2chr-1827/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:29，改裝上陣和王服",
+          "https://tips.translation.bible/tip_verse/2chr-1829/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:30，亞蘭王的命令",
+          "https://tips.translation.bible/tip_verse/2chr-1830/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:31，戰車長的判斷、約沙法的呼救、神的幫助",
+          "https://tips.translation.bible/tip_verse/2chr-1831/page/2/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:32，認錯人和轉身",
+          "https://tips.translation.bible/tip_verse/2chr-1832/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:33，弓手不知情、駕車者和傷處",
+          "https://tips.translation.bible/tip_verse/2chr-1833/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜代下 19:1，約沙法回到宮中",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 18:34，車上的王和日落",
+          "https://tips.translation.bible/tip_verse/2chr-1834/",
+          "翻譯手冊"
+        ],
+        [
+          "The Met｜Heads of Two Horses and a Charioteer，1985.328.20，年代、來源、人物身分的保留和公有領域標示",
+          "https://www.metmuseum.org/art/collection/search/544892",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜544892，物件、尺寸、贈藏和開放標記",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544892",
+          "館藏記錄"
+        ],
+        [
+          "The Met｜DT8206，石灰岩殘塊，馬頭與右側人物",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/DT8206.jpg",
+          "展示圖"
+        ],
+        [
+          "The Met｜Image and Data Resources，公有領域圖像開放使用",
+          "https://www.metmuseum.org/policies/image-resources",
+          "使用條款"
+        ],
+        [
+          "Creative Commons｜CC0 1.0 公眾領域貢獻宣告",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "使用條款"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，動詞詞幹、人稱、詞性和字尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜שׁמע，聽，Bible Hub H8085",
+          "https://biblehub.com/hebrew/8085.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שֶׁקֶר，虛謊，Bible Hub H8267",
+          "https://biblehub.com/hebrew/8267.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜סוּת，勸動和引離，分見代下 18:2、31，Bible Hub H5496",
+          "https://biblehub.com/hebrew/5496.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "中文標準譯本｜歷代志下 18，全章及第 23 節「怎樣」的旁註",
+          "https://www.bible.com/zh-TW/bible/312/2CH.18.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜歷代志下 18，全章",
+          "https://www.bible.com/zh-TW/bible/40/2CH.18.CNV",
+          "繁體經文"
+        ],
+        [
+          "Brown–Driver–Briggs｜זעק，呼喊，代下 18:31，Bible Hub H2199",
+          "https://biblehub.com/hebrew/2199.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜ראה，看見，Bible Hub H7200",
+          "https://biblehub.com/hebrew/7200.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עזר，幫助，Bible Hub H5826",
+          "https://biblehub.com/hebrew/5826.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜代下 14:11–12，亞撒求助",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜1Kgs.22.4、15、19、28、30–35，單複數及平行敘事",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Kgs.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Brown–Driver–Briggs｜פתה，引誘，Bible Hub H6601",
+          "https://biblehub.com/hebrew/6601.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜雅 1:13–17，人受誘惑與私慾",
+          "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "信仰對讀"
+        ],
+        [
+          "和合本修訂版・神版｜帖後 2:9–12，信從虛謊與拒絕真理",
+          "https://www.bible.com/zh-TW/bible/2625/2TH.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "L. C. L. Brenton 英譯七十士譯本（1851）｜2 Chronicles 18:29–32，戰場上的呼喊及幫助",
+          "https://biblehub.com/sep/2_chronicles/18.htm",
+          "古譯對照"
+        ],
+        [
+          "L. C. L. Brenton 英譯七十士譯本（1851）｜1 Kings 22:30–33，戰車長與約沙法",
+          "https://biblehub.com/sep/1_kings/22.htm",
+          "古譯對照"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "18:2",
+          "question": "亞哈怎樣請約沙法出兵？",
+          "phrases": [
+            "**慫恿**他上去攻打",
+            "**勸**他一同上去攻打",
+            "**慫恿**他一同上去攻打"
+          ],
+          "explanation": "和修讓人先聽一次這番勸說，中文標準譯本和新譯本的「慫恿」較早帶出危險。回看本節，誰先款待了誰，接着要誰答應出兵？[2][5][12][47][48][49]"
+        },
+        {
+          "ref": "18:3",
+          "question": "約沙法替哪些人作了承諾？",
+          "phrases": [
+            "我的**子民**如同你的子民",
+            "我的**軍隊**就是你的軍隊",
+            "我的**人民**就是你的人民"
+          ],
+          "explanation": "原文 עַמִּי（ʿammî）是「我的民」。和修按出戰的場合，說明這批人是軍隊。另兩譯保留了人民的稱呼，叫人想起，兩個人之間的約定，還牽涉多少人。[2][6][8][12][48][49]"
+        },
+        {
+          "ref": "18:14",
+          "question": "得勝的話向誰說？",
+          "phrases": [
+            "交在**你們**手中",
+            "交在**你們**手裏",
+            "交在**你們**手裡"
+          ],
+          "explanation": "第 11 節眾先知說要交在王的手中。米該雅卻對着複數的「你們」說話。下一次他請人聽耶和華的話，第 18 節也用複數。坐在旁邊的猶大王，同樣聽見這兩句。[2][12][17][18][20][48][49]"
+        },
+        {
+          "ref": "18:18",
+          "question": "先知指着誰說「聽」？",
+          "phrases": [
+            "請**你們**聽耶和華的話語",
+            "**你們**要聽耶和華的話",
+            "**你們**要聽耶和華的話"
+          ],
+          "explanation": "三譯都保留了原文的複數。往下讀，第 19 節「以色列王亞哈」卻指名道姓。聽眾中有兩位王，請分清這次預告哪一位王會死。[2][12][20][22][45][48][49]"
+        },
+        {
+          "ref": "18:22",
+          "question": "現在是誰對誰說話？",
+          "phrases": [
+            "耶和華把**虛謊的靈**放在你這些先知口中了",
+            "耶和華使**謊言的靈**入了你的這些先知的口",
+            "耶和華把**謊言的靈**放在你這些先知的口裡"
+          ],
+          "explanation": "第 21 節，那靈說到「他」的眾先知。這一句改成「你」的先知，米該雅把異象講給王聽，現在直接向王指出這些話的來歷。[2][12][24][26][48][49]"
+        },
+        {
+          "ref": "18:29",
+          "question": "兩位王，誰還穿着原來的衣服？",
+          "phrases": [
+            "你就穿著自己的**王袍**吧",
+            "你可以仍穿**王服**",
+            "你可以仍穿**朝服**"
+          ],
+          "explanation": "第 9 節和這裏用了同一個指衣服的名詞。新譯本兩處同用「朝服」，中文標準譯本兩處都說「王袍」。王出現在眾先知面前的打扮，到了戰場上會讓誰誤認他？[2][12][13][32][48][49]"
+        },
+        {
+          "ref": "18:31",
+          "question": "約沙法喊了甚麼？",
+          "phrases": [
+            "約沙法**呼救**",
+            "約沙法一**呼喊**",
+            "約沙法**呼救**"
+          ],
+          "explanation": "動詞 זָעַק（zāʿaq）可指大聲喊叫，也可用於向神呼求。和修保留「呼喊」，中文標準譯本和新譯本按緊接着的幫助，說明這是求救。三譯都沒有給這一聲呼喊添上內容。[2][9][12][34][48][49][50]"
+        },
+        {
+          "ref": "18:32",
+          "question": "誰轉身了？",
+          "phrases": [
+            "就**轉身**不追趕他了",
+            "就**轉身**不追他了",
+            "就**轉回去**，不再追擊他了"
+          ],
+          "explanation": "第 31 節說神使他們離開，第 32 節換成戰車長自己轉身。這次作者也重複了上一節的「看見」，讓人從他們的眼光重讀一次。[2][12][34][35][48][49][51]"
+        }
+      ],
+      "passage": "歷代志下 18",
+      "focus": [
+        "18:2",
+        "18:3",
+        "18:14",
+        "18:18",
+        "18:22",
+        "18:29",
+        "18:31",
+        "18:32"
+      ],
+      "images": [
+        [
+          "chronicles2-chariot.jpg",
+          "淺色石塊上，兩個馬頭朝左，嘴旁有斜線向後延伸。最右邊只露出一個人的側臉和部分肩膀。",
+          "馬頭與人物浮雕殘塊｜埃及第十八王朝，約主前 1347–1330 年",
+          "The Met · 1985.328.20 · Gift of Norbert Schimmel, 1985 · 公有領域 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544892",
+          "先看馬嘴旁邊繃緊的韁繩，再找最右邊的臉。館方認為這塊石灰岩浮雕可能原在阿瑪爾納。露面的人或在駕另一輛車，也可能在馬旁照料牠們。一眼能看見臉，卻認不出這人的職分。回頭看第 31 節，戰車長看見了誰，卻把他當作誰？這件較早的埃及殘片只供觀察，沒有畫出本章的戰事。[2][34][39][40][41][42][43]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "結盟與求問",
+        "真假先知",
+        "兩位聽眾",
+        "審判與責任",
+        "幫助與選擇"
+      ],
+      "history": [
+        "撒瑪利亞禾場、王服、戰車。The Met 1985.328.20 馬頭殘片，人物職分未定。"
+      ],
+      "arguments": [
+        "3–4 已答應才說先求問。9、18 寶座，14 與 18 的複數，22 轉單數。",
+        "16、26、27 平安，28–32 認錯王，33–34 箭中的亞哈。"
+      ],
+      "connections": [
+        "644、645 及王上 22。816 求助，819 財富尊榮。多 1，雅 1，帖後 2。821 聽迎接的話。"
+      ],
+      "debates": [
+        "14 反話或參與審判，20 那靈，21 的命令與人的責任，31 對讀王上而不臆斷編修先後。"
+      ],
+      "applications": [
+        "未得物主同意便借出，守承諾也要容許當事人選擇。"
+      ],
+      "studyFocus": "2、31 סות 的受詞與方向，和 19–21 פתה 不同。31–32 從神的幫助到車長再看。",
+      "meditation": "3–4 承諾、求問先後，9、18 誰在聽，31–32 兩次看見。以權責核承諾。",
+      "faith": "保留差遣與當面警告，不授權欺騙。得救不能證明出戰正確。",
+      "range": "18"
     }
   },
   "canonical": {
