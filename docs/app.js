@@ -755,6 +755,7 @@ function drawGift(i){
   ivorybed:'<path fill="#a06142" d="M11 30H22V80H11ZM111 60H123V96H111ZM27 63H39V96H27ZM102 20H113V72H102Z"/><path d="M11 48L106 40L127 58V76H27L11 66Z" fill="#ffebbf"/><path fill="#6bb6ab" d="M11 42Q22 35 102 35L127 51Q134 60 121 61H32Q15 58 11 42Z"/><path d="M27 68H126" stroke="#ad7856" stroke-width="4" stroke-dasharray="5 6"/><path d="M26 41Q35 12 51 24L71 41Q71 48 52 49Z" fill="#ffcf6a"/>',
   flatcake:'<ellipse cx="70" cy="70" rx="59" ry="26" fill="#b76846"/><ellipse cx="70" cy="64" rx="59" ry="26" fill="#ffe1a0"/><path d="M13 67Q21 10 63 13Q110 13 127 59Q75 27 13 67Z" fill="#a36340"/><path d="M15 61Q68 13 126 55" fill="none" stroke="#dc9754" stroke-width="5"/><g fill="#6d412a" stroke="none"><ellipse cx="45" cy="35" rx="8" ry="4"/><ellipse cx="70" cy="24" rx="7" ry="5"/><circle cx="91" cy="31" r="4"/></g><path d="M39 71Q45 67 49 70M65 57L74 56M86 76L94 73M103 62L111 64M54 78L61 77" stroke="#cb904d" stroke-width="5"/>',
   fieldplough:'<path d="M15 88Q55 76 123 87L126 98H10Z" fill="#c48a54"/><path fill="#e1a558" d="M12 19L18 9L98 75L88 84Z"/><path d="M114 8L123 13L101 73L82 80Z" fill="#c98b45"/><path d="M57 12L67 8L94 70L82 75Z" fill="#e7b86a"/><path fill="#847469" d="M46 94L81 65L105 68L115 82Z"/><path stroke="#93562d" stroke-width="4" d="M76 52L65 65M71 47L60 60M100 49L112 54"/>',
+  reedboat:'<path d="M9 83Q24 74 38 82T65 82T93 82T126 81L121 89Q112 96 99 91T69 92Q54 99 38 91Q24 87 19 90Z" fill="#98d4cc" stroke="none"/><path d="M31 55L35 34Q37 20 51 20H71Q81 22 85 30L87 54Z" fill="#f7ca74"/><path d="M35 45L39 31Q43 22 51 22M43 46L46 30Q48 24 53 22M51 47L54 31Q56 25 60 22" fill="none" stroke="#c0863e" stroke-width="2"/><path d="M58 54L60 34Q62 21 73 21Q84 22 86 37L87 53Z" fill="#a96c39"/><path d="M61 32H84M34 36L59 38M33 43L59 45" fill="none" stroke-width="2"/><path d="M7 42L10 31L19 30Q22 46 40 49Q76 55 102 49Q117 45 122 22L132 25Q134 61 102 76Q63 90 30 71Q14 62 7 42Z" fill="#be853d"/><path fill="#ffd276" d="M7 35L9 27L19 29Q24 47 43 48Q115 57 120 22L131 23Q129 72 77 71Q23 73 7 35Z"/><path d="M14 36Q25 64 66 63Q114 69 126 32M24 44Q49 59 77 57" stroke="#be853d" stroke-width="2" fill="none"/><path d="M11 44L22 38L25 43L14 50ZM35 47L42 48L38 75L31 72ZM96 49L103 48L110 71L103 75ZM117 33L131 36L130 42L115 39Z" fill="#73b9a5"/><path d="M74 40Q76 37 79 40L51 83L45 81Z" fill="#ddb272"/><path d="M53 72L60 76L52 94Q45 99 36 89Z" fill="#dd784c"/><path d="M47 86L53 78" fill="none" stroke="#ffa972" stroke-width="2"/><path d="M11 85Q19 79 25 83M64 87Q74 81 82 85M103 85L110 83" stroke="#437f87" stroke-width="3.5" fill="none"/>',
   brokenyoke:'<g fill="none"><path stroke-width="10" d="M17 44Q13 94 32 92T49 40M93 47Q90 98 110 92T124 40"/><path stroke-width="5" stroke="#93c6b1" d="M17 44Q13 94 32 92T49 40M93 47Q90 98 110 92T124 40"/></g><path fill="#bd7640" d="M6 49L8 35Q36 21 63 30L56 38L65 41L55 49L60 60Q37 43 15 62Q6 65 6 49ZM80 36L87 45L78 51L85 55L78 64Q95 47 124 59Q137 65 134 39L129 33Q107 26 80 36Z"/><path fill="#ffcc78" d="M7 36Q34 19 63 30L55 37L64 40L54 47L56 50Q35 37 7 54ZM80 36L87 45L78 51L84 54Q104 41 134 52L134 35Q108 23 80 36Z"/><path stroke="#ffe8ad" stroke-width="3" fill="none" d="M16 37L26 33M99 36Q107 34 117 36"/><path fill="#ef9161" d="M23 28L31 26L36 48L28 51ZM107 29L115 30L112 52L104 51Z"/><g fill="none" stroke-width="3"><path stroke="#ce643a" d="M66 21L61 12M74 20L79 8M82 25L91 19"/><path stroke="#85502f" d="M43 34L48 35M121 42L126 43"/></g><path fill="#ffc565" d="M66 63L69 54L73 63ZM60 74L65 69L65 78Z"/>',
   vinehook:'<path d="M64 79Q94 69 116 45M91 67Q97 79 113 82" stroke-width="5" stroke="#835335" fill="none"/><ellipse cx="116" cy="45" rx="5" ry="3.5" fill="#ffd191" transform="rotate(34 116 45)"/><path d="M92 68Q90 56 98 52L99 57Q110 51 107 45Q92 36 87 51L81 43Q72 63 92 68Z" fill="#b9d271"/><path d="M96 73Q110 62 119 69L114 73Q123 72 128 80L122 82L126 91L110 89L109 95Q94 89 96 73Z" fill="#8bba77"/><path d="M97 74L114 82" stroke="#527046"/><path fill="#c0dada" d="M41 61C54 28 73 6 98 9Q116 11 121 31Q104 18 85 34Q68 46 55 71Z"/><path d="M50 59Q76 15 103 21" stroke-width="5" stroke="#f2fffa" fill="none"/><path d="M40 55L60 69L36 100Q28 105 19 98Q11 92 17 82Z" fill="#d78c49"/><path d="M22 86L39 65" stroke-width="4" stroke="#ffce80"/><circle cx="27" cy="92" r="3" fill="#ffdf80"/><path d="M38 58L45 49L65 63L59 73Z" fill="#f4c968"/>',
   eastbooth:'<path fill="#b77943" d="M26 40H35V98H26ZM103 36H112V98H103ZM70 37H78V79H70Z"/><path d="M12 51L35 18L104 24L126 54Z" fill="#e0aa59"/><path fill="none" stroke="#995827" d="M43 24L30 44M55 25L46 45M69 25V47M80 26L87 47M94 31L104 47"/><path d="M109 92Q132 60 112 32Q97 9 62 18" stroke="#5e854d" fill="none" stroke-width="5"/><path fill="#8eb95b" d="M83 16Q58 -4 45 15Q56 35 83 16ZM102 23Q96 2 123 7Q128 22 102 23ZM119 38Q120 20 136 22Q140 39 119 38ZM110 31Q90 19 86 34Q95 45 110 31Z"/>',
@@ -1544,6 +1545,7 @@ registerStudyExtras([
 // silhouette and reading condition without the answer to the day's question.
 Object.assign(exhibits,{
  isaTrough:['isaiah-donkey.jpg','陶驢側身站立，背上有小環。埃及底比斯，約主前 1550–1300 年，長九厘米。','The Met · 12.181.273 · Rogers Fund, 1912 · 公有領域','https://www.metmuseum.org/art/collection/search/554340'],
+ isaBoat:['isaiah-boat.jpg','船尾伸出一支長槳，船中有小篷。埃及底比斯的漁獵船模型，約主前 1981–1975 年。這是彩繪木模型，並非使者的船。','The Met · 20.3.6 · Rogers Fund and Edward S. Harkness Gift, 1920 · 公有領域','https://www.metmuseum.org/art/collection/search/544126'],
  isaYoke:['isaiah-yoke.jpg','兩頭牛並排拉着犁，留意牛頭上方連着兩邊的橫木。埃及中王國，彩繪木模型，約主前 1981–1885 年。','The Met · 36.5 · Gift of Valdemar Hammer Jr., in memory of his father, 1936 · 公有領域','https://www.metmuseum.org/art/collection/search/544255'],
  isaFlint:['isaiah-flint.jpg','收割鐮刀的一片燧石刃，下緣有小齒。埃及孟斐斯地區，約主前 1200–1080 年。','The Met · 09.180.1378 · Rogers Fund, 1909 · 公有領域','https://www.metmuseum.org/art/collection/search/568292']
 })
@@ -1569,7 +1571,15 @@ registerStudyExtras([
   "經文說到軛折斷。橫木跨過兩頭牛的樣子參考埃及耕田模型。模型的軛是完整的。斷口、飛起的木屑和垂下的青綠繩圈是插畫想像，不能據此復原猶大的農具。",
   [["原文底本 · OSHB 賽 9:3（和修 9:4）、10:24–27","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · 肩頭與負重","https://biblehub.com/hebrew/7926.htm"],["BDB · 軛與服役","https://biblehub.com/hebrew/5923.htm"],["NET · 賽 9:3–4，受話者與集合單數","https://www.biblegateway.com/passage/?search=Isaiah+9&version=NET"],["NET · 賽 10:27，肩頭上的重擔","https://www.biblegateway.com/passage/?search=Isaiah+10&version=NET"]]]
 ])
-const afterReading=i=>['troughcat','vinehook','brokenyoke'].includes(rewards[i]?.[2])&&!got(i)
+registerStudyExtras([
+ ["reedboat","使者的蒲草船",[10744,10157],"isaBoat","以賽亞書 18:1–3","ISA/18","河邊和水面上的差派",
+  "蒲草箱和蒲草船，除了同一種材料，還有哪一個動作把兩段經文連起來？",
+  "摩西的母親取了蒲草箱，把嬰孩放在裏面。以賽亞提到的船也用蒲草，兩處都是 גֹּמֶא（gōmeʾ，紙莎草）。再看看誰打發誰去。出埃及記說法老的女兒「派」使女去拿箱子，以賽亞書說那地「差遣」使者走水路。兩個動詞都出自 שׁלח（šālaḥ，差派）。一邊只要走到河邊的蘆葦中，一邊卻要乘船遠行。",
+  "重讀出埃及記二章 3–5 節，留意是誰先看見箱子。再讀以賽亞書十八章 2–3 節，使者出發以後，輪到誰要看、要聽？",
+  "經文寫使者乘蒲草船。船身兩端翹起、小篷和長槳取意於下方較早的埃及漁獵船模型。用蜜黃色畫一束束草莖，青綠色繩索、空船和水紋都是插畫想像。古實使者的船有沒有篷，經文沒有說。",
+  [["出 2:3、5 · 蒲草與差派，OSHB","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Exod.xml"],["賽 18:2 · 差遣和蒲草，OSHB","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · 蒲草的兩種用途","https://biblehub.com/hebrew/1573.htm"],["BDB · 派人前往","https://biblehub.com/hebrew/7971.htm"],["NABRE · 賽 18:1–2，捆紮草莖","https://bible.usccb.org/bible/isaiah/18"]]]
+])
+const afterReading=i=>['troughcat','vinehook','brokenyoke','reedboat'].includes(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
 for(const i of guides)notesFor(i).forEach(([label,ids],part)=>{
@@ -1599,7 +1609,7 @@ function knowledge(i,j=0,present=modal){
   crown:['列王紀上 11:5','1KI/11'],
   ark:['出埃及記 40:20–21','EXO/40'],shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
   oilcat:['列王紀下 8:1–6','2KI/8'],pledgecoat:['出埃及記 22:26–27','EXO/22'],figcat:['阿摩司書 7:14–15','AMO/7'],
-  troughcat:['以賽亞書 1:4','ISA/1'],vinehook:['以賽亞書 2:20','ISA/2'],brokenyoke:['以賽亞書 10:24–27','ISA/10'],
+  troughcat:['以賽亞書 1:4','ISA/1'],vinehook:['以賽亞書 2:20','ISA/2'],brokenyoke:['以賽亞書 10:24–27','ISA/10'],reedboat:['出埃及記 2:3–5','EXO/2'],
   lilycat:['何西阿書 6:4–6','HOS/6'],sailcat:['約拿書 2:1–10','JON/2'],eastbooth:['約拿書 3:10','JON/3'],
   gatecat:['歷代志上 26:12–19','1CH/26'],craftcat:['列王紀上 5:13–18','1KI/5'],vinecat:['雅歌 2:10–15','SNG/2'],
   marketcat:['箴言 20:10、23','PRO/20'],seedcat:['傳道書 3:1–2','ECC/3'],prophetcat:['列王紀上 19:4–8','1KI/19'],
@@ -2110,7 +2120,7 @@ async function init(){
  }
  loaded=true
  const restored=unlock()
- if(restored.some(i=>['troughcat','vinehook','brokenyoke'].includes(rewards[i][2])))save(false)
+ if(restored.some(i=>['troughcat','vinehook','brokenyoke','reedboat'].includes(rewards[i][2])))save(false)
  if(window.caches)try{
   const cache=await caches.open(cacheName)
   state.pinned=!!await cache.match(assets[0]);markPinned=!!await cache.match(markAssets[0]);jamesPinned=!!await cache.match(jamesAssets[0]);psalmPinned=!!await cache.match(psalmAssets[0]);for(let j=0;j<newPins.length;j++)newPins[j]=!!await cache.match(bookFiles[j+4][0])
