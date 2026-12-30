@@ -194314,6 +194314,389 @@
       "meditation": "4、7 節聖殿和 5–6 節困境足以回答，取消必須借用詩篇的實踐。",
       "faith": "不把近死意象定為已死，不把上岸或脫困變成讀者的保證。",
       "range": "2"
+    },
+    "10728": {
+      "id": 10728,
+      "day": 742,
+      "book": "約拿書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "נֶהְפָּכֶת",
+          "nehpāḵeṯ",
+          "將被傾覆",
+          "拿 3:4",
+          "這個分詞是陰性單數，與尼尼微相應。「再過四十天」讓人向前看。動詞可以說翻轉，用在城邑受審的語境，三譯都讀作毀滅。後來全城有了轉變，令人聽出另一層意味。第 10 節卻明說上主沒有施行原先說的災，不能靠一個雙關便說災禍已經應驗。[1][2][3][4][5][12]"
+        ],
+        [
+          "הֶחָמָס",
+          "heḥāmās",
+          "那殘暴的事",
+          "拿 3:8",
+          "這個名詞後面接着「在他們手掌中」的限定語。原文先用單數 אִישׁ（ʾîš，各人）說到各人的路，再用複數詞尾說到他們的手掌。全城面對一個警告，回應卻要逐一落在各人有份做的事上。[4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》約拿書第 3 章｜正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/JON.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》約拿書第 3 章｜正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》約拿書第 3 章｜正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/JON.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Jonah 3，3:2–10 路程、傾覆、敘事次序、回轉與轉意",
+          "https://www.biblegateway.com/passage/?search=Jonah+3&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "NABRE｜Jonah 3，7–8 節人畜披麻與禁食",
+          "https://bible.usccb.org/bible/jonah/3",
+          "經文及註釋"
+        ],
+        [
+          "The Met｜Austen Henry Layard，The Monuments of Nineveh，2023.719",
+          "https://www.metmuseum.org/art/collection/search/891695",
+          "館藏原頁"
+        ],
+        [
+          "《和合本修訂版・神版》拿 1:1–3、6，第一次差遣與船長的話",
+          "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》耶 18:7–10，關於列國的警告與應許",
+          "https://www.bible.com/zh-TW/bible/2625/JER.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》珥 2:12–14，回轉與「誰知道」",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Christopher B. Hays｜Jonah and God’s Mercy，諷刺、方位與先知的角色",
+          "https://www.workingpreacher.org/?print-all=56575",
+          "Working Preacher"
+        ],
+        [
+          "Ehud Ben Zvi｜Jonah 4:11 and the Metaprophetic Character of the Book of Jonah，4:10–11 的平行、重讀與 3:4",
+          "https://epe.lac-bac.gc.ca/100/201/300/journal_hebrew/pdf/2009/article_107.pdf?nodisclaimer=1",
+          "Journal of Hebrew Scriptures"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:3",
+          "question": "三天的路程要怎樣走？",
+          "phrases": [
+            "**走遍它**需要三天的路程",
+            "**約有**三天的路程",
+            "要三天才能**走完**"
+          ],
+          "explanation": "原文只是「三天的路程」。《中文標準譯本》標明「走遍它需要」是補語。和修保留較大的想像空間。這是形容穿城、走訪全城，還是刻畫大城規模？經文沒有說沿哪條路走，也沒有給出城牆周長。[1][2][3][5]"
+        },
+        {
+          "ref": "3:4",
+          "question": "聽眾面對的是甚麼前景？",
+          "phrases": [
+            "尼尼微就要**覆滅**了",
+            "尼尼微要**傾覆**了",
+            "尼尼微就要**毀滅**了"
+          ],
+          "explanation": "三譯都保留了警告的力度，沒有把條件加進約拿的話。若我們只聽到這裏，能想到為甚麼還要把期限說給城裏的人聽嗎？接着要留意他們怎樣使用仍然有的時間。[1][2][3][4]"
+        },
+        {
+          "ref": "3:5",
+          "question": "聽過約拿的話，他們信誰？",
+          "phrases": [
+            "**相信**神",
+            "**信服**　神",
+            "**信了**　神"
+          ],
+          "explanation": "《新譯本》正文的「信了」後面接「神」，旁註另列「信服」。和修把信服寫入正文，讀者會期待下文說明人怎樣聽從。約拿的宣告沒有提及上帝的名字，敘述者卻在這裏明說人信的是誰。[1][2][3][4]"
+        },
+        {
+          "ref": "3:8",
+          "question": "王把殘暴放在哪裏？",
+          "phrases": [
+            "自己**手裡**的殘暴",
+            "自己**掌中**的殘暴",
+            "**手中**的強暴"
+          ],
+          "explanation": "手掌這個圖像讓人想到眼前能施行、也能停止的事。第 10 節沒有再列舉每一項暴行，卻接回第 8 節的「離開惡道」（和修）。重新讀那句總結，別把這雙手漏掉。[1][2][3][4]"
+        },
+        {
+          "ref": "3:10",
+          "question": "上帝所見的轉變，怎樣說得具體？",
+          "phrases": [
+            "**轉離了**邪惡的道路",
+            "**離開**惡道",
+            "**悔改離開**惡行"
+          ],
+          "explanation": "שָׁבוּ（šāḇû）指他們回轉。《新譯本》譯出「悔改」，又接着交代離開的是惡行。讀到「改變心意」或「轉意」，主語已換成上帝，原文也換了動詞。兩邊的改變不可混為一談。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "約拿書 3",
+      "focus": [
+        "3:3",
+        "3:4",
+        "3:5",
+        "3:8",
+        "3:10"
+      ],
+      "images": [
+        [
+          "https://images.metmuseum.org/CRDImages/an/web-large/DP-35715-003.jpg",
+          "彩色書名頁中央印有英文書名和作者，四周是藍紅相間的圖案，兩旁有帶翼形象。",
+          "《尼尼微古蹟》書名頁｜Austen Henry Layard，倫敦，1849 年",
+          "The Met · 2023.719 · Henrietta and Christopher McCall Collection，2023 年購藏 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/891695",
+          "這頁出自十九世紀的考古圖冊，並非古代王宮的原貌。館方指出，早期發掘者一度還未能確定哪處遺址才是尼尼微。圖冊重建宮殿的工作，和第 6 節用四個動作寫王，各能讓我們知道甚麼？[7]"
+        ]
+      ],
+      "devotionalLength": 271,
+      "themes": [
+        "第二次差遣",
+        "四十天",
+        "禁食與回轉",
+        "掌中的殘暴"
+      ],
+      "history": [
+        "披麻與灰表悔意，人畜同令不推作亞述常制；1849 Layard 書名頁非王宮實景。"
+      ],
+      "arguments": [
+        "兩次起來，先知與百姓相繼宣告。第 10 節從所做的、要做的到沒有做的。"
+      ],
+      "connections": [
+        "拿 1:1–3，耶 18 雙向條件，珥 2 接拿 4。"
+      ],
+      "debates": [
+        "3:5 可為概述，收窄舊題的時間推斷。三天路程、傾覆與回轉；原文分辨 3:8–10 四次轉與兩次轉意。"
+      ],
+      "applications": [
+        "撤回未經同意公開的相片，追查其他版本。"
+      ],
+      "studyFocus": "從坐在灰中的王，讀者怎樣走到上帝所看見的行為？",
+      "meditation": "6、8、10 節辨公開表態和停手，實踐不要求被傷害的人回應。",
+      "faith": "上帝轉意並非道德悔改，不由禁食推導功德或把警告讀成必然免災。",
+      "range": "3"
+    },
+    "10729": {
+      "id": 10729,
+      "day": 743,
+      "book": "約拿書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "רָעָה",
+          "rāʿâ",
+          "壞事、災禍、苦惱",
+          "拿 4:1、2、6",
+          "3:10 先用形容詞說人的路是惡的，再用同形的名詞說上主沒有降下的災。4:1 寫出這個結果在約拿看來有多壞。第 2 節他自己又用這個字說起上主沒有降下的災。到第 6 節，上主使他脫離「他的苦惱」（意譯），還是這個名詞。從一座城的災禍到一個人的難受，敘述者用相近的聲音把兩邊連起來。[4][5][9]"
+        ],
+        [
+          "חַסְתָּ ／ אָחוּס",
+          "ḥastā ／ ʾāḥûs",
+          "你愛惜 ／ 我愛惜",
+          "拿 4:10–11",
+          "一個動詞換了人稱。第一次說約拿為已枯死的蓖麻痛惜。第二次說上主對尼尼微的顧念，還牽涉是否讓城裏的生命存留。上主從約拿失去後的痛惜，談到祂自己可以免去的損失。[4][5][6]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》約拿書第 4 章｜正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/JON.4.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》約拿書第 4 章｜正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JON.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》約拿書第 4 章｜正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/JON.4.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Jonah 4，4:1、4、6、9–11 的反覆用詞、怒氣、分辨與愛惜",
+          "https://www.biblegateway.com/passage/?search=Jonah+4&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "NABRE｜Jonah 4，6、10–11 節植物、愛惜與受造物",
+          "https://bible.usccb.org/bible/jonah/4",
+          "經文及註釋"
+        ],
+        [
+          "Michael J. Chan｜Commentary on Jonah 3:10–4:11，亞述戰事的記憶與先知的禱告",
+          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25/commentary-on-jonah-310-411-3",
+          "Working Preacher"
+        ],
+        [
+          "The Met｜Wallerant Vaillant，The Prophet Jonas，56.605.10",
+          "https://www.metmuseum.org/art/collection/search/388096",
+          "館藏原頁"
+        ],
+        [
+          "《和合本修訂版・神版》拿 3:7–10，牲畜、惡道與上帝沒有降下的災",
+          "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》珥 2:12–14，恩惠、憐憫與呼籲回轉",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》出 34:4–9，上主宣告與摩西代求",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》鴻 3:1–7，流人血的城",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Ehud Ben Zvi｜Jonah 4:11 and the Metaprophetic Character of the Book of Jonah，4:10–11 的平行、重讀與 3:4",
+          "https://epe.lac-bac.gc.ca/100/201/300/journal_hebrew/pdf/2009/article_107.pdf?nodisclaimer=1",
+          "Journal of Hebrew Scriptures"
+        ],
+        [
+          "Philippe Guillaume｜Rhetorical Reading Redundant，頁 2–3，植物枯死與陳述句讀法",
+          "https://epe.lac-bac.gc.ca/100/201/300/journal_hebrew/pdf/2009/article_108.pdf",
+          "Journal of Hebrew Scriptures"
+        ],
+        [
+          "《和合本修訂版・神版》拿 1:2–3、17，往他施與上主安排的魚",
+          "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Bible Hub｜拿 4:5，城東、搭棚、蔭下與觀看",
+          "https://biblehub.com/text/jonah/4-5.htm",
+          "希伯來文逐詞"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "4:1",
+          "question": "約拿如何看待城裏的轉機？",
+          "phrases": [
+            "**極其不高興**",
+            "**大大不悅**",
+            "**非常不高興**"
+          ],
+          "explanation": "原文用同根的動詞和名詞，加上「大」字。三譯都把強烈的不快寫出來，卻很難同時保留上一節「災」的回聲。讀到第 6 節的歡喜，再看那一邊的「大」從何而來。[1][2][3][4][5]"
+        },
+        {
+          "ref": "4:2",
+          "question": "約拿怎樣說出上主沒有降災的事？",
+          "phrases": [
+            "**施憐憫**不降下災禍",
+            "**改變心意**，不降那災難",
+            "**轉意**不降災禍"
+          ],
+          "explanation": "和修與《新譯本》分別重現了各自在 3:10 用的「改變心意」和「轉意」。《中文標準譯本》在 3:10 也譯「改變心意」，這裏則把先前提過的憐憫再說一次。先知反對的結果，正跟他熟悉的上主性情相合。[1][2][3][4][9]"
+        },
+        {
+          "ref": "4:6",
+          "question": "蓖麻為約拿解除了甚麼？",
+          "phrases": [
+            "解脫他的**苦惱**",
+            "使他免受**苦難**",
+            "免他**受苦**"
+          ],
+          "explanation": "三譯都讓我們讀到這個人需要紓解痛苦。影子遮頭、烈日曬頭，首先指向身體的難受。「苦惱」還讓人想起第 1 節。他對全城得免災禍的不滿，又能否只靠一片葉蔭解除？[1][2][3][5]"
+        },
+        {
+          "ref": "4:9",
+          "question": "上主第二次怎樣問？",
+          "phrases": [
+            "你**因這棵蓖麻**就這樣惱火",
+            "你**因這棵蓖麻**這樣發怒",
+            "你**因這棵蓖麻**這樣發怒"
+          ],
+          "explanation": "三譯都讓人看清楚問題所指。希伯來文把這一小句加在第 4 節原有的問題之後。先聽見熟悉的話，末了才知道上主要他細想哪一次發怒。[1][2][3][4]"
+        },
+        {
+          "ref": "4:11",
+          "question": "最後一句把誰的愛惜放進問題裏？",
+          "phrases": [
+            "**我難道不**顧惜嗎",
+            "**我豈能不**愛惜呢",
+            "**我怎能不**愛惜呢"
+          ],
+          "explanation": "原文在句首便說「而我」，接上否定詞和動詞，最後停在「還有許多牲畜」。三譯都先列出城裏的生命，句末才讓人聽見上主的「我」。試停在這兩個不同的結尾，回想第 5 節約拿要看的是甚麼。[1][2][3][4][13]"
+        }
+      ],
+      "passage": "約拿書 4",
+      "focus": [
+        "4:1",
+        "4:2",
+        "4:6",
+        "4:9",
+        "4:11"
+      ],
+      "images": [
+        [
+          "https://images.metmuseum.org/CRDImages/dp/web-large/DP-34398-001.jpg",
+          "暗色版畫中，一個人張開雙臂伏在岸邊，身後的大魚張着嘴。",
+          "〈先知約拿〉｜Wallerant Vaillant 據 Pieter Lastman 原作製作，十七世紀中葉，黑底版畫",
+          "The Met · 56.605.10 · The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1956 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/388096",
+          "第 741 日的圖讓我們留意上岸的時刻。這次沿着畫中人的身體往後看，身後是巨大的魚口。主曾安排大魚，如今又安排甚麼來遮住這個人的頭？畫面幫我們回想先前的拯救，沒有畫出城東的棚。[8][15]"
+        ]
+      ],
+      "devotionalLength": 266,
+      "themes": [
+        "怒氣與慈愛",
+        "蓖麻",
+        "城東的棚",
+        "尼尼微與牲畜"
+      ],
+      "history": [
+        "帝國創傷不寫成約拿自傳，棚與植物遮蔭有別，按和修稱蓖麻，品種保留。"
+      ],
+      "arguments": [
+        "災、苦惱與憤怒，棚下與曝曬，從約拿沒有栽種到整城眾生。",
+        "城外要看結果，最後聽見人和牲畜。"
+      ],
+      "connections": [
+        "珥 2 近句、出 34 摩西代求、鴻 3 流血的城；1:17 大魚、3:7–10 禁令與未降之災。"
+      ],
+      "debates": [
+        "怒氣對錯或程度，是否全為幼兒，4:11 無疑問詞，Ben Zvi 和 Guillaume 異讀及本文取捨。"
+      ],
+      "applications": [
+        "車站樹蔭與讓座，容許失落，照料身邊生命。"
+      ],
+      "studyFocus": "為何第二次問題多了蓖麻，上主又用愛惜形容怒氣？",
+      "meditation": "4、9–11 節即可回應，不假定讀者等同先知或須面對施害者。",
+      "faith": "憐憫不撤銷止暴責任，不把約拿求死當效法榜樣。",
+      "range": "4"
     }
   },
   "canonical": {
