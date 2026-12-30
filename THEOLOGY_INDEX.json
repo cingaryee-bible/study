@@ -220256,6 +220256,845 @@
       "meditation": "獅穴、葡萄枝、樹下和王的百姓全有選段，不必另讀利未記或箴言。",
       "faith": "聽見被欺壓者的歡呼，不借箴言消音，不延伸為以人受苦為樂。上主招聚錫安並未等同應許復興亞述。",
       "range": "那鴻書 1:7、15、那鴻書 2:2、11–13、那鴻書 3:1、11、18–19、彌迦書 4:1–7"
+    },
+    "10777": {
+      "id": 10777,
+      "book": "以賽亞書",
+      "day": 791,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שָׁבַת מְשׂוֹשׂ",
+          "šāḇaṯ məśôś",
+          "歡樂停止了",
+          "賽 24:8、11",
+          "第 8 節首尾兩行，都先用基本式（Qal）第三人稱陽性單數完成式說「停了」，再用一個名詞說停下來的是甚麼「樂」。一次連着鼓，一次連着琴。第 11 節又用這個名詞，這回接的是「地」。跟它相配的動詞 גָּלָה（gālâ）可以說人被擄走。難怪有註釋讀到這裏，彷彿看見大地的歡樂也被擄走了。[2][4][5][6][8][32][37]"
+        ],
+        [
+          "הֵמָּה",
+          "hēmmâ",
+          "他們",
+          "賽 24:14–16",
+          "第 14 節一開始，先放了一個獨立的第三人稱陽性複數代詞。接下來，詩把聽眾也帶了進來。第 15 節叫「你們」榮耀上主，第 16 節 שָׁמַעְנוּ（šāmaʿnû）是第一人稱複數完成式，「我們聽見了」。緊接着歌詞的 וָאֹמַר（wāʾōmar）卻是第一人稱單數的敘事式，「我就說」。這聲哀號是從一同聽歌的人當中發出來的。[2][4][5][6][11]"
+        ],
+        [
+          "בֹּגְדִים בָּגָדוּ וּבֶגֶד בּוֹגְדִים בָּגָדוּ",
+          "bōḡəḏîm bāḡāḏû ûḇeḡeḏ bôḡəḏîm bāḡāḏû",
+          "背信的人一再背信",
+          "賽 24:16",
+          "兩邊各有一個陽性複數主動分詞，指行詭詐的人，跟着一個第三人稱複數完成式，說他們行了詭詐。兩組中間還加了一個同根名詞，連着「和」字。聽聽這五個詞，ב、ג、ד 三個字母反覆出現。我們剛聽過一首短短的頌歌。再聽先知這句哀歎，從頭到尾都繞着背信這件事。[1][2][3][4][5][6][42][43]"
+        ],
+        [
+          "פַּחַד וָפַחַת וָפָח",
+          "paḥaḏ wāp̄aḥaṯ wāp̄āḥ",
+          "驚嚇、陷阱、羅網",
+          "賽 24:17–18",
+          "這次是三個不同的名詞。除去後兩個詞前面的「和」，三個都由 פ、ח 起頭。前一句的詭詐說了又說，這裏連審判的聲音也一個跟着一個。第 18 節照着次序再說一遍，先聽見，再跌進去，最後被捉住。讀到第三樣，還有下一個「逃離」嗎？[2][4][5][6][47][48][49]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書第 24 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.24.CSBT",
+          "中文譯本"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書第 24 章",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "中文譯本"
+        ],
+        [
+          "新譯本｜以賽亞書第 24 章",
+          "https://www.bible.com/zh-TW/bible/40/ISA.24.CNV",
+          "中文譯本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜以賽亞書，核對第 24 章及書內用詞和詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures｜希伯來文詞形代碼，動詞、名詞與代詞",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "語法"
+        ],
+        [
+          "NET Bible｜賽 24 的譯註與文本註，特別是 4–6、10、14–23 節",
+          "https://www.biblegateway.com/passage/?search=Isaiah+24&version=NET",
+          "譯註"
+        ],
+        [
+          "NABRE｜賽 24:5、10、14、21、23 註，永約、城、歌聲與長老",
+          "https://bible.usccb.org/bible/isaiah/24",
+          "譯註"
+        ],
+        [
+          "J. Skinner｜Cambridge Bible for Schools and Colleges，賽 24:8–23 逐節註",
+          "https://biblehub.com/commentaries/cambridge/isaiah/24.htm",
+          "註釋"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah，賽 24:1–23 的審判、歡呼與哀歎",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "註釋"
+        ],
+        [
+          "Robert B. Chisholm Jr.｜The “Everlasting Covenant” and the “City of Chaos”，Criswell Theological Review 6.2，頁 237–253，特別是 240–242、251–253",
+          "https://biblicalelearning.org/wp-content/uploads/2022/01/Chisholm-Irony-Isa24-CTR.pdf#page=15",
+          "專論"
+        ],
+        [
+          "Wilson de Angelo Cunha｜A Brief Discussion of MT Isaiah 24,14-16，Biblica 90，頁 542，誰在歡呼",
+          "https://www.bsw.org/project/biblica/a-brief-discussion-of-mt-isaiah-24-14-16/426/article-p542.html",
+          "專論"
+        ],
+        [
+          "Wilson de Angelo Cunha｜同文頁 543，義人與背信者",
+          "https://www.bsw.org/project/biblica/a-brief-discussion-of-mt-isaiah-24-14-16/426/article-p543.html",
+          "專論"
+        ],
+        [
+          "七十士譯本｜賽 24:14–16，希臘文的餘民和禍哉",
+          "https://biblehub.com/sepd/isaiah/24.htm",
+          "古譯"
+        ],
+        [
+          "Wilson de Angelo Cunha｜LXX Isaiah 24:1–26:6 as Interpretation and Translation，頁 74–75、145–149，比較希臘文與希伯來文",
+          "https://www.sbl-site.org/wp-content/uploads/2024/11/LXX_Isaiah_deAngeloCunha_SBL.pdf#page=163",
+          "專著"
+        ],
+        [
+          "和合本修訂版．神版｜那鴻書 3:18–19，聽見消息的人",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜那鴻書 2:1–3，雅各與蹂躪者",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜那鴻書，希伯來文 2:3 對應中文 2:2",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Nah.xml",
+          "希伯來文"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 12:4–6，錫安的居民",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 22:1–4、12–14，歡樂的邑",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 23:1–8，歡樂的城市",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 17:4–7，橄欖樹梢",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 1:7–9，瓜田的茅屋",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜創世記 7:11，天上的窗戶",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜創世記 9:1–17，性命、血和永約",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜利未記 26:14–17、32–33，背約和城邑荒涼",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 26:7–10，義人與正直的路",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 25:5–6，停下來的歌和山上的酒",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜創世記 7:11、9:16，天窗及永約的字眼",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Gen.xml",
+          "希伯來文"
+        ],
+        [
+          "和合本修訂版．神版｜彌迦書 7:1–3，在園裏找果子",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Brown–Driver–Briggs｜בָּקַק，倒空、掠奪，H1238",
+          "https://biblehub.com/hebrew/1238.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אָשַׁם，負罪與承擔罪責，H816",
+          "https://biblehub.com/hebrew/816.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מָשׂוֹשׂ，歡樂，H4885",
+          "https://biblehub.com/hebrew/4885.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עַלִּיז，歡樂的，H5947",
+          "https://biblehub.com/hebrew/5947.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜תֹּף，手鼓，H8596",
+          "https://biblehub.com/hebrew/8596.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כִּנּוֹר，琴，H3658",
+          "https://biblehub.com/hebrew/3658.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜תֹּהוּ，荒涼或混亂，H8414",
+          "https://biblehub.com/hebrew/8414.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜גָּלָה，離開、被擄走，H1540",
+          "https://biblehub.com/hebrew/1540.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נֹקֶף，敲打橄欖樹，H5363",
+          "https://biblehub.com/hebrew/5363.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עוֹלֵלוֹת，餘下可拾取的果子，H5955",
+          "https://biblehub.com/hebrew/5955.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָנַן，歡呼，H7442",
+          "https://biblehub.com/hebrew/7442.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צָהַל，揚聲，H6670",
+          "https://biblehub.com/hebrew/6670.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בָּגַד，行詭詐，H898",
+          "https://biblehub.com/hebrew/898.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בֶּגֶד，背信的行為，H899",
+          "https://biblehub.com/hebrew/899.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צְבִי，榮美，H6643",
+          "https://biblehub.com/hebrew/6643.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צַדִּיק，公義的、義人，H6662",
+          "https://biblehub.com/hebrew/6662.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָזִי，消瘦、衰弱，H7334",
+          "https://biblehub.com/hebrew/7334.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פַּחַד，驚嚇，H6343",
+          "https://biblehub.com/hebrew/6343.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פַּחַת，坑，H6354",
+          "https://biblehub.com/hebrew/6354.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פַּח，羅網，H6341",
+          "https://biblehub.com/hebrew/6341.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מְלוּנָה，田間的小屋，H4412",
+          "https://biblehub.com/hebrew/4412.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜סָגַר，關閉，H5462",
+          "https://biblehub.com/hebrew/5462.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּקַד，察看、追討，H6485",
+          "https://biblehub.com/hebrew/6485.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כָּבֵד，沉重與尊崇，H3513",
+          "https://biblehub.com/hebrew/3513.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כָּבוֹד，榮耀，H3519",
+          "https://biblehub.com/hebrew/3519.htm",
+          "詞典"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Standing male tambourine player，74.51.1674，館藏原頁和影像",
+          "https://www.metmuseum.org/art/collection/search/241229",
+          "館藏"
+        ],
+        [
+          "The Met Collection API｜241229，原圖、尺寸、藏品編號及公有領域標記",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/241229",
+          "圖片資料"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access，公有領域作品影像的 CC0 開放政策",
+          "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 5:11–13，筵席上的琴鼓",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜出埃及記 24:9–11，上山的長老",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָם，海與西方，H3220，義項 9",
+          "https://biblehub.com/hebrew/3220.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 21:9，巴比倫傾倒",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "24:6",
+          "question": "這裏說人有罪，還是說人受罰？",
+          "phrases": [
+            "必承受**罪責**",
+            "都有**罪**",
+            "要承擔**懲罰**"
+          ],
+          "explanation": "וַיֶּאְשְׁמוּ（wayyeʾšəmû）是基本式第三人稱陽性複數敘事式。這個動詞可以說人有罪，也可以說人因罪承擔後果。往前讀，第 5 節已經列出人的罪。往後讀，居民被焚燒，所剩無幾。和修讓人回頭看背約的事，新譯把我們帶到背約的後果。[1][2][3][4][5][6][31]"
+        },
+        {
+          "ref": "24:10",
+          "question": "這城有甚麼特徵？",
+          "phrases": [
+            "**荒涼**的城邑",
+            "**荒涼**的城",
+            "**混亂**的城"
+          ],
+          "explanation": "קִרְיַת תֹּהוּ（qiryaṯ tōhû）是兩個名詞連用，後一個字可指空無、混亂。第 12 節描寫城門被毀，讓人看見一片荒涼。第 2 節列出的主僕、債主和欠債的人，這時在城裏還能照舊過日子嗎？新譯的「混亂」也值得想一想。[1][2][3][4][6][10][36]"
+        },
+        {
+          "ref": "24:14",
+          "question": "誰在歡呼？",
+          "phrases": [
+            "**他們**必揚聲歡唱",
+            "**他們**要高聲歡呼",
+            "**剩餘的人**必高聲歡呼"
+          ],
+          "explanation": "原文只有「他們」。新譯把第 6 節的少數人、第 13 節餘下的果子和第 14 節的人連起來讀。古希臘文七十士譯本這裏也指明是地上剩下的人。有人從第 15 節「以色列神」的稱呼，想到散居各地的以色列人。就近看，橄欖和葡萄比喻的是地上的萬民。翻到下一行才出現的「以色列」，說的是他們尊崇誰的名。[1][2][3][4][6][8][11][13][14]"
+        },
+        {
+          "ref": "24:14",
+          "question": "歌聲從哪裏傳來？",
+          "phrases": [
+            "從**西邊**",
+            "從**海那邊**",
+            "在**西邊**的"
+          ],
+          "explanation": "מִיָּם（miyyām）由「從」和「海」組成。從耶路撒冷往西走，就會來到地中海。和修保留海的景象，另外兩譯交代方向。下一節的「日出之地」，原文較難懂，字面有眾光的意思。若按日出的東方來讀，就可以從西讀到東，再到第 16 節的地極。[1][2][3][4][6][8][60]"
+        },
+        {
+          "ref": "24:16",
+          "question": "這首歌頌讚誰？",
+          "phrases": [
+            "榮耀歸於**公義的那一位**",
+            "榮耀歸於**公義的那一位**",
+            "榮耀歸於**義人**"
+          ],
+          "explanation": "לַצַּדִּיק（laṣṣaddîq）包括介詞、定冠詞和一個當作名詞用的陽性單數形容詞。第 15 節剛叫人榮耀上主，接着讀成歌頌公義的神，十分自然。不過，二十六章 7 節也有這個詞形，指在正路上走的義人。照新譯讀，背信者出現之前，先傳來一個好消息，行義的人會得着尊榮。究竟是哪一種，單看這個單數還定不下來。[1][2][3][4][5][8][12][26][45]"
+        },
+        {
+          "ref": "24:16",
+          "question": "說「我有禍了」的人怎樣形容自己？",
+          "phrases": [
+            "**完了**，完了",
+            "**我滅亡了**！ 我滅亡了",
+            "**我消瘦了**，我消瘦了"
+          ],
+          "explanation": "標準旁註把「完了」譯回「我衰竭了」。רָזִי לִי（rāzî lî）是一個表示消瘦的名詞，後面加上「臨到我」的意思。這兩個詞念兩次，再接一句 אוֹי לִי（ʾôy lî），「我有禍了」。這三聲哀號，每句都以 lî 收尾。和修聽出他身陷危難，新譯讓人看見他的衰弱。[1][2][3][4][5][6][8][46]"
+        },
+        {
+          "ref": "24:20",
+          "question": "地像怎樣的房子？",
+          "phrases": [
+            "像**茅屋**",
+            "如**小屋子**",
+            "像座**草棚**"
+          ],
+          "explanation": "מְלוּנָה（məlûnâ）是田間守望用的小屋。回看一章 8 節，和修先提葡萄園的草棚，再說瓜田中的茅屋。二十四章用的是第二個名詞。想到瓜田裏這間小屋，再看看前一句搖搖晃晃的大地，哪一樣看來更穩妥？[1][2][3][4][8][22][50]"
+        }
+      ],
+      "passage": "以賽亞書 24",
+      "focus": [
+        "24:6",
+        "24:10",
+        "24:14",
+        "24:14",
+        "24:16",
+        "24:16",
+        "24:20"
+      ],
+      "images": [
+        [
+          "isaiah-drummer.jpg",
+          "尖帽陶人站立，雙臂屈起，胸前捧着一面圓鼓，身上留有深色橫紋。",
+          "手持鈴鼓的男子陶像｜塞浦路斯文化，約主前 750–600 年",
+          "The Met · 74.51.1674 · The Cesnola Collection, Purchased by subscription, 1874–76 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/241229",
+          "這個手捏的小陶人只有 8.6 厘米高。順着他的手臂看，鼓離他的身體有多近？這是塞浦路斯的作品，讓我們想像一個人怎樣拿着鼓。從這件陶像，辨不出猶大的手鼓有沒有鈴，也聽不見它的聲音。回到第 8 節，鼓和琴之間，詩人把哪一群人的聲音也寫了進去？[1][2][34][55][56][57]"
+        ]
+      ],
+      "devotionalLength": 294,
+      "themes": [
+        "全地與六對人",
+        "背約的人",
+        "城與街聲",
+        "頌歌與哀聲",
+        "重壓與榮耀",
+        "列王與錫安"
+      ],
+      "history": [
+        "第 24 章城未具名，耶路撒冷、推羅、巴比倫均可勾起聯想。The Met 74.51.1674 塞浦路斯男子鈴鼓陶像，無法證實猶大鼓的構造。"
+      ],
+      "arguments": [
+        "兩次因此由背約轉向後果，第三次卻要榮耀上主。地剩下人，城剩下荒涼，人稱從他們換到我們和我。",
+        "15、20、23 同根，16 另詞，背信壓在地上，耶和華登位。"
+      ],
+      "connections": [
+        "745 及 765 的城、歡喜與認識，鴻 2、3 收尾，彌 7 的哀歌，792 的殘暴者之歌，797 的鼓琴。"
+      ],
+      "debates": [
+        "永約是否挪亞之約，未名之城、剩餘的人、義人或公義者。比較讚歌過早與兩組受話，保留希臘文人稱、天軍及延後的追討。"
+      ],
+      "applications": [
+        "工友收到欠薪，名單仍有一項空白。"
+      ],
+      "studyFocus": "只按 24:5、15–16、20、23 的榮耀和重壓追問，末後作王的上主要追討甚麼。",
+      "meditation": "8–11 節鼓琴與街聲，16、23 節哀聲和君王，可以在同一天感恩和向主申訴。",
+      "faith": "不可倒推受災者罪責。眾人讚美時仍可直言不義。",
+      "range": "24"
+    },
+    "10778": {
+      "id": 10778,
+      "book": "以賽亞書",
+      "day": 792,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יְכַבְּדוּךָ",
+          "yəḵabbəḏûḵā",
+          "他們要尊敬你",
+          "賽 25:3，參 24:15",
+          "上一章第 15 節和這一節都用 עַל־כֵּן（ʿal kēn，「因此」、「所以」）開頭，又都用 כבד 的 Piel 形。先前是複數命令式 כַּבְּדוּ（kabbəḏû），呼喚人來榮耀耶和華。這裏是未完成式第三人稱陽性複數，還加了「你」的詞尾。誰要來尊敬祂呢？連強大的民也在其中。[2][4][5][7][17][24]"
+        ],
+        [
+          "שְׁמָנִים，שְׁמָרִים",
+          "šəmānîm，šəmārîm",
+          "肥美的食物，陳酒",
+          "賽 25:6",
+          "兩個複數名詞只差一個輔音。先是「肥甘」，然後是「美酒」，再照原來的次序各說一遍。後一個詞本來指釀酒沉下來的酒渣，在這裏指陳釀的酒，後面還說經過濾清。讀着兩對近音的字，彷彿聽見有人一道一道報上席間的佳餚。[1][2][3][4][5][6][19][27][28]"
+        ],
+        [
+          "וּבִלַּע，בִּלַּע",
+          "ûḇillaʿ，billaʿ",
+          "他要吞滅，他吞滅了",
+          "賽 25:7–8",
+          "兩行都以 בלע 的 Piel 第三人稱陽性單數起頭。第 7 節用帶着連詞的連續完成式，接着設宴的事往下說。第 8 節開頭沒有連詞，直接用完成式，把吞滅死亡這件事放在眼前。若第 7 節讀「除滅」，第 8 節讀「吞滅」，還可以看出意思相近，卻不容易聽出原來同一個動作接連說了兩次。[1][2][3][4][5][13][20][21][29]"
+        ],
+        [
+          "קִוִּינוּ לוֹ",
+          "qiwwînû lô",
+          "我們等候他",
+          "賽 25:9",
+          "動詞是 קוה 的 Piel 完成式第一人稱複數，後面接 לוֹ，說明他們一直在等候誰。兩次「我們等候他」前面，各有一句指給人看的話。第一次說「這是我們的　神」，第二次點出祂的名字，「這是耶和華」。[1][2][3][4][5][32]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書第 25 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.25.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書第 25 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書第 25 章",
+          "https://www.bible.com/zh-TW/bible/40/ISA.25.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜以賽亞書 16:3、6、9，24:15、20、23，25:1–12，含詞形及第 10 節異讀",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，動詞、名詞、複合詞與附加代詞",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文詞形"
+        ],
+        [
+          "NET Bible｜Isaiah 25，尤其第 1–8、10–12 節翻譯及文本註釋",
+          "https://www.biblegateway.com/passage/?search=Isaiah+25&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 24:7–16、20、23",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 16:3–11，含第 4、10 節旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 15:5–8，摩押逃難的人",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "New American Bible, Revised Edition｜Isaiah 25，1–9、6、10–12 節註與第 8 節串珠",
+          "https://bible.usccb.org/bible/isaiah/25",
+          "研讀註"
+        ],
+        [
+          "John Skinner，The Book of the Prophet Isaiah, Chapters I–XXXIX｜第 25 章，尤其第 6–8、10–12 節，摩押與未具名的城",
+          "https://biblehub.com/commentaries/cambridge/isaiah/25.htm",
+          "先知書註釋"
+        ],
+        [
+          "D. A. Carson，For the Love of God，第 2 卷，5 月 24 日，兩首頌歌之間的宴席和保羅的重讀",
+          "https://media.thegospelcoalition.org/wp-content/uploads/2024/01/08222329/ForTheLoveOfGodVol2.pdf",
+          "福音派研讀"
+        ],
+        [
+          "Bill T. Arnold 與 John H. Choi，A Guide to Biblical Hebrew Syntax（2003），第 3 章 Verbs 開首，動詞形式與時間",
+          "https://www.cambridge.org/core/books/abs/guide-to-biblical-hebrew-syntax/verbs/2A643084703071E27795919B62E32E6E",
+          "希伯來文語法"
+        ],
+        [
+          "H. B. Swete 編，The Old Testament in Greek｜以賽亞書 25:6–11，吞嚥的主語及摩押的圖畫",
+          "https://biblehub.com/sepd/isaiah/25.htm",
+          "七十士譯本"
+        ],
+        [
+          "Judith König，Who Eats and Who Is Eaten in Isa 25:6–8?（2024），頁 127–130，希伯來文和希臘文的兩種讀法",
+          "https://studia.reviste.ubbcluj.ro/index.php/sacrascripta/article/download/10327/9988",
+          "先知書研究"
+        ],
+        [
+          "Wilson de Angelo Cunha，LXX Isaiah 24:1–26:6 as Interpretation and Translation（2014），頁 99–101、174–175，希臘譯本的死亡與列國",
+          "https://www.sbl-site.org/wp-content/uploads/2024/11/LXX_Isaiah_deAngeloCunha_SBL.pdf",
+          "七十士譯本研究"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜25:3",
+          "https://tips.translation.bible/tip_verse/isa-253/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜25:5",
+          "https://tips.translation.bible/tip_verse/isa-255/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜25:6",
+          "https://tips.translation.bible/tip_verse/isa-256/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜25:7",
+          "https://tips.translation.bible/tip_verse/isa-257/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜25:8",
+          "https://tips.translation.bible/tip_verse/isa-258/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜25:10",
+          "https://tips.translation.bible/tip_verse/isa-2510/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜25:11",
+          "https://tips.translation.bible/tip_verse/isa-2511/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜כָּבֵד，尊敬、榮耀，賽 24:15、25:3",
+          "https://biblehub.com/hebrew/3513.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צֵל，影子，賽 16:3、25:4",
+          "https://biblehub.com/hebrew/6738.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜זָמִיר，歌，賽 25:5",
+          "https://biblehub.com/hebrew/2158.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שֶׁמֶן，肥美的食物，賽 25:6",
+          "https://biblehub.com/hebrew/8081.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שֶׁמֶר，酒渣、陳酒，賽 25:6",
+          "https://biblehub.com/hebrew/8105.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בָּלַע，吞滅，賽 25:7、8 的兩個動詞形式",
+          "https://biblehub.com/hebrew/1104.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נֵצַח，永久，賽 25:8",
+          "https://biblehub.com/hebrew/5331.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דִּמְעָה，眼淚，賽 16:9、25:8",
+          "https://biblehub.com/hebrew/1832.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קָוָה，等候、盼望，賽 25:9 兩次",
+          "https://biblehub.com/hebrew/6960.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜גַּאֲוָה，驕傲，賽 16:6、25:11",
+          "https://biblehub.com/hebrew/1346.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מַדְמֵנָה，糞堆，賽 25:10",
+          "https://biblehub.com/hebrew/4087.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אָרְבָּה，手段、詭計的讀法，賽 25:11",
+          "https://biblehub.com/hebrew/698.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜哥林多前書 15:25–26、50–58",
+          "https://www.bible.com/zh-TW/bible/2625/1CO.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Michael W. Holmes 編，SBL Greek New Testament｜哥林多前書 15:54，死亡被吞滅",
+          "https://biblehub.com/sbl/1_corinthians/15.htm",
+          "希臘文底本"
+        ],
+        [
+          "Bible Hub，Greek Text Analysis｜哥林多前書 15:54，Κατεπόθη 的被動語態",
+          "https://biblehub.com/text/1_corinthians/15-54.htm",
+          "希臘文詞形"
+        ],
+        [
+          "Katja Kujanpää，Israel’s Scriptures in 1 and 2 Corinthians（2023），作者存本頁 28–29，表 15.8，保羅所引賽 25:8 與古譯本",
+          "https://helda.helsinki.fi/server/api/core/bitstreams/282eab41-2941-49b5-aa59-4193725a134b/content",
+          "新約引經研究"
+        ],
+        [
+          "和合本修訂版・神版｜啟示錄 21:1–5，擦去眼淚與不再有死亡",
+          "https://www.bible.com/zh-TW/bible/2625/REV.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Terracotta kylix (drinking cup)，09.221.46l，年代、文化、尺寸、署名與公有領域標示",
+          "https://www.metmuseum.org/art/collection/search/248195",
+          "館藏原頁"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access，公有領域藏品圖像按 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像使用條款"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Terracotta kylix，09.221.46l，DP1808.jpg",
+          "https://images.metmuseum.org/CRDImages/gr/web-large/DP1808.jpg",
+          "館方原圖"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "25:3",
+          "question": "強大的民會怎樣回應上主？",
+          "phrases": [
+            "強悍的民要**榮耀**你",
+            "強大的民必**尊敬**你",
+            "強大的民族必**榮耀**你"
+          ],
+          "explanation": "《和合本修訂版》用「尊敬」，另兩譯用「榮耀」。跟着讀下半節，殘暴之國的城要「敬畏」祂。本來令別人害怕的，現在也知道自己所要敬畏的是誰了。[1][2][3][4][17][24]"
+        },
+        {
+          "ref": "25:5",
+          "question": "停下來的是甚麼歌？",
+          "phrases": [
+            "強橫者的**凱歌**",
+            "殘暴者的**歌**",
+            "強暴者的**凱歌**"
+          ],
+          "explanation": "זְמִיר（zəmîr）是「歌」。《中文標準譯本》和《新譯本》多譯一個「凱」字，按上文把它讀成強者的勝利之歌。想起第 4 節那些急需庇護的人，這樣的歌停下來，對他們意味着甚麼？[1][2][3][4][6][18][26]"
+        },
+        {
+          "ref": "25:7",
+          "question": "怎樣除去遮蓋萬民的東西？",
+          "phrases": [
+            "他必**除滅**",
+            "他必**吞滅**",
+            "在這山上**除滅**"
+          ],
+          "explanation": "《中文標準譯本》旁註也有「吞滅」。《和合本修訂版》在正文保留這兩個字。下一節三譯都寫到吞滅死亡。把兩節開頭連着讀，就能聽出從面紗說到死亡，中間連一個新動詞也不必換。[1][2][3][4][20][21][29]"
+        },
+        {
+          "ref": "25:8",
+          "question": "是「已」，還是「必」？",
+          "phrases": [
+            "他**必**吞滅死亡",
+            "他**已**吞滅死亡",
+            "他**要**吞滅死亡"
+          ],
+          "explanation": "《和合本修訂版》讓人聽見完成式的語氣。希伯來文的動詞還要連着上下文讀，才知道事情在何時發生。前面說主必設宴，後面說「到那日」。另外兩譯順着這些指向將來的話來譯。三譯都接上「直到永遠」，強調這次吞滅死亡的果效有多久。[1][2][3][4][5][13][21][29][30]"
+        },
+        {
+          "ref": "25:9",
+          "question": "等候的時候，人所倚靠的是誰？",
+          "phrases": [
+            "我們**等候**他",
+            "我們向來**等候**他",
+            "我們**信靠**他"
+          ],
+          "explanation": "《和合本修訂版》和《中文標準譯本》在兩處都保留「等候」。《新譯本》第一次說「信靠」，第二次說「倚靠」。這樣讀，也讓我們聽見等待裏的盼望。他們認定拯救會從這一位而來。[1][2][3][4][32]"
+        },
+        {
+          "ref": "25:10",
+          "question": "摩押在甚麼地方受踐踏？",
+          "phrases": [
+            "在**自己的地方**",
+            "在**他底下**",
+            "在**自己的地方**"
+          ],
+          "explanation": "תַּחְתָּיו（taḥtāw）可以直譯「在他底下」，也可以指摩押自己所站之處。至於乾草被踩在甚麼地方，《和合本修訂版》正文作「糞池」，旁註另有「糞池的水」。希伯來文按傳統讀法 בְּמוֹ（bəmô）是「在……裏」，按寫下來的字母 במי 也可以讀出「在……的水裏」。兩種讀法都保留那幅屈辱的圖畫。[1][2][3][4][6][11][22][34]"
+        },
+        {
+          "ref": "25:11",
+          "question": "摩押這雙手有甚麼本領？",
+          "phrases": [
+            "手中的**詭計**",
+            "手雖**靈巧**",
+            "手所行的**詭計**"
+          ],
+          "explanation": "אָרְבּוֹת（ʾorbôṯ）這個罕見的詞，意思並不確定。有人想到手上的花招，有人想到游泳時雙手的靈巧動作。再看後半節，上主使之降卑的「驕傲」，三譯都說得很清楚。[1][2][3][4][6][11][23][33][35]"
+        }
+      ],
+      "passage": "以賽亞書 25",
+      "focus": [
+        "25:3",
+        "25:5",
+        "25:7",
+        "25:8",
+        "25:9",
+        "25:10",
+        "25:11"
+      ],
+      "images": [
+        [
+          "isaiah-cup.jpg",
+          "黑色淺陶杯有矮圈足，左右各伸出一隻上翹的杯耳。杯內沿繪有幾道淺棕色波紋，杯底中央還有花紋。",
+          "雙耳陶飲杯｜意大利南部坎帕尼亞，約主前 330–300 年",
+          "The Met · 09.221.46l · Rogers Fund, 1909 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/248195",
+          "這隻希臘式陶杯直徑 12.7 厘米，兩邊都有地方可以握住。它的年代和文化都跟以賽亞不同，只借它來想想飲宴時手中的一隻杯。上一章第 11 節，街上有人為了酒嚷起來。現在看着這隻空杯，再讀第 6 節。酒是誰預備的？預備給誰？[2][7][41][42][43]"
+        ]
+      ],
+      "devotionalLength": 281,
+      "themes": [
+        "上主作蔭涼",
+        "萬民的筵席",
+        "死亡被吞滅",
+        "等候與信靠",
+        "摩押的驕傲"
+      ],
+      "history": [
+        "堅城沒有具名，重讀第 16 章摩押人與眼淚。The Met 09.221.46l 意大利南部坎帕尼亞陶杯，年代較晚，只觀察盛酒器。"
+      ],
+      "arguments": [
+        "我的神成為我們的神。24:15 的命令接 25:3 強民尊崇，殘暴者的歌止住。",
+        "萬民從受惠到受遮，兩個從上面及兩次吞滅。摩押的雙手與主的手，末了未明指第 2 節就是此城。"
+      ],
+      "connections": [
+        "791 地與歌，758 摩押的影子、驕傲與眼淚，林前 15、啟 21 的重讀。"
+      ],
+      "debates": [
+        "7–8 節時態，希臘文七十士譯本與保羅所引並非同一句，死亡的角色相反。末段地點、糞池讀寫、伸手主語和手的技巧。"
+      ],
+      "applications": [
+        "學校運動會記錄和帶隊的同學，留意誰站在烈日下最久。"
+      ],
+      "studyFocus": "從為萬民、在萬民之上、從各人臉上，讀雲影、面紗、眼淚及受審的摩押。",
+      "meditation": "4–5 節的陰影、歌聲及 6–9 節的眼淚、等候和歡喜即可回應。",
+      "faith": "受審的驕傲不延伸為民族排除。按林前 15 解釋藉基督復活得勝，保留先知段落語境。",
+      "range": "25"
     }
   },
   "canonical": {
