@@ -219874,6 +219874,388 @@
       "meditation": "第 7、9、10、18–19 節可以分辨各城、百姓和掌聲，禱告不需揭露身份。",
       "faith": "上主與施暴者為敵。正視揭衣示眾的倫理難題，不令受害者背負羞辱，不把掌聲當作命令。",
       "range": "3"
+    },
+    "10776": {
+      "id": 10776,
+      "book": "那鴻書",
+      "day": 790,
+      "kind": "整合",
+      "revision": 2,
+      "words": [
+        [
+          "וְאֵין מַחֲרִיד",
+          "wəʾên maḥărîḏ",
+          "無人使之驚嚇",
+          "鴻 2:11，彌 4:4",
+          "兩句一樣短。אֵין 表示「沒有」，後面是 חרד 的使役式（Hiphil）陽性單數分詞，指使人受驚的一方。末了沒有寫「他們」或「牠們」。誰在這樣安穩地過日子，要回頭看前一行。中文鴻 1:15 到 2:13 對應希伯來文 2:1–14，獅穴這句在 2:12。[5][11][13][14][15][16][28]"
+        ],
+        [
+          "מְקַבֵּץ，אֲקַבֵּצָה",
+          "məqabbēṣ，ʾăqabbēṣâ",
+          "招聚的人，我要召集",
+          "鴻 3:18，彌 4:6",
+          "同是 קבץ 的 Piel。那鴻又用 אֵין 加一個陽性單數分詞。獅子那裏缺的是叫牠們驚嚇的，百姓這裏缺的卻是把他們聚回來的人。彌迦書用第一人稱單數意願式，上主表明祂要去做這件事。留心這個動詞在和修是第二個「召集」，前面的「聚集」另有一個字根。[8][11][13][14][15][27][29]"
+        ],
+        [
+          "מַשְׁמִיעַ，יִשָּׁמַע，שֹׁמְעֵי",
+          "mašmîaʿ，yiššāmaʿ，šōməʿê",
+          "使人聽見，被聽見，聽見的人",
+          "鴻 1:15，2:13，3:19",
+          "沿着 שמע 這個字根聽。第一個是 Hiphil 陽性單數分詞，報信者使人聽見平安。第二個是 Niphal 未完成式第三人稱陽性單數，前面加了否定詞，尼尼微使者的聲音不再被聽見。最後是 Qal 陽性複數分詞的附屬形，緊接同根名詞 שִׁמְעֲךָ（šimʿăḵā，關於你的消息）。誰傳這個消息呢？這次我們只聽到聽眾的反應。[2][5][8][13][15][21][22][31][32]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜那鴻書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/NAM.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜那鴻書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜那鴻書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/NAM.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜那鴻書第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/NAM.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜那鴻書第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜那鴻書第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/NAM.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜那鴻書第 3 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/NAM.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜那鴻書第 3 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜那鴻書第 3 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/NAM.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜彌迦書第 4 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/MIC.4.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜彌迦書第 4 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜彌迦書第 4 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/MIC.4.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Nah.1.7，2.1、3、12–14，3.1、11、18–19，核節號、讀寫兩式及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Nah.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Mic.xml，Mic.4.1–7，樹下的安穩、招聚的兩個動詞及錫安的王",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mic.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，名詞、動詞、代詞與後綴",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文詞形"
+        ],
+        [
+          "NET Bible｜Nahum 1，7、15 節，報平安、經過或侵犯及兩種章節編號",
+          "https://www.biblegateway.com/passage/?search=Nahum+1&version=NET",
+          "翻譯及文本註"
+        ],
+        [
+          "NET Bible｜Nahum 2，2、11–13 節，雅各的榮華、葡萄枝、獅子的稱謂、戰車及使者",
+          "https://www.biblegateway.com/passage/?search=Nahum+2&version=NET",
+          "翻譯及文本註"
+        ],
+        [
+          "NET Bible｜Nahum 3，1、11、18–19 節，牧人與貴族、損傷與醫治的讀法",
+          "https://www.biblegateway.com/passage/?search=Nahum+3&version=NET",
+          "翻譯及文本註"
+        ],
+        [
+          "NET Bible｜Micah 4，3–7 節，止戰、驚嚇及羊群的比喻",
+          "https://www.biblegateway.com/passage/?search=Micah+4&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "Richard D. Patterson｜An Exegetical Commentary on Nahum, Habakkuk, Zephaniah，Nahum 2:11–13，驚嚇與彌 4:4 的關係",
+          "https://study.bible.org/article/6059",
+          "福音派註釋"
+        ],
+        [
+          "Julia M. O’Brien｜Nahum，第二版，頁 54–55，獅穴的供養者及首尾兩位報信者",
+          "https://www.sbl-site.org/wp-content/uploads/2025/01/OBrienNahum.pdf",
+          "先知書註釋"
+        ],
+        [
+          "Klaas Spronk｜Nahum，Historical Commentary on the Old Testament，頁 143–144，三次聽、詩 47 及末問屬後加的提議",
+          "https://klaasspronk.com/wp-content/uploads/2020/07/spronk-nahum-hcot-1997.pdf",
+          "先知書註釋"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Nahum，1:15，往猶大報平安，守節還願",
+          "https://tips.translation.bible/tip_verse/nah-115/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Nahum，2:11，獅子的稱謂及動詞的其他讀法",
+          "https://tips.translation.bible/tip_verse/nah-211/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Nahum，3:18，睡眠、死亡和無人招聚",
+          "https://tips.translation.bible/tip_verse/nah-318/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Nahum，3:19，掌聲和一再來到的禍害",
+          "https://tips.translation.bible/tip_verse/nah-319/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark 等｜A Handbook on Micah，4:6，瘸腿與被趕散，原句沒有羊字",
+          "https://tips.translation.bible/tip_verse/mic-46/",
+          "翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָרַד，Hiphil，無人驚嚇，見利 26:6、彌 4:4、鴻 2:12，Bible Hub H2729",
+          "https://biblehub.com/hebrew/2729.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קָבַץ，Piel，招聚，彌 4:6、鴻 3:18，Bible Hub H6908",
+          "https://biblehub.com/hebrew/6908.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָבַר，經過、臨到，鴻 2:1 的讀寫及 3:19 的介詞，Bible Hub H5674",
+          "https://biblehub.com/hebrew/5674.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁמַע，聽見、被聽見、使人聽見，Bible Hub H8085",
+          "https://biblehub.com/hebrew/8085.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שֵׁמַע，消息、傳聞，鴻 3:19，Bible Hub H8088",
+          "https://biblehub.com/hebrew/8088.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜תָּקַע，拍掌的用法，鴻 3:19、詩 47:2，Bible Hub H8628",
+          "https://biblehub.com/hebrew/8628.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כַּף，手掌，鴻 3:19 的短語，Bible Hub H3709",
+          "https://biblehub.com/hebrew/3709.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜זְמוֹרָה，葡萄枝，鴻 2:3，Bible Hub H2156",
+          "https://biblehub.com/hebrew/2156.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜טֶרֶף，獵物與掠物，Bible Hub H2964",
+          "https://biblehub.com/hebrew/2964.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "H. B. Swete 編｜The Old Testament in Greek，鴻 3:19，醫治及聽見消息",
+          "https://biblehub.com/sepd/nahum/3.htm",
+          "希臘文七十士譯本"
+        ],
+        [
+          "和合本修訂版・神版｜利未記 26:3–8，平安、躺臥與不再穿越的刀劍",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Lev.26.6，無人驚嚇與穿越",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Lev.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 47:1–4，萬民鼓掌和雅各的榮耀",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.47.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Ps.47.2、5，拍掌的命令、雅各的榮耀",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜箴言 24:16–18，仇敵跌倒之時",
+          "https://www.bible.com/zh-TW/bible/2625/PRO.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 24:8、14–16，預告明天的聆聽問題",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "The Met｜Relief fragment: Assyrian soldier conducting captives across the water，32.143.5，年代、雙手的姿態及圖像解說，原圖下方有戰爭死者",
+          "https://www.metmuseum.org/art/collection/search/322612",
+          "館藏原頁"
+        ],
+        [
+          "The Met｜DP-12499-020.jpg，本頁取船上局部，完整照片下方有戰爭死者",
+          "https://images.metmuseum.org/CRDImages/an/web-large/DP-12499-020.jpg",
+          "館方原圖"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access，公有領域藏品圖像按 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像使用條款"
+        ],
+        [
+          "Brown–Driver–Briggs｜כֵּהָה，鴻 3:19 及所建議的異讀，Bible Hub H3545",
+          "https://biblehub.com/hebrew/3545.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָעָה，禍害與惡行，Bible Hub H7451",
+          "https://biblehub.com/hebrew/7451.htm",
+          "希伯來文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:15",
+          "question": "那人從前怎樣經過這裏？",
+          "phrases": [
+            "再也不會從你中間**經過**了",
+            "惡人不再**侵犯**你",
+            "永不會再從你中間**經過**"
+          ],
+          "explanation": "《中文標準譯本》和《新譯本》都讓人看到有人從中經過。和修指出，從前那人來，是要侵犯猶大。上半節才叫人看報信人的腳步，原來同一片土地，從前還有另一種腳步聲。[1][2][3][13][16][23]"
+        },
+        {
+          "ref": "2:11",
+          "question": "誰在洞口出入？",
+          "phrases": [
+            "**幼獅**不受驚嚇",
+            "無人使**牠們**驚嚇",
+            "**公獅、母獅和幼獅**不受驚嚇"
+          ],
+          "explanation": "《中文標準譯本》把「不受驚嚇」緊接幼獅。《新譯本》把一家都寫了出來。和修先讓我們看見牠們出入。希伯來文最後只說沒有使之驚嚇的，保留了兩種讀法的空間。到下一節，問問誰要出外撕獵，誰在等着吃。[4][5][6][13][17][24][28]"
+        },
+        {
+          "ref": "彌 4:4",
+          "question": "這次輪到誰可以歇下？",
+          "phrases": [
+            "**各人**安坐在自己的葡萄樹和無花果樹下",
+            "**人人**都要坐在自己的葡萄樹和無花果樹下",
+            "**各人**都要坐在自己的葡萄樹，和無花果樹下"
+          ],
+          "explanation": "三譯都從前一節的國與國，說到每一個人。אִישׁ（ʾîš）是單數名詞，在這裏有逐一來看的意思。葡萄樹和無花果樹還各有一個「他的」字尾。上主所說的平安，原來可以走到每一家的樹下去看。[10][11][12][14][15][19]",
+          "path": "MIC/4"
+        },
+        {
+          "ref": "3:18",
+          "question": "那些領袖還會起來嗎？",
+          "phrases": [
+            "你的貴族**安眠**",
+            "你的貴族**躺臥**",
+            "你的貴族**安歇**"
+          ],
+          "explanation": "和修旁註也有「安歇」。希伯來文 יִשְׁכְּנוּ（yiškənû）是 שׁכן 的 Qal 未完成式第三人稱陽性複數，有安居、停留的意思。跟上句牧人睡着並讀，有人理解為長眠。詩沒有逐一交代死訊。可以確定的是，百姓四散，這群人沒有起來招聚他們。[7][8][9][13][15][18][25]"
+        },
+        {
+          "ref": "3:19",
+          "question": "傷勢有沒有好轉？",
+          "phrases": [
+            "你的創傷**無法醫治**",
+            "你的損傷**並未減輕**",
+            "你的創傷**無法醫治**"
+          ],
+          "explanation": "和修保留馬所拉文本 כֵּהָה（kēhâ，緩解）這個罕見名詞的讀法。希臘文七十士譯本用 ἴασις（iasis，醫治），跟另外兩譯的意思相近。有人據此推想原來寫的是另一個希伯來字。單憑譯文未能定案。三譯都讓人聽見，在亞述王這邊，傳開的原來是個壞消息。[7][8][9][13][18][37][47]"
+        },
+        {
+          "ref": "3:19",
+          "question": "掌聲朝着誰？",
+          "phrases": [
+            "都必**因你**而鼓掌",
+            "都**因你**拍掌",
+            "都必**向你**鼓掌"
+          ],
+          "explanation": "עָלֶיךָ（ʿālêḵā）由介詞 עַל 和一個陽性單數的「你」字尾組成。讀到「向你」很容易以為大家在向王喝采。看下句，聽見消息的人，曾一再遭受他的暴行。「因你」把王的遭遇和他們的反應連起來。掌聲讓我們知道，王所害的人終於能夠鬆一口氣了。[7][8][9][13][15][22][26][33][34]"
+        }
+      ],
+      "passage": "那鴻書整合",
+      "focus": [
+        "1:15",
+        "2:11",
+        "彌 4:4",
+        "3:18",
+        "3:19",
+        "3:19"
+      ],
+      "images": [
+        [
+          "nahum-hands.jpg",
+          "石雕上兩名坐在船裏的女子舉起雙手，掌心向着自己的臉。兩人之間有男子撐船，右面站着一個持矛的人。",
+          "船上的雙手｜尼尼微王宮浮雕局部，約主前 668–627 年",
+          "The Met · 32.143.5 · Gift of John D. Rockefeller Jr., 1932 · 公有領域（CC0），裁取局部",
+          "https://www.metmuseum.org/art/collection/search/322612",
+          "在亞述王宮的牆上，被擄去的女子把雙手舉向臉龐。館方認為這個姿勢可能在表達哀慟。這兩雙手沒有在拍掌。我們不能知道，王宮裏刻畫的俘虜有沒有活到聽見亞述敗亡的日子。讀鴻 3:19 時，這幅圖卻能幫我們想起，聽見消息以前，有人怎樣離開家園。館藏原圖下方有戰爭死者，這裏只取船上部分。[8][44][45][46]"
+        ]
+      ],
+      "devotionalLength": 274,
+      "themes": [
+        "誰能安居",
+        "兩座山景",
+        "雅各的枝子與獅穴",
+        "牧人與王",
+        "聽見與拍掌"
+      ],
+      "history": [
+        "尼尼微亞述巴尼帕時代的宮殿浮雕，The Met 32.143.5，船上女子抬掌，避開下方死者。"
+      ],
+      "arguments": [
+        "鴻 1:15 與 3:18 都在群山，腳蹤與散民互照。發聲者在 2:13 消失，3:19 還有聽眾。經過一地的人與臨到眾人的惡行用同一動詞。",
+        "兩種無人驚嚇，對照戰事止息與搶奪不息。獅穴無人驚嚇，王民無人招聚。"
+      ],
+      "connections": [
+        "承 786 的手掌及 787 的兩邊。彌 4:1–7 有招聚者的身分，利 26:3–6、詩 47:1–4、箴 24:16–18 選讀，791 轉向歌聲。"
+      ],
+      "debates": [
+        "同語不確定直接引用。臥與長眠、損傷緩解或醫治、末問可能後加、受害者拍掌與詩篇命令式之別。"
+      ],
+      "applications": [
+        "一張摺枱誰總要先收起東西，給別人空間。"
+      ],
+      "studyFocus": "鴻 1:15、2:13、3:18–19，再聽兩次山間誰沒有來與惡行走過誰的身體。",
+      "meditation": "獅穴、葡萄枝、樹下和王的百姓全有選段，不必另讀利未記或箴言。",
+      "faith": "聽見被欺壓者的歡呼，不借箴言消音，不延伸為以人受苦為樂。上主招聚錫安並未等同應許復興亞述。",
+      "range": "那鴻書 1:7、15、那鴻書 2:2、11–13、那鴻書 3:1、11、18–19、彌迦書 4:1–7"
     }
   },
   "canonical": {
