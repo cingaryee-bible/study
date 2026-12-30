@@ -234346,6 +234346,967 @@
       "meditation": "單讀導論便有父名、王名與閱讀地圖。記誰領受，留一行待 826。",
       "faith": "上主的話與傳寫過程分開。不可從遭難倒推別人沒有尋求神。",
       "range": "全卷"
+    },
+    "10810": {
+      "id": 10810,
+      "book": "西番雅書",
+      "day": 823,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הַס",
+          "has",
+          "肅靜！",
+          "番 1:7",
+          "這是一聲叫人安靜的感歎詞。原文字形沒有分「你」和「你們」。接着那幾個字，才告訴我們要在誰面前靜下來。[1][2][3][4][5][16][27]"
+        ],
+        [
+          "וּפָקַדְתִּי עַל",
+          "ûp̄āqaḏtî ʿal",
+          "我要懲罰……",
+          "番 1:8、9、12",
+          "同一句式出現三次，動詞是第一人稱單數。這個動詞可以說到看顧，在這裏配上介詞 עַל（ʿal），上主逐一指出要向誰追究。第 12 節先說「我必用燈巡查」，跟着就是這裏的第三次。[2][4][5][11][28]"
+        ],
+        [
+          "קוֹל",
+          "qôl",
+          "聲音",
+          "番 1:10、14",
+          "這個詞可以指人的聲音，也能形容別的響聲。第 10 節先說從魚門傳來的呼聲，第 14 節再出現，就說是那日子的聲音。隔在兩次「聲音」之間的，是第 12 節沒說出口的話。[1][2][3][4][19][23][34]"
+        ],
+        [
+          "הַקֹּפְאִים עַל־שִׁמְרֵיהֶם",
+          "haqqōp̄əʾîm ʿal-šimrêhem",
+          "凝在自己的酒渣上的人",
+          "番 1:12",
+          "開頭的分詞是複數，形容前面所說的那些人。先知借用酒留在沉澱物上漸漸變稠的情景，把人的安逸自滿寫出來。留意句末的「他們心裏說」，就知道這話說的是他們怎樣看上主。[2][4][5][6][21][37][38]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜西番雅書第 1 章",
+          "https://www.bible.com/zh-TW/bible/312/ZEP.1.CSBT",
+          "繁體經文及旁註"
+        ],
+        [
+          "和合本修訂版・神版｜西番雅書第 1 章",
+          "https://www.bible.com/zh-TW/bible/2625/ZEP.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文及旁註"
+        ],
+        [
+          "新譯本｜西番雅書第 1 章",
+          "https://www.bible.com/zh-TW/bible/40/ZEP.1.CNV",
+          "繁體經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜西番雅書 1:1–18，並查 2:3–7、15 及 3:8",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zeph.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，感歎詞、分詞、命令式及連續完成式",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文詞形"
+        ],
+        [
+          "NET Bible｜Zephaniah 1，3–7、9–12、14–18 節翻譯及研讀註",
+          "https://www.biblegateway.com/passage/?search=Zephaniah+1&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "Jason S. DeRouchie，Zephaniah，The Gospel Coalition（2022）｜頁 6–9，從全地到耶路撒冷、祭物和客人、城裏的聲音和大日",
+          "https://jasonderouchie.us-southeast-1.linodeobjects.com/uploads/2022/03/2022-Zephaniah-TGC-Essays-DeRouchie.pdf",
+          "福音派註釋"
+        ],
+        [
+          "Christoph Levin，Zephaniah. How This Book Became Prophecy｜頁 120–122，對讀創 6:7、王下 23:4–5 及摩 5:11、18–20",
+          "https://repositorio.uca.edu.ar/bitstream/123456789/8017/1/constructs-prophecy-former-latter-prophets.pdf",
+          "用典及文學研究"
+        ],
+        [
+          "H. B. Swete 編，The Old Testament in Greek｜番 1:5「他們的王」、9「他們的主上帝的殿」",
+          "https://biblehub.com/sepd/zephaniah/1.htm",
+          "七十士譯本"
+        ],
+        [
+          "Bob Becking，Phoenician Snakes and a Prophetic Parallelism，Journal of Northwest Semitic Languages 40/1（2014）｜頁 1–3、9–10，門檻、殿宇和暴力",
+          "https://repository.up.ac.za/server/api/core/bitstreams/246a5a43-e689-4fc0-83ad-c17420d199d2/content",
+          "古代宗教及經文研究"
+        ],
+        [
+          "John A. Cook，Hebrew Language，Dictionary of the Old Testament. Prophets（2012）｜頁 316–317，番 1:7–13 的動詞及警告",
+          "https://ancienthebrewgrammar.wordpress.com/wp-content/uploads/2012/11/cook-2012-heblang_dotp.pdf",
+          "希伯來文語法"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:2–3",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-12-13/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:4",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-14/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:5",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-15/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:6",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-16/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:7",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-17/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:8",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-18/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:9",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-19/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:10",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-110/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:11",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-111/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:12",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-112/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:13",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-113/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:14",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-114/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:15–16",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-115-116/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:17",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-117/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Zephaniah（1989）｜1:18",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-118/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜הַס，要求靜默的感歎詞",
+          "https://biblehub.com/hebrew/2013.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּקַד，眷顧與追討，參看介詞 עַל 的用法",
+          "https://biblehub.com/hebrew/6485.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דָּלַג，跳過，番 1:9",
+          "https://biblehub.com/hebrew/1801.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מִפְתָּן，門檻，番 1:9、撒上 5:4–5",
+          "https://biblehub.com/hebrew/4670.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אָדוֹן，主人，番 1:9",
+          "https://biblehub.com/hebrew/113.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָמָס，暴力、不義",
+          "https://biblehub.com/hebrew/2555.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מִרְמָה，詭詐，番 1:9",
+          "https://biblehub.com/hebrew/4820.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קוֹל，聲音",
+          "https://biblehub.com/hebrew/6963.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָטִיל，滿載，番 1:11",
+          "https://biblehub.com/hebrew/5187.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָפַשׂ，搜查，番 1:12",
+          "https://biblehub.com/hebrew/2664.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קָפָא，凝結，番 1:12 的酒",
+          "https://biblehub.com/hebrew/7087.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שֶׁמֶר，酒渣，番 1:12、耶 48:11",
+          "https://biblehub.com/hebrew/8105.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָטַב，施恩，番 1:12 兩種行動並舉",
+          "https://biblehub.com/hebrew/3190.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָעַע，帶來災禍，番 1:12",
+          "https://biblehub.com/hebrew/7489.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 1:20–28，水裏、空中、陸地上的受造物和人",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 6:5–8，從地面上除滅",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 20:3–4、9、12，王和民眾尋求上主",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 23:4–5、11–13，猶大所拜和亞捫人所敬奉的",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜撒母耳記上 5:1–5，亞實突人不踏門檻",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜撒母耳記上 16:4–5，請人同去獻祭",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 22:14，戶勒大住的第二區",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 48:11，沒有倒換器皿的酒",
+          "https://www.bible.com/zh-TW/bible/2625/JER.48.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜阿摩司書 5:10–15、18–24，房屋、葡萄園與上主的日子",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 28:28–30、39，摸索、房屋、葡萄園",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜西番雅書 2:1–7，尋求、以革倫和猶大餘民",
+          "https://www.bible.com/zh-TW/bible/2625/ZEP.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜哈巴谷書 2:19–20，金銀與肅靜",
+          "https://www.bible.com/zh-TW/bible/2625/HAB.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Gary Todd，Silver Hoard, Ekron, 7th Century BC｜以色列博物館展櫃照片，2018 年 7 月 5 日，編號 42499639944，CC0",
+          "https://commons.wikimedia.org/wiki/File:Silver_Hoard,_Ekron,_7th_Century_BC_(42499639944).jpg",
+          "相片及授權原頁"
+        ],
+        [
+          "Seymour Gitin，The Tel Miqne-Ekron Silver Caches，ASOR Newsletter 47/3（1997）｜Albright Institute，研究報告第 1 項，窖藏與銀的用途",
+          "https://www.bu.edu/asor/pubs/news/47_3.html",
+          "考古研究"
+        ],
+        [
+          "Amir Golani 與 Benjamin Sass，Three Seventh-Century B. C. E. Hoards of Silver Jewelry from Tel Miqne-Ekron，BASOR 311（1998）｜摘要，碎銀、首飾及用途的不同可能",
+          "https://www.journals.uchicago.edu/doi/10.2307/1357424",
+          "考古研究摘要"
+        ],
+        [
+          "Creative Commons｜CC0 1.0 公眾領域貢獻宣告",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "圖片使用條款"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜歷代志下 20:3–4，兩個「尋求」的動詞",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜列王紀下 22:14，第二區",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜哈巴谷書 1:1–4，先知向上主呼喊",
+          "https://www.bible.com/zh-TW/bible/2625/HAB.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:7",
+          "question": "肅靜這一聲，叫的是誰？",
+          "phrases": [
+            "**你們**在主耶和華面前肅靜吧",
+            "在主耶和華面前要**靜默無聲**",
+            "**你**要在主耶和華面前肅靜"
+          ],
+          "explanation": "原文開頭那聲感歎沒有寫「你」或「你們」。和修版省去人稱，標準譯本譯成向眾人的呼喚，新譯本讓人聽見對自己說的一聲「肅靜」。[1][2][3][4][5][27]"
+        },
+        {
+          "ref": "1:9",
+          "question": "這些人把甚麼地方塞滿了？",
+          "phrases": [
+            "充滿主人的**神廟**",
+            "塞滿主人**房屋**",
+            "充滿主人**房屋**"
+          ],
+          "explanation": "原文「主人」可指人的主人，也可用來稱呼上主。標準譯本讀作敬拜的地方，旁註另列「殿宇」。和修版和新譯本用「房屋」，讓我們想起第 8 節的領袖和王室。三譯都留下了暴力與欺詐這兩項指控。[1][2][3][4][9][18][31][32][33]"
+        },
+        {
+          "ref": "1:11",
+          "question": "銀子跟甚麼動作連在一起？",
+          "phrases": [
+            "**稱量**銀子的人",
+            "**滿載**銀子的人",
+            "**稱**銀子的"
+          ],
+          "explanation": "這個少見的希伯來詞，布朗等人的詞典解作「滿載」，與和修版一致。標準譯本和新譯本從商人交易的情景着眼，把銀子拿來秤。無論拿在手上的有多少，最後一節還要再說到銀子。[1][2][3][4][6][20][35]"
+        },
+        {
+          "ref": "1:12",
+          "question": "哪個譯本把酒渣留在正文？",
+          "phrases": [
+            "**安逸享樂**",
+            "沉湎在**酒渣**上",
+            "在罪中**陶然自得**"
+          ],
+          "explanation": "標準譯本和新譯本都在旁註裏提到酒渣，正文直接說出這些人的光景。和修版留下比喻。耶利米也曾用沒有倒換器皿的酒，形容摩押長久安逸。[1][2][3][4][21][37][38][48]"
+        },
+        {
+          "ref": "1:14",
+          "question": "怎樣聽見一個日子來到？",
+          "phrases": [
+            "耶和華日子的**聲音**",
+            "耶和華日子的**風聲**",
+            "**聽！**耶和華的日子的聲音"
+          ],
+          "explanation": "原文是第 10 節說魚門呼聲的那個名詞。和修版的「風聲」，原文沒有另加一個「風」字。新譯本在句首加上「聽」，讀起來像是勇士已在那裏呼號。[1][2][3][4][6][23][34]"
+        }
+      ],
+      "passage": "西番雅書 1",
+      "focus": [
+        "1:7",
+        "1:9",
+        "1:11",
+        "1:12",
+        "1:14"
+      ],
+      "images": [
+        [
+          "zephaniah-ekron.jpg",
+          "一件紅褐色陶器側放，口沿有缺，前面散放多串彩珠、深色金屬環、銀塊和碎片。",
+          "以革倫出土的窖藏，主前七世紀。展櫃裏除了銀，還有珠子和陶器。",
+          "耶路撒冷以色列博物館展品。Gary Todd 攝於 2018 年，Wikimedia Commons 42499639944，CC0。",
+          "https://commons.wikimedia.org/wiki/File:Silver_Hoard,_Ekron,_7th_Century_BC_(42499639944).jpg",
+          "先找一隻環，再找一塊形狀很不規則的碎片。以革倫有幾批窖藏，考古學者認為當中一些碎銀可以用來交易。看見斷開的銀塊，就比較容易明白第 11 節為甚麼有譯本說「稱量銀子」。這批銀器來自以革倫，明天在第 2 章第 4 節會讀到這個地名。今天聽見哀號的商業區在耶路撒冷。讀到第 18 節，一小塊銀和一隻完整的銀環，有甚麼相同？[1][2][3][20][35][51][53][54][55][56]"
+        ]
+      ],
+      "devotionalLength": 262,
+      "themes": [
+        "誰在心裏說話",
+        "靜默與哀號",
+        "不尋求",
+        "耶和華的日子",
+        "財富與審判"
+      ],
+      "history": [
+        "屋頂、魚門、第二城區、瑪革提施、酒渣及稱量碎銀。以革倫七世紀窖藏，Gary Todd 攝，CC0，僅為交易材料的對照。"
+      ],
+      "arguments": [
+        "1–6 萬物到城，起誓與不尋求。7–13 祭筵、門檻、三處遠聲到心聲，燈巡查。",
+        "14–18 聽見一日，勇士哭號，金銀救不了人。"
+      ],
+      "connections": [
+        "創 1、6，821 尋求倒序，撒上 5、16，王下 22–23，摩 5，哈 1、2。接 824 誰仍應尋求。"
+      ],
+      "debates": [
+        "他們的王或米勒公，受邀者及衣服，跳門檻是王室、民居或宗教情境，銀子的稱量或滿載。"
+      ],
+      "applications": [
+        "二手買賣，照片看不出的毛病先交代。"
+      ],
+      "studyFocus": "15–16 七個日，第一行兩個，最後兩聲朝向城防。",
+      "meditation": "7、11 靜默及哀號。12 心裏斷言與提燈的我。試用物件並主動告知。",
+      "faith": "安然否定上主有所行動與面向祂訴苦有別。失明本身不是犯罪的證據。",
+      "range": "1"
+    },
+    "10811": {
+      "id": 10811,
+      "book": "西番雅書",
+      "day": 824,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "בַּקְּשׁוּ",
+          "baqqəšû",
+          "你們要尋求",
+          "番 2:3",
+          "動詞 בָּקַשׁ（bāqaš，尋求）的 Piel 命令形，第二人稱陽性複數。昨天讀到一章 6 節，動詞前加上「不」，說那些人沒有尋求耶和華。今天，先知三次用同一個命令，三次都向一群人說。尋求耶和華、尋求公義、尋求謙卑，三件事要一同去做。[1][2][4][45][46]"
+        ],
+        [
+          "יִפְקְדֵם",
+          "yip̄qəḏēm",
+          "他必眷顧他們",
+          "番 2:7",
+          "動詞 פָּקַד（pāqaḏ）的基本式（Qal）未完成形，第三人稱陽性單數，末尾接「他們」。同一個動詞，一章 8、9、12 節和修都譯「懲罰」。一章 12 節有人心想，上主降福降禍都不會。如今讀到上主既追究那城裏的事，又顧念剩下的人，還能這樣說嗎？[1][2][4][47][21]"
+        ],
+        [
+          "יִרְבָּצוּן",
+          "yirbāṣûn",
+          "他們要躺臥",
+          "番 2:7、14–15",
+          "רָבַץ（rāḇaṣ，躺臥）的 Qal 未完成形，第三人稱陽性複數。第 7 節這行詩的原文先說在哪些房屋，甚麼時候，行末才說「他們要躺臥」。第 14 節卻先說 וְרָבְצוּ（wərāḇəṣû，他們要躺臥），接着才讓人看見躺下來的一群牲畜。到第 15 節，換成同根的名詞 מַרְבֵּץ（marbēṣ），整座城成了野獸躺臥之處。[2][4][45][23][48]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜西番雅書 1:4、6、8–9、12–13、18，伸手、不尋求、懲罰與房屋",
+          "https://www.bible.com/zh-TW/bible/2625/ZEP.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜西番雅書 2，全章及 4、6、12、14 節旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ZEP.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:1–2，聚集、時機與羞恥",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-21-22/",
+          "翻譯手冊"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Zeph 1:4、6、8–9、12–13、18，2:1–15，3:1，對照詞形及用詞",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zeph.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H7197，קשש，聚集與收聚草稈",
+          "https://biblehub.com/hebrew/7197.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H2962，טֶרֶם，在……以前",
+          "https://biblehub.com/hebrew/2962.htm",
+          "原文字典"
+        ],
+        [
+          "NET Bible｜Zephaniah 2，尤 1–3 節時間及聽眾、6–8 節牧人和地界、9、11、12、14–15 節譯註",
+          "https://www.biblegateway.com/passage/?search=Zephaniah+2&version=NET",
+          "文本與譯註"
+        ],
+        [
+          "USCCB｜Zephaniah 2，第 1–3、4、5、8、12、15 節註，猶大與鄰國的地理",
+          "https://bible.usccb.org/bible/zephaniah/2",
+          "歷史背景"
+        ],
+        [
+          "Jason S. DeRouchie｜Zephaniah，TGC Bible Commentary，作者版頁 10–13，團聚、尋求、四方的列國與兩聲「禍哉」",
+          "https://jasonderouchie.us-southeast-1.linodeobjects.com/uploads/2022/03/2022-Zephaniah-TGC-Essays-DeRouchie.pdf#page=10",
+          "福音派註釋"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:3，謙卑人、尋求與「或許」",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-23/",
+          "翻譯手冊"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H194，אוּלַי，或許",
+          "https://biblehub.com/hebrew/194.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H5641，סתר，Niphal，隱藏",
+          "https://biblehub.com/hebrew/5641.htm",
+          "原文字典"
+        ],
+        [
+          "Richard D. Patterson｜An Exegetical Commentary，3. Zephaniah，2:1–3、4–7、8–11、12、13–15，Exegesis 及 Additional Notes",
+          "https://study.bible.org/article/6990",
+          "福音派註釋"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:4，城名的音響和正午的兩種理解",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-24/",
+          "翻譯手冊"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H5804，עַזָּה，迦薩",
+          "https://biblehub.com/hebrew/5804.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H5800，עזב，撇下、遺棄",
+          "https://biblehub.com/hebrew/5800.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H6138，עֶקְרוֹן，以革倫",
+          "https://biblehub.com/hebrew/6138.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H6131，עקר，拔起",
+          "https://biblehub.com/hebrew/6131.htm",
+          "原文字典"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:5，海岸和基利提人",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-25/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:6，牧人住處的難詞",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-26/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:7，倖存者、牧人和眷顧",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-27/",
+          "翻譯手冊"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H7611，שְׁאֵרִית，剩下的人",
+          "https://biblehub.com/hebrew/7611.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H7257，רבץ，躺臥，參番 2:7、14，3:13",
+          "https://biblehub.com/hebrew/7257.htm",
+          "原文字典"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:8，毀謗及地界",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-28/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:9，起誓、荒廢和倖存者所得",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-29/",
+          "翻譯手冊"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H1431，גדל，Hiphil，自誇自大",
+          "https://biblehub.com/hebrew/1431.htm",
+          "原文字典"
+        ],
+        [
+          "新譯本｜西番雅書 2，全章",
+          "https://www.bible.com/zh-TW/bible/40/ZEP.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜西番雅書 2，全章及 7 節旁註",
+          "https://www.bible.com/zh-TW/bible/312/ZEP.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H962，בזז，搶掠",
+          "https://biblehub.com/hebrew/962.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H5157，נחל，承受、得為產業",
+          "https://biblehub.com/hebrew/5157.htm",
+          "原文字典"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:11，眾神衰微、各在本地敬拜的讀法",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-211/",
+          "翻譯手冊"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H339，אִי，海島、沿岸之地",
+          "https://biblehub.com/hebrew/339.htm",
+          "原文字典"
+        ],
+        [
+          "Blue Letter Bible｜H7329，רָזָה，衰減、使瘦弱，參番 2:11",
+          "https://www.blueletterbible.org/lexicon/h7329/kjv/wlc/0-1/",
+          "原文字典"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:12，古實、戰事及遠方的民族",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-212/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:13，北方、尼尼微和水源",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-213/",
+          "翻譯手冊"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:14，走獸、柱頂、烏鴉和香柏木",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-214/",
+          "翻譯手冊"
+        ],
+        [
+          "H. B. Swete 編｜The Old Testament in Greek，卷三，番 2:11、14，各從本處，門道的烏鴉",
+          "https://biblehub.com/sepd/zephaniah/2.htm",
+          "希臘文古譯"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H8319，שרק，發出噓聲",
+          "https://biblehub.com/hebrew/8319.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H5128，נוע，Hiphil，使搖動",
+          "https://biblehub.com/hebrew/5128.htm",
+          "原文字典"
+        ],
+        [
+          "David J. Clark、Howard A. Hatton｜A Handbook on the Book of Zephaniah，UBS，1989，番 2:15，城的心聲、嗤笑及手勢",
+          "https://tips.translation.bible/story/translation-commentary-on-zephaniah-215/",
+          "翻譯手冊"
+        ],
+        [
+          "Wellcome Collection｜館藏 36392i，Goatherds with flock near Ashdod，作品條目 x7f5dnjz，題字、出版、技法和作者",
+          "https://api.wellcomecollection.org/catalogue/v2/works/x7f5dnjz?include=images,items,identifiers,production,contributors",
+          "館藏紀錄"
+        ],
+        [
+          "Wellcome Collection｜影像 j4f5tx2u，V0049469，Public Domain Mark 和館方署名",
+          "https://api.wellcomecollection.org/catalogue/v2/images/j4f5tx2u",
+          "圖片權利"
+        ],
+        [
+          "Wellcome Collection｜V0049469，亞實突附近的牧人與羊群，館方全尺寸圖像",
+          "https://iiif.wellcomecollection.org/image/V0049469/full/full/0/default.jpg",
+          "圖像原檔"
+        ],
+        [
+          "Creative Commons｜Public Domain Mark，公有領域標記的用途",
+          "https://creativecommons.org/public-domain/pdm/",
+          "圖片權利"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，動詞詞幹、語式、人稱、附屬形和字尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H1245，בקש，尋求，Piel 用法",
+          "https://biblehub.com/hebrew/1245.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H6485，פקד，眷顧、追討",
+          "https://biblehub.com/hebrew/6485.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H4769，מַרְבֵּץ，躺臥之處",
+          "https://biblehub.com/hebrew/4769.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H6035，עָנָו，謙卑、卑微",
+          "https://biblehub.com/hebrew/6035.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H6038，עֲנָוָה，謙卑",
+          "https://biblehub.com/hebrew/6038.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H3588，כִּי，用作理由或肯定",
+          "https://biblehub.com/hebrew/3588.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H7622，שְׁבוּת，歸回、境況的恢復",
+          "https://biblehub.com/hebrew/7622.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H4725，מָקוֹם，地方",
+          "https://biblehub.com/hebrew/4725.htm",
+          "原文字典"
+        ],
+        [
+          "C. F. Keil、F. Delitzsch 聖經註釋系列｜Zephaniah 2:11，從各地前往耶路撒冷的理解",
+          "https://biblehub.com/commentaries/kad/zephaniah/2.htm",
+          "經文註釋"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H2491，חָלָל，被殺的",
+          "https://biblehub.com/hebrew/2491.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H731，אַרְזָה，香柏木料，BDB 詞條",
+          "https://biblehub.com/hebrew/731.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H6168，ערה，顯露、剝去",
+          "https://biblehub.com/hebrew/6168.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H1004，בַּיִת，房屋、家族與群體",
+          "https://biblehub.com/hebrew/1004.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H2256，חֶבֶל，地帶，番 2:5–7",
+          "https://biblehub.com/hebrew/2256.htm",
+          "原文字典"
+        ],
+        [
+          "和合本修訂版・神版｜西番雅書 3:1，另一聲「禍哉」",
+          "https://www.bible.com/zh-TW/bible/2625/ZEP.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜阿摩司書 5:14–15，尋求良善，在城門口秉公行義",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Amos 5:14–15，尋求、或者、餘民，對照詞形及用詞",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H1875，דרש，尋求、求問",
+          "https://biblehub.com/hebrew/1875.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H3700，כסף，渴想，番 2:1 的另一解",
+          "https://biblehub.com/hebrew/3700.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H3730，כַּפְתֹּר，柱頂",
+          "https://biblehub.com/hebrew/3730.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H2721，חֹרֶב，乾旱、荒涼",
+          "https://biblehub.com/hebrew/2721.htm",
+          "原文字典"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H6158，עֹרֵב，烏鴉",
+          "https://biblehub.com/hebrew/6158.htm",
+          "原文字典"
+        ],
+        [
+          "Michael Seymour｜Nineveh，The Met，2017 年 9 月，尼尼微的西南宮、主前 612 年陷落及後來的居住遺跡",
+          "https://www.metmuseum.org/essays/nineveh",
+          "歷史與考古"
+        ],
+        [
+          "和合本修訂版・神版｜那鴻書 3:18–19，王的牧人、百姓與拍掌的人",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Nah 3:18–19，躺臥與拍掌，對照詞形及用詞",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Nah.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Bible Hub 希伯來文詞典｜H7931，שכן，居住、安歇",
+          "https://biblehub.com/hebrew/7931.htm",
+          "原文字典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:1–2",
+          "question": "等到哪一句才聽見「聚集」？",
+          "phrases": [
+            "你們要**聚集起來**，聚集起來",
+            "你們應當**聚集**，聚集起來",
+            "你們要聚集，要**聚集起來**"
+          ],
+          "explanation": "中文標準譯本先發出呼召，才說要趁着甚麼時候。和修把兩節連讀，到末了才傳來呼召。新譯本在第 1 節說過，第 2 節末尾又說一遍。把和修的末行放到開頭唸一次，看看自己先聽見的是催促，還是時間所餘無幾。[28][2][27][4][3]"
+        },
+        {
+          "ref": "2:3",
+          "question": "先知怎樣稱呼仍要尋求謙卑的人？",
+          "phrases": [
+            "遵行耶和華法規的**卑微人**",
+            "遵守耶和華典章的**謙卑人**",
+            "地上所有**謙卑的人**"
+          ],
+          "explanation": "「卑微」讓人想到處境低下，「謙卑」讓人想到怎樣站在上主面前。原文前後的 ʿanwê 和 ʿănāwâ 也有相近的聲音。三譯都讓我們聽見，這些人已經在遵行，仍然要尋求。[28][2][27][4][49][50][10]"
+        },
+        {
+          "ref": "2:4",
+          "question": "為甚麼剛提到「或許」，就唸出一座城的名字？",
+          "phrases": [
+            "**是的**，加沙必被遺棄",
+            "迦薩**必**遭遺棄",
+            "**因為**迦薩必被拋棄"
+          ],
+          "explanation": "開頭的 כִּי（kî）可以把後面的話接作理由。新譯本明說「因為」，沿海諸城都要面對審判，還可以等到甚麼時候才尋求上主？和修直接唸出城名，讓人聽見一連串「必」。[28][2][27][4][9][51]"
+        },
+        {
+          "ref": "2:7",
+          "question": "哪一個字眼把「他們」的身世說了出來？",
+          "phrases": [
+            "猶大家的**餘剩之民**",
+            "猶大家的**餘民**",
+            "猶大家的**餘民**"
+          ],
+          "explanation": "「剩」很容易讀得太快。第 7 節末，三譯都提到被擄的人回來。中文標準譯本旁註也可譯作「復興他們的家業」。這些人能夠安頓下來，之前失去過甚麼？[28][2][27][22][52][21][7]"
+        },
+        {
+          "ref": "2:8",
+          "question": "在地界上，他們做了甚麼？",
+          "phrases": [
+            "向著我子民的地界**自誇**",
+            "自誇自大，**侵犯**他們的疆土",
+            "又自誇自大**侵犯**他們的境界"
+          ],
+          "explanation": "中文標準譯本留下向着地界誇口的話，另兩譯讓人也想到侵佔。有人理解為揚言要佔地，也有人讀作已經越界。經文沒有交代哪一次進兵，第 10 節卻清楚點出自大的罪。[28][2][27][24][7]"
+        },
+        {
+          "ref": "2:11",
+          "question": "向誰下拜？從哪裏下拜？",
+          "phrases": [
+            "**從各自的地方**向他下拜",
+            "**各在自己的地方**敬拜他",
+            "**各在自己的地方**敬拜他"
+          ],
+          "explanation": "מִמְּקוֹמוֹ（mimməqômô）有「從他的地方」的意思。有人讀作各人從本鄉出發去耶路撒冷。但這裏沒有提到出發、上行，也沒有寫目的地。句中有的是下拜的動作和那位接受敬拜的主。就這一節看，從本地向他下拜，已經讀得通。[28][2][27][4][53][37][31][54][13]"
+        },
+        {
+          "ref": "2:12",
+          "question": "這一刀，經文明說了甚麼？",
+          "phrases": [
+            "你們也**必被**我的刀劍所殺",
+            "也是**被我的刀所殺的**",
+            "你們也**必被**我的刀劍所殺"
+          ],
+          "explanation": "希伯來文用了「我的刀下被殺的人」這樣的說法，句中沒有動詞標明時間。兩譯加「必」，把它跟後面亞述將遇的審判連讀。也有學者回想古實人先前在埃及掌權而遭擊敗的事。不要只憑這一行判定戰役的年份。[28][2][27][4][55][9][7]"
+        },
+        {
+          "ref": "2:14",
+          "question": "香柏木板怎麼了？",
+          "phrases": [
+            "香柏木**破敗裸露**",
+            "**他要毀壞**香柏木板",
+            "香柏木都要**暴露出來**"
+          ],
+          "explanation": "和修正文讓人追問「他」是誰，旁註另譯「香柏木板顯露」。末字 עֵרָה（ʿērāh）可指揭開、使裸露。原句沒有把動手者的名字說出來。從室外望過去，竟能看見房子的木料。[28][2][27][4][56][57][7][36]"
+        },
+        {
+          "ref": "2:15",
+          "question": "一座城在心裏給別人留下了多少位置？",
+          "phrases": [
+            "唯有我，**沒有可比我的**",
+            "惟有我，**除我以外再沒有別的**",
+            "只有我，**除我以外，再沒有別的了**"
+          ],
+          "explanation": "中文標準譯本說出了這座城的優越感。和修和新譯本把排除別人的語氣留得很重。這是城裏的心聲。誰的聲音，最後卻從城外傳來？[28][2][27][40][7]"
+        }
+      ],
+      "passage": "西番雅書 2",
+      "focus": [
+        "2:1–2",
+        "2:3",
+        "2:4",
+        "2:7",
+        "2:8",
+        "2:11",
+        "2:12",
+        "2:14",
+        "2:15"
+      ],
+      "images": [
+        [
+          "zephaniah-flock.jpg",
+          "兩個人在岸邊坐着，身旁幾頭長角的山羊屈腿臥下。右邊有羊站着，後方的牲畜一直排到水邊。",
+          "亞實突附近的牧人和羊群｜彩色石版畫，約 1843 年",
+          "Louis Haghe 據 David Roberts 的畫作製版 · Wellcome Collection 36392i · V0049469 · 公有領域標記",
+          "https://wellcomecollection.org/works/x7f5dnjz",
+          "先看前景，哪些羊已經躺下來？牠們身邊的人在做甚麼？畫上題字寫亞實突，日期是 1839 年 3 月 24 日。畫裏人和牲畜都可以停下來歇息。讀第 4、7 節，亞實突發生了甚麼事？到了晚上，先知又提起哪一座城？這幅十九世紀的風景畫只幫我們看放牧的情景，沒有畫出先知所說的戰禍。[2][41][42][43][44]"
+        ]
+      ],
+      "devotionalLength": 278,
+      "themes": [
+        "謙卑人尋求謙卑",
+        "餘民與眷顧",
+        "各在自己的地方",
+        "躺臥",
+        "惟有我"
+      ],
+      "history": [
+        "非利士沿海四城，約旦河東、古實及尼尼微。Wellcome Collection 36392i，Haghe 據 Roberts 畫作，亞實突一帶放牧。"
+      ],
+      "arguments": [
+        "1–3 三次未到、三次尋求，或許。4–7 正午與晚上，兩座城，沿海之地與房屋。",
+        "8–12 聽見、地界與各人，刀。13–15 窗戶、門檻及手。"
+      ],
+      "connections": [
+        "1:6、8–9、12、18，3:1；摩 5 的或者，鴻 3 躺臥詞不同。"
+      ],
+      "debates": [
+        "拾稈或聚集、稱呼、判決或典章、7 羊或人、9 承受誰、11 朝聖與本地、12 時間未明、14 種類、動物、荒涼與烏鴉。"
+      ],
+      "applications": [
+        "夜更下班，需要白天安睡。把聲量和共用空間留給別人。"
+      ],
+      "studyFocus": "7 家的單複數，5–7 同一片地。7、14–15 從躺臥回到誰有地方。",
+      "meditation": "3 的稱呼和吩咐，4、7、14–15 的時辰、地方、對象。",
+      "faith": "判詞不授權侵奪土地、將判決投向同名城市或譏笑受苦者。",
+      "range": "2"
     }
   },
   "canonical": {
