@@ -24,7 +24,7 @@
     ],
     [
       366,
-      712
+      721
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      712
+      721
     ]
   ],
   "pendingFullText": [
     [
-      713,
+      722,
       730
     ]
   ],
   "next": {
-    "day": 713,
-    "id": 10700,
+    "day": 722,
+    "id": 10709,
     "book": "阿摩司書",
-    "range": "全卷"
+    "range": "9"
   },
   "queue": [
-    [
-      713,
-      721
-    ],
     [
       722,
       730
@@ -21372,6 +21368,275 @@
           "代下、賽 7、何 8、王下 18–25。"
         ]
       }
+    },
+    {
+      "range": [
+        713,
+        721
+      ],
+      "date": "2026-12-30",
+      "theme": "回到收復國土的日子，聽眾何時發現自己也站在城門？",
+      "base": "2414d3545f2b96af1fad7740dd439257857955cc",
+      "build": "9d9d41f3ba2925f5",
+      "entries": [
+        {
+          "day": 713,
+          "id": 10700,
+          "book": "阿摩司書",
+          "range": "全卷",
+          "passage": "阿摩司書 1:1–2",
+          "revision": 6,
+          "fingerprint": "85ea4f65364453420bc8ed76f70a84ee0a878ecb7e470ef49cee9cbe63c06e56",
+          "minutes": 18,
+          "focus": "倒回北國擴張的時候",
+          "reading": "從草場起步，認識南來的牧人。",
+          "observation": "兩王一牧人",
+          "meditation": "遠景與牧草",
+          "religion": "羅馬郊野不能證明牧人身家。",
+          "comparison": [
+            "1:1"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "金黃的草地",
+          "response": "記下要追蹤的說話者",
+          "open": [],
+          "acceptedBuild": "9d9d41f3ba2925f5"
+        },
+        {
+          "day": 714,
+          "id": 10701,
+          "book": "阿摩司書",
+          "range": "1",
+          "passage": "阿摩司書 1",
+          "revision": 6,
+          "fingerprint": "c460e20addfc6ecdcb143b71331e006477dc45ab928fe73559b8fc6ae68a2bc1",
+          "minutes": 27,
+          "focus": "兩次基列與五次等待",
+          "reading": "由地名追動詞，分清兩次責備。",
+          "observation": "以東的位置",
+          "meditation": "戰禍中的孕婦",
+          "religion": "獅紋石印及其出處。",
+          "comparison": [
+            "1:2",
+            "1:3",
+            "1:9"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 273,
+          "example": "學唸新聞地名",
+          "response": "為經文地名代禱",
+          "open": [],
+          "acceptedBuild": "9d9d41f3ba2925f5"
+        },
+        {
+          "day": 715,
+          "id": 10702,
+          "book": "阿摩司書",
+          "range": "2",
+          "passage": "阿摩司書 2",
+          "revision": 5,
+          "fingerprint": "2726b11dcb3f2996796ff702beb7e65a012b6268466ba93d5997d96b6423f90f",
+          "minutes": 27,
+          "focus": "祭壇的衣物屬於誰",
+          "reading": "賣人與買人的兩端，押衣的兩種畫面。",
+          "observation": "他們到你們",
+          "meditation": "結束活動的成本",
+          "religion": "涼鞋不提供價目。",
+          "comparison": [
+            "2:6",
+            "2:7",
+            "2:8",
+            "2:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 255,
+          "example": "活動墊支",
+          "response": "還墊款或物件",
+          "open": [],
+          "acceptedBuild": "9d9d41f3ba2925f5"
+        },
+        {
+          "day": 716,
+          "id": 10703,
+          "book": "阿摩司書",
+          "range": "3",
+          "passage": "阿摩司書 3",
+          "revision": 5,
+          "fingerprint": "f1d74529e2690172cf79950f72b7938f8829b57b9b4089b49b1a875a66876eeb",
+          "minutes": 27,
+          "focus": "蒙認識的責任",
+          "reading": "從所認識的一家到被邀看見的人。",
+          "observation": "吼叫前後",
+          "meditation": "自己人",
+          "religion": "釉磚獅子來自巴比倫。",
+          "comparison": [
+            "3:2",
+            "3:3",
+            "3:9",
+            "3:12",
+            "3:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 251,
+          "example": "名額分配",
+          "response": "寫一條公平準則",
+          "open": [],
+          "acceptedBuild": "9d9d41f3ba2925f5"
+        },
+        {
+          "day": 717,
+          "id": 10704,
+          "book": "阿摩司書",
+          "range": "4",
+          "passage": "阿摩司書 4",
+          "revision": 5,
+          "fingerprint": "d2a83fce5420df6d58753d80d702e0d827d13adf74c7fc06863f1acdc807d014",
+          "minutes": 26,
+          "focus": "五次仍未回來",
+          "reading": "誰喜愛祭，誰創造風。",
+          "observation": "誰要喝",
+          "meditation": "兩塊田",
+          "religion": "牛舍模型的墓葬出處。",
+          "comparison": [
+            "4:1",
+            "4:8",
+            "4:12",
+            "4:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 261,
+          "example": "取水",
+          "response": "按需要分享儲水",
+          "open": [],
+          "acceptedBuild": "9d9d41f3ba2925f5"
+        },
+        {
+          "day": 718,
+          "id": 10705,
+          "book": "阿摩司書",
+          "range": "5",
+          "passage": "阿摩司書 5",
+          "revision": 6,
+          "fingerprint": "82498233bb5359a577d09e9085c54b6bf63fb36d5f02cac18cc90419cc4f045d",
+          "minutes": 31,
+          "focus": "城門的沉默與歌聲",
+          "reading": "公平像水的兩種解讀放回哀歌。",
+          "observation": "尋求的對象",
+          "meditation": "沉默的原因",
+          "religion": "後世彈琴畫作。",
+          "comparison": [
+            "5:2",
+            "5:15",
+            "5:24",
+            "5:26",
+            "5:27"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "會議紀錄",
+          "response": "更正有關同意的記錄",
+          "open": [],
+          "acceptedBuild": "9d9d41f3ba2925f5"
+        },
+        {
+          "day": 719,
+          "id": 10706,
+          "book": "阿摩司書",
+          "range": "6",
+          "passage": "阿摩司書 6",
+          "revision": 5,
+          "fingerprint": "f5f210e9f4b4348fc9cc4dc9003f8b3f790541410aa2ad9d764716552fda94f0",
+          "minutes": 26,
+          "focus": "享用和哀痛",
+          "reading": "席上和被擄隊列的首位。",
+          "observation": "沒有做的事",
+          "meditation": "誰還有時間",
+          "religion": "家具飾板與地域的限度。",
+          "comparison": [
+            "6:5",
+            "6:6",
+            "6:7",
+            "6:12",
+            "6:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 262,
+          "example": "更表與覆診",
+          "response": "覆核延後的代價",
+          "open": [],
+          "acceptedBuild": "9d9d41f3ba2925f5"
+        },
+        {
+          "day": 720,
+          "id": 10707,
+          "book": "阿摩司書",
+          "range": "7",
+          "passage": "阿摩司書 7",
+          "revision": 6,
+          "fingerprint": "c2ea1aeb12ce3a3c5d508b563d16233f5b60e6a807a257eeb5ae9a84f13dd27a",
+          "minutes": 27,
+          "focus": "代求的人被控謀反",
+          "reading": "先分清代求、所見和祭司轉述。",
+          "observation": "報告少了家字",
+          "meditation": "未被記下的代求",
+          "religion": "埃及桑樹照不作物種鑑定。",
+          "comparison": [
+            "7:3",
+            "7:8",
+            "7:9",
+            "7:11",
+            "7:14"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "轉述報告",
+          "response": "為有過失的群體代求",
+          "open": [],
+          "acceptedBuild": "9d9d41f3ba2925f5"
+        },
+        {
+          "day": 721,
+          "id": 10708,
+          "book": "阿摩司書",
+          "range": "8",
+          "passage": "阿摩司書 8",
+          "revision": 5,
+          "fingerprint": "d5434a5784dac8bb3f0125d1e7464ac7d485bb4bc4a26a5d7797c986873548de",
+          "minutes": 26,
+          "focus": "等待開市和等不到的話",
+          "reading": "角色從賣人換成買人，飢餓的對象改變。",
+          "observation": "大小量器",
+          "meditation": "實付與所得",
+          "religion": "有蓋棕櫚籃。",
+          "comparison": [
+            "8:2",
+            "8:3",
+            "8:5",
+            "8:11"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "價目表",
+          "response": "試算份量及總額",
+          "open": [],
+          "acceptedBuild": "9d9d41f3ba2925f5"
+        }
+      ],
+      "translationGroups": 36,
+      "phraseChecks": 108,
+      "sourceCount": 126,
+      "checks": {
+        "scope": "OSHB、三譯、Swete、NETS、NET、NABRE、Hill、Hayes、Jacobson、Berquist 摘要、Steyn、徒 7、太 23、王下 14–17、館藏。",
+        "reader": "713、714、719 改生活場景。714、719、720 預告敏感內容。",
+        "readingTime": "估 18–31 分，古譯及司提反講辭可展開。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "Berquist 期刊頁 403，摘要由 Crossref 另核。",
+          "摩 9、何 1、6、徒 7、15 及王下 25。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -21381,7 +21646,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 713–730 日全文及主題覆核",
+      "第 722–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -22781,12 +23046,12 @@
     "fullTextRead": [
       [
         366,
-        712
+        721
       ]
     ],
     "pending": [
       [
-        713,
+        722,
         730
       ]
     ],
@@ -22822,7 +23087,6 @@
       ]
     ],
     "turnsToCheck": [
-      713,
       724
     ],
     "afterYear": "何 7–14、列王紀下餘段、未完成詩篇、保羅書信等只按日程或選讀追蹤，待實稿再核。"
