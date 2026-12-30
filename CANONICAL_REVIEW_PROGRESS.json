@@ -16,7 +16,7 @@
     "BOOK_REVIEW_LOG.md",
     "THEOLOGY_INDEX.json"
   ],
-  "status": "year_2_editorial_complete_external_checks_open",
+  "status": "year_2_published_verified_external_checks_open",
   "fullTextRead": [
     [
       1,
@@ -23393,12 +23393,12 @@
     "annualComplete": false,
     "editorialComplete": true,
     "fullTextComplete": true,
-    "published": false,
-    "liveChecked": false,
+    "published": true,
+    "liveChecked": true,
     "open": [
       "詩篇 466–476、523–533、666–675。32 圖原址另取可解碼，瀏覽器原生連線仍有空回應或 TLS 問題，保留第一輪 website partial。",
       "外部來源直連覆驗清單見 year2.sources。未視為全部失效。",
-      "正式站上線與實機閱讀計時未執行。",
+      "實機閱讀計時未執行。",
       "第三年自 731 重讀，四年全部完成後另作 1460 日最終總審。"
     ],
     "readWidth": [
@@ -23407,7 +23407,15 @@
     ],
     "releaseCandidate": "4683e047f21e0667",
     "tests": "release、review、canonical 及 16 個測試檔。兩個引擎逐批驗收後，候選版再驗 365 日兩個視窗的收展、字體、前後日、註號及 4224 個對讀入口。",
-    "offline": "隔離 Chromium，從 91c3c67700ac430f 建立手帳並下載全部 30 組。實際更新到 4683e047f21e0667，再停用本機伺服器重開，核 758 篇載入、第二年 365 個修訂號、30 組下載、完成記錄、收藏及原有禱告。另逐頁開 366、429、466、523、668、699、730、731。站外經文與圖源需連線。"
+    "offline": "隔離 Chromium，從 91c3c67700ac430f 建立手帳並下載全部 30 組。實際更新到 4683e047f21e0667，再停用本機伺服器重開，核 758 篇載入、第二年 365 個修訂號、30 組下載、完成記錄、收藏及原有禱告。另逐頁開 366、429、466、523、668、699、730、731。站外經文與圖源需連線。",
+    "publication": {
+      "date": "2026-12-30",
+      "main": "c94b9a2220b38babd9c20212f3183df58aa5fe9f",
+      "editorial": "314b98531401e2b3840ab3e90e5da04d85f18518",
+      "build": "4683e047f21e0667",
+      "site": "https://study.cingaryee.com/",
+      "check": "GitHub Pages 部署成功。正式站版號相符，24 個變動檔案逐位元組比對通過。17 個書卷檔中第 366–730 日共 365 篇，核對第 730 日年度回顧。"
+    }
   },
   "finalReview": {
     "requiredAfterDay": 1460,
@@ -29317,17 +29325,17 @@
       }
     },
     "lengthNote": "Chromium 390，字數為當日手帳頁面連標題、介面及可見註目，不含另開經文。收合與展開資料只供比較。",
-    "status": "year_2_editorial_complete_external_checks_open",
+    "status": "year_2_published_verified_external_checks_open",
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": true,
       "fullTextComplete": true,
-      "published": false,
-      "liveChecked": false,
+      "published": true,
+      "liveChecked": true,
       "open": [
         "詩篇 466–476、523–533、666–675。32 圖原址另取可解碼，瀏覽器原生連線仍有空回應或 TLS 問題，保留第一輪 website partial。",
         "外部來源直連覆驗清單見 year2.sources。未視為全部失效。",
-        "正式站上線與實機閱讀計時未執行。",
+        "實機閱讀計時未執行。",
         "第三年自 731 重讀，四年全部完成後另作 1460 日最終總審。"
       ],
       "readWidth": [
@@ -29336,7 +29344,15 @@
       ],
       "releaseCandidate": "4683e047f21e0667",
       "tests": "release、review、canonical 及 16 個測試檔。兩個引擎逐批驗收後，候選版再驗 365 日兩個視窗的收展、字體、前後日、註號及 4224 個對讀入口。",
-      "offline": "隔離 Chromium，從 91c3c67700ac430f 建立手帳並下載全部 30 組。實際更新到 4683e047f21e0667，再停用本機伺服器重開，核 758 篇載入、第二年 365 個修訂號、30 組下載、完成記錄、收藏及原有禱告。另逐頁開 366、429、466、523、668、699、730、731。站外經文與圖源需連線。"
+      "offline": "隔離 Chromium，從 91c3c67700ac430f 建立手帳並下載全部 30 組。實際更新到 4683e047f21e0667，再停用本機伺服器重開，核 758 篇載入、第二年 365 個修訂號、30 組下載、完成記錄、收藏及原有禱告。另逐頁開 366、429、466、523、668、699、730、731。站外經文與圖源需連線。",
+      "publication": {
+        "date": "2026-12-30",
+        "main": "c94b9a2220b38babd9c20212f3183df58aa5fe9f",
+        "editorial": "314b98531401e2b3840ab3e90e5da04d85f18518",
+        "build": "4683e047f21e0667",
+        "site": "https://study.cingaryee.com/",
+        "check": "GitHub Pages 部署成功。正式站版號相符，24 個變動檔案逐位元組比對通過。17 個書卷檔中第 366–730 日共 365 篇，核對第 730 日年度回顧。"
+      }
     }
   }
 }
