@@ -24,7 +24,7 @@
     ],
     [
       366,
-      545
+      555
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      545
+      555
     ]
   ],
   "pendingFullText": [
     [
-      546,
+      556,
       730
     ]
   ],
   "next": {
-    "day": 546,
-    "id": 10539,
-    "book": "馬太福音",
-    "range": "27:27–44"
+    "day": 556,
+    "id": 10548,
+    "book": "歷代志上",
+    "range": "5"
   },
   "queue": [
-    [
-      546,
-      555
-    ],
     [
       556,
       565
@@ -16440,6 +16436,297 @@
           "受難與復活、耶利米、撒迦利亞、但以理、使徒行傳、保羅書信再核。"
         ]
       }
+    },
+    {
+      "range": [
+        546,
+        555
+      ],
+      "date": "2026-12-30",
+      "theme": "從受難、復活與萬民的使命，轉到亞當和被擄後的大衛家。",
+      "base": "86780f1fd5e8d7e24d211c94bd45857559ddfc4f",
+      "build": "2c01cd7b446668a8",
+      "entries": [
+        {
+          "day": 546,
+          "id": 10539,
+          "book": "馬太福音",
+          "range": "27:27–44",
+          "passage": "馬太福音 27:27–44",
+          "revision": 5,
+          "fingerprint": "4177e4de1570da45b8dfab28ae33996dad69763f42d6bd24f3f29a45de65a64f",
+          "minutes": 25,
+          "focus": "誰決定王該在甚麼時候救自己？",
+          "reading": "兩次現在。",
+          "observation": "三處王號。",
+          "meditation": "不用另查人子捨命或舊代禱冊。",
+          "religion": "圓形雕版的包圍。",
+          "comparison": [
+            "27:32",
+            "27:37",
+            "27:42",
+            "27:43"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "覆診久候",
+          "response": "日曆記念",
+          "open": [],
+          "acceptedBuild": "2c01cd7b446668a8"
+        },
+        {
+          "day": 547,
+          "id": 10540,
+          "book": "馬太福音",
+          "range": "27:45–56",
+          "passage": "馬太福音 27:45–56",
+          "revision": 5,
+          "fingerprint": "11a6dacb2d40da1cb7fd65a4ddfefb897c7f058705b4266836e558ca26addda4",
+          "minutes": 20,
+          "focus": "看守者與讀者看見的時間不同。",
+          "reading": "地震與百夫長承認。",
+          "observation": "兩聲呼喊與觀看。",
+          "meditation": "取代與 524、549 接近的聚會例。",
+          "religion": "遠處婦女在取景之外。",
+          "comparison": [
+            "27:46",
+            "27:50",
+            "27:53",
+            "27:54"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 252,
+          "example": "聽不清最後一句",
+          "response": "停在第二聲",
+          "open": [],
+          "acceptedBuild": "2c01cd7b446668a8"
+        },
+        {
+          "day": 548,
+          "id": 10541,
+          "book": "馬太福音",
+          "range": "27:57–66",
+          "passage": "馬太福音 27:57–66",
+          "revision": 5,
+          "fingerprint": "13d118ce586014c4bfb9bb896fca26c0a32abac0c9094b96d3021f22a4d6d9be",
+          "minutes": 20,
+          "focus": "約瑟和求守墓者都到總督跟前。",
+          "reading": "大石和兩次求令。",
+          "observation": "領屍與守墓。",
+          "meditation": "保留送別的時間。",
+          "religion": "畫中墓形不作考古證明。",
+          "comparison": [
+            "27:57",
+            "27:60",
+            "27:63",
+            "27:65"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "喪禮後的手續",
+          "response": "按意願陪伴",
+          "open": [],
+          "acceptedBuild": "2c01cd7b446668a8"
+        },
+        {
+          "day": 549,
+          "id": 10542,
+          "book": "馬太福音",
+          "range": "28:1–10",
+          "passage": "馬太福音 28:1–10",
+          "revision": 5,
+          "fingerprint": "f92882e0efb54af22e160469b75c3e78f08876b871f270c46ef398175a653294",
+          "minutes": 20,
+          "focus": "受託報信的人先遇復活的主。",
+          "reading": "空處、預告與相遇。",
+          "observation": "兩句不要害怕。",
+          "meditation": "留心見證內容。",
+          "religion": "墓前的手與路上抱腳。",
+          "comparison": [
+            "28:1",
+            "28:6",
+            "28:8",
+            "28:9"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "聆聽見證",
+          "response": "所見與受託分列",
+          "open": [],
+          "acceptedBuild": "2c01cd7b446668a8"
+        },
+        {
+          "day": 550,
+          "id": 10543,
+          "book": "馬太福音",
+          "range": "28:11–20",
+          "passage": "馬太福音 28:11–20",
+          "revision": 5,
+          "fingerprint": "fe8973e9dc7b20bf56d242ef0b38df19a4098c4f80ec0164fd147e43ec8e0143",
+          "minutes": 20,
+          "focus": "長老與耶穌教導的來源不同。",
+          "reading": "主先走近。",
+          "observation": "四個範圍。",
+          "meditation": "移除指定翻到太 5 的前提。",
+          "religion": "復活瞬間是想像。",
+          "comparison": [
+            "28:15",
+            "28:17",
+            "28:19",
+            "28:20"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 251,
+          "example": "初次陪人讀經",
+          "response": "回顧實行",
+          "open": [],
+          "acceptedBuild": "2c01cd7b446668a8"
+        },
+        {
+          "day": 551,
+          "id": 10544,
+          "book": "馬太福音",
+          "range": "馬太福音 23:37–39、馬太福音 26:26–32、馬太福音 28:16–20",
+          "passage": "馬太福音 23:37–39、馬太福音 26:26–32、馬太福音 28:16–20",
+          "revision": 5,
+          "fingerprint": "c2bc9ad4b1d621d1c59a0ada47e5e55827b166cc4ae9c069b5065fa45af20a81",
+          "minutes": 20,
+          "focus": "三個直到的受眾、否定和應許。",
+          "reading": "從聚集、四散到同行。",
+          "observation": "三次說話。",
+          "meditation": "不假設存有 398 筆記。",
+          "religion": "升天與太 28 結尾分開。",
+          "comparison": [
+            "23:37",
+            "26:29",
+            "26:32",
+            "28:20"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 277,
+          "example": "平凡讀經日",
+          "response": "一句直到",
+          "open": [],
+          "acceptedBuild": "2c01cd7b446668a8"
+        },
+        {
+          "day": 552,
+          "id": 20545,
+          "book": "歷代志上",
+          "range": "全卷",
+          "passage": "歷代志上 1:1–4",
+          "revision": 4,
+          "fingerprint": "9d86e53ec2b4cf8298c1e6a92680ce126b7a700577dcb2e0d65d3ae5770f7c9b",
+          "minutes": 18,
+          "focus": "餘民怎樣從家譜再看聖殿和王？",
+          "reading": "門、名字、尋求和家。",
+          "observation": "試讀四節。",
+          "meditation": "讀前語氣與看守的人。",
+          "religion": "中世紀西班牙書頁的聖所意象。",
+          "comparison": [
+            "28:8",
+            "28:9"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 262,
+          "example": "早來開門",
+          "response": "辨眾人與所羅門",
+          "open": [],
+          "acceptedBuild": "2c01cd7b446668a8"
+        },
+        {
+          "day": 553,
+          "id": 10545,
+          "book": "歷代志上",
+          "range": "1",
+          "passage": "歷代志上 1",
+          "revision": 5,
+          "fingerprint": "e011db208a85515c9e5c18588393279f51d97caf0568ed1caa9fe5422b5b12e5",
+          "minutes": 31,
+          "focus": "從閃支回到以色列，又讀完以東列王。",
+          "reading": "借自己的歷史給鄰邦定位。",
+          "observation": "名單轉代。",
+          "meditation": "讀見別人的回家路。",
+          "religion": "同一抄本改作分行練習。",
+          "comparison": [
+            "1:4",
+            "1:10",
+            "1:17"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "香港舊街圖",
+          "response": "街坊祝福",
+          "open": [],
+          "acceptedBuild": "2c01cd7b446668a8"
+        },
+        {
+          "day": 554,
+          "id": 10546,
+          "book": "歷代志上",
+          "range": "2",
+          "passage": "歷代志上 2",
+          "revision": 5,
+          "fingerprint": "965b9e08f7dab8518f8cb65208d49bb72a33198f7f620d89d598dc4ca25b2add",
+          "minutes": 33,
+          "focus": "一行家譜能留下誰的名字和誰的行動？",
+          "reading": "第 33 節後再有下文。",
+          "observation": "否定後的主語。",
+          "meditation": "不必先讀創 38。",
+          "religion": "埃及書記用具不證明雅比斯器物。",
+          "comparison": [
+            "2:7",
+            "2:31",
+            "2:35",
+            "2:55"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 253,
+          "example": "整理舊相簿",
+          "response": "只記可靠的事",
+          "open": [],
+          "acceptedBuild": "2c01cd7b446668a8"
+        },
+        {
+          "day": 555,
+          "id": 10547,
+          "book": "歷代志上",
+          "range": "3、4",
+          "passage": "歷代志上 3、歷代志上 4",
+          "revision": 5,
+          "fingerprint": "6fe001339229b21dbfd1e85b25592dfe766f6bfe7ba3dcc5dbeb9b5bba791feb",
+          "minutes": 34,
+          "focus": "王系未斷與雅比斯的祈求。",
+          "reading": "所求與佔地不能互證。",
+          "observation": "兩種痛苦。",
+          "meditation": "雅比斯與西緬人各有處境。",
+          "religion": "家書的叔姪與名單分開。",
+          "comparison": [
+            "3:17",
+            "4:10",
+            "4:10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "輪候公屋",
+          "response": "為居所祈求",
+          "open": [],
+          "acceptedBuild": "2c01cd7b446668a8"
+        }
+      ],
+      "translationGroups": 36,
+      "phraseChecks": 108,
+      "sourceCount": 237,
+      "checks": {
+        "scope": "核 SBL、OSHB、Swete、三譯正文及旁註、NET/NIV、NABRE、UBS、ESV、Quarles、Reeves、Troxel 及 Magness 摘要、Westbrook 節錄。",
+        "reader": "區分馬太與使徒行傳的終點，保留家譜導論提問，連續三天長名單按家系分段。",
+        "readingTime": "估 18–34 分，太 28 兩天分報信與教導，整合另收五次講論，代上 1–4 另收抄本和異名。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "代上 5–29、王上 1、代下、路加、約翰、使徒行傳、林前 15、以賽亞書再核。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -16449,7 +16736,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 546–730 日全文及主題覆核",
+      "第 556–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -17849,12 +18136,12 @@
     "fullTextRead": [
       [
         366,
-        545
+        555
       ]
     ],
     "pending": [
       [
-        546,
+        556,
         730
       ]
     ],
@@ -17890,7 +18177,6 @@
       ]
     ],
     "turnsToCheck": [
-      552,
       571,
       585,
       596,
