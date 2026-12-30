@@ -24,7 +24,7 @@
     ],
     [
       366,
-      595
+      605
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      595
+      605
     ]
   ],
   "pendingFullText": [
     [
-      596,
+      606,
       730
     ]
   ],
   "next": {
-    "day": 596,
-    "id": 20587,
-    "book": "雅歌",
-    "range": "全卷"
+    "day": 606,
+    "id": 10596,
+    "book": "箴言",
+    "range": "11、12"
   },
   "queue": [
-    [
-      596,
-      605
-    ],
     [
       606,
       615
@@ -17855,6 +17851,295 @@
           "雅歌及箴言餘篇、傳道書、約伯記和後續新約書信。"
         ]
       }
+    },
+    {
+      "range": [
+        596,
+        605
+      ],
+      "date": "2026-12-30",
+      "theme": "從聽訓到互相呼喚。園中的人和一句話的兩行。",
+      "base": "59c0029a4c1f4d9b42f31261a36ccdd8d53f7498",
+      "build": "d9a597c5ca63d869",
+      "entries": [
+        {
+          "day": 596,
+          "id": 20587,
+          "book": "雅歌",
+          "range": "全卷",
+          "passage": "雅歌 1:1–4",
+          "revision": 5,
+          "fingerprint": "9996e5e8cb3bdc1520589e827d5aa14ca6e659e2d2f557a6e3df9f10f4f302ab",
+          "minutes": 18,
+          "focus": "從父親的井到戀人的園子，誰開口會改變聽法。",
+          "reading": "辨認旁聽者，不替戀人預設角色。",
+          "observation": "題頭、說話人、複數。",
+          "meditation": "不限定婚姻經驗。",
+          "religion": "圖坦卡門王名與印痕分兩讀。",
+          "comparison": [
+            "1:1",
+            "1:4"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "旁聽一首情歌",
+          "response": "讀出他和你",
+          "open": [],
+          "acceptedBuild": "d9a597c5ca63d869"
+        },
+        {
+          "day": 597,
+          "id": 10587,
+          "book": "雅歌",
+          "range": "1",
+          "passage": "雅歌 1",
+          "revision": 6,
+          "fingerprint": "52f716411193f5ec689928525b7ebe7be62664f5a12797016e530c2132d95d0e",
+          "minutes": 22,
+          "focus": "她從被人看轉到自己看見人。",
+          "reading": "黑與美並讀，互相欣賞。",
+          "observation": "按節數向不同對象讀請求。",
+          "meditation": "轉向自己也有園子。",
+          "religion": "羅馬瓶只看瓶口。",
+          "comparison": [
+            "1:2",
+            "1:5",
+            "1:8"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 264,
+          "example": "戶外合照、順道載物",
+          "response": "給自己時間",
+          "open": [],
+          "acceptedBuild": "d9a597c5ca63d869"
+        },
+        {
+          "day": 598,
+          "id": 10588,
+          "book": "雅歌",
+          "range": "2",
+          "passage": "雅歌 2",
+          "revision": 6,
+          "fingerprint": "137864c46ce437193d199c5894b2339f9b9eb0f60b1b3381b568e500355d512b",
+          "minutes": 22,
+          "focus": "春天可以報時，旁人仍不能替愛情作主。",
+          "reading": "共同守護和相屬。",
+          "observation": "重唱、聲音、香氣。",
+          "meditation": "區分催促、邀請。",
+          "religion": "阿瑪納果串與花期、葡園旅伴。",
+          "comparison": [
+            "2:4",
+            "2:7",
+            "2:12",
+            "2:17"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "婚宴的祝福",
+          "response": "祝福新人",
+          "open": [],
+          "acceptedBuild": "d9a597c5ca63d869"
+        },
+        {
+          "day": 599,
+          "id": 10589,
+          "book": "雅歌",
+          "range": "3",
+          "passage": "雅歌 3",
+          "revision": 7,
+          "fingerprint": "12dffd6f7f9a88b20f6d92a2c4acd054951d0deddda103157294a02302f73e36",
+          "minutes": 21,
+          "focus": "王和勇士可數，尋找的人未具名。",
+          "reading": "母家裏面和婚禮外面。",
+          "observation": "重看誰遇見誰。",
+          "meditation": "木材產地，無樹種。",
+          "religion": "冠冕只比造型，非歷史復原。",
+          "comparison": [
+            "3:3",
+            "3:6",
+            "3:11"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 262,
+          "example": "席間缺席的人",
+          "response": "留一行感恩",
+          "open": [],
+          "acceptedBuild": "d9a597c5ca63d869"
+        },
+        {
+          "day": 600,
+          "id": 10590,
+          "book": "雅歌",
+          "range": "4",
+          "passage": "雅歌 4",
+          "revision": 6,
+          "fingerprint": "53750180c033d1b65acc9ef36b76516dead432bfadc9d8a442a198c247715021",
+          "minutes": 22,
+          "focus": "女子回望，也親口發出邀請。",
+          "reading": "風與香氣，女子轉為說話者。",
+          "observation": "上下行、眼光和園主。",
+          "meditation": "活的面容。",
+          "religion": "胡夫浮雕及後來出土處，埃及情歌。",
+          "comparison": [
+            "4:2",
+            "4:8",
+            "4:12",
+            "4:16"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "證件相和細紋",
+          "response": "洗臉感恩",
+          "open": [],
+          "acceptedBuild": "d9a597c5ca63d869"
+        },
+        {
+          "day": 601,
+          "id": 10591,
+          "book": "雅歌",
+          "range": "5",
+          "passage": "雅歌 5",
+          "revision": 5,
+          "fingerprint": "1c695eed9f88b488bef20e4f9af11ad75e89a04216489a0996560248e5d1973f",
+          "minutes": 22,
+          "focus": "傷害和想念可以同在。",
+          "reading": "沒藥和朋友，保留施暴者。",
+          "observation": "收窄我字範圍。",
+          "meditation": "不假定康復。",
+          "religion": "羅馬燈的照明，詩中未點燈。",
+          "comparison": [
+            "5:2",
+            "5:6",
+            "5:8"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "再來聚會",
+          "response": "履行跟進責任，免記私隱",
+          "open": [],
+          "acceptedBuild": "d9a597c5ca63d869"
+        },
+        {
+          "day": 602,
+          "id": 10592,
+          "book": "雅歌",
+          "range": "6",
+          "passage": "雅歌 6",
+          "revision": 6,
+          "fingerprint": "1b26fc7138aac9852a6bdc7d03fe7a2d11e0f01520e726959ac5cbee8ac7493b",
+          "minutes": 21,
+          "focus": "王后和妃嬪也有讚賞之聲。",
+          "reading": "由尋找到觀看與反問。",
+          "observation": "第 1 節兩問即可，不要求上章。",
+          "meditation": "人數和動作。",
+          "religion": "小陶鴿，得撒、耶路撒冷不能單憑定年。",
+          "comparison": [
+            "6:3",
+            "6:5",
+            "6:10",
+            "6:12"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "姊妹報喜",
+          "response": "不用比較的欣賞",
+          "open": [],
+          "acceptedBuild": "d9a597c5ca63d869"
+        },
+        {
+          "day": 603,
+          "id": 10593,
+          "book": "雅歌",
+          "range": "7",
+          "passage": "雅歌 7",
+          "revision": 6,
+          "fingerprint": "7add1892188f1197115ea4858ace16501b38e40656564fe42bf4235b6cdd11f7",
+          "minutes": 21,
+          "focus": "戀慕之後，女子親自邀請同行。",
+          "reading": "從同看花開到留給他的果子。",
+          "observation": "頭尾兩個我要。",
+          "meditation": "未開的花。",
+          "religion": "底比斯臨摹與原畫的年代。",
+          "comparison": [
+            "7:9",
+            "7:10",
+            "7:11"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 250,
+          "example": "賞花和車程",
+          "response": "留一段路",
+          "open": [],
+          "acceptedBuild": "d9a597c5ca63d869"
+        },
+        {
+          "day": 604,
+          "id": 10594,
+          "book": "雅歌",
+          "range": "8",
+          "passage": "雅歌 8",
+          "revision": 7,
+          "fingerprint": "85eac841eb6c571f505c0524d0ee27374684c7ee43275452dd92574e7c9c34d8",
+          "minutes": 21,
+          "focus": "愛如死強，價錢無法換來一聲答覆。",
+          "reading": "從租金到請求，有無筆記均可。",
+          "observation": "喚醒的對象。",
+          "meditation": "兩筆賬都在本章。",
+          "religion": "回看金印戒的磨損及印記道具。",
+          "comparison": [
+            "8:2",
+            "8:6",
+            "8:6",
+            "8:12"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "收據和禮物",
+          "response": "當日最後兩節",
+          "open": [],
+          "acceptedBuild": "d9a597c5ca63d869"
+        },
+        {
+          "day": 605,
+          "id": 10595,
+          "book": "箴言",
+          "range": "10",
+          "passage": "箴言 10",
+          "revision": 6,
+          "fingerprint": "9e2b3f798f23bfc142d6c0b02b6ed84e2c2ee5b4aa814d9b75d6dda888c89b73",
+          "minutes": 26,
+          "focus": "智慧有動手和節制的時候，愛和隱瞞暴行有別。",
+          "reading": "由藏、傳到止和餵養。",
+          "observation": "限定和修的子。",
+          "meditation": "由本章收割而非路得起結。",
+          "religion": "布魯蓋爾季節畫不能判誰懶惰。",
+          "comparison": [
+            "10:5",
+            "10:11",
+            "10:21",
+            "10:22"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 288,
+          "example": "忙碌日的更表",
+          "response": "留出飯時",
+          "open": [],
+          "acceptedBuild": "d9a597c5ca63d869"
+        }
+      ],
+      "translationGroups": 34,
+      "phraseChecks": 102,
+      "sourceCount": 170,
+      "checks": {
+        "scope": "核 OSHB、Swete、希臘新約、三譯註、NET、NABRE、Möller、Rendsburg、Met 和兩張收藏卡。",
+        "reader": "不要求 5:9 或導論筆記。卷尾另設回顧。古譯、人稱及引文另收。",
+        "readingTime": "估 18–26 分。第 604 日含卷末回顧，605 回到對句。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "箴言後半、傳道書、約伯記、約翰福音、以弗所書及彼得前書。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -17864,7 +18149,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 596–730 日全文及主題覆核",
+      "第 606–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -19264,12 +19549,12 @@
     "fullTextRead": [
       [
         366,
-        595
+        605
       ]
     ],
     "pending": [
       [
-        596,
+        606,
         730
       ]
     ],
@@ -19305,8 +19590,6 @@
       ]
     ],
     "turnsToCheck": [
-      596,
-      605,
       620,
       633,
       647,
