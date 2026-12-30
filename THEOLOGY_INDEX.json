@@ -224131,6 +224131,901 @@
       "meditation": "從 5–8、13–14、17–18 回看水、名聲和誰享平安。回看分工，顧及常要補位的人有否時間休息。",
       "faith": "王未具名，區別基督信仰的盼望與先知措辭。失收的責任不推給婦女，口吃和欺騙不可相提並論。",
       "range": "32"
+    },
+    "10786": {
+      "id": 10786,
+      "book": "以賽亞書",
+      "day": 800,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מָאַס … מֹאֵס",
+          "māʾas … mōʾēs",
+          "他棄絕，厭棄的人",
+          "賽 33:8、15",
+          "第 8 節用基本式（Qal）第三人稱陽性單數完成式。第 15 節同一個字根變成陽性單數主動分詞，跟「行事」、「說話」等分詞並列。一個人怎樣行事，從他看不上眼的東西也看得出來。毀約者棄絕的，有譯作城鎮，有譯作見證。能住在錫安的人，卻厭棄靠欺壓別人賺來的好處。[1][2][4][5][9][18][21][30]"
+        ],
+        [
+          "יָגוּר … יִשְׁכֹּן",
+          "yāḡûr … yiškōn",
+          "能寄居，必居住",
+          "賽 33:14、16",
+          "兩個都是基本式（Qal）第三人稱陽性單數未完成式，所用的動詞卻不同。前一個可以指在別人的地方寄居。罪人把它問了兩遍。第 16 節答話時換了另一個表示居住的動詞。往前翻到第 5 節，同一個字根用在耶和華身上。先知把「住」和「高處」兩個字都留了下來，這回用來形容那個不受賄的人。[2][4][5][8][10][22][31][32]"
+        ],
+        [
+          "תֶּחֱזֶינָה … תִּרְאֶינָה",
+          "teḥĕzênāh … tirʾênāh",
+          "要看見，要看見",
+          "賽 33:17、20",
+          "第 17 節兩個動詞都有一雙眼睛作主語，都是基本式（Qal）第三人稱陰性複數未完成式。第一個看君王，第二個看土地。第 20 節再用這兩個字根，連次序也一樣。第一個卻改為命令式 חֲזֵה（ḥăzēh），直接叫你看。這回，兩次看的是同一座城，先叫錫安，再叫耶路撒冷。[1][2][4][5][23][26][33][34]"
+        ],
+        [
+          "חֲבָלָיו … חֲבָלָיִךְ",
+          "ḥăḇālāw … ḥăḇālāyiḵ",
+          "它的繩索，妳的繩索",
+          "賽 33:20、23",
+          "同一個複數名詞，字尾卻換了。第 20 節是第三人稱陽性單數，跟前面的帳幕相合。第 23 節是第二人稱陰性單數，好像先知轉過身來，向着某一方說話。這個「妳」可以讓人想到一座城。哪一座呢？單憑字尾，還定不下來。[1][2][3][4][5][6][26][28][35]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 33，全章及 2、6、8 節旁註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.33.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 33，全章及 7、8 節旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 33，全章",
+          "https://www.bible.com/zh-TW/bible/40/ISA.33.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isa.33.1–24，特別核 5、8、14–17 及 20–24 節，另核 24:16、31:9、32:3、18",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，分詞、人稱、語態及代詞字尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文語法"
+        ],
+        [
+          "NET Bible｜Isaiah 33 翻譯與研讀註，特別是 2、6、8、11、15、17–18、21、23–24 節",
+          "https://www.biblegateway.com/passage/?search=Isaiah+33&version=NET",
+          "釋經及異文"
+        ],
+        [
+          "J. Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 33，14–16 節、17 節的王與 23 節的船",
+          "https://biblehub.com/commentaries/cambridge/isaiah/33.htm",
+          "歷史註釋"
+        ],
+        [
+          "Ray Ortlund｜Isaiah，33:1–24，10 節三次「現在」、13–16 節聽命與蒙恩、17–24 節的君王",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "Csaba Balogh｜He Filled Zion with Justice and Righteousness，The Composition of Isaiah 33，頁 481–485、487、489–493、結論，公義、背約者、王及船",
+          "https://www.proteo.cj.edu.ro/sites/default/files/documents/publications/2008/1329518187.PDF",
+          "專題研究"
+        ],
+        [
+          "Phil J. Botha｜Answers Disguised as Questions，Rhetoric and Reasoning in Psalm 24，Old Testament Essays 22/3（2009）頁 546，賽 33:14–16 反問和回答",
+          "https://scielo.org.za/pdf/ote/v22n3/02.pdf",
+          "專題研究"
+        ],
+        [
+          "Fordham University，Internet Ancient History Sourcebook｜Sennacherib，701 BCE，棱柱銘文譯文第三次戰役，猶大及希西家的貢物",
+          "https://sourcebooks.web.fordham.edu/ancient/701sennach.asp",
+          "亞述王自述"
+        ],
+        [
+          "USCCB｜Isaiah 33，1–24、9、17、21–23 節註，亞述背景、沙崙、君王與外敵船隻的讀法",
+          "https://bible.usccb.org/bible/isaiah/33",
+          "歷史與文學背景"
+        ],
+        [
+          "Harold R. Holmyard III｜Does Isaiah 33:23 Address Israel or Israel’s Enemy? Bibliotheca Sacra 152（1995）頁 273–274 公開節錄，主張敵船的讀法",
+          "https://www.galaxie.com/article/bsac152-607-02",
+          "讀法分歧"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:1，兩個字根各用四次",
+          "https://tips.translation.bible/tip_verse/isa-331/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:2，求恩、膀臂的代詞及早晨",
+          "https://tips.translation.bible/tip_verse/isa-332/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:4，奔往擄物的比喻",
+          "https://tips.translation.bible/tip_verse/isa-334/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:7，使者的哭泣和不同讀法",
+          "https://tips.translation.bible/tip_verse/isa-337/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:8，背約者未具名、見證與城鎮",
+          "https://tips.translation.bible/tip_verse/isa-338/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:11，氣息的所屬與吞滅自己的火",
+          "https://tips.translation.bible/tip_verse/isa-3311/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:14，兩個問題與火的意象",
+          "https://tips.translation.bible/tip_verse/isa-3314/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:15，六個分詞、手不接賄賂、耳與眼拒絕參與",
+          "https://tips.translation.bible/tip_verse/isa-3315/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:16，這人的居所和供應",
+          "https://tips.translation.bible/tip_verse/isa-3316/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:17，看見的兩個動詞及王的身分",
+          "https://tips.translation.bible/tip_verse/isa-3317/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:18，三個問題的受詞及貢物的推論",
+          "https://tips.translation.bible/tip_verse/isa-3318/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:19，不再看見的民和聽不明白的話",
+          "https://tips.translation.bible/tip_verse/isa-3319/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:20，守節的城、目光、帳幕、橛子和繩索",
+          "https://tips.translation.bible/tip_verse/isa-3320/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:21，江河與船隻的形容",
+          "https://tips.translation.bible/tip_verse/isa-3321/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:23，船帆或軍旗、陰性單數詞尾及分擄物的人",
+          "https://tips.translation.bible/tip_verse/isa-3323/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，33:24，患病或憂傷、除去罪孽或重擔",
+          "https://tips.translation.bible/tip_verse/isa-3324/",
+          "翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜מָאַס，拒絕、厭棄，Bible Hub H3988",
+          "https://biblehub.com/hebrew/3988.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜גּוּר，寄居，Bible Hub H1481",
+          "https://biblehub.com/hebrew/1481.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁכַן，居住，Bible Hub H7931",
+          "https://biblehub.com/hebrew/7931.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָזָה，觀看，Bible Hub H2372",
+          "https://biblehub.com/hebrew/2372.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָאָה，看見，Bible Hub H7200",
+          "https://biblehub.com/hebrew/7200.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חֶבֶל，帳幕與船上的繩索，Bible Hub H2256",
+          "https://biblehub.com/hebrew/2256.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נֵס，旗號及 33:23 的船帆讀法，Bible Hub H5251",
+          "https://biblehub.com/hebrew/5251.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אַדִּיר，大有威勢，Bible Hub H117",
+          "https://biblehub.com/hebrew/117.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בַּל，詩歌中表示否定，Bible Hub H1077",
+          "https://biblehub.com/hebrew/1077.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שֹׁחַד，賄賂，Bible Hub H7810",
+          "https://biblehub.com/hebrew/7810.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָשָׂא，拿起、擔當與赦免，Bible Hub H5375",
+          "https://biblehub.com/hebrew/5375.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 24:16，行詭詐者",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 31:8–9，倒下的亞述和錫安的火",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 32:1–4、16–18，眼睛與安穩的居所",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王下 18:7、13–17，希西家背叛及所交貢物",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 36:1–3，堅城和拉吉派來的人",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 15:1–5，寄居、居住、帳幕與賄賂",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜約 9:1–3，耶穌怎樣回答門徒",
+          "https://www.bible.com/zh-TW/bible/2625/JHN.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 34:1–4，列國近前來聽",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Ps.15.1–5，誰能寄居、居住、行事及受賄的字句",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "希伯來文底本"
+        ],
+        [
+          "The Met｜Model Sailboat，20.3.4，館藏解說及 Artwork Details，船帆已失、船上人物動作和用途",
+          "https://www.metmuseum.org/art/collection/search/577298",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜577298，材質、尺寸、出土地點、署名及公有領域紀錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/577298",
+          "館藏紀錄"
+        ],
+        [
+          "The Met｜DP354648.jpg，桅杆頂部、船頭及船尾的細繩",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/DP354648.jpg",
+          "館藏展示圖"
+        ],
+        [
+          "The Met｜Image and Data Resources，Open Access policy，公有領域圖像",
+          "https://www.metmuseum.org/policies/image-resources",
+          "圖像使用政策"
+        ],
+        [
+          "Creative Commons｜CC0 1.0，使用條款",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "33:8",
+          "question": "約廢了，還有甚麼給棄掉？",
+          "phrases": [
+            "約被廢棄，**城**被厭棄",
+            "盟約撕毀，**見證**被棄",
+            "敵人背約，藐視**約章**"
+          ],
+          "explanation": "中文標準譯本照希伯來馬所拉文本讀「城」。和修正文譯「見證」，旁註指向死海古卷。《中文標準譯本》旁註把這個異讀譯成「證人」。新譯本的「約章」又叫我們想到立約的條文。這些譯法會怎樣改變你對前面使臣痛哭的理解？[1][2][3][4][6][18]"
+        },
+        {
+          "ref": "33:11",
+          "question": "從誰口裏呼出的氣？",
+          "phrases": [
+            "**你們的鼻息**是吞噬自己的火",
+            "**你們的氣息**如火吞滅自己",
+            "**我的氣息**必像火一般吞滅你們"
+          ],
+          "explanation": "前兩譯照希伯來文的「你們」，人自己呼出來的氣，竟把自己燒掉。新譯本聽見說話的耶和華呼出這口氣。第 10 節確是祂開口說話，但第 11 節從懷胎、生產到呼吸，一直用「你們」讀下來，意思也很連貫。[1][2][3][4][6][19]"
+        },
+        {
+          "ref": "33:15",
+          "question": "不願聽的是哪一類事？",
+          "phrases": [
+            "掩耳不聽殺人流血之**計**",
+            "掩耳不聽流血的**計謀**",
+            "塞耳不聽**血腥的事**"
+          ],
+          "explanation": "原文直說不聽「血」，用複數指流人血的事。「計謀」點出人還可以拒絕加入的時刻。把上一句拒賄、下一句閉眼也讀進來，便知道他要拒絕的是甚麼。受傷的人來求助，豈能叫他住口？[1][2][3][4][6][21]"
+        },
+        {
+          "ref": "33:18",
+          "question": "秤上放着甚麼？",
+          "phrases": [
+            "**計量**的人在哪裡？",
+            "**秤重**的人在哪裏？",
+            "那稱**貢銀**的在哪裡？"
+          ],
+          "explanation": "數算甚麼？秤甚麼？原文頭兩問都沒說，要到第三問才說明數的是城樓。新譯本把一種很有可能的歷史處境放進第二問。試想，來秤貢銀的人也不再出現，城裏的人少了哪一種恐懼？[1][2][3][4][6][11][24][44]"
+        },
+        {
+          "ref": "33:21",
+          "question": "河流和耶和華有甚麼關係？",
+          "phrases": [
+            "**那裡**是江河寬廣之地",
+            "威嚴的**耶和華**對我們是寬闊的江河",
+            "威嚴的**耶和華**必作我們江河寬渠溢流之地"
+          ],
+          "explanation": "中文標準譯本讓我們先看耶和華所在的地方。和修叫我們從江河之寬看祂自己。原文「威嚴的」、「耶和華」、「為我們」和「地方」接連出現，要把哪幾個詞連起來讀並不容易。下一句卻肯定，威武的船隻過不來。[1][2][3][4][6][27]"
+        },
+        {
+          "ref": "33:23",
+          "question": "繩子在誰那邊鬆開了？",
+          "phrases": [
+            "**敵船的**繩索鬆開",
+            "**船上的**繩索鬆開",
+            "現在**你的**繩索雖然鬆開"
+          ],
+          "explanation": "第一譯看見上文過不來的敵船。和修讓船留在畫面裏，沒有說船主是誰。新譯本留住「你的」，又加上「現在」和「雖然」。先讀下去，留意這一譯給誰分了擄物。[1][2][3][4][6][28]"
+        },
+        {
+          "ref": "33:24",
+          "question": "沒有人再說「我病了」，接着一句怎樣讀？",
+          "phrases": [
+            "罪孽**必得赦免**",
+            "罪孽**都蒙赦免**",
+            "**因為**在其中居住的，罪孽必得赦免"
+          ],
+          "explanation": "原文把兩句並排，新譯本將後一句讀成前一句的理由。這裏說的是全城百姓的將來。把這個盼望倒過來，用一個人今天的病推斷他還沒有蒙赦免，就走得太遠了。[1][2][3][4][29][40]"
+        }
+      ],
+      "passage": "以賽亞書 33",
+      "focus": [
+        "33:8",
+        "33:11",
+        "33:15",
+        "33:18",
+        "33:21",
+        "33:23",
+        "33:24"
+      ],
+      "images": [
+        [
+          "isaiah-rigging.jpg",
+          "綠色船身上豎着一支紅白相間的桅杆，兩條細繩從桅頂斜伸向兩端，船上幾個人仰着頭。",
+          "帆船模型｜埃及底比斯，約主前 1981–1975 年",
+          "The Met · 20.3.4 · Rogers Fund and Edward S. Harkness Gift, 1920 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/577298",
+          "把照片放大，沿着左邊那條斜線看到桅頂，再順着右邊的細線下來。設想這兩邊的繩都鬆了，船上哪一部分最先失去支撐？這件木船模型出自埃及底比斯的一座墓，船身長 145 厘米。館方按古埃及人的喪葬禮儀解釋這個場面，船上的人在歸程啟航時升帆，原有的帆已經失去。這裏借模型看繩子怎樣牽着桅杆。賽 33:23 說的船是誰的，照片答不了。[2][28][50][51][52][53][54]"
+        ]
+      ],
+      "devotionalLength": 276,
+      "themes": [
+        "掩耳和聆聽",
+        "眼見君王",
+        "拒絕賄賂",
+        "帳幕與船",
+        "赦免和安居"
+      ],
+      "history": [
+        "亞述王與王下 18 的金銀，兩者未證背約者身分。底比斯帆船模型 The Met 20.3.4 看斜繩和桅杆，非戰船。"
+      ],
+      "arguments": [
+        "兩個你，三個現在。13、15 要聽和掩耳，15、17、20 他閉眼，你看王和城。",
+        "帳幕的繩不斷，船繩卻不能穩住桅杆，當中三稱耶和華。"
+      ],
+      "connections": [
+        "賽 24 詭詐，31 爐火，32 的耳目和安居，34 要人來聽，36 省過貢物。詩 15:1–5 與 14、16 兩個動詞，約 9:1–3。"
+      ],
+      "debates": [
+        "2 和 6 的字尾，背約者及城、見證、約章，誰的氣息，王的身分，敵船、猶大或軍旗，罪與病。"
+      ],
+      "applications": [
+        "有人出錢想排到前面。"
+      ],
+      "studyFocus": "20–24 節兩處繩子之間，重複的否定詞和威武。結尾為甚麼用在居民不用再說的那句話？",
+      "meditation": "13–15 分辨聆聽和參與，18、20 記得和注視。據 2、15、16 祈求。",
+      "faith": "拒賄是居民的樣式，拯救和赦罪出於主，不能用病判斷是否蒙赦免。",
+      "range": "33"
+    },
+    "30787": {
+      "id": 30787,
+      "book": "以賽亞書",
+      "day": 801,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "קַו，בַּקָּו",
+          "qaw，baqqāw",
+          "準繩，用準繩",
+          "賽 34:11、17",
+          "第 11 節這個單數名詞連着後面的「空虛」，第 17 節則加了介詞和冠詞，意思是「用那準繩」。頭一次，先知讓我們看見準繩拉在甚麼地方。第二次，請看看準繩在誰手上，又是替誰量地。[1][2][3][7][8][19][22][32]"
+        ],
+        [
+          "נָקָם",
+          "nāqām",
+          "報仇、施報",
+          "賽 34:8，35:4",
+          "兩處都是陽性單數名詞。34:8 說這是耶和華報仇的日子。35:4，同一個字緊挨着「要來」。再看跟它並排的「報應」，兩次原文卻用了不同的詞。兩段話聽起來很相似，這一回說話的人卻要把臉轉向那些心裏焦急的人。[1][2][3][4][5][6][7][8][18][24][30]"
+        ],
+        [
+          "חַזְּקוּ，חִזְקוּ",
+          "ḥazzəqû，ḥizqû",
+          "使強壯，要剛強",
+          "賽 35:3–4",
+          "兩個都是 חזק 的複數命令式。第 3 節用 Piel，後面有受詞，要使軟弱的手強壯。第 4 節用基本式（Qal），是請人轉告心裏焦急的那一句「要剛強」。讀到第二句的時候，還記得第一句吩咐我們做的事嗎？[4][5][6][7][8][23][24][33]"
+        ],
+        [
+          "עֹבֵר，יַעַבְרֶנּוּ",
+          "ʿōḇēr，yaʿaḇrennû",
+          "經過的人，從其上經過",
+          "賽 34:10，35:8",
+          "同是 עבר 的基本式。先是陽性單數分詞，前面有「沒有」，無人經過那地。後來是未完成式，有個指着那條路的詞尾，動詞後面才說明誰不得經過。第 9 節說到猛獸，《和合本修訂版》也用「經過」，原文另有「上去」的意思。另兩譯都保留了這一點。[1][2][3][4][5][6][7][8][26][27][34]"
+        ],
+        [
+          "גְּאוּלִים，פְדוּיֵי יְהוָה",
+          "gəʾûlîm，p̄əḏûyê YHWH",
+          "蒙救贖的人，耶和華贖回的人",
+          "賽 35:9–10",
+          "前後兩節用了不同的動詞，גאל 和 פדה，卻都用了複數的被動分詞。後一個還跟耶和華的名字連在一起。走路的是他們，歸回的是他們，能走這一趟，卻因為有人把他們贖回來了。[4][5][6][7][8][27][28][59][60]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書第 34 章",
+          "https://www.bible.com/zh-TW/bible/312/ISA.34.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書第 34 章",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書第 34 章",
+          "https://www.bible.com/zh-TW/bible/40/ISA.34.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜以賽亞書第 35 章",
+          "https://www.bible.com/zh-TW/bible/312/ISA.35.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書第 35 章",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書第 35 章",
+          "https://www.bible.com/zh-TW/bible/40/ISA.35.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜以賽亞書 33:8–9、22–23，34–35，36:20，含詞形標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，命令式、分詞及代名詞詞尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文詞形"
+        ],
+        [
+          "NET Bible｜Isaiah 34，尤其第 5、8、11、14、16、17 節的異文、動物、重複用語",
+          "https://www.biblegateway.com/passage/?search=Isaiah+34&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "NET Bible｜Isaiah 35，尤其第 3–4、8–10 節，焦急、聖路與歸回",
+          "https://www.biblegateway.com/passage/?search=Isaiah+35&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "John Skinner，The Book of the Prophet Isaiah, Chapters I–XXXIX｜第 34 章，列國、以東與波斯拉的祭物",
+          "https://biblehub.com/commentaries/cambridge/isaiah/34.htm",
+          "先知書註釋"
+        ],
+        [
+          "John Skinner，The Book of the Prophet Isaiah, Chapters I–XXXIX｜第 35 章，沙崙、曠野與歸回",
+          "https://biblehub.com/commentaries/cambridge/isaiah/35.htm",
+          "先知書註釋"
+        ],
+        [
+          "Bob Utley，The Study Bible Commentary Series｜Isaiah 34，第 5、11–17 節，以東、荒地與分地",
+          "https://study.bible.org/article/22270",
+          "福音派註釋"
+        ],
+        [
+          "Bob Utley，The Study Bible Commentary Series｜Isaiah 35，第 4–10 節，拯救、聖路與歸回",
+          "https://study.bible.org/article/22271",
+          "福音派註釋"
+        ],
+        [
+          "Patricia Tull，Commentary on Isaiah 35:4–7a｜開首三段，兩章的土地、身體與歸回",
+          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-23-2/commentary-on-isaiah-354-7a-4",
+          "Working Preacher 經文研究"
+        ],
+        [
+          "Antti Laato，Isaiah in Ancient, Medieval, and Modern Jewish Traditions（2020）｜The Oxford Handbook of Isaiah，作者稿第 27.5 節末，註 64–65，莉莉絲",
+          "https://research.abo.fi/ws/portalfiles/portal/27337334/Laato_IsaiahJewishTradition_HandbookIsaiah.pdf",
+          "猶太釋經史"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜34:5",
+          "https://tips.translation.bible/tip_verse/isa-345/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜34:8",
+          "https://tips.translation.bible/tip_verse/isa-348/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜34:11",
+          "https://tips.translation.bible/tip_verse/isa-3411/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜34:14",
+          "https://tips.translation.bible/tip_verse/isa-3414/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜34:16",
+          "https://tips.translation.bible/tip_verse/isa-3416/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜34:17",
+          "https://tips.translation.bible/tip_verse/isa-3417/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜35:3",
+          "https://tips.translation.bible/tip_verse/isa-353/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜35:4",
+          "https://tips.translation.bible/tip_verse/isa-354/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜35:7",
+          "https://tips.translation.bible/tip_verse/isa-357/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜35:8",
+          "https://tips.translation.bible/tip_verse/isa-358/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜35:9",
+          "https://tips.translation.bible/tip_verse/isa-359/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜35:10",
+          "https://tips.translation.bible/tip_verse/isa-3510/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָוָה，喝足、浸透，賽 34:5、7",
+          "https://biblehub.com/hebrew/7301.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָקָם，報仇、報復",
+          "https://biblehub.com/hebrew/5359.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רִיב，爭端、案件",
+          "https://biblehub.com/hebrew/7379.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קַו，準繩",
+          "https://biblehub.com/hebrew/6957.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָזַק，強壯、使強壯",
+          "https://biblehub.com/hebrew/2388.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָבַר，經過",
+          "https://biblehub.com/hebrew/5674.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָוֶה，住處，賽 34:13、35:7",
+          "https://biblehub.com/hebrew/5116.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אֱוִיל，愚昧",
+          "https://biblehub.com/hebrew/191.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜תָּעָה，走迷、遊蕩",
+          "https://biblehub.com/hebrew/8582.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָשַׁע，拯救",
+          "https://biblehub.com/hebrew/3467.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָשַׂג，追上、取得",
+          "https://biblehub.com/hebrew/5381.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜לִילִית，莉莉絲",
+          "https://biblehub.com/hebrew/3917.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 33:8–9、20–24，大路、沙崙與拯救我們",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 36:13–20，亞述將軍的話",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜彌迦書 2:1–5，田地與抽籤拉繩",
+          "https://www.bible.com/zh-TW/bible/2625/MIC.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜彌迦書 2:5，繩和籤",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mic.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 1:1–2，地起初的光景",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜創世記 1:2，空虛混沌",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Gen.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜馬太福音 11:2–6，耶穌給約翰的回話",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 61:1，報好信息給貧窮的人",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.61.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "NET Bible｜Matthew 11:4–5，答話中幾段以賽亞書的回聲",
+          "https://www.biblegateway.com/passage/?search=Matthew+11&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "SBL Greek New Testament｜馬太福音 11:4–5，所聽見、所看見的事",
+          "https://biblehub.com/sbl/matthew/11.htm",
+          "希臘文底本"
+        ],
+        [
+          "和合本修訂版・神版｜希伯來書 12:12–13，手、膝與腳下的路",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "NET Bible｜Hebrews 12:12–13，兩節引用的經文",
+          "https://www.biblegateway.com/passage/?search=Hebrews+12&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "SBL Greek New Testament｜希伯來書 12:12–13，手、膝與腳",
+          "https://biblehub.com/sbl/hebrews/12.htm",
+          "希臘文底本"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Stag figure，59.14，年代、材質、署名及公有領域標示",
+          "https://www.metmuseum.org/art/collection/search/324828",
+          "館藏原頁"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access，公有領域藏品圖像按 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像使用條款"
+        ],
+        [
+          "The Metropolitan Museum of Art｜59.14，ME59_14.jpg",
+          "https://images.metmuseum.org/CRDImages/an/web-large/ME59_14.jpg",
+          "館方原圖"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָנַן，歡呼，賽 35:2、6",
+          "https://biblehub.com/hebrew/7442.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רִנָּה，歡呼聲，賽 35:10",
+          "https://biblehub.com/hebrew/7440.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜גָּאַל，救贖",
+          "https://biblehub.com/hebrew/1350.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּדָה，贖回",
+          "https://biblehub.com/hebrew/6299.htm",
+          "希伯來文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "34:5",
+          "question": "刀在天上怎樣了？",
+          "phrases": [
+            "已經**喝足了**",
+            "將要**顯現**",
+            "已經**喝足了**"
+          ],
+          "explanation": "《和合本修訂版》正文按死海古卷翻譯，旁註保留馬索拉文本「已經喝足」。רִוְּתָה（riwwəṯāh）指喝夠、浸透。讀到第 7 節，《中文標準譯本》和《新譯本》又說「喝足」。原文用了同一個動詞，先是天上的刀，這一回是地喝足了血。[1][2][3][7][9][17][29]"
+        },
+        {
+          "ref": "34:8",
+          "question": "錫安有甚麼事？",
+          "phrases": [
+            "為錫安的**爭訟**",
+            "為錫安**伸冤**",
+            "為錫安的**案件**"
+          ],
+          "explanation": "רִיב（rîḇ）可以指爭端，也可以指案件。有人從這裏讀到以東跟錫安為敵。《和合本修訂版》把上主要為錫安做的事譯了出來。讀過這一句，到下一章再聽見「施報」，就知道為甚麼這話能叫受屈的人得安慰。[1][2][3][5][7][9][18][31]"
+        },
+        {
+          "ref": "34:14",
+          "question": "誰在那裏找到歇息的地方？",
+          "phrases": [
+            "**夜行動物**",
+            "**莉莉絲**",
+            "**夜間的怪物**"
+          ],
+          "explanation": "לִילִית（lîlîṯ）在這裏是陰性單數名詞。《和合本修訂版》照聲音譯出來。有人從前後的走獸、飛鳥想到夜間出沒的動物。也有學者把它跟阿卡德語 lilītu 相連，古人用這個名稱說一種女鬼。用的是哪一幅圖畫，今天仍有爭論。後世給莉莉絲添上的身世，經文沒有提及。[1][2][3][7][9][16][20][40]"
+        },
+        {
+          "ref": "34:16",
+          "question": "是誰的口？",
+          "phrases": [
+            "**耶和華的口**",
+            "藉着**我的口**",
+            "因為**他的口**"
+          ],
+          "explanation": "馬索拉文本在這裏很難讀。「我的口」之後緊接一個「他」。《和合本修訂版》譯出上主藉人說話的意思，《新譯本》旁註交代正文的「他的口」參照死海古卷等譯出。再聽下一句，三譯都指向同一位，聚集牠們的是「他的靈」。[1][2][3][7][9][21]"
+        },
+        {
+          "ref": "35:4",
+          "question": "甚麼要來？誰要來？",
+          "phrases": [
+            "他的**報復**將到",
+            "要來**施報**",
+            "他要來**報仇**"
+          ],
+          "explanation": "יָבוֹא（yāḇôʾ），「要來」，這一句用了兩次。《中文標準譯本》先讓人聽到報復將到。《和合本修訂版》和《新譯本》先讓人看見神來施報。讀到第二次，原文還有一個「他」字。三譯都讓焦急的人聽見，祂自己要來救他們。[4][5][6][7][10][24][30]"
+        },
+        {
+          "ref": "35:8",
+          "question": "愚昧的人走上了這條路嗎？",
+          "phrases": [
+            "不會在其上**徘徊**",
+            "也不會**迷路**",
+            "不會在路上**留連**"
+          ],
+          "explanation": "末句的 יִתְעוּ（yiṯʿû）有走迷、遊蕩的意思。《和合本修訂版》讀來，連愚昧的人上了路也不致走失。另兩譯讀來，路上不見愚昧的人遊蕩。第 8 節這句很難翻譯。第 9 節倒有一個明明白白的稱呼，告訴我們路上走的是甚麼人。[4][5][6][7][10][26][36][37]"
+        },
+        {
+          "ref": "35:10",
+          "question": "喜樂和人，誰追上誰？",
+          "phrases": [
+            "歡喜快樂要**追隨**他們",
+            "他們必**得着**歡喜快樂",
+            "他們必**得著**歡喜和快樂"
+          ],
+          "explanation": "יַשִּׂיגוּ（yaśśîḡû）可以指追上，也可以指取得。原文先寫歡喜快樂，才寫這個複數動詞。《中文標準譯本》讓人想像，歡喜快樂一路追着他們。這樣讀，跟下一句剛好湊成一對，一邊在追，一邊在逃。[4][5][6][7][10][28][39]"
+        }
+      ],
+      "passage": "以賽亞書 34–35",
+      "focus": [
+        "34:5",
+        "34:8",
+        "34:14",
+        "34:16",
+        "35:4",
+        "35:8",
+        "35:10"
+      ],
+      "images": [
+        [
+          "isaiah-stag.jpg",
+          "一頭朝左站立的雄鹿，四腳着地，一雙分出許多枝椏的鹿角，高度超過鹿身。",
+          "青銅雄鹿像｜伊朗西北部裏海地區，約主前一千紀初",
+          "The Met · 59.14 · Gift of Norbert Schimmel, 1959 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/324828",
+          "這頭青銅鹿連角在內只有 10.2 厘米高。看看牠的四隻腳，穩穩地站在地上。讀賽 35:6，先知借鹿來形容一個人，偏偏挑了雙腳離地的一刻。試把他做的動作讀出來。這件伊朗的鹿像讓我們看看鹿的身姿，不能用來認定經文所指的鹿種。[4][5][6][54][55][56]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "為錫安伸冤",
+        "分給走獸的地",
+        "焦急和剛強",
+        "聖路",
+        "沙漠和舌頭歡呼"
+      ],
+      "history": [
+        "以東波斯拉，提及古代近東對夜間怪物的想像。流散歸回未明示起點。伊朗西北青銅鹿 The Met 59.14。"
+      ],
+      "arguments": [
+        "以東無人過，卻兩度拉繩、得地、居住。野狗的住處與野狗躺臥處。",
+        "報仇出自誰，誰來拯救，誰走聖路，誰在逃跑。"
+      ],
+      "connections": [
+        "創 1:2，彌 2:1–5 籤相同、繩不同，賽 33、36 誰能救。太 11:2–6 看見及行走，來 12:12–13 上路的腳。"
+      ],
+      "debates": [
+        "刀顯現或喝足，莉莉絲與動物，口的所屬，書卷未指名。路上不見愚人徘徊或不致迷路，追隨或得着。"
+      ],
+      "applications": [
+        "散會後還能自行決定何時離開。"
+      ],
+      "studyFocus": "34:1 全地要聽。35:2、6、10 歡呼的動詞和同根名詞，土地、舌頭和人群的聲音。",
+      "meditation": "34:10–17 世代荒廢與世代住下，35:3–4 誰要做甚麼，抄下要轉告的全句。",
+      "faith": "詩歌沒有授權人報仇。既不從伴侶推人人成婚，亦不以行動能力或智力判斷誰能蒙救贖。",
+      "range": "34、35"
     }
   },
   "canonical": {
