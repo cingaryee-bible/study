@@ -24,7 +24,7 @@
     ],
     [
       366,
-      445
+      455
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      445
+      455
     ]
   ],
   "pendingFullText": [
     [
-      446,
+      456,
       730
     ]
   ],
   "next": {
-    "day": 446,
-    "id": 10440,
-    "book": "馬太福音",
-    "range": "13:44–58"
+    "day": 456,
+    "id": 10450,
+    "book": "撒母耳記上",
+    "range": "22"
   },
   "queue": [
-    [
-      446,
-      455
-    ],
     [
       456,
       465
@@ -13491,6 +13487,300 @@
           "447 約翰、448–449 換卷、455–456 的兩位祭司、730 何 6、740–742 約拿。"
         ]
       }
+    },
+    {
+      "range": [
+        446,
+        455
+      ],
+      "date": "2026-12-30",
+      "theme": "認出眼前的人，手中的權柄怎樣用？",
+      "base": "6b9d8f1055c46803a0b97608b3305ba5d6bc6b8e",
+      "build": "c5f0a84b0974ee4c",
+      "entries": [
+        {
+          "day": 446,
+          "id": 10440,
+          "book": "馬太福音",
+          "range": "13:44–58",
+          "passage": "馬太福音 13:44–58",
+          "revision": 5,
+          "fingerprint": "e3654fcb589732280ba09004063a5b394dd4fc5eca94a0777ebac1da8b18331e",
+          "minutes": 20,
+          "focus": "找到寶貝的人歡喜，知道耶穌一家的人卻厭棄祂。",
+          "reading": "門徒簡答、鄉親反問、家主的庫。",
+          "observation": "聽見兩次這一切，找出誰本來就在尋找。",
+          "meditation": "從木匠的兒子到歡喜變賣。",
+          "religion": "金錠殘件只供大小對照。",
+          "comparison": [
+            "13:44",
+            "13:51",
+            "13:55",
+            "13:57"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 295,
+          "example": "熟讀經文和夜裏背誦",
+          "response": "重讀兩個比喻找一個字",
+          "open": [],
+          "acceptedBuild": "c5f0a84b0974ee4c"
+        },
+        {
+          "day": 447,
+          "id": 10441,
+          "book": "馬太福音",
+          "range": "14:1–12",
+          "passage": "馬太福音 14:1–12",
+          "revision": 5,
+          "fingerprint": "3d491c25e8b88e3bb9190099ae0e097158344c3c7077dfd86edcae57927ecf27",
+          "minutes": 20,
+          "focus": "王從席間差人，門徒來領老師安葬。",
+          "reading": "第 9 至 12 節的命令和自願前來。",
+          "observation": "首尾聽見消息，往事在中間。",
+          "meditation": "門徒做最後能做的事。",
+          "religion": "羅馬臥榻非希律遺物。",
+          "comparison": [
+            "14:3",
+            "14:4",
+            "14:5",
+            "14:9"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 295,
+          "example": "訃聞的流傳",
+          "response": "保護喪家意願及私隱",
+          "open": [],
+          "acceptedBuild": "c5f0a84b0974ee4c"
+        },
+        {
+          "day": 448,
+          "id": 10442,
+          "book": "馬太福音",
+          "range": "14:13–36",
+          "passage": "馬太福音 14:13–36",
+          "revision": 5,
+          "fingerprint": "5565dcba2e1fcea62f94e4efa959d4452af40179c11533ac7de15baa5e869c6f",
+          "minutes": 25,
+          "focus": "從門徒手中分餅到彼得被拉住，風止前已有回應。",
+          "reading": "醫治前後兩端，對照餅和手。重啟撒上並預約 493。",
+          "observation": "先後遣散，呼救和敬拜的順序。",
+          "meditation": "會照顧人的也會怕。",
+          "religion": "版畫的孩子見約 6。",
+          "comparison": [
+            "14:16",
+            "14:19",
+            "14:24",
+            "14:31"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 271,
+          "example": "大雨中迷路等人來接",
+          "response": "請人分擔一步",
+          "open": [],
+          "acceptedBuild": "c5f0a84b0974ee4c"
+        },
+        {
+          "day": 449,
+          "id": 10443,
+          "book": "撒母耳記上",
+          "range": "16",
+          "passage": "撒母耳記上 16",
+          "revision": 5,
+          "fingerprint": "3119c254ea8d9d8dc54d6d22471262fe099b9672c55ffa4d668062bfd17a7969",
+          "minutes": 25,
+          "focus": "上帝看中一人，先知和王各自找他。",
+          "reading": "兩次離開的主語。重接導論、431 和 448。",
+          "observation": "看中、找、曾見。",
+          "meditation": "第 11 節問誰尚在外面。",
+          "religion": "銀盤與母牛、角。",
+          "comparison": [
+            "16:1",
+            "16:12",
+            "16:13",
+            "16:14"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 271,
+          "example": "提名同工未認識台下的人",
+          "response": "認識未記得名字的肢體",
+          "open": [],
+          "acceptedBuild": "c5f0a84b0974ee4c"
+        },
+        {
+          "day": 450,
+          "id": 10444,
+          "book": "撒母耳記上",
+          "range": "17:1–30",
+          "passage": "撒母耳記上 17:1–30",
+          "revision": 5,
+          "fingerprint": "64c01b0fe106d09dd529dec3ba040a4693d538785090a1efaf4206ab13e73784",
+          "minutes": 25,
+          "focus": "父親的託付和哥哥的指控，讀者有兩次看守的線索。",
+          "reading": "從誰來出戰讀到羊交給誰。",
+          "observation": "歌利亞和大衛怎樣稱呼軍隊。",
+          "meditation": "分開疲憊和指控。",
+          "religion": "銀盤刻下一日的會面。",
+          "comparison": [
+            "17:4",
+            "17:18",
+            "17:25",
+            "17:28"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 296,
+          "example": "照顧長輩時看不見的家務",
+          "response": "在家庭分工表列需要",
+          "open": [],
+          "acceptedBuild": "c5f0a84b0974ee4c"
+        },
+        {
+          "day": 451,
+          "id": 10445,
+          "book": "撒母耳記上",
+          "range": "17:31–58",
+          "passage": "撒母耳記上 17:31–58",
+          "revision": 5,
+          "fingerprint": "70e389c8233af53c43e805c5776ed6cfc77aad22f83684d8e8d8121751564b49",
+          "minutes": 25,
+          "focus": "刀最後到了誰手裏，回應第 47 節的宣告。",
+          "reading": "第 45–51 節武器和主語，兩份名單另收。",
+          "observation": "救羊和蒙救，兩群聽眾。",
+          "meditation": "容許辛勞和感謝同在。",
+          "religion": "非利士戰士詛咒另註，法國彩飾。",
+          "comparison": [
+            "17:37",
+            "17:39",
+            "17:47"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 285,
+          "example": "回想多次嘗試與受助",
+          "response": "兩行記下努力和所領受的幫助",
+          "open": [],
+          "acceptedBuild": "c5f0a84b0974ee4c"
+        },
+        {
+          "day": 452,
+          "id": 10446,
+          "book": "撒母耳記上",
+          "range": "18",
+          "passage": "撒母耳記上 18",
+          "revision": 5,
+          "fingerprint": "63f03e9add96cff11aefedc995fe041611265773aeef5f6c6c44272606b61340",
+          "minutes": 25,
+          "focus": "王子給武器，王計算失去的權力，甚至以婚事傷人。",
+          "reading": "誰給了甚麼，給的用意不同。",
+          "observation": "功勞和王國，留意誰先提起。",
+          "meditation": "不預設約拿單聽歌才送禮。",
+          "religion": "琴和槍的版畫。",
+          "comparison": [
+            "18:8",
+            "18:10",
+            "18:14",
+            "18:25"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 278,
+          "example": "同行得獎仍介紹展覽",
+          "response": "分享合適機會",
+          "open": [],
+          "acceptedBuild": "c5f0a84b0974ee4c"
+        },
+        {
+          "day": 453,
+          "id": 10447,
+          "book": "撒母耳記上",
+          "range": "19",
+          "passage": "撒母耳記上 19",
+          "revision": 5,
+          "fingerprint": "155077ea17475e8be7197d5082061e37109f63c63fe0531771912b56ddd1cc77",
+          "minutes": 25,
+          "focus": "承諾不能代替保護，受感阻止追捕不等於悔改。",
+          "reading": "約拿單帶人回去，追捕者不能帶回。",
+          "observation": "兩個明天、三批使者和王。",
+          "meditation": "先前的誓言和牆上的槍。",
+          "religion": "神像無救人能力，長衣只比織物。",
+          "comparison": [
+            "19:5",
+            "19:13",
+            "19:17",
+            "19:20"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 286,
+          "example": "朋友選擇不出席重聚",
+          "response": "減少公開私隱",
+          "open": [],
+          "acceptedBuild": "c5f0a84b0974ee4c"
+        },
+        {
+          "day": 454,
+          "id": 10448,
+          "book": "撒母耳記上",
+          "range": "20",
+          "passage": "撒母耳記上 20",
+          "revision": 5,
+          "fingerprint": "02cb078385541bcd010f3d72f926d16a74dadf75ed196e94bcd37b4649bfdf87",
+          "minutes": 30,
+          "focus": "從試探王的用意到以平安相送，約延及兩家。",
+          "reading": "箭已傳訊仍相見，第 13、21、42 節平安。",
+          "observation": "大衛的問句成了約拿單的問題。",
+          "meditation": "最後的見面和未來後裔。",
+          "religion": "古亞述泥版對照傳訊。",
+          "comparison": [
+            "20:5",
+            "20:8",
+            "20:25",
+            "20:41"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 265,
+          "example": "朋友分開後仍有承諾",
+          "response": "落實履約日子",
+          "open": [],
+          "acceptedBuild": "c5f0a84b0974ee4c"
+        },
+        {
+          "day": 455,
+          "id": 10449,
+          "book": "撒母耳記上",
+          "range": "21",
+          "passage": "撒母耳記上 21",
+          "revision": 5,
+          "fingerprint": "562db06f161f9c3b6a7f7721b6e81e50e1f4d570ae79ce295babe08248db3c28",
+          "minutes": 20,
+          "focus": "亞希米勒懼怕來客，大衛在迦特懼怕人認出他。",
+          "reading": "重寫挪伯、迦特和多益。福音書整段細解另收。",
+          "observation": "兩次你手中，誰在場。",
+          "meditation": "從僅有的食物和責任出發。",
+          "religion": "荷蘭供餅桌版畫非挪伯實景。",
+          "comparison": [
+            "21:5",
+            "21:6",
+            "21:7",
+            "21:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 294,
+          "example": "預留飯和臨時需要",
+          "response": "留下一餐的預算",
+          "open": [],
+          "acceptedBuild": "c5f0a84b0974ee4c"
+        }
+      ],
+      "translationGroups": 39,
+      "phraseChecks": 117,
+      "sourceCount": 212,
+      "checks": {
+        "scope": "馬可、約翰和約瑟夫，撒上 16–21 與歷代志家譜、歌利亞、婚事、詩題及希臘短本。",
+        "reader": "兩入口 320、390，核對章節、三譯、圖、註號、手帳和進度。固定兩卷停服重開。",
+        "readingTime": "估 20–30 分，454 可於第 23 節稍停，455 把供餅的福音書細解另收。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "挪伯 456，樂師 483，米非波設 487，太 15 於 493 重返，518、554、565 再查兩份家譜與戰士名錄，詩題 666、1100、1102。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -13500,7 +13790,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 446–730 日全文及主題覆核",
+      "第 456–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -14900,12 +15190,12 @@
     "fullTextRead": [
       [
         366,
-        445
+        455
       ]
     ],
     "pending": [
       [
-        446,
+        456,
         730
       ]
     ],
@@ -14941,7 +15231,6 @@
       ]
     ],
     "turnsToCheck": [
-      449,
       466,
       477,
       493,

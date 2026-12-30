@@ -94,4 +94,10 @@ if(reviewed>=445){
  assert.throws(()=>check(year[442],'先讀王上 10:1–9。'),/Day 443 /)
  check(year[442],'第 41、42、49 節。')
 }
+if(reviewed>=455){
+ assert.throws(()=>check(year[445],'重讀太 6:19–21。'),/Day 446 /)
+ assert.throws(()=>check(year[449],'第 32 節是誰開口？'),/Day 450 /)
+ assert.throws(()=>check(year[450],'第 25 節提過甚麼？'),/Day 451 /)
+ check(year[450],'第 35 和 37 節。')
+}
 console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')
