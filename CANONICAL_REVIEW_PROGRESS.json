@@ -24,7 +24,7 @@
     ],
     [
       366,
-      694
+      703
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      694
+      703
     ]
   ],
   "pendingFullText": [
     [
-      695,
+      704,
       730
     ]
   ],
   "next": {
-    "day": 695,
-    "id": 20683,
+    "day": 704,
+    "id": 10691,
     "book": "列王紀下",
-    "range": "全卷"
+    "range": "9"
   },
   "queue": [
-    [
-      695,
-      703
-    ],
     [
       704,
       712
@@ -20805,6 +20801,290 @@
           "羅 11、路 17、林前 15、王下 1。"
         ]
       }
+    },
+    {
+      "range": [
+        695,
+        703
+      ],
+      "date": "2026-12-30",
+      "theme": "誰派人，誰能如實把話帶回來？",
+      "base": "63b5f671ad7ca1ff3813b6e7c2ea2f9db2f7c663",
+      "build": "cb4209a2f5fd2f6f",
+      "entries": [
+        {
+          "day": 695,
+          "id": 20683,
+          "book": "列王紀下",
+          "range": "全卷",
+          "passage": "列王紀下 1:1–3",
+          "revision": 5,
+          "fingerprint": "c877436c7db48ce0a1de09f830a88e775cd64ca2f999b39aafb0cf550a86828f",
+          "minutes": 18,
+          "focus": "誰派人，誰收信？",
+          "reading": "辨認兩座王城和三把聲音。",
+          "observation": "哪一班人出門",
+          "meditation": "出門者的任務",
+          "religion": "青銅斧刃在 701 回看。",
+          "comparison": [
+            "1:3"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 268,
+          "example": "手帳中的一程",
+          "response": "記一位傳話者",
+          "open": [],
+          "acceptedBuild": "cb4209a2f5fd2f6f"
+        },
+        {
+          "day": 696,
+          "id": 10683,
+          "book": "列王紀下",
+          "range": "1",
+          "passage": "列王紀下 1",
+          "revision": 5,
+          "fingerprint": "33d7fac28250ed799c9b1dbd13d3f9d14665e88d8fe1d78785f4739fc2004ca5",
+          "minutes": 28,
+          "focus": "由命令到求情。",
+          "reading": "以利亞下山，王下不了床。",
+          "observation": "誰下來、火從哪裏來",
+          "meditation": "自己與五十人",
+          "religion": "以革倫敬拜說明前移。",
+          "comparison": [
+            "1:6",
+            "1:9",
+            "1:12",
+            "1:13",
+            "1:17"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 282,
+          "example": "散會後搬鋼琴",
+          "response": "點算需要協助的人手",
+          "open": [],
+          "acceptedBuild": "cb4209a2f5fd2f6f"
+        },
+        {
+          "day": 697,
+          "id": 10684,
+          "book": "列王紀下",
+          "range": "2",
+          "passage": "列王紀下 2",
+          "revision": 5,
+          "fingerprint": "d64bf0bccbcf8733b7dd278ebff5b7be3fe61bc0db259943a5ea62612fd6f313",
+          "minutes": 31,
+          "focus": "分開與承繼。",
+          "reading": "看見的記號和不同禱告。",
+          "observation": "誰拿衣服、誰看見",
+          "meditation": "老師離去、孩子受傷",
+          "religion": "銅雕的車與旋風分讀。",
+          "comparison": [
+            "2:9",
+            "2:11",
+            "2:14",
+            "2:15",
+            "2:19",
+            "2:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "曾經同行的人",
+          "response": "河畔一問",
+          "open": [],
+          "acceptedBuild": "cb4209a2f5fd2f6f"
+        },
+        {
+          "day": 698,
+          "id": 10685,
+          "book": "列王紀下",
+          "range": "3",
+          "passage": "列王紀下 3",
+          "revision": 5,
+          "fingerprint": "aaeed1ea60a00f512e5ad9204c5247215019141e70aa3e633abdae2ccadf2d31",
+          "minutes": 31,
+          "focus": "得水的人成了堵泉的人。",
+          "reading": "預告、命令和怒氣所向。",
+          "observation": "代詞和交付",
+          "meditation": "水色與猜測",
+          "religion": "米沙的基抹及王室的巴力按信仰處境介紹。",
+          "comparison": [
+            "3:4",
+            "3:11",
+            "3:16",
+            "3:19",
+            "3:25",
+            "3:27"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 252,
+          "example": "結算漏了誰的成本",
+          "response": "共同負擔開支",
+          "open": [],
+          "acceptedBuild": "cb4209a2f5fd2f6f"
+        },
+        {
+          "day": 699,
+          "id": 10686,
+          "book": "列王紀下",
+          "range": "4",
+          "passage": "列王紀下 4",
+          "revision": 5,
+          "fingerprint": "835f60ed84f44da6b6af3086c17d2f93886a54df2f840b90a894293543babc9b",
+          "minutes": 40,
+          "focus": "兩位母親和三次關門。",
+          "reading": "祈求和沉默。",
+          "observation": "關門、床、抱孩子",
+          "meditation": "重提未求的恩典",
+          "religion": "玻璃小油瓶僅供觀察。",
+          "comparison": [
+            "4:7",
+            "4:23",
+            "4:26",
+            "4:27",
+            "4:35",
+            "4:39",
+            "4:44"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 255,
+          "example": "開放家中的床",
+          "response": "另備場地",
+          "open": [],
+          "acceptedBuild": "cb4209a2f5fd2f6f"
+        },
+        {
+          "day": 700,
+          "id": 10687,
+          "book": "列王紀下",
+          "range": "5",
+          "passage": "列王紀下 5",
+          "revision": 5,
+          "fingerprint": "1bb23f84e44b537a9ec161e7071f095265609f4a4510ff85325279d965c91619",
+          "minutes": 31,
+          "focus": "誰受差遣？",
+          "reading": "追趕的人和下車的人。",
+          "observation": "誰在面前站立",
+          "meditation": "兩個誓言的效果",
+          "religion": "臨門的身分及叩拜處境。",
+          "comparison": [
+            "5:1",
+            "5:2",
+            "5:13",
+            "5:14",
+            "5:17",
+            "5:18",
+            "5:26"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 289,
+          "example": "受助和回禮",
+          "response": "感謝而不計算",
+          "open": [],
+          "acceptedBuild": "cb4209a2f5fd2f6f"
+        },
+        {
+          "day": 701,
+          "id": 10688,
+          "book": "列王紀下",
+          "range": "6",
+          "passage": "列王紀下 6",
+          "revision": 7,
+          "fingerprint": "f76886400d441477b2ce5c7fdfa48126e6d6d876cc6c4fd9e4ea97f0a8ab0988",
+          "minutes": 34,
+          "focus": "開眼、吃飯與呼救。",
+          "reading": "由城外進城到受困。",
+          "observation": "三次求救，兩次開眼",
+          "meditation": "出手救助和筵席",
+          "religion": "導論斧刃重看。",
+          "comparison": [
+            "6:5",
+            "6:17",
+            "6:22",
+            "6:23",
+            "6:25",
+            "6:33"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 261,
+          "example": "為戰區雙方祈求",
+          "response": "為被俘的人禱告",
+          "open": [],
+          "acceptedBuild": "cb4209a2f5fd2f6f"
+        },
+        {
+          "day": 702,
+          "id": 10689,
+          "book": "列王紀下",
+          "range": "7",
+          "passage": "列王紀下 7",
+          "revision": 5,
+          "fingerprint": "f3d31b26a681610401b04e456aec6b2e297f7fea44f23fe7cd44c8268ffc04f8",
+          "minutes": 29,
+          "focus": "同一個黃昏，誰在逃命？",
+          "reading": "誰可以知道聲音的來源？",
+          "observation": "黃昏與腳步",
+          "meditation": "兩種推斷和報信",
+          "religion": "埃及糧倉模型示帳目。",
+          "comparison": [
+            "7:1",
+            "7:2",
+            "7:4",
+            "7:9",
+            "7:13",
+            "7:17"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 264,
+          "example": "照顧服務名額",
+          "response": "交代申請期限",
+          "open": [],
+          "acceptedBuild": "cb4209a2f5fd2f6f"
+        },
+        {
+          "day": 703,
+          "id": 10690,
+          "book": "列王紀下",
+          "range": "8",
+          "passage": "列王紀下 8",
+          "revision": 5,
+          "fingerprint": "e4056689ed51cf3181dcd8794fe23119787232af4ca5ae672c803b90a0ff69a7",
+          "minutes": 32,
+          "focus": "兩宗大事和兩個病人。",
+          "reading": "王要聽的事與先知為之哭泣的事。",
+          "observation": "誰向誰求證",
+          "meditation": "收成及戰爭的代價",
+          "religion": "以利沙版畫與敘述者分讀。",
+          "comparison": [
+            "8:1",
+            "8:6",
+            "8:10",
+            "8:11",
+            "8:15",
+            "8:16",
+            "8:26"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "離家七年的生計",
+          "response": "記念持續的需要",
+          "open": [],
+          "acceptedBuild": "cb4209a2f5fd2f6f"
+        }
+      ],
+      "translationGroups": 51,
+      "phraseChecks": 153,
+      "sourceCount": 196,
+      "checks": {
+        "scope": "三譯、OSHB、Swete、代下、福音書希臘文、NET、Hayes、Reid、Irwin 檢索、米沙碑、Sprinkle、Nam、Koenig、Konkel、Wafawanaka 摘要與館藏。",
+        "reader": "696 鋼琴替換物流。697–699、703 事先提示，699 可分段。",
+        "readingTime": "估 18–40 分，異讀和延伸合讀收合。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "Irwin PDF 及 Wafawanaka 期刊直連受限，館頁限流。",
+          "代下 21–22、路 4、9，約 6、徒 1、王下 25。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -20814,7 +21094,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 695–730 日全文及主題覆核",
+      "第 704–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -22214,12 +22494,12 @@
     "fullTextRead": [
       [
         366,
-        694
+        703
       ]
     ],
     "pending": [
       [
-        695,
+        704,
         730
       ]
     ],
@@ -22255,7 +22535,6 @@
       ]
     ],
     "turnsToCheck": [
-      695,
       713,
       724
     ],
