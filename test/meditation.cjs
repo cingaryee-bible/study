@@ -24,15 +24,20 @@ function check(a,q){
    assert.ok(allowed.some(([p,rs])=>path===p&&rs.some(([l,h])=>l<=a&&a<=b&&b<=h)),why+' ('+path+' '+part+')')
   }
  }
- // 第七章 and 第 7 章 can hide the same dependency without a verse number.
- for(const [,part] of q.matchAll(/第\s*([零〇一二三四五六七八九十百兩\d]+)\s*章/g)){
+ // Resolve every chapter, including contracted ranges such as 第五至七章.
+ function ordinal(part){
   const digits='零一二三四五六七八九'
   let total=0,unit=0
   for(const c of part){
    if(c==='百'||c==='十'){total+=(unit||1)*(c==='百'?100:10);unit=0}
    else unit=unit*10+(c==='〇'?0:c==='兩'?2:digits.includes(c)?digits.indexOf(c):Number(c))
   }
-  assert(allowed.some(([p])=>p===book[a.book]+'/'+(total+unit)),why+' (章 '+part+')')
+  return total+unit
+ }
+ for(const [,first,last=first] of q.matchAll(/第\s*([零〇一二三四五六七八九十百兩\d]+)(?:\s*[至到–－-]\s*第?\s*([零〇一二三四五六七八九十百兩\d]+))?\s*章/g)){
+  const lo=ordinal(first),hi=ordinal(last)
+  assert(hi>=lo&&hi-lo<allowed.length,why+' (章 '+first+'–'+last+')')
+  for(let n=lo;n<=hi;n++)assert(allowed.some(([p])=>p===book[a.book]+'/'+n),why+' (章 '+n+')')
  }
  let target=book[a.book]
  for(const [,name,ch,part] of q.matchAll(ref)){
@@ -40,8 +45,8 @@ function check(a,q){
   verify(target+'/'+ch,part)
  }
  if(allowed.length===1){
-  for(const [,part] of q.matchAll(/第\s*([0-9、–－和及至到與 -]+)\s*節/g))
-   verify(allowed[0][0],part.replace(/ /g,'').replace(/[和及與]/g,'、').replace(/[至到]/g,'–'))
+  for(const [,part] of q.matchAll(/第\s*(\d+(?:\s*[、–－和及至到與-]\s*第?\s*\d+)*)\s*節/g))
+   verify(allowed[0][0],part.replace(/[\s第]/g,'').replace(/[和及與]/g,'、').replace(/[至到]/g,'–'))
  }
 }
 assert(reviewed>=365)
@@ -65,5 +70,12 @@ if(reviewed>=404){
  assert.throws(()=>check(year[400],'第 13 節才揭露甚麼？'),/Day 401 /)
  assert.throws(()=>check(year[403],'詩 91:15 說甚麼？'),/Day 404 /)
  check(year[403],'比較第 6 和 11 節。')
+}
+if(reviewed>=415){
+ assert.throws(()=>check(year[410],'第 8 和第 32 節都說天父知道。'),/Day 411 /)
+ assert.throws(()=>check(year[413],'從第五至七章選一句。'),/Day 414 /)
+ assert.throws(()=>check(year[414],'讀 7:12。'),/Day 415 /)
+ check(year[410],'第 31 和第 32 節。')
+ check(year[414],'讀 7:21–29。')
 }
 console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')
