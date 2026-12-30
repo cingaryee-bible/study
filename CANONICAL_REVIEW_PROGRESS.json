@@ -24,7 +24,7 @@
     ],
     [
       366,
-      655
+      665
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      655
+      665
     ]
   ],
   "pendingFullText": [
     [
-      656,
+      666,
       730
     ]
   ],
   "next": {
-    "day": 656,
-    "id": 10644,
-    "book": "約伯記",
-    "range": "11"
+    "day": 666,
+    "id": 10654,
+    "book": "詩篇",
+    "range": "34"
   },
   "queue": [
-    [
-      656,
-      665
-    ],
     [
       666,
       675
@@ -19580,6 +19576,305 @@
           "伯 11–42、詩 39、73、王下 1 待依次覆核。"
         ]
       }
+    },
+    {
+      "range": [
+        656,
+        665
+      ],
+      "date": "2026-12-30",
+      "theme": "誰可以替約伯說話？",
+      "base": "a505c4bf03bb264f0ef4562f74846dc3573a5329",
+      "build": "7f2d7ea00fef5534",
+      "entries": [
+        {
+          "day": 656,
+          "id": 10644,
+          "book": "約伯記",
+          "range": "11",
+          "passage": "約伯記 11",
+          "revision": 5,
+          "fingerprint": "5b2a68005a34827c8daf31e00726b1d082f6cb54aa1eed06d469403371251842",
+          "minutes": 27,
+          "focus": "瑣法的願望怎樣成了罪名。",
+          "reading": "兩個指望夾着一夜安睡。",
+          "observation": "轉述和願望與舉手",
+          "meditation": "安穩不能判斷誰有罪",
+          "religion": "布萊克手指分辨單人發言。",
+          "comparison": [
+            "11:5",
+            "11:6",
+            "11:10",
+            "11:18"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "飯後誰最後離開廚房",
+          "response": "接手家務也收拾",
+          "open": [],
+          "acceptedBuild": "7f2d7ea00fef5534"
+        },
+        {
+          "day": 657,
+          "id": 10645,
+          "book": "約伯記",
+          "range": "12",
+          "passage": "約伯記 12",
+          "revision": 5,
+          "fingerprint": "1da1f07803f6754685d695d8da89816ae4b3387b1cade58f006f1cf132873829",
+          "minutes": 29,
+          "focus": "強盜安居與眾生氣息。",
+          "reading": "從人的識見追至領袖迷路。",
+          "observation": "帳棚和手，分辨長者的話",
+          "meditation": "有工作不保證勤奮",
+          "religion": "銅羊與活物。",
+          "comparison": [
+            "12:6",
+            "12:12",
+            "12:16",
+            "12:18"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 286,
+          "example": "散工的成敗",
+          "response": "為常用說法找反例",
+          "open": [],
+          "acceptedBuild": "7f2d7ea00fef5534"
+        },
+        {
+          "day": 658,
+          "id": 10646,
+          "book": "約伯記",
+          "range": "13、14",
+          "passage": "約伯記 13、約伯記 14",
+          "revision": 5,
+          "fingerprint": "7c1bd853232284cb1053a132a1329bb2962a567581aaedcca9c9a93935d8257b",
+          "minutes": 37,
+          "focus": "願望裏的呼叫、回答和指望。",
+          "reading": "兩次指望和水的後果。",
+          "observation": "兩處呼召，水的三幅圖",
+          "meditation": "可以在期待中問",
+          "religion": "重看河岸與石。",
+          "comparison": [
+            "13:8",
+            "13:15",
+            "14:14",
+            "14:16"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "盆栽嫩芽與失去",
+          "response": "畫水的去向",
+          "open": [],
+          "acceptedBuild": "7f2d7ea00fef5534"
+        },
+        {
+          "day": 659,
+          "id": 10647,
+          "book": "約伯記",
+          "range": "15",
+          "passage": "約伯記 15",
+          "revision": 5,
+          "fingerprint": "02f95bd9639f21930e657a035912cb6852c2588264f2a74c53e2f8b2a1d2b1b7",
+          "minutes": 30,
+          "focus": "智慧的見證與人的先後。",
+          "reading": "兩次肚腹，兩個聽眾。",
+          "observation": "聽你和我們，口腹",
+          "meditation": "承認經驗有限",
+          "religion": "布萊克上下視野。",
+          "comparison": [
+            "15:4",
+            "15:8",
+            "15:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 278,
+          "example": "傳遞教會長輩的勸言",
+          "response": "珍惜安慰和分清對象",
+          "open": [],
+          "acceptedBuild": "7f2d7ea00fef5534"
+        },
+        {
+          "day": 660,
+          "id": 10648,
+          "book": "約伯記",
+          "range": "16、17",
+          "passage": "約伯記 16、約伯記 17",
+          "revision": 5,
+          "fingerprint": "4dbe22941f0e5cac1566ba73e8d6d54248724aa7b757beda73b1c6767f0f6f01",
+          "minutes": 34,
+          "focus": "作證與擊掌的責任。",
+          "reading": "對頭、見證與擔保能否同一位。",
+          "observation": "枯瘦作證、手和盼望",
+          "meditation": "未有安排也可禱告",
+          "religion": "舉手與擊掌。",
+          "comparison": [
+            "16:8",
+            "16:19",
+            "16:21",
+            "17:14",
+            "17:16"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "覆診日程",
+          "response": "攤手交託",
+          "open": [],
+          "acceptedBuild": "7f2d7ea00fef5534"
+        },
+        {
+          "day": 661,
+          "id": 10649,
+          "book": "約伯記",
+          "range": "18",
+          "passage": "約伯記 18",
+          "revision": 5,
+          "fingerprint": "3ead468d5e74cf9efdb3f570293bac0e19af8873b9a036b5e0be27f9a9bde2db",
+          "minutes": 28,
+          "focus": "禍患不是家人有罪的證據。",
+          "reading": "地方和家如何消失。",
+          "observation": "腳步和三次帳棚",
+          "meditation": "分所見與推測",
+          "religion": "實物網收束狀態。",
+          "comparison": [
+            "18:2",
+            "18:12",
+            "18:13",
+            "18:20"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 261,
+          "example": "出席評語",
+          "response": "移走領取資料的障礙",
+          "open": [],
+          "acceptedBuild": "7f2d7ea00fef5534"
+        },
+        {
+          "day": 662,
+          "id": 10650,
+          "book": "約伯記",
+          "range": "19",
+          "passage": "約伯記 19",
+          "revision": 5,
+          "fingerprint": "95f36c6af5ee4b4b53a78a8ccd6aa60d0884998e3395923dd4f11cd8cdbac753",
+          "minutes": 35,
+          "focus": "被當外人的人要親眼見到。",
+          "reading": "伸冤者站立，約伯看見。",
+          "observation": "呼喊、家人和朋友",
+          "meditation": "為人出面保留其願望",
+          "religion": "泥柱與鐵筆分辨材質。",
+          "comparison": [
+            "19:6",
+            "19:17",
+            "19:25",
+            "19:26",
+            "19:28"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 255,
+          "example": "照護與自決",
+          "response": "留一項由本人決定",
+          "open": [],
+          "acceptedBuild": "7f2d7ea00fef5534"
+        },
+        {
+          "day": 663,
+          "id": 10651,
+          "book": "約伯記",
+          "range": "20",
+          "passage": "約伯記 20",
+          "revision": 5,
+          "fingerprint": "dae7c4dfdd081d17362ad571b794d54feb8c64fb14ac06566c0928ef2e64f12e",
+          "minutes": 29,
+          "focus": "受欺壓者和貪者的產業。",
+          "reading": "從吞吃到剩下之物。",
+          "observation": "追蹤口、手和帳棚",
+          "meditation": "房屋由誰建造",
+          "religion": "銀杯比較財物和飲品。",
+          "comparison": [
+            "20:10",
+            "20:15",
+            "20:19",
+            "20:22",
+            "20:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 292,
+          "example": "作品署名",
+          "response": "補上共同貢獻",
+          "open": [],
+          "acceptedBuild": "7f2d7ea00fef5534"
+        },
+        {
+          "day": 664,
+          "id": 10652,
+          "book": "約伯記",
+          "range": "21",
+          "passage": "約伯記 21",
+          "revision": 5,
+          "fingerprint": "2058f3d97fe728681c530a0a395b67fd6ec7cfc05007011c3b1e8db583f0d977",
+          "minutes": 32,
+          "focus": "逃脫與存留，人的生前與死後。",
+          "reading": "親見兩種人生和送葬的人。",
+          "observation": "第 8 和第 20 節的眼見",
+          "meditation": "不羨慕作惡者",
+          "religion": "舞者與樂器比較。",
+          "comparison": [
+            "21:13",
+            "21:16",
+            "21:19",
+            "21:24",
+            "21:30"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "聽見歡歌",
+          "response": "所見與所願兩行",
+          "open": [],
+          "acceptedBuild": "7f2d7ea00fef5534"
+        },
+        {
+          "day": 665,
+          "id": 10653,
+          "book": "約伯記",
+          "range": "約伯記 1:9–11、約伯記 2:9–13、約伯記 19:6–7、約伯記 21:13–16",
+          "passage": "約伯記 1:9–11、約伯記 2:9–13、約伯記 19:6–7、約伯記 21:13–16",
+          "revision": 6,
+          "fingerprint": "5454719e4334f8dd9afab454d5d534eaf33e8dd0efea5dc28d3fcbc0dcf88bf4",
+          "minutes": 24,
+          "focus": "領受和申訴出自同一人。",
+          "reading": "四段可自足。筆記可選，轉 666、675、676。",
+          "observation": "兩個我們、籬笆和網",
+          "meditation": "不用舊手帳",
+          "religion": "扉頁兩種文字，四種聲音。",
+          "comparison": [
+            "1:9",
+            "2:10",
+            "19:7",
+            "21:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 271,
+          "example": "未有下文的代禱",
+          "response": "記念一個人",
+          "open": [],
+          "acceptedBuild": "7f2d7ea00fef5534"
+        }
+      ],
+      "translationGroups": 43,
+      "phraseChecks": 129,
+      "sourceCount": 178,
+      "checks": {
+        "scope": "三譯、OSHB、Swete、羅 11 希臘文、NET、NABRE、NIV、Ash、Keulen、Collins、Reyburn、Instone-Brewer、Hayes、館藏。",
+        "reader": "家務、照護決定和共同署名分開。鐵筆與泥柱；讀前手帳可選。",
+        "readingTime": "估 24–37 分，658、660、662 加停頓，希臘異讀另收。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "Sefaria 已對讀，直連 403，標註改連 OSHB。",
+          "詩篇插段、伯 22–42、羅 11:35 回看。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -19589,7 +19884,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 656–730 日全文及主題覆核",
+      "第 666–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -20989,12 +21284,12 @@
     "fullTextRead": [
       [
         366,
-        655
+        665
       ]
     ],
     "pending": [
       [
-        656,
+        666,
         730
       ]
     ],
