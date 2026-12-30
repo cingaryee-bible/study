@@ -24,7 +24,7 @@
     ],
     [
       366,
-      475
+      485
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      475
+      485
     ]
   ],
   "pendingFullText": [
     [
-      476,
+      486,
       730
     ]
   ],
   "next": {
-    "day": 476,
-    "id": 10470,
-    "book": "詩篇",
-    "range": "18:25–50"
+    "day": 486,
+    "id": 10479,
+    "book": "撒母耳記下",
+    "range": "8"
   },
   "queue": [
-    [
-      476,
-      485
-    ],
     [
       486,
       495
@@ -14390,6 +14386,294 @@
           "CCEL 附註經公開頁核，直連工具 403。詩篇舊 website partial 待真機連網。476、490、512、519、525、674、1096–1098、1283–1284 和使徒行傳再比。"
         ]
       }
+    },
+    {
+      "range": [
+        476,
+        485
+      ],
+      "date": "2026-12-30",
+      "theme": "歌中受膏的王，怎樣在兩個王家之間受託牧養？",
+      "base": "021c716330201fe9d863a7c7e3f9e7b3db22c9a2",
+      "build": "18d60ebc747ac791",
+      "entries": [
+        {
+          "day": 476,
+          "id": 10470,
+          "book": "詩篇",
+          "range": "18:25–50",
+          "passage": "詩篇 18:25–50",
+          "revision": 5,
+          "fingerprint": "a46a3fea6ef58838a3b4f8a70eb0088791c35b1c0e3201972c81731f95d4a943",
+          "minutes": 25,
+          "focus": "王承認裝備來自主，敵人也會呼求。",
+          "reading": "投靠者的盾牌與無人回應的敵軍。",
+          "observation": "誰教導、誰追趕、誰呼求？",
+          "meditation": "同一雙手蒙扶持與爭戰。",
+          "religion": "354 同一把石刀，未定為兵器。",
+          "comparison": [
+            "18:26",
+            "18:27",
+            "18:35",
+            "18:49"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "放榜後的群組",
+          "response": "感恩不催人同喜",
+          "open": [],
+          "acceptedBuild": "18d60ebc747ac791",
+          "previousComparisonRanges": [
+            "18:25–28、35、49–50"
+          ]
+        },
+        {
+          "day": 477,
+          "id": 20471,
+          "book": "撒母耳記下",
+          "range": "全卷",
+          "passage": "撒母耳記下 7:1–3",
+          "revision": 4,
+          "fingerprint": "82ce4e71f2cdc6e9bef66c22090c238849fef693a1930c95d305ef069fa9b325",
+          "minutes": 18,
+          "focus": "從洗革拉看王宮和幔子，家也是後裔的家。",
+          "reading": "由 465 折回報信以前，分兩段預告。",
+          "observation": "兩個住處與拿單最先的反應。",
+          "meditation": "安頓與辨認需要。",
+          "religion": "巴黎聖母院王冠，484 再看祖譜。",
+          "comparison": [
+            "7:2"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "輪椅使用者看平面圖",
+          "response": "留一行給拿單夜間聽見的話",
+          "open": [],
+          "acceptedBuild": "18d60ebc747ac791"
+        },
+        {
+          "day": 478,
+          "id": 10471,
+          "book": "撒母耳記下",
+          "range": "1",
+          "passage": "撒母耳記下 1",
+          "revision": 5,
+          "fingerprint": "2cf92a460abc240a4c72cac2048354d3fcbc8b926c69cf95ff582f17709b0767",
+          "minutes": 27,
+          "focus": "報信人無法交代兩個人的死，哀歌卻記得父子。",
+          "reading": "第三天由回城起算，教猶大人為掃羅父子哀哭。",
+          "observation": "誰撕衣，唱三次甚麼？",
+          "meditation": "記得離世者的摯友。",
+          "religion": "埃及豎琴不復原弓歌。",
+          "comparison": [
+            "1:18",
+            "1:19",
+            "1:26"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 255,
+          "example": "訃告以外的朋友",
+          "response": "私人手帳留話",
+          "open": [],
+          "acceptedBuild": "18d60ebc747ac791"
+        },
+        {
+          "day": 479,
+          "id": 10472,
+          "book": "撒母耳記下",
+          "range": "2",
+          "passage": "撒母耳記下 2",
+          "revision": 5,
+          "fingerprint": "3d1b1e09f5cfe58c948ca119ec2c791da0bf9ce29d55b910bd2811271140429f",
+          "minutes": 28,
+          "focus": "兩位將領提議比武，停止追趕也需要領命。",
+          "reading": "擁立者、追兵、死者與歸途。",
+          "observation": "兩次站住及「弟兄」。",
+          "meditation": "決定開始的人也能叫停。",
+          "religion": "和平畫的俘虜與角聲。",
+          "comparison": [
+            "2:5",
+            "2:23",
+            "2:27"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 266,
+          "example": "球場上的哨聲",
+          "response": "預先訂安全停手辦法",
+          "open": [],
+          "acceptedBuild": "18d60ebc747ac791"
+        },
+        {
+          "day": 480,
+          "id": 10473,
+          "book": "撒母耳記下",
+          "range": "3",
+          "passage": "撒母耳記下 3",
+          "revision": 5,
+          "fingerprint": "e8a43537938d94e5efc2f797acb05417c7b9445d46f5bf7412e877101884f25d",
+          "minutes": 31,
+          "focus": "兩家強弱與王能否處置自己的人。",
+          "reading": "召回、出殯和未決的追究留在城內。",
+          "observation": "哪一句少了平安？",
+          "meditation": "為跟在後面的人停步。",
+          "religion": "拉吉陶壺年代較晚。",
+          "comparison": [
+            "3:16",
+            "3:23",
+            "3:39"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "搬家與街坊",
+          "response": "把維繫關係的成本也算入",
+          "open": [],
+          "acceptedBuild": "18d60ebc747ac791"
+        },
+        {
+          "day": 481,
+          "id": 10474,
+          "book": "撒母耳記下",
+          "range": "4",
+          "passage": "撒母耳記下 4",
+          "revision": 5,
+          "fingerprint": "c6988fe391a4a597854dd0654ce78eb9d1e04aff724020271d7d56623bb6da26",
+          "minutes": 25,
+          "focus": "兩兄弟以報仇解釋刺殺，王追究一張床上的血。",
+          "reading": "辨別敘述者、兩兄弟及大衛的歸因。",
+          "observation": "哪一天和一切患難。",
+          "meditation": "接受幫助仍辨認做法。",
+          "religion": "印戒不證兩人有印信。",
+          "comparison": [
+            "4:4",
+            "4:6",
+            "4:9",
+            "4:12"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 258,
+          "example": "轉發私人訊息",
+          "response": "澄清時保護旁人私隱",
+          "open": [],
+          "acceptedBuild": "18d60ebc747ac791"
+        },
+        {
+          "day": 482,
+          "id": 10475,
+          "book": "撒母耳記下",
+          "range": "5",
+          "passage": "撒母耳記下 5",
+          "revision": 5,
+          "fingerprint": "346704429e879e8c7d03b08bd36721c2af85a5edb8a569736898eae7e969490a",
+          "minutes": 29,
+          "focus": "膏立的目的在牧養百姓。",
+          "reading": "誰說不能進去，王又跟隨誰？",
+          "observation": "三個理由，兩次求問。",
+          "meditation": "替最少選擇的人留時間。",
+          "religion": "偶像被拿走與焚毀，城門照不證攻城路線。",
+          "comparison": [
+            "5:2",
+            "5:8",
+            "5:8"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 268,
+          "example": "分配場地",
+          "response": "輪換方便的時段",
+          "open": [],
+          "acceptedBuild": "18d60ebc747ac791"
+        },
+        {
+          "day": 483,
+          "id": 10476,
+          "book": "撒母耳記下",
+          "range": "6",
+          "passage": "撒母耳記下 6",
+          "revision": 5,
+          "fingerprint": "95200f6b9ac0e2bff153164d04645a5124dd7b79b04d31b38585eac22a7a3010",
+          "minutes": 30,
+          "focus": "約櫃到來，有人死去，也有一家蒙福。",
+          "reading": "從禾場到兩個家，在本章內追蹤懼怕和賜福。",
+          "observation": "兩次行程、發怒與聽見。",
+          "meditation": "不勉強哀傷的人同唱。",
+          "religion": "10476 豎琴名稱與里拉琴圖說，版畫為後世。",
+          "comparison": [
+            "6:7",
+            "6:13",
+            "6:22"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 273,
+          "example": "堂慶同時記念離世者",
+          "response": "留下安靜",
+          "open": [],
+          "acceptedBuild": "18d60ebc747ac791"
+        },
+        {
+          "day": 484,
+          "id": 10477,
+          "book": "撒母耳記下",
+          "range": "7:1–17",
+          "passage": "撒母耳記下 7:1–17",
+          "revision": 5,
+          "fingerprint": "ea1782bf29d914cb00d56fdcdd1cbee89cd118ca72d5aa9b2b182707eb65ee9f",
+          "minutes": 30,
+          "focus": "牧者受託，王的後裔承受管教和慈愛。",
+          "reading": "宮殿與王家，應許及後來的哀問。",
+          "observation": "同在和建造者。",
+          "meditation": "不必親手完成才有意義。",
+          "religion": "477 同圖重看王冠與基督家譜。",
+          "comparison": [
+            "7:7",
+            "7:11",
+            "7:16"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 261,
+          "example": "交接教材",
+          "response": "補上第三行",
+          "open": [],
+          "acceptedBuild": "18d60ebc747ac791"
+        },
+        {
+          "day": 485,
+          "id": 10478,
+          "book": "撒母耳記下",
+          "range": "7:18–29",
+          "passage": "撒母耳記下 7:18–29",
+          "revision": 5,
+          "fingerprint": "d9aa77263a79cda5336fe04a8a79bbc6fd7adb5b0e4d583a701b7be561746606",
+          "minutes": 27,
+          "focus": "王敢祈求，因先有主的應許。",
+          "reading": "從我是誰到我們與你僕人的家。",
+          "observation": "誰的名、誰開口？",
+          "meditation": "為家禱告時也看見子民。",
+          "religion": "獨一上主，埃及葦筆作抄寫引導。",
+          "comparison": [
+            "7:19",
+            "7:27",
+            "7:29"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 284,
+          "example": "街市飯錢",
+          "response": "飯前為同蒙恩者禱告",
+          "open": [],
+          "acceptedBuild": "18d60ebc747ac791"
+        }
+      ],
+      "translationGroups": 30,
+      "phraseChecks": 90,
+      "sourceCount": 198,
+      "checks": {
+        "scope": "逐篇對原文、三譯、古譯及平行經文，分辨王朝、哀歌和引文。",
+        "reader": "兩入口手機檢查含詩篇組和撒母耳記下，手帳及離線讀回。",
+        "readingTime": "估 18–31 分，479–480、483–485 分層保留古譯與日後對讀。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "詩篇上線供圖待查。487、489、505、518–520、560、574、代上 17、羅 15 再核。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -14399,7 +14683,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 476–730 日全文及主題覆核",
+      "第 486–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -15799,12 +16083,12 @@
     "fullTextRead": [
       [
         366,
-        475
+        485
       ]
     ],
     "pending": [
       [
-        476,
+        486,
         730
       ]
     ],
@@ -15840,7 +16124,6 @@
       ]
     ],
     "turnsToCheck": [
-      477,
       493,
       510,
       523,
