@@ -24,7 +24,7 @@
     ],
     [
       366,
-      535
+      545
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      535
+      545
     ]
   ],
   "pendingFullText": [
     [
-      536,
+      546,
       730
     ]
   ],
   "next": {
-    "day": 536,
-    "id": 10529,
+    "day": 546,
+    "id": 10539,
     "book": "馬太福音",
-    "range": "24:1–28"
+    "range": "27:27–44"
   },
   "queue": [
-    [
-      536,
-      545
-    ],
     [
       546,
       555
@@ -16149,6 +16145,301 @@
           "太 24–27、代下 24、詩 34、羅 3–4，路加和使徒行傳再核。"
         ]
       }
+    },
+    {
+      "range": [
+        536,
+        545
+      ],
+      "date": "2026-12-30",
+      "theme": "等候人子與陪伴受苦的主。",
+      "base": "e0c324608ca4a4127ce7e60791fee30bfd12c381",
+      "build": "b1cc4611626159d8",
+      "entries": [
+        {
+          "day": 536,
+          "id": 10529,
+          "book": "馬太福音",
+          "range": "24:1–28",
+          "passage": "馬太福音 24:1–28",
+          "revision": 5,
+          "fingerprint": "6b2b2a47e8dbef197886bc0a7a0a3239f9de4788ee5d9165f21a038aa46616a3",
+          "minutes": 25,
+          "focus": "領會危機的門徒也為逃難者祈求。",
+          "reading": "看見需逃和聽見勿信。",
+          "observation": "兩問與兩種命令。",
+          "meditation": "留心仇恨使愛冷卻。",
+          "religion": "所多瑪逃亡畫和猶太分開。",
+          "comparison": [
+            "24:8",
+            "24:12",
+            "24:15",
+            "24:28"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 290,
+          "example": "新聞中的平民",
+          "response": "按需要代禱",
+          "open": [],
+          "acceptedBuild": "b1cc4611626159d8"
+        },
+        {
+          "day": 537,
+          "id": 10530,
+          "book": "馬太福音",
+          "range": "24:29–51",
+          "passage": "馬太福音 24:29–51",
+          "revision": 4,
+          "fingerprint": "04495ae80501ee1ad48212bc4759b93b1c0fc4c21de527cb3c3a26e5cae02ba6",
+          "minutes": 25,
+          "focus": "不知道歸期仍能按時分糧。",
+          "reading": "兩種知道與僕人心裏的誤算。",
+          "observation": "可知和不可知。",
+          "meditation": "替換與 525、535 相近的飯桌。",
+          "religion": "畫中挪亞和方舟外的人。",
+          "comparison": [
+            "24:33",
+            "24:36",
+            "24:42",
+            "24:45"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 255,
+          "example": "書簿津貼",
+          "response": "辦好發放手續",
+          "open": [],
+          "acceptedBuild": "b1cc4611626159d8"
+        },
+        {
+          "day": 538,
+          "id": 10531,
+          "book": "馬太福音",
+          "range": "25:1–13",
+          "passage": "馬太福音 25:1–13",
+          "revision": 5,
+          "fingerprint": "ef16fd7e646dec9ba27406fca1656624fe147808549c816993d1c88dc7381b66",
+          "minutes": 20,
+          "focus": "五人赴宴的關鍵在預備。",
+          "reading": "兩次請求與兩次回答。",
+          "observation": "兩次都和同時發生。",
+          "meditation": "毋須前篇筆記。",
+          "religion": "後世畫家加上吹號，分火把和室內燈。",
+          "comparison": [
+            "25:4",
+            "25:5",
+            "25:10",
+            "25:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 273,
+          "example": "閱讀進度",
+          "response": "停在門前讀邀請",
+          "open": [],
+          "acceptedBuild": "b1cc4611626159d8"
+        },
+        {
+          "day": 539,
+          "id": 10532,
+          "book": "馬太福音",
+          "range": "25:14–30",
+          "passage": "馬太福音 25:14–30",
+          "revision": 5,
+          "fingerprint": "6639278dac186b0b057aa9d0649adf274347d01173ac0c3f97299e642ca98d0c",
+          "minutes": 20,
+          "focus": "領受不等，同獲邀請。",
+          "reading": "三聲請看及內外。",
+          "observation": "兩個數目與兩句回答。",
+          "meditation": "本領是引申應用。",
+          "religion": "蛙形十彌那，按古制說明單位。",
+          "comparison": [
+            "25:15",
+            "25:19",
+            "25:21",
+            "25:27"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "單張字體",
+          "response": "提供排版協助",
+          "open": [],
+          "acceptedBuild": "b1cc4611626159d8"
+        },
+        {
+          "day": 540,
+          "id": 10533,
+          "book": "馬太福音",
+          "range": "25:31–46",
+          "passage": "馬太福音 25:31–46",
+          "revision": 4,
+          "fingerprint": "ee17d63cd0b241fe0f714e3c11409f6e085a55a47f0824365b56109a391797ab",
+          "minutes": 20,
+          "focus": "按待最小者審判，王認領弟兄。",
+          "reading": "承受在前，因為不能刪。",
+          "observation": "六種需要。",
+          "meditation": "接受人照顧。",
+          "religion": "後世審判圖。",
+          "comparison": [
+            "25:34",
+            "25:35",
+            "25:45",
+            "25:46"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 265,
+          "example": "探病",
+          "response": "尊重休息",
+          "open": [],
+          "acceptedBuild": "b1cc4611626159d8"
+        },
+        {
+          "day": 541,
+          "id": 10534,
+          "book": "馬太福音",
+          "range": "26:1–16",
+          "passage": "馬太福音 26:1–16",
+          "revision": 5,
+          "fingerprint": "c33b44431a1e3ebd88a35062825208ff9710d65e6c4a97e2a6456a250fa73ce4",
+          "minutes": 20,
+          "focus": "常有窮人與受死前的一刻。",
+          "reading": "兩天、節期和等候機會。",
+          "observation": "兩種估價。",
+          "meditation": "適時表達心意。",
+          "religion": "玻璃瓶與文本玉瓶分開。",
+          "comparison": [
+            "26:2",
+            "26:7",
+            "26:13",
+            "26:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "逐張寫卡",
+          "response": "肯定心意",
+          "open": [],
+          "acceptedBuild": "b1cc4611626159d8"
+        },
+        {
+          "day": 542,
+          "id": 10535,
+          "book": "馬太福音",
+          "range": "26:17–35",
+          "passage": "馬太福音 26:17–35",
+          "revision": 5,
+          "fingerprint": "101517f1f803a86b246b3a0939442a9e15b4f68f56d678d64f3e390f03258cbd",
+          "minutes": 25,
+          "focus": "席間遞杯先於門徒保證。",
+          "reading": "一人與所有人。",
+          "observation": "兩次吃和四次所有。",
+          "meditation": "從第 32 節理解第 34 節。",
+          "religion": "杜勒木刻不判席次。",
+          "comparison": [
+            "26:22",
+            "26:28",
+            "26:29",
+            "26:31"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 253,
+          "example": "失約",
+          "response": "承認並補救",
+          "open": [],
+          "acceptedBuild": "b1cc4611626159d8"
+        },
+        {
+          "day": 543,
+          "id": 10536,
+          "book": "馬太福音",
+          "range": "26:36–56",
+          "passage": "馬太福音 26:36–56",
+          "revision": 5,
+          "fingerprint": "27f24a6d207dfce57acdbcd9e79e214638ec11b3f2e90a1df93f73c5111359fb",
+          "minutes": 25,
+          "focus": "向父說真意，受捕仍責問。",
+          "reading": "求杯離開與不求援軍。",
+          "observation": "三次禱告。",
+          "meditation": "容許重複祈求。",
+          "religion": "仰望與俯伏有別。",
+          "comparison": [
+            "26:39",
+            "26:42",
+            "26:50",
+            "26:53"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "等候消息",
+          "response": "兩句禱告",
+          "open": [],
+          "acceptedBuild": "b1cc4611626159d8"
+        },
+        {
+          "day": 544,
+          "id": 10537,
+          "book": "馬太福音",
+          "range": "26:57–75",
+          "passage": "馬太福音 26:57–75",
+          "revision": 5,
+          "fingerprint": "fe61c5a0ba6a0a0da5998d992fb62a7d6ab4b2ec435441c7a8260a79f7e888fe",
+          "minutes": 25,
+          "focus": "審訊中承認與否認交錯。",
+          "reading": "誓言、聽覺和記起。",
+          "observation": "內外院的回答。",
+          "meditation": "壓力下誠實。",
+          "religion": "畫面遠近及敘事間隔。",
+          "comparison": [
+            "26:61",
+            "26:64",
+            "26:70",
+            "26:74"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "合作報告",
+          "response": "補回自己責任",
+          "open": [],
+          "acceptedBuild": "b1cc4611626159d8"
+        },
+        {
+          "day": 545,
+          "id": 10538,
+          "book": "馬太福音",
+          "range": "27:1–26",
+          "passage": "馬太福音 27:1–26",
+          "revision": 5,
+          "fingerprint": "f8fcf6c5224911e7404fd8b74383ae89bcb8dbe16390481e09c95053834795f0",
+          "minutes": 25,
+          "focus": "交人與推卸責任。",
+          "reading": "第 2 和 26 節誰交出耶穌。",
+          "observation": "兩次叫人承當。",
+          "meditation": "避與 544 同用簽署文件。",
+          "religion": "玻璃畫與總督夫人。",
+          "comparison": [
+            "27:4",
+            "27:16",
+            "27:24",
+            "27:25"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "群組錯認照片",
+          "response": "更正失實指控",
+          "open": [],
+          "acceptedBuild": "b1cc4611626159d8"
+        }
+      ],
+      "translationGroups": 40,
+      "phraseChecks": 120,
+      "sourceCount": 198,
+      "checks": {
+        "scope": "核 SBL、Swete、馬所拉讀法、三譯、NET、NABRE、UBS、Keener、Works 及 Conway-Jones 大學摘要。",
+        "reader": "十篇均加收合延伸研究，太 26–27 的 NABRE 改可用鏡像。",
+        "readingTime": "估 20–25 分。後四篇連讀受難敘事，保留求助和休息空間。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "受難與復活、耶利米、撒迦利亞、但以理、使徒行傳、保羅書信再核。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -16158,7 +16449,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 536–730 日全文及主題覆核",
+      "第 546–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -17558,12 +17849,12 @@
     "fullTextRead": [
       [
         366,
-        535
+        545
       ]
     ],
     "pending": [
       [
-        536,
+        546,
         730
       ]
     ],
