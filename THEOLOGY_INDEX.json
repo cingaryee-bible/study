@@ -192398,6 +192398,460 @@
       "studyFocus": "為甚麼第 3 節盼望天亮，第 4 節上主卻看見愛消散？",
       "meditation": "兩問限清晨意象、慈愛與示劍的路，不依賴新約或百合旅伴",
       "faith": "按林前 15 確認基督死而復活，辨別何 6:2 中群體的盼望。愛與敬拜不可割裂。"
+    },
+    "10717": {
+      "id": 10717,
+      "day": 731,
+      "book": "何西阿書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "אָכְלוּ",
+          "ʾāḵəlû",
+          "他們吃了",
+          "何 7:9",
+          "主語放在這個動詞之後，要讀到下一個詞才知道是外邦人在吃。第 7 節同一個動詞先有連接詞，吃掉審判官的那群人，轉眼間自己的力量也給吃掉。[4]"
+        ],
+        [
+          "אֵין לֵב",
+          "ʾên lēḇ",
+          "沒有心智",
+          "何 7:11",
+          "這裏的「心」牽涉判斷。鴿子會飛，卻不懂得辨識羅網。第 14 節再提到心，這一次要聽人在呼號時，心有沒有向着上主。[1][4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜何西阿書第 7 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/HOS.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜何西阿書第 7 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HOS.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜何西阿書第 7 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/HOS.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hos.xml，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hos.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Hosea 7，逐節譯註與研讀註",
+          "https://www.biblegateway.com/passage/?search=Hosea+7&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Eric J. Tully｜Hosea，The Gospel Coalition，第 7 章釋經",
+          "https://www.thegospelcoalition.org/commentary/hosea/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Model of Brewers, Bakers, and Butchers，11.150.12",
+          "https://www.metmuseum.org/art/collection/search/555953",
+          "館藏原頁"
+        ],
+        [
+          "Louis Dorn、Gerrit van Steenbergen｜A Handbook on Hosea，何 7:8",
+          "https://tips.translation.bible/story/translation-commentary-on-hosea-78/",
+          "翻譯手冊"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 15:8–15",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 17:3–6",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:7",
+          "question": "眾人做了甚麼？有一件甚麼事竟沒有一人做？",
+          "phrases": [
+            "沒有人**呼求我**",
+            "無一人**求告我**",
+            "沒有一人向我**呼求**"
+          ],
+          "explanation": "「全都」發熱，「都」仆倒，卻「無一人」求告。先知用盡了表示全體的字眼，最後留下一片寂靜。[4]"
+        },
+        {
+          "ref": "7:9",
+          "question": "力量的流失，本來用了哪個動作來寫？",
+          "phrases": [
+            "外族人**吞噬**了他的力量",
+            "外邦人**消耗**他的力量",
+            "外族人**吞吃**了他的力量"
+          ],
+          "explanation": "和修點出實際損失，另外兩譯保留了吃的動作。夾在兩次吞吃之間的那塊餅，現在讀來尤其令人不安。[4][8]"
+        },
+        {
+          "ref": "7:14",
+          "question": "為了五穀和新酒，他們做了甚麼？",
+          "phrases": [
+            "**砍傷自己**",
+            "**聚集**",
+            "**割傷自己**"
+          ],
+          "explanation": "和修正文依現存馬索拉文本的一種讀法。另一些希伯來文抄本和希臘文七十士譯本支持割傷的讀法。差別涉及抄本的字母。無論採哪一讀法，句末都指向他們背離上主。[1][2][3][5]"
+        }
+      ],
+      "range": "7",
+      "passage": "何西阿書 7",
+      "focus": [
+        "7:7",
+        "7:9",
+        "7:14"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image",
+          "木座上有工作的人、容器和一頭斑點牛。",
+          "釀酒、製餅和屠宰模型｜埃及梅爾出土，約公元前 2030–1640 年，木、石膏底料、顏料",
+          "The Met · 11.150.12 · Rogers Fund, 1911 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/555953",
+          "試分辨模型裏同時進行的工作。這件埃及模型遠早於何西阿，能幫助想像多人分工，無法替我們指認第 8 節用哪一種爐。[7]"
+        ]
+      ],
+      "devotionalLength": 251,
+      "themes": [
+        "呼求與歸向",
+        "宮廷暴力",
+        "倚靠列強"
+      ],
+      "history": [
+        "北國接連篡位，向亞述進貢及遣使埃及"
+      ],
+      "arguments": [
+        "火爐吞人，餅被烤，力量被吞，呼求另有所向"
+      ],
+      "connections": [
+        "第二年末的清早到第三年開首，王下 15、17，下一章的呼求"
+      ],
+      "debates": [
+        "7:14 異文，7:16 不明方向，餅的想像界線"
+      ],
+      "applications": [
+        "團隊輪值和休息，承認已知的消耗"
+      ],
+      "studyFocus": "為甚麼剛才還熱如火爐，轉眼便成了爐上的餅？",
+      "meditation": "兩題從 7、9 的主語及 7、11 的對象開始",
+      "faith": "不把哀哭視作不信，也不將政治控訴化成拒絕求援。"
+    },
+    "10718": {
+      "id": 10718,
+      "day": 732,
+      "book": "何西阿書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "יָדָעְתִּי",
+          "yāḏaʿtî",
+          "我知道",
+          "何 8:4",
+          "第 2 節的「我們認識你」到了這裏，主語由「我們」轉成「我」，前面還多了一個否定詞。跟上一句「並非出於我」並讀，可聽出上主並不認可這些安排。[1][4][5]"
+        ],
+        [
+          "כְּמוֹ זָר",
+          "kəmô zār",
+          "像外來的東西",
+          "何 8:12",
+          "第 7 節複數的 זָרִים 是吞吃出產的外邦人。現在人把上主寫給自己的教導看作外來的。向外人求助的人，倒把家裏的話看得陌生。[4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜何西阿書第 8 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/HOS.8.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜何西阿書第 8 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HOS.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜何西阿書第 8 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/HOS.8.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hos.xml，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hos.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Hosea 8，逐節譯註與研讀註",
+          "https://www.biblegateway.com/passage/?search=Hosea+8&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Eric J. Tully｜Hosea，The Gospel Coalition，第 8 章釋經",
+          "https://www.thegospelcoalition.org/commentary/hosea/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Bull figurine，04.2.606",
+          "https://www.metmuseum.org/art/collection/search/552688",
+          "館藏原頁"
+        ],
+        [
+          "Louis Dorn、Gerrit van Steenbergen｜A Handbook on Hosea，何 8:11",
+          "https://tips.translation.bible/story/translation-commentary-on-hosea-811/",
+          "翻譯手冊"
+        ],
+        [
+          "《和合本修訂版・神版》｜王上 12:26–30",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 17:3–6",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:4",
+          "question": "上主說不知道，對立官這件事有甚麼含意？",
+          "phrases": [
+            "我並沒有**承認**",
+            "我卻**不知道**",
+            "我卻**不知道**"
+          ],
+          "explanation": "和修和《新譯本》讓人聽到第 2 節那個動詞再現。《中文標準譯本》把上下句合起來理解，將「不承認」的意思直接譯出。第 1 節上主已把違約之事逐一指出。[1][4]"
+        },
+        {
+          "ref": "8:11",
+          "question": "造祭壇之初，目的是甚麼？",
+          "phrases": [
+            "增多**贖罪**的祭壇",
+            "為**贖罪**增添許多祭壇",
+            "增添好些祭壇去**犯罪**"
+          ],
+          "explanation": "若將第一處的母音另讀，可以帶出贖罪的意思，和修與《中文標準譯本》都呈現了這種反諷。照馬索拉文本的標音，兩處都是 לַחֲטֹא，「去犯罪」。《新譯本》保留了這句令人愕然的重複。[4][8]"
+        },
+        {
+          "ref": "8:12",
+          "question": "上主特意為他寫的，他怎樣讀？",
+          "phrases": [
+            "看作與他**無關**的",
+            "以為與他**毫無關係**",
+            "看作是為**外族人**寫的"
+          ],
+          "explanation": "《新譯本》把外來的感覺寫成收信人的分別。原句只說好像外來的東西，前半節「為他」兩字卻正好拆穿這個想法。[3][4][5]"
+        }
+      ],
+      "range": "8",
+      "passage": "何西阿書 8",
+      "focus": [
+        "8:4",
+        "8:11",
+        "8:12"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/552688/2244993/main-image",
+          "公牛四足站立，兩角之間可見圓盤。",
+          "公牛小像｜埃及，公元前 664–332 年，青銅或銅合金",
+          "The Met · 04.2.606 · Gift of Darius Ogden Mills, 1904 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/552688",
+          "館方以公牛小像為題。這件埃及作品可讓我們細看匠人怎樣塑造牛的形態，不能用來辨認撒瑪利亞的牛犢。第 6 節為甚麼特意提起匠人？[7]"
+        ]
+      ],
+      "devotionalLength": 262,
+      "themes": [
+        "認識與承認",
+        "敬拜",
+        "記念與忘記"
+      ],
+      "history": [
+        "分開王上 12 兩座城的金牛犢、何 8 的稱呼和埃及銅像"
+      ],
+      "arguments": [
+        "口稱認識，選任未蒙承認，給自己的律法被視為外來"
+      ],
+      "connections": [
+        "7:9 到 8:7–8 的吞吃，王上 12、王下 17，9:3 的兩地"
+      ],
+      "debates": [
+        "8:11 保留兩次犯罪或首處另標母音，回埃及的地理和歷史意義"
+      ],
+      "applications": [
+        "製作活動預算時把實際需要排在可見成果之前"
+      ],
+      "studyFocus": "上主給他們寫的話怎會變成別人的事？",
+      "meditation": "以 4、6、14 誰造誰和 11–13 如何領受作兩題",
+      "faith": "上主不承認人自立的權柄，沒有否定祂知道人的作為。"
+    },
+    "10719": {
+      "id": 10719,
+      "day": 733,
+      "book": "何西阿書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "צֹפֶה",
+          "ṣōp̄eh",
+          "守望的人",
+          "何 9:8",
+          "這個分詞放在句首。「以法蓮」緊隨其後，「先知」卻要到「我的神」之後才出現。在哪裏停一停，會影響我們把哪個名字接上「守望的人」。[4][5]"
+        ],
+        [
+          "מַה תִּתֵּן",
+          "mah tittēn",
+          "祢要給甚麼？",
+          "何 9:14",
+          "夾在兩次 תֵּן לָהֶם（求祢給他們）中間的提問，仍然用第二人稱向上主說話。聲音遲疑了，禱告卻沒有在問號處結束。[4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜何西阿書第 9 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/HOS.9.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜何西阿書第 9 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HOS.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜何西阿書第 9 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/HOS.9.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hos.xml，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hos.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Hosea 9，逐節譯註與研讀註",
+          "https://www.biblegateway.com/passage/?search=Hosea+9&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Eric J. Tully｜Hosea，The Gospel Coalition，第 9 章釋經",
+          "https://www.thegospelcoalition.org/commentary/hosea/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Sickle，1977.234.23",
+          "https://www.metmuseum.org/art/collection/search/326254",
+          "館藏原頁"
+        ],
+        [
+          "Louis Dorn、Gerrit van Steenbergen｜A Handbook on Hosea，何 9:14",
+          "https://tips.translation.bible/story/translation-commentary-on-hosea-914/",
+          "翻譯手冊"
+        ],
+        [
+          "《和合本修訂版・神版》｜申 26:12–14",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜士 19:14、22–25",
+          "https://www.bible.com/zh-TW/bible/2625/JDG.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜民 25:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜羅 12:15",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "9:8",
+          "question": "誰守望？",
+          "phrases": [
+            "**先知**為我的神守望以法蓮",
+            "**以法蓮**替我的神守望",
+            "**先知**與神一同作以法蓮的守望者"
+          ],
+          "explanation": "和修的停頓跟列寧格勒抄本的主要分句重音相合，「先知」另起一句。另兩譯把「先知」接回前半句，能說明他在以法蓮的職責，卻要越過這個停頓。和修的難處則是上文一直在責備以法蓮，他怎會替上帝守望？[4][5]"
+        },
+        {
+          "ref": "9:13",
+          "question": "上主眼前是安穩的栽種，還是迫近的危險？",
+          "phrases": [
+            "像栽種在牧場上的**提爾**",
+            "如**推羅**栽於美地",
+            "兒女注定被當作**獵物**"
+          ],
+          "explanation": "前兩譯的地名都是推羅。希伯來文上半句難解，另有參照希臘譯本、把畫面讀成獵物的校讀方案。按和修，上下句突然逆轉。按《新譯本》，下半句的殺戮在上半句已有伏筆。[1][2][3][5]"
+        },
+        {
+          "ref": "9:14",
+          "question": "問號兩邊，聽到幾次「給」？",
+          "phrases": [
+            "求你**賞賜**他們——**賜**什麼呢",
+            "求你**加給**他們，**加給**他們甚麼呢",
+            "求你**賜給**他們；你要**賜給**他們甚麼呢"
+          ],
+          "explanation": "讀到問號以後再數一次。《中文標準譯本》保留第三個「賜」，其餘兩譯轉用「使」。重看希伯來文，後一個請求和第一個同樣直接。[4][8]"
+        }
+      ],
+      "range": "9",
+      "passage": "何西阿書 9",
+      "focus": [
+        "9:8",
+        "9:13",
+        "9:14"
+      ],
+      "images": [
+        [
+          "https://images.metmuseum.org/CRDImages/an/web-large/ME1977_234_23.jpg",
+          "鐵製鐮刀，刀身狹長，向一邊彎曲。",
+          "收割用的鐮刀｜黎凡特 Tawilan，以東文化，公元前第一千紀，鐵",
+          "The Met · 1977.234.23 · Purchase, H. Dunscombe Colt Gift, 1977 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/326254",
+          "鐮刀可以把穀物割下來。從收割到禾場，再從禾場到節期，第 2 至 5 節哪一步走不下去？這件以東器物只幫助想像收割，無法證明先知所指的節期日期。[7]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "失去節期",
+        "先知的禱告",
+        "審判與哀傷"
+      ],
+      "history": [
+        "禾場、喪家食物與奉獻，基比亞暴行及巴力‧毗珥"
+      ],
+      "arguments": [
+        "節日的提問，守望者面對羅網，從果子轉到失去兒女，禱告中的問句"
+      ],
+      "connections": [
+        "8:13 返回埃及，10:1 葡萄樹，申 26、民 25、士 19、羅 12"
+      ],
+      "debates": [
+        "9:8 重音斷句，9:13 推羅或獵物，9:14 憐憫說與審判說"
+      ],
+      "applications": [
+        "為失落保留空間，不急於說明別人的遭遇"
+      ],
+      "studyFocus": "第 14 節的問句如何改變我們讀這篇禱告的方式？",
+      "meditation": "兩題分別依 4–5 及 13–16，無須分享個人創傷",
+      "faith": "審判的對象是經中以法蓮，不從流產、喪子或沒有子女推斷個人罪責。"
     }
   },
   "canonical": {
