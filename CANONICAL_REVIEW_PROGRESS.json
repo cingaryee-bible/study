@@ -24,7 +24,7 @@
     ],
     [
       366,
-      435
+      445
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      435
+      445
     ]
   ],
   "pendingFullText": [
     [
-      436,
+      446,
       730
     ]
   ],
   "next": {
-    "day": 436,
-    "id": 10430,
+    "day": 446,
+    "id": 10440,
     "book": "馬太福音",
-    "range": "9:35–38"
+    "range": "13:44–58"
   },
   "queue": [
-    [
-      436,
-      445
-    ],
     [
       446,
       455
@@ -13200,6 +13196,301 @@
           "437 稅吏旅伴、441 與 730 何 6、448–449 換卷、453 受感、465 雅比、559–560 家譜。詩 89 和徒 13 待主讀。"
         ]
       }
+    },
+    {
+      "range": [
+        436,
+        445
+      ],
+      "date": "2026-12-30",
+      "theme": "從聽見到回應，誰看見天國？",
+      "base": "5807647405d1246ce8836b0d92cf56c3f1e62335",
+      "build": "5f543fdb54ef108e",
+      "entries": [
+        {
+          "day": 436,
+          "id": 10430,
+          "book": "馬太福音",
+          "range": "9:35–38",
+          "passage": "馬太福音 9:35–38",
+          "revision": 4,
+          "fingerprint": "e523a7b2db81d437d5d8cd1273f1d162960997df791f3ca91f25dddd5bf83d90",
+          "minutes": 20,
+          "focus": "憐憫引向為工人祈求，門徒先看見需要。",
+          "reading": "第 35 至 38 節主語與田主，回顧和預讀分層。",
+          "observation": "走遍、看見、向門徒說。",
+          "meditation": "放下更表，看誰無人照顧。",
+          "religion": "布魯蓋爾收割圖，非加利利復原。",
+          "comparison": [
+            "9:35",
+            "9:36",
+            "9:37",
+            "9:38"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "放學和開門之間的空檔",
+          "response": "為需要有人在場的時刻祈求",
+          "open": [],
+          "acceptedBuild": "5f543fdb54ef108e"
+        },
+        {
+          "day": 437,
+          "id": 10431,
+          "book": "馬太福音",
+          "range": "10:1–23",
+          "passage": "馬太福音 10:1–23",
+          "revision": 5,
+          "fingerprint": "4966abf5fbba4bf8a9d067043d2a0a24290331460f60e25631fb60baf4807204",
+          "minutes": 25,
+          "focus": "十二人能給，亦需接待，堅忍可以包括離開。",
+          "reading": "第 10、11 節共用配得一詞。第 19、22–23 節在威嚇中領受。",
+          "observation": "權柄、進出與行裝。",
+          "meditation": "工人也要吃飯。",
+          "religion": "埃及涼鞋作比較。",
+          "comparison": [
+            "10:8",
+            "10:10",
+            "10:16",
+            "10:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 291,
+          "example": "義工墊付飯盒費",
+          "response": "預算留支援費",
+          "open": [],
+          "acceptedBuild": "5f543fdb54ef108e"
+        },
+        {
+          "day": 438,
+          "id": 10432,
+          "book": "馬太福音",
+          "range": "10:24–42",
+          "passage": "馬太福音 10:24–42",
+          "revision": 5,
+          "fingerprint": "8b565ba1dff874efb6ddf4fa474cd27fe2311f9334213000fe380b3f0fa6902f",
+          "minutes": 25,
+          "focus": "父看顧門徒，主認領給水的人。",
+          "reading": "接納和喪失兩組反覆。",
+          "observation": "三次不要怕與兩個場合。",
+          "meditation": "先看誰接水，容許自己受助。",
+          "religion": "日本花鳥畫作觀察。",
+          "comparison": [
+            "10:25",
+            "10:29",
+            "10:39",
+            "10:42"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 274,
+          "example": "家中壓力與別人留飯",
+          "response": "說明盼望得到的陪伴",
+          "open": [],
+          "acceptedBuild": "5f543fdb54ef108e"
+        },
+        {
+          "day": 439,
+          "id": 10433,
+          "book": "馬太福音",
+          "range": "11:1–19",
+          "passage": "馬太福音 11:1–19",
+          "revision": 6,
+          "fingerprint": "70ae8d85d9506aab368089f2c21de8fe9d3ba15e6e0577ffa08b8329151b3ffd",
+          "minutes": 25,
+          "focus": "問題從監裏傳來，耶穌稱許問話的先知。",
+          "reading": "孩子與兩種評語，天國受攻擊兩說。",
+          "observation": "看見聽見的事與曠野的先知。",
+          "meditation": "第 5、6 節沒有約翰的出獄日期。",
+          "religion": "泥版只作傳遞消息的比照。",
+          "comparison": [
+            "11:5",
+            "11:6",
+            "11:12",
+            "11:19"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 271,
+          "example": "別人覆診有好消息，自己仍在等",
+          "response": "感謝與疑惑同頁",
+          "open": [],
+          "acceptedBuild": "5f543fdb54ef108e"
+        },
+        {
+          "day": 440,
+          "id": 10434,
+          "book": "馬太福音",
+          "range": "11:20–30",
+          "passage": "馬太福音 11:20–30",
+          "revision": 5,
+          "fingerprint": "e61125a3add1670c6a1dcc6e3e6c4a6e77b69f55f9a8ee3d87899ad1c0be76b2",
+          "minutes": 20,
+          "focus": "向城宣告審判的兒子，也邀勞苦的人來學習。",
+          "reading": "第 27–30 節，誰能來，誰可以學。",
+          "observation": "責備各城、向父禱告、轉向擔重擔的人。",
+          "meditation": "學習和安息同在。",
+          "religion": "木模型的牛軛說明工具。",
+          "comparison": [
+            "11:20",
+            "11:25",
+            "11:28",
+            "11:29"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 271,
+          "example": "領詩錯拍",
+          "response": "陪初學者重做一步",
+          "open": [],
+          "acceptedBuild": "5f543fdb54ef108e"
+        },
+        {
+          "day": 441,
+          "id": 10435,
+          "book": "馬太福音",
+          "range": "12:1–21",
+          "passage": "馬太福音 12:1–21",
+          "revision": 6,
+          "fingerprint": "9342da2db412eff6670b3c16433c0d5080cba6a0a591a3e38f66f69eb68c5eba",
+          "minutes": 25,
+          "focus": "安息日的主為門徒申辯，醫好手，讓人看見僕人的公理。",
+          "reading": "第 14–21 節緊連會堂、退去和醫治。",
+          "observation": "念過兩次，兩聲看哪。",
+          "meditation": "由第 1 節飢餓到第 7 節無罪。",
+          "religion": "古餅非聖所供餅。",
+          "comparison": [
+            "12:4",
+            "12:6",
+            "12:12",
+            "12:20"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 283,
+          "example": "禁止飲食的場地有人需要進食",
+          "response": "找出就近進食的位置",
+          "open": [],
+          "acceptedBuild": "5f543fdb54ef108e"
+        },
+        {
+          "day": 442,
+          "id": 10436,
+          "book": "馬太福音",
+          "range": "12:22–37",
+          "passage": "馬太福音 12:22–37",
+          "revision": 5,
+          "fingerprint": "96805149684ab30bba445b00264b64c39a1ca3638a013140eaf2cdf0b1ed5bed",
+          "minutes": 20,
+          "focus": "得釋放的人能說話，旁觀者要為所說的負責。",
+          "reading": "憑話判決與赦罪根據分讀。",
+          "observation": "群眾發問與指控者，三個若。",
+          "meditation": "重看得幫助的人。",
+          "religion": "葡萄石刻引向果子。",
+          "comparison": [
+            "12:23",
+            "12:28",
+            "12:32",
+            "12:36"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 278,
+          "example": "替朋友和不喜歡的人猜動機",
+          "response": "重看兩句評語",
+          "open": [],
+          "acceptedBuild": "5f543fdb54ef108e"
+        },
+        {
+          "day": 443,
+          "id": 10437,
+          "book": "馬太福音",
+          "range": "12:38–50",
+          "passage": "馬太福音 12:38–50",
+          "revision": 5,
+          "fingerprint": "cf721d780fce2478a9db5cb342672872a4aa85582a86f899bc233cc168bec0c0",
+          "minutes": 20,
+          "focus": "尼尼微人和南方女王肯聽，伸手指門徒把回應帶到眼前。",
+          "reading": "兩次更大的一位，最後指向家人。",
+          "observation": "求看和三次耶穌說看哪。",
+          "meditation": "姊妹也在家人之列。",
+          "religion": "家庭坐像不重構聖家。",
+          "comparison": [
+            "12:40",
+            "12:41",
+            "12:46",
+            "12:50"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 270,
+          "example": "搬屋需要人手",
+          "response": "按當事人意願分擔",
+          "open": [],
+          "acceptedBuild": "5f543fdb54ef108e"
+        },
+        {
+          "day": 444,
+          "id": 10438,
+          "book": "馬太福音",
+          "range": "13:1–23",
+          "passage": "馬太福音 13:1–23",
+          "revision": 7,
+          "fingerprint": "5825ad0a705a32ebdd75a6283e1729c85909d492062659d71f4500fb27e2ecec",
+          "minutes": 25,
+          "focus": "領受奧祕的門徒也要再聽。",
+          "reading": "三次邀請聽和收成次序。登山寶訓不作實踐前提。",
+          "observation": "出苗、問話和聽。",
+          "meditation": "兩次立刻之間的根。",
+          "religion": "撒種版畫與飛鳥。",
+          "comparison": [
+            "13:11",
+            "13:15",
+            "13:21",
+            "13:23"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 300,
+          "example": "不跟朋友嘲笑人而被排斥",
+          "response": "記下實踐時遇到的阻力",
+          "open": [],
+          "acceptedBuild": "5f543fdb54ef108e"
+        },
+        {
+          "day": 445,
+          "id": 10439,
+          "book": "馬太福音",
+          "range": "13:24–43",
+          "passage": "馬太福音 13:24–43",
+          "revision": 5,
+          "fingerprint": "727a909e5bb1e88e5bfebebd8b24e5999401ebd4408d9b42cfcb307ecbf7c6ab",
+          "minutes": 25,
+          "focus": "收割的人是天使，主人護住麥子，義人終會發光。",
+          "reading": "世代終結的工作，與今日的責任。",
+          "observation": "主人回答和兩個插入的比喻。",
+          "meditation": "先想哪些人會被連根拔起。",
+          "religion": "揚穀鏟與實際收割分開。",
+          "comparison": [
+            "13:25",
+            "13:29",
+            "13:33",
+            "13:38"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 279,
+          "example": "深夜噪音和白天歇腳的長櫈",
+          "response": "落實前留意被牽連者",
+          "open": [],
+          "acceptedBuild": "5f543fdb54ef108e"
+        }
+      ],
+      "translationGroups": 40,
+      "phraseChecks": 120,
+      "sourceCount": 204,
+      "checks": {
+        "scope": "太 9:35–13:43，三卷符類、希伯來文和 Swete。核稅吏旅伴、芥菜種。",
+        "reader": "本機兩入口 320、390，逐篇核註號、三譯、手帳、收藏、進度，停服重開已固定的馬太。",
+        "readingTime": "每日估 20–25 分。把行裝、人子、供餅、異讀與引文語法移到可選層。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "447 約翰、448–449 換卷、455–456 的兩位祭司、730 何 6、740–742 約拿。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -13209,7 +13500,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 436–730 日全文及主題覆核",
+      "第 446–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -14609,12 +14900,12 @@
     "fullTextRead": [
       [
         366,
-        435
+        445
       ]
     ],
     "pending": [
       [
-        436,
+        446,
         730
       ]
     ],

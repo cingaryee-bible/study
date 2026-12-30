@@ -88,4 +88,10 @@ if(reviewed>=435){
  assert.throws(()=>check(year[433],'回去讀完何 6:4–6，再看飯桌。'),/Day 434 /)
  check(year[432],'再讀第 29、31、34 節。')
 }
+if(reviewed>=445){
+ for(const a of year.slice(435))for(const q of [a.action,a.observe,a.rereadHint].filter(Boolean))check(a,q)
+ assert.throws(()=>check(year[443],'把太 5:9–10 一起讀出來。'),/Day 444 /)
+ assert.throws(()=>check(year[442],'先讀王上 10:1–9。'),/Day 443 /)
+ check(year[442],'第 41、42、49 節。')
+}
 console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')
