@@ -2,9 +2,10 @@
 // personal application and prompts for which the reader would need a prior day.
 const fs=require('node:fs'), assert=require('node:assert/strict')
 const dir=__dirname+'/../docs/study/'
+const reviewed=require('../CANONICAL_REVIEW_PROGRESS.json').fullTextRead.at(-1)[1]
 const year=fs.readdirSync(dir).filter(f=>f.endsWith('.json'))
-  .flatMap(f=>JSON.parse(fs.readFileSync(dir+f,'utf8'))).filter(x=>x.day<=365).sort((x,y)=>x.day-y.day)
-const code={創:'GEN',出:'EXO',利:'LEV',民:'NUM',申:'DEU',書:'JOS',詩:'PSA',可:'MRK',雅:'JAS',來:'HEB',
+  .flatMap(f=>JSON.parse(fs.readFileSync(dir+f,'utf8'))).filter(x=>x.day<=reviewed).sort((x,y)=>x.day-y.day)
+const code={士:'JDG',得:'RUT',代上:'1CH',箴:'PRO',歌:'SNG',傳:'ECC',伯:'JOB',摩:'AMO',何:'HOS',創:'GEN',出:'EXO',利:'LEV',民:'NUM',申:'DEU',書:'JOS',詩:'PSA',可:'MRK',雅:'JAS',來:'HEB',
   太:'MAT',路:'LUK',約:'JHN',約壹:'1JN',徒:'ACT',羅:'ROM',撒上:'1SA',撒下:'2SA',王上:'1KI',王下:'2KI'}
 const book=Object.fromEntries(year.map(x=>[x.book,x.readings[0][1].split('/')[0]]))
 const abbrev={...book,...code}
@@ -33,7 +34,8 @@ function check(a,q){
    verify(allowed[0][0],part.replace(/ /g,'').replace(/[和及與]/g,'、').replace(/[至到]/g,'–'))
  }
 }
-assert.equal(year.length,365)
+assert(reviewed>=365)
+assert.equal(year.length,reviewed)
 let count=0
 for(const [i,a] of year.entries()){
  assert.equal(a.day,i+1)
@@ -43,4 +45,6 @@ for(const [i,a] of year.entries()){
 assert.throws(()=>check(year[8],'比較創 2:1–3 和出 39:32 至 40:33。'),/Day 9 /)
 assert.throws(()=>check(year[8],'先讀創 2:4。'),/Day 9 /)
 assert.throws(()=>check(year[36],'把第 4 節和第 32 節放在一起。'),/Day 37 /)
-console.log('PASS: year 1, '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')
+assert.throws(()=>check(year[369],'先看書 2:10，再讀書 4:21。'),/Day 370 /)
+assert.throws(()=>check(year[372],'重讀書 24:31。'),/Day 373 /)
+console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')

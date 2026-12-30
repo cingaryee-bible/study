@@ -61,11 +61,34 @@ for(const row of rows){
  for(const [term,pron] of a.words)assert(idx.words.some(v=>v[0]===term&&v[1]===pron),label+' 原文 '+term)
  for(const [,url] of a.sources){assert.equal(new URL(url).protocol,'https:');assert(idx.sources.some(y=>y.url===url),label+' 來源 '+url)}
 }
-const year=days.slice(0,365).map(d=>drafts.get(d.id))
+// Report only the current year's planning flags. A flagged row is not a reading decision.
+const [start,end]=audit.year2?.scope||[1,365]
+const year=days.slice(start-1,end).map(d=>drafts.get(d.id))
+assert.equal(year.length,365)
+assert(year.every((x,i)=>x?.day===start+i))
+const yearRows=rows.filter(x=>x.day>=start&&x.day<=end)
+if(audit.year2){
+ const active=audit.year2
+ assert.deepEqual(yearRows.map(x=>x.day),active.fullTextRead.flatMap(span))
+ assert.deepEqual(active.pending.flatMap(span),audit.queue.flatMap(span))
+ for(const r of yearRows){
+  assert(r.meditation&&r.reading&&r.response,'review Day '+r.day)
+  assert((r.chars>=250&&r.chars<=350)||r.lengthNote,'document length exception Day '+r.day)
+ }
+ for(const t of canonical.themes)for(const step of t.year2||[]){
+  assert(step.claim&&step.recheck&&step.evidence.length)
+  for(const x of step.evidence){
+   identify(x)
+   assert(x.day>=step.batch[0]&&x.day<=step.batch[1]&&t.read.some(y=>y.id===x.id))
+   assert(x.passage&&yearRows.some(y=>y.id===x.id&&y.passage===x.passage))
+  }
+ }
+ assert.equal(new Set(canonical.relations.map(x=>x.id)).size,canonical.relations.length)
+}
 const group=(by)=>{const m=new Map();for(const a of year){const k=by(a);if(!k)continue;if(!m.has(k))m.set(k,[]);m.get(k).push(a.day)}return [...m.values()].filter(v=>v.length>1)}
 const crossImage=group(x=>x.image[0]).filter(ns=>new Set(ns.map(n=>days[n-1].book)).size>1)
-const turns=days.slice(1,365).filter((d,i)=>days[i].book!==d.book).map(d=>d.day)
-console.log({chapters:chapters.size,verses,fullDrafts:drafts.size,read:rows.length,remaining:audit.queue.flatMap(span).length,turns,crossImageGroups:crossImage.length,identicalPrayers:group(x=>x.prayer).length,identicalActions:group(x=>x.action).length})
+const turns=days.slice(start,end).filter(d=>days[d.day-2].book!==d.book).map(d=>d.day)
+console.log({chapters:chapters.size,verses,fullDrafts:drafts.size,cumulativeRead:rows.length,year:[start,end],yearRead:yearRows.length,remaining:audit.queue.flatMap(span).length,turns,crossImageGroups:crossImage.length,identicalPrayers:group(x=>x.prayer).length,identicalActions:group(x=>x.action).length})
 if(process.argv.includes('--flags')){
  console.log('篩查線索，不能據此判斷質素',JSON.stringify({crossImage,oldOutlines:year.filter(a=>a.trail?.length).map(a=>a.day),ungrouped:year.filter(a=>!a.compareGroups?.length).map(a=>a.day),lengthReview:year.filter(a=>{const n=a.devotion.slice(1).join('').replace(/\s/g,'').length;return n<250||n>350}).map(a=>a.day)}))
 }

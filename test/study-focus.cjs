@@ -1,8 +1,10 @@
 // Structural safeguards only. Editorial review checks the argument of each article.
 const fs=require('node:fs'),assert=require('node:assert/strict')
 const dir=__dirname+'/../docs/study/'
-const days=fs.readdirSync(dir).filter(f=>f.endsWith('.json')).flatMap(f=>require(dir+f)).filter(d=>d.day<=365).sort((a,b)=>a.day-b.day)
-assert.equal(days.length,365)
+const reviewed=require('../CANONICAL_REVIEW_PROGRESS.json').fullTextRead.at(-1)[1]
+const days=fs.readdirSync(dir).filter(f=>f.endsWith('.json')).flatMap(f=>require(dir+f)).filter(d=>d.day<=reviewed).sort((a,b)=>a.day-b.day)
+assert(reviewed>=365)
+assert.equal(days.length,reviewed)
 for(const [i,d] of days.entries()){
  assert.equal(d.day,i+1)
  const main=d.guide?.themes||d.study
@@ -20,4 +22,4 @@ assert.match(g.study.join(''),/歇工/)
 assert.doesNotMatch(g.study.join(''),/出 39:32|40:33/)
 assert.match(e.study.join(''),/第 32 節.*第 43 節.*祝福/)
 assert.match(f.study.join(''),/院門.*完工.*榮光.*起程/)
-console.log('PASS: 365 studies, optional notes, references and Genesis–Exodus continuity')
+console.log('PASS: '+reviewed+' studies, optional notes, references and Genesis–Exodus continuity')
