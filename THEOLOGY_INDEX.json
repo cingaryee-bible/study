@@ -221972,6 +221972,882 @@
       "meditation": "3–5 節的看守與和好，12–13 節的逐一聚集。",
       "faith": "不把受苦或清除祭壇當作換取赦免的代價。",
       "range": "27"
+    },
+    "10781": {
+      "id": 10781,
+      "book": "以賽亞書",
+      "day": 795,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יוֹרֶה，יוֹרֶנּוּ",
+          "yôreh，yôrennû",
+          "他要教導，他教導他",
+          "賽 28:9、26",
+          "兩次都是 ירה 的使役式（Hiphil）未完成式第三人稱陽性單數。第 9 節問「誰」受教，第 26 節的動詞後面多了一個指人的詞尾。把那個「他」找出來，原來是一個正忙着耕種的農夫。[1][2][3][4][5][19][22]"
+        ],
+        [
+          "צַו לָצָו，קַו לָקָו",
+          "ṣaw lāṣāw，qaw lāqāw",
+          "一串重複的短音",
+          "賽 28:10、13，參 17 節",
+          "兩組音各念兩次，接着同樣說了兩次 זְעֵיר שָׁם（zəʿêr šām），直譯是「那裏一點」。前兩組可讓人聯想到命令和量線，也有人認為重點在模仿聽不明白的聲音。到第 17 節再聽到 קָו（qāw），這次有鉛垂線作伴，可以肯定說的是量度用的準繩。前兩次是否也指這種工具，就很難說了。[1][2][3][4][6][9][12][15][24][25]"
+        ],
+        [
+          "הַמַּאֲמִין לֹא יָחִישׁ",
+          "hammaʾămîn lōʾ yāḥîš",
+          "信靠的人不必慌忙",
+          "賽 28:16",
+          "前一個動詞是使役式主動分詞，帶着冠詞，指信靠的人。最後一個是使役式未完成式，意思是急忙。希伯來文沒有把信靠的對象寫出來，《和合本修訂版》譯成「信靠他的人」。第 15 節有人說災禍一定碰不到自己。第 16 節說信靠的人不用慌忙，在洪水要來的時候，這兩種把握差在哪裏？[1][2][3][4][5][6][28][29]"
+        ],
+        [
+          "מִשְׁפָּט",
+          "mišpāṭ",
+          "公平、審判、合宜的方法",
+          "賽 28:6、17、26",
+          "這個單數名詞在第 6 節用了兩次，既關乎審案的人需要怎樣的靈，也關乎他坐在那裏做的事。第 17 節它是上主手裏的準繩。到了第 26 節，同一個名詞跟農夫學做事有關，意思是合宜的做法。一宗案件和一塊田，都有應當怎樣處理的道理。[2][4][5][15][19][23]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書第 28 章",
+          "https://www.bible.com/zh-TW/bible/312/ISA.28.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書第 28 章",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書第 28 章",
+          "https://www.bible.com/zh-TW/bible/40/ISA.28.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜以賽亞書 8:14–15，28:1–29，含 9、13、15–19、23、25–26 節詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，動詞、分詞、名詞和詞尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文詞形"
+        ],
+        [
+          "NET Bible｜Isaiah 28，尤其 1、7、9–16、19、21、25–27 節翻譯及文本註",
+          "https://www.biblegateway.com/passage/?search=Isaiah+28&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "John Skinner，The Book of the Prophet Isaiah, Chapters I–XXXIX｜第 28 章，冠冕、警告與農事",
+          "https://biblehub.com/commentaries/cambridge/isaiah/28.htm",
+          "先知書註釋"
+        ],
+        [
+          "New American Bible, Revised Edition｜Isaiah 28，尤其第 21 節，毗拉心與基遍",
+          "https://bible.usccb.org/bible/isaiah/28",
+          "研讀註"
+        ],
+        [
+          "Etienne Jodar，The Cryptic Saying of Isaiah 28:10, 13 and Paul’s Controversy over Tongues in 1 Corinthians 14:20–25，Themelios 47.3，第 2、5–6 節",
+          "https://www.thegospelcoalition.org/themelios/article/the-cryptic-saying-of-isaiah-28-and-pauls-controversy-over-tongues-in-1-corinthians-14/",
+          "福音派研究"
+        ],
+        [
+          "Nicolaas H. Gootjes，Farming According to General Revelation? The Meaning of Isaiah 28:22–29，頁 30–32，農夫和教導他的主",
+          "https://www.christianstudylibrary.org/files/pub/articles/Nicolaas%20H.%20Gootjes%20-%20Farming%20According%20to%20General%20Revelation%20-The%20Meaning%20of%20Isaiah%2028_22-29.pdf",
+          "福音派研究"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜28:9",
+          "https://tips.translation.bible/tip_verse/isa-289/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜28:10",
+          "https://tips.translation.bible/tip_verse/isa-2810/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜28:13",
+          "https://tips.translation.bible/tip_verse/isa-2813/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜28:15",
+          "https://tips.translation.bible/tip_verse/isa-2815/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜28:17",
+          "https://tips.translation.bible/tip_verse/isa-2817/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜28:19",
+          "https://tips.translation.bible/tip_verse/isa-2819/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜28:23",
+          "https://tips.translation.bible/tip_verse/isa-2823/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜28:25",
+          "https://tips.translation.bible/tip_verse/isa-2825/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜28:26",
+          "https://tips.translation.bible/tip_verse/isa-2826/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜28:28",
+          "https://tips.translation.bible/tip_verse/isa-2828/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜28:29",
+          "https://tips.translation.bible/tip_verse/isa-2829/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָרָה，教導，賽 28:9、26",
+          "https://biblehub.com/hebrew/3384.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מִשְׁפָּט，公平、審判及合宜的方法",
+          "https://biblehub.com/hebrew/4941.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קַו，賽 28:10、13 的重複音節及量線的讀法",
+          "https://biblehub.com/hebrew/6957.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צַו，命令或模仿的聲音",
+          "https://biblehub.com/hebrew/6673.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שְׁמוּעָה，信息，賽 28:9、19",
+          "https://biblehub.com/hebrew/8052.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בִּין，明白、使明白",
+          "https://biblehub.com/hebrew/995.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אָמַן，信靠",
+          "https://biblehub.com/hebrew/539.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חוּשׁ，急忙",
+          "https://biblehub.com/hebrew/2363.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שׂוּם、שִׂים，放置、立為",
+          "https://biblehub.com/hebrew/7760.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁמַע，聽、聽從",
+          "https://biblehub.com/hebrew/8085.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 27:12–13，收聚和敬拜",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 8:13–15，聖所和絆腳的石頭",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 14:9–16，大衛、巴力‧毗拉心及基遍",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜約書亞記 10:9–11，基遍和冰雹",
+          "https://www.bible.com/zh-TW/bible/2625/JOS.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "H. B. Swete 編，The Old Testament in Greek｜以賽亞書 28:10–13、16",
+          "https://biblehub.com/sepd/isaiah/28.htm",
+          "七十士譯本"
+        ],
+        [
+          "和合本修訂版・神版｜哥林多前書 14:20–28，外族人的舌頭與教會聚集",
+          "https://www.bible.com/zh-TW/bible/2625/1CO.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅馬書 9:30–33，因信而得的義",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜彼得前書 2:4–8，活石與被建造的群體",
+          "https://www.bible.com/zh-TW/bible/2625/1PE.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Katja Kujanpää，Israel’s Scriptures in 1 and 2 Corinthians（2023），作者存本頁 29–30，表 15.9，林前 14:21 與賽 28:11–12",
+          "https://helda.helsinki.fi/server/api/core/bitstreams/282eab41-2941-49b5-aa59-4193725a134b/content",
+          "新約引經研究"
+        ],
+        [
+          "NET Bible｜Romans 9:33 引賽 28:16、8:14 註",
+          "https://www.biblegateway.com/passage/?search=Romans+9&version=NET",
+          "新約引經"
+        ],
+        [
+          "NET Bible｜1 Peter 2:6–8 引經註",
+          "https://www.biblegateway.com/passage/?search=1+Peter+2&version=NET",
+          "新約引經"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Sample of Grain from Merimda，33.4.59，年代、材質、署名及公有領域標示",
+          "https://www.metmuseum.org/art/collection/search/547178",
+          "館藏原頁"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access，公有領域藏品圖像按 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像使用條款"
+        ],
+        [
+          "The Metropolitan Museum of Art｜33.4.59，33.4.59_EGDP013178.jpg",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/33.4.59_EGDP013178.jpg",
+          "館方原圖"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "28:9",
+          "question": "「他」和「他們」是誰？",
+          "phrases": [
+            "**他們說**",
+            "**他**要將知識指教誰呢",
+            "**他們說**"
+          ],
+          "explanation": "《中文標準譯本》在「他們說」旁邊註明這是輔助詞語。《新譯本》也把發問的人補出來。《和合本修訂版》保留引號，沒有加這三個字。原文沒有交代誰發問，開頭只問他要教誰。[1][2][3][4][6][11]"
+        },
+        {
+          "ref": "28:10",
+          "question": "這幾句聽起來像甚麼？",
+          "phrases": [
+            "**命令加命令**",
+            "**咕噥咕噥**",
+            "**重複又重複**的話"
+          ],
+          "explanation": "《中文標準譯本》先給這些聲音配上意思，有命令，有條例。《和合本修訂版》讓我們聽見那串聲音。《新譯本》說到「毫無意義的字母」，像在解釋聽的人有甚麼感受。再讀第 13 節，原來他們聽耶和華的話，也只聽到這樣的聲音。[1][2][3][4][9][12][13]"
+        },
+        {
+          "ref": "28:16",
+          "question": "這塊石頭和試驗有甚麼關係？",
+          "phrases": [
+            "**試驗過**的石頭",
+            "**衡量**的石頭",
+            "**試驗過**的石頭"
+          ],
+          "explanation": "אֶבֶן בֹּחַן（ʾeḇen bōḥan）把「石頭」和「試驗」放在一起。《和合本修訂版》的譯法叫人想到第 17 節量度的工具。另兩譯強調石頭經得起考驗。三個譯本都接着說，它是寶貴的房角石，可以安穩地作根基。[1][2][3][4][6][7]"
+        },
+        {
+          "ref": "28:16",
+          "question": "信靠的人有甚麼不同？",
+          "phrases": [
+            "必不**驚慌**",
+            "必不致**驚恐**",
+            "必不**著急**"
+          ],
+          "explanation": "《新譯本》說人不用着急。另兩譯把急忙背後的慌張也寫進去了。前面那群人急於替自己找個藏身之處，這裏，上主已經親自在錫安安放根基。[1][2][3][6][28][29]"
+        },
+        {
+          "ref": "28:19",
+          "question": "先明白才害怕，還是害怕才明白？",
+          "phrases": [
+            "只有**恐怖的事**才能使你們明白",
+            "**明白**這信息的都必驚恐",
+            "人若**明白**所傳的，必受驚恐"
+          ],
+          "explanation": "第 9 節問誰能明白「信息」，第 19 節又用了 שְׁמוּעָה（šəmûʿâ）這個詞。前面是「使人明白」的動詞，這裏用同根的不定詞。原文短短幾個字把驚恐和明白信息放在一起。三譯的先後次序雖然有別，聽見這番話的人，還能像第 15 節那樣自信嗎？[1][2][3][4][5][16][26][27]"
+        },
+        {
+          "ref": "28:28",
+          "question": "穀粒要不要壓碎？",
+          "phrases": [
+            "穀粒是**要磨碎**的",
+            "穀要**打**",
+            "穀粒怎麼要**碾碎**的呢"
+          ],
+          "explanation": "把穀粒從穀穗上打下來，和把穀粒磨成粉做餅，是兩回事。希伯來文起首的短句，可以當陳述，也可以讀成問句。三譯從不同的工序說起，讀到末了一句，都說車輪經過的時候沒有把穀粒軋碎。[1][2][3][4][7][20]"
+        }
+      ],
+      "passage": "以賽亞書 28",
+      "focus": [
+        "28:9",
+        "28:10",
+        "28:16",
+        "28:16",
+        "28:19",
+        "28:28"
+      ],
+      "images": [
+        [
+          "isaiah-grain.jpg",
+          "淺色圓盤裏盛着深褐至黑色的穀粒，有些飽滿，有些細長，還有幾小塊碎屑。",
+          "燒過的穀粒｜埃及尼羅河三角洲西部，約主前 4500–4000 年",
+          "The Met · 33.4.59 · Gift of Albert Rothbart, 1933 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/547178",
+          "這些穀粒出土於埃及的 Merimda Beni Salama。館方沒有列明是哪種穀物，年代也遠比以賽亞早。只看照片，試想一粒一粒拿在手裏，有多容易弄碎。回看第 27 節，哪些種子，農夫連車輪也不用？[2][6][43][44][45]"
+        ]
+      ],
+      "devotionalLength": 281,
+      "themes": [
+        "兩頂冠冕",
+        "使疲乏的人得安歇",
+        "與死亡立約",
+        "錫安的房角石",
+        "公義和準繩",
+        "農夫的老師"
+      ],
+      "history": [
+        "山谷頂上的城或為撒馬利亞，14 節點名耶路撒冷。The Met 33.4.59 埃及燒過的穀粒，遠較先知為早，品種未定。"
+      ],
+      "arguments": [
+        "3、18 踐踏，2、17 冰雹和水，9、26 教導及 9、19 明白信息。",
+        "以謊言為避難所、以公平為準繩、按行列種小麥。領袖、上主、農夫用同一放置動詞。"
+      ],
+      "connections": [
+        "8:15 末三動詞，代上 14 和書 10 的基遍，林前 14 聚會的話，羅 9 和彼前 2 的石頭。"
+      ],
+      "debates": [
+        "9–10 誰在說話，命令、量線或嘲諷的聲音。16 衡量或試驗，19 明白與驚恐，28 脫粒與磨碎，農事比喻不可逐物配對。"
+      ],
+      "applications": [
+        "跟人包糉，教人的也要向主學。"
+      ],
+      "studyFocus": "以 15、17、25–26 節的 שׂים 及 משפט 從田地回問治理一城的人。",
+      "meditation": "從 12、15–17 節讀到讓疲乏的人得安歇及真正能靠的根基。",
+      "faith": "新約指向基督的活石與因信得義。林前 14 的引文不把口音當作信仰指標。",
+      "range": "28"
+    },
+    "10782": {
+      "id": 10782,
+      "book": "以賽亞書",
+      "day": 796,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "חָנָה、וְחָנִיתִי",
+          "ḥānâ、wəḥānîṯî",
+          "他安營、我要安營",
+          "賽 29:1、3",
+          "第一個是基本式（Qal）第三人稱陽性單數完成式。可以說大衛當日安營攻城，也有人讀成安頓下來居住。第 3 節同一個動詞轉為第一人稱單數接續完成式，後面三次重複 עָלַיִךְ（ʿālayiḵ），衝着「你」而來。這次，圍困和攻打的意思就十分明顯了。[2][4][5][6][18][28]"
+        ],
+        [
+          "קְרָא נָא זֶה",
+          "qərāʾ nāʾ zeh",
+          "請念這個",
+          "賽 29:11–12",
+          "兩次都是同一句，先用陽性單數命令叫面前的人讀，再加一個表示請求的小字，末了是「這個」。答話的人兩次都從「不」說起。頭一個說自己不能，第二個說自己不懂。第 15 節還有另一個「懂得、知道」的問句。明明有主知道他們，他們偏問，有誰會知道我們呢？[1][2][3][4][5][6][39]"
+        ],
+        [
+          "תִּסְתַּתָּר、לַסְתִּר",
+          "tistattār、lastir",
+          "隱沒、要隱藏",
+          "賽 29:14–15",
+          "第 14 節最後一個詞，和修譯作「消失」，是反身式（Hitpael）第三人稱陰性單數未完成式。那群人的聰明像自己躲起來了。第 15 節才開頭，原文同一個字根又回來了，這次是使役式（Hiphil）不定詞，說人要把謀略藏起來。聰明剛剛不見，人還以為自己的計劃藏得多好。[1][2][3][4][5][6][10][49][50]"
+        ],
+        [
+          "יֵחָשֵׁב",
+          "yēḥāšēḇ",
+          "被看作",
+          "賽 29:16–17",
+          "這個動詞是被動式（Niphal）第三人稱陽性單數未完成式，兩次字形相同，一次在句中，一次在句末。先知先問，人怎能把陶匠看作泥？再問，田園豈不快要被看作森林？前一個問題拆穿人把事情顛倒的荒謬，後一個問題卻讓人期待，上主真會使眼前的光景改變。[1][2][3][4][5][6][8][54][55]"
+        ],
+        [
+          "דִּבְרֵי סֵפֶר",
+          "diḇrê sēp̄er",
+          "書卷上的話",
+          "賽 29:11、18、21",
+          "第 18 節，「話」是複數名詞，跟後面的「書卷」連在一起。第 11 節說「如封住的書卷」，原文也有「話」字，標準和新譯都譯出來了。第 21 節，城門口那「一句話」，用的正是同一個名詞的單數。先前沒有人念得出書上的話，有些人卻懂得憑一句話叫人蒙冤。[1][2][3][4][5][6][8][40]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書第 29 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.29.CSBT",
+          "中文譯本"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書第 29 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "中文譯本"
+        ],
+        [
+          "新譯本｜以賽亞書第 29 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/ISA.29.CNV",
+          "中文譯本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜以賽亞書 29，另核 1、8、28、30 章相連用詞及 29:11 讀寫異文",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures｜希伯來文詞形代碼，動詞語態、分詞和人稱",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "語法"
+        ],
+        [
+          "NET Bible｜賽 29 全章譯註與文本註，特別是 1–6、9、11–18、21–24 節",
+          "https://www.biblegateway.com/passage/?search=Isaiah+29&version=NET",
+          "譯註"
+        ],
+        [
+          "NABRE｜賽 29:1–2、7–8、9–16、17–24、22 註，城名與翻轉",
+          "https://bible.usccb.org/bible/isaiah/29",
+          "譯註"
+        ],
+        [
+          "J. Skinner｜Cambridge Bible for Schools and Colleges，賽 29，尤其是 6、9、18、21、23 節",
+          "https://biblehub.com/commentaries/cambridge/isaiah/29.htm",
+          "註釋"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah，賽 29:1–14、15–24 的審判與盼望",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "註釋"
+        ],
+        [
+          "Martin J. O’Kane｜Isaiah 28–33，副題 A Literary and Contextual Analysis，愛丁堡大學博士論文，1989，頁 105–116、125–133、150–159，尤見頁 133、158 的學習",
+          "https://era.ed.ac.uk/server/api/core/bitstreams/ccd2800d-b901-4041-81b4-ede5832ee9fe/content#page=169",
+          "專論"
+        ],
+        [
+          "Robin L. Routledge｜The Siege and Deliverance of the City of David in Isaiah 29:1–8，Tyndale Bulletin 43.1，1992，頁 181、188–190，耶路撒冷受圍和蒙救的張力",
+          "https://www.tyndalebulletin.org/article/31656-the-siege-and-deliverance-of-the-city-of-david-in-isaiah-29-1-8.pdf",
+          "專論"
+        ],
+        [
+          "Josiah K. Walters｜Verbal, Plenary Inspiration, and Bible Translation Method，MAJT 32，2021，頁 50–52，賽 29:13 和可 7:6–7",
+          "https://midamerica.edu/uploads/files/pdf/journal/02waltersjournal2021edited17august.pdf#page=17",
+          "專論"
+        ],
+        [
+          "七十士譯本｜Swete 版以賽亞書 29:3、5、13，希臘文的「如大衛」、財富和枉然",
+          "https://biblehub.com/sepd/isaiah/29.htm",
+          "古譯"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 28:7–9、23–29，酒、教導和奇妙的謀略",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 30:1–2、8–11，人的謀略與寫下來的教誨",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 8:12–20，敬畏、封住教誨與求問",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 1:13–17、23，學習行善和被擱下的案件",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜撒母耳記下 5:6–9，大衛與錫安的堡壘",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜列王紀下 19:32–37，亞述王不得築壘攻城",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以西結書 43:15–16，祭壇的爐臺",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.43.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜申命記 18:9–14，禁止求問死人",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜耶利米書 32:9–14，封緘和敞開的買契",
+          "https://www.bible.com/zh-TW/bible/2625/JER.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜阿摩司書 5:10–12，城門裁決與貧寒人",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜馬可福音 7:5–13，耶穌引用賽 29:13 論人的傳統",
+          "https://www.bible.com/zh-TW/bible/2625/MRK.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "馬可福音 7:7｜希臘文副詞 μάτην，枉然",
+          "https://biblehub.com/text/mark/7-7.htm",
+          "希臘文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜阿摩司書 5:10，城門和斷是非的人",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Amos.xml",
+          "希伯來文"
+        ],
+        [
+          "Brown–Driver–Briggs｜אֲרִאֵיל，祭壇爐臺與名稱的聯繫，H741",
+          "https://biblehub.com/hebrew/741.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָנָה，安營，H2583",
+          "https://biblehub.com/hebrew/2583.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דּוּר，圓、圍繞，H1754",
+          "https://biblehub.com/hebrew/1754.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צוּק，壓迫、使受困，H6693",
+          "https://biblehub.com/hebrew/6693.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אוֹב，招魂者或所招的亡靈，H178",
+          "https://biblehub.com/hebrew/178.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צָפַף，低語、呢喃，H6850",
+          "https://biblehub.com/hebrew/6850.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אָבָק，細塵，H80",
+          "https://biblehub.com/hebrew/80.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜זוּר，外人，H2114",
+          "https://biblehub.com/hebrew/2114.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּקַד，臨到、追討，H6485",
+          "https://biblehub.com/hebrew/6485.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁעַע，眼目蒙蔽及喜樂兩義，H8173",
+          "https://biblehub.com/hebrew/8173.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜תַּרְדֵּמָה，沉睡，H8639",
+          "https://biblehub.com/hebrew/8639.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָתַם，封住，H2856",
+          "https://biblehub.com/hebrew/2856.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָדַע，知道、識字，H3045",
+          "https://biblehub.com/hebrew/3045.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דָּבָר，書上的話，H1697",
+          "https://biblehub.com/hebrew/1697.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָגַשׁ，親近，H5066",
+          "https://biblehub.com/hebrew/5066.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָחַק，離遠，H7368",
+          "https://biblehub.com/hebrew/7368.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מִצְוָה，命令，H4687",
+          "https://biblehub.com/hebrew/4687.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜לָמַד，學習和教導，H3925",
+          "https://biblehub.com/hebrew/3925.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּלָא，行奇妙事，H6381",
+          "https://biblehub.com/hebrew/6381.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פֶּלֶא，奇事，H6382",
+          "https://biblehub.com/hebrew/6382.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בִּינָה，悟性，H998",
+          "https://biblehub.com/hebrew/998.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בִּין，明白、辨識，H995",
+          "https://biblehub.com/hebrew/995.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜סָתַר，隱藏，H5641",
+          "https://biblehub.com/hebrew/5641.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עֵצָה，謀略，H6098",
+          "https://biblehub.com/hebrew/6098.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מַעֲשֶׂה，作為、作品，H4639",
+          "https://biblehub.com/hebrew/4639.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָצַר，塑造，H3335",
+          "https://biblehub.com/hebrew/3335.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יֵצֶר，所造的器物，H3336",
+          "https://biblehub.com/hebrew/3336.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָשַׁב，看作，H2803",
+          "https://biblehub.com/hebrew/2803.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כַּרְמֶל，田園，H3759",
+          "https://biblehub.com/hebrew/3759.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָכַח，斷是非、指正，H3198",
+          "https://biblehub.com/hebrew/3198.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜תֹּהוּ，空無、無憑之辭，H8414",
+          "https://biblehub.com/hebrew/8414.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּדָה，贖回，H6299",
+          "https://biblehub.com/hebrew/6299.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רָאָה，看見，H7200",
+          "https://biblehub.com/hebrew/7200.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜לֶקַח，訓誨，H3948",
+          "https://biblehub.com/hebrew/3948.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קָדַשׁ，尊為聖，H6942",
+          "https://biblehub.com/hebrew/6942.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָרַץ，敬畏，H6206",
+          "https://biblehub.com/hebrew/6206.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָרִיץ，殘暴的人，H6184",
+          "https://biblehub.com/hebrew/6184.htm",
+          "詞典"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Bulla，1978.93.13，材質、出土環境和用途的兩種可能",
+          "https://www.metmuseum.org/art/collection/search/326387",
+          "館藏"
+        ],
+        [
+          "The Met Collection API｜326387，藏品編號、原圖及公有領域標記",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/326387",
+          "圖片資料"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access at The Met，公有領域影像 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版．神版｜創世記 12:1–3，亞伯蘭受召",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "29:2",
+          "question": "城名到了第 2 節，多了一幅怎樣的圖畫？",
+          "phrases": [
+            "像是**祭壇的爐臺**",
+            "它對我是**亞利伊勒**",
+            "以它為**亞利伊勒**"
+          ],
+          "explanation": "第 1 節和修、新譯都在旁註說明城名跟祭壇有關。第 2 節末，原文在 אֲרִיאֵל（ʾărîʾēl）前多了個「像」。標準正文把意思譯出來，旁註留下城名。結 43:15–16 有祭壇的爐臺，用的字跟這個城名相近。城名起初究竟是甚麼意思仍有爭議，第 2 節的比喻卻讓人想起壇上焚燒祭物的地方。[1][2][3][4][6][7][10][20][27]"
+        },
+        {
+          "ref": "29:4",
+          "question": "這聲音像誰的？",
+          "phrases": [
+            "像**幽魂**的聲音",
+            "像那**招魂者**的聲音",
+            "像**交鬼者**的聲音"
+          ],
+          "explanation": "אוֹב（ʾôḇ）可以指當時有人試圖求問的亡靈，也可以指招魂的人。譯本對發聲者有不同理解，卻都讓我們聽見從地裏出來、低得幾乎聽不清楚的聲音。這是描寫耶路撒冷受壓的比喻。申 18:10–12 明確禁止百姓求問死人。[1][2][3][4][6][16][21][31][32]"
+        },
+        {
+          "ref": "29:6",
+          "question": "上主的臨到，是為誰而來？",
+          "phrases": [
+            "**懲罰他們**",
+            "**臨到它**",
+            "**懲罰他們**"
+          ],
+          "explanation": "標準旁註另有「眷顧你」。תִּפָּקֵד（tippāqēḏ）是被動式未完成式，可以按詞形讀作「你」或「她」受察看。也有人譯成將有一次察看，不指明對象。標準和新譯正文從攻城軍隊的下場來讀，和修留下「它」。讀完第 7、8 節，至少知道一件事，攻城的人要失望了。[1][2][3][4][5][6][7][8][35]"
+        },
+        {
+          "ref": "29:9",
+          "question": "第 10 節遮住眼睛以前，百姓在做甚麼？",
+          "phrases": [
+            "**自我蒙蔽**，繼續蒙蔽",
+            "你們**沉迷宴樂**吧",
+            "**自我蒙蔽**，繼續盲目"
+          ],
+          "explanation": "這裏一對命令 הִשְׁתַּעַשְׁעוּ וָשֹׁעוּ（hištaʿašʿû wāšōʿû），可以連到蒙蔽眼目的字，也有同形字根用來說喜樂。和修讓人想到下半節喝醉的樣子，另兩譯讓人預先看見下節的眼睛。接着，標準兩次在「你們」旁註明直譯是「他們」，和修正文就從「你們」轉到「他們」。[1][2][3][4][5][6][8][10][36]"
+        },
+        {
+          "ref": "29:11",
+          "question": "那卷書到底有甚麼東西沒念出來？",
+          "phrases": [
+            "封住的書卷裡的**話**",
+            "如**封住的書卷**",
+            "密封的書卷的**話**"
+          ],
+          "explanation": "חָתוּם（ḥāṯûm）是陽性單數被動分詞，說書卷給封住了。和修讓人直接看見這件東西，另兩譯多寫了「話」。等到第 18 節，三譯都有「話」，這才聽清楚，上主的話能傳到誰的耳中。[1][2][3][4][5][6][38][40]"
+        },
+        {
+          "ref": "29:13",
+          "question": "他們向誰學敬畏？",
+          "phrases": [
+            "人所教導的**規條**",
+            "前人的**命令**",
+            "傳統的**吩咐**"
+          ],
+          "explanation": "מִצְוַת אֲנָשִׁים（miṣwaṯ ʾănāšîm）是單數的「命令」連着複數的「人」。和修和新譯把一代傳一代的意味讀出來，標準保留「人」字。從上一行口和心的距離來看，百姓縱能照着人的教法說出敬畏的話，心仍可以遠離主。[1][2][3][4][5][6][10][43][44]"
+        },
+        {
+          "ref": "29:23",
+          "question": "這一回，是兒女看見，還是有人看見兒女？",
+          "phrases": [
+            "他看見了**自己的子孫**",
+            "當**他的兒女看見**",
+            "他看見了**他的子孫**"
+          ],
+          "explanation": "בִּרְאֹתוֹ（birʾōṯô）是介詞連着不定詞，字尾是單數的「他」。標準、新譯正文和和修旁註把雅各讀作看見的人，兒女就是上主手所作的。和修正文則讀成兒女看見主的作為。下一個「尊為聖」的動詞是複數。無論誰先看見，都有一群人一起尊上主的名為聖。[1][2][3][4][5][6][8][51][59][61]"
+        }
+      ],
+      "passage": "以賽亞書 29",
+      "focus": [
+        "29:2",
+        "29:4",
+        "29:6",
+        "29:9",
+        "29:11",
+        "29:13",
+        "29:23"
+      ],
+      "images": [
+        [
+          "isaiah-bulla.jpg",
+          "淺褐色泥塊略呈圓形，左上有裂紋，中央偏左留有一圈較深的印痕。",
+          "帶印痕的泥封｜波斯帝國帕薩爾加德，約主前六世紀中至四世紀末",
+          "The Met · 1978.93.13 · Purchase, H. Dunscombe Colt Gift, 1978 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/326387",
+          "這塊沒有燒過的泥，最寬只有 3.8 厘米，出土於今天伊朗西南部。館方認為它可能曾繫在文書上，也可能是辦事用的憑證。印紋很淡。館方推測，圖案可能是從帶翼圓盤探出身來的人像，所指仍有爭議。單憑這件較晚的波斯文物，無法推斷以賽亞筆下的書卷怎樣封。耶 32:10–11 記下買契有封緘的一張，也有敞開的一張。看看中央的印痕，再讀第 11 節。那位識字的人有困難，問題出在印紋看不清，還是書卷仍然封着？[2][22][38][64][65][66]"
+        ]
+      ],
+      "devotionalLength": 267,
+      "themes": [
+        "圍城與拯救",
+        "封住的書卷",
+        "嘴唇和心",
+        "陶匠與陶土",
+        "城門口的話",
+        "領受訓誨"
+      ],
+      "history": [
+        "亞利伊勒與錫安，築壘與王下 19 不能直接重合。The Met 1978.93.13 帕薩爾加德泥封，鑑別印紋與用途都有局限。"
+      ],
+      "arguments": [
+        "兩次安營、兩位讀者，城外夢醒和城內沉睡。",
+        "14–15 隱藏，16–17 看作，18 書上的話與 21 斷案，13 和 24 同根的領受。"
+      ],
+      "connections": [
+        "28:29 奇妙的謀略，8:13–20 封卷，1:23 與摩 5 城門，30:8 寫在書上，可 7 人的傳統。"
+      ],
+      "debates": [
+        "城名、古譯像大衛、5 節財富及敵人、臨到的對象、9 節蒙蔽或宴樂、23 節誰看見誰。"
+      ],
+      "applications": [
+        "聚會通告附可放大和朗讀的文字。"
+      ],
+      "studyFocus": "按 13–16、23–24 及 21 節看人怎樣「領受」，誰失了聰明，又是誰說陶匠不懂。",
+      "meditation": "據 11–13、18–21 回看嘴唇和心的距離、困苦者歡喜的理由與一句話。",
+      "faith": "招魂為聲音的比方。分辨人所傳的和神的誡命，不以視聽能力或識字程度量度信心。",
+      "range": "29"
     }
   },
   "canonical": {
