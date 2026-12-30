@@ -38,7 +38,8 @@ const vols=[
  ['hosea','何西阿書','HOS','何',[47]],
  ['jonah','約拿書','JON','拿',[48]],
  ['isaiah','以賽亞書','ISA','賽',[49,52,63,65],true],
- ['micah','彌迦書','MIC','彌',[51],true]
+ ['micah','彌迦書','MIC','彌',[51],true],
+ ['nahum','那鴻書','NAM','鴻',[51],true]
 ].map(([slug,name,code,abbr,steps,staged=false],i)=>{
  // Psalm group 7 owns slot 29. Append all new books after it.
  const pack=i<6?i+5:i<11?i+7:i<21?i+8:i+9
@@ -2008,7 +2009,7 @@ function act(command){
  const [a,arg]=command.split(':'),n=Number(arg)
  if(pages.includes(a)){lib=notetab=mode=cat=0;yearIndex=openSegment=-1;return go(a)}
  switch(a){
- case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':lib=vols.find(v=>v.slug===a).lib;return go('bible')
+ case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':case 'nahum':lib=vols.find(v=>v.slug===a).lib;return go('bible')
  case 'psalms':lib=5;return go('bible')
  case 'james':lib=4;return go('bible')
  case 'mark':lib=3;return go('bible')
