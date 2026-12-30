@@ -241672,6 +241672,813 @@
       "meditation": "按 8–10、12、15 說出誰賜福、誰受託，記下一個名字及職務。",
       "faith": "不把殿中供應直接當作今日奉獻比例，或把亨通當作無災承諾。",
       "range": "31"
+    },
+    "10828": {
+      "id": 10828,
+      "book": "歷代志下",
+      "day": 841,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַיַּעְזְרוּהוּ … לְעָזְרֵנוּ",
+          "wayyaʿzərûhû … ləʿāzərēnû",
+          "他們幫助他……幫助我們",
+          "代下 32:3、8",
+          "同是 עזר（ʿzr，幫助）的基本式（Qal）。前一個是敘事未完成式第三人稱陽性複數，末尾的「他」指王。後一個是帶介詞的附屬不定詞，末尾換作「我們」。有人肯幫助王，王自己仍跟這群人一起等候神的幫助。[2][3][6][9][28][29]"
+        ],
+        [
+          "וַיִּסָּמְכוּ",
+          "wayyissāməḵû",
+          "他們倚靠、得到支持",
+          "代下 32:8",
+          "動詞 סמך（smk）的 Niphal 敘事未完成式第三人稱陽性複數，後面接 עַל（ʿal，在……之上）。王的話給百姓一個倚靠，和修說他們「得到鼓勵」。第 10 節亞述王來問倚靠甚麼，用的是另一個動詞 בטח（bṭḥ）。讀者卻已聽過支撐百姓的那番話。[2][3][7][8][28][30][31]"
+        ],
+        [
+          "מוֹפֵת",
+          "môp̄ēṯ",
+          "預兆、奇事",
+          "代下 32:24、31",
+          "陽性單數名詞。第 24 節說上主給了王一個預兆。第 31 節在這個名詞前加上定冠詞 הַ（ha），使者來打聽「那件奇事」。很可能就是前面所說的預兆。要讀到日影怎樣退後，還要翻到另外兩卷書。[2][3][21][28][32][33][34]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜代下 31:1、11–15、20–21，拆壇、倉房和忠誠的評語",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 32，全章",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Chr.32.1–33，希伯來文、分節和詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 32:1，虔誠的事和進犯的目標",
+          "https://tips.translation.bible/tip_verse/2chr-321/",
+          "翻譯手冊"
+        ],
+        [
+          "Thomas L. Constable｜Notes on 2 Chronicles，2026 版，頁 86–88，守城、驕傲和巴比倫使者的考驗",
+          "https://www.soniclight.com/tcon/notes/pdf/2chronicles.pdf",
+          "福音派註釋"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 32:3，第 3–4 節堵住水源的目的",
+          "https://tips.translation.bible/tip_verse/2chr-323/",
+          "翻譯手冊"
+        ],
+        [
+          "NET Bible｜2 Chronicles 32，1–12、15、21–26、31–33 節譯註和 22 節文本註",
+          "https://www.biblegateway.com/passage/?search=2%20Chronicles%2032&version=NET",
+          "釋經與文本"
+        ],
+        [
+          "Cambridge Bible for Schools and Colleges｜2 Chronicles 32:3–8、19–31，水源、血肉之臂、亞述王的死和申 8:2",
+          "https://biblehub.com/commentaries/cambridge/2_chronicles/32.htm",
+          "歷史註釋"
+        ],
+        [
+          "Brown–Driver–Briggs｜עזר，幫助，代下 32:3、8，Bible Hub H5826",
+          "https://biblehub.com/hebrew/5826.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 22:8–11，水、牆、軍械和沒有仰望的主",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 32:9，西拿基立、拉吉與臣僕",
+          "https://tips.translation.bible/tip_verse/2chr-329/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 32:14，亞述王怎樣比較列國",
+          "https://tips.translation.bible/tip_verse/2chr-3214/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 32:15，不要信和末句的複數",
+          "https://tips.translation.bible/tip_verse/2chr-3215/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 32:17，信裏的比較",
+          "https://tips.translation.bible/tip_verse/2chr-3217/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜賽 37:14–20、36–38，禱告、人手所造的和亞述王的結局",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王下 19:14–19、35–37，向神禱告和西拿基立的死",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "A. Kirk Grayson、Jamie Novotny｜The Royal Inscriptions of Sennacherib, King of Assyria，Part 2，RINAP 3/2，導言頁 1，西拿基立遇害的時間與史料分歧",
+          "https://oracc.museum.upenn.edu/rinap/downloads/Grayson_Novotny_RINAP_3_2.pdf#page=38",
+          "亞述史料"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 32:22，原文和古譯的兩種結尾",
+          "https://tips.translation.bible/tip_verse/2chr-3222/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 32:26，謙卑與王在世的日子",
+          "https://tips.translation.bible/tip_verse/2chr-3226/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 32:28，收藏甚麼和哪些牲畜",
+          "https://tips.translation.bible/tip_verse/2chr-3228/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 32:31，使者所問的、上主的考驗及其目的",
+          "https://tips.translation.bible/tip_verse/2chr-3231/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜代下 33:1–3，瑪拿西所建的壇",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Mark A. Wilson｜HezekiahTunnel.jpg，地點、作者、上載紀錄和作者授予公有領域的聲明",
+          "https://commons.wikimedia.org/wiki/File:HezekiahTunnel.jpg",
+          "照片及授權"
+        ],
+        [
+          "Wikimedia Commons｜HezekiahTunnel.jpg，1,000 × 750，隧道內部",
+          "https://upload.wikimedia.org/wikipedia/commons/6/68/HezekiahTunnel.jpg",
+          "實景照片"
+        ],
+        [
+          "Amos Frumkin、Aryeh Shimron、Jeff Rosenbaum｜Radiometric dating of the Siloam Tunnel, Jerusalem，Nature 425（2003），頁 169–171，公開摘要，鐵器時代第二期",
+          "https://www.nature.com/articles/nature01875",
+          "考古研究"
+        ],
+        [
+          "Ronny Reich、Eli Shukron｜The Date of the Siloam Tunnel Reconsidered，Tel Aviv 38.2（2011），頁 147–157，作者摘要，建議更早的完工時間",
+          "https://doi.org/10.1179/033443511X13099584885268",
+          "考古研究"
+        ],
+        [
+          "OpenAlex｜W2072696772，Reich、Shukron 的文章資料及公開摘要詞序",
+          "https://api.openalex.org/works/https://doi.org/10.1179/033443511x13099584885268",
+          "摘要資料"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，動詞詞幹、人稱、詞性和字尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "Bible Hub｜2 Chronicles 32:8 Hebrew Text Analysis，幫助我們的不定詞與字尾",
+          "https://biblehub.com/text/2_chronicles/32-8.htm",
+          "原文語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜סמך，倚靠、倚仗勉勵的話，代下 32:8，Bible Hub H5564",
+          "https://biblehub.com/hebrew/5564.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בטח，信賴、倚靠，Bible Hub H982",
+          "https://biblehub.com/hebrew/982.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מוֹפֵת，徵兆、奇事，Bible Hub H4159",
+          "https://biblehub.com/hebrew/4159.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜王下 20:1–21，病、日影、巴比倫來客和引水入城",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 38:1–8，應許脫離亞述和日影的預兆",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "中文標準譯本｜歷代志下 32，全章",
+          "https://www.bible.com/zh-TW/bible/312/2CH.32.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜歷代志下 32，全章",
+          "https://www.bible.com/zh-TW/bible/40/2CH.32.CNV",
+          "繁體經文"
+        ],
+        [
+          "Brown–Driver–Briggs｜אֱמֶת，代下 31:20 與 32:1，忠實，Bible Hub H571",
+          "https://biblehub.com/hebrew/571.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "L. C. L. Brenton 英譯七十士譯本（1851）｜2 Chronicles 32:21–22，救出與安定",
+          "https://biblehub.com/sep/2_chronicles/32.htm",
+          "古譯對照"
+        ],
+        [
+          "Brown–Driver–Briggs｜נסה，試驗希西家，代下 32:31，Bible Hub H5254",
+          "https://biblehub.com/hebrew/5254.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עזב，暫時離開和目的語，代下 32:31，Bible Hub H5800",
+          "https://biblehub.com/hebrew/5800.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜ידע，知道，Bible Hub H3045",
+          "https://biblehub.com/hebrew/3045.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 39:1–8，給巴比倫使者看的東西和未來的日子",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Ligonier Ministries｜The Need for a Better King，王下 20 和代下 32:27–31，王受考驗、敘事與事件的次序",
+          "https://learn.ligonier.org/devotionals/need-for-a-better-king",
+          "福音派對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王下 18:13–17，堅固城、貢銀和拉吉",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜代下 6:28–30，被圍、疾病與惟有上主知道人的心",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 8:2–3、11–18，曠野的考驗和飽足以後的心",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Deut.8.2，考驗、知道和你的心",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Deut.xml",
+          "希伯來文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜雅 1:12–15，忍受試煉和受誘惑",
+          "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "32:1",
+          "question": "昨天最後給王的評語，今天還在嗎？",
+          "phrases": [
+            "這些**虔誠**的行為之後",
+            "在這些**虔誠**的事以後",
+            "這些**忠誠**的事以後"
+          ],
+          "explanation": "「虔誠」所譯的 אֱמֶת（ʾĕmeṯ），和上一章 20 節和修的「忠誠」是同一個名詞。新譯本在今天用「忠誠」。接下來遭人攻打，沒有把這個字抹去。[1][2][3][4][35][36][37]"
+        },
+        {
+          "ref": "32:3",
+          "question": "領袖和勇士怎樣回應？",
+          "phrases": [
+            "他們都**幫助**他",
+            "他們都**幫助**他",
+            "他們都**贊同**"
+          ],
+          "explanation": "新譯本把他們的反應跟王的商議連起來讀。原文用「幫助」。接着第 4 節讓我們看見許多百姓聚在一起，實際動手塞住水源。[2][3][6][9][35][36]"
+        },
+        {
+          "ref": "32:7",
+          "question": "比的是數目還是力量？",
+          "phrases": [
+            "比與他們一起的**更強大**",
+            "比與他們同在的**更大**",
+            "比和他們同在的**更多**"
+          ],
+          "explanation": "面對大軍，讀「更多」容易想起兩方有多少人。第 8 節王自己說明兩邊各有誰，一邊是血肉的膀臂，另一邊是耶和華。這就幫助我們聽懂「更大」的分量。[2][3][7][8][35][36]"
+        },
+        {
+          "ref": "32:15",
+          "question": "他們叫百姓不要相信誰？",
+          "phrases": [
+            "你們**不要相信他**",
+            "也**不要相信他**",
+            "你們也**不要信他**"
+          ],
+          "explanation": "三譯的「他」都指向希西家。亞述王接着把救人的能力也否定了。叫百姓不相信希西家的話，牽涉他們怎樣看待王所說的那一位。[2][3][7][13][35][36]"
+        },
+        {
+          "ref": "32:22",
+          "question": "救他們脫險之後呢？",
+          "phrases": [
+            "使他們**四圍安定**",
+            "又賜他們**四境平安**",
+            "又使他們**四境平安**"
+          ],
+          "explanation": "中文標準譯本和和修都有旁註。馬索拉本是「引導他們」，古希臘譯本讀成賜他們安歇。三譯正文都見安定。無論採哪一讀，前半句「救」的主語都是耶和華。[2][3][7][18][35][36][38]"
+        },
+        {
+          "ref": "32:26",
+          "question": "誰謙卑下來？",
+          "phrases": [
+            "他與耶路撒冷的居民就**謙卑下來**",
+            "就**一同謙卑**",
+            "他和耶路撒冷的居民都**謙卑下來**"
+          ],
+          "explanation": "第 25 節先說王心高。這裏三譯都把城裏的人包括在謙卑下來的人中。中文標準譯本開首加了「知道」，旁註說明這是輔助詞語。[2][3][19][35][36]"
+        },
+        {
+          "ref": "32:31",
+          "question": "誰派人來問？",
+          "phrases": [
+            "巴比倫**眾首領**派遣使者",
+            "巴比倫**諸侯**差遣使者",
+            "巴比倫**王**的使者奉派"
+          ],
+          "explanation": "原文「首領」是複數，中文標準譯本和和修都讀得出來。新譯本跟王下 20:12 讀起來很接近。這裏三譯都沒有把使者的問題寫成直接引語。[2][3][21][33][35][36]"
+        }
+      ],
+      "passage": "歷代志下 32",
+      "focus": [
+        "32:1",
+        "32:3",
+        "32:7",
+        "32:15",
+        "32:22",
+        "32:26",
+        "32:31"
+      ],
+      "images": [
+        [
+          "chronicles2-tunnel.jpg",
+          "背着紅黑色背囊的人在狹窄的石壁之間前行，一手扶着左邊石壁，前面一片昏暗。",
+          "耶路撒冷西羅亞隧道內｜現代實景照片，2007 年首次上載",
+          "Mark A. Wilson, The College of Wooster · Wikimedia Commons · 作者釋出至公有領域",
+          "https://commons.wikimedia.org/wiki/File:HezekiahTunnel.jpg",
+          "請看行人的肩膊離兩邊石壁有多遠。這條水道常稱為「希西家隧道」。測年研究支持它建於鐵器時代，也有學者根據隧道北端的發掘，認為它在希西家以前已經完成。相片可以帶我們看通道有多窄，不能判斷是哪一位王開鑿的。回到第 4、30 節，兩處各說了水的哪一件事？[2][6][23][24][25][26][27]"
+        ]
+      ],
+      "devotionalLength": 273,
+      "themes": [
+        "與我們同在",
+        "誰幫助誰",
+        "亨通之後",
+        "考驗人心"
+      ],
+      "history": [
+        "主前 701 年入侵、681 年西拿基立遇害。Mark A. Wilson 西羅亞隧道相片，作者釋出公有領域，工程定年有不同主張。"
+      ],
+      "arguments": [
+        "幫助王與幫助我們，牆上聽到的挑戰與向天呼求。",
+        "兩次亨通以後，各有一批使者帶來問題。"
+      ],
+      "connections": [
+        "回 805 遮讀、762 修城、王下 18–20、賽 37–39、昨日忠誠，代下 6:30、申 8、雅 1，明日再見巴比倫和基訓。"
+      ],
+      "debates": [
+        "15 救的單複數，22 引導與安定，前後兩次水工，患病時間，是否通過考驗。"
+      ],
+      "applications": [
+        "近況好轉，讓曾陪我們禱告的人一同感恩。"
+      ],
+      "studyFocus": "32:24–25、27–31，כֹּל 從王所做的一切移到王心裏的一切。",
+      "meditation": "3–4、8、20 人的幫忙和禱告，24–25 領受與回報。",
+      "faith": "不以王受圍否定忠心，不以王的驕傲推論患病原因。考驗不是引誘，離開未說永久棄絕。",
+      "range": "32"
+    },
+    "10829": {
+      "id": 10829,
+      "book": "歷代志下",
+      "day": 842,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַיָּשֶׂם … אָשִׂים",
+          "wayyāśem … ʾāśîm",
+          "他立了……我要立",
+          "代下 33:7",
+          "同一個動詞 שׂים（śym，放置）的基本式（Qal）。前面是敘事未完成式第三人稱陽性單數，後面是未完成式第一人稱單數。說「他立」的是作者，說「我要立」的是神。在同一座殿，一邊是王立的像，一邊是神要立的名。[1][10][11][12][43]"
+        ],
+        [
+          "לְהָסִיר … וַיָּסַר",
+          "ləhāsîr … wayyāsar",
+          "使……挪移，除掉",
+          "代下 33:8、15",
+          "動詞 סור（swr）都用使役式（Hiphil）。第 8 節是帶介詞的附屬不定詞，說到上主不再使以色列的腳離開這地的條件。第 15 節是敘事未完成式第三人稱陽性單數。王曾經被帶離這地。等他回來，這次由他負責除掉的，又是甚麼？[1][10][13][27][43][44][45][46]"
+        ],
+        [
+          "וַיִּכָּנַע … לֹא נִכְנַע",
+          "wayyikkānaʿ … lōʾ niḵnaʿ",
+          "他謙卑下來……他沒有謙卑下來",
+          "代下 33:12、23",
+          "都是 כנע（knʿ）的 Niphal 第三人稱陽性單數。先是敘事未完成式，跟着有「極其」一詞。後是完成式，前面有否定詞。第 23 節再用同一個動詞的附屬不定詞說到瑪拿西的謙卑。父親做了、兒子沒有做的事，同一句寫了兩次。[1][10][21][32][33][43][47]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜歷代志下 33，全章",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜代下 32:12、26、30–33，希西家拆壇、謙卑、引水與繼位",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜代下 6:36–39，在被擄之地禱告",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜代下 31:1，眾人拆毀丘壇",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 33:5，兩處院子與天上的萬象",
+          "https://tips.translation.bible/tip_verse/2chr-335/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜申 12:29–31，禁止效法列國獻兒女",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 18:9–14，經火、占卜與求問死人",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "SIL Translator’s Notes｜2 Chronicles 33:6a–c，以兒女為祭的解讀",
+          "https://tips.translation.bible/tip_verse/2chr-336/",
+          "翻譯註釋"
+        ],
+        [
+          "NET Bible｜2 Chronicles 33，6、10–14、16、18–19、22–23 節譯註",
+          "https://www.biblegateway.com/passage/?search=2%20Chronicles%2033&version=NET",
+          "釋經與文本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜2Chr.33.1–25，希伯來文、分節和詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Bible Hub｜2 Chronicles 33:7 Hebrew Text Analysis，他放置和我要立",
+          "https://biblehub.com/text/2_chronicles/33-7.htm",
+          "原文語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜שׂים，放置、立名，Bible Hub H7760",
+          "https://biblehub.com/hebrew/7760.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 33:8，以色列的腳、土地和條件",
+          "https://tips.translation.bible/tip_verse/2chr-338/",
+          "翻譯手冊"
+        ],
+        [
+          "中文標準譯本｜歷代志下 33，全章",
+          "https://www.bible.com/zh-TW/bible/312/2CH.33.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜歷代志下 33，全章",
+          "https://www.bible.com/zh-TW/bible/40/2CH.33.CNV",
+          "繁體經文"
+        ],
+        [
+          "Bible Hub｜2 Chronicles 33:10 Hebrew Text Analysis，不肯聽",
+          "https://biblehub.com/text/2_chronicles/33-10.htm",
+          "原文語法"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 33:11，鉤子、銅鏈、亞述屬王和巴比倫",
+          "https://tips.translation.bible/tip_verse/2chr-3311/",
+          "翻譯手冊"
+        ],
+        [
+          "Cambridge Bible for Schools and Colleges｜2 Chronicles 33:11–23，巴比倫、兩位王在急難中、後世的禱文與亞們",
+          "https://biblehub.com/commentaries/cambridge/2_chronicles/33.htm",
+          "歷史註釋"
+        ],
+        [
+          "Thomas L. Constable｜Notes on 2 Chronicles，2026 版，頁 88–93，兩卷書對瑪拿西的記述、被擄和悔改",
+          "https://www.soniclight.com/tcon/notes/pdf/2chronicles.pdf",
+          "福音派註釋"
+        ],
+        [
+          "和合本修訂版・神版｜代下 28:22–23，亞哈斯在急難的時候",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Bible Hub｜2 Chronicles 33:12 Hebrew Text Analysis，急難與謙卑",
+          "https://biblehub.com/text/2_chronicles/33-12.htm",
+          "原文語法"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 33:12，急難、求恩與列祖的神",
+          "https://tips.translation.bible/tip_verse/2chr-3312/",
+          "翻譯手冊"
+        ],
+        [
+          "Bible Hub｜2 Chronicles 33:13 Hebrew Text Analysis，應允、垂聽和使他歸回",
+          "https://biblehub.com/text/2_chronicles/33-13.htm",
+          "原文語法"
+        ],
+        [
+          "Ligonier Ministries｜Manasseh’s Repentance，代下 33:10–20，回應上主的憐憫與猶大被擄的原因",
+          "https://learn.ligonier.org/devotionals/manassehs-repentance",
+          "福音派對讀"
+        ],
+        [
+          "和合本修訂版・神版｜代下 7:12–16，謙卑與垂聽",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 33:14，城牆的走向和建造",
+          "https://tips.translation.bible/tip_verse/2chr-3314/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 33:15，從殿內到城外",
+          "https://tips.translation.bible/tip_verse/2chr-3315/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 33:16，正文、旁讀與重修祭壇",
+          "https://tips.translation.bible/tip_verse/2chr-3316/",
+          "翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 33:19，何賽、先見和他的先見",
+          "https://tips.translation.bible/tip_verse/2chr-3319/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜王下 21:1–26，瑪拿西、先知的話、無辜人的血與亞們",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 33:20，宮中與王下 21:18",
+          "https://tips.translation.bible/tip_verse/2chr-3320/",
+          "翻譯手冊"
+        ],
+        [
+          "Bible Hub｜2 Chronicles 33:23 Hebrew Text Analysis，一節內兩次謙卑",
+          "https://biblehub.com/text/2_chronicles/33-23.htm",
+          "原文語法"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 33:23，父子兩人的不同回應",
+          "https://tips.translation.bible/tip_verse/2chr-3323/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜代下 34:1，約西亞登基的年歲",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，UBS，2014，代下 33:25，兩次這地的百姓",
+          "https://tips.translation.bible/tip_verse/2chr-3325/",
+          "翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜王下 19:37，以撒‧哈頓繼位",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "USCCB，NABRE｜2 Chronicles 33:11、13，亞述銘文的證據範圍與後世的禱文",
+          "https://bible.usccb.org/bible/2chronicles/33",
+          "譯註"
+        ],
+        [
+          "The Met｜Cuneiform prism: inscription of Esarhaddon，86.11.342，年代、材質與可能的出土地",
+          "https://www.metmuseum.org/art/collection/search/321966",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜321966，物件、尺寸、來源和開放標記",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321966",
+          "館藏記錄"
+        ],
+        [
+          "The Met｜DP-32720-001.jpg，館方展示圖",
+          "https://images.metmuseum.org/CRDImages/an/web-large/DP-32720-001.jpg",
+          "展示圖"
+        ],
+        [
+          "The Met｜Open Access at The Met，公有領域圖像的開放使用",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "Creative Commons｜CC0 1.0 公眾領域貢獻宣告",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "使用條款"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，動詞詞幹、人稱、詞性和字尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜סור，使挪移、除去，Bible Hub H5493",
+          "https://biblehub.com/hebrew/5493.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜2 Chronicles 33:8 Hebrew Text Analysis，使腳挪移",
+          "https://biblehub.com/text/2_chronicles/33-8.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub｜2 Chronicles 33:15 Hebrew Text Analysis，除掉",
+          "https://biblehub.com/text/2_chronicles/33-15.htm",
+          "原文語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜כנע，謙卑自己，代下 33:12、19、23，Bible Hub H3665",
+          "https://biblehub.com/hebrew/3665.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שׁוב，使歸回，Bible Hub H7725",
+          "https://biblehub.com/hebrew/7725.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜2 Chronicles 33:19 Hebrew Text Analysis，應允與謙卑的不定詞",
+          "https://biblehub.com/text/2_chronicles/33-19.htm",
+          "原文語法"
+        ],
+        [
+          "Brown–Driver–Briggs｜קשׁב，留心聽，Bible Hub H7181",
+          "https://biblehub.com/hebrew/7181.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שׁמע，聽、垂聽禱告，Bible Hub H8085",
+          "https://biblehub.com/hebrew/8085.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עתר，接受懇求，代下 33:13、19，Bible Hub H6279",
+          "https://biblehub.com/hebrew/6279.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜王下 24:1–4，從猶大的遭遇回看流血的事",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "33:6",
+          "question": "譯者有沒有把「經火」的意思也譯出來？",
+          "phrases": [
+            "使自己的**兒女經火**",
+            "使他的**兒子經火**",
+            "把自己的兒女**用火燒為祭**"
+          ],
+          "explanation": "原文的「兒子」是複數。「使……經火」保留了原來的說法，新譯本明說是把兒女獻為祭物。申 18:10 禁止人使兒女經火，申 12:31 更明說有把兒女燒獻給神明的事。有人認為這裏指另一種儀式。經文沒有細述過程，卻明說是王所行的惡。[1][6][7][8][9][10][14][15]"
+        },
+        {
+          "ref": "33:10",
+          "question": "上主做了甚麼？",
+          "phrases": [
+            "對瑪拿西和他的子民**說話**",
+            "耶和華**警戒**瑪拿西",
+            "耶和華曾**警告**瑪拿西"
+          ],
+          "explanation": "原文在這裏用「說話」。讀到下半節「不聽」，再看第 18 節那些先見奉誰的名向王說話，就較明白和修和新譯本為甚麼把語氣也帶了出來。[1][9][10][14][15][16]"
+        },
+        {
+          "ref": "33:11",
+          "question": "捉住王的器具，三譯都看得一樣清楚嗎？",
+          "phrases": [
+            "用**鉤子**捉住瑪拿西",
+            "用**手銬**銬住瑪拿西",
+            "用**鈎子**鈎著瑪拿西"
+          ],
+          "explanation": "原詞可以指荊棘，這裏很可能指鉤。用法和扣在身體哪一部分並不確定。「手銬」提供了另一幅圖畫。接着的銅鏈是第二件器具，三譯都有。[1][9][10][14][15][17][18]"
+        },
+        {
+          "ref": "33:12",
+          "question": "他在求甚麼？",
+          "phrases": [
+            "懇求他的神耶和華的**恩寵**",
+            "懇求**耶和華**",
+            "懇求**耶和華**"
+          ],
+          "explanation": "原文用了含有「面」字的說法，表示懇求對方施恩。中文標準譯本把所求的「恩寵」也說出來。三譯接下來都提到他怎樣來到列祖的神面前。[1][9][10][14][15][21][22]"
+        },
+        {
+          "ref": "33:13",
+          "question": "回到耶路撒冷以後，王怎樣了？",
+          "phrases": [
+            "**恢復王權**",
+            "仍**坐王位**",
+            "恢復他的**王位**"
+          ],
+          "explanation": "「仍坐」容易叫人以為一切如常。原文先說上主「使他歸回」，接着說到耶路撒冷和他的王權。這個曾被人捆走的王，可以回到原位，作者把這事歸給上主。[1][10][14][15][19][23][48]"
+        },
+        {
+          "ref": "33:17",
+          "question": "哪一個詞把獻祭的對象限得很清楚？",
+          "phrases": [
+            "雖然**只是**獻給耶和華",
+            "他們**只**獻給耶和華",
+            "儘管**只**向耶和華"
+          ],
+          "explanation": "原文的 רַק（raq，只）就在「給耶和華」前面，限制的是敬拜的對象。三譯在上半節都保留了「仍」字，說出獻祭的地方並沒有隨之改變。[1][10][14][15][18]"
+        },
+        {
+          "ref": "33:19",
+          "question": "記下這些事的，是一個有名字的人嗎？",
+          "phrases": [
+            "《**何賽**紀事》",
+            "**何賽**",
+            "**先見**"
+          ],
+          "explanation": "和修保留人名，旁註提到「我的先見」。新譯本註明，正文參照另一抄本和古希臘譯本。按現有馬索拉本，把末字讀作人名何賽較自然。無論採哪一讀，這節都交代了除禱告以外還記下哪些事。[1][10][14][15][29][49]"
+        }
+      ],
+      "passage": "歷代志下 33",
+      "focus": [
+        "33:6",
+        "33:10",
+        "33:11",
+        "33:12",
+        "33:13",
+        "33:17",
+        "33:19"
+      ],
+      "images": [
+        [
+          "chronicles2-prism.jpg",
+          "泥製稜柱的殘片，幾道直稜把密密的楔形文字分開，右面的斷邊截斷了好幾行字。",
+          "亞述王以撒‧哈頓的楔形文字稜柱殘片｜新亞述時期，約主前 681 年，泥製，可能來自巴比倫",
+          "The Metropolitan Museum of Art, New York · Purchase, 1886 · 86.11.342 · Public Domain · CC0",
+          "https://www.metmuseum.org/art/collection/search/321966",
+          "沿着直稜看過去，幾個面都刻有文字。再看館方的兩項資料。這是亞述王以撒‧哈頓的銘文，可能的出土地卻在巴比倫。以撒‧哈頓是西拿基立的兒子。第 11 節沒說是哪一位亞述王，我們也不能拿這塊殘片當作瑪拿西被擄的記錄。[1][17][36][37][38][39][40][41][42]"
+        ]
+      ],
+      "devotionalLength": 277,
+      "themes": [
+        "不聽與垂聽",
+        "禱告與謙卑",
+        "立名與立像",
+        "回轉與後果"
+      ],
+      "history": [
+        "亞述統治與巴比倫，The Met 86.11.342 稜柱的可能出土地不證實被擄事件。"
+      ],
+      "arguments": [
+        "同一座殿立像與立名，遠方的王求恩。",
+        "除掉偶像後仍有人上丘壇，亞們拜像不效法謙卑。"
+      ],
+      "connections": [
+        "805、810 遠地，811 代下 7，837 急難，841 基訓和使者，771 王下 21、王下 24。以約西亞登基交接。"
+      ],
+      "debates": [
+        "經火、鉤與手銬、16 寫讀兩式、何賽或先見。後出的《瑪拿西禱詞》不填經文空白。"
+      ],
+      "applications": [
+        "翻到早已收到的電郵，向原來聽過指責的人更正。"
+      ],
+      "studyFocus": "33:18–19 禱告之後，第 18 節讀回第 10 節神先說話，19 讀回 13 神如何應允。",
+      "meditation": "10、13 誰聽，7、15 甚麼可補救，22–23 兒子像與不像父親之處。",
+      "faith": "求恩蒙垂聽與流血的後果都須讀。不能用復位要求受害者重拾信任或使傷人者復職。",
+      "range": "33"
     }
   },
   "canonical": {
