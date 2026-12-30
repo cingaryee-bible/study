@@ -24,7 +24,7 @@
     ],
     [
       366,
-      675
+      685
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      675
+      685
     ]
   ],
   "pendingFullText": [
     [
-      676,
+      686,
       730
     ]
   ],
   "next": {
-    "day": 676,
-    "id": 10664,
+    "day": 686,
+    "id": 10674,
     "book": "約伯記",
-    "range": "22"
+    "range": "34"
   },
   "queue": [
-    [
-      676,
-      685
-    ],
     [
       686,
       694
@@ -20209,6 +20205,319 @@
           "676 回伯 22，868 詩 44 僅有日序。"
         ]
       }
+    },
+    {
+      "range": [
+        676,
+        685
+      ],
+      "date": "2026-12-30",
+      "theme": "說話的人有沒有讓別人申訴？",
+      "base": "ff365b57c29cb91833d768c9e0a1b30f5d552b1d",
+      "build": "4c20a99e68c3ee35",
+      "entries": [
+        {
+          "day": 676,
+          "id": 10664,
+          "book": "約伯記",
+          "range": "22",
+          "passage": "約伯記 22",
+          "revision": 5,
+          "fingerprint": "e11d786b58cd5532ab7977d60405000fea3966bc6c627e6c595a1971ecb0b06b",
+          "minutes": 31,
+          "focus": "兩個人都說自己與惡人無關。",
+          "reading": "誰因手中清潔獲救。",
+          "observation": "索取、拒助與因此",
+          "meditation": "無法借用的人也有需要",
+          "religion": "埃及長衣與困苦人的夜晚。",
+          "comparison": [
+            "22:2",
+            "22:9",
+            "22:17",
+            "22:21",
+            "22:29",
+            "22:30"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 277,
+          "example": "輪椅按金與買餸錢",
+          "response": "找其他擔保安排",
+          "open": [],
+          "acceptedBuild": "4c20a99e68c3ee35"
+        },
+        {
+          "day": 677,
+          "id": 10665,
+          "book": "約伯記",
+          "range": "23、24",
+          "passage": "約伯記 23、約伯記 24",
+          "revision": 5,
+          "fingerprint": "42d0abd38a51422b0af56c4047cce106ca06253c083ea8faddd94f184621718b",
+          "minutes": 36,
+          "focus": "找不到申訴的地方和日子。",
+          "reading": "不強換說話者，等待與被割的穗。",
+          "observation": "尋路、被趕、避光",
+          "meditation": "判決以前也需吃飯",
+          "religion": "收割中吃飽的路得。",
+          "comparison": [
+            "23:10",
+            "23:17",
+            "24:1",
+            "24:9",
+            "24:12",
+            "24:22"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 268,
+          "example": "等候處理時仍有日用",
+          "response": "先照應一天所需",
+          "open": [],
+          "acceptedBuild": "4c20a99e68c3ee35"
+        },
+        {
+          "day": 678,
+          "id": 10666,
+          "book": "約伯記",
+          "range": "25、26",
+          "passage": "約伯記 25、約伯記 26",
+          "revision": 5,
+          "fingerprint": "ecb1e6858dad46917413b7115a09c582edc61ade6c7b0362f6c4ac6854eeab9a",
+          "minutes": 30,
+          "focus": "能述說大能仍有未解之問。",
+          "reading": "約伯之口無力與大能同字。",
+          "observation": "光與雷聲，兩人各問甚麼",
+          "meditation": "驚歎和等候並存",
+          "religion": "日出，海獸意象按詩讀。",
+          "comparison": [
+            "25:4",
+            "26:4",
+            "26:9",
+            "26:12",
+            "26:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 264,
+          "example": "雨後的光和漏水",
+          "response": "對天空禱告",
+          "open": [],
+          "acceptedBuild": "4c20a99e68c3ee35"
+        },
+        {
+          "day": 679,
+          "id": 10667,
+          "book": "約伯記",
+          "range": "27",
+          "passage": "約伯記 27",
+          "revision": 5,
+          "fingerprint": "e8b863af0fd21faa2ae8d24784cc0c5632b40bd477dc74ae88d5ef2e28089985",
+          "minutes": 31,
+          "focus": "在朋友前堅持純正的代價。",
+          "reading": "惡人的份重現，對頭與風暴。",
+          "observation": "兩次奪去和複數聽者",
+          "meditation": "毋須承認沒有做的事",
+          "religion": "金印戒與人的信用。",
+          "comparison": [
+            "27:2",
+            "27:5",
+            "27:11",
+            "27:19",
+            "27:22"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 284,
+          "example": "道歉時承認實情",
+          "response": "草擬能承擔的話",
+          "open": [],
+          "acceptedBuild": "4c20a99e68c3ee35"
+        },
+        {
+          "day": 680,
+          "id": 10668,
+          "book": "約伯記",
+          "range": "28",
+          "passage": "約伯記 28",
+          "revision": 5,
+          "fingerprint": "bc95ab99904dddf4206804101c41fca383b026f24125405671655a42ed8f51cd",
+          "minutes": 31,
+          "focus": "尋找珍品的眼力不能為智慧定價。",
+          "reading": "從秤銀到秤風，再問人可怎樣走。",
+          "observation": "何人能見，兩遍發問",
+          "meditation": "看出不能刪去的經歷",
+          "religion": "薩拉版畫與亭納銅礦分時地。",
+          "comparison": [
+            "28:4",
+            "28:10",
+            "28:13",
+            "28:19",
+            "28:20",
+            "28:27"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 266,
+          "example": "少數人的調查結果",
+          "response": "願意停在傷人以前",
+          "open": [],
+          "acceptedBuild": "4c20a99e68c3ee35"
+        },
+        {
+          "day": 681,
+          "id": 10669,
+          "book": "約伯記",
+          "range": "29",
+          "passage": "約伯記 29",
+          "revision": 6,
+          "fingerprint": "2f8f80f608ded3bd30eb6570bde8e1f269288ddf4e4fb1286e4ae2f517f1d342",
+          "minutes": 29,
+          "focus": "受敬重者也須聽見陌生人。",
+          "reading": "公義穿衣與查究。",
+          "observation": "光的來去與靜默",
+          "meditation": "誰能找到門路",
+          "religion": "大馬士革門內側遠觀。",
+          "comparison": [
+            "29:6",
+            "29:11",
+            "29:14",
+            "29:16",
+            "29:22",
+            "29:24"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 278,
+          "example": "報名指引缺步驟",
+          "response": "替初來的人補寫",
+          "open": [],
+          "acceptedBuild": "4c20a99e68c3ee35"
+        },
+        {
+          "day": 682,
+          "id": 10670,
+          "book": "約伯記",
+          "range": "30",
+          "passage": "約伯記 30",
+          "revision": 6,
+          "fingerprint": "53f9aed51f95b248d338ad9956f28b041a6b9c2d1c396fa6c3f6fcae77daf75c",
+          "minutes": 33,
+          "focus": "從人群的歌聽回當事人的呼聲。",
+          "reading": "第二人稱祈禱與觀看者。",
+          "observation": "三次現在，誰笑誰",
+          "meditation": "讓哀哭可被聽見",
+          "religion": "斜框里拉琴不代替歌詞。",
+          "comparison": [
+            "30:8",
+            "30:11",
+            "30:16",
+            "30:20",
+            "30:24"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 264,
+          "example": "聚會中拿人取笑",
+          "response": "自然轉換話題",
+          "open": [],
+          "acceptedBuild": "4c20a99e68c3ee35"
+        },
+        {
+          "day": 683,
+          "id": 10671,
+          "book": "約伯記",
+          "range": "31",
+          "passage": "約伯記 31",
+          "revision": 6,
+          "fingerprint": "6539a9bfcb6dc864e2846893f4afb8fa57d469512ed26a6ef03338fcfa1b669e",
+          "minutes": 37,
+          "focus": "僕婢可以告主人，田地也能申訴。",
+          "reading": "末段按兩本共同次序讀田地。",
+          "observation": "條件、誓罰及四問",
+          "meditation": "接受查問的責任",
+          "religion": "書寫板和記號，日月敬拜提示。",
+          "comparison": [
+            "31:10",
+            "31:13",
+            "31:15",
+            "31:20",
+            "31:27",
+            "31:33",
+            "31:39"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 287,
+          "example": "更表有爭議",
+          "response": "另設覆核，保護身分",
+          "open": [],
+          "acceptedBuild": "4c20a99e68c3ee35"
+        },
+        {
+          "day": 684,
+          "id": 10672,
+          "book": "約伯記",
+          "range": "32",
+          "passage": "約伯記 32",
+          "revision": 6,
+          "fingerprint": "8c11e4b95735e34f1584ef93cb00cb6083b8d980c7c807b213ffeb4fa5ff735e",
+          "minutes": 29,
+          "focus": "話語的迫切還須受察驗。",
+          "reading": "無人回答不等於回答了約伯。",
+          "observation": "四次發怒與代詞",
+          "meditation": "誰說完才舒暢",
+          "religion": "陶壺有口，有別於封袋。",
+          "comparison": [
+            "32:2",
+            "32:9",
+            "32:10",
+            "32:18",
+            "32:19"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 258,
+          "example": "未發出的訊息",
+          "response": "找真正答覆",
+          "open": [],
+          "acceptedBuild": "4c20a99e68c3ee35"
+        },
+        {
+          "day": 685,
+          "id": 10673,
+          "book": "約伯記",
+          "range": "33",
+          "passage": "約伯記 33",
+          "revision": 5,
+          "fingerprint": "053b636488ab7964140066cb358cabb5fdd6b3be80ac3c675c10a26756c163ef",
+          "minutes": 34,
+          "focus": "病人的自白仍是以利戶的例子。",
+          "reading": "邀請外框內的兩人，無康復保證。",
+          "observation": "床與兩個我，稱名邀答",
+          "meditation": "留給病人自己的話",
+          "religion": "布萊克 1826 出版，所繪為卷末。",
+          "comparison": [
+            "33:7",
+            "33:14",
+            "33:16",
+            "33:23",
+            "33:24",
+            "33:28",
+            "33:32"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 261,
+          "example": "吃不下的一餐",
+          "response": "代求不代認罪",
+          "open": [],
+          "acceptedBuild": "4c20a99e68c3ee35"
+        }
+      ],
+      "translationGroups": 58,
+      "phraseChecks": 174,
+      "sourceCount": 201,
+      "checks": {
+        "scope": "三譯、OSHB、Swete、NET、NABRE、Ash、Keulen、Reyburn、亭納研究、館方圖錄。",
+        "reader": "677、683、685 加停頓。678、680、683 更換唱詩、舊照與家務的例子。",
+        "readingTime": "估 29–37 分，跨卷細節收進註釋。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "伯 34–42、王下與阿摩司書。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -20218,7 +20527,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 676–730 日全文及主題覆核",
+      "第 686–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -21618,12 +21927,12 @@
     "fullTextRead": [
       [
         366,
-        675
+        685
       ]
     ],
     "pending": [
       [
-        676,
+        686,
         730
       ]
     ],
@@ -21659,7 +21968,6 @@
       ]
     ],
     "turnsToCheck": [
-      676,
       695,
       713,
       724
