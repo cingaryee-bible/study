@@ -83,4 +83,9 @@ if(reviewed>=425){
  assert.throws(()=>check(year[421],'讀雅 1:5。'),/Day 422 /)
  check(year[421],'比較第 2 節和第 20 節。')
 }
+if(reviewed>=435){
+ assert.throws(()=>check(year[432],'比較太 8:29 和 14:33。'),/Day 433 /)
+ assert.throws(()=>check(year[433],'回去讀完何 6:4–6，再看飯桌。'),/Day 434 /)
+ check(year[432],'再讀第 29、31、34 節。')
+}
 console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')
