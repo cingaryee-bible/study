@@ -5,6 +5,8 @@ const dir=__dirname+'/../docs/study/'
 const reviewed=require('../CANONICAL_REVIEW_PROGRESS.json').fullTextRead.at(-1)[1]
 const year=fs.readdirSync(dir).filter(f=>f.endsWith('.json'))
   .flatMap(f=>JSON.parse(fs.readFileSync(dir+f,'utf8'))).filter(x=>x.day<=reviewed).sort((x,y)=>x.day-y.day)
+const plan=JSON.parse(fs.readFileSync(__dirname+'/../docs/route.js','utf8').split('=').slice(1).join('=').trim().replace(/;$/,''))
+const ends=new Map(plan.days.flatMap(d=>d.refs.map(([,path,,,end])=>[path,end])))
 const code={士:'JDG',得:'RUT',代上:'1CH',箴:'PRO',歌:'SNG',傳:'ECC',伯:'JOB',摩:'AMO',何:'HOS',創:'GEN',出:'EXO',利:'LEV',民:'NUM',申:'DEU',書:'JOS',詩:'PSA',可:'MRK',雅:'JAS',來:'HEB',
   太:'MAT',路:'LUK',約:'JHN',約壹:'1JN',徒:'ACT',羅:'ROM',撒上:'1SA',撒下:'2SA',王上:'1KI',王下:'2KI'}
 const book=Object.fromEntries(year.map(x=>[x.book,x.readings[0][1].split('/')[0]]))
@@ -17,7 +19,7 @@ function check(a,q){
  const why='Day '+a.day+' · '+q
  const allowed=a.readings.map(([label,path])=>{
   const part=label.split(/[:：]/)[1]
-  return [path,part?ranges(part):[[1,Infinity]]]
+  return [path,part?ranges(part):[[1,ends.get(path)??Infinity]]]
  })
  function verify(path,part){
   for(const [a,b] of ranges(part)){
@@ -38,6 +40,14 @@ function check(a,q){
   const lo=ordinal(first),hi=ordinal(last)
   assert(hi>=lo&&hi-lo<allowed.length,why+' (章 '+first+'–'+last+')')
   for(let n=lo;n<=hi;n++)assert(allowed.some(([p])=>p===book[a.book]+'/'+n),why+' (章 '+n+')')
+ }
+ // 詩篇 uses 篇 and paired psalms do not share a verse count.
+ if(a.book==='詩篇'){
+  for(const [,first,last=first] of q.matchAll(/第\s*([零〇一二三四五六七八九十百兩\d]+)(?:\s*[至到–－-]\s*第?\s*([零〇一二三四五六七八九十百兩\d]+))?\s*篇/g)){
+   const lo=ordinal(first),hi=ordinal(last)
+   assert(hi>=lo&&hi-lo<allowed.length,why)
+   for(let n=lo;n<=hi;n++)assert(allowed.some(([p])=>p==='PSA/'+n),why)
+  }
  }
  let target=book[a.book]
  for(const [,name,ch,part] of q.matchAll(ref)){
@@ -99,5 +109,13 @@ if(reviewed>=455){
  assert.throws(()=>check(year[449],'第 32 節是誰開口？'),/Day 450 /)
  assert.throws(()=>check(year[450],'第 25 節提過甚麼？'),/Day 451 /)
  check(year[450],'第 35 和 37 節。')
+}
+if(reviewed>=475){
+ check(year[465],'第 3、4 篇合讀。詩 3:8 和 4:8 有何異同？')
+ check(year[467],'第六至七篇，詩 6:10 和 7:16。')
+ assert.throws(()=>check(year[465],'詩 3:9 的動作是甚麼？'),/Day 466 /)
+ assert.throws(()=>check(year[467],'先讀第八篇。'),/Day 468 /)
+ assert.throws(()=>check(year[474],'請把第 24 至 27 節一起讀。'),/Day 475 /)
+ assert.throws(()=>check(year[474],'詩 18:24 和 18:25 有何不同？'),/Day 475 /)
 }
 console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')

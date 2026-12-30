@@ -24,7 +24,7 @@
     ],
     [
       366,
-      465
+      475
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      465
+      475
     ]
   ],
   "pendingFullText": [
     [
-      466,
+      476,
       730
     ]
   ],
   "next": {
-    "day": 466,
-    "id": 10460,
+    "day": 476,
+    "id": 10470,
     "book": "詩篇",
-    "range": "3、4"
+    "range": "18:25–50"
   },
   "queue": [
-    [
-      466,
-      475
-    ],
     [
       476,
       485
@@ -14070,6 +14066,330 @@
           "第 466–476 日詩篇，477–479、484、489–490、512、518 及 560 回看。詩 52、54、57 留給 1097、1098、1100。"
         ]
       }
+    },
+    {
+      "range": [
+        466,
+        475
+      ],
+      "date": "2026-12-30",
+      "theme": "從困境中呼求的王，如何與受屈的百姓一同禱告？",
+      "base": "283f4e885461a23619fce342fe0890e92649ca16",
+      "build": "64bee8646e625ff2",
+      "entries": [
+        {
+          "day": 466,
+          "id": 10460,
+          "book": "詩篇",
+          "range": "3、4",
+          "passage": "詩篇 3、詩篇 4",
+          "revision": 7,
+          "fingerprint": "6d96910a71e628e410f5e83651726b30d07a92b63cf0dc7bddf07653b627ca80",
+          "minutes": 25,
+          "focus": "受人議論的王仍為百姓求福，詩 4 的「你們」和「我」躺下的情況不同。",
+          "reading": "從眾人說他到向上主說你。",
+          "observation": "詩 3:2、8 與 4:4、8 兩組主語。",
+          "meditation": "從詩人的床到百姓的安穩。",
+          "religion": "月升看守夜者，與 76、177 的讀法有別。",
+          "comparison": [
+            "3:5",
+            "3:7",
+            "4:4",
+            "4:6"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 251,
+          "example": "家中夜更和能否安心睡",
+          "response": "安排接手時段",
+          "open": [],
+          "acceptedBuild": "64bee8646e625ff2",
+          "previousComparisonRanges": [
+            "3:5–7",
+            "4:4–8"
+          ]
+        },
+        {
+          "day": 467,
+          "id": 10461,
+          "book": "詩篇",
+          "range": "5",
+          "passage": "詩篇 5",
+          "revision": 6,
+          "fingerprint": "b85d8138a54741328a908f26ddfc1959665a8dc5f17c9449b879a4a429fcde9f",
+          "minutes": 20,
+          "focus": "惡人的口和靠慈愛進門的申訴者都在王面前。",
+          "reading": "請王聆聽的人也求主引導。",
+          "observation": "進門和被逐，辨別主語。",
+          "meditation": "說不清的歎息也可以陳明。",
+          "religion": "埃及織布摹本只借擺列的動作。",
+          "comparison": [
+            "5:3",
+            "5:3",
+            "5:9",
+            "5:10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 253,
+          "example": "醒來先想到難辦的事",
+          "response": "先陳明心思，再慢讀第 8 節",
+          "open": [],
+          "acceptedBuild": "64bee8646e625ff2",
+          "previousComparisonRanges": [
+            "5:3、10"
+          ]
+        },
+        {
+          "day": 468,
+          "id": 10462,
+          "book": "詩篇",
+          "range": "6、7",
+          "passage": "詩篇 6、詩篇 7",
+          "revision": 5,
+          "fingerprint": "8ea0ded0d56ae802099db0b5027f07ebec43025d60b3f8e98471f994caf45a16",
+          "minutes": 25,
+          "focus": "病中的呼救和對具體指控的申辯並存。",
+          "reading": "兩種禱告各自的困境與資格。",
+          "observation": "兩篇各找驚惶和條件句。",
+          "meditation": "哭泣不等於認罪。",
+          "religion": "雙耳杯只作詩歌誇張手法的對照。",
+          "comparison": [
+            "6:3",
+            "6:10",
+            "7:8",
+            "7:12"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "說話前已經流淚",
+          "response": "分寫疲乏與求公道的禱告",
+          "open": [],
+          "acceptedBuild": "64bee8646e625ff2",
+          "previousComparisonRanges": [
+            "6:3、10",
+            "7:8、12"
+          ]
+        },
+        {
+          "day": 469,
+          "id": 10463,
+          "book": "詩篇",
+          "range": "11、12",
+          "passage": "詩篇 11、詩篇 12",
+          "revision": 6,
+          "fingerprint": "ec0a38fb63c8cba6cc07bb98f59b1e4e01b706a7e4ed5d9107984a6e60b44b15",
+          "minutes": 25,
+          "focus": "守護受壓者的話與末節仍然活躍的惡人一同保留。",
+          "reading": "兩個詞尾回到受壓的人。",
+          "observation": "留意看和說的人，聽窮人歎息。",
+          "meditation": "上主的應許落到誰身上。",
+          "religion": "砝碼量重，精銀談純度。",
+          "comparison": [
+            "11:4",
+            "11:7",
+            "12:5",
+            "12:7"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 255,
+          "example": "援助款項發放與實收",
+          "response": "把報告中的完成寫清楚",
+          "open": [],
+          "acceptedBuild": "64bee8646e625ff2",
+          "previousComparisonRanges": [
+            "11:4、7",
+            "12:5、7"
+          ]
+        },
+        {
+          "day": 470,
+          "id": 10464,
+          "book": "詩篇",
+          "range": "13",
+          "passage": "詩篇 13",
+          "revision": 6,
+          "fingerprint": "589926a88a62726ee2fabeac4e0e8e730a4e9519ba2d270424d17618746ab8f0",
+          "minutes": 20,
+          "focus": "四次追問延伸到危機中的歌聲，時間未明。",
+          "reading": "我的上帝和誰能替人唱下去。",
+          "observation": "三個免得，兩種歡喜。",
+          "meditation": "同一句問話，每次已多等一天。",
+          "religion": "字母 B 內的大衛圖不為成詩定年。",
+          "comparison": [
+            "13:1",
+            "13:4",
+            "13:5"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 251,
+          "example": "升降機停用與無法外出",
+          "response": "記跟進日期，向主發問",
+          "open": [],
+          "acceptedBuild": "64bee8646e625ff2",
+          "previousComparisonRanges": [
+            "13:1–6"
+          ]
+        },
+        {
+          "day": 471,
+          "id": 10465,
+          "book": "詩篇",
+          "range": "14",
+          "passage": "詩篇 14",
+          "revision": 6,
+          "fingerprint": "64f490098d74efdf097c8ae6134e9db853d5fd110e22efa4fff2e5b86ffaa7c5",
+          "minutes": 20,
+          "focus": "無人行善的質問仍讓受壓的人找到避難所。",
+          "reading": "三節的都和五、六節的義人、窮人。",
+          "observation": "他們與你們的轉換。",
+          "meditation": "困苦人的辦法能否保留。",
+          "religion": "工場模型供辨認日用食物。",
+          "comparison": [
+            "14:4",
+            "14:6",
+            "14:7"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 250,
+          "example": "派飯時間與遲下班的人",
+          "response": "讓使用者參與安排",
+          "open": [],
+          "acceptedBuild": "64bee8646e625ff2",
+          "previousComparisonRanges": [
+            "14:6–7"
+          ]
+        },
+        {
+          "day": 472,
+          "id": 10466,
+          "book": "詩篇",
+          "range": "15",
+          "passage": "詩篇 15",
+          "revision": 5,
+          "fingerprint": "60b6087957505c93f88ab2359f9f35cd162a3c4c6c89b8bc25c470d04e969492",
+          "minutes": 20,
+          "focus": "上主的客人怎樣對待門外的人，守誓與受賄由誰承受代價。",
+          "reading": "作客和不動搖的首尾，保護交易以外的無辜者。",
+          "observation": "第 4、5 節分清承受損失的人。",
+          "meditation": "心裏說真話，手上有錢銀。",
+          "religion": "貝都因帳棚不能當聖所重建圖。",
+          "comparison": [
+            "15:3",
+            "15:4",
+            "15:5"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 250,
+          "example": "報價時漏算成本",
+          "response": "回查原先承諾並履行或交代",
+          "open": [],
+          "acceptedBuild": "64bee8646e625ff2",
+          "previousComparisonRanges": [
+            "15:3–5"
+          ]
+        },
+        {
+          "day": 473,
+          "id": 10467,
+          "book": "詩篇",
+          "range": "16",
+          "passage": "詩篇 16",
+          "revision": 6,
+          "fingerprint": "230ecbbfff687dc939035b88f6edac36b49da397149cb455c2e223d0cc137c63",
+          "minutes": 20,
+          "focus": "產業、夜間的指引和不被撇棄，兩次提右手。",
+          "reading": "由地界到死亡，彼得與保羅論證另收。",
+          "observation": "分辨我的右邊和你的右手。",
+          "meditation": "地界會換，主仍指示生命之路。",
+          "religion": "澆奠和別神加說明。王后石杯與以色列祭物分清。",
+          "comparison": [
+            "16:5",
+            "16:8",
+            "16:10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 258,
+          "example": "搬屋與不能量度的記憶",
+          "response": "畫常坐的角落並為指教感恩",
+          "open": [],
+          "acceptedBuild": "64bee8646e625ff2",
+          "previousComparisonRanges": [
+            "16:5–6、8、10–11"
+          ]
+        },
+        {
+          "day": 474,
+          "id": 10468,
+          "book": "詩篇",
+          "range": "17",
+          "passage": "詩篇 17",
+          "revision": 5,
+          "fingerprint": "57cc3b256810eab18aa4d50a6083b769cf9eaf5d687e296fb0e5681c49d37e9f",
+          "minutes": 25,
+          "focus": "夜間樂意受察驗，又求免受追兵窺伺。",
+          "reading": "誰在看與見主的滿足。",
+          "observation": "追蹤三雙眼睛及兩種飽足。",
+          "meditation": "看見真相與保護求助者要兼顧。",
+          "religion": "飛鳥畫作不指定詩中的鳥種。",
+          "comparison": [
+            "17:8",
+            "17:14",
+            "17:14",
+            "17:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "求助時的信任及私隱",
+          "response": "分寫願受查與求保護，先顧安全",
+          "open": [],
+          "acceptedBuild": "64bee8646e625ff2",
+          "previousComparisonRanges": [
+            "17:14–15"
+          ]
+        },
+        {
+          "day": 475,
+          "id": 10469,
+          "book": "詩篇",
+          "range": "18:1–24",
+          "passage": "詩篇 18:1–24",
+          "revision": 6,
+          "fingerprint": "e1c7611c5dcf548d4ae2414bffac6888004aa00ab50dab19ee73b1c946dc12aa",
+          "minutes": 25,
+          "focus": "主伸手，詩人也在主眼前陳明手潔。",
+          "reading": "主讀不靠 25–27 節、烏利亞或撒下 22 才能回答。",
+          "observation": "呼聲與伸手的方向，止於第 24 節。",
+          "meditation": "受困、被拉上、讓別人有喘息之地。",
+          "religion": "捕鯨畫只看海浪與站立的空間。",
+          "comparison": [
+            "18:6",
+            "18:19",
+            "18:20",
+            "18:24"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 250,
+          "example": "人潮中重新站穩",
+          "response": "為伸手相助道謝",
+          "open": [],
+          "acceptedBuild": "64bee8646e625ff2",
+          "previousComparisonRanges": [
+            "18:6、16–24"
+          ]
+        }
+      ],
+      "translationGroups": 36,
+      "phraseChecks": 108,
+      "sourceCount": 155,
+      "checks": {
+        "scope": "核馬所拉文本、希臘詩篇、福音書、羅 3、弗 4、徒 2 和 13 的引文與回聲。",
+        "reader": "兩入口 320、390，核對收展、導論、按節三譯、註號、圖文和第 18 組固定檔停服重開。",
+        "readingTime": "估 20–25 分，雙篇可在換篇處停。修正跨日先讀依賴。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "CCEL 附註經公開頁核，直連工具 403。詩篇舊 website partial 待真機連網。476、490、512、519、525、674、1096–1098、1283–1284 和使徒行傳再比。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -14079,7 +14399,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 466–730 日全文及主題覆核",
+      "第 476–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -15479,12 +15799,12 @@
     "fullTextRead": [
       [
         366,
-        465
+        475
       ]
     ],
     "pending": [
       [
-        466,
+        476,
         730
       ]
     ],
@@ -15520,7 +15840,6 @@
       ]
     ],
     "turnsToCheck": [
-      466,
       477,
       493,
       510,
