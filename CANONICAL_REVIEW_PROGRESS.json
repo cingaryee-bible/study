@@ -24,7 +24,7 @@
     ],
     [
       366,
-      495
+      505
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      495
+      505
     ]
   ],
   "pendingFullText": [
     [
-      496,
+      506,
       730
     ]
   ],
   "next": {
-    "day": 496,
-    "id": 10489,
+    "day": 506,
+    "id": 10499,
     "book": "馬太福音",
-    "range": "16:13–28"
+    "range": "21:23–32"
   },
   "queue": [
-    [
-      496,
-      505
-    ],
     [
       506,
       515
@@ -14959,6 +14955,304 @@
           "510、513–518、520、533、565、740–742、1103 再比。"
         ]
       }
+    },
+    {
+      "range": [
+        496,
+        505
+      ],
+      "date": "2026-12-30",
+      "theme": "誰能代表主作決定？從鑰匙、免債、婚約到王進城。",
+      "base": "345b0e2e7c785fd2968e678c12b488c832a6bded",
+      "build": "ccf35cdad2c79536",
+      "entries": [
+        {
+          "day": 496,
+          "id": 10489,
+          "book": "馬太福音",
+          "range": "16:13–28",
+          "passage": "馬太福音 16:13–28",
+          "revision": 5,
+          "fingerprint": "336b91d372e853a6d6b4f79b0bb5bb6d9e55b8008b5dfda16fdc4e2d42e6f5a6",
+          "minutes": 20,
+          "focus": "認信的彼得受託，也因攔阻人子而受責。",
+          "reading": "從 24–27 的得失讀到人子的判斷。",
+          "observation": "兩句你是和必須受苦。",
+          "meditation": "作決定的人自己承擔。",
+          "religion": "杜勒木刻的十架非現場紀錄。",
+          "comparison": [
+            "16:17",
+            "16:18",
+            "16:19",
+            "16:22",
+            "16:28"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 268,
+          "example": "同工的休息和已公布的計劃",
+          "response": "撤回多餘要求",
+          "open": [],
+          "acceptedBuild": "ccf35cdad2c79536"
+        },
+        {
+          "day": 497,
+          "id": 10490,
+          "book": "馬太福音",
+          "range": "17:1–13",
+          "passage": "馬太福音 17:1–13",
+          "revision": 4,
+          "fingerprint": "bd8d2e94caf1687dcdaca5eda0afe305fa3d7fc4263d79008befbf2473cecfc6",
+          "minutes": 20,
+          "focus": "俯伏後聽見的第一句和下山時的禁令同出愛子。",
+          "reading": "6–9、12 節主導，客西馬尼移延伸。",
+          "observation": "三座棚和一位愛子。",
+          "meditation": "安慰也在主吩咐中。",
+          "religion": "版畫合併山上山下。",
+          "comparison": [
+            "17:4",
+            "17:5",
+            "17:5",
+            "17:9"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 261,
+          "example": "重讀退修決志",
+          "response": "並排兩句話",
+          "open": [],
+          "acceptedBuild": "ccf35cdad2c79536"
+        },
+        {
+          "day": 498,
+          "id": 10491,
+          "book": "馬太福音",
+          "range": "17:14–27",
+          "passage": "馬太福音 17:14–27",
+          "revision": 4,
+          "fingerprint": "c3dc6ed7f37be4dd4391a534d24f012a313a0c1e7ebebb0a2a6ea3af034f4323",
+          "minutes": 20,
+          "focus": "不能醫治與可以免稅之間，門徒聽見受苦與復活。",
+          "reading": "比較不能和可以免。",
+          "observation": "父親和門徒說不能。",
+          "meditation": "甘願和被代為答應。",
+          "religion": "德拉克洛瓦畫稿。",
+          "comparison": [
+            "17:20",
+            "17:22",
+            "17:26",
+            "17:27"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 277,
+          "example": "家庭聚餐",
+          "response": "量力分擔飯錢",
+          "open": [],
+          "acceptedBuild": "ccf35cdad2c79536"
+        },
+        {
+          "day": 499,
+          "id": 10492,
+          "book": "馬太福音",
+          "range": "18:1–14",
+          "passage": "馬太福音 18:1–14",
+          "revision": 5,
+          "fingerprint": "d2c7fc67802a614157bbb98f3094219f7b5269e20af3b72807c8a5247c7d0494",
+          "minutes": 20,
+          "focus": "父不願失去一個，尋找不用等到有把握。",
+          "reading": "第 1、13 節比較，另收路加和以西結。",
+          "observation": "比較大小和進天國。",
+          "meditation": "滿額以外的人。",
+          "religion": "象牙雕小牧人屬後世詮釋。",
+          "comparison": [
+            "18:4",
+            "18:6",
+            "18:10",
+            "18:14"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 259,
+          "example": "網上報名",
+          "response": "列其他渠道",
+          "open": [],
+          "acceptedBuild": "ccf35cdad2c79536"
+        },
+        {
+          "day": 500,
+          "id": 10493,
+          "book": "馬太福音",
+          "range": "18:15–35",
+          "passage": "馬太福音 18:15–35",
+          "revision": 4,
+          "fingerprint": "9c8d83e243d9d4a424aa4760bdb15d64b844b294a69ab86f3ffea6c9acc8bd37",
+          "minutes": 25,
+          "focus": "受免債先於憐憫同伴，教會有保障人的責任。",
+          "reading": "27、31、33、35 節分辨饒恕、信任和追責。",
+          "observation": "同伴與僕人的兩次求情。",
+          "meditation": "旁觀者可以作證。",
+          "religion": "古亞述借銀泥版只比見證。",
+          "comparison": [
+            "18:15",
+            "18:22",
+            "18:24",
+            "18:27",
+            "18:31"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 271,
+          "example": "群組奚落",
+          "response": "分辨所見所聞",
+          "open": [],
+          "acceptedBuild": "ccf35cdad2c79536"
+        },
+        {
+          "day": 501,
+          "id": 10494,
+          "book": "馬太福音",
+          "range": "19:1–15",
+          "passage": "馬太福音 19:1–15",
+          "revision": 5,
+          "fingerprint": "a6f0908587e791f3cc817831a2d1982d14261c765d3c282ce42d4a15c4f84c02",
+          "minutes": 25,
+          "focus": "從創造看忠誠，門徒須尊重各人能領受的。",
+          "reading": "第 8 節心硬，10–15 轉折。保障段常顯。",
+          "observation": "兩次起初與准許。",
+          "meditation": "不以婚姻看人的將來。",
+          "religion": "畫上題可 10，太 19 只寫按手。",
+          "comparison": [
+            "19:3",
+            "19:9",
+            "19:12",
+            "19:14"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 277,
+          "example": "喜帖以外的承諾",
+          "response": "記念朋友珍惜的日子",
+          "open": [],
+          "acceptedBuild": "ccf35cdad2c79536"
+        },
+        {
+          "day": 502,
+          "id": 10495,
+          "book": "馬太福音",
+          "range": "19:16–30",
+          "passage": "馬太福音 19:16–30",
+          "revision": 5,
+          "fingerprint": "b686d659d973af482703b346d0e2c99e554eb2cef4a75849bd72c945f6b83e12",
+          "minutes": 20,
+          "focus": "青年問所得，跟從者將承受永生。",
+          "reading": "16、20、27–30 的問答和時間。",
+          "observation": "年齡與家境出現次序。",
+          "meditation": "錢財和愛鄰。",
+          "religion": "出土銅針不支持小門傳說。",
+          "comparison": [
+            "19:19",
+            "19:21",
+            "19:27",
+            "19:28"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 277,
+          "example": "可動用的預算",
+          "response": "支援窮人",
+          "open": [],
+          "acceptedBuild": "ccf35cdad2c79536"
+        },
+        {
+          "day": 503,
+          "id": 10496,
+          "book": "馬太福音",
+          "range": "20:1–16",
+          "passage": "馬太福音 20:1–16",
+          "revision": 5,
+          "fingerprint": "47a32dd70549749260075556f2b8eeaf86df08c49ca759428ff54eae68fb3f43",
+          "minutes": 20,
+          "focus": "早來者所得未少，卻因後來者同得而埋怨。",
+          "reading": "第 8、13–16 節問工人如何看公道。",
+          "observation": "承諾、預期、實領。",
+          "meditation": "付出和排斥別人的分別。",
+          "religion": "屋大維銀幣同面值。",
+          "comparison": [
+            "20:4",
+            "20:7",
+            "20:12",
+            "20:15"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 288,
+          "example": "初信同伴",
+          "response": "為自己曾捨的事禱告",
+          "open": [],
+          "acceptedBuild": "ccf35cdad2c79536"
+        },
+        {
+          "day": 504,
+          "id": 10497,
+          "book": "馬太福音",
+          "range": "20:17–34",
+          "passage": "馬太福音 20:17–34",
+          "revision": 4,
+          "fingerprint": "4ecf5ee7433dc9bca26bd5193fa7138ac949f09f8d7ee225d2fe78c62ba4238f",
+          "minutes": 20,
+          "focus": "人子交出生命，為首者當服事。",
+          "reading": "兩對請求與動慈心。十字架旁的母親移延伸。",
+          "observation": "兩次問想要甚麼。",
+          "meditation": "從盲人呼聲及贖價認識憐憫。",
+          "religion": "木刻一人不定經段。",
+          "comparison": [
+            "20:18",
+            "20:22",
+            "20:27",
+            "20:28",
+            "20:34"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "散會收拾椅子",
+          "response": "保留座位和通道",
+          "open": [],
+          "acceptedBuild": "ccf35cdad2c79536"
+        },
+        {
+          "day": 505,
+          "id": 10498,
+          "book": "馬太福音",
+          "range": "21:1–22",
+          "passage": "馬太福音 21:1–22",
+          "revision": 5,
+          "fingerprint": "60a696a9c05c16781d276deaef58b88414097c0c6ce6b9a91ff23d28187603aa",
+          "minutes": 25,
+          "focus": "進城的王接納孩子的讚美，也談信靠和禱告。",
+          "reading": "樹立即枯乾，不等於禱告有指定期限。",
+          "observation": "誰在殿中進出和歡呼。",
+          "meditation": "聽見孩子所唱。",
+          "religion": "杜勒進城木刻供比較。",
+          "comparison": [
+            "21:5",
+            "21:7",
+            "21:16",
+            "21:22"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "兒童歌聲",
+          "response": "留心同聲唱頌",
+          "open": [],
+          "acceptedBuild": "ccf35cdad2c79536"
+        }
+      ],
+      "translationGroups": 43,
+      "phraseChecks": 129,
+      "sourceCount": 288,
+      "checks": {
+        "scope": "核 SBL、希伯來文和 Swete、兩組合引、三次預告、Synoptics、弗 2 和雅 2、教會保障及 Gittin 9:10。",
+        "reader": "兩入口各十篇，核固定馬太後離線、收展及手帳。",
+        "readingTime": "原估 20–25 分。496、504 註釋密，細讀連對讀宜另預時間。500、501 保障段常顯。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "506–509、太 25–28、可 11、林前 7、弗 2、雅 2 及先知書再比。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -14968,7 +15262,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 496–730 日全文及主題覆核",
+      "第 506–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -16368,12 +16662,12 @@
     "fullTextRead": [
       [
         366,
-        495
+        505
       ]
     ],
     "pending": [
       [
-        496,
+        506,
         730
       ]
     ],
