@@ -24,7 +24,7 @@
     ],
     [
       366,
-      515
+      525
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      515
+      525
     ]
   ],
   "pendingFullText": [
     [
-      516,
+      526,
       730
     ]
   ],
   "next": {
-    "day": 516,
-    "id": 10509,
-    "book": "撒母耳記下",
-    "range": "19"
+    "day": 526,
+    "id": 10519,
+    "book": "詩篇",
+    "range": "25"
   },
   "queue": [
-    [
-      516,
-      525
-    ],
     [
       526,
       535
@@ -15534,6 +15530,307 @@
           "516、517、522、534、554 及詩 110 和保羅書信再讀。"
         ]
       }
+    },
+    {
+      "range": [
+        516,
+        525
+      ],
+      "date": "2026-12-30",
+      "theme": "誰的呼求有人聽見？撒母耳記下末段與詩篇 20–24。",
+      "base": "40436c5f367ad11dbe0ec93dcf0bde3074e381ea",
+      "build": "4d07bd3004d016e8",
+      "entries": [
+        {
+          "day": 516,
+          "id": 10509,
+          "book": "撒母耳記下",
+          "range": "19",
+          "passage": "撒母耳記下 19",
+          "revision": 5,
+          "fingerprint": "d8c206a05ec615b7b11afceb65250d33b64ae5dcc05f33d71a41bd0a2e541a64",
+          "minutes": 32,
+          "focus": "王聽完推辭，卻打斷分地申述。",
+          "reading": "王面對米非波設和巴西萊，舊案時間線另收。",
+          "observation": "遮臉和羞愧。",
+          "meditation": "有恩仍能申述。",
+          "religion": "木驢和趕驢人，非大衛時代交通復原。",
+          "comparison": [
+            "19:29",
+            "19:43"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 276,
+          "example": "拖欠工作費",
+          "response": "查最初協議",
+          "open": [],
+          "acceptedBuild": "4d07bd3004d016e8"
+        },
+        {
+          "day": 517,
+          "id": 10510,
+          "book": "撒母耳記下",
+          "range": "20",
+          "passage": "撒母耳記下 20",
+          "revision": 5,
+          "fingerprint": "6e66d0edad1de90c3267775fa0f96febd342fcb545d9ecc09a7064139995c1aa",
+          "minutes": 26,
+          "focus": "兩次吹角之間，城保住了，示巴未再發言。",
+          "reading": "回帳棚和回到王前，追討亞瑪撒之血另收。",
+          "observation": "三次呼喊。",
+          "meditation": "保護眾人仍須查明個人責任。",
+          "religion": "尼布甲尼撒二世泥柱對照無名婦人。",
+          "comparison": [
+            "20:3",
+            "20:19",
+            "20:24"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 276,
+          "example": "自修室停開",
+          "response": "列明重開條件",
+          "open": [],
+          "acceptedBuild": "4d07bd3004d016e8"
+        },
+        {
+          "day": 518,
+          "id": 10511,
+          "book": "撒母耳記下",
+          "range": "21",
+          "passage": "撒母耳記下 21",
+          "revision": 5,
+          "fingerprint": "17339131a5b81ac572fb7f3955bd432d543ef5b5f8a2fd0917ead2c70b69a77d",
+          "minutes": 31,
+          "focus": "追究誓約沒有指定交出七人，雨、收殮與垂聽分述。",
+          "reading": "由兩次保護的誓言回到利斯巴，戰事異文另收。",
+          "observation": "辨兩位米非波設。",
+          "meditation": "讓死者家屬好好道別。",
+          "religion": "埃及大麥浮雕限於作物形貌。",
+          "comparison": [
+            "21:4",
+            "21:8",
+            "21:10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 271,
+          "example": "事故善後",
+          "response": "陪辦手續",
+          "open": [],
+          "acceptedBuild": "4d07bd3004d016e8"
+        },
+        {
+          "day": 519,
+          "id": 10512,
+          "book": "撒母耳記下",
+          "range": "22",
+          "passage": "撒母耳記下 22",
+          "revision": 5,
+          "fingerprint": "3af76d52be1411d694738bfc93fcdf637a36cb1fc80b8617cc8a364603bdf8f7",
+          "minutes": 32,
+          "focus": "從水中被救到追趕仇敵，兩聲呼求有不同下場。",
+          "reading": "唱到大衛及後裔的結尾，三處燈另比。",
+          "observation": "人的聲音和雷聲。",
+          "meditation": "作品完成前已蒙幫助。",
+          "religion": "肯塞特靜水借景。",
+          "comparison": [
+            "22:24",
+            "22:51"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 287,
+          "example": "一張工作桌",
+          "response": "具體道謝",
+          "open": [],
+          "acceptedBuild": "4d07bd3004d016e8"
+        },
+        {
+          "day": 520,
+          "id": 10513,
+          "book": "撒母耳記下",
+          "range": "23",
+          "passage": "撒母耳記下 23",
+          "revision": 5,
+          "fingerprint": "521081071d5596fe38fd01ef4d728d7fd64085e8a272aa83b182a3d30893ce70",
+          "minutes": 29,
+          "focus": "王的言語以下有勇士的生命。",
+          "reading": "握刀、井水、血與勇士數目。",
+          "observation": "晨光和嫩草。",
+          "meditation": "願望成為別人的險路。",
+          "religion": "主後玻璃壺借物。",
+          "comparison": [
+            "23:5",
+            "23:16",
+            "23:39"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "義賣包裝",
+          "response": "避免要求無謂重做",
+          "open": [],
+          "acceptedBuild": "4d07bd3004d016e8"
+        },
+        {
+          "day": 521,
+          "id": 10514,
+          "book": "撒母耳記下",
+          "range": "24",
+          "passage": "撒母耳記下 24",
+          "revision": 6,
+          "fingerprint": "2b56ed720a946eddfefc2a0e4c492329bfbaa76891c99d7407c98e644fb228d8",
+          "minutes": 29,
+          "focus": "王在禾場認罪，天使住手早於王付銀。",
+          "reading": "手與羊，責任與止息，建殿另收。",
+          "observation": "百姓和持刀者。",
+          "meditation": "別把心甘情願當成義務。",
+          "religion": "十九世紀打麥木刻限於勞動。",
+          "comparison": [
+            "24:1",
+            "24:10",
+            "24:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 264,
+          "example": "陪診年假",
+          "response": "共同承擔家務",
+          "open": [],
+          "acceptedBuild": "4d07bd3004d016e8"
+        },
+        {
+          "day": 522,
+          "id": 10515,
+          "book": "撒母耳記下",
+          "range": "撒母耳記下 13:12–22、撒母耳記下 21:10–14、撒母耳記下 23:1–7、撒母耳記下 24:15–25",
+          "passage": "撒母耳記下 13:12–22、撒母耳記下 21:10–14、撒母耳記下 23:1–7、撒母耳記下 24:15–25",
+          "revision": 6,
+          "fingerprint": "35d9ed4c55c68385d1eaac1f3d15f43a1de3b5b7fb41a83abd189fb4ea05463d",
+          "minutes": 30,
+          "focus": "拒聽、報信、王家的約和為地祈求，留下誰得到照顧的問題。",
+          "reading": "四段獨立成文，三行筆記和六段對稱延伸。",
+          "observation": "四段所見所聞。",
+          "meditation": "留意她瑪住處和利斯巴守候。",
+          "religion": "少年大衛畫作連說話和聆聽。",
+          "comparison": [
+            "13:16",
+            "24:17",
+            "24:25"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 285,
+          "example": "教會年度報告",
+          "response": "並列結局和未決問題",
+          "open": [],
+          "acceptedBuild": "4d07bd3004d016e8"
+        },
+        {
+          "day": 523,
+          "id": 10516,
+          "book": "詩篇",
+          "range": "20、21",
+          "passage": "詩篇 20、詩篇 21",
+          "revision": 6,
+          "fingerprint": "787faa1ee2d57b34504fdf5c62e2a23479487941aeaa6e5fee2c6e43d9ce6a8a",
+          "minutes": 25,
+          "focus": "王既領受冠冕仍要祈求生命，敵人的後裔卻受威脅。",
+          "reading": "心願、手與末句，舊篇另收。",
+          "observation": "我們與我。",
+          "meditation": "祝福掌權者也顧及孩子。",
+          "religion": "羅馬殮葬金冠，非以色列王冠。",
+          "comparison": [
+            "20:4",
+            "20:7–8",
+            "20:9",
+            "21:2",
+            "21:7–9",
+            "21:10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 280,
+          "example": "當選照片",
+          "response": "看照片以外的付出",
+          "open": [],
+          "acceptedBuild": "4d07bd3004d016e8",
+          "previousComparisonRanges": [
+            "20:4、7–9",
+            "21:2、7–10"
+          ]
+        },
+        {
+          "day": 524,
+          "id": 10517,
+          "book": "詩篇",
+          "range": "22",
+          "passage": "詩篇 22",
+          "revision": 6,
+          "fingerprint": "069056755a1c2c90229c82747f90491463f6f1ff910c08172417c9ff1b2775ff",
+          "minutes": 30,
+          "focus": "受苦者由被圍觀到領讚美，不刪起首的為甚麼。",
+          "reading": "祖先到後代，新約用法另收。",
+          "observation": "遠和近。",
+          "meditation": "保留詩的第一句。",
+          "religion": "十三世紀象牙雕刻只見接受史。",
+          "comparison": [
+            "22:1",
+            "22:2",
+            "22:16",
+            "22:21",
+            "22:24"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 267,
+          "example": "見證聚會",
+          "response": "為未完故事留位",
+          "open": [],
+          "acceptedBuild": "4d07bd3004d016e8",
+          "previousComparisonRanges": [
+            "22:2、16、21、24"
+          ]
+        },
+        {
+          "day": 525,
+          "id": 10518,
+          "book": "詩篇",
+          "range": "23、24",
+          "passage": "詩篇 23、詩篇 24",
+          "revision": 7,
+          "fingerprint": "361208fc4a5e458d3b0e489389680fb76990665806ce5ec021e9388d50c360e4",
+          "minutes": 25,
+          "focus": "從同在到進門，領受和手潔並存。",
+          "reading": "手、祝福和兩次問王，牧人和市場延伸。",
+          "observation": "幽谷裏轉向你。",
+          "meditation": "款待也留給勞動者。",
+          "religion": "拿坡里牧人背面，與 332 換角度。",
+          "comparison": [
+            "23:4",
+            "23:6",
+            "24:4",
+            "24:5",
+            "24:7–10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 252,
+          "example": "飯菜涼了",
+          "response": "同席用餐",
+          "open": [],
+          "acceptedBuild": "4d07bd3004d016e8",
+          "previousComparisonRanges": [
+            "23:6",
+            "24:5"
+          ]
+        }
+      ],
+      "translationGroups": 35,
+      "phraseChecks": 105,
+      "sourceCount": 179,
+      "checks": {
+        "scope": "核三譯、OSHB、WLC、Swete、NET、UBS、福音平行、來 2、羅 15、代上及代下。",
+        "reader": "撒下和詩篇同時固定後測手帳與離線。",
+        "readingTime": "估 25–32 分，516–522 連續涉及戰事及死亡。522 前置可停讀提示，分出四段和延伸。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "重訪 531、533、546–547、554、561、565–566、633，未完成書卷另查。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -15543,7 +15840,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 516–730 日全文及主題覆核",
+      "第 526–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -16943,12 +17240,12 @@
     "fullTextRead": [
       [
         366,
-        515
+        525
       ]
     ],
     "pending": [
       [
-        516,
+        526,
         730
       ]
     ],
@@ -16984,7 +17281,6 @@
       ]
     ],
     "turnsToCheck": [
-      523,
       534,
       552,
       571,
