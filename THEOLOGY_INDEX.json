@@ -213706,6 +213706,305 @@
       "meditation": "只讀 13 章即可回聽 4、22 節，分辨 16、18 節眼睛的主人，為失去住處的人安靜。",
       "faith": "上主止息殘暴，不宣告受害者罪有應得。被分別作特定用途不等於暴行獲稱許。羅 12:17–21 不准私人復仇。",
       "range": "13"
+    },
+    "10742": {
+      "id": 10742,
+      "book": "以賽亞書",
+      "day": 757,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "נִמְשָׁלְתָּ",
+          "nimšāltā",
+          "你成了我們的樣子",
+          "賽 14:10",
+          "這裏是 משל 表相似的 Niphʿal 完成式，第二人稱陽性單數。眾王把 אֵלֵינוּ（ʾēlênû，跟我們）放到動詞前面。上一行說「像我們」一樣軟弱，這一行又把「我們」放在他的面前。[2][4][19]"
+        ],
+        [
+          "אֶדַּמֶּה",
+          "ʾeddammeh",
+          "我要使自己像",
+          "賽 14:14",
+          "דמה 的 Hithpaʿel 未完成式，第一人稱單數。主語換成王自己，想要相像的對象也換了，這次是至高者。第 10 節和這裏用兩個不同的動詞說相似，兩幅相反的畫像，你先聽見哪一幅？[1][2][3][4][20]"
+        ],
+        [
+          "תּוּרָד",
+          "tûrāḏ",
+          "你被帶下去",
+          "賽 14:15",
+          "ירד 的 Hophʿal 未完成式，第二人稱陽性單數，帶被動的意思。第 11 節被帶下去的是他的威嚴，這次是他自己。和修兩處都說「下」或「墜落」，《新譯本》的「被拋下」讓讀者更容易聽出，他已不能自己決定去哪裏。[2][3][4][5][21]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書第 14 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.14.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書第 14 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書第 14 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/ISA.14.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isa.xml，按 Isa.14.1–32，首句連詞、主語轉換、動詞、兩個極處與房屋 查詞形與語序",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Isaiah 14，1–4、6–19、21、29–32 節，語法、1QIsaᵃ 異文、引語、神話與長子",
+          "https://www.biblegateway.com/passage/?search=Isaiah+14&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "和合本修訂版・神版｜賽 13:14、22，回本地與巴比倫的時辰",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "同卷經文"
+        ],
+        [
+          "Cambridge Bible for Schools and Colleges｜Isaiah 14，引言及 1–4、8–11、16–23、28–32 節，角色與使者",
+          "https://biblehub.com/commentaries/cambridge/isaiah/14.htm",
+          "歷史及語法"
+        ],
+        [
+          "Ray Ortlund｜Isaiah，14:1–32，翻轉、明亮之星及非利士",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "和合本修訂版・神版｜出 1:13–14，苦工",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜可 10:42–45，君王與服事",
+          "https://www.bible.com/zh-TW/bible/2625/MRK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Brown–Driver–Briggs｜משל II，賽 14:4 的嘲諷歌，Bible Hub H4912",
+          "https://biblehub.com/hebrew/4912.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 37:24，亞述王自誇砍樹",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "同卷經文"
+        ],
+        [
+          "Brown–Driver–Briggs｜יַרְכָה，賽 14:13、15，遠處和深處，Bible Hub H3411",
+          "https://biblehub.com/hebrew/3411.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "NABRE｜Isaiah 14，3–23、12–15、21、24–32 節註，傳統解讀、地理與年代問題",
+          "https://bible.usccb.org/bible/isaiah/14",
+          "研讀註"
+        ],
+        [
+          "和合本修訂版・神版｜申 24:16–18，罪責與寄居者",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 10:24–27，軛與重擔",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "同卷經文"
+        ],
+        [
+          "The Met｜Chair back carved in relief，59.107.3，出土、圖像與修復限制",
+          "https://www.metmuseum.org/art/collection/search/324923",
+          "館藏原頁"
+        ],
+        [
+          "The Met｜MMA  59-107-3  01b.jpg",
+          "https://images.metmuseum.org/CRDImages/an/web-large/MMA%20%2059-107-3%20%2001b.jpg",
+          "館方圖檔"
+        ],
+        [
+          "Brown–Driver–Briggs｜משל，Niphʿal，賽 14:10，與人相似，Bible Hub H4911",
+          "https://biblehub.com/hebrew/4911.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דמה，Hithpaʿel，賽 14:14，自己要像，Bible Hub H1819",
+          "https://biblehub.com/hebrew/1819.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜ירד，Hophʿal，賽 14:11、15 被帶下去，Bible Hub H3381",
+          "https://biblehub.com/hebrew/3381.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Isaiah 14:2 Interlinear，前後兩組動詞及代詞詞尾",
+          "https://biblehub.com/interlinear/isaiah/14-2.htm",
+          "語法"
+        ],
+        [
+          "Swete’s Septuagint｜Isaiah 14:2、4，列國與哀歌",
+          "https://biblehub.com/sepd/isaiah/14.htm",
+          "希臘古譯"
+        ],
+        [
+          "和合本修訂版・神版｜賽 49:22，兒女回歸",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.49.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "同卷經文"
+        ],
+        [
+          "Brown–Driver–Briggs｜מַרְהֵבָה，賽 14:4 建議讀法，Bible Hub H4062",
+          "https://biblehub.com/hebrew/4062.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜הֵילֵל，賽 14:12 對王的稱呼，Bible Hub H1966",
+          "https://biblehub.com/hebrew/1966.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בְּכוֹר，賽 14:30 的程度用法，Bible Hub H1060",
+          "https://biblehub.com/hebrew/1060.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בַּיִת，賽 14:17，往家裏，Bible Hub H1004",
+          "https://biblehub.com/hebrew/1004.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שׁכב，賽 14:8，躺下與死亡，Bible Hub H7901",
+          "https://biblehub.com/hebrew/7901.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Biblia Sacra Vulgata｜Isaias 14:12，Lucifer",
+          "https://www.biblegateway.com/passage/?search=Isaiah+14&version=VULGATE",
+          "拉丁古譯"
+        ],
+        [
+          "Biblia Sacra Vulgata｜II Petrus 1:19，lucifer",
+          "https://www.biblegateway.com/passage/?search=2+Peter+1&version=VULGATE",
+          "拉丁古譯"
+        ],
+        [
+          "和合本修訂版・神版｜彼後 1:19，晨星",
+          "https://www.bible.com/zh-TW/bible/2625/2PE.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路 10:17–20，門徒歸來與撒但墜落",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 9:4，肩頭和棍",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "同卷經文"
+        ],
+        [
+          "和合本修訂版・神版｜腓 2:5–11，降卑與升高",
+          "https://www.bible.com/zh-TW/bible/2625/PHP.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "14:2",
+          "question": "誰把誰帶回去？",
+          "phrases": [
+            "**萬民**必帶他們回到他們自己的地方",
+            "**外邦人**要將他們帶回本地",
+            "**以色列人**必把他們帶回自己的國土去"
+          ],
+          "explanation": "希伯來文第一個動詞已有「他們」作受詞，緊接着才出現 עַמִּים（ʿammîm，萬民）。照這個語序和希臘古譯，較自然是萬民帶以色列人回去。到了下一句，才明寫以色列家作主語。《新譯本》讓以色列人一開始就做帶路的人。再看四十九章 22 節，萬民的肩上背着誰？[1][2][3][4][7][22][23][24]"
+        },
+        {
+          "ref": "14:4",
+          "question": "止息了的是甚麼？",
+          "phrases": [
+            "**凶暴**怎麼止息了呢",
+            "他的**兇暴**",
+            "**強暴**怎麼止住了呢"
+          ],
+          "explanation": "三譯正文很接近。和修旁註另提「一堆金子」。傳統希伯來文本的 מַדְהֵבָה（maḏhēḇâ）很難解，金子的譯法也只是推想。據《以賽亞書》大卷的讀法，把 ד 讀作形似的 ר，便是橫暴的意思，和下一節擊打人的杖也接得上。[1][2][3][4][5][25]"
+        },
+        {
+          "ref": "14:12",
+          "question": "哪一個詞已經說出星在甚麼時候可見？",
+          "phrases": [
+            "明亮的**晨星**，黎明之子",
+            "明亮之**星**，早晨之子",
+            "明亮之**星**、清晨之子"
+          ],
+          "explanation": "הֵילֵל（hêlēl）通常解作發亮者，接着是「黎明之子」。《中文標準譯本》提早讓早晨出現在星的譯名裏。三譯都把明亮和下一句的墜落留在一起。天體常被理解為晨星金星，也有人提出新月，詩本身沒有交代運行的軌跡。[1][2][3][4][5][26]"
+        },
+        {
+          "ref": "14:30",
+          "question": "話說的是家中排行，還是生活的景況？",
+          "phrases": [
+            "**最貧弱的人**",
+            "**貧寒人的長子**",
+            "**最貧寒的人**"
+          ],
+          "explanation": "和修保留 בְּכוֹרֵי（bəḵôrê，長子，複數附屬形）。若用長子居首的意思來形容貧寒的程度，便是另兩譯的「最」。下半行對應的是安然躺臥的貧窮人，第 32 節也沒有把可避難的人限在長子之內。[1][2][3][4][5][27]"
+        }
+      ],
+      "passage": "以賽亞書 14",
+      "focus": [
+        "14:2",
+        "14:4",
+        "14:12",
+        "14:30"
+      ],
+      "images": [
+        [
+          "isaiah-chair.jpg",
+          "淡褐色象牙椅背，四格浮雕之間隔着素面直條。帶翅膀的人形兩兩相向，手握彎曲的植物。",
+          "庫房裏的象牙椅背｜尼姆魯德，約主前八世紀",
+          "The Met · 59.107.3 · Rogers Fund, 1959 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/324923",
+          "看一看，要多少塊象牙才能拼出這樣一張椅背。它出土於亞述王室存放貢物和戰利品的庫房，旁邊還有十九件相似的家具。館方推想帶翼人形可能代表超自然的存在，也指出今天修復的排列可能有誤。這件椅背不能認作某位王的寶座。讀到第 13 節那一句「我的寶座」，可以想想，一個人的座位背後，有多少人為他勞動？[17][18]"
+        ]
+      ],
+      "devotionalLength": 276,
+      "themes": [
+        "雅各的安息",
+        "諷刺巴比倫王",
+        "香柏樹的聲音",
+        "陰間",
+        "明亮之星",
+        "驕傲與屈辱",
+        "亞述",
+        "非利士",
+        "錫安避難"
+      ],
+      "history": [
+        "主前八世紀尼姆魯德象牙椅背 59.107.3，庫房存放貢物與戰利品。修復次序存疑，不當王座。",
+        "亞哈斯崩年與亞述諸王年表不能簡單吻合。使者求援為重構。"
+      ],
+      "arguments": [
+        "1–4 安頓和安息之後發聲。樹木和陰間，10、14 用不同動詞說像誰。13、15 兩處極遠。",
+        "17–20 家與墓的反諷。21、22 兩個起來。5、29 同見折杖，一歡喜一禁止。32 回答困苦人的去處。"
+      ],
+      "connections": [
+        "13:14、22 與 14:1–2，出 1 苦工。9:4、10:24–27 的軛與杖，37:24 王誇砍樹。49:22 萬民帶回。腓 2:5–11 高舉誰。"
+      ],
+      "debates": [
+        "2 萬民與以色列人，4 依 NET 所述大卷異讀，12 金星或新月，13 北方山與傳統，眾王引語範圍，30 長子或最窮。"
+      ],
+      "applications": [
+        "假日起床，安排交件和候命，顧念別人的休息。"
+      ],
+      "studyFocus": "17 囚犯不能回家，18 眾王各有墓，字面仍是家。8、18 同一躺下，19 王獨失葬地。",
+      "meditation": "只靠 8 節及 13、32 兩處即可回應樹木和困苦人的問題，實踐保留休息時間。",
+      "faith": "可 10:42–45 限制轄制他人，申 24:16–18 拒絕連坐。14:4、16 的人王，不能單靠拉丁 Lucifer、路 10 的意象重構撒但生平，另核彼後 1:19。",
+      "range": "14"
     }
   },
   "canonical": {
