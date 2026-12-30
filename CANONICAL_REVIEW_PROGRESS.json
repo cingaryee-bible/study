@@ -24,7 +24,7 @@
     ],
     [
       366,
-      525
+      535
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      525
+      535
     ]
   ],
   "pendingFullText": [
     [
-      526,
+      536,
       730
     ]
   ],
   "next": {
-    "day": 526,
-    "id": 10519,
-    "book": "詩篇",
-    "range": "25"
+    "day": 536,
+    "id": 10529,
+    "book": "馬太福音",
+    "range": "24:1–28"
   },
   "queue": [
-    [
-      526,
-      535
-    ],
     [
       536,
       545
@@ -15831,6 +15827,328 @@
           "重訪 531、533、546–547、554、561、565–566、633，未完成書卷另查。"
         ]
       }
+    },
+    {
+      "range": [
+        526,
+        535
+      ],
+      "date": "2026-12-30",
+      "theme": "受教的人怎樣教導人？八首詩與馬太福音二十三章。",
+      "base": "207adf05628a1a0db391ec38c10c51d29f2c8e75",
+      "build": "a68ce671697b1526",
+      "entries": [
+        {
+          "day": 526,
+          "id": 10519,
+          "book": "詩篇",
+          "range": "25",
+          "passage": "詩篇 25",
+          "revision": 6,
+          "fingerprint": "b520056c39c3d208731a9c375f0ca17e60b029ec3320eed0454885552ad3da55",
+          "minutes": 25,
+          "focus": "記念罪與記念人。字母以外還有救贖全體的呼求。",
+          "reading": "從困苦的我到以色列。",
+          "observation": "三次記念。",
+          "meditation": "保障紀錄和改過。",
+          "religion": "寓意畫的錨限於盼望。",
+          "comparison": [
+            "25:7",
+            "25:11",
+            "25:18–19",
+            "25:22"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 258,
+          "example": "街坊介紹",
+          "response": "補回更正",
+          "open": [],
+          "acceptedBuild": "a68ce671697b1526",
+          "previousComparisonRanges": [
+            "25:7、11"
+          ]
+        },
+        {
+          "day": 527,
+          "id": 10520,
+          "book": "詩篇",
+          "range": "26",
+          "passage": "詩篇 26",
+          "revision": 5,
+          "fingerprint": "f8c70c0128d72bd703d0dedc01d762a58724ee20f310dbb181301c70acf906a0",
+          "minutes": 20,
+          "focus": "請求查驗的人也求恩待。",
+          "reading": "純正、查驗、手、口、眾會。",
+          "observation": "行坐與聚集。",
+          "meditation": "誠實和體貼。",
+          "religion": "埃及祭司像加說明，非以色列祭司。",
+          "comparison": [
+            "26:1",
+            "26:6",
+            "26:11",
+            "26:12"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "親驗文件",
+          "response": "核實簽署",
+          "open": [],
+          "acceptedBuild": "a68ce671697b1526",
+          "previousComparisonRanges": [
+            "26:1、11–12"
+          ]
+        },
+        {
+          "day": 528,
+          "id": 10521,
+          "book": "詩篇",
+          "range": "27",
+          "passage": "詩篇 27",
+          "revision": 6,
+          "fingerprint": "350f5c6ae93796b8dd74c6e278686778a7a7a1046323be081add0de05d081e14",
+          "minutes": 20,
+          "focus": "信靠的人也怕上主掩面。",
+          "reading": "從一件事到活人之地。",
+          "observation": "從談論到呼求。",
+          "meditation": "把握和心慌。",
+          "religion": "1854 年攝影不能斷定聖所樣貌。",
+          "comparison": [
+            "27:4",
+            "27:8",
+            "27:13",
+            "27:14"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 268,
+          "example": "放榜前夕",
+          "response": "用兩節一同祈禱",
+          "open": [],
+          "acceptedBuild": "a68ce671697b1526",
+          "previousComparisonRanges": [
+            "27:8、13–14"
+          ]
+        },
+        {
+          "day": 529,
+          "id": 10522,
+          "book": "詩篇",
+          "range": "28",
+          "passage": "詩篇 28",
+          "revision": 5,
+          "fingerprint": "a7bcfb445d94f13b88843b2fec2500b92c20b6b267ecc531f8d971f0de54b069",
+          "minutes": 20,
+          "focus": "手向主舉起，求主托住眾人。",
+          "reading": "人的口、手和心，回看雷暴另收。",
+          "observation": "三雙手。",
+          "meditation": "記得還沒接通的人。",
+          "religion": "埃及香爐缺托香之手，圖後加說明。",
+          "comparison": [
+            "28:1",
+            "28:2",
+            "28:8",
+            "28:9"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 274,
+          "example": "語音預約",
+          "response": "增加聯絡途徑",
+          "open": [],
+          "acceptedBuild": "a68ce671697b1526",
+          "previousComparisonRanges": [
+            "28:1–2、8–9"
+          ]
+        },
+        {
+          "day": 530,
+          "id": 10523,
+          "book": "詩篇",
+          "range": "30",
+          "passage": "詩篇 30",
+          "revision": 6,
+          "fingerprint": "bc47395e857ad88f81edbbfb104d279e0bdc038f14dcf39978f1416eac758843",
+          "minutes": 20,
+          "focus": "兩次永遠，安穩的估計成為感謝的承諾。",
+          "reading": "由第 4 到 8 節，誰有權說清晨。",
+          "observation": "第六節回想。",
+          "meditation": "復原有不同步伐。",
+          "religion": "阿瑪爾納吹號者現代顏料。",
+          "comparison": [
+            "30:1",
+            "30:5",
+            "30:6",
+            "30:12"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 275,
+          "example": "水浸後重開",
+          "response": "重用時感謝",
+          "open": [],
+          "acceptedBuild": "a68ce671697b1526",
+          "previousComparisonRanges": [
+            "30:5–6、12"
+          ]
+        },
+        {
+          "day": 531,
+          "id": 10524,
+          "book": "詩篇",
+          "range": "31",
+          "passage": "詩篇 31",
+          "revision": 5,
+          "fingerprint": "0e37b22227e8282d02abd1c7e3bf31d3ece6f08e948d776333a5a2cce0a57a2f",
+          "minutes": 25,
+          "focus": "交託和呼救相連。",
+          "reading": "三處手和向眾人的末句。",
+          "observation": "交在哪雙手。",
+          "meditation": "躲避和遮護。",
+          "religion": "巴比倫銘文只像文字見存。",
+          "comparison": [
+            "31:5",
+            "31:10",
+            "31:15",
+            "31:23–24"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 274,
+          "example": "街上相遇",
+          "response": "招呼和不追問",
+          "open": [],
+          "acceptedBuild": "a68ce671697b1526",
+          "previousComparisonRanges": [
+            "31:5、10、15、23–24"
+          ]
+        },
+        {
+          "day": 532,
+          "id": 10525,
+          "book": "詩篇",
+          "range": "32",
+          "passage": "詩篇 32",
+          "revision": 6,
+          "fingerprint": "14c91d4f2b2ee80b287e5786dd2d4b030a0ec47f08ec9d6f6b2b9836a8dbc9bb",
+          "minutes": 20,
+          "focus": "遮蓋的方向與領受赦罪的福。",
+          "reading": "閉口、藏身與聽勸。",
+          "observation": "閉口與唉哼。",
+          "meditation": "不以部分真話保護自己。",
+          "religion": "埃及習字板和重新塗白。",
+          "comparison": [
+            "32:1–2",
+            "32:3",
+            "32:5",
+            "32:8",
+            "32:9"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 270,
+          "example": "拆畫框",
+          "response": "承認遺漏及修補",
+          "open": [],
+          "acceptedBuild": "a68ce671697b1526",
+          "previousComparisonRanges": [
+            "32:3、5、8–9"
+          ]
+        },
+        {
+          "day": 533,
+          "id": 10526,
+          "book": "詩篇",
+          "range": "51",
+          "passage": "詩篇 51",
+          "revision": 5,
+          "fingerprint": "d51e7a31486a2e1697eda82ee1305d8f1c57c30559cf7a59dace539b74e229ca",
+          "minutes": 25,
+          "focus": "詩人的認罪和更新不能抵銷流血責任。",
+          "reading": "開口教導以前，接回 523。",
+          "observation": "洗去與重新賜下。",
+          "meditation": "把重得喜樂的願望交回主。",
+          "religion": "底比斯書記筆墨借景。",
+          "comparison": [
+            "51:4",
+            "51:5–6",
+            "51:10",
+            "51:11–12",
+            "51:17",
+            "51:18–19"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 266,
+          "example": "道歉後等回音",
+          "response": "分兩次讀靈",
+          "open": [],
+          "acceptedBuild": "a68ce671697b1526",
+          "previousComparisonRanges": [
+            "51:4–6、10–12、17–19"
+          ]
+        },
+        {
+          "day": 534,
+          "id": 10527,
+          "book": "馬太福音",
+          "range": "23:1–22",
+          "passage": "馬太福音 23:1–22",
+          "revision": 5,
+          "fingerprint": "7b6fb5f4956c2682a772a4449f7c9e20f452b9adc06528a3c47a50499edd56dc",
+          "minutes": 25,
+          "focus": "用人和為大，起誓繞不過上帝。",
+          "reading": "金子和聖所，十四節及圖另收。",
+          "observation": "重擔和指頭。",
+          "meditation": "命令與承擔。",
+          "religion": "杜勒木刻屬約 13。",
+          "comparison": [
+            "23:3",
+            "23:4",
+            "23:11",
+            "23:17"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 272,
+          "example": "當值表",
+          "response": "實做費時工序",
+          "open": [],
+          "acceptedBuild": "a68ce671697b1526"
+        },
+        {
+          "day": 535,
+          "id": 10528,
+          "book": "馬太福音",
+          "range": "23:23–39",
+          "passage": "馬太福音 23:23–39",
+          "revision": 5,
+          "fingerprint": "9b52844236b2ccd5a7f2da166fe224247a3bc86fc7e5cc62c265aae36b488558",
+          "minutes": 20,
+          "focus": "驅逐使者的城也是耶穌願意聚攏的城。",
+          "reading": "追逼與母雞，父名另收。",
+          "observation": "兩組三項。",
+          "meditation": "分量與實用。",
+          "religion": "桿秤只示稱重。",
+          "comparison": [
+            "23:23",
+            "23:26",
+            "23:37",
+            "23:38"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 261,
+          "example": "食品烹調條件",
+          "response": "按需要捐贈",
+          "open": [],
+          "acceptedBuild": "a68ce671697b1526"
+        }
+      ],
+      "translationGroups": 43,
+      "phraseChecks": 129,
+      "sourceCount": 166,
+      "checks": {
+        "scope": "核 WLC、SBL、Swete、NET、UBS、USCCB、Kirkpatrick、LeMon、羅 3–4 及路 11、13、20、23。",
+        "reader": "詩篇、馬太兩卷固定，宗教說明在 527、529 配圖後。",
+        "readingTime": "估 20–25 分。528、531–535 另收難句、平行與引文，533 與 534 之間先留出回應空間。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "太 24–27、代下 24、詩 34、羅 3–4，路加和使徒行傳再核。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -15840,7 +16158,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 526–730 日全文及主題覆核",
+      "第 536–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -17240,12 +17558,12 @@
     "fullTextRead": [
       [
         366,
-        525
+        535
       ]
     ],
     "pending": [
       [
-        526,
+        536,
         730
       ]
     ],
@@ -17281,7 +17599,6 @@
       ]
     ],
     "turnsToCheck": [
-      534,
       552,
       571,
       585,
