@@ -191461,6 +191461,464 @@
       "studyFocus": "何以先列王名又轉到一個孩子？",
       "meditation": "本頁兩對父子與孩子的名字即可回應，試讀自選",
       "faith": "把先知傳述和整理過程與卷首宣稱分清楚。保留哀痛與安全界線。"
+    },
+    "10711": {
+      "id": 10711,
+      "day": 725,
+      "book": "何西阿書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "דְּמֵי יִזְרְעֶאל",
+          "dəmê yizrĕʿeʾl",
+          "耶斯列所流的血",
+          "何 1:4",
+          "「血」在這裏用複數，緊接着地名，常用來說流血的暴行或所負的血債。要知道誰要受追討，還要讀下去。介詞 עַל（ʿal）後面指明的是耶戶家。被叫作耶斯列的孩子，跟要負責的家族，經文分得很清楚。[4][5][8]"
+        ],
+        [
+          "לֹא עַמִּי",
+          "lōʾ ʿammî",
+          "非我民",
+          "何 1:9",
+          "עַמִּי 的詞尾表示「我的」。同一句話先用來替一個孩子起名，再放在複數的「你們」後面。下一句輪到上主說「我」，末尾「你們」仍是複數。一個名字說出了雙方關係的破裂。[4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜何西阿書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/HOS.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜何西阿書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HOS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜何西阿書第 1 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/HOS.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hos.xml，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hos.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Hosea 1，逐節譯註與研讀註",
+          "https://www.biblegateway.com/passage/?search=Hosea+1&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Eric J. Tully｜Hosea，The Gospel Coalition，第 1 章釋經",
+          "https://www.thegospelcoalition.org/commentary/hosea/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Relief: fragments of a siege scene，54.136.1a–c",
+          "https://www.metmuseum.org/art/collection/search/324408",
+          "館藏原頁"
+        ],
+        [
+          "Eric J. Tully｜Hosea: A Handbook on the Hebrew Text，頁 17–26，標題、婚姻與名字（試閱）",
+          "https://api.pageplace.de/preview/DT0400.9781481302814_A42531022/preview-9781481302814_A42531022.pdf",
+          "希伯來文句法"
+        ],
+        [
+          "J. Blake Couey｜Commentary on Hosea 1:2–10，命名與婚姻比喻",
+          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-17-3/commentary-on-hosea-12-10-4",
+          "學術釋經"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 9:21–26",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 15:8–15",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜王下 10:28–31",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜羅 9:22–26",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:2",
+          "question": "這幾個字足以說明她從事甚麼工作嗎？",
+          "phrases": [
+            "**淫亂**的女人",
+            "**淫蕩**的女子",
+            "**像娼妓一樣**的女人"
+          ],
+          "explanation": "《新譯本》用了比喻。原文用「妻子」連着表示淫亂的名詞，沒有列出職業。第 3 節才出現她的名字，三譯依次作「格梅爾」、「歌篾」、「歌瑪」。不要用第 2 節替她補寫一段身世。[4][8][9]"
+        },
+        {
+          "ref": "1:9",
+          "question": "下半句怎樣回應「我的子民」？",
+          "phrases": [
+            "我也不是**你們的神**",
+            "我也不是**你們的　神**",
+            "我也不是**你們的　神**"
+          ],
+          "explanation": "三譯都把關係說明白了。和修旁註提醒我們，希伯來文這裏沒有「神」字。按現存的句子，可譯作「我也不再屬你們」。讀出「我的」和「你們的」，就聽見哪兩邊的關係同時受損。[2][4][5]"
+        },
+        {
+          "ref": "1:10",
+          "question": "再說到這群人，換了甚麼稱呼？",
+          "phrases": [
+            "永生神的**兒女**",
+            "永生　神的**兒子**",
+            "永活的　神的**兒子**"
+          ],
+          "explanation": "原文用「兒子」的複數，前面正用同一個詞說以色列的子孫。《中文標準譯本》用「兒女」把整個群體包括在內。讀到這裏，別忘了三個孩子當中的女兒。中文 1:10–11 在希伯來底本是 2:1–2。[1][2][3][4]"
+        }
+      ],
+      "range": "1",
+      "passage": "何西阿書 1",
+      "focus": [
+        "1:2",
+        "1:9",
+        "1:10"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/324408/1722080/main-image",
+          "石膏石殘件上可見一張側臉和舉在頭上的手臂。",
+          "攻城浮雕殘件｜尼尼微，新亞述時期，約公元前 704–681 年",
+          "The Met · 54.136.1a–c · Gift of Edith A. Van Wyck, 1954 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/324408",
+          "館方從攻城圖像辨認這件殘片。單看眼前這一角，你能分辨誰勝誰負嗎？這件作品晚於何西阿的時代，不能拿來指認耶斯列的戰事。回看第 5、7 節，找出兩次出現的武器。[7]"
+        ]
+      ],
+      "devotionalLength": 274,
+      "themes": [
+        "命名",
+        "審判與歸屬",
+        "耶斯列"
+      ],
+      "history": [
+        "耶戶在拿伯田地殺約蘭，撒迦利雅被殺後北國仍存"
+      ],
+      "arguments": [
+        "從他到你們，從兩家分開到同立一人"
+      ],
+      "connections": [
+        "724 題記，704–705 耶戶，726 稱呼，羅 9:24–26"
+      ],
+      "debates": [
+        "追討血債或重演流血；親子關係未詳"
+      ],
+      "applications": [
+        "義工交接中改正標籤及保護私隱"
+      ],
+      "studyFocus": "第九節說誰不再屬誰，十至十一節如何接續？",
+      "meditation": "先按 6–7、11 辨兩家，再看 9–10 同一地方的新稱呼",
+      "faith": "區分盟約審判和孩子價值。保羅的重讀不取消以色列的處境。"
+    },
+    "10712": {
+      "id": 10712,
+      "day": 726,
+      "book": "何西阿書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "אִישִׁי ／ בַּעְלִי",
+          "ʾîšî ／ baʿlî",
+          "我的丈夫 ／ 我的主",
+          "何 2:16（希伯來文 2:18）",
+          "兩個詞都有「我的」這個詞尾，也都能用在婚姻裏。第二個稱呼卻讓人聽見以色列人曾敬拜的「巴力」的名字。第 17 節說到除掉諸巴力的名號，解釋了這一對稱呼為何不能隨意互換。三個中譯都在旁註補上詞義。[1][2][3][5]"
+        ],
+        [
+          "אֶעֱנֶה",
+          "ʾeʿĕneh",
+          "我必應允",
+          "何 2:21（希伯來文 2:23）",
+          "上主先說「我必應允」，隨即重說一次，這才說出應允天。往後主語接連轉換，動詞的字根卻不變。連同下一節，一共五次。中文本章第 1–23 節相當於希伯來底本 2:3–25。[4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜何西阿書第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/HOS.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜何西阿書第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HOS.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜何西阿書第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/HOS.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hos.xml，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hos.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Hosea 2，逐節譯註與研讀註",
+          "https://www.biblegateway.com/passage/?search=Hosea+2&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Eric J. Tully｜Hosea，The Gospel Coalition，第 2 章釋經",
+          "https://www.thegospelcoalition.org/commentary/hosea/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Weavers, Tomb of Khnumhotep，33.8.16",
+          "https://www.metmuseum.org/art/collection/search/548575",
+          "館藏原頁"
+        ],
+        [
+          "Rolf A. Jacobson，Tyler Mayfield 修訂｜Introductory Issues in Hosea，家庭、暴力與歷史處境",
+          "https://enterthebible.org/courses/hosea/lessons/introductory-issues-in-hosea/",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版・神版》｜書 7:24–26",
+          "https://www.bible.com/zh-TW/bible/2625/JOS.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜出 16:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:1",
+          "question": "第一句是稱呼，還是一句宣告？",
+          "phrases": [
+            "稱你們的兄弟為「**我的子民**」",
+            "稱你們的眾弟兄為**阿米**",
+            "對你們的兄弟說：‘**我的子民**’"
+          ],
+          "explanation": "和修保留名字的聲音，讓人同時聽見它跟「羅‧阿米」的關係。另兩譯把意思讀出來，讓我們聽見一句可以彼此轉告的話。[1][2][3]"
+        },
+        {
+          "ref": "2:8",
+          "question": "金銀到哪裏去了？",
+          "phrases": [
+            "他們竟把這些**獻給**巴力",
+            "他們卻用來**供奉**巴力",
+            "他們用來**製造**巴力的金銀"
+          ],
+          "explanation": "原文說他們「為巴力做」，沒有把所做的東西說全。《中文標準譯本》註明「把這些」是補足語意。《新譯本》把用途具體理解為製作神像。無論怎樣理解，原先領受的竟被用來敬拜別神。[1][3][4][5]"
+        },
+        {
+          "ref": "2:14",
+          "question": "在曠野，上主要怎樣說話？",
+          "phrases": [
+            "對她說**寬心的話**",
+            "我要**說動她的心**",
+            "對她說**安慰的話**"
+          ],
+          "explanation": "直譯近於「向她的心說話」。和修讓我們聽見「心」字，另外兩譯強調安慰。詩句把她的回應留到第 15 節，說話的用意和對方的回應仍可以分開來讀。[4][6]"
+        }
+      ],
+      "range": "2",
+      "passage": "何西阿書 2",
+      "focus": [
+        "2:1",
+        "2:8",
+        "2:14"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/548575/1178614/main-image",
+          "右邊的婦女合股捻麻線，左邊兩人在地織機上織布。",
+          "織工｜Norman de Garis Davies，1931 年紙本摹畫，原畫約公元前 1897–1878 年",
+          "The Met · 33.8.16 · Rogers Fund, 1933 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/548575",
+          "原畫在埃及貝尼哈桑第三號墓。從右向左看，麻線要經過多少雙手才織成布？畫中的工序讓我們想像第 9 節所說遮身的麻有多重要。這幅摹畫沒有描繪以色列人的家。[7]"
+        ]
+      ],
+      "devotionalLength": 272,
+      "themes": [
+        "供應與敬拜",
+        "立約",
+        "認識上主"
+      ],
+      "history": [
+        "農作、衣料與以色列人對巴力的敬拜"
+      ],
+      "arguments": [
+        "三次因此，從不認識供應者到重新認識，聽應允的次序"
+      ],
+      "connections": [
+        "725 兩個否定詞，727 婚姻與等候，書 7 亞割谷"
+      ],
+      "debates": [
+        "母親的身分及單複數、異文，拒絕將羞辱合理化"
+      ],
+      "applications": [
+        "提供臨時住宿時保障選擇與私隱"
+      ],
+      "studyFocus": "五穀再出現時，為何要寫天和地逐層應允？",
+      "meditation": "8、20 由不知道到認識；18–20 的平安及實踐不需另讀",
+      "faith": "上主的主動立約並不以剝奪和威嚇為婚姻規範。"
+    },
+    "10713": {
+      "id": 10713,
+      "day": 727,
+      "book": "何西阿書",
+      "kind": "逐段研讀",
+      "revision": 3,
+      "words": [
+        [
+          "תֵּשְׁבִי ／ יֵשְׁבוּ",
+          "tēšəḇî ／ yēšəḇû",
+          "你要居留 ／ 他們要居留",
+          "何 3:3–4",
+          "同一個動詞 יָשַׁב（yāšaḇ）先對一位女子說，然後用來說以色列人。兩次動詞之前都是「多日」。第 3 節接着說為誰而留，第 4 節卻用一連串的「無」寫出國家的空缺。[4][5]"
+        ],
+        [
+          "יָשֻׁבוּ",
+          "yāšûḇû",
+          "他們要歸回",
+          "何 3:5",
+          "跟上一節的「他們要居留」看來很像，這裏卻是另一個動詞 שׁוּב（šûḇ）。和修旁註也譯作「回轉」。緊接的「尋求」說明這次轉身有方向，主語正是上一節經歷缺乏的以色列人。[2][4]"
+        ]
+      ],
+      "sources": [
+        [
+          "《中文標準譯本》｜何西阿書第 3 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/HOS.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "《和合本修訂版・神版》｜何西阿書第 3 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/HOS.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "《新譯本》｜何西阿書第 3 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/HOS.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hos.xml，列寧格勒抄本與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hos.xml",
+          "希伯來文底本"
+        ],
+        [
+          "NET Bible｜Hosea 3，逐節譯註與研讀註",
+          "https://www.biblegateway.com/passage/?search=Hosea+3&version=NET",
+          "文本與語境"
+        ],
+        [
+          "Eric J. Tully｜Hosea，The Gospel Coalition，第 3 章釋經",
+          "https://www.thegospelcoalition.org/commentary/hosea/",
+          "釋經註釋"
+        ],
+        [
+          "The Met｜Cuneiform tablet: loan of silver，66.245.17a",
+          "https://www.metmuseum.org/art/collection/search/325858",
+          "館藏原頁"
+        ],
+        [
+          "Rolf A. Jacobson，Tyler Mayfield 修訂｜Introductory Issues in Hosea，家庭、暴力與歷史處境",
+          "https://enterthebible.org/courses/hosea/lessons/introductory-issues-in-hosea/",
+          "研究資料"
+        ],
+        [
+          "《和合本修訂版・神版》｜撒上 23:6–12",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "《和合本修訂版・神版》｜結 37:21–24",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:1",
+          "question": "哪一件事又發生了？",
+          "phrases": [
+            "你**再去愛**",
+            "耶和華**又對我說**",
+            "你**再去愛**"
+          ],
+          "explanation": "עוֹד（ʿôḏ）在「對我說」和「去」之間。連着後面讀，容易想到再愛同一個人。跟前面讀，則強調上主再說話。這個位置能解釋分歧，不能替婦人填上名字。[4][5][8]"
+        },
+        {
+          "ref": "3:2",
+          "question": "大麥怎樣量？",
+          "phrases": [
+            "**一賀梅珥半**的大麥",
+            "**一賀梅珥半**大麥",
+            "**一百五十公斤**大麥"
+          ],
+          "explanation": "原文把一賀梅珥和一勒特克分開寫。《中文標準譯本》旁註按一勒特克等於半賀梅珥換算。古代以容量量穀物，《新譯本》改以今天熟悉的重量估算。經文沒有列出當時的大麥市價。[1][3][4][5]"
+        },
+        {
+          "ref": "3:3",
+          "question": "先知怎樣說自己這一方？",
+          "phrases": [
+            "我也**不會親近你**",
+            "我對你**也一樣**",
+            "我也必**不與你同房**"
+          ],
+          "explanation": "末句直譯近於「我也向着你」，省去了動詞。「一樣」可指同守忠誠，也可指暫停親密關係。《中文標準譯本》正文取後一種理解，旁註保留彼此忠誠的讀法。[1][4][5]"
+        }
+      ],
+      "range": "3",
+      "passage": "何西阿書 3",
+      "focus": [
+        "3:1",
+        "3:2",
+        "3:3"
+      ],
+      "images": [
+        [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/325858/1744572/main-image",
+          "方形泥版的正面佈滿一行行楔形刻痕。",
+          "借銀泥版｜古亞述商站時期，約公元前二十至十九世紀，可能來自安納托利亞的屈爾泰佩",
+          "The Met · 66.245.17a · Gift of Mr. and Mrs. J. J. Klejman, 1966 · 公有領域",
+          "https://www.metmuseum.org/art/collection/search/325858",
+          "這份借據列明兩個欠款人、還款期限和見證人。圖中是泥版，印紋在另一件泥封上。它比何西阿早約一千年。對照第 2 節，哪些交易資料先知沒有交代？[7]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "等候與歸回",
+        "大衛之約"
+      ],
+      "history": [
+        "銀與大麥的量度，君王與敬拜制度"
+      ],
+      "arguments": [
+        "由兩次多日到後來，辨居留與回轉兩個相近的詞形"
+      ],
+      "connections": [
+        "726 聘娶，728 聽訟，撒上 23 與結 37"
+      ],
+      "debates": [
+        "女子身分、款項用途、省略的動詞及大衛的指向"
+      ],
+      "applications": [
+        "取消聚會時仍可敬拜，重讀所求"
+      ],
+      "studyFocus": "為何第 5 節沒有把第 4 節六樣東西全部列一次？",
+      "meditation": "第一題就 3–5 節重複和變化作答，第二題由尋求的對象反省",
+      "faith": "預言的象徵行動不可用來要求受害者復合；大衛王權的盼望與事件年表有別。"
     }
   },
   "canonical": {
