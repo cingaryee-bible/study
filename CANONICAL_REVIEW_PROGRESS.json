@@ -24,7 +24,7 @@
     ],
     [
       366,
-      665
+      675
     ]
   ],
   "revised": [
@@ -34,26 +34,22 @@
     ],
     [
       366,
-      665
+      675
     ]
   ],
   "pendingFullText": [
     [
-      666,
+      676,
       730
     ]
   ],
   "next": {
-    "day": 666,
-    "id": 10654,
-    "book": "詩篇",
-    "range": "34"
+    "day": 676,
+    "id": 10664,
+    "book": "約伯記",
+    "range": "22"
   },
   "queue": [
-    [
-      666,
-      675
-    ],
     [
       676,
       685
@@ -19875,6 +19871,344 @@
           "詩篇插段、伯 22–42、羅 11:35 回看。"
         ]
       }
+    },
+    {
+      "range": [
+        666,
+        675
+      ],
+      "date": "2026-12-30",
+      "theme": "能否不替另一個人選好禱詞？",
+      "base": "11362528b7641dc9516554506c276e4b31dad3e6",
+      "build": "c2f218f3f23b058b",
+      "entries": [
+        {
+          "day": 666,
+          "id": 10654,
+          "book": "詩篇",
+          "range": "34",
+          "passage": "詩篇 34",
+          "revision": 6,
+          "fingerprint": "7266a7713c9def3844b20dcdf132771700dbf74050bfc4128544c101864ea659",
+          "minutes": 29,
+          "focus": "呼求蒙聽的人教孩子謹慎說話。",
+          "reading": "由呼求者到老師，仍說義人多苦。",
+          "observation": "可無手帳，口、舌、追求",
+          "meditation": "讚美與和好",
+          "religion": "埃及圓餅，品嘗。",
+          "comparison": [
+            "34:6",
+            "34:8",
+            "34:14",
+            "34:19"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "屋苑平台轉角",
+          "response": "從另一邊走一次",
+          "open": [],
+          "acceptedBuild": "c2f218f3f23b058b",
+          "previousComparisonRanges": [
+            "34:6、8"
+          ]
+        },
+        {
+          "day": 667,
+          "id": 10655,
+          "book": "詩篇",
+          "range": "35",
+          "passage": "詩篇 35",
+          "revision": 7,
+          "fingerprint": "c6e47b30ba620a873f7a5b40ae17a4b3fb97f082bbeea2c71c1a53f5f511c307",
+          "minutes": 32,
+          "focus": "申訴、見證、平安有別。",
+          "reading": "第 8 節與第 24 節誰判案。",
+          "observation": "三段讚美前的請求",
+          "meditation": "麻衣與受傷",
+          "religion": "圖板園圃不憑馬車識人。",
+          "comparison": [
+            "35:20",
+            "35:21–22",
+            "35:24",
+            "35:27"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 256,
+          "example": "手足反目",
+          "response": "釐清證詞來源",
+          "open": [],
+          "acceptedBuild": "c2f218f3f23b058b",
+          "previousComparisonRanges": [
+            "35:20–24、27"
+          ]
+        },
+        {
+          "day": 668,
+          "id": 10656,
+          "book": "詩篇",
+          "range": "36、37",
+          "passage": "詩篇 36、詩篇 37",
+          "revision": 6,
+          "fingerprint": "9bb2b1b0367bf37f7544b54d4f2e68933931e3d00d73637568ec2941e76aee81",
+          "minutes": 41,
+          "focus": "兩個倒下的人和伸手的人。",
+          "reading": "兩詩的供應與借貸。",
+          "observation": "兩篇以手相接",
+          "meditation": "求乞不能倒推人品",
+          "religion": "荷蘭田間路。",
+          "comparison": [
+            "36:1",
+            "37:11",
+            "37:24",
+            "37:25",
+            "37:26"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 251,
+          "example": "收成前的需要",
+          "response": "約好借物交還",
+          "open": [],
+          "acceptedBuild": "c2f218f3f23b058b",
+          "previousComparisonRanges": [
+            "36:1",
+            "37:11、25–26"
+          ]
+        },
+        {
+          "day": 669,
+          "id": 10657,
+          "book": "詩篇",
+          "range": "38",
+          "passage": "詩篇 38",
+          "revision": 5,
+          "fingerprint": "2bf379acc081e59d317a49eb33f251db490aeca890fb0cd12f64889fb5d79699",
+          "minutes": 29,
+          "focus": "認罪者仍能求保護。",
+          "reading": "兩次距離，自己可以認罪，旁人不可代判。",
+          "observation": "骨頭、歎息、近親",
+          "meditation": "親人站遠與懇求",
+          "religion": "字母畫框外親友。",
+          "comparison": [
+            "38:11",
+            "38:18",
+            "38:19",
+            "38:20",
+            "38:21"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "病中未收到消息",
+          "response": "保留參與的可能",
+          "open": [],
+          "acceptedBuild": "c2f218f3f23b058b",
+          "previousComparisonRanges": [
+            "38:11、18–21"
+          ]
+        },
+        {
+          "day": 670,
+          "id": 10658,
+          "book": "詩篇",
+          "range": "39",
+          "passage": "詩篇 39",
+          "revision": 5,
+          "fingerprint": "e90c2c7538afc6fa33bd0b428911cc849c05359353bd43f72b7a74c685438903",
+          "minutes": 26,
+          "focus": "求聽又求移開目光。",
+          "reading": "靜默首尾，誰有權保持沉默。",
+          "observation": "兩種閉口",
+          "meditation": "今日也可求一點喜樂",
+          "religion": "月升用手量時間。",
+          "comparison": [
+            "39:5",
+            "39:7",
+            "39:12",
+            "39:13"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 253,
+          "example": "等結果時擱下生活",
+          "response": "私人禱告",
+          "open": [],
+          "acceptedBuild": "c2f218f3f23b058b",
+          "previousComparisonRanges": [
+            "39:13"
+          ]
+        },
+        {
+          "day": 671,
+          "id": 10659,
+          "book": "詩篇",
+          "range": "40、41",
+          "passage": "詩篇 40、詩篇 41",
+          "revision": 6,
+          "fingerprint": "7364d3bdd022f52a4d45094ac7e3327658f0f8bf3632b6e088f68552f6769c05",
+          "minutes": 32,
+          "focus": "受恩者求救，照顧者也會臥床。",
+          "reading": "困苦貧窮銜接有福的人。",
+          "observation": "兩件數不清的事，起來",
+          "meditation": "為照顧者分擔",
+          "religion": "紙草家書只比傳訊。",
+          "comparison": [
+            "40:6",
+            "40:17",
+            "41:1",
+            "41:3",
+            "41:8",
+            "41:9",
+            "41:10"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 250,
+          "example": "照料病人的雙手",
+          "response": "探望與守密",
+          "open": [],
+          "acceptedBuild": "c2f218f3f23b058b",
+          "previousComparisonRanges": [
+            "40:6、17",
+            "41:1–3、8–10"
+          ]
+        },
+        {
+          "day": 672,
+          "id": 10660,
+          "book": "詩篇",
+          "range": "42、43",
+          "passage": "詩篇 42、詩篇 43",
+          "revision": 6,
+          "fingerprint": "f9e23934b2516f544436e8b2701a3822fa85c9168bb453bab7d8b3e5fa245e4c",
+          "minutes": 27,
+          "focus": "副歌容得下未止息的憂悶。",
+          "reading": "回憶、譏諷、期盼各唱一次。",
+          "observation": "水、地方、聲音",
+          "meditation": "安慰可以再來",
+          "religion": "哈德遜河與水的感受。",
+          "comparison": [
+            "42:4",
+            "42:5–6",
+            "42:11",
+            "43:3",
+            "43:5"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 257,
+          "example": "一起唱歌的記憶",
+          "response": "副歌三次不同停點",
+          "open": [],
+          "acceptedBuild": "c2f218f3f23b058b",
+          "previousComparisonRanges": [
+            "42:4–6、11",
+            "43:3–5"
+          ]
+        },
+        {
+          "day": 673,
+          "id": 10661,
+          "book": "詩篇",
+          "range": "49",
+          "passage": "詩篇 49",
+          "revision": 5,
+          "fingerprint": "3573065d7e0f26251d8bbb227d9484e3d9bc665cb205bb241aa60b47e4488569",
+          "minutes": 29,
+          "focus": "誰能付清命的價錢。",
+          "reading": "不能長久與不明白。",
+          "observation": "怕、取去、副歌",
+          "meditation": "帶着記憶交託",
+          "religion": "金錠殘件只供衡量。",
+          "comparison": [
+            "49:7",
+            "49:11",
+            "49:12",
+            "49:15",
+            "49:20"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 260,
+          "example": "舊書的名字",
+          "response": "記下一段珍惜的事",
+          "open": [],
+          "acceptedBuild": "c2f218f3f23b058b",
+          "previousComparisonRanges": [
+            "49:7、11–12、15、20"
+          ]
+        },
+        {
+          "day": 674,
+          "id": 10662,
+          "book": "詩篇",
+          "range": "73",
+          "passage": "詩篇 73",
+          "revision": 6,
+          "fingerprint": "e99d67b19f9e6fbdfbff98c5f255805b269e54a3a0ae7541f680fb46dbbb2d93",
+          "minutes": 32,
+          "focus": "羨慕他人的手，如何被主攙扶。",
+          "reading": "說清心徒然到能述說。",
+          "observation": "腳、滑地、手",
+          "meditation": "保留困惑",
+          "religion": "聖殿區照片不可定門。",
+          "comparison": [
+            "73:22",
+            "73:23",
+            "73:24",
+            "73:26"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 254,
+          "example": "低價背後的工時",
+          "response": "按實際工時預算",
+          "open": [],
+          "acceptedBuild": "c2f218f3f23b058b",
+          "previousComparisonRanges": [
+            "73:22–26"
+          ]
+        },
+        {
+          "day": 675,
+          "id": 10663,
+          "book": "詩篇",
+          "range": "詩篇 34:18–19、詩篇 38:11、21、詩篇 42:4–6、詩篇 73:23–28",
+          "passage": "詩篇 34:18–19、詩篇 38:11、21、詩篇 42:4–6、詩篇 73:23–28",
+          "revision": 6,
+          "fingerprint": "2c26b0777bc4657a2843e7f248dc5e676e2d79a0ca662ac83a5abeea16f9c1af",
+          "minutes": 21,
+          "focus": "誰近誰遠，誰有力氣開口。",
+          "reading": "親友站遠、同伴在記憶中、上主先攙扶。",
+          "observation": "四段選經可獨立讀",
+          "meditation": "陪伴者不必代人選句",
+          "religion": "豎琴僅作樂器比較。",
+          "comparison": [
+            "34:18",
+            "38:11",
+            "42:4",
+            "73:23",
+            "73:28"
+          ],
+          "voice": "我們。引文和禱告各按說話者。",
+          "chars": 263,
+          "example": "攤開同一本書",
+          "response": "四段各選一詞",
+          "open": [],
+          "acceptedBuild": "c2f218f3f23b058b",
+          "previousComparisonRanges": [
+            "34:18",
+            "73:23、28"
+          ]
+        }
+      ],
+      "translationGroups": 48,
+      "phraseChecks": 144,
+      "sourceCount": 213,
+      "checks": {
+        "scope": "三譯、WLC、Swete、希臘新約、NET、Kirkpatrick、Putnam、García Bachmann、Human、Simango、McConville、Working Preacher、館藏。",
+        "reader": "十篇重寫我們口吻，三譯改分組。675 主文只按當天四段，舊問與其餘篇章轉可收合。",
+        "readingTime": "估 21–41 分，668 可分篇讀，671 引句和 675 回望收起。",
+        "pending": [
+          "實體手機和真人計時",
+          "館藏即時供圖及正式版本未驗",
+          "前兩輪館圖直連狀態另列。",
+          "676 回伯 22，868 詩 44 僅有日序。"
+        ]
+      }
     }
   ],
   "acceptance": {
@@ -19884,7 +20218,7 @@
     "published": false,
     "liveChecked": false,
     "open": [
-      "第 666–730 日全文及主題覆核",
+      "第 676–730 日全文及主題覆核",
       "第二年整體平衡、年末與跨年驗收",
       "詩篇 32 篇第一輪 website partial 待核",
       "全書 1,460 日完成後另作終審"
@@ -21284,12 +21618,12 @@
     "fullTextRead": [
       [
         366,
-        665
+        675
       ]
     ],
     "pending": [
       [
-        666,
+        676,
         730
       ]
     ],
@@ -21325,7 +21659,6 @@
       ]
     ],
     "turnsToCheck": [
-      666,
       676,
       695,
       713,
