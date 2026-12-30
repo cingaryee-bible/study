@@ -221095,6 +221095,883 @@
       "meditation": "4–5 節的陰影、歌聲及 6–9 節的眼淚、等候和歡喜即可回應。",
       "faith": "受審的驕傲不延伸為民族排除。按林前 15 解釋藉基督復活得勝，保留先知段落語境。",
       "range": "25"
+    },
+    "10779": {
+      "id": 10779,
+      "book": "以賽亞書",
+      "day": 793,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְיָבֹא、בֹּא",
+          "wəyāḇōʾ、bōʾ",
+          "讓他進去、你進去",
+          "賽 26:2、20–21",
+          "兩次「進入」用的是同一個動詞。第 2 節是基本式（Qal）第三人稱陽性單數未完成式，跟着開門的命令，表示要讓那一群百姓進城。第 20 節換成第二人稱陽性單數命令，這次是向「我的百姓」說的。誰又在出來呢？下一節原文用主動分詞 יֹצֵא（yōṣēʾ），讓我們看見上主從祂的居所出來。[2][4][5][6][10][30]"
+        ],
+        [
+          "פִּתְחוּ שְׁעָרִים",
+          "piṯḥû šəʿārîm",
+          "敞開城門",
+          "賽 26:2、4",
+          "第 2 節第一個字是「打開」，基本式（Qal）陽性複數命令。試跟第 4 節第一個字 בִּטְחוּ（biṭḥû），「倚靠」，輪流讀幾次。兩道命令讀音相近，字根卻不同。這樣一讀，正好聽見兩句話之間唱的是甚麼。城門打開了，進城的人可以倚靠誰呢？[2][4][5][28][29][38]"
+        ],
+        [
+          "שָׁלוֹם שָׁלוֹם",
+          "šālôm šālôm",
+          "平安，平安",
+          "賽 26:3、12",
+          "這個名詞連說兩次，語氣加重。第 12 節只說一次，兩行末尾卻各有一個 לָנוּ（lānû），「為我們」。你為我們立定平安，我們所做的一切，也都是你為我們成就。唱到第 3 節時若只想到自己心裏平不平靜，第 12 節會帶我們回到第 2 節那群進城的人。[2][4][5][6][37][59][60]"
+        ],
+        [
+          "זֵכֶר",
+          "zēḵer",
+          "記念、名號",
+          "賽 26:8、13–14",
+          "和修在第 8 節的「稱號」、第 14 節的「名號」各有一條旁註，都說原文是「紀念」。第 8 節接了「你的」這個字尾。兩節中間，第 13 節還有一個同根動詞 נַזְכִּיר（nazkîr），使役式（Hiphil）第一人稱複數未完成式，意指我們要提起、稱揚。別的主曾經有權管轄百姓，可是百姓如今開口稱揚的是誰的名？[1][2][3][4][5][43][44]"
+        ],
+        [
+          "יִחְיוּ מֵתֶיךָ",
+          "yiḥyû mêṯeḵā",
+          "你的死人要活過來",
+          "賽 26:14、19",
+          "第 14 節，先是「死人」，然後是 בַּל יִחְיוּ（bal yiḥyû），「不會活」。第 19 節把同一個第三人稱陽性複數未完成式放到句首，去掉了否定詞，在「死人」後面加上「你的」字尾。兩節的下一行也有一對動詞，יָקֻמוּ（yāqumû）和 יְקוּמוּן（yəqûmûn），都是「起來」，後者有個較長的詞尾。讀到第二次，還聽得到第 14 節那個「不」字嗎？[2][4][5][6][8][46][47]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書第 26 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.26.CSBT",
+          "中文譯本"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書第 26 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "中文譯本"
+        ],
+        [
+          "新譯本｜以賽亞書第 26 章",
+          "https://www.bible.com/zh-TW/bible/40/ISA.26.CNV",
+          "中文譯本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜以賽亞書第 26 章，核詞形、第 20 節讀寫異文及前後章呼應",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures｜希伯來文詞形代碼，詞性、人稱、字尾及動詞形態",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "語法"
+        ],
+        [
+          "NET Bible｜賽 26 譯註和文本註，特別是 3–4、7–12、14、16、18–21 節",
+          "https://www.biblegateway.com/passage/?search=Isaiah+26&version=NET",
+          "譯註"
+        ],
+        [
+          "NABRE｜賽 26:1–19、19、20–21 註，猶大復興的讀法",
+          "https://bible.usccb.org/bible/isaiah/26",
+          "譯註"
+        ],
+        [
+          "J. Skinner｜Cambridge Bible for Schools and Colleges，賽 26，特別是 13–21 節的主語、禱告和復活",
+          "https://biblehub.com/commentaries/cambridge/isaiah/26.htm",
+          "註釋"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah，賽 26:1–21，平安、失敗和復活的盼望",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "註釋"
+        ],
+        [
+          "Hannah E. Clardy｜YHWH of Hosts Rules on Mount Zion，副題 Literary Cohesion in Isaiah 24–27，愛丁堡大學博士論文，2019，頁 174–188、192，詩的聲音與塵土的對照",
+          "https://era.ed.ac.uk/server/api/core/bitstreams/1fe4c814-49f3-4d45-ae2e-371b1bf91724/content#page=201",
+          "專論"
+        ],
+        [
+          "K. R. Harriman｜Expectations and the Interpretation of Resurrection as “Bodily”，JETS 65.4，2022，頁 753–771，尤見 764，身體與比喻的關係",
+          "https://etsjets.org/wp-content/uploads/JETS_65.4_753-71_Harriman.pdf#page=12",
+          "專論"
+        ],
+        [
+          "Daniel P. Bailey｜The Intertextual Relationship of Daniel 12:2 and Isaiah 26:19，Tyndale Bulletin 51.2，2000，頁 305–308，昆蘭古卷與希臘譯本",
+          "https://www.tyndalebulletin.org/article/30296.pdf",
+          "文本研究"
+        ],
+        [
+          "七十士譯本｜Swete 版以賽亞書 26:8、16、19，古希臘文動詞與人稱",
+          "https://biblehub.com/sepd/isaiah/26.htm",
+          "古譯"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 25:4、8、11–12，貧寒人、死亡與城牆",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 27:1–6、12–13，追討、看守和招聚",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 24:5、10、16、21–23，罪、城和審判",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 14:4、9–11，譏諷巴比倫王的詩",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜詩篇 118:19–21，敞開義門",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.118.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜約伯記 16:18–21，求地不要遮蓋血",
+          "https://www.bible.com/zh-TW/bible/2625/JOB.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜出埃及記 12:21–23，在屋內等候",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以西結書 37:11–14，枯骨和全家歸回",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜但以理書 12:1–3，睡在塵埃中的人醒來",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜哥林多前書 15:20–23，基督復活與屬祂的人",
+          "https://www.bible.com/zh-TW/bible/2625/1CO.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜創世記 4:9–11，血的聲音",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜詩篇 118:19–20，開門、進去",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜約伯記 16:18，地、遮蓋、血",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Job.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜但以理書 12:2，塵埃與醒來",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+          "希伯來文"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּתַח，打開，H6605",
+          "https://biblehub.com/hebrew/6605.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שַׁעַר，城門，H8179",
+          "https://biblehub.com/hebrew/8179.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בּוֹא，進入，H935",
+          "https://biblehub.com/hebrew/935.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜סָגַר，關閉，H5462",
+          "https://biblehub.com/hebrew/5462.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דֶּלֶת，門扇及讀寫異文，H1817",
+          "https://biblehub.com/hebrew/1817.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חֶדֶר，內室，H2315",
+          "https://biblehub.com/hebrew/2315.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רֶגַע，片刻，H7281",
+          "https://biblehub.com/hebrew/7281.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יֵצֶר，意念，H3336",
+          "https://biblehub.com/hebrew/3336.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜סָמַךְ，支撐、堅定，H5564",
+          "https://biblehub.com/hebrew/5564.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁלוֹם，平安、安穩，H7965",
+          "https://biblehub.com/hebrew/7965.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בָּטַח，信賴，H982",
+          "https://biblehub.com/hebrew/982.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָצַר，看守，H5341",
+          "https://biblehub.com/hebrew/5341.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יְשׁוּעָה，拯救、勝利，H3444",
+          "https://biblehub.com/hebrew/3444.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָפָר，塵土，H6083",
+          "https://biblehub.com/hebrew/6083.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜לָמַד，學習，H3925",
+          "https://biblehub.com/hebrew/3925.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜זֵכֶר，記念、名號，H2143",
+          "https://biblehub.com/hebrew/2143.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜זָכַר，記念、提及，H2142",
+          "https://biblehub.com/hebrew/2142.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּקַד，察看、尋求、追討，H6485",
+          "https://biblehub.com/hebrew/6485.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָיָה，活過來，H2421",
+          "https://biblehub.com/hebrew/2421.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קוּם，起來，H6965",
+          "https://biblehub.com/hebrew/6965.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רְפָאִים，死者，H7496",
+          "https://biblehub.com/hebrew/7496.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נְבֵלָה，屍首，可用作集合名詞，H5038",
+          "https://biblehub.com/hebrew/5038.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קִיץ，醒起，H6974",
+          "https://biblehub.com/hebrew/6974.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָפַל，倒下與出生，H5307",
+          "https://biblehub.com/hebrew/5307.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אוֹרָה，光，另比較菜蔬的用法，H219",
+          "https://biblehub.com/hebrew/219.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜לַחַשׁ，低語，H3908",
+          "https://biblehub.com/hebrew/3908.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜גָּלָה，顯露，H1540",
+          "https://biblehub.com/hebrew/1540.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כָּסָה，遮蓋，H3680",
+          "https://biblehub.com/hebrew/3680.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דָּם，血，H1818",
+          "https://biblehub.com/hebrew/1818.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜הָרַג，被殺的人，H2026",
+          "https://biblehub.com/hebrew/2026.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אֵמֻן，忠信，H529",
+          "https://biblehub.com/hebrew/529.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁפַת，設立，H8239",
+          "https://biblehub.com/hebrew/8239.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּעַל，成就，H6466",
+          "https://biblehub.com/hebrew/6466.htm",
+          "詞典"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Door socket，25.10.8，出土記錄、物料與年代",
+          "https://www.metmuseum.org/art/collection/search/571365",
+          "館藏"
+        ],
+        [
+          "The Met Collection API｜571365，藏品編號、尺寸、公有領域標記及原圖",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/571365",
+          "圖片資料"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access at The Met，公有領域影像 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Edward Brovarski｜The Senedjemib Complex，Part I，頁 42，Room II，古埃及另一處門軸入座的例子",
+          "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_7/pages_37to114.pdf#page=6",
+          "考古報告"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "26:3",
+          "question": "怎樣的心意蒙上主保守？",
+          "phrases": [
+            "靠著你**心意堅定**的",
+            "**堅心倚賴**你的",
+            "**專心倚靠**你的"
+          ],
+          "explanation": "יֵצֶר סָמוּךְ（yēṣer sāmûḵ）是一個表示心意的名詞，後面接着陽性單數被動分詞，有得着支撐、穩定的意思。這半句原文很短，三譯都從後半句「因為他倚靠你」把所倚靠的對象說清楚。第 4 節再請一群人一同倚靠耶和華。[1][2][3][4][5][6][35][36][38]"
+        },
+        {
+          "ref": "26:8",
+          "question": "他們在路上等候誰？",
+          "phrases": [
+            "等候**你行審判之道**",
+            "在你行審判的路上**等候你**",
+            "等候**你那審判的路徑**"
+          ],
+          "explanation": "原文 קִוִּינוּךָ（qiwwînûḵā）是加強式（Piel）第一人稱複數完成式，字尾有個「你」。和修正文和標準旁註都讓人看見，等候的對象是上主自己。標準和新譯的正文讓人多想一想，他們盼望看見祂做甚麼事。第 9 節，那位在夜間尋求祂的人，正渴望見祂在地上行審判。[1][2][3][4][5][6]"
+        },
+        {
+          "ref": "26:16",
+          "question": "是誰在急難中尋求上主？",
+          "phrases": [
+            "**他們**在危難中尋求你",
+            "**他們**在急難中尋求你",
+            "**我們**在急難中尋求你"
+          ],
+          "explanation": "馬所拉本的 פְּקָדוּךָ（pəqāḏûḵā）是「他們」尋求「你」。和修另記古卷有「我們」的讀法，新譯在正文就用「我們」。如果從第 16 節讀到第 17 節，前兩譯讓人聽見禱告的人加入受苦者的行列，新譯則讓我們從頭就跟着他們一起開口。[1][2][3][4][5][6][8]"
+        },
+        {
+          "ref": "26:18",
+          "question": "世上的居民沒有怎樣？",
+          "phrases": [
+            "也沒有**生出**",
+            "也未曾有居民**生下來**",
+            "也未曾因我們**生下來**"
+          ],
+          "explanation": "標準旁註另有「倒下」，和修旁註也可以讀成沒有得勝、沒有打敗世上居民。יִפְּלוּ（yippəlû）通常指他們倒下。三譯正文順着臨產的比喻讀成出生，這個動詞的基本式在舊約中這樣用很罕見。下一節末的 תַּפִּיל（tappîl）是同根的使役式，主語是地。人無法生出來，地卻要交出死者。按這個讀法，生產的比喻一直延續到下一節。[1][2][3][4][5][6][8][10][51]"
+        },
+        {
+          "ref": "26:19",
+          "question": "誰的屍首要起來？",
+          "phrases": [
+            "**他們的**屍體必起來",
+            "**我的**屍首要起來",
+            "**他們的**屍體要起來"
+          ],
+          "explanation": "標準旁註有「屬我的」。按馬所拉本文字，נְבֵלָתִי（nəḇēlāṯî）可以照和修讀作「我的屍首」，單數名詞連着一個複數動詞。若整個群體用「我」開口，這個名詞可以合指百姓當中許多人的遺體。另兩譯接着上一行去讀，「他們」就是那些屬上主的死人。說話者究竟是誰，這一節沒有明說。[1][2][3][4][5][6][8][10][49]"
+        },
+        {
+          "ref": "26:19",
+          "question": "這句話是向塵土裏的人說，還是說給別人聽？",
+          "phrases": [
+            "**當醒來**歡呼",
+            "**要醒起**歌唱",
+            "**必醒起**，並且歡呼"
+          ],
+          "explanation": "馬所拉本的 הָקִיצוּ וְרַנְּנוּ（hāqîṣû wərannənû）是兩個陽性複數命令，詩人轉身向塵土裏的人說話。和修旁註列出另一讀法。死海古卷中的《以賽亞書》大卷在這裏說他們會醒來歡呼，像新譯正文一樣。這回，聽眾聽見的是關於那些死者的應許。[1][2][3][4][5][10][12][13][50]"
+        },
+        {
+          "ref": "26:20",
+          "question": "關門時，人在哪裏？",
+          "phrases": [
+            "關上**身後的門**",
+            "關上**你的門**",
+            "把**你們的門**關上"
+          ],
+          "explanation": "原文有「你的門」，又有 בַּעֲדֶךָ（baʿăḏeḵā），在這裏可解作「在你身後」。先進到內室，再把門關上。這個簡單的先後次序，幫我們認出上主為誰留了藏身的位置。下一節輪到上主自己從居所出來。[1][2][3][4][8][10][31][32][33]"
+        }
+      ],
+      "passage": "以賽亞書 26",
+      "focus": [
+        "26:3",
+        "26:8",
+        "26:16",
+        "26:18",
+        "26:19",
+        "26:19",
+        "26:20"
+      ],
+      "images": [
+        [
+          "isaiah-door-socket.jpg",
+          "深褐色青銅小方座，四邊向內彎，四角突出，中間有圓形凹位，表面有綠斑。",
+          "青銅門軸座｜埃及希比斯，約主前 664–343 年",
+          "The Met · 25.10.8 · Rogers Fund, 1925 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/571365",
+          "看看中央那個凹位。古埃及有些門，開合時門軸就在凹位裏轉動。圖中這件高、寬各 8.1 厘米，1910 年出土於埃及西部沙漠哈里傑綠洲，位置在希比斯神廟一座柱廳的北門。它提供了一個門的構件實例，無從證明猶大的城門或房門也用同樣的軸座。再看第 2、20 節，兩道門開合的方向不同，都為了讓誰有地方進去？[2][61][62][63][64]"
+        ]
+      ],
+      "devotionalLength": 284,
+      "themes": [
+        "開門與關門",
+        "平安與等候",
+        "地上的公義",
+        "死者必起來",
+        "血不再被掩蓋"
+      ],
+      "history": [
+        "猶大的歌，對面的城沒有名字。The Met 25.10.8 埃及希比斯神廟青銅門軸座，對照門軸的轉動。"
+      ],
+      "arguments": [
+        "兩次進去，末了上主出來。高城的塵土也是喚醒死人的地方。",
+        "從 14 到 19 節，活和起來少了兩個否定，平安的歌容得下低聲呼求。"
+      ],
+      "connections": [
+        "25:12、27:1 高城與追討，詩 118，伯 16，結 37，但 12 及林前 15。"
+      ],
+      "debates": [
+        "16 節低語、18 節倒下或出生，19 節抄本、人稱、甘露及群體復興或身體復活。希臘文動詞與希伯來文有別。"
+      ],
+      "applications": [
+        "病房的布簾，誰有權決定讓別人看見甚麼。"
+      ],
+      "studyFocus": "循 14、16、21 節 פקד 一字查追討、尋求和顯露被殺者的血。",
+      "meditation": "3、12 節的平安，19 節的呼喚，20–21 節的內室與門外。",
+      "faith": "不把昔日主人的結局概括成死者沒有復活。不可用暫避封住受害者的口。",
+      "range": "26"
+    },
+    "10780": {
+      "id": 10780,
+      "book": "以賽亞書",
+      "day": 794,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יִפְקֹד",
+          "yip̄qōḏ",
+          "追討，或加害",
+          "賽 27:1、3",
+          "兩處都是基本式（Qal）第三人稱陽性單數未完成式。第 1 節動詞後面緊接「耶和華」，所追討的是海獸。第 3 節同一個動詞前面多了 פֶּן（pen，免得），沒有寫明誰會加害，和修便譯「免得有人損害」。園主出手追討，又晝夜防備有人向園子下手。海裏和園裏的兩幅圖，就靠這個動詞連上了。[2][4][5][9][14][23]這也是上一章最後一節說耶和華「懲罰」時用的字根 פקד（pāqaḏ）。[2][4][33]"
+        ],
+        [
+          "נֹצְרָהּ … אֶצֳּרֶנָּה",
+          "nōṣərāh … ʾeṣṣŏrennāh",
+          "她的看守者，我看守她",
+          "賽 27:3",
+          "前一個是基本式主動分詞，陽性單數，說明上主是誰。後一個是同一動詞的基本式第一人稱單數未完成式，說祂做甚麼。兩個詞都帶着指向園子的陰性單數字尾。中文標準譯本把「她」保留下來。這位看守者在兩句之間還一直為她澆水。[1][4][5][7][14][24]"
+        ],
+        [
+          "תְּלֻקְּטוּ לְאַחַד אֶחָד",
+          "təluqqəṭû ləʾaḥaḏ ʾeḥāḏ",
+          "你們要一個一個被拾起",
+          "賽 27:12",
+          "動詞是加強式的被動形（Pual），第二人稱陽性複數未完成式。受話的是整群人，隨後的數詞「一」卻接連出現兩次。這種說法把同一個動作分開來看，落到一個人身上，又落到下一個人身上。從整片土地收回來的，竟可這樣逐一細數。[1][2][3][4][5][20][31][32]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 27，全章與 12 節輔助詞註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.27.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 27，全章與 1、2 節旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 27，全章",
+          "https://www.bible.com/zh-TW/bible/40/ISA.27.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isa.xml，Isa.27.1–13 逐詞及詞形，另核 5:6、26:3、21、28:27、59:20–21",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，分詞、動詞的詞幹、人稱及受詞字尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "語法"
+        ],
+        [
+          "NET Bible｜Isaiah 27，1–13 節翻譯、異文與研讀註，特別是 3–5、7–12 節",
+          "https://www.biblegateway.com/passage/?search=Isaiah+27&version=NET",
+          "釋經及翻譯"
+        ],
+        [
+          "J. Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 27，2–6、7–11、12–13 節的分段、譯法與城的身分",
+          "https://biblehub.com/commentaries/cambridge/isaiah/27.htm",
+          "歷史註釋"
+        ],
+        [
+          "Ray Ortlund｜Isaiah，24:1–27:13 末段，27:1–13 的葡萄園、管教、世界的城與收成",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "Hannah E. Clardy｜YHWH of Hosts Rules on Mount Zion，愛丁堡大學博士論文，2019，頁 200 註 16、17，頁 203–205、211、215–217，園歌、城與兩次收聚",
+          "https://era.ed.ac.uk/server/api/core/bitstreams/1fe4c814-49f3-4d45-ae2e-371b1bf91724/content#page=219",
+          "希伯來詩歌研究"
+        ],
+        [
+          "Howard N. Wallace｜Harvesting the vineyard，University of Divinity 典藏本，PDF 第 4–5 頁，兩首詩的呼應、說話者及園內生出的荊棘",
+          "https://repository.divinity.edu.au/bitstreams/24cee82a-57dc-4873-8743-c05b2b8577a2/download#page=4",
+          "葡萄園意象"
+        ],
+        [
+          "John N. Day｜God and Leviathan in Isaiah 27:1，Bibliotheca Sacra 155（1998），頁 426–431、435–436，烏加列詩歌與以賽亞的比較",
+          "https://charlotteawake.com/talkingnotes/isaiah/handouts/God_and_Leviathan_in_Isaiah_27_1_Day.pdf#page=6",
+          "古代近東背景"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，27:1，海獸的名字、蛇與海中的巨獸",
+          "https://tips.translation.bible/tip_verse/isa-271/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，27:2，歌的開頭、出酒與美好",
+          "https://tips.translation.bible/tip_verse/isa-272/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，27:3，兩次看守、無名的加害者及 26:21",
+          "https://tips.translation.bible/tip_verse/isa-273/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，27:5，抓緊保障、和好兩次與敵人的讀法",
+          "https://tips.translation.bible/tip_verse/isa-275/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，27:7，擊打和殺戮兩個問句與代詞",
+          "https://tips.translation.bible/tip_verse/isa-277/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，27:8，不、放逐與東風，開首難譯的字",
+          "https://tips.translation.bible/tip_verse/isa-278/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，27:9，赦罪的結果或條件、祭壇石頭與柱",
+          "https://tips.translation.bible/tip_verse/isa-279/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，27:10，荒城指一城還是多城",
+          "https://tips.translation.bible/tip_verse/isa-2710/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，27:12，打穀與一個一個拾取",
+          "https://tips.translation.bible/tip_verse/isa-2712/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，UBS，2011，27:13，號角、亞述與埃及、敬拜的所在",
+          "https://tips.translation.bible/tip_verse/isa-2713/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，17:8，迦南人所敬奉的亞舍拉與代表她的木柱",
+          "https://tips.translation.bible/tip_verse/isa-178/",
+          "古代宗教"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּקַד，追討及傷害葡萄園，27:3 不定主語，Bible Hub H6485",
+          "https://biblehub.com/hebrew/6485.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָצַר，看守，27:3 分詞及第一身詞形，Bible Hub H5341",
+          "https://biblehub.com/hebrew/5341.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חֶמֶד，可喜愛的事物，27:2 的讀法，Bible Hub H2531",
+          "https://biblehub.com/hebrew/2531.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חֶמֶר，酒，與 27:2 的另一讀法並列，Bible Hub H2561",
+          "https://biblehub.com/hebrew/2561.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כפר，27:9 雅各的罪孽得赦免，Bible Hub H3722",
+          "https://biblehub.com/hebrew/3722.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פְּרִי，果子引申為結果，27:9 的用例，Bible Hub H6529",
+          "https://biblehub.com/hebrew/6529.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜תְּנוּבָה，土地所出的收成，27:6，Bible Hub H8570",
+          "https://biblehub.com/hebrew/8570.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָבַט，打橄欖與打穀，賽 27:12 沒寫明所打的東西，Bible Hub H2251",
+          "https://biblehub.com/hebrew/2251.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜לָקַט，拾取，特別是加強式的被動形 27:12，Bible Hub H3950",
+          "https://biblehub.com/hebrew/3950.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אֶחָד，一，27:12 分配用法，Bible Hub H259",
+          "https://biblehub.com/hebrew/259.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 26:3、20–21，保守與地不再掩蓋被殺者",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 5:1–7，園主、荊棘與雲雨",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 28:23–29，耕地與收成",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 24:19–21，打橄欖樹與留下果子",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜士 6:11，基甸在醡酒池打麥",
+          "https://www.bible.com/zh-TW/bible/2625/JDG.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜得 2:15–18，路得拾取和打出大麥",
+          "https://www.bible.com/zh-TW/bible/2625/RUT.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 59:20–21，救贖者、雅各與約",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.59.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅 11:5–6、25–32，恩典、除罪與憐憫",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Ruth.2.17，拾取和打兩個字根",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ruth.xml",
+          "希伯來文底本"
+        ],
+        [
+          "H. B. Swete｜七十士譯本 Isaiah 27:2–3、9，美好的園、城及除罪的第一身說法",
+          "https://biblehub.com/sepd/isaiah/27.htm",
+          "希臘古譯"
+        ],
+        [
+          "MorphGNT｜SBL Greek New Testament，Romans 11:26–27，061126、061127，救主與「我要除去」",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/66-Ro-morphgnt.txt",
+          "希臘文底本"
+        ],
+        [
+          "NET Bible｜Romans 11:25–27 註，分辨引自賽 59:20–21 及 27:9 的兩部分",
+          "https://www.biblegateway.com/passage/?search=Romans+11&version=NET",
+          "新約引文"
+        ],
+        [
+          "The Met｜07.230.34，Inlay Depicting a Bunch of Grapes，材質、長度、年代及出土地",
+          "https://www.metmuseum.org/art/collection/search/549481",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜549481，藏號、公開授權、出土位置與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/549481",
+          "館藏紀錄"
+        ],
+        [
+          "The Met｜07.230.34_EGDP010807.jpg，葡萄嵌飾展示圖",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/07.230.34_EGDP010807.jpg",
+          "館方圖檔"
+        ],
+        [
+          "The Met｜Image and Data Resources，Open Access policy 下公有領域圖像採 CC0",
+          "https://www.metmuseum.org/policies/image-resources",
+          "圖像使用條款"
+        ],
+        [
+          "Brown–Driver–Briggs｜רֶגַע，短暫的一刻，26:20。Bible Hub H7281",
+          "https://biblehub.com/hebrew/7281.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 1:2–3，養大的百姓與不明白自己的主人",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "同卷經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "27:1",
+          "question": "讀到這個名字，你會想到甚麼？",
+          "phrases": [
+            "懲罰**利維坦**，就是那逃竄的蛇",
+            "懲罰**力威亞探**，就是那爬得快的蛇",
+            "懲罰**鱷魚**，就是那快行的蛇"
+          ],
+          "explanation": "頭兩譯按名字的讀音寫，第三譯讓人想到一種認得出的動物。讀到後半，三譯又各說「巨獸」、「大魚」、「大龍」。詩裏確實有海、有蛇，也有上主的刀。只憑「鱷魚」兩字，還不能為牠定物種。[1][2][3][6][11][12]"
+        },
+        {
+          "ref": "27:2",
+          "question": "唱的是怎樣的葡萄園？",
+          "phrases": [
+            "歌唱這**美好**的葡萄園",
+            "唱這**美好**葡萄園的歌",
+            "有個**出酒**的葡萄園"
+          ],
+          "explanation": "和修的旁註讓我們看見另一讀法。兩個希伯來詞的最後一個字母不同。חֶמֶד（ḥemeḏ）指令人喜愛的東西，חֶמֶר（ḥemer）指酒。這裏對讀的希伯來文底本（Open Scriptures Hebrew Bible）用前者，也有抄本用後者。第 6 節確有收成，詩裏卻沒有寫人釀酒。[2][4][6][13][25][26]"
+        },
+        {
+          "ref": "27:5",
+          "question": "打仗以外，還有甚麼可能？",
+          "phrases": [
+            "**或者**，讓他們抓緊我的保障",
+            "**或者**讓他緊靠我，以我為避難所",
+            "**除非**他們抓住我作他們的避難所"
+          ],
+          "explanation": "「或者」把兩條路並排，「除非」讓人聽見怎樣才可避過焚燒。和修用單數「他」，貼近原文的動詞。認定對方是一群敵人時，也可以像另兩譯用複數。不論哪一譯，請把下面兩句和好的話都讀出來。[1][2][3][4][6][15]"
+        },
+        {
+          "ref": "27:8",
+          "question": "第 7 節的疑問，哪一譯先答了一個字？",
+          "phrases": [
+            "你與他們相爭，**趕走、流放**他們",
+            "你**驅趕**他們，放逐他們，與他們相爭",
+            "**不**，你只是漸漸地，藉著他們被擄與他們相爭"
+          ],
+          "explanation": "新譯本先說「不」，把第 7 節的反問讀成兩種擊打有別。希伯來文沒有獨立的「不」字。開首一個難解的詞，有人往驅逐去理解，也有人想到按分量處置。無論採哪個讀法，下半節的風仍是暴風。[2][3][4][6][7][17]"
+        },
+        {
+          "ref": "27:9",
+          "question": "除罪和拆壇，哪一件是另一件的結果？",
+          "phrases": [
+            "這必成為他罪被除掉的全部**果效**",
+            "除罪的**效果**盡在乎此",
+            "他的罪過得以除掉的**條件**全都在於此"
+          ],
+          "explanation": "和修與標準譯本都用說結果的詞，新譯本直接指出條件。標準譯本還把這一句移到拆壇之後。回到各譯的上半節看看，哪些字使你覺得，兩件事的先後並不容易分開？[1][2][3][6][18][28]"
+        },
+        {
+          "ref": "27:12",
+          "question": "上主在打甚麼？",
+          "phrases": [
+            "打收**穀物**",
+            "必像人**打樹拾果**一般",
+            "收集他的**穀物**"
+          ],
+          "explanation": "中文標準譯本的註明說「穀物」是輔助詞語。חָבַט（ḥāḇaṭ）可以說打橄欖樹，也可以說打麥子。這裏沒有寫出動詞的受詞。讀到下一句，所收集的是誰，三譯倒同樣清楚。[1][2][3][4][7][30][36][37]"
+        }
+      ],
+      "passage": "以賽亞書 27",
+      "focus": [
+        "27:1",
+        "27:2",
+        "27:5",
+        "27:8",
+        "27:9",
+        "27:12"
+      ],
+      "images": [
+        [
+          "isaiah-grapes.jpg",
+          "藍色葡萄一粒挨着一粒，頂部寬闊，往下逐漸收窄，末端突出一粒。",
+          "葡萄串嵌飾｜埃及底比斯，約主前 1473–1458 年",
+          "The Met · 07.230.34 · Gift of Egypt Exploration Fund, 1907 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/549481",
+          "這件藍釉嵌飾出土於埃及底比斯的哈特謝普蘇特神廟，整串只有四厘米長。把圖放大，從最下面的一粒向上數。看到第幾行，眼睛就要往兩旁移了？看一串，跟逐粒看，所花的時間相差多少？回到第 12 節，留心先知用了甚麼字眼，叫我們慢下來。這裏只借嵌飾練習細看，經文沒有說上主打下來的是葡萄。[2][30][45][46][47][48]"
+        ]
+      ],
+      "devotionalLength": 286,
+      "themes": [
+        "受追討的海獸",
+        "看守葡萄園",
+        "和好與赦免",
+        "一一聚集",
+        "敬拜"
+      ],
+      "history": [
+        "海蛇稱號與烏加列詩歌，亞舍拉柱與拆壇。The Met 07.230.34 埃及葡萄形鑲嵌，不能鑑定 12 節收成。"
+      ],
+      "arguments": [
+        "片刻變成一刻又一刻。追討與防害相連，荒涼和放逐仍在歌聲之後。",
+        "雅各結滿果子，末了你們卻成為被拾起的人。"
+      ],
+      "connections": [
+        "749 的園主，793 的保守與片刻，羅 11 與賽 59，申 24、士 6 和得 2 的拾取。"
+      ],
+      "debates": [
+        "2 節美好或酒，古譯轉向城，5 節誰來和好，9 節赦罪和拆壇的關係，未名之城及打穀或打果。"
+      ],
+      "applications": [
+        "在異地用家鄉話禱告。"
+      ],
+      "studyFocus": "只循 6–13 節從生根、擊打、荒城到被逐者回來敬拜。",
+      "meditation": "3–5 節的看守與和好，12–13 節的逐一聚集。",
+      "faith": "不把受苦或清除祭壇當作換取赦免的代價。",
+      "range": "27"
     }
   },
   "canonical": {
