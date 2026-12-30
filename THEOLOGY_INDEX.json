@@ -219529,6 +219529,351 @@
       "meditation": "一章 6–7、13–15 及二章的腰、葡萄枝、哀鳴，能回答兩邊的處境，無須猜出王后是誰。",
       "faith": "保留追究與忍耐，受苦不可倒推上主定罪。留意受害者、拒絕私報，亞述廟中偶像另作研究說明。",
       "range": "1、2"
+    },
+    "10775": {
+      "id": 10775,
+      "book": "那鴻書",
+      "day": 789,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "טָרֶף",
+          "ṭārep̄",
+          "獵物，掠來的東西",
+          "鴻 3:1，參 2:12–13",
+          "第 1 節收在這個陽性單數名詞上。它在句末停頓，讀音跟 2:12 的 טֶרֶף（ṭerep̄）略有不同。2:13 還加了「你的」這個詞尾。獅子用獵物填滿洞穴，城裏則充斥着搶奪。希伯來文的章號分法稍有不同，中文 2:12–13 對應希伯來文 2:13–14。[2][4][5][8][24]"
+        ],
+        [
+          "יִדּוֹד，יָנוּד",
+          "yiddôḏ，yānûḏ",
+          "逃開，為人悲傷",
+          "鴻 3:7",
+          "兩個動詞念起來很相近，詞根卻不同。前一個來自 נדד，後一個來自 נוד，都是基本式（Qal）未完成式第三人稱陽性單數。一個說到每個看見她的人會怎樣做，另一個問誰肯為她致哀。人人都跑開了，還有誰留下來？[1][2][3][4][5][21][22]"
+        ],
+        [
+          "אֲבַקֵּשׁ，תְּבַקְשִׁי",
+          "ʾăḇaqqēš，təḇaqšî",
+          "我找，你找",
+          "鴻 3:7、11",
+          "兩處都是 בקש 的 Piel 未完成式。第 7 節用第一人稱單數，「我」要為「你」找安慰者。第 11 節用第二人稱陰性單數，「你」自己要找庇護。第 7 節的 מְנַחֲמִים（mənaḥămîm）是複數分詞，指來安慰她的人。等尼尼微自己尋找的時候，想找的是能躲避仇敵的地方。[2][4][5][20][23][26]"
+        ],
+        [
+          "מָעוֹז",
+          "māʿôz",
+          "堡壘，庇護",
+          "鴻 3:11，參 1:7",
+          "這個陽性單數名詞，卷首也有。兩處《中文標準譯本》都譯「堡壘」，《新譯本》都譯「避難所」。《和合本修訂版》在 1:7 譯「保障」，在 3:11 譯「庇護」。卷首說到誰在患難的日子作人的保障，這裏只說尼尼微要找庇護。她會向誰求？能否找到？這一節沒有交代。[1][2][3][4][5][7][9][10][18][26]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜那鴻書第 3 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/NAM.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜那鴻書第 3 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜那鴻書第 3 章，正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/NAM.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜那鴻書 1:7，2:10、13–14，3:1–19，含詞形標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Nah.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，名詞、動詞、代詞與後綴",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文詞形"
+        ],
+        [
+          "NET Bible｜Nahum 3，尤其第 4、7、9、11、13、15、17–19 節的翻譯及文本註釋",
+          "https://www.biblegateway.com/passage/?search=Nahum+3&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "和合本修訂版・神版｜那鴻書 1:7、15",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜那鴻書 2:9、11–13",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "中文標準譯本｜那鴻書 1:7",
+          "https://www.bible.com/zh-TW/bible/312/NAM.1.CSBT",
+          "經文對讀"
+        ],
+        [
+          "新譯本｜那鴻書 1:7",
+          "https://www.bible.com/zh-TW/bible/40/NAM.1.CNV",
+          "經文對讀"
+        ],
+        [
+          "H. B. Swete 編，The Old Testament in Greek｜那鴻書 3:3–4、7、9、11、19",
+          "https://biblehub.com/sepd/nahum/3.htm",
+          "七十士譯本"
+        ],
+        [
+          "Richard D. Patterson，An Exegetical Commentary on Nahum, Habakkuk, Zephaniah｜1. Nahum，3:1–7、8–13、14–19",
+          "https://study.bible.org/article/6059",
+          "福音派註釋"
+        ],
+        [
+          "New American Bible, Revised Edition｜Nahum 3，挪亞們與底比斯，第 8 節註",
+          "https://bible.usccb.org/bible/nahum/3",
+          "研讀註"
+        ],
+        [
+          "Julia M. O’Brien，Nahum，第二版（2009），頁 59–64、85–89，獵物、城與婦女的形象",
+          "https://www.sbl-site.org/wp-content/uploads/2025/01/OBrienNahum.pdf",
+          "先知書註釋"
+        ],
+        [
+          "Klaas Spronk，The Avenging God of Nahum as Comforter of the Traumatized（2018），頁 240–245，受亞述壓迫的人怎樣聽見安慰",
+          "https://scielo.org.za/pdf/at/v38s26/16.pdf",
+          "先知書研究"
+        ],
+        [
+          "Koray Toptaş，Assyria-Egypt Relations from the Assyrian Perspective（2024），頁 483–484、註 109，亞述王記述攻陷底比斯",
+          "https://dergipark.org.tr/en/download/article-file/4319985",
+          "古代近東史"
+        ],
+        [
+          "L. Juliana Claassens，The Ethical Obligation to Disrupt: Facing the Bloody City in Nah 3:1-7（2021），尤見第 D 節，讀者與受辱者",
+          "https://www.scielo.org.za/scielo.php?lng=en&nrm=iso&pid=S1010-99192021000300009&script=sci_arttext&tlng=en",
+          "先知書研究"
+        ],
+        [
+          "Klaas Spronk，Nahum，Historical Commentary on the Old Testament（1997），頁 125、130、132、134、143–144，誰在說話、幫手、庇護與結語",
+          "https://klaasspronk.com/wp-content/uploads/2020/07/spronk-nahum-hcot-1997.pdf",
+          "先知書註釋"
+        ],
+        [
+          "Brown–Driver–Briggs｜קָצֶה，盡頭，見鴻 2:10，3:3、9",
+          "https://biblehub.com/hebrew/7097.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בָּקַשׁ，找尋",
+          "https://biblehub.com/hebrew/1245.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נוּד，同情、致哀，見鴻 3:7、賽 51:19",
+          "https://biblehub.com/hebrew/5110.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָדַד，逃開",
+          "https://biblehub.com/hebrew/5074.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָחַם，安慰",
+          "https://biblehub.com/hebrew/5162.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜טֶרֶף，獵物、掠物",
+          "https://biblehub.com/hebrew/2964.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מָכַר，賣、交出",
+          "https://biblehub.com/hebrew/4376.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מָעוֹז，堡壘、避難處",
+          "https://biblehub.com/hebrew/4581.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָלַם，隱藏",
+          "https://biblehub.com/hebrew/5956.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜תָּמִיד，持續、常常",
+          "https://biblehub.com/hebrew/8548.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Nahum（1989）｜3:7",
+          "https://tips.translation.bible/tip_verse/nah-37/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Nahum（1989）｜3:11",
+          "https://tips.translation.bible/tip_verse/nah-311/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "David J. Clark 與 Howard A. Hatton，A Handbook on the Book of Nahum（1989）｜3:19",
+          "https://tips.translation.bible/tip_verse/nah-319/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 51:17–22，含第 19 節旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.51.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜以賽亞書 51:19，誰憐憫與誰安慰",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜羅馬書 12:15–21",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜約拿書 3:8–10",
+          "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜約拿書 4:2、11",
+          "https://www.bible.com/zh-TW/bible/2625/JON.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Brick mold，25.3.108，年代、出土地、尺寸及公有領域標示",
+          "https://www.metmuseum.org/art/collection/search/568270",
+          "館藏原頁"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access，公有領域藏品圖像按 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像使用條款"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Brick mold，25.3.108，LC-25_3_108_EGDP029556.jpg",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/LC-25_3_108_EGDP029556.jpg",
+          "館方原圖"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:4",
+          "question": "怎樣對待列國？",
+          "phrases": [
+            "以淫行**迷惑**",
+            "藉淫行**誘惑**",
+            "藉著她的淫行**誘惑**列國"
+          ],
+          "explanation": "《中文標準譯本》旁註有「出賣」，《和合本修訂版》旁註有「賣」。הַמֹּכֶרֶת（hammōḵereṯ）是 מכר 的基本式主動分詞，陰性單數，前面有冠詞，意思是「那出賣……的女子」。希臘文七十士譯本也保留「賣」的說法。三譯正文都讓人看見她引誘人的一面。原文還使人想到，落在她手上的列國，竟可以給她當作貨物。單憑這個比喻，難以斷定先知在指哪一宗人口買賣。[1][2][3][4][5][6][11][25]"
+        },
+        {
+          "ref": "3:7",
+          "question": "說話的人向誰發問？",
+          "phrases": [
+            "誰會為**她**悲哀",
+            "有誰為**你**悲傷呢",
+            "有誰為**她**悲哀呢"
+          ],
+          "explanation": "希伯來文先說 לָהּ（lāh，為她），接着說 לָךְ（lāḵ，為你）。《和合本修訂版》兩問都直接向尼尼微說。《中文標準譯本》保留稱呼的改變，兩問仍在引號裏。《新譯本》第一問完了就收起引號。這樣讀，第二問的「我」可以是第 5、6 節的上主。不論在哪裏收起引號，兩問都叫人看見，恐怕找不到一個肯來的人。[1][2][3][4][6][18][29]"
+        },
+        {
+          "ref": "3:9",
+          "question": "弗人和路比人是誰的幫手？",
+          "phrases": [
+            "是**她的**幫手",
+            "是**它的**幫手",
+            "是**她的**"
+          ],
+          "explanation": "翻開《新譯本》旁註，會看見「她的」和「你的」兩種讀法。馬所拉文本的 בְּעֶזְרָתֵךְ（bəʿezrāṯēḵ）有個陰性單數的「你」字尾。若保留這個讀法，先知可能像第 7 節那樣，講着一座城的事，忽然轉過來向她說話。希臘文七十士譯本作「她的」。三種中文譯本的正文都順着上句講挪亞們的力量，接着數出幫助這座城的人。這樣讀，第 10 節跟着說「她也」被擄，第 11 節再轉向尼尼微，兩座城便分得清楚了。[1][2][3][4][5][6][11][18]"
+        },
+        {
+          "ref": "3:11",
+          "question": "喝醉以後怎麼了？",
+          "phrases": [
+            "醉倒，**神志不清**",
+            "喝醉，**昏迷錯亂**",
+            "必被**隱藏**"
+          ],
+          "explanation": "נַעֲלָמָה（naʿălāmâ）是陰性單數分詞（Niphal），常按「隱藏」理解。《新譯本》保留這層意思，《中文標準譯本》旁註也有「四處躲藏」。另有學者順着上句醉倒的情景，讀作神志昏亂。往下讀，無論尼尼微是躲起來，還是醉得不省人事，這座城都已經需要庇護了。[1][2][3][4][5][6][27][30]"
+        },
+        {
+          "ref": "3:13",
+          "question": "這句嘲諷指向誰？",
+          "phrases": [
+            "你當中的**軍兵**如同女人",
+            "你中間的**士兵**是婦女",
+            "在你裡面的**人**都是婦女"
+          ],
+          "explanation": "עַמֵּךְ（ʿammēḵ）是「你的人民」。原句把「你的人民」和「婦女」並列，沒有寫出「如同」。《新譯本》保留「人」的廣義，另外兩譯按關口失守的上下文點明守軍。《中文標準譯本》還把嘲罵中的比喻說明了。[1][2][3][4][5][12][14][18]"
+        },
+        {
+          "ref": "3:19",
+          "question": "有哪個字叫人想到受害的日子有多長？",
+          "phrases": [
+            "誰不**時常**遭受你的禍害呢",
+            "有誰沒有**時常**遭受你的暴行呢",
+            "因為你**不斷**行惡"
+          ],
+          "explanation": "《新譯本》把「不斷」放在作惡的人身上。另外兩譯從受害的一方說「時常」。希伯來文全卷最後一個字就是 תָּמִיד（tāmîḏ），在這裏作副詞，指一再發生。聽見拍掌聲以後，先知留下這個字，請人想起掌聲以前那一段漫長的日子。[1][2][3][4][5][28][31]"
+        }
+      ],
+      "passage": "那鴻書 3",
+      "focus": [
+        "3:4",
+        "3:7",
+        "3:9",
+        "3:11",
+        "3:13",
+        "3:19"
+      ],
+      "images": [
+        [
+          "nahum-brick.jpg",
+          "淺棕色木條圍成長方形的框，近處的長邊有兩個深色方形接頭，另一條長邊向右伸出一截木柄。",
+          "木磚模｜埃及底比斯，約主前 1550–1300 年",
+          "The Met · 25.3.108 · Rogers Fund, 1925 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/568270",
+          "這個木框長 32.7 厘米，出土於底比斯哈特謝普蘇特神廟前院的奠基埋藏。把泥填進框裏，便能做出形狀相同的泥磚。這磚模來自第 8 節的挪亞們，年代比那鴻早得多。到了第 14 節，聽見要取土踹泥的，卻是另一座城。記得是哪一座嗎？[2][37][38][39]"
+        ]
+      ],
+      "devotionalLength": 275,
+      "themes": [
+        "誰給安慰",
+        "受辱的城與被賣的列國",
+        "底比斯的幫手",
+        "保障何在",
+        "無人招聚",
+        "時常與拍掌"
+      ],
+      "history": [
+        "亞述王銘文的金銀、馬匹和人口，Toptaş 頁 483–484 引王碑，嬰孩出自詩。",
+        "The Met 25.3.108 底比斯神廟前院磚模，30.8.7 同地區王墓前奠基模型借作 217 造型，時代及地點有別於 3:14。"
+      ],
+      "arguments": [
+        "7 節為城找安慰者，11 節城找庇護。中間一座城有眾多幫手，仍被擄。",
+        "2:9，3:3、9 三次無窮，3:18 卻無人。19 節用時常說明聽見消息的人為何拍掌。"
+      ],
+      "connections": [
+        "788 獵物、為敵及患難的保障。744 拿 3–4 兩個末問，賽 51:17–22 與羅 12:15–21 選讀。790 回聽山間的人。"
+      ],
+      "debates": [
+        "3:4 屬上或下，賣或引誘，3:7 引語，3:9 你的或她的，3:11 昏迷或隱藏，3:13 軍民與性別，3:14 磚窯或磚模，3:15 地點。"
+      ],
+      "applications": [
+        "群組內一再取笑同學的貼圖，陪孩子求助。"
+      ],
+      "studyFocus": "安慰者和庇護之間，挪亞們有幫手、受擄，與 3:18 無人招聚並讀。",
+      "meditation": "第 7、9、10、18–19 節可以分辨各城、百姓和掌聲，禱告不需揭露身份。",
+      "faith": "上主與施暴者為敵。正視揭衣示眾的倫理難題，不令受害者背負羞辱，不把掌聲當作命令。",
+      "range": "3"
     }
   },
   "canonical": {
