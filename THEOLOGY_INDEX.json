@@ -222848,6 +222848,439 @@
       "meditation": "據 11–13、18–21 回看嘴唇和心的距離、困苦者歡喜的理由與一句話。",
       "faith": "招魂為聲音的比方。分辨人所傳的和神的誡命，不以視聽能力或識字程度量度信心。",
       "range": "29"
+    },
+    "10783": {
+      "id": 10783,
+      "book": "以賽亞書",
+      "day": 797,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "רֹאִים、תִרְאוּ",
+          "rōʾîm、ṯirʾû",
+          "看的人、你們看",
+          "賽 30:10",
+          "先見的稱呼是基本式（Qal）陽性複數主動分詞，接着用同根的第二人稱陽性複數未完成式，加 לֹא（lōʾ，不）表示禁止。叫看的人別看，跟着又用另一組同根詞，吩咐先知別說所見的正直事。等到要他們預言虛幻的事，禁止卻變成命令了。[2][4][5][8][14]"
+        ],
+        [
+          "סוּס、נָנוּס",
+          "sûs、nānûs",
+          "馬、我們要奔走",
+          "賽 30:16–17",
+          "一個陽性單數名詞，後面緊接一個基本式第一人稱複數未完成式，末尾都拖着一個相似的長音。這個動詞常指逃跑。聖經學者 John Skinner 讀出他們騎馬飛馳出擊的自信，也有解經者認為他們預備騎馬脫身。等到下一句從「我們」換成「你們」，再讀到第 17 節的叱喝聲，這回聽見的肯定是逃跑了。[1][2][3][4][5][7][19][31]"
+        ],
+        [
+          "יְחַכֶּה、חוֹכֵי",
+          "yəḥakkeh、ḥôḵê",
+          "祂等候、等候的人",
+          "賽 30:18",
+          "第一個是加強式（Piel）第三人稱陽性單數未完成式，緊接着就是主語耶和華。第二個是基本式陽性複數主動分詞的連屬形，後面有個 לוֹ（lô），指出他們等候的那一位。同一字根把雙方連在一起。兩個等候中間，先知說祂是怎樣的一位神？[2][4][5][6][10][32]"
+        ],
+        [
+          "חָנוֹן יָחְנְךָ",
+          "ḥānôn yāḥənəḵā",
+          "祂必定施恩給你",
+          "賽 30:18–19",
+          "第 18 節，「施恩」後面接着複數的「你們」。到了第 19 節，同一個字根先用基本式獨立不定詞，再用未完成式，把施恩的語氣加重。還有一處變化，動詞末尾帶着單數的「你」。先知還在對錫安的百姓說話，如今卻像對着一個在哭的「你」說話。[1][2][3][4][5][20][33]"
+        ],
+        [
+          "עֲיָרִים",
+          "ʿăyārîm",
+          "驢駒",
+          "賽 30:6、24",
+          "這個陽性複數名詞，兩處都可以在《新譯本》讀到「驢駒」。第 6 節先看牠們負重的肩，第 24 節這個字前面加了冠詞，這次牠們跟牛一起耕田、一起吃草料。經文沒說兩次是同一批驢，說到餵養牲畜，卻連這些負重的也沒忘記。[1][2][3][4][5][11][23][29]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 30 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.30.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 30 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 30 正文與旁註",
+          "https://www.bible.com/zh-TW/bible/40/ISA.30.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isa.30.1–33，另核 1:2–6、10:5、24:8、29:11、15–16、31:1",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures｜Hebrew Morphology Codes，動詞、名詞、分詞及詞尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Isaiah 30，尤其第 1–2、6–8、15、18–21、26、31–33 節譯註",
+          "https://www.biblegateway.com/passage/?search=Isaiah+30&version=NET",
+          "文本與翻譯註"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 30，4、7–8、13–21、26、33 節",
+          "https://biblehub.com/commentaries/cambridge/isaiah/30.htm",
+          "先知書註釋"
+        ],
+        [
+          "New American Bible, Revised Edition｜Isaiah 30，結盟、使團、拉哈伯、先見、教師及陀斐特註",
+          "https://bible.usccb.org/bible/isaiah/30",
+          "釋經註"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 30:1–33，埃及、兒女的聆聽、等待與恩典",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "Martin J. O’Kane｜Isaiah 28–33: A Literary and Contextual Analysis，愛丁堡大學博士論文，1989，頁 215–216、229–230，兩方等候、傷口與賽 1:6",
+          "https://era.ed.ac.uk/server/api/core/bitstreams/ccd2800d-b901-4041-81b4-ede5832ee9fe/content#page=226",
+          "文學研究"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:6，沙漠路線、牲畜與財物",
+          "https://tips.translation.bible/tip_verse/isa-306/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:7，海怪和難解的稱號",
+          "https://tips.translation.bible/tip_verse/isa-307/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:8，版、書與見證",
+          "https://tips.translation.bible/tip_verse/isa-308/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:10，兩種稱呼和預言",
+          "https://tips.translation.bible/tip_verse/isa-3010/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:11，離開道路、除掉聖者",
+          "https://tips.translation.bible/tip_verse/isa-3011/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:12，欺壓所指的不確定性",
+          "https://tips.translation.bible/tip_verse/isa-3012/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:13，高牆何時倒下",
+          "https://tips.translation.bible/tip_verse/isa-3013/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:14，瓦器碎到甚麼地步",
+          "https://tips.translation.bible/tip_verse/isa-3014/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:15–16，轉回、安息及馬與逃跑的雙關",
+          "https://tips.translation.bible/tip_verse/isa-3016/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:19，施恩、聽見與回答",
+          "https://tips.translation.bible/tip_verse/isa-3019/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:20，艱難的餅與教師的身分",
+          "https://tips.translation.bible/tip_verse/isa-3020/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:21，耳朵所聽見的話",
+          "https://tips.translation.bible/tip_verse/isa-3021/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:24，耕畜吃甚麼，與第一章的用字比較",
+          "https://tips.translation.bible/tip_verse/isa-3024/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:26，綁紮傷處與 13、14 節的同詞",
+          "https://tips.translation.bible/tip_verse/isa-3026/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:29，夜間守節的比方",
+          "https://tips.translation.bible/tip_verse/isa-3029/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:31，賽 10:5 的棍與這裏受擊的亞述",
+          "https://tips.translation.bible/tip_verse/isa-3031/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:32，定規與懲罰的異讀、配樂的兩種理解",
+          "https://tips.translation.bible/tip_verse/isa-3032/",
+          "翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden、Jan Sterk｜A Handbook on Isaiah，30:33，焚燒之處與王，摩洛之說的限制",
+          "https://tips.translation.bible/tip_verse/isa-3033/",
+          "翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜עַיִר，賽 30:6、24 馱運及耕地的驢駒，Bible Hub H5895",
+          "https://biblehub.com/hebrew/5895.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שׁוּבָה，賽 30:15 退回，Bible Hub H7729",
+          "https://biblehub.com/hebrew/7729.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נוּס，賽 30:16 奔馳或逃走，Bible Hub H5127",
+          "https://biblehub.com/hebrew/5127.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָכָה，賽 30:18 未完成式和分詞，Bible Hub H2442",
+          "https://biblehub.com/hebrew/2442.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָנַן，賽 30:18–19 施恩，Bible Hub H2603",
+          "https://biblehub.com/hebrew/2603.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָרָה，賽 30:20 教師讀法，Bible Hub H3384",
+          "https://biblehub.com/hebrew/3384.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜דֶּרֶךְ，賽 30:21 路與行走，Bible Hub H1870",
+          "https://biblehub.com/hebrew/1870.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁמַע，聆聽、聽從及使人聽見，Bible Hub H8085",
+          "https://biblehub.com/hebrew/8085.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שֶׁבֶר，賽 30:13 牆、14 瓦器、26 人的傷，Bible Hub H7667",
+          "https://biblehub.com/hebrew/7667.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁבַר，打破，賽 30:14，Bible Hub H7665",
+          "https://biblehub.com/hebrew/7665.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָבַשׁ，包紮，賽 1:6、30:26，Bible Hub H2280",
+          "https://biblehub.com/hebrew/2280.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בָּטַח，賽 30:12 倚靠，Bible Hub H982",
+          "https://biblehub.com/hebrew/982.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 29:11–16、23–24，封住的書、人的謀略、陶匠與受教",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 1:2–6，兒女、牛驢、聖者與未包紮的傷",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 10:5–7、12–15，怒氣的棍與亞述王的心",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 24:7–11，停止的鼓琴",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 31:1–3，問誰、馬與人的力量",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 23:10，欣嫩子谷的陀斐特與摩洛",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 7:30–32，上主否定焚燒兒女的事",
+          "https://www.bible.com/zh-TW/bible/2625/JER.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅馬書 12:17–21，受惡待的人如何回應",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 33:16–22，軍馬、幫助與等候",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "H. B. Swete 編｜The Old Testament in Greek，Isaiah 30:8、18，記下的期限與等候",
+          "https://biblehub.com/sepd/isaiah/30.htm",
+          "希臘文七十士譯本"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Donkey figurine，74.51.1788，馱籃、修補處、年代及公有領域標記",
+          "https://www.metmuseum.org/art/collection/search/241343",
+          "博物館藏品"
+        ],
+        [
+          "The Met｜Donkey figurine，DP101825.jpg，側面照",
+          "https://images.metmuseum.org/CRDImages/gr/web-large/DP101825.jpg",
+          "館方原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域藏品圖片 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "30:7",
+          "question": "這外號讓人看見一個甚麼動作？",
+          "phrases": [
+            "**靜止不動**的拉哈伯",
+            "**毫不中用**的拉哈伯",
+            "**坐而不動**的拉哈伯"
+          ],
+          "explanation": "希伯來文末了幾個字很難連成一句，照字面讀，拉哈伯、他們、坐着，排在一起。標準和新譯讓人看見埃及一動也不動。和修點出這個姿態對求援的人有甚麼用。也有人改讀成被制伏的拉哈伯。第 7 節上半已經說得很清楚，埃及幫不上忙。[1][2][3][4][6][12]"
+        },
+        {
+          "ref": "30:8",
+          "question": "寫下來，為了多久，還是為了甚麼？",
+          "phrases": [
+            "將來日子的**證據**",
+            "直到**永永遠遠**",
+            "作日後的**證據**"
+          ],
+          "explanation": "和修把「作永遠的見證」放在旁註。馬所拉本 לָעַד（lāʿaḏ）表示長久，希臘古譯這裏也寫到時間。另按「見證」來讀，跟標準和新譯一樣，就多說了一層。有朝一日，這群人還可以查考，當日上主究竟怎樣警告過他們。[1][2][3][4][6][7][13][50]"
+        },
+        {
+          "ref": "30:15",
+          "question": "這支往埃及去的隊伍，要怎樣回頭？",
+          "phrases": [
+            "**悔改**和安息",
+            "**歸回**安息",
+            "**悔改**和安息"
+          ],
+          "explanation": "שׁוּבָה（šûḇâ）是個陰性單數名詞。有學者讀作退出戰事，也有人從旁邊的安息理解為安靜。和修的「歸回」留下了轉向的畫面。另兩譯在這裏用「悔改」，後半同用「信靠」。回看第 12 節，把欺壓和詭詐當作倚靠的人，就算坐着不動，心裏仍然可以沒有轉向。[1][2][3][4][5][7][19][30][40]"
+        },
+        {
+          "ref": "30:18",
+          "question": "落在山上的只剩下一根旗杆，接着怎樣讀？",
+          "phrases": [
+            "**雖然如此**，耶和華卻等候著",
+            "耶和華**必然等候**",
+            "**因此**，耶和華必等候"
+          ],
+          "explanation": "原文有兩個 וְלָכֵן（wəlāḵēn，因此），分別帶出等候和興起。新譯頭一句就保留這個「因此」。標準先說「雖然如此」，把讀者心裏那份意外也說出來，到第二句才讀到「因此」。和修兩次用「必然」。三譯都要我們在這時聽見上主願意施恩。[1][2][3][4][6][7][10]"
+        },
+        {
+          "ref": "30:20",
+          "question": "眼睛將要看見誰？",
+          "phrases": [
+            "**主**你的導師",
+            "你的**教師**卻不再隱藏",
+            "你的**教師**必不再隱藏"
+          ],
+          "explanation": "標準在「主」旁邊註明是輔助詞語，明確把導師理解為上主。另兩譯留下「你的教師」。上文有沒有一些本該讓百姓聽見主的話，卻被他們喝止的人？兩種理解都要讀到下一節，眼睛看見了，耳朵也要聽。[1][2][3][4][6][8][21][22][34]"
+        },
+        {
+          "ref": "30:26",
+          "question": "上主醫治的傷從哪裏來？",
+          "phrases": [
+            "他**所擊打**之創傷",
+            "他**所擊打**傷痕",
+            "醫治**他們傷痕**"
+          ],
+          "explanation": "מַכָּתוֹ（makkāṯô）末尾是單數的「他的」。這個字可以指打擊，也可以指傷。所說的是上主的擊打，還是祂百姓所受的傷？前兩譯明說上主曾擊打，新譯把目光放在受傷的百姓身上。無論怎樣讀，上半句都說明誰親自包紮。[1][2][3][4][5][6][24]"
+        },
+        {
+          "ref": "30:32",
+          "question": "這根杖有甚麼特別？",
+          "phrases": [
+            "**施刑**的杖",
+            "**定規要打**的杖",
+            "**刑罰**的杖"
+          ],
+          "explanation": "標準旁註的「命定」接近和修正文，和修旁註的「懲罰」卻接近標準和新譯正文。馬所拉本這個難解的字可以往定下、立定去理解，另有抄本支持懲治的讀法。前一節先指明，聽見上主的聲音而驚惶的是亞述。[1][2][3][4][6][26][27]"
+        }
+      ],
+      "passage": "以賽亞書 30",
+      "focus": [
+        "30:7",
+        "30:8",
+        "30:15",
+        "30:18",
+        "30:20",
+        "30:26",
+        "30:32"
+      ],
+      "images": [
+        [
+          "isaiah-panniers.jpg",
+          "一頭長耳陶驢，頸部有修補痕跡，背上搭着一對馱籃，近身的一隻垂在腹側。",
+          "馱着籃子的陶驢｜塞浦路斯文化，約主前 600–480 年",
+          "The Met · 74.51.1788 · The Cesnola Collection, Purchased by subscription, 1874–76 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/241343",
+          "這件手捏的陶像只有 11.1 厘米高，館方記下牠的頸和左前腿都經過修補。看清楚籃子怎樣垂在身旁。第 6 節說財物放在驢背上，沒有說用甚麼盛載。這件塞浦路斯的陶像只幫我們想像牲畜怎樣負重，不能證明猶大使團用過這種馱籃。再讀到第 24 節，看看現在是誰在照顧牠。[2][11][23][51][52][53]"
+        ]
+      ],
+      "devotionalLength": 289,
+      "themes": [
+        "不求問的兒女",
+        "以色列的聖者",
+        "歸回安息",
+        "兩個等候",
+        "施恩與聆聽",
+        "包紮與審判"
+      ],
+      "history": [
+        "面對亞述而求助埃及。領袖所屬有異說，未推定簽約年月。The Met 74.51.1788 塞浦路斯陶驢與馱籃，只作負重參照。"
+      ],
+      "arguments": [
+        "11 節不讓說的名字在 12、15 節開口，命先知離開的路要自己走。",
+        "9 節人不肯聽，19 節主聽，21 節人能聽，30–31 節上主使人聽見，亞述驚惶。",
+        "負重的驢與吃飼料的驢，牆、瓦器和百姓的破碎。"
+      ],
+      "connections": [
+        "1:2–6 和 10:5 的翻轉，24:8 鼓琴，29 封住與 30 寫下，31 馬和仰望。詩 33 等候，王下 23、耶 7 陀斐特，羅 12 伸冤。"
+      ],
+      "debates": [
+        "拉哈伯稱號，見證或永遠，撤回和悔改，奔馳或逃跑，恩典延後或盼望開始，教師單複數，誰擊打，定規或懲罰，君王讀法。"
+      ],
+      "applications": [
+        "趕着出門時鬆掉的鞋帶，停在不誠實的一步前，靠主恩典回頭。"
+      ],
+      "studyFocus": "從 13、14 到 26，牆的坍塌、瓦器的破碎和百姓的傷口用同一名詞 שֶׁבֶר。讀 12 欺壓，18 等候施恩，末了包紮。",
+      "meditation": "10–12 和 18–19 足以分辨所倚靠、向聽見的主哀求。",
+      "faith": "不能從受傷推斷個人罪責。路的指引沒有提供辨認內心聲音的公式。擊打亞述的杖不交給歌唱者。",
+      "range": "30"
     }
   },
   "canonical": {
