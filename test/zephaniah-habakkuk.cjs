@@ -10,7 +10,7 @@ for(const files of paths.slice(33,36))for(const file of files)assert(fs.statSync
 vm.runInContext(`
 data=packs.flat();loaded=true
 {
-const registered=['ZEP']
+const registered=['ZEP','HAB']
 const shared=[
  ['zephaniah','西番雅書','ZEP','番',822,10809,809,34,[18,15,20]],
  ['habakkuk','哈巴谷書','HAB','哈',827,10814,814,35,[17,20,19]]
