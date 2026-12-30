@@ -1,6 +1,6 @@
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict')
 const node={addEventListener(){},showModal(){},close(){},querySelector(){return this},querySelectorAll(){return []}}
-const ctx=vm.createContext({reviewed:require('../CANONICAL_REVIEW_PROGRESS.json').fullTextRead.at(-1)[1],document:node,window:node,history:{},localStorage:{getItem(){return null},setItem(){}},console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
+const ctx=vm.createContext({reviewed:require('../CANONICAL_REVIEW_PROGRESS.json').fullTextRead.at(-1)[1],document:node,window:node,history:{},localStorage:{getItem(){return null},setItem(){}},console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum','chronicles2'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
@@ -61,7 +61,7 @@ for(const [i,l] of all.entries()){
    assert(full.sources[n-1],'caption source '+n+' Day '+l.day)
    assert(caption?.includes('data-a="ref:'+n+'"'),'caption button '+n+' Day '+l.day)
   }
-  if(l.day<=reviewed||l.book==='以賽亞書'||l.book==='彌迦書'||l.book==='那鴻書'){
+  if(l.day<=reviewed||l.book==='以賽亞書'||l.book==='彌迦書'||l.book==='那鴻書'||l.book==='歷代志下'){
    // More than one contrast may be marked in a row, e.g. the two names on Day 16.
    const groups=html.split('<div class="verse-group">').slice(1)
    assert.equal(groups.length,full.compareGroups.length,'comparison count Day '+l.day)
@@ -80,7 +80,7 @@ for(const [i,l] of all.entries()){
   const code=({'創世記':'GEN','馬可福音':'MRK','雅各書':'JAS','詩篇':'PSA'})[l.book]||volume(l).code
   const refs=full.compareRefs||[full.words[0][3].match(/[0-9]+:[0-9]+/)[0]]
   // Expectations come from the verse label, independently of the renderer and group.path.
-  const expectedChapter=ref=>ref.startsWith('賽 ')?'ISA/'+ref.slice(2).split(':')[0]:ref.startsWith('出 ')?'EXO/'+ref.slice(2).split(':')[0]:ref.startsWith('彌 ')?'MIC/'+ref.slice(2).split(':')[0]:ref.startsWith('鴻 ')?'NAM/'+ref.slice(2).split(':')[0]:code+'/'+ref.split(':')[0]
+  const expectedChapter=ref=>ref.startsWith('賽 ')?'ISA/'+ref.slice(2).split(':')[0]:ref.startsWith('出 ')?'EXO/'+ref.slice(2).split(':')[0]:ref.startsWith('彌 ')?'MIC/'+ref.slice(2).split(':')[0]:ref.startsWith('鴻 ')?'NAM/'+ref.slice(2).split(':')[0]:ref.startsWith('代上 ')?'1CH/'+ref.slice(3).split(':')[0]:ref.startsWith('代下 ')?'2CH/'+ref.slice(3).split(':')[0]:code+'/'+ref.split(':')[0]
   if(l.day===155){
    assert(full.compareGroups.some(g=>g.ref==='出 13:19'&&g.path==='EXO/13'))
    assert(!comp.includes('/GEN.13.19.'))
