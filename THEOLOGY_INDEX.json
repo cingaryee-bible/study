@@ -226822,6 +226822,839 @@
       "meditation": "單憑開首跪下的王和閱讀地圖可默想。記下一個想到的人，821 才重開。",
       "faith": "不以遭難推測他人是否敬虔，32:1 留待讀者揭開。",
       "range": "全卷"
+    },
+    "10793": {
+      "id": 10793,
+      "book": "歷代志下",
+      "day": 806,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַיִּדְרְשֵׁהוּ",
+          "wayyiḏrəšēhû",
+          "他尋求他，或尋求它",
+          "代下 1:5",
+          "動詞 דָּרַשׁ（dāraš）有尋求、求問的意思。這是基本式（Qal）第三人稱陽性單數的敘事式，後面才說出所羅門和會眾。末尾的「他」可以指耶和華，也可以指銅壇。若指銅壇，意思是他們到壇前求問。下一節說得清楚，獻祭是在耶和華面前。[2][4][5][7][15][27]"
+        ],
+        [
+          "שְׁאַל",
+          "šəʾal",
+          "你求吧",
+          "代下 1:7",
+          "這裏換了一個動詞 שָׁאַל（šāʾal），用單數命令式。上帝請所羅門說出想得甚麼。到第 11 節，上帝親自重複這個動詞，先後說到王沒有求甚麼，又求了甚麼。[2][4][5][17][21][28]"
+        ],
+        [
+          "חָכְמָה וּמַדָּע",
+          "ḥoḵmāh ûmaddāʿ",
+          "智慧和知識",
+          "代下 1:10–12",
+          "兩個名詞並列。王求的是這兩樣，上帝重述他所求的，應允時又將兩個詞一起說了一遍。第 10、11 節各有一句說明用途，讀到第三次，即使沒有再說用途，我們也知道王要拿來做甚麼。[2][4][20][30][31]"
+        ],
+        [
+          "עַמְּךָ、עַמִּי",
+          "ʿamməḵā、ʿammî",
+          "你的百姓、我的百姓",
+          "代下 1:10–11",
+          "同一個名詞，先帶第二人稱、再帶第一人稱單數詞尾。王口中的「你」正是回答他的「我」。《和合本修訂版》在第 11 節兩次提起百姓，原文只說了一次「我的百姓」，後面再補一句，說上帝立了所羅門作他們的王。[2][4][5][21][32]"
+        ],
+        [
+          "לְבָבֶךָ",
+          "ləḇāḇeḵā",
+          "你的心",
+          "代下 1:11",
+          "名詞 לֵבָב（lēḇāḇ）可以指一個人的心思和意願。上帝所說的「這」，指剛才王心中所願。從這次的選擇，我們看見王作了怎樣的開始。他會否一生都全心遵命，還要往下讀。[2][4][6][21][33][34]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜歷代志下第 1 章",
+          "https://www.bible.com/zh-TW/bible/312/2CH.1.CSBT",
+          "繁體經文及旁註"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下第 1 章",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文及旁註"
+        ],
+        [
+          "新譯本｜歷代志下第 1 章",
+          "https://www.bible.com/zh-TW/bible/40/2CH.1.CNV",
+          "繁體經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜歷代志下 1:1–17、9:22–28，含詞形標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，分詞、命令式、人稱及詞尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文詞形"
+        ],
+        [
+          "NET Bible｜2 Chronicles 1，求問、出入、心意、馬匹及價銀的譯註",
+          "https://www.biblegateway.com/passage/?search=2+Chronicles+1&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "Ralph W. Klein，2 Chronicles（Hermeneia）｜頁 17 註 4–6、22–28，銅壇、出入、王權和車馬貿易",
+          "https://ms.fortresspress.com/downloads/9780800661014Chapter1.pdf",
+          "歷史及文本研究"
+        ],
+        [
+          "Richard L. Pratt Jr.，Solomon’s Great Wisdom and Wealth｜1:1–17，特別是第 10、14–17 節，王與百姓及國力",
+          "https://nexus.thirdmill.org/en/magazine/article/ot-pratt-chronicles-5-2",
+          "福音派註釋"
+        ],
+        [
+          "Sean Elliot Cook，Told and Retold（聖安德魯斯大學博士論文，2013）｜頁 130–132，所羅門的財富和大衛的囑咐",
+          "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3532/SeanCookPhDThesis.pdf#page=144",
+          "敘事研究"
+        ],
+        [
+          "H. B. Swete 編，The Old Testament in Greek｜代下 1:5，銅壇、地點和代詞",
+          "https://biblehub.com/sepd/2_chronicles/1.htm",
+          "七十士譯本"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:1",
+          "https://tips.translation.bible/tip_verse/2chr-11/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:2",
+          "https://tips.translation.bible/tip_verse/2chr-12/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:3",
+          "https://tips.translation.bible/tip_verse/2chr-13/page/2/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:4",
+          "https://tips.translation.bible/tip_verse/2chr-14/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:5",
+          "https://tips.translation.bible/tip_verse/2chr-15/page/2/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:6",
+          "https://tips.translation.bible/tip_verse/2chr-16/page/2/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:7",
+          "https://tips.translation.bible/tip_verse/2chr-17/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:8",
+          "https://tips.translation.bible/tip_verse/2chr-18/page/2/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:9",
+          "https://tips.translation.bible/tip_verse/2chr-19/page/2/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:10",
+          "https://tips.translation.bible/tip_verse/2chr-110/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:11",
+          "https://tips.translation.bible/tip_verse/2chr-111/page/2/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:12",
+          "https://tips.translation.bible/tip_verse/2chr-112/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:14",
+          "https://tips.translation.bible/tip_verse/2chr-114/page/2/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:15",
+          "https://tips.translation.bible/tip_verse/2chr-115/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:16",
+          "https://tips.translation.bible/tip_verse/2chr-116/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Roger L. Omanson 與 John E. Ellington，A Handbook on 1–2 Chronicles 第 1 卷（2014）｜1:17",
+          "https://tips.translation.bible/tip_verse/2chr-117/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜דָּרַשׁ，尋求、求問",
+          "https://biblehub.com/hebrew/1875.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁאַל，求、請求",
+          "https://biblehub.com/hebrew/7592.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁפַט，審判、治理",
+          "https://biblehub.com/hebrew/8199.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָכְמָה，智慧",
+          "https://biblehub.com/hebrew/2451.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מַדָּע，知識，代下 1:10–12",
+          "https://biblehub.com/hebrew/4093.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עַם，百姓",
+          "https://biblehub.com/hebrew/5971.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜לֵבָב，心思、意志",
+          "https://biblehub.com/hebrew/3824.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 29:18–25，大衛先為百姓、再為兒子求",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 28:8–10，大衛對兒子的吩咐",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 22:9–12，治理與守律法",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 21:28–30，禾場和基遍的壇",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 16:37–40，兩處事奉",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 13:2–3，尋求約櫃和旁註",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜歷代志上 13:3、22:12、28:9、29:18–19、25，尋求、聰明智慧與心",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Chr.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜民數記 27:15–18，在會眾面前出入",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀上 3:3–16，所羅門的夢和求心",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀上 10:26–29，戰車、金銀和馬匹",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 17:14–20，王、弟兄與律法",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 9:22–28，列王、智慧與馬匹",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Relief with chariots，27.6.1，年代、材質、署名及公有領域標示",
+          "https://www.metmuseum.org/art/collection/search/544697",
+          "館藏原頁"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access，公有領域藏品圖像按 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像使用條款"
+        ],
+        [
+          "The Metropolitan Museum of Art｜27.6.1，27.6.1_EGDP012941.jpg",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/27.6.1_EGDP012941.jpg",
+          "館方原圖"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:2",
+          "question": "「全以色列」和後面的官長怎樣連起來？",
+          "phrases": [
+            "全以色列**的**千夫長",
+            "全以色列，**就是**千夫長",
+            "**全體以色列人**、千夫長"
+          ],
+          "explanation": "原文接連列出幾組人。《中文標準譯本》和《和合本修訂版》讓我們從這些領袖認識當日聚集的全以色列。《新譯本》用頓號接下去，還可以讀成先召喚全體，再特別提起領袖。經文沒有逐家點算出席人數。[1][2][3][4][12]"
+        },
+        {
+          "ref": "1:5",
+          "question": "誰把銅壇擺在那裏？",
+          "phrases": [
+            "前面**還有**",
+            "銅壇**擺在**基遍",
+            "銅祭壇**也在那裡**"
+          ],
+          "explanation": "《和合本修訂版》正文接着大衛的行動來讀，讀作 שָׂם（śām），「他擺放」。同樣的字母，第一個字母上方的點移到右邊，שָׁם（šām）就成了「在那裏」。《中文標準譯本》和《新譯本》與《和合本修訂版》旁註相近，只交代所在。古希臘譯本也讀作「在那裏」。[1][2][3][4][7][10][15]"
+        },
+        {
+          "ref": "1:5",
+          "question": "誰是他們求問的對象？",
+          "phrases": [
+            "在那裡求問**耶和華**",
+            "求告**耶和華**",
+            "同去求問**耶和華**"
+          ],
+          "explanation": "三譯都把代詞指向上主。大衛曾吩咐兒子尋求上主，這樣讀很自然。古希臘譯本卻用中性的代詞 αὐτό（autó），跟前面「壇」的性別相合。照這個讀法，經文交代的是他們一同去求問的地方。[1][2][3][7][10][15][35]"
+        },
+        {
+          "ref": "1:10",
+          "question": "出入的是誰？",
+          "phrases": [
+            "好**帶領這子民出入**",
+            "好在**這百姓面前出入**",
+            "使我可以**領導這人民**"
+          ],
+          "explanation": "原文的兩個動詞，主語都是王。《和合本修訂版》保留人在眾人前面出入的動作。《中文標準譯本》寫出王帶着百姓走，《新譯本》直接說出這是領導的工作。[1][2][3][4][5][6][20]"
+        },
+        {
+          "ref": "1:11",
+          "question": "王求智慧，好為誰做事？",
+          "phrases": [
+            "好**治理**我使你作王統治的子民",
+            "好**審判**我的百姓",
+            "好**治理**我的子民"
+          ],
+          "explanation": "שָׁפַט（šāfaṭ）可指審判，也可指治理。上一節說在百姓面前出入，《中文標準譯本》和《新譯本》把職責說得較廣。《和合本修訂版》保留審判的意思，讓我們想起跟王上基遍的審判官。[1][2][3][4][7][20][21][29]"
+        },
+        {
+          "ref": "1:16",
+          "question": "商人怎樣買馬？",
+          "phrases": [
+            "按照**市價**",
+            "按着**定價**",
+            "**照價**買來的"
+          ],
+          "explanation": "原文說付了價錢，未必能分清是市面通行的價錢，還是雙方議定的價錢。讀者要等到下一節，才看到一輛車和一匹馬各值多少銀子。[1][2][3][4][25][26]"
+        },
+        {
+          "ref": "1:17",
+          "question": "一輛車值多少銀子？",
+          "phrases": [
+            "每輛**六百謝克爾**",
+            "每輛**六百舍客勒**銀子",
+            "每輛價銀**六千八百四十克**"
+          ],
+          "explanation": "原文寫「六百」和「銀子」，重量單位要從用法推知。《新譯本》按一舍客勒約十一點四克換算，《中文標準譯本》旁註也列出換算方法。這裏按重量算銀子，不能據此數出多少枚銀幣。[1][2][3][4][6][26]"
+        }
+      ],
+      "passage": "歷代志下 1",
+      "focus": [
+        "1:2",
+        "1:5",
+        "1:5",
+        "1:10",
+        "1:11",
+        "1:16",
+        "1:17"
+      ],
+      "images": [
+        [
+          "chronicles2-chariots.jpg",
+          "淺色石灰岩浮雕上，馬匹後面露出大車輪，兩旁各有一人俯身向前。",
+          "《車馬浮雕》，埃及阿瑪爾納出土，約主前 1347–1330 年，彩繪石灰岩。",
+          "大都會藝術博物館 27.6.1。Gift of Egypt Exploration Society, through the generosity of Mrs. Fahnestock Campbell, 1927。公有領域，CC0。",
+          "https://www.metmuseum.org/art/collection/search/544697",
+          "在浮雕的上半部找出馬、車輪和照料馬匹的人。回看第 14、16、17 節，作者先數了人和車，後來又記下哪兩樣東西的價錢？這件埃及浮雕年代早得多，不能用來認定所羅門所買車馬的式樣或產地。[2][46][47][48]"
+        ]
+      ],
+      "devotionalLength": 267,
+      "themes": [
+        "全以色列",
+        "領袖的智慧",
+        "審判與治理",
+        "上主的百姓",
+        "財富與車馬"
+      ],
+      "history": [
+        "基遍的會幕、銅壇與耶路撒冷的約櫃。The Met 27.6.1 阿瑪爾納較早的馬車浮雕。"
+      ],
+      "arguments": [
+        "2、3 職分與會眾，5、7 一起求告和夜裏受邀。8–11 從上帝立我到我立你，應許和未應許。",
+        "14–17 百姓如塵沙，金銀如石，車馬可數。"
+      ],
+      "connections": [
+        "570 大衛求全心，代上 13、16、22、28–29，民 27，王上 3、10，申 17。807 愛百姓，812 馬匹再現。"
+      ],
+      "debates": [
+        "5 擺在或在那裏，尋主或壇。13 介詞難處。埃及所在與科威譯名。普拉特重恩賜，庫克保留申 17 質問。"
+      ],
+      "applications": [
+        "二十個網上報名名額，有人當值不能用電話。"
+      ],
+      "studyFocus": "2、10–11 同根的審判官、誰判斷、你審判，結合 8、9、11 使作王的動詞。",
+      "meditation": "9、15 的眾多和 11 沒有求的事。10 讀到「好」為具體決定求智慧。",
+      "faith": "在位仍需智慧，蒙賜豐富不保證人人受同一回報。",
+      "range": "1"
+    },
+    "10794": {
+      "id": 10794,
+      "book": "歷代志下",
+      "day": 807,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַיִּסְפֹּר",
+          "wayyispōr",
+          "他數點了",
+          "代下 2:2、17",
+          "兩處都是基本式（Qal）第三人稱陽性單數，接續敘事。和修第 2 節譯「徵召」，第 17 節譯「數點」。若兩處都讀「所羅門數點」，就會聽出來，兩位王一來一往的話，前後各有一次「所羅門數點」。讀第二次，才看清人數背後的身分。[1][2][3][4][5][6][12][28][43][47]"
+        ],
+        [
+          "יְכַלְכְּלֻהוּ",
+          "yəḵalkəluhû",
+          "容納他",
+          "代下 2:6",
+          "這個動詞的未完成式帶着「他」的字尾，前面又有否定詞。天和天上的天都容不下祂。到六章 18 節，同一動詞末了換成「你」。所羅門現在對希蘭說起神，那時卻直接向神說話。[2][4][5][15][30]"
+        ],
+        [
+          "חָכָם",
+          "ḥāḵām",
+          "有智慧的、手藝精巧的",
+          "代下 2:7、12–14",
+          "第 7 節所求的一個人、第 12 節大衛的兒子、第 13 節希蘭所派的人，都用了這個陽性單數形容詞。第 7、14 節說到一班巧匠，便改用複數。昨天所羅門求的「智慧」是同根的名詞。今天找得到智慧的地方，還有工匠的手。[1][2][3][4][5][13][33][34][45][46]"
+        ],
+        [
+          "יוֹדֵעַ、בִּינָה",
+          "yôḏēaʿ、bînâ",
+          "懂得、聰明",
+          "代下 2:12–13",
+          "第一個字是基本式陽性單數主動分詞，第二個是陰性單數名詞。第 12 節說所羅門既有見識又有聰明。下一節說到戶蘭，少了中間的「見識」，卻保留了前後這兩個字。希蘭筆下，設計一幅圖案的人，也要懂得判斷。[1][2][3][4][5][9][35][36][45][46]"
+        ],
+        [
+          "הַגֵּירִים",
+          "haggērîm",
+          "那些寄居的人",
+          "代下 2:17",
+          "名詞 גֵּר（gēr）加上定冠詞，用陽性複數。這裏特別指已住在以色列地的人。上一節才說從海上運來木材，別把這些寄居者跟推羅王派來的人混作一批。[1][2][3][4][5][6][39][47]"
+        ],
+        [
+          "לְהַעֲבִיד",
+          "ləhaʿăḇîḏ",
+          "要使人做工",
+          "代下 2:18",
+          "介詞接使役式（Hiphil）不定詞，說明監工的任務。這裏的工作由王指派，又有人督促，帶有強制服役的意味。至於每個人有多少選擇，不能單憑這個字還原。[1][2][3][4][5][6][10][40][41][48]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜歷代志下第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/2CH.2.CSBT",
+          "中文譯本"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志下第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "中文譯本"
+        ],
+        [
+          "新譯本｜歷代志下第 2 章，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/2CH.2.CNV",
+          "中文譯本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜代下 1:10–12、1:18 至 2:17（中文 2:1–18）、6:18",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures｜希伯來文詞形代碼，動詞、形容詞及人稱字尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "語法"
+        ],
+        [
+          "NET Bible｜代下 2:1–18，章節、數點、王的名字、量器、工匠及監工",
+          "https://www.biblegateway.com/passage/?search=2+Chronicles+2&version=NET",
+          "譯註"
+        ],
+        [
+          "William Emery Barnes｜The Books of Chronicles，Cambridge Bible for Schools and Colleges，代下 2:1–3、7、10、13–18",
+          "https://biblehub.com/commentaries/cambridge/2_chronicles/2.htm",
+          "註釋"
+        ],
+        [
+          "H. B. Swete 編｜七十士譯本，代下 2:10、13–14，食物和匠人的稱呼",
+          "https://biblehub.com/sepd/2_chronicles/2.htm",
+          "希臘文"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，2014，代下 2:13，匠人的才能和稱謂",
+          "https://tips.translation.bible/tip_verse/2chr-2-13/",
+          "譯經手冊"
+        ],
+        [
+          "Roger L. Omanson、John E. Ellington｜A Handbook on 1–2 Chronicles，2014，代下 2:18，監工的職責",
+          "https://tips.translation.bible/tip_verse/2chr-2-18/",
+          "譯經手冊"
+        ],
+        [
+          "James Duguid｜Knowing the Bible: 1–2 Chronicles，Week 6，推羅王的支持，會幕及聖殿的巧匠",
+          "https://www.thegospelcoalition.org/course/knowing-the-bible-1-2-chronicles/",
+          "研經"
+        ],
+        [
+          "Sean Elliot Cook｜Told and Retold，聖安德魯斯大學博士論文，2013，頁 134–138，王的智慧、兩次數點及徭役爭議",
+          "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3532/SeanCookPhDThesis.pdf#page=148",
+          "專論"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志下 1:5、10–12，比撒列的壇與所羅門的祈求",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志下 3:1，王在哪裏開工",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志下 6:18–19，天不能容納你",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志下 8:7–10，勞役、奴僕及監工",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志上 22:2–5、15–16，召集寄居者及預備工匠",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜歷代志上 29:14–19，大衛所說的能力及寄居",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜列王紀上 5:7–18，木材、食物、輪班及監工人數",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜列王紀上 7:13–14，戶蘭的名字、母親及銅工",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜出埃及記 35:30–35，兩位巧匠能設計也能教人",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜出埃及記 38:22–23，亞何利亞伯的支派和手藝",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版．神版｜申命記 10:17–19，神愛護寄居者",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜代上 22:2、29:14–15，召集、能力、寄居",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Chr.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜王上 5:30（中文 5:16）、7:13–14，官長、名字和支派",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/1Kgs.xml",
+          "希伯來文"
+        ],
+        [
+          "Brown–Driver–Briggs｜אָמַר，說、吩咐，H559",
+          "https://biblehub.com/hebrew/559.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בַּיִת，房屋、殿宇，H1004",
+          "https://biblehub.com/hebrew/1004.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜סָפַר，數點，H5608",
+          "https://biblehub.com/hebrew/5608.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜גָּדוֹל，宏大、偉大，H1419",
+          "https://biblehub.com/hebrew/1419.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כּוּל，容納，H3557",
+          "https://biblehub.com/hebrew/3557.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָצַר，連着能力使用，H6113",
+          "https://biblehub.com/hebrew/6113.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קָטַר，燒香或獻祭，H6999",
+          "https://biblehub.com/hebrew/6999.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָכָם，善於治事或製作，H2450",
+          "https://biblehub.com/hebrew/2450.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָכְמָה，智慧，H2451",
+          "https://biblehub.com/hebrew/2451.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בִּינָה，聰明、理解力，H998",
+          "https://biblehub.com/hebrew/998.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָדַע，知道、懂得，H3045",
+          "https://biblehub.com/hebrew/3045.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מַכָּה，擊打，末段討論小麥難句，H4347",
+          "https://biblehub.com/hebrew/4347.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אָב，父親、尊稱，H1",
+          "https://biblehub.com/hebrew/1.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜גֵּר，寄居者，H1616",
+          "https://biblehub.com/hebrew/1616.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָבַד，使人服役，H5647",
+          "https://biblehub.com/hebrew/5647.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָצַח，監管工程，H5329",
+          "https://biblehub.com/hebrew/5329.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עַם，百姓或一群人，H5971",
+          "https://biblehub.com/hebrew/5971.htm",
+          "詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，代下 2:2，數點及在他們之上",
+          "https://biblehub.com/text/2_chronicles/2-2.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，代下 2:11，他的百姓及在他們之上",
+          "https://biblehub.com/text/2_chronicles/2-11.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，代下 2:12，有智慧的兒子",
+          "https://biblehub.com/text/2_chronicles/2-12.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，代下 2:13，有智慧的人",
+          "https://biblehub.com/text/2_chronicles/2-13.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，代下 2:17，數點及寄居者",
+          "https://biblehub.com/text/2_chronicles/2-17.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，代下 2:18，使百姓工作",
+          "https://biblehub.com/text/2_chronicles/2-18.htm",
+          "詞形"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Adze，25.3.111，新王國時期的錛，出土地、尺寸與材質",
+          "https://www.metmuseum.org/art/collection/search/568255",
+          "館藏"
+        ],
+        [
+          "The Met Collection API｜568255，藏品資料及公有領域影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/568255",
+          "圖片資料"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access at The Met，公有領域圖像 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "The Met｜25.3.111，館方圖檔",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/25.3.111.jpg",
+          "館藏圖像"
+        ],
+        [
+          "Ralph W. Klein｜2 Chronicles，Hermeneia，頁 39–41，徭役用語和工人身分",
+          "https://ms.fortresspress.com/downloads/9780800661014Chapter1.pdf#page=23",
+          "歷史及文本研究"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:1",
+          "question": "王已經下了命令嗎？",
+          "phrases": [
+            "**決定開始**為耶和華的名",
+            "**吩咐要**為耶和華的名",
+            "**決意要**為耶和華的名"
+          ],
+          "explanation": "原文是「說」接着「要建造」。這種說法可以表達打算，也可以用來下令。和修讓人聽見王的吩咐。標準譯本和新譯本先寫王的決心。三譯往下讀，都先見王安排人手，到第三章才讀到開工。[1][2][3][4][6][7][14][26]"
+        },
+        {
+          "ref": "2:2",
+          "question": "王怎樣找來七萬人？",
+          "phrases": [
+            "**數點出**七萬人",
+            "**徵召**七萬名",
+            "**選派了**七萬人"
+          ],
+          "explanation": "標準譯本保留點算的動作，和修和新譯本讀出點算是為了派工。再讀第 17 節，就會發現三譯都用了「數點」。因此章末的十五萬多人，毋須再加上這裏的三組人。[1][2][3][4][6][12][28]"
+        },
+        {
+          "ref": "2:6",
+          "question": "天上還有地方給祂住嗎？",
+          "phrases": [
+            "都**無法容納**他",
+            "尚且**不足他居住**",
+            "也**容不下**他"
+          ],
+          "explanation": "和修的「居住」使人想起第 3 節，大衛的宮殿夠他住。標準譯本和新譯本着重天也盛不下神。讀第 6 節末，標準譯本正文補出建一個燒香的地方，旁註也保留簡短的「在他面前燒香」。[1][2][3][4][6][30][32]"
+        },
+        {
+          "ref": "2:10",
+          "question": "小麥是怎樣預備的？",
+          "phrases": [
+            "**小麥**兩萬柯珥",
+            "二萬歌珥**壓碎的**小麥",
+            "給他們**食物**，就是小麥"
+          ],
+          "explanation": "和修正文把希伯來文一個跟擊打有關的難字讀作「壓碎的」，旁註列出七十士譯本的「食物」。新譯本也說「食物」，標準譯本只列小麥。供應誰，比麥粒怎樣處理說得清楚。三譯都指向伐木的工人。[1][2][3][4][7][8][37]"
+        },
+        {
+          "ref": "2:13",
+          "question": "希蘭怎樣稱呼這位巧匠？",
+          "phrases": [
+            "派去**戶蘭阿比**",
+            "我的**師父戶蘭**",
+            "我父親**希蘭的匠人**"
+          ],
+          "explanation": "希伯來文「戶蘭」後面的 אָבִי（ʾāḇî）可以按字面讀作「我父」。新譯本把工匠跟王的父親連起來。標準譯本正文把它當名字的一部分，旁註另列「戶蘭匠師」。和修取尊稱的讀法。無論怎樣讀，第 11 節的王是寫信的人，第 13 節的巧匠是他要派去的人。[1][2][3][4][6][7][8][9][38]"
+        },
+        {
+          "ref": "2:17",
+          "question": "這班人原來住在哪裏？",
+          "phrases": [
+            "所有**寄居者**",
+            "寄居的**外邦人**",
+            "所有的**外族人**"
+          ],
+          "explanation": "標準譯本保留寄居的處境，新譯本把族群的分別說出來，和修兩面都提。三譯都說他們住在以色列地。還記得希蘭答應把木料運到哪裏嗎？木料要由海上來，這班人早已住在這片土地上。[1][2][3][4][6][39]"
+        }
+      ],
+      "passage": "歷代志下 2",
+      "focus": [
+        "2:1",
+        "2:2",
+        "2:6",
+        "2:10",
+        "2:13",
+        "2:17"
+      ],
+      "images": [
+        [
+          "chronicles2-adze.jpg",
+          "彎曲木柄一端繫着深色金屬刃，紅棕色皮帶緊緊纏在接合的位置。",
+          "古埃及新王國時期的錛，約主前 1550 至 1300 年，木柄長 28.7 厘米。",
+          "The Met · 25.3.111 · Rogers Fund, 1925 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/568255",
+          "順着木柄看到彎位，留意皮帶怎樣把金屬刃縛在木上。館方把刃的材料列為青銅或銅合金。這件工具出自埃及哈特謝普蘇特神廟前院的奠基埋藏，年代更早，不能據以判定戶蘭用哪種工具。單看一件錛，已有幾種材料要配合。再讀第 14 節，戶蘭還懂得用哪些材料？[1][2][3][49][50][51][52]"
+        ]
+      ],
+      "devotionalLength": 270,
+      "themes": [
+        "為誰建殿",
+        "創造主與天",
+        "有智慧的手藝",
+        "誰管誰",
+        "寄居者與服役"
+      ],
+      "history": [
+        "推羅與約帕分工、山上鑿石。埃及 The Met 25.3.111 錛，較早的材料組合實例。"
+      ],
+      "arguments": [
+        "1 兩座房子，3–6 居住與在他面前。7–16 要人、要木，王與匠人並稱有智慧。",
+        "2 與 17–18 同動詞同數，監工也算在其中。"
+      ],
+      "connections": [
+        "806 我的百姓，代上 22、29 寄居，出 35 巧匠，申 10，王上 5、7。808 誰造、810 你、812 徭役。"
+      ],
+      "debates": [
+        "分章、食物或壓碎、工匠稱謂與母系、監督人數，受徵調與作者有否譴責分開。"
+      ],
+      "applications": [
+        "搬屋，給熟悉手藝的人預留時間和人手。"
+      ],
+      "studyFocus": "2、11 兩次在他們之上，接 11、18 的兩群百姓。",
+      "meditation": "3–6 建殿用意，11、17–18 監工聽信。7、13–14 一門手藝。",
+      "faith": "不可由建殿推出甘心。區分當時人敬拜的對象與希蘭所說的創造主，不斷言他的歸信。",
+      "range": "2"
     }
   },
   "canonical": {
