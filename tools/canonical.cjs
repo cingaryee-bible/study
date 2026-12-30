@@ -89,6 +89,55 @@ if(audit.year2){
 const group=(by)=>{const m=new Map();for(const a of year){const k=by(a);if(!k)continue;if(!m.has(k))m.set(k,[]);m.get(k).push(a.day)}return [...m.values()].filter(v=>v.length>1)}
 const crossImage=group(x=>x.image[0]).filter(ns=>new Set(ns.map(n=>days[n-1].book)).size>1)
 const turns=days.slice(start,end).filter(d=>days[d.day-2].book!==d.book).map(d=>d.day)
+if(audit.year2?.acceptance?.editorialComplete){
+ const y=audit.year2,overview=canonical.year2Overview
+ const checked=audit.batches.filter(b=>b.range[0]>=start&&b.range[1]<=end)
+ assert.deepEqual([y.days,y.batches,y.themes],[year.length,checked.length,canonical.themes.length])
+ assert.deepEqual(yearRows.map(x=>x.day),span(y.scope))
+ assert.deepEqual(y.pending,[])
+ const commits=[...checked,...y.proofs]
+ for(const [i,b] of commits.entries()){
+  assert.match(b.commit,/^[0-9a-f]{40}$/)
+  assert.equal(b.commit,commits[i+1]?.base??y.sourceCommit)
+ }
+ assert.equal(new Set(commits.map(x=>x.commit)).size,commits.length)
+ assert.deepEqual(y.transitions.map(x=>x.to.day),turns)
+ assert.deepEqual(overview.connections,y.transitions)
+ for(const {from,to,reason} of y.transitions){
+  assert(reason&&from.day+1===to.day)
+  for(const x of [from,to]){
+   const r=yearRows.find(a=>a.day===x.day)
+   assert(r&&r.id===x.id&&r.book===x.book&&r.passage===x.passage)
+  }
+ }
+ for(const x of overview.revisit){
+  assert(x.day>end&&days[x.day-1].id===x.id&&x.check)
+ }
+ assert.deepEqual(overview.topics,canonical.themes.map(t=>({
+  theme:t.theme,days:new Set(t.read.filter(x=>x.day>=start&&x.day<=end).map(x=>x.day)).size,
+  batches:t.year2.length,future:t.revisit.length
+ })))
+ assert.equal(y.translationGroups,year.reduce((n,x)=>n+x.compareGroups.length,0))
+ assert.equal(y.phraseChecks,3*y.translationGroups)
+ assert.equal(y.questions,year.reduce((n,x)=>n+x.questions.length,0))
+ assert.equal(y.sources.references,year.reduce((n,x)=>n+x.sources.length,0))
+ assert.equal(y.sources.distinctTargets,new Set(year.flatMap(x=>x.sources.map(s=>s[1]))).size)
+ for(const x of y.sources.externalUnavailable){
+  assert(x.dayAndNote.length)
+  for(const [day,note] of x.dayAndNote)assert.equal(year[day-start].sources[note-1][1],x.url)
+ }
+ assert.equal(y.images.crossBookGroups,crossImage.length)
+ assert.deepEqual(y.images.reused.map(x=>x.days),group(x=>x.image[0]))
+ for(const r of yearRows){
+  assert.equal(r.minutes,days[r.day-1].minutes)
+  assert.equal(r.minutes,year[r.day-start].minutes)
+  assert(r.screenChars[1]>=r.screenChars[0]&&r.screenChars[0]>0)
+ }
+ for(const view of ['chromium320','chromium390','webkit320','webkit390']){
+  const v=y.mobile[view]
+  assert.deepEqual([v.days,v.overflow,v.threeVersionLinks,v.references],[y.days,0,y.phraseChecks,y.sources.references])
+ }
+}
 console.log({chapters:chapters.size,verses,fullDrafts:drafts.size,cumulativeRead:rows.length,year:[start,end],yearRead:yearRows.length,remaining:audit.queue.flatMap(span).length,turns,crossImageGroups:crossImage.length,identicalPrayers:group(x=>x.prayer).length,identicalActions:group(x=>x.action).length})
 if(process.argv.includes('--flags')){
  console.log('篩查線索，不能據此判斷質素',JSON.stringify({crossImage,oldOutlines:year.filter(a=>a.trail?.length).map(a=>a.day),ungrouped:year.filter(a=>!a.compareGroups?.length).map(a=>a.day),lengthReview:year.filter(a=>{const n=a.devotion.slice(1).join('').replace(/\s/g,'').length;return n<250||n>350}).map(a=>a.day)}))
