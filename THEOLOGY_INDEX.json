@@ -223281,6 +223281,856 @@
       "meditation": "10–12 和 18–19 足以分辨所倚靠、向聽見的主哀求。",
       "faith": "不能從受傷推斷個人罪責。路的指引沒有提供辨認內心聲音的公式。擊打亞述的杖不交給歌唱者。",
       "range": "30"
+    },
+    "10784": {
+      "id": 10784,
+      "book": "以賽亞書",
+      "day": 798,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הַיֹּרְדִים，יֵרֵד",
+          "hayyōrəḏîm，yērēḏ",
+          "下去的人，他要下來",
+          "賽 31:1、4",
+          "兩處都是 ירד 的基本式（Qal）。開頭是帶冠詞的陽性複數分詞，下埃及去的人。第 4 節是未完成式第三人稱陽性單數。萬軍之耶和華要降臨錫安山。這些人忙着下去尋求幫助的時候，先知請他們看看，還有誰要下來。[1][2][3][4][5][9][17]"
+        ],
+        [
+          "עוֹזֵר，עָזֻר",
+          "ʿôzēr，ʿāzur",
+          "幫助人的，受幫助的",
+          "賽 31:3",
+          "第 1、2 節都有「幫助」這個名詞。第 3 節，先知把同一字根 עזר 變成兩個陽性單數分詞，先是主動，後是被動。發音那麼相近，聽着像緊挨在一起的兩個人。到了句末，連倒下也一起倒下。[1][2][3][4][5][14][18][19]"
+        ],
+        [
+          "פָּסֹחַ",
+          "pāsōaḥ",
+          "逾越，放過",
+          "賽 31:5",
+          "這是 פסח 的基本式絕對不定詞。這一行分成兩對，先是「保護、拯救」，再是「逾越、搭救」。每一對的第一個動詞都用這個形式。讀到「逾越」，可以讓身旁的「搭救」告訴我們，上主這樣經過，對城裏的人有甚麼意義。[1][2][3][4][5][6][15][24][25]"
+        ],
+        [
+          "יֵחָת，וְחַתּוּ",
+          "yēḥāṯ，wəḥattû",
+          "驚惶",
+          "賽 31:4、9，參 30:31",
+          "第 4 節用 חתת 的被動式（Niphal）第三人稱陽性單數未完成式，前面有個「不」字。第 9 節用基本式，複數，說亞述的領袖驚惶。這個字上一章末了也出現過。把三處讓人驚惶的原因找出來，就知道獅子的比喻有甚麼地方特別值得留意。[2][4][5][27][30]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書第 31 章",
+          "https://www.bible.com/zh-TW/bible/312/ISA.31.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書第 31 章",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書第 31 章",
+          "https://www.bible.com/zh-TW/bible/40/ISA.31.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜以賽亞書 29:7–8，30:31，31:1–9，含詞形標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，主動與被動分詞、動詞與不定詞",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "希伯來文詞形"
+        ],
+        [
+          "NET Bible｜Isaiah 31，智慧、爭戰的方向、飛鳥與逾越、亞述的刀與旗",
+          "https://www.biblegateway.com/passage/?search=Isaiah+31&version=NET",
+          "翻譯及研讀註"
+        ],
+        [
+          "John Skinner，The Book of the Prophet Isaiah, Chapters I–XXXIX｜第 31 章，尤其 4–6、8–9 節",
+          "https://biblehub.com/commentaries/cambridge/isaiah/31.htm",
+          "先知書註釋"
+        ],
+        [
+          "New American Bible, Revised Edition｜Isaiah 31，第 1、9 節註，求問與磐石",
+          "https://bible.usccb.org/bible/isaiah/31",
+          "研讀註"
+        ],
+        [
+          "Bob Utley，The Study Bible Commentary Series｜Isaiah 31，第 4–6、9 節，兩次下來、回轉與火爐",
+          "https://study.bible.org/article/22267",
+          "福音派註釋"
+        ],
+        [
+          "Shawn Zelig Aster，Reflections of Empire in Isaiah 1–39（2017），頁 164–166、170–171，尤見註 79，獅子、鳥與亞述的旗",
+          "https://www.sbl-site.org/wp-content/uploads/2024/12/9780884142720_OA.pdf",
+          "先知書研究"
+        ],
+        [
+          "Bartłomiej Sobierajski，Oracle of Doom or Oracle of Salvation?（2021），Verbum Vitae 39.2，頁 429–450，尤見頁 446–447，兩個比喻和轉向的呼召",
+          "https://repozytorium.kul.pl/bitstreams/0bf29383-77fe-468e-ba74-b64bbbba38f1/download",
+          "先知書研究"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜31:1",
+          "https://tips.translation.bible/tip_verse/isa-311/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜31:2",
+          "https://tips.translation.bible/tip_verse/isa-312/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜31:3",
+          "https://tips.translation.bible/tip_verse/isa-313/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜31:5",
+          "https://tips.translation.bible/tip_verse/isa-315/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Graham S. Ogden 與 Jan Sterk，A Handbook on Isaiah（2011）｜31:8",
+          "https://tips.translation.bible/tip_verse/isa-318/",
+          "聯合聖經公會翻譯手冊"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָרַד，下去、下來",
+          "https://biblehub.com/hebrew/3381.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עֶזְרָה，幫助",
+          "https://biblehub.com/hebrew/5833.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָזַר，幫助與受幫助",
+          "https://biblehub.com/hebrew/5826.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁעַן，倚靠",
+          "https://biblehub.com/hebrew/8172.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁעָה，仰望、留意",
+          "https://biblehub.com/hebrew/8159.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צָבָא，爭戰，賽 29:7–8、31:4",
+          "https://biblehub.com/hebrew/6633.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עוּף，飛",
+          "https://biblehub.com/hebrew/5774.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜גָּנַן，護衛",
+          "https://biblehub.com/hebrew/1598.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜פָּסַח，越過、寬免，出 12:13、23、27，賽 31:5",
+          "https://biblehub.com/hebrew/6452.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָפַל，跌倒、倒下",
+          "https://biblehub.com/hebrew/5307.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָתַת，驚惶，賽 30:31、31:4、9",
+          "https://biblehub.com/hebrew/2865.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נֵס，旗號",
+          "https://biblehub.com/hebrew/5251.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜סֶלַע，巖石、險峻處",
+          "https://biblehub.com/hebrew/5553.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 30:1–7、22、27–33，埃及、偶像和亞述所聽見的聲音",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 29:1–8，圍攻耶路撒冷的軍隊",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出埃及記 12:12–14、21–27，門框上的血與逾越",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜出埃及記 12:13、23、27，逾越的動詞",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Exod.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜那鴻書 2:11–13，尼尼微的獅子與獵物",
+          "https://www.bible.com/zh-TW/bible/2625/NAM.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜那鴻書 2:12–14，獵物，對應中文 2:11–13",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Nah.xml",
+          "希伯來文底本"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 36:2、5–10、18–20，亞述使者的論證",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 33:13–20，馬的力氣與耶和華的眼目",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "H. B. Swete 編，The Old Testament in Greek｜以賽亞書 31:4、5、8，鳥與否定詞",
+          "https://biblehub.com/sepd/isaiah/31.htm",
+          "七十士譯本"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Horse bit cheekpiece in form of a striding horse，56.131.1，年代、材質、署名及公有領域標示",
+          "https://www.metmuseum.org/art/collection/search/324551",
+          "館藏原頁"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access，公有領域藏品圖像按 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像使用條款"
+        ],
+        [
+          "The Metropolitan Museum of Art｜56.131.1，DP-38036-001.jpg",
+          "https://images.metmuseum.org/CRDImages/an/web-large/DP-38036-001.jpg",
+          "館方原圖"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "31:1",
+          "question": "馬和上主，兩者前面各有甚麼動作？",
+          "phrases": [
+            "**依仗**馬匹",
+            "**仰賴**馬匹",
+            "**倚靠**馬匹"
+          ],
+          "explanation": "《和合本修訂版》的「仰賴」和下半節「不仰望」都有個「仰」字。原文的 יִשָּׁעֵנוּ（yiššāʿēnû）指倚靠，後面 שָׁעוּ（šāʿû）指看、留意。兩個動詞聲音相近，詞根不同。那些人把全副心思放在哪裏呢？[1][2][3][4][12][20][21]"
+        },
+        {
+          "ref": "31:3",
+          "question": "那個需要幫助的人怎樣了？",
+          "phrases": [
+            "受幫助的也會**仆倒**",
+            "受幫助的也必**跌倒**",
+            "受幫助的也必**仆倒**"
+          ],
+          "explanation": "三譯在這裏都分開兩個動作。想幫忙的絆倒，需要幫忙的也仆倒。讀到第 8 節，原文又用同一個 וְנָפַל（wənāp̄al），只不過接下來的名字是亞述。[1][2][3][4][5][14][26]"
+        },
+        {
+          "ref": "31:5",
+          "question": "雀鳥身邊有甚麼？",
+          "phrases": [
+            "雀鳥怎樣飛旋**護巢**",
+            "雀鳥盤旋**護衛**",
+            "雀鳥怎樣搧翅**護雛**"
+          ],
+          "explanation": "כְּצִפֳּרִים עָפוֹת（kəṣippŏrîm ʿāp̄ôṯ）直譯是「像飛翔的鳥」。《中文標準譯本》明註「護巢」是加上的輔助詞語。《新譯本》讓我們想到雛鳥。原文沒有寫巢或幼鳥，接着卻明說了上主要保護的地方，就是耶路撒冷。[1][2][3][4][6][15][23][38]"
+        },
+        {
+          "ref": "31:6",
+          "question": "以色列人要轉向誰？",
+          "phrases": [
+            "你們曾**嚴重**",
+            "你們**嚴重**悖逆",
+            "**徹底**背棄"
+          ],
+          "explanation": "原文「回轉」是對「你們」的吩咐，說到悖逆卻用了「他們」。《新譯本》的旁註保留這一點。《中文標準譯本》也提醒我們，「嚴重」直譯是「深深」。先知向以色列人說話，催促他們歸向所背棄的那一位。[1][2][3][4][5][6]"
+        },
+        {
+          "ref": "31:8",
+          "question": "亞述人有沒有逃走？",
+          "phrases": [
+            "他們必**不能**從刀下逃遁",
+            "它要**逃避**這刀",
+            "他們必**不能**逃避刀劍"
+          ],
+          "explanation": "《中文標準譯本》旁註保留馬索拉文本「他們必在刀下逃遁」。《和合本修訂版》也順着這個讀法。希臘文七十士譯本在這一句另有否定詞。逃避是一個動作，能否逃得過又是另一回事。三譯下一句都提到，年輕人要服苦役。[1][2][3][4][6][16][38]"
+        },
+        {
+          "ref": "31:9",
+          "question": "這是誰的旗？",
+          "phrases": [
+            "因**敵旗**而喪膽",
+            "因**大旗**驚惶",
+            "因見到**以色列的旗幟**而驚惶"
+          ],
+          "explanation": "原文 מִנֵּס（minnēs），就是「因旗號」。希伯來文沒有交代拿旗的是哪一國的人。《和合本修訂版》留下這個空白，另兩譯按上下文推想這是對方的旗。無論是誰的旗，經文明說驚惶的卻是亞述的領袖。[1][2][3][4][6][10][28]"
+        }
+      ],
+      "passage": "以賽亞書 31",
+      "focus": [
+        "31:1",
+        "31:3",
+        "31:5",
+        "31:6",
+        "31:8",
+        "31:9"
+      ],
+      "images": [
+        [
+          "isaiah-horse.jpg",
+          "一匹向右邁步的青銅馬，表面有深綠色斑點。腹部中央有大圓孔，頸後有一個小圓孔，腳下有一條橫桿。",
+          "馬形青銅頰片｜伊朗，約主前八至七世紀",
+          "The Met · 56.131.1 · Rogers Fund, 1956 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/324551",
+          "這匹馬長 13.3 厘米，是馬嚼旁邊用的一塊頰片。看看馬腹和頸後的兩個圓孔。這是伊朗的馬具，不能拿來說明埃及軍馬當時怎樣裝備。第 1 節的人有把握，因為他們看得見戰車有多少，騎兵有多強。先知卻請他們留意，有誰一直被他們忽略了？[2][39][40][41]"
+        ]
+      ],
+      "devotionalLength": 268,
+      "themes": [
+        "埃及的馬匹",
+        "幫人與受助",
+        "獅子與飛鳥",
+        "回轉和棄偶像",
+        "亞述驚惶"
+      ],
+      "history": [
+        "向埃及求軍力，未從旗號認定軍隊。The Met 56.131.1 伊朗青銅頰片，不作埃及馬具證據。"
+      ],
+      "arguments": [
+        "兩個因為，兩個不。人下埃及，主降臨錫安。",
+        "3 節求援的一方跌倒，8 節亞述也倒下。牧人雖多，獅子不驚惶，亞述的領袖卻怕旗號。"
+      ],
+      "connections": [
+        "30:31 的聲音和 31:4、9，鴻 2 獅子，出 12:21–27 家門與城，36:9、20 將軍的說法。"
+      ],
+      "debates": [
+        "爭戰在錫安或攻打錫安，鳥巢與雛鳥為補語，逃走或不能逃脫、磐石與旗的所指。"
+      ],
+      "applications": [
+        "替朋友寫推薦信，能如期寫好，不能保證有面試。"
+      ],
+      "studyFocus": "從 1、4、8–9 的數目、喧嚷和旗號回看那個不字，扣回 5–6 的護衛和回轉。",
+      "meditation": "只讀 1、3 節及 4–6、9 節可答題。先仰望求問，仍能請人相助。",
+      "faith": "權力與血肉的限制不取消彼此幫忙。不可把獅子一概當作同一勢力。",
+      "range": "31"
+    },
+    "10785": {
+      "id": 10785,
+      "book": "以賽亞書",
+      "day": 799,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "נִמְהָרִים、תְּמַהֵר",
+          "nimhārîm、təmahēr",
+          "性急的人、要快起來",
+          "賽 32:4",
+          "同一個「快」字，前面是被動式（Niphal）陽性複數分詞，指行事匆忙的人。後面轉作加強式（Piel）第三人稱陰性單數未完成式，主語是舌頭。該先想清楚的，現在懂得分辨。從前一句話說得很吃力的，舌頭卻快得能說清楚了。別把說話有困難跟下文說謊混在一起。[1][2][3][4][5][25][26][27]"
+        ],
+        [
+          "וְכֵלַי כֵּלָיו",
+          "wəḵēlay kēlāyw",
+          "卑劣的人，他的手段",
+          "賽 32:7",
+          "前一個是單數名詞，指人。後一個是「工具」的複數，加上「他的」字尾。兩個詞聲音相似，意思卻各有來歷。第 6 節聽得見「愚頑人」說「愚妄的話」，第 8 節又聽得見「高尚的人」謀劃「高尚的事」。中間這一對，先讓你聽見這個人，再請你看看他手上用的是甚麼。[1][2][3][4][5][6][7][28][29][30][31][32]"
+        ],
+        [
+          "יָקוּם、קֹמְנָה",
+          "yāqûm、qōmnâ",
+          "他站立、你們起來",
+          "賽 32:8–9",
+          "都是基本式（Qal）。第 8 節是第三人稱陽性單數未完成式，說一個人怎樣站得穩。翻到第 9 節，變作第二人稱陰性複數命令。先知也要面前的婦女站起來。接下來的兩個命令指向她們的耳朵。[1][2][3][4][5][7][37]"
+        ],
+        [
+          "מָשׂוֹשׂ、מְשׂוֹשׂ",
+          "māśôś、məśôś",
+          "快樂、樂土",
+          "賽 32:13–14",
+          "原是同一個陽性單數名詞。第 13 節接在「房屋」後面，說那是歡樂的家。第 14 節換作它帶着下一個名詞，說到野驢的歡樂。和修把第二次的「樂」和地方連起來，這是誰的樂土呢？[1][2][3][4][5][6][47]"
+        ],
+        [
+          "תֵּשֵׁב、וְיָשַׁב",
+          "tēšēḇ、wəyāšaḇ",
+          "她要住、他就住下",
+          "賽 32:16、18",
+          "第 16 節用基本式第三人稱陰性單數未完成式，配合陰性名詞「公義」。第 18 節用同一個動詞的陽性單數接續完成式，因為「我的百姓」這個集合名詞是陽性單數。和修先說「安歇」，再說「住」。原文讓公義和百姓做着同一件事。[1][2][3][4][5][51][52]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書第 32 章，正文及所附旁註",
+          "https://www.bible.com/zh-TW/bible/312/ISA.32.CSBT",
+          "中文譯本"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書第 32 章，正文及所附旁註",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "中文譯本"
+        ],
+        [
+          "新譯本｜以賽亞書第 32 章，正文及所附旁註",
+          "https://www.bible.com/zh-TW/bible/40/ISA.32.CNV",
+          "中文譯本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜賽 32，另核 28:15–17、29:17、30:15、31:9、33:5",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "Open Scriptures｜希伯來文詞形代碼，分詞、動詞語態、人稱及名詞結構",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "語法"
+        ],
+        [
+          "NET Bible｜賽 32，尤其是 2–4、6–8、10–12、14–20 節譯註與校勘",
+          "https://www.biblegateway.com/passage/?search=Isaiah+32&version=NET",
+          "譯註"
+        ],
+        [
+          "J. Skinner｜Cambridge Bible for Schools and Colleges，賽 32，尤其是 1–8 節的稱呼、15–20 節的安穩和城",
+          "https://biblehub.com/commentaries/cambridge/isaiah/32.htm",
+          "註釋"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah，31:8–9、32:1–8、9–14、15–20，王與領袖、聖靈與安居",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "註釋"
+        ],
+        [
+          "Martin J. O’Kane｜Isaiah 28–33，副題 A Literary and Contextual Analysis，愛丁堡大學博士論文，1989，頁 299–312、329、334–344，避難所、言語與公義的工作",
+          "https://era.ed.ac.uk/server/api/core/bitstreams/ccd2800d-b901-4041-81b4-ede5832ee9fe/content#page=351",
+          "專論"
+        ],
+        [
+          "Aaron Heng Yeong Chan｜Wisdom as Divine Discourse，南方浸信會神學院博士論文，2021，頁 182，討論箴言 1:33 時並讀賽 32:9、18 的安逸",
+          "https://repository.sbts.edu/bitstream/handle/10392/6770/Chan_sbts_0207D_10690.pdf?isAllowed=y&sequence=1#page=194",
+          "專論"
+        ],
+        [
+          "七十士譯本｜Swete 版以賽亞書 32:15、19，受詞和冰雹所到之處",
+          "https://biblehub.com/sepd/isaiah/32.htm",
+          "古譯"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 31:8–9，亞述的磐石和領袖",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 33:1–5，受毀與公平公義",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 28:14–17，謊言的避難所",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 29:17–21，田園、樹林和受屈的人",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 30:15–17，平靜安穩與快馬",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 44:1–5，水和我的靈",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 11:1–5，耶西的嫩枝與貧寒人",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 9:6–7，大衛的寶座與平安",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜詩篇 72:1–4、12–14，給王的公平和公義",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.72.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 10:16–19、33–34，亞述和樹林",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版．神版｜以賽亞書 5:5–7，園主所盼望的收成",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Brown–Driver–Briggs｜שַׂר，領袖，H8269",
+          "https://biblehub.com/hebrew/8269.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אִישׁ，一人、每人，H376",
+          "https://biblehub.com/hebrew/376.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מָהַר，急躁和趕快，H4116",
+          "https://biblehub.com/hebrew/4116.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עִלֵּג，口齒不清，H5926",
+          "https://biblehub.com/hebrew/5926.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צַח，清楚，H6703",
+          "https://biblehub.com/hebrew/6703.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָבָל，愚頑的人，H5036",
+          "https://biblehub.com/hebrew/5036.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נְבָלָה，愚妄的事或話，H5039",
+          "https://biblehub.com/hebrew/5039.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כִּילַי、כֵּלַי，卑劣的人，H3596",
+          "https://biblehub.com/hebrew/3596.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כְּלִי，工具、手段，H3627",
+          "https://biblehub.com/hebrew/3627.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נָדִיב，高尚、慷慨，H5081",
+          "https://biblehub.com/hebrew/5081.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שׁוֹעַ，顯貴或大方，H7771",
+          "https://biblehub.com/hebrew/7771.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָעַץ，謀劃，H3289",
+          "https://biblehub.com/hebrew/3289.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜חָסֵר，缺少、使短缺，H2637",
+          "https://biblehub.com/hebrew/2637.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מִשְׁפָּט，公平、公理，H4941",
+          "https://biblehub.com/hebrew/4941.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜קוּם，起來、站立，H6965",
+          "https://biblehub.com/hebrew/6965.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שַׁאֲנָן，安逸，H7600",
+          "https://biblehub.com/hebrew/7600.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בָּטַח，信靠、安然無憂，H982",
+          "https://biblehub.com/hebrew/982.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בֶּטַח，安全，H983",
+          "https://biblehub.com/hebrew/983.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מִבְטָח，信心、安全，H4009",
+          "https://biblehub.com/hebrew/4009.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בָּצִיר，葡萄收成，H1210",
+          "https://biblehub.com/hebrew/1210.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜אֹסֶף，收集莊稼，H625",
+          "https://biblehub.com/hebrew/625.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜סָפַד，哀哭，H5594",
+          "https://biblehub.com/hebrew/5594.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שַׁד，乳房，H7699",
+          "https://biblehub.com/hebrew/7699.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׂדֶה，田地，H7704",
+          "https://biblehub.com/hebrew/7704.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מָשׂוֹשׂ，喜樂，H4885",
+          "https://biblehub.com/hebrew/4885.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עָרָה，傾倒，H6168",
+          "https://biblehub.com/hebrew/6168.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜רוּחַ，風、靈，H7307",
+          "https://biblehub.com/hebrew/7307.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜כַּרְמֶל，田園，H3759",
+          "https://biblehub.com/hebrew/3759.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜צְדָקָה，公義，H6666",
+          "https://biblehub.com/hebrew/6666.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָשַׁב，住下，H3427",
+          "https://biblehub.com/hebrew/3427.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מַעֲשֶׂה，工作、成果，H4639",
+          "https://biblehub.com/hebrew/4639.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜עֲבֹדָה，工作，H5656",
+          "https://biblehub.com/hebrew/5656.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁלוֹם，平安，H7965",
+          "https://biblehub.com/hebrew/7965.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜מְנוּחָה，歇息之處，H4496",
+          "https://biblehub.com/hebrew/4496.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בָּרַד，下冰雹，H1258",
+          "https://biblehub.com/hebrew/1258.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜יָרַד，下來，H3381",
+          "https://biblehub.com/hebrew/3381.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שִׁפְלָה，卑下，H8218",
+          "https://biblehub.com/hebrew/8218.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁפֵל，降卑，H8213",
+          "https://biblehub.com/hebrew/8213.htm",
+          "詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שָׁלַח，放開，H7971",
+          "https://biblehub.com/hebrew/7971.htm",
+          "詞典"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Reaping Grain, Tomb of Tjay，30.4.126，摹本、年代及原址",
+          "https://www.metmuseum.org/art/collection/search/544555",
+          "館藏"
+        ],
+        [
+          "The Met Collection API｜544555，原圖及公有領域標記",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544555",
+          "圖片資料"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Open Access at The Met，公有領域影像 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "牛津大學格里菲斯研究所｜底比斯 TT349，另見同一墓室收割場面的摹線圖 MSS.10.95.1、2 記錄",
+          "https://www.griffith.ox.ac.uk/gri/4TT349.html",
+          "圖像對照"
+        ],
+        [
+          "Brown–Driver–Briggs｜סֶלַע，賽 31:9、32:2 兩處磐石，第 2 義及帶詞尾的形式",
+          "https://biblehub.com/hebrew/5553.htm",
+          "希伯來文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "32:2",
+          "question": "要為人遮風擋雨的有幾位？",
+          "phrases": [
+            "**個個都**",
+            "必有**一人**",
+            "必有**一人**"
+          ],
+          "explanation": "אִישׁ（ʾîš）是單數，可以指一人，也可以逐一說到前面的每一位。和修、新譯保留單數，標準旁註也有「必有一人」。若順着第 1 節末複數的「首領們」讀，標準正文的「個個」就很貼切。跟在王身邊治理的，每一位也有這份責任。[1][2][3][4][6][7][23][24]"
+        },
+        {
+          "ref": "32:5",
+          "question": "這一句給人甚麼美名？",
+          "phrases": [
+            "被說成**君子**",
+            "稱為**紳士**",
+            "被稱為**大方**"
+          ],
+          "explanation": "單看「君子」兩個字很容易看錯行。標準把它放在下半節，跟「卑劣人」相對。和修的「君子」在上半節，跟「愚頑人」相對。下半節的 שׁוֹעַ（šôaʿ）可以指身分顯赫，也有慷慨的意思。新譯讓人追問，真有那麼大方，怎會有人連一口水也喝不到？[1][2][3][4][7][28][30][32][33]"
+        },
+        {
+          "ref": "32:8",
+          "question": "高尚的事叫他怎樣站立？",
+          "phrases": [
+            "靠著高尚的事**站立得穩**",
+            "因高尚的事**站立得穩**",
+            "必**堅持**這些高尚的事"
+          ],
+          "explanation": "「站立」前面有個 עַל（ʿal），可以想成站在那些事上。標準、和修讓人看見他腳下有根據，新譯說他會把那些事一直做下去。兩種讀法，都把人的聲譽和他日常堅持做的事放在一起。[1][2][3][4][6][7][37]"
+        },
+        {
+          "ref": "32:10",
+          "question": "還要過多久？",
+          "phrases": [
+            "再過**一年多**",
+            "再過**一年**",
+            "再過**一年多**"
+          ],
+          "explanation": "יָמִים עַל־שָׁנָה（yāmîm ʿal-šānâ）照字面是「日子加在一年上」。標準、新譯譯出還有若干日子。和修說出大約還有多久。葡萄下一回該收了，眼前的安逸經得起這一季嗎？這裏沒有記下先知說話的日期。[1][2][3][4][6][7][42]"
+        },
+        {
+          "ref": "32:15",
+          "question": "曠野要變成甚麼樣子？",
+          "phrases": [
+            "變為**果園**",
+            "變為**田園**",
+            "變為**肥田**"
+          ],
+          "explanation": "כַּרְמֶל（karmel）可以指可耕種的沃土，也可以指園地。先前讓人捶胸的有田地，有葡萄樹。三個譯法有的叫人想起果子，有的叫人想起生長果子的土地。二十九章 17 節也有田園看似樹林，這一次第 15 節的起點更是曠野。下一節還有公義在這片地上住下來。[1][2][3][4][6][7][9][15][50]"
+        },
+        {
+          "ref": "32:18",
+          "question": "安歇的地方有甚麼好？",
+          "phrases": [
+            "**安逸**的歇息之地",
+            "**寧靜**的安歇之地",
+            "**不受騷擾**的安息之處"
+          ],
+          "explanation": "標準保留第 9、11 節那個「安逸」，和修寫出寧靜，新譯再讓人想到沒有人來打擾。在第 7 節，貧窮人說出公理，卻遭人蓄意陷害。對這樣的人，終於能安穩度日，會是多大的好消息！[1][2][3][4][7][10][38][56]"
+        },
+        {
+          "ref": "32:19",
+          "question": "冰雹降在哪裏？",
+          "phrases": [
+            "**冰雹**降下擊倒森林",
+            "雖有**冰雹**擊倒樹林",
+            "在**敵人的國土中**"
+          ],
+          "explanation": "希伯來文寫「那樹林」和「那城」。十章 16–19 節曾用樹林說亞述的榮耀，新譯在這裏把敵人的國土讀進去。若回看本章第 13、14 節，也有理由想到那座被撇下的歡樂城。標準、和修都沒有替這座城指明歸屬。[1][2][3][4][6][7][8][9][21]"
+        }
+      ],
+      "passage": "以賽亞書 32",
+      "focus": [
+        "32:2",
+        "32:5",
+        "32:8",
+        "32:10",
+        "32:15",
+        "32:18",
+        "32:19"
+      ],
+      "images": [
+        [
+          "isaiah-harvest.jpg",
+          "一幅有些殘缺的收割圖，左邊的人彎腰靠着一隻大籃，右邊有人伸手攏起穀稈。",
+          "收割穀物。原畫在埃及底比斯 Tjay 墓，約主前 1550 至 1479 年。圖為近代紙本摹畫。",
+          "Nina de Garis Davies · The Met · 30.4.126 · Rogers Fund, 1930 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/544555",
+          "從右邊那雙手看到左邊那隻大籃，想想收成的日子，田裏要有多少雙手一起忙。這是埃及的穀物收割圖，比以賽亞早得多，不能照它來描繪猶大人摘葡萄。回到第 10 節，若收割的日子沒有來，平日忙着裝滿這隻籃子的人，那天會怎樣過？[2][3][42][43][62][63][64][65]"
+        ]
+      ],
+      "devotionalLength": 261,
+      "themes": [
+        "公義的王",
+        "領袖與磐石",
+        "水與公理",
+        "安逸和安居",
+        "靈從高處澆灌",
+        "公平居住"
+      ],
+      "history": [
+        "收成落空和全城荒涼。The Met 30.4.126 底比斯墓中收穀圖，Nina de Garis Davies 近代紙本摹畫。"
+      ],
+      "arguments": [
+        "磐石與領袖換序。眼耳與舌頭，口渴的人和高尚的名聲。",
+        "9–11、17–18 兩組稱呼逆序，兩次安逸指向不同。公平公義先住，才有百姓住下。"
+      ],
+      "connections": [
+        "賽 5 園主，9、11 王的身分，28 避難所，30 平靜安穩，31 磐石，33 錫安，44 澆灌，詩 72 困苦人的呼求。"
+      ],
+      "debates": [
+        "2 節一人或個個，5 節君子在哪一行，12 節捶胸和田地，15 節風、靈或活力，19 節樹林、冰雹和城。"
+      ],
+      "applications": [
+        "星期日的洗衣機與夜班後的睡眠。"
+      ],
+      "studyFocus": "由無慮和安逸到安穩和安歇，重讀 6、16–18，安居是否也包括口渴的人。",
+      "meditation": "從 5–8、13–14、17–18 回看水、名聲和誰享平安。回看分工，顧及常要補位的人有否時間休息。",
+      "faith": "王未具名，區別基督信仰的盼望與先知措辭。失收的責任不推給婦女，口吃和欺騙不可相提並論。",
+      "range": "32"
     }
   },
   "canonical": {
