@@ -275464,6 +275464,510 @@
       "meditation": "預備好的答話、當聽的指引。",
       "faith": "赦免與悔改並存，承認失去的機會。",
       "range": "48"
+    },
+    "10959": {
+      "id": 10959,
+      "book": "以賽亞書",
+      "day": 972,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מִשְׁפָּטִי",
+          "mišpāṭî",
+          "我應得的公道",
+          "賽 49:4",
+          "「我的」接在「公理」後面。42:1 的僕人把公理傳給萬邦，這裏他把自己的事交給耶和華。40:27 的以色列曾用同一個詞，懷疑神不理會自己的冤屈。僕人也說出了失望，卻把自己的案子留在神那裏。[2][4][8][10][11]"
+        ],
+        [
+          "חַקֹּתִיךְ",
+          "ḥaqqōṯîḵ",
+          "我刻下了你",
+          "賽 49:16",
+          "動詞末尾帶一個陰性單數的「你」，指向錫安。有人理解為刻上她的名字，有人從下一行看出刻着的是城的輪廓。詩句沒有交代圖案，只讓我們看見一雙手，和一直放在眼前的城牆。[2][4][5][6][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 49",
+          "https://www.bible.com/zh-TW/bible/312/ISA.49.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 49",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.49.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 49",
+          "https://www.bible.com/zh-TW/bible/40/ISA.49.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 賽 49:1–6、14–17，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "原文底本"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 49，僕人與錫安、5、16、24–26 節",
+          "https://biblehub.com/commentaries/cambridge/isaiah/49.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 49，3–5、16 節的註釋及代詞",
+          "https://www.biblegateway.com/passage/?search=Isaiah+49&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 49:1–13、49:14–50:3，僕人與得安慰的百姓",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מִשְׁפָּט，當得的公道（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4941.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חקק，銘刻（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2710.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 40:27–31",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.40.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 42:1–4、18–20",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.42.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜徒 13:44–49",
+          "https://www.bible.com/zh-TW/bible/2625/ACT.13.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Arrowhead，1977.234.22，材質、年代及圖像",
+          "https://www.metmuseum.org/art/collection/search/326253",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 326253，圖像及公有領域資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/326253",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "49:4",
+          "question": "僕人把公道交在誰手裏？",
+          "phrases": [
+            "我應得的公正**在耶和華那裡**",
+            "耶和華誠然**以公平待我**",
+            "我當得的公理是**在耶和華那裡**"
+          ],
+          "explanation": "標準譯本和新譯本讓兩行都停在「那裡」，公道與酬報有同一個託付之處。和修把這份信任說成耶和華會怎樣待他。三譯都沒有說他已看見勞苦的成果。[1][2][3][6]"
+        },
+        {
+          "ref": "49:16",
+          "question": "刻在掌上的，三譯寫了甚麼？",
+          "phrases": [
+            "我已經把**你**刻在我的手掌上",
+            "我將**你**銘刻在我掌上",
+            "我已經把**你**刻在我的掌上"
+          ],
+          "explanation": "三譯都把「你」直接放在掌上。接着把這句念給第 14 節的錫安聽，她說「忘記了我」，上主答她，祂一直看見的正是她。[1][2][3][4]"
+        }
+      ],
+      "passage": "以賽亞書 49",
+      "focus": [
+        "49:4",
+        "49:16"
+      ],
+      "images": [
+        [
+          "isaiah-972-326253.jpg",
+          "深灰色鐵箭頭尖端朝上，兩邊向下張開，表面粗糙。",
+          "以東鐵箭頭｜約主前八至七世紀",
+          "The Met · 1977.234.22 · Purchase, H. Dunscombe Colt Gift, 1977 · CC0",
+          "https://www.metmuseum.org/art/collection/search/326253",
+          "第 2 節從鋒利寫到收藏。對着這小小的尖端，試想一支準備妥當的箭，藏在袋中時可以看見多少。出處與經文沒有直接聯繫，鐵鏃也不能告訴我們僕人所說的箭用甚麼材料。[13][14][15]"
+        ]
+      ],
+      "devotionalLength": 269,
+      "themes": [
+        "僕人與差遣",
+        "錫安與安慰",
+        "萬邦之光"
+      ],
+      "history": [
+        "以東鐵箭頭與藏箭",
+        "被擄與歸程"
+      ],
+      "arguments": [
+        "僕人的公道",
+        "失望的陳述",
+        "天地與城的聲音"
+      ],
+      "connections": [
+        "賽 40、42",
+        "徒 13"
+      ],
+      "debates": [
+        "49:5 書寫與誦讀",
+        "16 節人稱",
+        "僕人代表誰"
+      ],
+      "applications": [
+        "為歡喜與失落各留一行"
+      ],
+      "studyFocus": "僕人名為以色列又召聚以色列，回到海島。",
+      "meditation": "4 節公道及 13–16 節兩聲音。",
+      "faith": "基督成就使命，區別使者傳遞與救恩源頭。",
+      "range": "49"
+    },
+    "10960": {
+      "id": 10960,
+      "book": "以賽亞書",
+      "day": 973,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "לְשׁוֹן לִמּוּדִים",
+          "ləšôn limmûḏîm",
+          "受教者的舌頭",
+          "賽 50:4",
+          "後一個詞是複數，指一群受教的人。僕人說自己有像他們那樣的舌頭。同一節末又出現這個詞，前面加了「像」。聽起來彷彿有人問，受教的人要學會怎樣說話？僕人請我們也看看這群人怎樣聽。[1][2][4][8]"
+        ],
+        [
+          "קָרוֹב מַצְדִּיקִי",
+          "qārôḇ maṣdîqî",
+          "稱我為義的在近處",
+          "賽 50:8",
+          "表示「近」的字放在前頭。後面的分詞指那位判我有理的，末尾的「我」是得着這個裁決的人。第 9 節有反過來的「定我有罪」。先聽見誰在近處，就明白僕人為何敢請控告的人也走近。[2][4][6][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 50",
+          "https://www.bible.com/zh-TW/bible/312/ISA.50.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 50",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.50.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 50",
+          "https://www.bible.com/zh-TW/bible/40/ISA.50.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 賽 50:4–11，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "原文底本"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 50，休書、受教與第 11 節火把",
+          "https://biblehub.com/commentaries/cambridge/isaiah/50.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 50，4、8、10–11 節譯註",
+          "https://www.biblegateway.com/passage/?search=Isaiah+50&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 50:1–3、50:4–9、50:10–51:8",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，לִמּוּד，受教的（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3928.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צדק，使役式，宣告為義（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6663.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 49:14–26",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.49.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 24:1–4，休書",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅 8:31–39",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Scribe's Palette and Brushes，14.1.393a–d，材質、年代及圖像",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544302，圖像及公有領域資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544302",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "50:4",
+          "question": "受過訓練，為了甚麼？",
+          "phrases": [
+            "**訓練有素**的舌頭",
+            "**受教者**的舌頭",
+            "一個**受教者**的舌頭"
+          ],
+          "explanation": "標準譯本先寫訓練的成果，到下半節才提門徒。和修和新譯本兩次都提受教者。接着那個罕見動詞怎樣翻譯有爭議，三譯都採用「扶助」。舌頭學得好不好，關乎疲乏的人能從他口中得到甚麼。[1][2][3][5][8]"
+        },
+        {
+          "ref": "50:10",
+          "question": "走在黑暗裏的是誰？",
+          "phrases": [
+            "**誰是**行在黑暗中、沒有亮光的呢",
+            "**卻**行在黑暗中，沒有亮光的",
+            "**誰是**行在黑暗中，沒有亮光的呢"
+          ],
+          "explanation": "原文開首有「誰」，下半以關係詞承接。標準譯本和新譯本用兩個問句，留給聽眾辨認自己。和修用一個「卻」把兩幅光景放在同一人身上。正聽從僕人話語的人，也可能一時看不見亮光。[1][2][3][4][6]"
+        }
+      ],
+      "passage": "以賽亞書 50",
+      "focus": [
+        "50:4",
+        "50:10"
+      ],
+      "images": [
+        [
+          "isaiah-973-544302.jpg",
+          "長形木製調色板上有兩個墨槽，旁邊排放幾支蘆葦筆。",
+          "書吏用的調色板與蘆葦筆｜埃及，主前 664–332 年",
+          "The Met · 14.1.393a–d · Rogers Fund, 1914 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "看清楚寫一份文件需要甚麼，再想想上主為何請人拿出一份寫下來的證明。這套器物屬於埃及，沒有留下詩中所說的休書，也不能確定猶大人用哪種筆寫它。[13][14][15]"
+        ]
+      ],
+      "devotionalLength": 261,
+      "themes": [
+        "受教與扶助",
+        "伸冤與信靠"
+      ],
+      "history": [
+        "休書與債主",
+        "埃及書寫器具"
+      ],
+      "arguments": [
+        "沒有回應到清晨聆聽",
+        "兩次幫助",
+        "受辱不等於被定罪"
+      ],
+      "connections": [
+        "申 24",
+        "賽 49",
+        "羅 8"
+      ],
+      "debates": [
+        "休書比喻",
+        "第 10 節斷句",
+        "火把兩解"
+      ],
+      "applications": [
+        "修改探病卡的慰語"
+      ],
+      "studyFocus": "僕人不掩面又不抱愧，控告與定罪。",
+      "meditation": "4 節受教及 7–10 節黑暗中的依靠。",
+      "faith": "不要求受傷者容忍暴力。羅 8 以基督的死與復活為確據。",
+      "range": "50"
+    },
+    "10961": {
+      "id": 10961,
+      "book": "以賽亞書",
+      "day": 974,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "עוּרִי עוּרִי",
+          "ʿûrî ʿûrî",
+          "醒來，醒來",
+          "賽 51:9",
+          "這兩聲都是陰性單數的命令，配合希伯來文裏的陰性名詞「膀臂」。本節還有第三聲，這次請祂像古時一樣醒來。禱告的人催促上主行動，並沒有向我們報告神真的睡着了。[2][4][6][8]"
+        ],
+        [
+          "הִתְעוֹרְרִי הִתְעוֹרְרִי",
+          "hiṯʿôrərî hiṯʿôrərî",
+          "喚醒自己，喚醒自己",
+          "賽 51:17",
+          "同一個字根，這裏的動詞形式多了一層催促對方振作起來的意思。和修把兩處都譯為「興起」，讀來像一聲呼喚從海邊傳回城裏。再看後面那個新加的動詞「站起來」，才知道這回輪到誰要動身。[1][2][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 51",
+          "https://www.bible.com/zh-TW/bible/312/ISA.51.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 51",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.51.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 51",
+          "https://www.bible.com/zh-TW/bible/40/ISA.51.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 賽 51:1、4、7、9、17、22–23，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "原文底本"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 51，1–3、9–11 以及耶路撒冷的杯",
+          "https://biblehub.com/commentaries/cambridge/isaiah/51.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 51，9–10、16、17–23 節譯註",
+          "https://www.biblegateway.com/passage/?search=Isaiah+51&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 51:1–8，聽與亞伯拉罕蒙召",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עור，醒來及喚醒自己（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5782.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜創 12:1–3，亞伯蘭蒙召",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 30:1–7，埃及與拉哈伯",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.30.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 14:21–25，海中的路",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.14.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 35:8–10，錫安的歌聲",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.35.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Silver stemless cup，08.258.52，材質、年代及圖像",
+          "https://www.metmuseum.org/art/collection/search/248124",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 248124，圖像及公有領域資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/248124",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "51:9",
+          "question": "向上主的膀臂發出怎樣的呼喚？",
+          "phrases": [
+            "**醒來，醒來**，以力量為衣",
+            "**興起，興起**！以能力為衣穿上",
+            "**醒來吧！醒來吧！**穿上能力吧"
+          ],
+          "explanation": "標準譯本和新譯本讓人聽見叫醒的聲音，和修着重起來行動。要這膀臂穿上能力，是盼望它再做第 10 節所講的事。[1][2][3][6]"
+        },
+        {
+          "ref": "51:17",
+          "question": "向耶路撒冷又怎樣喊？",
+          "phrases": [
+            "**喚醒自己，喚醒自己**，站起來吧",
+            "**興起，興起**！站起來",
+            "**醒來！醒來！**站起來吧"
+          ],
+          "explanation": "標準譯本把詞形的變化譯了出來。三譯都把「站起來」放在重複的呼聲之後。第 18 節立即讓人看見，這城連站起來也需要攙扶。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以賽亞書 51",
+      "focus": [
+        "51:9",
+        "51:17"
+      ],
+      "images": [
+        [
+          "isaiah-974-248124.jpg",
+          "淺而闊的銀杯，腹部兩旁各有一個向外伸出的環耳。",
+          "無高腳的銀杯｜意大利南部希臘文化，主前四世紀末",
+          "The Met · 08.258.52 · Rogers Fund, 1908 · CC0",
+          "https://www.metmuseum.org/art/collection/search/248124",
+          "看一看杯旁兩個可以提起的把手，再找出經文裏杯子三度提到的手。這件銀器來自另一地域，只供觀察拿杯的動作，詩裏沒有說杯子的形狀和材質。[13][14][15]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "公義與安慰",
+        "審判的界線",
+        "救贖"
+      ],
+      "history": [
+        "海獸詩歌圖像與出埃及",
+        "銀杯"
+      ],
+      "arguments": [
+        "三次請聽",
+        "兩聲呼喚",
+        "杯與街道"
+      ],
+      "connections": [
+        "創 12",
+        "出 14",
+        "賽 30、35"
+      ],
+      "debates": [
+        "拉哈伯與海的詩歌形象",
+        "喚醒與命令"
+      ],
+      "applications": [
+        "照顧一家人也顧念照顧者"
+      ],
+      "studyFocus": "同一杯在誰手中，站起與屈身。",
+      "meditation": "三次聆聽及 17、23 節命令。",
+      "faith": "神的審判絕不授權人欺壓受苦者。",
+      "range": "51"
     }
   },
   "canonical": {
