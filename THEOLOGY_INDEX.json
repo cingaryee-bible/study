@@ -275135,6 +275135,335 @@
       "meditation": "受膏者和地極的邀請。",
       "faith": "不為帝國背書，不以災禍等同神行惡；辨基督道路。",
       "range": "45"
+    },
+    "30956": {
+      "id": 30956,
+      "book": "以賽亞書",
+      "day": 970,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אֲנִי אֶסְבֹּל",
+          "ʾănî ʾesbōl",
+          "我必背負",
+          "賽 46:4",
+          "動詞已經表明是第一人稱，前面還另有一個「我」。同一節裏，這動詞出現兩次。和修先譯「我仍扶持」，後譯「我必抱你」。對照第 1 節牲畜身上的重擔，便知道這雙臂承擔着甚麼。[2][4][15]"
+        ],
+        [
+          "אֵין מוֹשִׁיעֵךְ",
+          "ʾên môšîʿēḵ",
+          "沒有人拯救你",
+          "賽 47:15",
+          "否定存在的詞後面接一個主動分詞，末尾的「你」是陰性單數，仍然在對整座城說話。這句話把第 13 節「讓他們起來救你」的挑戰收了回來。[4][10][11][12][14]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 46",
+          "https://www.bible.com/zh-TW/bible/312/ISA.46.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 46",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.46.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 46",
+          "https://www.bible.com/zh-TW/bible/40/ISA.46.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本及逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 46，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/46.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 46，譯註及上下文",
+          "https://www.biblegateway.com/passage/?search=Isaiah+46&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 46–47",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Servant Grinding Grain，1979.403，實物與照片",
+          "https://www.metmuseum.org/art/collection/search/552233",
+          "館藏原頁"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "中文標準譯本｜以賽亞書 47",
+          "https://www.bible.com/zh-TW/bible/312/ISA.47.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 47",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.47.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 47",
+          "https://www.bible.com/zh-TW/bible/40/ISA.47.CNV",
+          "繁體經文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 47，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/47.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 47，譯註及上下文",
+          "https://www.biblegateway.com/passage/?search=Isaiah+47&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，סבל，負重（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5445.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 40:10–11，牧人與羊羔",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.40.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟示錄 18:7–11、15–17，為大城哀哭",
+          "https://www.bible.com/zh-TW/bible/2625/REV.18.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "46:4",
+          "question": "白髮蒼蒼時，還有誰在身旁？",
+          "phrases": [
+            "直到你們髮白，我仍然**扶持**你們",
+            "直到你們髮白，我仍**扶持**",
+            "直到你們髮白，我仍然**懷抱**你"
+          ],
+          "explanation": "「扶持」可用在步履不穩的人身上，「懷抱」又把人帶回上一節的嬰孩。整段話是給雅各家的，說的是一個民族漫長的一生。[1][2][3][5]"
+        },
+        {
+          "ref": "47:6",
+          "question": "重的是甚麼？",
+          "phrases": [
+            "把你的軛**重重地壓**在他們身上",
+            "你也加**極重的軛**",
+            "把你的軛，**重重壓**在老年人的身上"
+          ],
+          "explanation": "和修讓人看見軛有多重，另兩譯讓人看見是誰在用力壓。原文把「在老人身上」提到動詞之前，叫人先看見受壓的人。[4][10][11][12][14]"
+        }
+      ],
+      "passage": "以賽亞書 46–47",
+      "focus": [
+        "46:4",
+        "47:6"
+      ],
+      "images": [
+        [
+          "isaiah-970-552233.jpg",
+          "石雕保存了磨穀者的頭和肩膊，身體向前傾，兩臂殘缺。",
+          "磨穀的僕役｜埃及，約主前 2420–2323 年，彩繪石灰岩",
+          "The Met · 1979.403 · Purchase, Lila Acheson Wallace Gift, 1979 · CC0",
+          "https://www.metmuseum.org/art/collection/search/552233",
+          "留意頭和肩膊的角度，試想磨穀的人怎樣用力。賽 47:1–2 把剛從寶座下來的城寫成一個要磨麵的人。這件較早的埃及石雕幫助我們想像姿勢，沒有描繪巴比倫城破的經過。[8][9]"
+        ]
+      ],
+      "devotionalLength": 263,
+      "themes": [
+        "上主背負",
+        "帝國問責"
+      ],
+      "history": [
+        "巴比倫彼勒尼波",
+        "埃及磨穀模型"
+      ],
+      "arguments": [
+        "兩次無人救",
+        "兩處老人",
+        "兩種末後"
+      ],
+      "connections": [
+        "賽40、啟18"
+      ],
+      "debates": [
+        "47:15商人或占星者"
+      ],
+      "applications": [
+        "同行步伐"
+      ],
+      "studyFocus": "王后的永遠與加給老人的軛。",
+      "meditation": "上主的力量、年老的承諾。",
+      "faith": "民族性的應許與個人照料分層，羞辱意象不可據為傷人理由。",
+      "range": "46、47"
+    },
+    "10958": {
+      "id": 10958,
+      "book": "以賽亞書",
+      "day": 971,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "בְּחַרְתִּיךָ",
+          "bəḥartîḵā",
+          "我揀選了你",
+          "賽 48:10",
+          "按馬所拉文本，第一人稱的動詞後面帶着單數的「你」，跟上半句「我熬煉你」相對。新譯保留了這個動詞的常用意思。下方另有「試煉」的讀法，牽涉一個字母的分別。[3][4][6][10]"
+        ],
+        [
+          "לוּא הִקְשַׁבְתָּ",
+          "lûʾ hiqšaḇtā",
+          "要是你留心聽了就好了",
+          "賽 48:18",
+          "表示願望的詞接着第二人稱完成式。這裏回望一件當時可以做、卻沒有做的事。上主在指路的時候，還為人錯過的平安嘆息。[1][2][4][5][6]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 48",
+          "https://www.bible.com/zh-TW/bible/312/ISA.48.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 48",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.48.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 48",
+          "https://www.bible.com/zh-TW/bible/40/ISA.48.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本及逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 48，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/48.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 48，譯註及上下文",
+          "https://www.biblegateway.com/passage/?search=Isaiah+48&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 48",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cuneiform cylinder: inscription of Nebuchadnezzar II describing restorations at Babylon，86.11.282，實物與照片",
+          "https://www.metmuseum.org/art/collection/search/321906",
+          "館藏原頁"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בחר，揀選（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/977.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שלום，平安（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7965.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜出埃及記 17:1–7，磐石出水",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.17.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 46:3–4、8–13，從母腹到白髮",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.46.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "48:10",
+          "question": "在爐裏，上主做了甚麼？",
+          "phrases": [
+            "在苦難的熔爐中**試煉**你",
+            "在苦難的火爐中，我**試煉**你",
+            "在苦難的爐中，我**揀選了**你"
+          ],
+          "explanation": "中標、和修把爐火的意象延續到後面的動詞。新譯則讓人聽見上主仍要這群人作祂的子民。兩種讀法都在第 9 節「不將你剪除」之後。[1][2][3][6]"
+        },
+        {
+          "ref": "48:18",
+          "question": "這聲嘆息說到何時？",
+          "phrases": [
+            "但願你**一向**聽從我的命令",
+            "**甚願**你聽從我的命令",
+            "但願你**一向都**留心聽從我的命令"
+          ],
+          "explanation": "和修的「甚願」讓願望的懇切顯出來。另兩譯加上「一向」，幫助人聽出上主回望着一段已走過的路。[1][2][3][5]"
+        }
+      ],
+      "passage": "以賽亞書 48",
+      "focus": [
+        "48:10",
+        "48:18"
+      ],
+      "images": [
+        [
+          "isaiah-971-321906.jpg",
+          "泥柱外圍分欄刻着密密的楔形文字，頂端有些破損。",
+          "尼布甲尼撒二世記述巴比倫修復工程的泥柱｜約主前 604–562 年",
+          "The Met · 86.11.282 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321906",
+          "大城的君王有辦法把修建的事記在泥土上，保存至今。第 20 節，另一件關於巴比倫的事交給誰傳開？這是王室銘文，沒有記載雅各家離開的經過。[8][9]"
+        ]
+      ],
+      "devotionalLength": 267,
+      "themes": [
+        "聽命與平安",
+        "救贖"
+      ],
+      "history": [
+        "巴比倫工程銘文",
+        "死海古卷"
+      ],
+      "arguments": [
+        "兩句免得你說",
+        "兩次平安",
+        "磐石水"
+      ],
+      "connections": [
+        "賽46、出17"
+      ],
+      "debates": [
+        "48:10揀選或試煉",
+        "16節受差者"
+      ],
+      "applications": [
+        "聽完再答"
+      ],
+      "studyFocus": "喝過水仍要回應引路者。",
+      "meditation": "預備好的答話、當聽的指引。",
+      "faith": "赦免與悔改並存，承認失去的機會。",
+      "range": "48"
     }
   },
   "canonical": {

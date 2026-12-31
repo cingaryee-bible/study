@@ -633,6 +633,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ cradlecat:{name:"從安慰百姓到走出巴比倫",ids:[10950,10951,10952,10953,10954,10955,30956,10958]},
  watchcat:{name:"聽見警告以後",ids:[10897,10904,10905,10909,10913,10915,10936]},
  windowcat:{name:"在王宮裏事奉誰",ids:[10916,10917,10918,10919,10920,10921,10922]},
  singer:{name:'從有福的人到受造世界的讚美',ids:[20073,10073,10074,10075,10076,10077,10078,10079]},
@@ -1887,7 +1888,17 @@ registerStudyExtras([
   "竿身分六段，提醒讀者每肘還加一掌。麻繩盤法、顏色和水滴屬插畫想像，照片只幫我們認出刻度，插畫不按實物比例。",
   [["中文標準譯本 · 結 40","https://www.bible.com/zh-TW/bible/312/EZK.40.CSBT"],["和合本修訂版．神版 · 結 40","https://www.bible.com/zh-TW/bible/2625/EZK.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 40","https://www.bible.com/zh-TW/bible/40/EZK.40.CNV"],["中文標準譯本 · 結 47","https://www.bible.com/zh-TW/bible/312/EZK.47.CSBT"],["和合本修訂版．神版 · 結 47","https://www.bible.com/zh-TW/bible/2625/EZK.47.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 47","https://www.bible.com/zh-TW/bible/40/EZK.47.CNV"],["OSHB · 結 40:3–5、47:3–5","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml"],["BDB · פְּתִיל，線、繩","https://biblehub.com/hebrew/6616.htm"],["BDB · קַו，量繩","https://biblehub.com/hebrew/6957.htm"],["Davidson · 結 40:3–5，繩與竿","https://biblehub.com/commentaries/cambridge/ezekiel/40.htm"],["Davidson · 結 47:3–5，四次丈量","https://biblehub.com/commentaries/cambridge/ezekiel/47.htm"],["The Met · 41.160.102","https://www.metmuseum.org/art/collection/search/551184"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.cradlecat="暖棕色緬甸貓穿橙紅長衣，雙爪攏起薄荷綠條紋背巾，懷裏睡着一隻白色小貓。"
+exhibits.isaCarry=["isaiah-embrace.jpg","抱着幼兒的坐姿女像｜塞浦路斯，約主前 600–480 年，陶製。留意成人的手臂如何承托孩子。這是另一地方的塑像，只借抱姿來讀比喻，不能據此辨認兩人的身分。","The Met · 74.51.1716 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0","https://www.metmuseum.org/art/collection/search/241271"]
+registerStudyExtras([
+ ["cradlecat","懷抱旅伴",[10950,30956],"isaCarry","以賽亞書 40:10–11","ISA/40","抱在懷裏的是誰？",
+  "第 40 章裏，同一個牧人怎樣照顧兩種步速的羊？到第 46 章，被抱起的又有多大年紀？",
+  "牧人把羔羊抱起來，卻慢慢領着哺乳的母羊走。說他「要抱」的 יִשָּׂא（yiśśāʾ），到了 46:4 變成 אֶשָּׂא（ʾeśśāʾ），是上主親口說「我要背」。這回聽話的是雅各家。從母腹到白髮，一個民族走過的漫長歲月，濃縮在一個人逐漸老去的身體裏。",
+  "再讀 40:10。那裏的膀臂有甚麼權力？到了下一節，哪一隻羊會感受到那膀臂的力量？",
+  "小貓蜷在胸前，取意於羔羊被抱起的姿勢。背巾、衣服及小貓睡着的神情都是想像。",
+  [["中文標準譯本 · 賽 40","https://www.bible.com/zh-TW/bible/312/ISA.40.CSBT"],["和合本修訂版．神版 · 賽 40","https://www.bible.com/zh-TW/bible/2625/ISA.40.RCUV"],["新譯本 · 賽 40","https://www.bible.com/zh-TW/bible/40/ISA.40.CNV"],["中文標準譯本 · 賽 46","https://www.bible.com/zh-TW/bible/312/ISA.46.CSBT"],["和合本修訂版．神版 · 賽 46","https://www.bible.com/zh-TW/bible/2625/ISA.46.RCUV"],["新譯本 · 賽 46","https://www.bible.com/zh-TW/bible/40/ISA.46.CNV"],["OSHB · 賽 40:11、46:3–4","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · נשא，提起、背負","https://biblehub.com/hebrew/5375.htm"],["J. Skinner · 賽 40:10–11，牧人","https://biblehub.com/commentaries/cambridge/isaiah/40.htm"],["J. Skinner · 賽 46:3–4，從出生到老年","https://biblehub.com/commentaries/cambridge/isaiah/46.htm"],["The Met · 74.51.1716","https://www.metmuseum.org/art/collection/search/241271"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -1958,6 +1969,7 @@ function knowledge(i,j=0,present=modal){
   windowcat:["但以理書 6:7–11","DAN/6"],
   watchcat:["以西結書 33:1–9","EZK/33"],
   reedline:["以西結書 47:3–5","EZK/47"],
+  cradlecat:["以賽亞書 46:3–4","ISA/46"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2040,6 +2052,7 @@ function trailCompanion(l){
  if(l.book==='耶利米書'&&got(companionIds.seasoncat))return companionIds.seasoncat
  if(l.book==='但以理書'&&got(companionIds.windowcat))return companionIds.windowcat
  if(l.book==='以西結書'&&got(companionIds.watchcat))return companionIds.watchcat
+ if(l.book==='以賽亞書'&&l.segment===63&&got(companionIds.cradlecat))return companionIds.cradlecat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
