@@ -281794,6 +281794,343 @@
       "meditation": "記念詩班的人與新手",
       "faith": "不保證收成，不把省長寫作登基",
       "range": "2"
+    },
+    "10997": {
+      "id": 10997,
+      "book": "以斯拉記",
+      "day": 1007,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הֵכִין לְבָבוֹ",
+          "hēḵîn ləḇāḇô",
+          "他定下自己的心",
+          "拉 7:10",
+          "希伯來文的動詞有使之堅定、預備好的意思。以斯拉把自己的心定在哪裏？下面一連三個帶 לְ 的動詞，指向查考、實行和教導。讀到「教導」以前，還有一個不能跳過的「實行」。[1][2][3][4][7][8]"
+        ],
+        [
+          "דִּי בִידָךְ",
+          "dî ḇîḏāḵ",
+          "在你手中的",
+          "拉 7:14、25",
+          "兩次都是亞蘭文，關係詞 דִּי 連着「在你手中」，向以斯拉一個人說。和修第一處留下「手中」，第二處把「在你手中的智慧」說成神「賜你的智慧」。新譯本兩處都有「手中」，標準譯本則分別用交託和賜予。[1][2][3][4][5]",
+          "王把同一句話說了兩次。視察地方需要律法，委任審判官也需要智慧。若只注意前後寫着神的手幫助他，就容易漏看中間兩次說到神把甚麼交在人的手上。[2][4][5][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記 7",
+          "https://www.bible.com/zh-TW/bible/312/EZR.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 7",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.7.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 7",
+          "https://www.bible.com/zh-TW/bible/40/EZR.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 拉 7 的希伯來文與 12–26 節亞蘭文，尤其 14、25 節，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 7，6–10、14、25–28 節，年序、在你手中與人稱轉換",
+          "https://biblehub.com/commentaries/cambridge/ezra/7.htm",
+          "研經註釋"
+        ],
+        [
+          "Russell Meek｜Ezra（The Gospel Coalition Bible Commentary），7:1–28，以斯拉的家系、使命與王諭",
+          "https://www.thegospelcoalition.org/commentary/ezra/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כון，使心堅定（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3559.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דרש，尋求、查考（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1875.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，亞蘭文 דת，法令與律法（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1882.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 119:33–36",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.119.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 6:14–22",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜該 2:18–23",
+          "https://www.bible.com/zh-TW/bible/2625/HAG.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "USCCB｜The Book of Ezra，導論、回憶錄及波斯王年表",
+          "https://bible.usccb.org/bible/ezra/0",
+          "研究導讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 8:5–8",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Scribe's Palette and Brushes，14.1.393a–d，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544302，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544302",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:10",
+          "question": "以斯拉怎樣學習？",
+          "phrases": [
+            "研讀並**遵行**",
+            "考究**遵行**",
+            "研究耶和華的律法，並且**遵行**"
+          ],
+          "explanation": "標準譯本和新譯本都有連接的「並」，和修把兩個動作緊緊放在一起。三譯到了教導人以前，都先說到自己要去行。[1][2][3][4]"
+        },
+        {
+          "ref": "7:25",
+          "question": "「明白律法」指獲委任的人，還是受治理的人？",
+          "phrases": [
+            "指派那些**明白你神的法令的人**作司法官",
+            "指派所有**明白你神律法的人**作官長",
+            "治理在河西那邊所有**明白你神的律法的人民**"
+          ],
+          "explanation": "原句說完河西的百姓，才有「所有認識你神律法的人」。新譯本保留這個次序，把他們看作受治理的一群。和修和標準譯本把資格放在受委任者身上。三譯接着都有教導的吩咐，不明白的人也出現在王的考慮中。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以斯拉記 7",
+      "focus": [
+        "7:10",
+        "7:25"
+      ],
+      "images": [
+        [
+          "ezra-1007-544302.jpg",
+          "木板上有深色的凹位，幾枝蘆葦筆分開排列在旁。",
+          "書吏調色板和筆｜埃及底比斯，約主前 664–332 年，木、墨、蘆葦",
+          "The Met · 14.1.393a–d · Rogers Fund, 1914 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "看文士手邊實際能拿起的工具。王還說起兩樣「在你手中」的事物，其中一樣是智慧。這套用品來自埃及，與以斯拉本人沒有已知關係。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 260,
+      "themes": [
+        "神的手與託付",
+        "查考遵行教導"
+      ],
+      "history": [
+        "文士祭司、帝王委任與治理"
+      ],
+      "arguments": [
+        "神手扶持",
+        "手中律法與智慧",
+        "從你到你們"
+      ],
+      "connections": [
+        "拉 6",
+        "該 2",
+        "詩 119",
+        "尼 8"
+      ],
+      "debates": [
+        "治理誰或委任誰",
+        "敘事轉入第一人稱"
+      ],
+      "applications": [
+        "先實行再講解"
+      ],
+      "studyFocus": "7:10 與 25、28，個人心志成為共同教導。",
+      "meditation": "三動作和召集同行。",
+      "faith": "不把帝王所施的刑罰移作教會教學權力。",
+      "range": "7"
+    },
+    "10998": {
+      "id": 10998,
+      "book": "以斯拉記",
+      "day": 1008,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "דֶּרֶךְ יְשָׁרָה",
+          "dereḵ yəšārâ",
+          "平直的路",
+          "拉 8:21",
+          "「平直」在這裏用陰性單數，形容所求的路。以斯拉接着談的，是路上有仇敵。把「平坦」聽成可以平安走過的路，就能聽出他為孩子所求的是甚麼。[1][2][3][4][7]"
+        ],
+        [
+          "בְּמִסְפָּר בְּמִשְׁקָל",
+          "bəmispar bəmišqāl",
+          "按數目，按重量",
+          "拉 8:34",
+          "兩個名詞前面都加上 בְּ，說明核對的兩個準則。和修把名詞譯成兩個動作「點過秤過」。讀到下半句，還要留意經文特別說明寫下的是重量。[1][2][3][4][5][8][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記 8",
+          "https://www.bible.com/zh-TW/bible/312/EZR.8.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 8",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.8.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 8",
+          "https://www.bible.com/zh-TW/bible/40/EZR.8.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 拉 8:21–34，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 8，15–24、27–35 節，孩子、祭司與利未人、點算",
+          "https://biblehub.com/commentaries/cambridge/ezra/8.htm",
+          "研經註釋"
+        ],
+        [
+          "Russell Meek｜Ezra（The Gospel Coalition Bible Commentary），8:1–36，缺席者、禁食、途中危險與獻祭",
+          "https://www.thegospelcoalition.org/commentary/ezra/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ישר，路的平直（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3477.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מספר，數目（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4557.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，משקל，重量（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4948.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜尼 2:7–9",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 6:16–18",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Inscribed weight，74.51.4426，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/321504",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 321504，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321504",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:21",
+          "question": "哪一譯讓你想到一家大小？",
+          "phrases": [
+            "我們和我們的**家屬**",
+            "我們和我們的**孩子**",
+            "自己和我們的**孩子**"
+          ],
+          "explanation": "標準譯本用「家屬」，範圍讀來較廣。和修和新譯本把當中年幼的成員寫得很清楚。再看三譯接着怎樣說到財物。這一句禱告要涵蓋的人和物，比頭十四節列出的多。[1][2][3][4][5]"
+        },
+        {
+          "ref": "8:24",
+          "question": "示利比在十二人之內嗎？",
+          "phrases": [
+            "十二個人，**就是**示利比",
+            "十二位祭司長，**就是**示利比",
+            "十二人，**以及**示利比"
+          ],
+          "explanation": "一個「以及」，多讀出一組十二人。希伯來文在示利比名字前有一個難解的 לְ。若把示利比和哈沙比雅看成第 18、19 節的利未人，另列一組就很自然。也可能是同名的祭司。人數有不同理解，第 30 節卻說得很清楚，祭司和利未人一同接收。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以斯拉記 8",
+      "focus": [
+        "8:21",
+        "8:24"
+      ],
+      "images": [
+        [
+          "ezra-1008-321504.jpg",
+          "深綠色石製砝碼，中央較粗，兩端收窄，表面刻有文字。",
+          "有銘文的砝碼｜巴比倫文化，約主前九至八世紀，長石",
+          "The Met · 74.51.4426 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321504",
+          "館方把地區列為塞浦路斯或美索不達米亞。拿一件有固定重量的東西作比較，才有辦法在兩處過秤。這件砝碼年代早於以斯拉，不能用它推算清單上每一件器皿的重量。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 276,
+      "themes": [
+        "上路與看守託付"
+      ],
+      "history": [
+        "男丁家譜、利未人與殿役、過秤存記"
+      ],
+      "arguments": [
+        "兩次三天",
+        "從人數到禱告",
+        "兩地點交"
+      ],
+      "connections": [
+        "尼 2",
+        "拉 6"
+      ],
+      "debates": [
+        "8:24 兩組或一組",
+        "護送與信心"
+      ],
+      "applications": [
+        "為同行孩子留位"
+      ],
+      "studyFocus": "8:26、33 誰接收，誰見證。",
+      "meditation": "河邊為孩子祈求。",
+      "faith": "不以拒絕保護衡量信心。",
+      "range": "8"
     }
   },
   "canonical": {
