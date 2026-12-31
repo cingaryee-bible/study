@@ -255646,6 +255646,508 @@
       "meditation": "3 赦免、19 和 25 保護與進諫。",
       "faith": "人手寫成與神所託付並存，不把重寫等同現存抄本。",
       "range": "36"
+    },
+    "10873": {
+      "id": 10873,
+      "book": "耶利米書",
+      "day": 886,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַיֵּעָלוּ … וְהַעֲלִיתָ",
+          "wayyēʿālû … wəhaʿălîṯā",
+          "他們撤離……你要帶上來",
+          "耶 37:5，38:10",
+          "同一動詞 עלה。前者是 Niphal 敘事式複數，用於圍城軍隊拔營離去。後者是 Hiphil 使役式，王吩咐一個人把另一個人帶上來。兩次都像解了圍，先知和城卻都還沒有脫離危險。[20][7][8]"
+        ],
+        [
+          "יוּכַל … וְיָכְלוּ",
+          "yûḵal … wəyāḵəlû",
+          "能……他們勝過了",
+          "耶 38:5、22",
+          "יכל 的基本式。先是王用第三人稱單數未完成式說自己無能為力，後來在婦女的話裏，換成第三人稱複數完成式。誰勝過了王？[21][7][8]"
+        ],
+        [
+          "וַיִּמְשְׁכוּ",
+          "wayyimšəḵû",
+          "他們拉",
+          "耶 38:13",
+          "基本式敘事未完成式，第三人稱陽性複數。第 12 節是以伯‧米勒一個人說話，到用繩索拉人，動詞轉成複數。[22][7][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本・繁體｜耶利米書 37，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.37.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 37，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 37，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.37.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本・繁體｜耶利米書 38，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.38.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 38，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 38，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.38.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 37、38，希伯來文底本及形態標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，核對人稱、詞幹及語法",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Jeremiah 37，5、12、16 節，撤兵、分產的罕見用法與監牢",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2037&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "NET Bible｜Jeremiah 38，1、7、10–12、22、27–28 節，姓名、官職、人數、繩索與收尾",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2038&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 38，6、10–13、22 節，蓄水井、衣物與淤泥",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/38.htm",
+          "學術註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），37:1–38:28，西底家的求問和古實人的行動",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Folded Linen Shawl from Wah's Mummy，40.3.21，年代、來源及圖像",
+          "https://www.metmuseum.org/art/collection/search/572174",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜572174，媒材、署名、原圖與公有領域記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/572174",
+          "館藏資料"
+        ],
+        [
+          "The Met｜40.3.21，館方原圖",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/DP302282.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 21，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 20，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 34，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H5927 עלה，撤離與帶上來（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5927.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H3201 יכל，能、勝過（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3201.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H4900 משך，牽拉（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4900.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H2883 טבע，陷下去（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2883.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 36，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 23:36，約雅敬登基年齡",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 24:17–18，西底家的身分和年齡",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.24.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "37:12",
+          "question": "先知出城要做甚麼？",
+          "phrases": [
+            "**分得產業**",
+            "取得自己的**地產**",
+            "取得自己的**產業**"
+          ],
+          "explanation": "原文說分取的短語罕見，細節未定，三譯都與守門官指控的投降有別。不能認定這就是第三十二章的田。[9][1][2][3]"
+        },
+        {
+          "ref": "37:17",
+          "question": "這問題在哪種場合提出？",
+          "phrases": [
+            "**暗中**問他",
+            "**私下**問他",
+            "**私下**問他"
+          ],
+          "explanation": "地點在王宮，王卻沒有公開求問。下一章第 16 節王起誓時也要避開別人。[5][1][2][3]"
+        },
+        {
+          "ref": "38:4",
+          "question": "官長擔心誰沒有力量？",
+          "phrases": [
+            "使他們的手**發軟**",
+            "使他們的手**發軟**",
+            "手都**軟弱無力**"
+          ],
+          "explanation": "說的是守軍和民眾。下一節又提到手，這回是誰有權處置先知？[4][5][6]"
+        },
+        {
+          "ref": "38:7",
+          "question": "救人的古實人在宮中有何身分？",
+          "phrases": [
+            "王宮裡的**太監**",
+            "在王宮裏的**太監**",
+            "宮中的**臣宰**"
+          ],
+          "explanation": "這稱謂也可指官員。第 8 節清楚說他從王宮走出來，沒有詳述他的身體狀況。[10][4][5][6]"
+        },
+        {
+          "ref": "38:12",
+          "question": "布在甚麼位置？",
+          "phrases": [
+            "墊在**繩子下面**",
+            "放在**繩子上**",
+            "然後**束上繩子**"
+          ],
+          "explanation": "從上方看或從受力處看，說法看似相反。原文兩次用表示「下」的字，合起來指布要隔在腋下與繩子之間。[10][4][5][6]"
+        },
+        {
+          "ref": "38:22",
+          "question": "誰沒有留下來相助？",
+          "phrases": [
+            "你的**密友**",
+            "你知己的**朋友**",
+            "你的**盟友**"
+          ],
+          "explanation": "新譯本凸顯王的處境。另兩譯叫我們聽見痛處，親近的人在最需要幫忙時離開了。[4][5][6]"
+        }
+      ],
+      "passage": "耶利米書 37–38",
+      "focus": [
+        "37:12",
+        "37:17",
+        "38:4",
+        "38:7",
+        "38:12",
+        "38:22"
+      ],
+      "images": [
+        [
+          "jeremiah-886-572174.jpg",
+          "長方形淺色麻布攤開，可見深淺不同的折痕及幾處小痕跡。",
+          "折疊的麻布披巾｜埃及底比斯 Wah 墓，約主前 1981–1975 年",
+          "The Metropolitan Museum of Art, New York · Rogers Fund and Edward S. Harkness Gift, 1940 · 40.3.21 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/572174",
+          "看布面上一道道折痕。薄布折起來，可以隔在皮膚和受力的繩子之間。這是埃及墓中出土的披巾，遠早於耶利米的年代。三十八章沒有交代碎布的質料或折法，記下的卻是放在身體哪個位置。[5][10][13][14][15][16]"
+        ]
+      ],
+      "devotionalLength": 250,
+      "themes": [
+        "懼怕與求問",
+        "聽與行",
+        "受困者的尊嚴"
+      ],
+      "history": [
+        "埃及出兵與暫撤，守門官和井。The Met 40.3.21 埃及披巾。"
+      ],
+      "arguments": [
+        "求問者不聽。",
+        "官長求殺，以伯‧米勒求救。",
+        "王怕落在人手裏。"
+      ],
+      "connections": [
+        "862 朋友、863 父名、884 撤軍、885 王宮、887 回看以伯‧米勒。"
+      ],
+      "debates": [
+        "出城原因，三或三十，布的上下，王的保密吩咐。"
+      ],
+      "applications": [
+        "陪伴外出顧及身體。"
+      ],
+      "studyFocus": "38:6、22 兩處淤泥及身旁的人。",
+      "meditation": "11–13 碎布，19–23 害怕與受牽連者。",
+      "faith": "保護受誣告者，不把對王的吩咐給所有受侵略者。",
+      "range": "37、38"
+    },
+    "10874": {
+      "id": 10874,
+      "book": "耶利米書",
+      "day": 887,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְעֵינֶיךָ שִׂים עָלָיו",
+          "wəʿênêḵā śîm ʿālāw",
+          "你的眼，要放在他身上",
+          "耶 39:12",
+          "「你的眼」放在單數命令式之前。這個慣用語可以表示看顧，第 12 節的禁令又說明這種注視是為了保護。[18][6][4][5]"
+        ],
+        [
+          "מַלֵּט אֲמַלֶּטְךָ",
+          "mallēṭ ʾămalleṭəḵā",
+          "我定要搭救你",
+          "耶 39:18",
+          "同是 מלט 的 Piel 詞幹。獨立不定詞接第一人稱未完成式，加強保證。說話者是上主，動詞末尾的「你」是單數。[19][4][5]"
+        ],
+        [
+          "לְשָׁלָל",
+          "ləšālāl",
+          "當作戰利品",
+          "耶 39:18",
+          "介詞接陽性名詞。勝方通常帶走別人的財物。這個人所能帶走的，竟是他自己的一條命。[20][6][4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本・繁體｜耶利米書 39，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.39.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 39，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 39，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.39.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 39，希伯來文底本及形態標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，核對人稱、詞幹及語法",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Jeremiah 39，3、12、14、18 節，名單、眼目、回家和戰利品",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2039&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 39，全章分段、古希臘譯文及 4–13 節",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/39.htm",
+          "學術註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），39:1–40:6，城門與窮人",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Relief fragment: Assyrian soldier conducting captives across the water，32.143.5，年代、來源及圖像",
+          "https://www.metmuseum.org/art/collection/search/322612",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜322612，媒材、署名、原圖與公有領域記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/322612",
+          "館藏資料"
+        ],
+        [
+          "The Met｜32.143.5，館方原圖",
+          "https://images.metmuseum.org/CRDImages/an/web-large/DP-12499-020.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 38，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 1，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 17，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 24，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 40，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H5869 עין，眼和看顧（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5869.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H4422 מלט，搭救（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4422.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7998 שלל，戰利品（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7998.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H982 בטח，倚靠（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/982.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "39:3",
+          "question": "撒西金擔任何職？",
+          "phrases": [
+            "**內侍長**撒西金",
+            "撒西金**將軍**",
+            "**大臣**撒西金"
+          ],
+          "explanation": "和修旁註保留官銜的音譯，新譯本註明本意未明。即使不能確定官階，也看得出誰已經控制城門。[6][1][2][3]"
+        },
+        {
+          "ref": "39:10",
+          "question": "留下的人得到甚麼？",
+          "phrases": [
+            "**給了**他們一些葡萄園和田地",
+            "**賞給**他們葡萄園和田地",
+            "葡萄園和田地**分給**他們"
+          ],
+          "explanation": "和修另註可讀成讓他們作園丁和田間工人。不宜單憑這句話推定土地產權和期限。[1][2][3]"
+        },
+        {
+          "ref": "39:12",
+          "question": "王吩咐怎樣待先知？",
+          "phrases": [
+            "**看顧**他",
+            "好好地**看待**他",
+            "好好**照顧**他"
+          ],
+          "explanation": "三譯都把眼目的慣用語譯成實際照料。再讀下半句，誰可以開口說自己的意願？[18][1][2][3]"
+        },
+        {
+          "ref": "39:14",
+          "question": "誰帶誰到哪裏？",
+          "phrases": [
+            "讓他把耶利米**帶回家**",
+            "讓他**自由進出**屋子",
+            "叫他帶耶利米**回家去**"
+          ],
+          "explanation": "原文說帶他進屋，沒有明說誰的家。三譯都把先知最後的位置放在百姓當中。[6][1][2][3]"
+        },
+        {
+          "ref": "39:18",
+          "question": "倚靠的結果是甚麼？",
+          "phrases": [
+            "**保住**自己的性命",
+            "**保全**自己的性命",
+            "**撿回**自己的性命"
+          ],
+          "explanation": "中標旁註保留「戰利品」的比喻。新譯本的「撿回」很能讓人感到活下來的驚險。[20][1][2][3]"
+        }
+      ],
+      "passage": "耶利米書 39",
+      "focus": [
+        "39:3",
+        "39:10",
+        "39:12",
+        "39:14",
+        "39:18"
+      ],
+      "images": [
+        [
+          "jeremiah-887-322612.jpg",
+          "浮雕上有人站在小船上伸手抓住另一人，船下的波紋裏還有一具人體。",
+          "亞述士兵押俘渡水浮雕殘片｜尼尼微，約主前 668–627 年，石膏石",
+          "The Metropolitan Museum of Art, New York · Gift of John D. Rockefeller Jr., 1932 · 32.143.5 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/322612",
+          "一個人在船上有沒有自由，怎樣從雙方的手看出來？這是較早的亞述戰爭圖像。館方也指出，船下刻了敵方的死者。今天寫的是另一帝國，經文沒有說被擄者乘搭這種船。請回到第 9 節，看看圖像沒有分開，聖經卻特別指明的幾群人。[2][9][10][11][12]"
+        ]
+      ],
+      "devotionalLength": 252,
+      "themes": [
+        "城陷與被擄",
+        "憐憫與懼怕"
+      ],
+      "history": [
+        "城門、利比拉、窮人留地。The Met 32.143.5 亞述押俘。"
+      ],
+      "arguments": [
+        "官長坐王逃，眼被剜和眼目看顧。",
+        "敘述倒回囚院。"
+      ],
+      "connections": [
+        "847 門、860 倚靠、866 眷顧、886 救人、888 鏈子。"
+      ],
+      "debates": [
+        "名單與職銜、田地或園丁、誰的家、長短本。"
+      ],
+      "applications": [
+        "事後保護作證者。"
+      ],
+      "studyFocus": "15–18 由受照顧的人成為奉差的人，向害怕者說你倚靠我。",
+      "meditation": "10 遺忘的群體與 17–18 懼怕。",
+      "faith": "不可按生還情況判信心，也不以神諭合理化暴行。",
+      "range": "39"
     }
   },
   "canonical": {
