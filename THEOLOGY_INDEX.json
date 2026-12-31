@@ -266518,6 +266518,630 @@
       "meditation": "選一條主線，試讀自選。",
       "faith": "討論形成過程不排除神啟示未來。",
       "range": "全卷"
+    },
+    "10917": {
+      "id": 10917,
+      "book": "但以理書",
+      "day": 931,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַיָּשֶׂם",
+          "wayyāśem",
+          "他定下、放置",
+          "但 1:7–8",
+          "第 7 節兩次用這個第三人稱陽性單數動詞，太監長先為眾人定名字，接着逐人起名。第 8 節開頭再出現同一詞形，這一次主語是但以理，接着說「在他心上」。外面的名字由別人給，心上放甚麼，少年有自己的判斷。[5][10][2]"
+        ],
+        [
+          "יִתְגָּאַל",
+          "yiṯgāʾal",
+          "讓自己受玷污",
+          "但 1:8",
+          "這裏是指玷污的 גאל，兩次用 Hitpael 未完成式，帶反身意味。先說他的決心，然後寫他所求的事。每次說的都是他自己，沒有用這兩句去判斷其他吃王膳的少年。[5][11][2]"
+        ],
+        [
+          "וַיִּתֵּן … נָתַן",
+          "wayyittēn … nāṯan",
+          "他給了",
+          "但 1:2、9、17",
+          "第 2、9 節用接續敘事的形式。第 17 節把四個少年先提出來，再用完成式交代神給他們的本領。三句都用 נתן，手、眼前、學問卻把我們帶到三個很不同的地方。[5][12][2]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜但以理書 1",
+          "https://www.bible.com/zh-TW/bible/312/DAN.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 1",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 1",
+          "https://www.bible.com/zh-TW/bible/40/DAN.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 1:1–21，圍城、膳食、參與者和延續的供應",
+          "https://biblehub.com/commentaries/cambridge/daniel/1.htm",
+          "學術註釋"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC，但以理書 1，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+          "原文底本"
+        ],
+        [
+          "Mitchell L. Chase｜Daniel（The Gospel Coalition Bible Commentary），1:1–21，王膳、年日與共試十天",
+          "https://www.thegospelcoalition.org/commentary/daniel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Relief panel，32.143.4，館藏資料、照片與年代",
+          "https://www.metmuseum.org/art/collection/search/322611",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 322611，公有領域與影像記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/322611",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׂים，定、放置（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7760.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，גאל II，玷污（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1351.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נתן，交付、給予（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5414.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 10",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Richard W. Nysse，Michael J. Chan 修訂｜Enter the Bible，Introductory Issues in Daniel，Date of Nebuchadnezzar’s conquest",
+          "https://enterthebible.org/courses/daniel/lessons/introductory-issues-in-daniel/",
+          "研究導讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶 25:1，兩王紀年",
+          "https://www.bible.com/zh-TW/bible/2625/JER.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 36:4–8",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.36.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 39:20–23",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.39.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:2",
+          "question": "誰的手？",
+          "phrases": [
+            "交在**尼布甲尼撒的手中**",
+            "交在**他的手中**",
+            "交在**尼布甲尼撒手裡**"
+          ],
+          "explanation": "和修保留原文的代詞。中標和新譯補出王名，免得把接受的一方讀成緊貼在前的約雅敬。[1][2][3][5]"
+        },
+        {
+          "ref": "1:8",
+          "question": "他有甚麼決定？",
+          "phrases": [
+            "但以理**決心**",
+            "但以理卻**立志**",
+            "但以理**決心**"
+          ],
+          "explanation": "和修的「卻」讓讀者聽出前後兩個作決定的人有別。三譯的「立志」和「決心」都要連着後半節的請求來看。[1][2][3][5]"
+        },
+        {
+          "ref": "1:13",
+          "question": "由誰作最後判斷？",
+          "phrases": [
+            "照著**你所察看的**",
+            "照**你所觀察的**",
+            "照著**你觀察的結果**"
+          ],
+          "explanation": "原文在這句用第二人稱單數。四人同受試驗，決定權放在照顧他們的那一個人手上。[1][2][3][5]"
+        },
+        {
+          "ref": "1:16",
+          "question": "供應只改一次嗎？",
+          "phrases": [
+            "就**繼續撤掉**",
+            "於是管理者**撤去**",
+            "看管他們的人就**撤去**"
+          ],
+          "explanation": "原文把撤去和給予兩個分詞並列。中標把持續的動作說明，試驗完結，另一種供應就成了日常。[4][1][2][3][5]"
+        },
+        {
+          "ref": "1:21",
+          "question": "哪件事延續到居魯士元年？",
+          "phrases": [
+            "但以理**在王面前**",
+            "但以理還**健在**",
+            "但以理**還在**"
+          ],
+          "explanation": "原句簡短，只有但以理仍在，直到某年。中標旁註標明「王面前」是補語。和修指向他的生命。新譯留下這句話的空間。第 10 章還會用另一個年份提起他。[13][1][2][3][5]"
+        }
+      ],
+      "passage": "但以理書 1",
+      "focus": [
+        "1:2",
+        "1:8",
+        "1:13",
+        "1:16",
+        "1:21"
+      ],
+      "images": [
+        [
+          "daniel-court.jpg",
+          "兩個身穿長衣的人相向站立，一位頭戴高冠，手托淺碗。",
+          "王與侍從｜尼姆魯德，新亞述時期，約主前 883–859 年，石膏岩浮雕",
+          "The Met · 32.143.4 · Gift of John D. Rockefeller Jr., 1932 · CC0",
+          "https://www.metmuseum.org/art/collection/search/322611",
+          "看清楚是哪一位手上托着淺碗。畫面裏，侍從已經站在王面前。讀 1:4–5，少年要先經過多少安排才可以站到那個位置？這是早幾百年的亞述王宮浮雕，不能據此還原巴比倫王供應的是甚麼。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 267,
+      "themes": [
+        "異鄉忠誠",
+        "供應和恩待",
+        "名字"
+      ],
+      "history": [
+        "宮廷訓練三年、約雅敬紀年與亞述侍從。"
+      ],
+      "arguments": [
+        "定名字與定志。",
+        "管理者的供應夾在神兩次賜予之間。"
+      ],
+      "connections": [
+        "創 39、代下 36、耶 25、但 10。"
+      ],
+      "debates": [
+        "王膳與酒的理由、第三年與第四年、21 延續至何時。"
+      ],
+      "applications": [
+        "早班交接。"
+      ],
+      "studyFocus": "神賜予的幾個動詞如何接上王的供應？",
+      "meditation": "蒙恩、懼怕、試驗與決定權。",
+      "faith": "不把神的恩典等同職位、樣貌或飲食效果。",
+      "range": "1"
+    },
+    "10918": {
+      "id": 10918,
+      "book": "但以理書",
+      "day": 932,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "רָזָה",
+          "rāzāh",
+          "這奧祕",
+          "但 2:19",
+          "亞蘭文名詞 רָז 的單數限定形。前面放了接受啟示的但以理和夜間的異象，跟着才是這個名詞和被動語態的「顯明」。第 18 節四人所求的，如今有了下落。[5][12][2]"
+        ],
+        [
+          "הוֹדַעְתַּנִי … הוֹדַעְתֶּנָא",
+          "hôḏaʿtanî … hôḏaʿtenāʾ",
+          "你使我知道……你使我們知道",
+          "但 2:23",
+          "兩次都是使役式完成式，向同一位「你」說話。賓語後綴卻從第一人稱單數轉成複數。聽到後半句，便知道但以理怎樣理解這次只有他看見的異象。[5][1][2][3]"
+        ],
+        [
+          "נֵאמַר",
+          "nēʾmar",
+          "我們要說",
+          "但 2:36",
+          "亞蘭文 Peal 未完成式，第一人稱複數。要從敘夢轉入講解時，又聽見「我們」。單憑這個詞，還不能決定當時有幾個人站在王面前。[5][13][2]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜但以理書 2",
+          "https://www.bible.com/zh-TW/bible/312/DAN.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 2",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 2",
+          "https://www.bible.com/zh-TW/bible/40/DAN.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 2:5、11、23、36–45 及四國附論",
+          "https://biblehub.com/commentaries/cambridge/daniel/2.htm",
+          "學術註釋"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC，但以理書 2，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+          "原文底本"
+        ],
+        [
+          "Richard W. Nysse，Michael J. Chan 修訂｜Enter the Bible，Introductory Issues in Daniel，Hebrew and Aramaic",
+          "https://enterthebible.org/courses/daniel/lessons/introductory-issues-in-daniel/",
+          "研究導讀"
+        ],
+        [
+          "Mitchell L. Chase｜Daniel（The Gospel Coalition Bible Commentary），2:1–49，奧祕、四國與神的國",
+          "https://www.thegospelcoalition.org/commentary/daniel/",
+          "福音派註釋"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 1",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "The Metropolitan Museum of Art｜The Image Seen by Nebuchadnezzar，26.72.155，館藏資料、照片與年代",
+          "https://www.metmuseum.org/art/collection/search/392001",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 392001，公有領域與影像記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/392001",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רז，奧祕（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7328.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אמר，說（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/560.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 8",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 11",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 41:14–25",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.41.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 2:1–12",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.2.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:5",
+          "question": "王忘了夢嗎？",
+          "phrases": [
+            "命令是**確定的**",
+            "這事我**已決定**",
+            "我已經**定旨**"
+          ],
+          "explanation": "早期有譯法把這句理解為夢從記憶中消失。三譯都把亞蘭文的難詞讀作決定已下。第 9 節提到用夢驗證解釋，也支持王在考驗他們。[4][1][2][3][5]"
+        },
+        {
+          "ref": "2:11",
+          "question": "迦勒底人指誰？",
+          "phrases": [
+            "不與**屬肉體的人**住在一起的神明",
+            "不與**血肉之軀**同住的　神",
+            "不和**世人**同住的神明"
+          ],
+          "explanation": "原句用肉身指凡人，迦勒底人口中的神明則用複數。把兩方並列，才能聽出這班人認為困難出在哪裏。[1][2][3][5]"
+        },
+        {
+          "ref": "2:23",
+          "question": "末句還是「我」嗎？",
+          "phrases": [
+            "顯明給了**我們**",
+            "給**我們**指明",
+            "告訴了**我們**"
+          ],
+          "explanation": "三譯都在這裏換了人稱的數。回到前半節圈出同樣的「我們」，看看當時大家一起做了甚麼。[1][2][3][5]"
+        },
+        {
+          "ref": "2:34",
+          "question": "誰鑿的？",
+          "phrases": [
+            "**非人手**鑿出的石頭",
+            "**非人手**鑿出來的石頭",
+            "**非人手**鑿成的石頭"
+          ],
+          "explanation": "原句用否定詞加「用雙手」，動詞是被動的。先排除人的加工，直到第 44 節才清楚說明誰要立國。[1][2][3][5]"
+        },
+        {
+          "ref": "2:43",
+          "question": "鐵和泥如何混合？",
+          "phrases": [
+            "與**各人種混合**",
+            "有**混雜的後裔**",
+            "和列國的人**通婚混雜**"
+          ],
+          "explanation": "原句提到人的後裔。新譯把政治聯姻這個解釋帶進正文。先抓住三譯共通的一點，混合以後仍不能結合。[4][1][2][3][5]"
+        }
+      ],
+      "passage": "但以理書 2",
+      "focus": [
+        "2:5",
+        "2:11",
+        "2:23",
+        "2:34",
+        "2:43"
+      ],
+      "images": [
+        [
+          "daniel-image.jpg",
+          "深色拱門內有一個站立的人形，光落在上半身，腳下的線條漸暗。",
+          "林布蘭《尼布甲尼撒看見的像》｜1655 年，蝕刻、乾刻版畫",
+          "The Met · 26.72.155 · Harris Brisbane Dick Fund, 1926 · CC0",
+          "https://www.metmuseum.org/art/collection/search/392001",
+          "在這幅單色的畫上，試從頭讀到腳，看看哪一處要靠經文補上材料和質感。第 32–35 節記下金和泥相隔多遠，也記下它們何時一同粉碎。這是十七世紀的讀者所作的想像。[9][10][11]"
+        ]
+      ],
+      "devotionalLength": 275,
+      "themes": [
+        "憐憫",
+        "廢王立王",
+        "神的國"
+      ],
+      "history": [
+        "亞蘭文從 4 節中起，四國及林布蘭版畫。"
+      ],
+      "arguments": [
+        "求的人與得異象的人。",
+        "從「其餘」到為全體求情。"
+      ],
+      "connections": [
+        "創 41、詩 2、但 1、8、11。"
+      ],
+      "debates": [
+        "王是否忘夢、複數、通婚、四國兩解。"
+      ],
+      "applications": [
+        "記念昔日禱伴。"
+      ],
+      "studyFocus": "第 23 節兩個賓語如何擴闊眼光？",
+      "meditation": "同伴與其餘的智慧人。",
+      "faith": "歸榮耀給神，四國辨認有分歧。",
+      "range": "2"
+    },
+    "10919": {
+      "id": 10919,
+      "book": "但以理書",
+      "day": 933,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "נָפְלִין … נְפַלוּ",
+          "nāp̄lîn … nəp̄alû",
+          "俯伏……掉下去",
+          "但 3:7、23",
+          "亞蘭文 נפל 在第 7 節用複數分詞，第 23 節用第三人稱複數完成式。前者描寫百姓聽令倒身下拜，後者寫三個被捆着的人掉進窰中。兩個動作在中文要分開譯，讀原文卻會再次聽見同一個字根。[7][1][2][3]"
+        ],
+        [
+          "פָלְחִין",
+          "p̄ālḥîn",
+          "事奉",
+          "但 3:17–18",
+          "這是陽性複數主動分詞。兩句話都用這個詞，先肯定他們事奉誰，再否定他們會事奉誰。他們可以在王所管的省分辦事，事奉的對象卻由不得王指定。[7][11][2]"
+        ],
+        [
+          "לְבַר אֱלָהִין",
+          "ləḇar ʾĕlāhîn",
+          "像神明的兒子",
+          "但 3:25",
+          "介詞接「兒子」的附屬形，後面「神明」是複數。整句受「相似」這個分詞支配。王說自己所見的相貌像一位天上的使者，到第 28 節他才用「使者」解釋這次拯救。[7][12][5][2]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜但以理書 3",
+          "https://www.bible.com/zh-TW/bible/312/DAN.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 3",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 3",
+          "https://www.bible.com/zh-TW/bible/40/DAN.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 2",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 3:1–7、17–18、25–28，條件句、王的稱呼與拯救",
+          "https://biblehub.com/commentaries/cambridge/daniel/3.htm",
+          "學術註釋"
+        ],
+        [
+          "Mitchell L. Chase｜Daniel（The Gospel Coalition Bible Commentary），3:1–30，即或不然、第四位與教會詮釋",
+          "https://www.thegospelcoalition.org/commentary/daniel/",
+          "福音派註釋"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC，但以理書 3，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+          "原文底本"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Lamp with the Three Hebrews before Nebuchadnezzar，27.94.39，館藏資料、照片與年代",
+          "https://www.metmuseum.org/art/collection/search/448007",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 448007，公有領域與影像記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/448007",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פלח，事奉（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6399.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בר，兒子（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1247.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜希伯來書 11:32–39",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.11.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 2:46–49",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:7",
+          "question": "每一次的樂器都一樣多？",
+          "phrases": [
+            "豎琴和**各種樂器**",
+            "三角琴和**各樣樂器**",
+            "豎琴和**各種樂器**"
+          ],
+          "explanation": "原文這一次在末尾的總稱以前少列一項。和修第 7 節旁註說有古卷也有「鼓」。既有文本上的差別，就不用急着猜當天少了一位樂師。[1][2][3][7]"
+        },
+        {
+          "ref": "3:17",
+          "question": "第一個條件是甚麼？",
+          "phrases": [
+            "如果**真被扔進火窯中**",
+            "**即便如此**",
+            "如果我們**被扔在火窯裡**"
+          ],
+          "explanation": "和修讓讀者從王的威脅補足「如此」。另兩譯把下窰說出來。新譯旁註另把條件接到神能否拯救，反映亞蘭文斷句的難處。[5][1][2][3][7]"
+        },
+        {
+          "ref": "3:18",
+          "question": "第二個條件有沒有說完？",
+          "phrases": [
+            "**即或不然**",
+            "**即或不然**",
+            "**即或不然**"
+          ],
+          "explanation": "原句只有「若不」，沒有另加一個動詞。讀者要回到上一節補足意思。三個人說得最完整、最肯定的，是後面的兩個拒絕。[1][2][3][7]"
+        },
+        {
+          "ref": "3:25",
+          "question": "王認出了誰？",
+          "phrases": [
+            "樣貌**彷彿神子**",
+            "相貌**好像神明的兒子**",
+            "樣貌**好像神子**"
+          ],
+          "explanation": "和修將末兩詞的關係展開。三譯同樣保留比較的語氣，還沒有說王知道來者的名字。[5][6][1][2][3][7]"
+        },
+        {
+          "ref": "3:27",
+          "question": "衣物有甚麼變化？",
+          "phrases": [
+            "長袍**沒有變化**",
+            "衣裳也**沒有變色**",
+            "衣服**沒有燒壞**"
+          ],
+          "explanation": "原文用改變這個動詞。和修落在顏色，新譯着眼於有沒有損壞。接着連聞到甚麼也要交代。[1][2][3][7]"
+        }
+      ],
+      "passage": "但以理書 3",
+      "focus": [
+        "3:7",
+        "3:17",
+        "3:18",
+        "3:25",
+        "3:27"
+      ],
+      "images": [
+        [
+          "daniel-lamp.jpg",
+          "陶燈中央有淺浮雕，左邊一人坐着，右方幾個身影靠得很近，中間另有小像。",
+          "三個希伯來人在尼布甲尼撒面前｜今突尼西亞，五至六世紀，模製陶燈",
+          "The Met · 27.94.39 · Rogers Fund, 1927 · CC0",
+          "https://www.metmuseum.org/art/collection/search/448007",
+          "館方把兩邊的人物辨作王和三個希伯來人，兩方之間是受人膜拜的像。讓眼睛在燈面上多停一會。工匠選了火窰之前這一刻。若只讀到第 18 節，三人已經作了甚麼決定？這是後世流傳故事的實物，不能據以判斷金像長甚麼樣。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 262,
+      "themes": [
+        "敬拜",
+        "信靠",
+        "施救"
+      ],
+      "history": [
+        "突尼西亞陶燈、金像尺寸與樂器異文。"
+      ],
+      "arguments": [
+        "兩次俯伏的動詞。",
+        "姿勢與敬拜的關係。"
+      ],
+      "connections": [
+        "來 11、但 2。"
+      ],
+      "debates": [
+        "17 條件句、第四人、王的暴力。"
+      ],
+      "applications": [
+        "家人祭祖與追念先人。"
+      ],
+      "studyFocus": "誰能使他們倒下、誰能使人敬拜？",
+      "meditation": "未見結局、壯士受害。",
+      "faith": "不以平安無傷衡量信心。",
+      "range": "3"
     }
   },
   "canonical": {
