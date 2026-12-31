@@ -13,8 +13,11 @@ const all=route.days.map(d=>{
 const markItems=all.filter(l=>l.book==='馬可福音')
 const jamesItems=all.filter(l=>l.book==='雅各書')
 const jamesDone=()=>jamesItems.filter(l=>done(l.id)).length
-const isPsalmStudy=l=>l?.book==='詩篇'&&(l.kind==='詩歌研讀'||l.kind==='書卷導論')
+const isPsalmStudy=l=>l?.book==='詩篇'&&(l.kind==='詩歌研讀'||l.kind==='書卷導論'||l.studyFile==='psalms6')
 const psalmItems=all.filter(isPsalmStudy)
+// Keep the seven earlier groups in their original packs, including saved downloads.
+const zionPsalms={slug:'psalms6',name:'詩篇',pack:37,staged:true,
+ schedule:all.filter(l=>l.book==='詩篇'&&l.segment===57),items:psalmItems.slice(59)}
 const vols=[
  ['exodus','出埃及記','EXO','出',[8,10,12]],
  ['hebrews','希伯來書','HEB','來',[11,14]],
@@ -45,8 +48,8 @@ const vols=[
  ['habakkuk','哈巴谷書','HAB','哈',[54],true],
  ['jeremiah','耶利米書','JER','耶',[56,58],true]
 ].map(([slug,name,code,abbr,steps,staged=false],i)=>{
- // Psalm group 7 owns slot 29. Append all new books after it.
- const pack=i<6?i+5:i<11?i+7:i<21?i+8:i+9
+ // Psalm groups 7 and 8 own slots 29 and 37, respectively.
+ const pack=i<6?i+5:i<11?i+7:i<21?i+8:i<28?i+9:i+10
  // Segments 51 and 54 each contain two books with independent shelves and downloads.
  const schedule=all.filter(l=>l.book===name&&steps.includes(l.segment))
  const items=staged?schedule.filter(l=>l.studyFile===slug):schedule
@@ -55,7 +58,7 @@ const vols=[
 const volume=l=>vols.find(v=>v.name===l?.book&&v.steps.includes(l.segment)&&(!v.staged||l.studyFile===v.slug))
 const volProgress=v=>v.items.filter(l=>done(l.id)).length+' / '+v.items.length
 const volLinks=()=>vols.map(v=>btn(v.slug,v.name+' · '+volProgress(v)+' 篇　›','btn wide top')).join('')
-const newPins=Array(vols.length+5).fill(false)
+const newPins=Array(vols.length+6).fill(false)
 const psalmDone=()=>psalmItems.filter(l=>done(l.id)).length
 const studyNumber=l=>isPsalmStudy(l)?'選讀第 '+l.no+' 日':'第 '+l.no+(l.gen?' 段':' 篇')
 const deep=l=>!!(volume(l)||isPsalmStudy(l)||l?.gen||l?.book==='馬可福音'||l?.book==='雅各書')
@@ -282,7 +285,7 @@ function home(){
  <div class="spread catch">${late.length?btn('late','尚有 '+late.length+' 篇待補讀　›'):start?btn('date:'+today,due?'今日安排 · '+due.name:'查看今日'):'<span class="muted">自由進度</span>'}${btn('schedule',start?'重設日期　›':'自訂讀經日程　›')}</div>
  <section class="paper cal">${row('<h2>'+icon('cal')+(+today.slice(5,7))+' 月讀經日曆</h2>',btn('calendar:'+today.slice(0,7),'查看月曆　›','sm'))}<div class="week">${Array.from({length:7},(_,i)=>cell(shift(today,i-weekday),true)).join('')}</div></section>
  <section class="progress">${row('<h2>'+icon('paw')+'我的進度</h2>',btn('progress',(volume(l)?l.book+'　'+volProgress(volume(l)):isPsalmStudy(l)?'詩篇選讀　'+psalmDone()+' / '+psalmItems.length:l.book==='雅各書'?'雅各書　'+jamesDone()+' / 11':l.book==='馬可福音'?'馬可福音　'+markDone()+' / 41':l.gen?'創世記　'+count()+' / '+items.length:l.book+'　'+all.filter(x=>x.book===l.book&&done(x.id)).length+' / '+all.filter(x=>x.book===l.book).length),'muted'))}<div class="bar"><div style="width:${100*totalDone()/all.length}%"></div></div><div class="center">${btn('progress','全程 '+totalDone()+' / 1,460 日　 ·　 已讀完 '+finishedBooks()+' 卷','muted')}</div></section>
- <div class="shelf-links">${btn('bible',icon('books')+'創世記 · 95 段','btn')}${btn('mark',icon('books')+'馬可福音 · 41 篇','btn')}${btn('psalms',icon('books')+'詩篇選讀 · 59 篇','btn')}${btn('james',icon('books')+'雅各書 · 11 篇','btn')}${vols.map(v=>btn(v.slug,icon('books')+v.name+' · '+v.items.length+' 篇','btn')).join('')}${btn('route:0',icon('books')+'四年全程','btn')}</div><p class="small top">可選用 Google Drive 同步進度及筆記 · <a href="privacy.html">私隱說明</a></p>`
+ <div class="shelf-links">${btn('bible',icon('books')+'創世記 · 95 段','btn')}${btn('mark',icon('books')+'馬可福音 · 41 篇','btn')}${btn('psalms',icon('books')+'詩篇選讀 · '+psalmItems.length+' 篇','btn')}${btn('james',icon('books')+'雅各書 · 11 篇','btn')}${vols.map(v=>btn(v.slug,icon('books')+v.name+' · '+v.items.length+' 篇','btn')).join('')}${btn('route:0',icon('books')+'四年全程','btn')}</div><p class="small top">可選用 Google Drive 同步進度及筆記 · <a href="privacy.html">私隱說明</a></p>`
 }
 function schedule(){
  let next=pending()
@@ -342,7 +345,7 @@ function studyLibrary(list,groups,abbr,chapters,pinned){
 function psalmLibrary(){
  const current=isPsalmStudy(focus())?focus():psalmItems.find(l=>!done(l.id))||psalmItems[0]
  const later=route.segments.map((s,i)=>[s,all.filter(l=>l.book==='詩篇'&&l.segment===i&&!isPsalmStudy(l))]).filter(([,ls])=>ls.length)
- return `<div class="soft stack"><div class="spread"><div><h2>詩篇選讀</h2><p class="muted">Day 73–80、175–181、288–293、327–332、466–476、523–533、666–675 · 已完成 ${psalmDone()} / 59 篇</p></div>${btn('offline',psalmPinned||newPins[0]||newPins[8]||newPins[14]||newPins[25]?'離線管理':'下載選讀','btn')}</div>
+ return `<div class="soft stack"><div class="spread"><div><h2>詩篇選讀</h2><p class="muted">Day 73–80、175–181、288–293、327–332、466–476、523–533、666–675、868–${psalmItems.at(-1).day} · 已完成 ${psalmDone()} / ${psalmItems.length} 篇</p></div>${btn('offline',psalmPinned||newPins[0]||newPins[8]||newPins[14]||newPins[25]||newPins[33]?'離線管理':'下載選讀','btn')}</div>
  <div class="bar"><div style="width:${100*psalmDone()/psalmItems.length}%"></div></div>
  ${btn('read:'+current.id,current.name+'　'+current.title+'　›','mark-start')}</div>
  <h3 class="mark-part">受造世界怎樣讚美？</h3>
@@ -351,7 +354,8 @@ function psalmLibrary(){
  <h3 class="mark-part">把律法讀成禱告 · 詩篇 119</h3><div class="paper unit psalm-list">${psalmItems.slice(21,27).map(entry).join('')}</div>
  <h3 class="mark-part">在敵人面前向誰呼求？ · 詩篇 3–7、11–18</h3><div class="paper unit psalm-list">${psalmItems.slice(27,38).map(entry).join('')}</div>
  <h3 class="mark-part">受膏、悔罪與尋求庇護 · 詩篇 20–28、30–32、51</h3><div class="paper unit psalm-list">${psalmItems.slice(38,49).map(entry).join('')}</div>
- <h3 class="mark-part">義人受苦的禱告 · 詩篇 34–43、49、73</h3><div class="paper unit psalm-list">${psalmItems.slice(49).map(entry).join('')}</div>
+ <h3 class="mark-part">義人受苦的禱告 · 詩篇 34–43、49、73</h3><div class="paper unit psalm-list">${psalmItems.slice(49,59).map(entry).join('')}</div>
+ <h3 class="mark-part">聖城危急時的群體祈禱 · 詩篇 44–48、50、74–76、79–80</h3><div class="paper unit psalm-list">${psalmItems.slice(59).map(entry).join('')}</div>
  <h3 class="mark-part">四年計劃中的其他詩篇</h3>
  <p class="muted">以下日子提供經文分段、閱讀提示和手帳。</p>`+
  later.map(([s,ls])=>'<details class="paper unit segment"><summary><span class="stretch"><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small>'+s.title+'</span><small>'+ls.filter(l=>done(l.id)).length+' / '+ls.length+'</small></summary>'+ls.map(entry).join('')+'</details>').join('')
@@ -533,7 +537,7 @@ function article(){
  if(!intro)out+=introLink(l,'重溫'+l.book+'導論')
  if(isPs){
   if(l.day===80&&l.recap)out+=section('回到詩篇第一篇，接着讀馬可福音',entry(psalmItems[1])+entry(all[l.day]))
-  out+=btn('psalms','詩篇選讀 · 七組目錄　›','wide gap')
+  out+=btn('psalms','詩篇選讀 · 八組目錄　›','wide gap')
  }
  if(vbook){
   if(g&&vbook.code==='EXO')out+=section('從創世記到出埃及記',entry(by(95))+entry(all[156]))
@@ -573,7 +577,7 @@ const finishedBooks=()=>canon.filter(b=>mainReadings[b].length&&mainReadings[b].
 function progress(){
  let part=0,gen=0,mrk=0,jas=0,ps=0
  for(let l of all.filter(x=>done(x.id)))for(let [,,a,b,c] of l.refs){part+=(b-a+1)/c;if(l.gen)gen+=(b-a+1)/c;if(l.book==='馬可福音')mrk+=(b-a+1)/c;if(l.book==='雅各書')jas+=(b-a+1)/c;if(l.book==='詩篇')ps+=(b-a+1)/c}
- modal('我的進度',`${btn('bag','我的郵票與護照　'+albumCount()+' / 66 卷','btn wide gap')}<div class="soft stack top"><h2>創世記　${count()} / 95 段</h2><p>創世記經文　${(gen/50*100).toFixed(2)}%</p><h2>馬可福音　${markDone()} / 41 篇</h2><p>馬可福音經文　${(mrk/16*100).toFixed(2)}%</p><h2>詩篇選讀　${psalmDone()} / 59 篇</h2><p>全卷詩篇經文　${(ps/150*100).toFixed(2)}%</p><h2>雅各書　${jamesDone()} / 11 篇</h2><p>雅各書經文　${(jas/5*100).toFixed(2)}%</p>${vols.map(v=>'<h2>'+v.name+'　'+volProgress(v)+' 篇</h2>').join('')}<p>全程　${totalDone()} / 1,460 日</p><p>全本經文進度　${(part/1189*100).toFixed(3)}%</p></div>${txt('每章按已讀經節比例計算。導論、專題、整合及總結只計入篇數。','muted gap')}${btn('route:0','查看四年全程','primary wide')}`)
+ modal('我的進度',`${btn('bag','我的郵票與護照　'+albumCount()+' / 66 卷','btn wide gap')}<div class="soft stack top"><h2>創世記　${count()} / 95 段</h2><p>創世記經文　${(gen/50*100).toFixed(2)}%</p><h2>馬可福音　${markDone()} / 41 篇</h2><p>馬可福音經文　${(mrk/16*100).toFixed(2)}%</p><h2>詩篇選讀　${psalmDone()} / ${psalmItems.length} 篇</h2><p>全卷詩篇經文　${(ps/150*100).toFixed(2)}%</p><h2>雅各書　${jamesDone()} / 11 篇</h2><p>雅各書經文　${(jas/5*100).toFixed(2)}%</p>${vols.map(v=>'<h2>'+v.name+'　'+volProgress(v)+' 篇</h2>').join('')}<p>全程　${totalDone()} / 1,460 日</p><p>全本經文進度　${(part/1189*100).toFixed(3)}%</p></div>${txt('每章按已讀經節比例計算。導論、專題、整合及總結只計入篇數。','muted gap')}${btn('route:0','查看四年全程','primary wide')}`)
 }
 const hasNote=n=>state.notes[n]?.lines.some(s=>s.trim())
 function journal(){
@@ -1852,6 +1856,7 @@ function trailCompanion(l){
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
  if(l.book==='彌迦書'&&got(companionIds.surveyorcat))return companionIds.surveyorcat
  if(l.book==='以賽亞書'&&got(companionIds.troughcat))return companionIds.troughcat
+ if(l.segment===57&&isPsalmStudy(l)&&got(companionIds.deercat))return companionIds.deercat
  if(l.day>744&&!volume(l))return
  if(l.segment>=42)return companionIds[({'約伯記':'starcat','詩篇':'deercat','列王紀下':'oilcat','阿摩司書':'figcat','何西阿書':'lilycat','約拿書':'sailcat'})[l.book]]
  const kind=({'利未記':'priestcat','民數記':'scoutcat','申命記':'scrollcat','約書亞記':'horncat',
@@ -1901,7 +1906,7 @@ function itinerary(){
   return '<div class="route">'+btn('gift:'+legId(k),'<span class="num '+(l.segment===k-2?'active':'')+'">'+(got(legId(k))?'✓':pad(k-1))+'</span>')+btn('gift:'+legId(k),'<span class="stretch"><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small>'+s.title+'</span><small>'+c+' / '+list.length+'</small>','line')+'</div>'
  }).join('')+ btn('gift:'+legId(51),'第二年紀念章　'+legLists[51].filter(l=>done(l.id)).length+' / 365 日　›','wide top')+
  btn('route:'+l.id,'查看四年全程','primary wide top')+
- '<details class="paper top"><summary>按書卷與單元研讀</summary>'+volLinks()+btn('mark','馬可福音 · '+markDone()+' / 41 篇','btn wide top')+btn('psalms','詩篇選讀 · '+psalmDone()+' / 59 篇','btn wide top')+btn('james','雅各書 · '+jamesDone()+' / 11 篇','btn wide top')+
+ '<details class="paper top"><summary>按書卷與單元研讀</summary>'+volLinks()+btn('mark','馬可福音 · '+markDone()+' / 41 篇','btn wide top')+btn('psalms','詩篇選讀 · '+psalmDone()+' / '+psalmItems.length+' 篇','btn wide top')+btn('james','雅各書 · '+jamesDone()+' / 11 篇','btn wide top')+
  units.map(([name,range],j)=>btn('unit:'+j,'創世記 '+range+'　'+name,'line wide')).join('')+'</details>'
 }
 function journey(){
@@ -2083,8 +2088,8 @@ function stagedFiles(v){
  }
  return [...new Set(files)]
 }
-const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6,11).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json'],...vols.slice(11,21).map(v=>['study/'+v.slug+'.json']),['study/psalms5.json'],...vols.slice(21).map(stagedFiles)]
-const bookLists=[items,markItems,jamesItems,psalmItems.slice(0,8),psalmItems.slice(8,15),...vols.slice(0,6).map(v=>v.code==='LEV'?v.items.slice(0,17):v.items),vols[2].items.slice(17),psalmItems.slice(15,27),...vols.slice(6,11).map(v=>v.items),psalmItems.slice(27,49),...vols.slice(11,21).map(v=>v.items),psalmItems.slice(49),...vols.slice(21).map(v=>v.items)]
+const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6,11).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json'],...vols.slice(11,21).map(v=>['study/'+v.slug+'.json']),['study/psalms5.json'],...vols.slice(21,28).map(stagedFiles),stagedFiles(zionPsalms),...vols.slice(28).map(stagedFiles)]
+const bookLists=[items,markItems,jamesItems,psalmItems.slice(0,8),psalmItems.slice(8,15),...vols.slice(0,6).map(v=>v.code==='LEV'?v.items.slice(0,17):v.items),vols[2].items.slice(17),psalmItems.slice(15,27),...vols.slice(6,11).map(v=>v.items),psalmItems.slice(27,49),...vols.slice(11,21).map(v=>v.items),psalmItems.slice(49,59),...vols.slice(21,28).map(v=>v.items),zionPsalms.items,...vols.slice(28).map(v=>v.items)]
 // Pinned copies from the previous release stored a full introduction inside
 // the first reading. Split it when offline, using the same keys as fresh packs.
 function unpack(list){
@@ -2105,14 +2110,14 @@ const validBook=(list,i)=>Array.isArray(list)&&list.length===bookLists[i].length
 // A reader may reopen an earlier download offline, or get a newer pack
 // just before a shell upgrade. Only accept an exact prefix of this book.
 function stagedPack(list,i){
- const v=vols.find(v=>v.staged&&v.pack===i)
+ const v=i===zionPsalms.pack?zionPsalms:vols.find(v=>v.staged&&v.pack===i)
  if(!v||!Array.isArray(list)||!list.length||list.length>v.schedule.length)return null
  if(!list.every((l,j)=>l.id===v.schedule[j].id&&l.book===v.name&&l.kind===v.schedule[j].kind))return null
  return list.slice(0,v.items.length)
 }
 function offline(){
  const section=(m,pinned,title,n)=>'<h3>'+title+' · '+n+(m===0?' 段':' 篇')+'</h3>'+btn('pin:'+m,pinned?'移除'+title+'下載':'下載'+title,'primary wide')+txt(pinned?'✓ 已下載':'尚未下載')
- modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏及註釋連結需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',8)+section(4,newPins[0],'詩篇選讀（二）',7)+section(12,newPins[8],'詩篇選讀（三、四）',12)+section(18,newPins[14],'詩篇選讀（五、六）',22)+section(29,newPins[25],'詩篇選讀（七）',10)+vols.map((v,j)=>section(v.pack,newPins[v.pack-4],v.name+(j===2?' 1–16 章':''),bookLists[v.pack].length)+(j===2?section(11,newPins[7],'利未記 17–27 章',12):'')).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
+ modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏及註釋連結需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',8)+section(4,newPins[0],'詩篇選讀（二）',7)+section(12,newPins[8],'詩篇選讀（三、四）',12)+section(18,newPins[14],'詩篇選讀（五、六）',22)+section(29,newPins[25],'詩篇選讀（七）',10)+section(37,newPins[33],'詩篇選讀（八）',bookLists[37].length)+vols.map((v,j)=>section(v.pack,newPins[v.pack-4],v.name+(j===2?' 1–16 章':''),bookLists[v.pack].length)+(j===2?section(11,newPins[7],'利未記 17–27 章',12):'')).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
 }
 async function pin(iBook){
  const msg=$('#offlineMsg'),files=bookFiles[iBook],pins=[state.pinned,markPinned,jamesPinned,psalmPinned,...newPins],enabled=pins[iBook]
@@ -2282,10 +2287,11 @@ async function init(){
  }))
  data=results.flatMap(r=>r.status==='fulfilled'?r.value:[])
  // When offline, keep the original plan usable beyond the saved prefix.
- for(const v of vols.filter(v=>v.staged)){
+ for(const v of [zionPsalms,...vols.filter(v=>v.staged)]){
   if(results[v.pack]?.status==='fulfilled'&&results[v.pack].value.length<v.items.length){
    const n=results[v.pack].value.length
    for(const l of v.items.slice(n))delete l.studyFile
+   if(v===zionPsalms)psalmItems.splice(59+n)
    v.items=v.items.slice(0,n)
    warning(v.name+'目前顯示較早下載的研讀，連線後重開即可更新。')
   }
