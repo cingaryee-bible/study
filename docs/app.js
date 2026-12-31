@@ -617,6 +617,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ windowcat:{name:"在王宮裏事奉誰",ids:[10916,10917,10918,10919,10920,10921,10922]},
  singer:{name:'從有福的人到受造世界的讚美',ids:[20073,10073,10074,10075,10076,10077,10078,10079]},
  letter:{name:'從聽道、行道到舌頭與智慧',ids:[10119,10120,10121,10122,10123,10124,10125]},
  trailcat:{name:'摩西蒙召與以色列人出發',ids:[10157,10158,10159,10166,10167,10168,10169]},
@@ -1839,7 +1840,17 @@ registerStudyExtras([
   "粉刷過的牆見 5:5。插畫用兩行現代方體字寫出 5:25 的輔音，排法和牆色都是想像。前面的法碼參考照片，是幫助讀者想起第 27 節的提示，經文沒有說宴會中有這件東西。",
   [["中文標準譯本 · 但 5","https://www.bible.com/zh-TW/bible/312/DAN.5.CSBT"],["和合本修訂版．神版 · 但 5","https://www.bible.com/zh-TW/bible/2625/DAN.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 但 5","https://www.bible.com/zh-TW/bible/40/DAN.5.CNV"],["OSHB · 但 5:5、22–28，亞蘭文","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml"],["BDB · מְנֵא，重量單位","https://biblehub.com/hebrew/4484.htm"],["S. R. Driver · 但 5:25–28，法碼名稱及諧音","https://biblehub.com/commentaries/cambridge/daniel/5.htm"],["The Met · 74.51.4426","https://www.metmuseum.org/art/collection/search/321504"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.windowcat="灰耳尖白色長毛貓，穿金邊酒紅短袍，靠着木窗跪下，合起前爪，閉眼禱告。"
+exhibits.danWindow=["daniel-ivory-window.jpg","窗與隼頭翼獸象牙飾板｜亞述，約主前八至七世紀。上格可以看到層層窗框和欄杆。這是家具裝飾，沒有描繪但以理。下格的隼頭翼獸屬古代圖像，與禱告對象無關。","The Met · 61.197.7 · Rogers Fund, 1961 · CC0","https://www.metmuseum.org/art/collection/search/325350"]
+registerStudyExtras([
+ ["windowcat","臨窗旅伴",[10917,10922],"danWindow","但以理書 1:8–14","DAN/1","王能規定人向誰求嗎？",
+  "一個少年向太監長提出請求，後來同一個人竟因向神祈求被告。兩回的決定，各在甚麼地方作出？",
+  "第一章的希伯來文把「立志」寫成放在心上。決定了，還要向眼前的人開口，先找太監長，後來再向管理他們的人提出試驗。第六章有一道禁令，規定人三十天內只能向王求。但以理照常回家，窗戶向着耶路撒冷開着。在王的禁令生效期間，他仍然在神面前跪下。",
+  "把 1:8 的「懇求」讀到句尾，再讀 6:7、10。若只留意他求了甚麼，會漏聽第 10 節裏哪一個跟「禱告」並排的動詞？",
+  "窗的方向和跪下的動作見 6:10。借長毛貓閉眼合爪，陪我們停在一天三次的禱告前。酒紅袍、金邊和木窗造型均屬插畫想像，沒有照搬象牙板的圖案。",
+  [["中文標準譯本 · 但 1","https://www.bible.com/zh-TW/bible/312/DAN.1.CSBT"],["和合本修訂版．神版 · 但 1","https://www.bible.com/zh-TW/bible/2625/DAN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 但 1","https://www.bible.com/zh-TW/bible/40/DAN.1.CNV"],["中文標準譯本 · 但 6","https://www.bible.com/zh-TW/bible/312/DAN.6.CSBT"],["和合本修訂版．神版 · 但 6","https://www.bible.com/zh-TW/bible/2625/DAN.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 但 6","https://www.bible.com/zh-TW/bible/40/DAN.6.CNV"],["OSHB · 但 1:8 和 6:11，後者即和修 6:10","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml"],["BDB · שׂים，放置","https://biblehub.com/hebrew/7760.htm"],["BDB · 亞蘭文 יְדָא，稱謝","https://biblehub.com/hebrew/3029.htm"],["S. R. Driver · 但 1:8，膳食與請求","https://biblehub.com/commentaries/cambridge/daniel/1.htm"],["S. R. Driver · 但 6:10，開着的窗與平日的禱告","https://biblehub.com/commentaries/cambridge/daniel/6.htm"],["The Met · 61.197.7","https://www.metmuseum.org/art/collection/search/325350"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -1907,6 +1918,7 @@ function knowledge(i,j=0,present=modal){
   grainstone:["耶利米哀歌 5:4–14","LAM/5"],
   crossroadcat:["俄巴底亞書 1:3–14","OBA/1"],
   brickcity:["以西結書 12:3–12","EZK/12"],
+  windowcat:["但以理書 6:7–11","DAN/6"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -1987,6 +1999,7 @@ function bag(){
 }
 function trailCompanion(l){
  if(l.book==='耶利米書'&&got(companionIds.seasoncat))return companionIds.seasoncat
+ if(l.book==='但以理書'&&got(companionIds.windowcat))return companionIds.windowcat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat

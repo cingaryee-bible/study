@@ -267558,6 +267558,239 @@
       "meditation": "知道前事與怎樣稱頌。",
       "faith": "王有責任按所知道的謙卑。",
       "range": "5"
+    },
+    "10922": {
+      "id": 10922,
+      "book": "但以理書",
+      "day": 936,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מְהֵימַן … הֵימִן",
+          "məhêman … hêmîn",
+          "可靠……他信靠",
+          "但 6:4、23",
+          "這兩個亞蘭文詞出於同一字根。前面是使役式的被動分詞，說他辦事值得信任。後面是主動的完成式，說他把信任放在神身上。一宗控告把兩方面都顯了出來。[5][3][1][4]"
+        ],
+        [
+          "פְּתִיחָן",
+          "pəṯîḥān",
+          "開着的",
+          "但 6:10",
+          "陰性複數被動分詞，跟「窗戶」配合。這半句交代樓上房間原有的情形，沒有另記他聽見禁令之後，特意走去打開一扇窗。[5][6][3][1][4]"
+        ],
+        [
+          "בִּתְדִירָא",
+          "biṯḏîrāʾ",
+          "持續地，經常",
+          "但 6:16、20",
+          "介詞連着表示持續的名詞，整組作副詞用。王在傍晚和清早兩次用這個詞形容但以理怎樣事奉神。三十天的禁令叫我們看見一個久已養成的習慣。[5][12][1]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜但以理書 6",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Mitchell L. Chase｜Daniel（The Gospel Coalition Bible Commentary），6:1–28，政事、禁令、坑口與兩次王命",
+          "https://www.thegospelcoalition.org/commentary/daniel/",
+          "福音派註釋"
+        ],
+        [
+          "中文標準譯本｜但以理書 6",
+          "https://www.bible.com/zh-TW/bible/312/DAN.6.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 6",
+          "https://www.bible.com/zh-TW/bible/40/DAN.6.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC，但以理書 6，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+          "原文底本"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 6:7、10、16、18、22、28，窗戶狀態、祝願與難詞",
+          "https://biblehub.com/commentaries/cambridge/daniel/6.htm",
+          "學術註釋"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 24:16–18",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 7",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Daniel Praying，2023.675，館藏資料、照片與年代",
+          "https://www.metmuseum.org/art/collection/search/891635",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 891635，公有領域與影像記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/891635",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תדירא，經常（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8411.htm",
+          "原文詞典"
+        ],
+        [
+          "新譯本｜但以理書 5",
+          "https://www.bible.com/zh-TW/bible/40/DAN.5.CNV",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שיזב，解救（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7804.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חבולה，傷害人的事（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2248.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חבל，傷害（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2255.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，זכו，無辜（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2136.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 5",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 9",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Richard W. Nysse，Michael J. Chan 修訂｜Enter the Bible，Introductory Issues in Daniel，Darius the Mede",
+          "https://enterthebible.org/courses/daniel/lessons/introductory-issues-in-daniel/",
+          "研究導讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀上 8:46–50",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.8.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "6:7",
+          "question": "眾人聲稱有誰參與？",
+          "phrases": [
+            "國中**所有的總督察**",
+            "國中的**總長**",
+            "國中**所有的監察司**"
+          ],
+          "explanation": "原句有「全部」一詞。中標、新譯使這個聲稱特別突出。讀者已知道但以理也在這個職級之內，能否相信他們代表了每一位總長？[3][1][4][5]"
+        },
+        {
+          "ref": "6:10",
+          "question": "禱告時窗戶怎樣？",
+          "phrases": [
+            "朝耶路撒冷**開著**",
+            "**開向**耶路撒冷",
+            "朝向耶路撒冷**開著**"
+          ],
+          "explanation": "和修清楚指方向，另兩譯的「着」也把狀態譯了出來。三譯在節末都指出他照着從前的習慣行事。[6][3][1][4][5]"
+        },
+        {
+          "ref": "6:16",
+          "question": "這是祝願，還是宣告？",
+          "phrases": [
+            "**願**你的神",
+            "他**必拯救**你",
+            "他**必搭救**你"
+          ],
+          "explanation": "末句的動詞可按未來或祝願理解。和修、新譯讀成對將來的宣告，中標讀成心願。到第 20 節王仍哀聲發問，我們可以聽見他的掛慮。[6][14][3][1][4][5]"
+        },
+        {
+          "ref": "6:18",
+          "question": "王不讓人帶甚麼來？",
+          "phrases": [
+            "任何**娛樂享受**",
+            "帶**樂器**",
+            "任何**娛樂解悶**"
+          ],
+          "explanation": "這個罕見詞的意思未定。和修旁註還有跳舞的女子、食物等譯法。三譯共通的是王當夜禁食，也無法入睡。[6][3][1][4][5]"
+        },
+        {
+          "ref": "6:22",
+          "question": "他有沒有害王？",
+          "phrases": [
+            "任何**害人的事**",
+            "任何**虧損的事**",
+            "任何**錯事**"
+          ],
+          "explanation": "前半節說獅子沒有傷他，後半節用同根名詞說自己沒有傷害王。即使違反禁令，仍能在王面前作這個申辯。[15][16][3][1][4][5]"
+        }
+      ],
+      "passage": "但以理書 6",
+      "focus": [
+        "6:7",
+        "6:10",
+        "6:16",
+        "6:18",
+        "6:22"
+      ],
+      "images": [
+        [
+          "daniel-window.jpg",
+          "右邊的人倚窗跪着，雙手舉起。左邊幾個人從樓梯探頭上來。",
+          "William Holman Hunt《但以理禱告》｜1849 年，石墨、墨水與淡彩素描",
+          "The Met · 2023.675 · Henrietta and Christopher McCall Collection, Purchase, Henrie Jo Barth Bequest, and Museum Acquisitions and Josephine Lois Berger-Nadler Endowment Funds, 2023 · CC0",
+          "https://www.metmuseum.org/art/collection/search/891635",
+          "把窗戶和階梯分開來看。第 10 節說窗朝哪個方向，第 11 節卻沒說人從哪裏進來。畫家讓我們同時看見房間兩端發生的事。若你把左邊遮去，右邊的人平日又是怎樣？[9][10][11]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "禱告",
+        "事奉",
+        "搭救"
+      ],
+      "history": [
+        "瑪代人大流士、禁令與王璽，Hunt 素描。"
+      ],
+      "arguments": [
+        "窗的狀態。",
+        "控方報告漏了甚麼。"
+      ],
+      "connections": [
+        "王上 8、申 24、但 5、7、9。"
+      ],
+      "debates": [
+        "大流士身分、16 語氣、18 難詞、24 株連。"
+      ],
+      "applications": [
+        "日常動作中的感謝。"
+      ],
+      "studyFocus": "王兩次重稱常事奉神如何改變對控詞的理解？",
+      "meditation": "10 的感謝與 13、20 的稱呼。",
+      "faith": "不把株連美化，不鼓勵冒險。",
+      "range": "6"
     }
   },
   "canonical": {
