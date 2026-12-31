@@ -25,10 +25,19 @@ for(const l of items){
  assert.deepEqual(rendered,expected,'Genesis caption '+l.id)
  const words=lesson(l.id).words
  assert.equal((html.match(/class="word"/g)||[]).length,words.length);assert(html.includes('lang="he" dir="rtl"'));assert(html.includes('class="sound" dir="ltr"'))
- for(const [,,gloss,ref] of words)assert(html.includes('<span>這裏的意思</span><strong>'+esc(gloss)+'</strong></h3><small>'+esc(ref)+'</small>'))
+ for(const [term,sound,gloss,ref] of words){
+  assert(html.includes(esc(term)+'</bdi></div><h3><strong>'+esc(gloss)+'</strong></h3></div>'))
+  assert(html.includes('<div class="sense"><i class="sound" dir="ltr">'+esc(sound)+'</i><small>'+esc(ref)+'</small></div>'))
+ }
  if(l.id===11){
-  assert.equal(words.find(w=>w[0]==='זֹאת')[2],'這一位')
-  const lines=html.split('<ol class="word-lines">')[1].split('</ol>')[0].split('<li>').slice(1)
+  const word=words.find(w=>w[0]==='זֹאת')
+  assert.equal(word[2],'這一位')
+  const [lead,fold]=html.split('<details class="more-lines"><summary>')
+  assert(fold,'closed word comparison')
+  assert(lead.includes('後兩次用「她」')&&!lead.includes('class="word-lines"'))
+  const inside=fold.split('</details>')[0]
+  assert(inside.includes('三句原文、直譯與和修對照</summary>')&&inside.includes('希伯來文從右往左讀'))
+  const lines=inside.split('<ol class="word-lines">')[1].split('</ol>')[0].split('<li>').slice(1)
   assert.equal(lines.length,3)
   for(const [i,line] of lines.entries()){
    assert(line.includes('<bdi lang="he" dir="rtl">')&&!line.includes('**'))
