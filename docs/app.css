@@ -24,7 +24,7 @@ article .word+.word{margin-top:1.32em}
 .sense{justify-content:space-between;gap:.14em .6em;margin:.12em 0 .4em}
 .sense .sound{font:italic .99em/1.42 Georgia,"Times New Roman",serif;letter-spacing:.006em;color:#874a25;max-width:100%;overflow-wrap:anywhere}
 .sense small{margin-left:auto;font-size:.8em;font-weight:580;line-height:1.45;letter-spacing:0;color:#705531;background:#f5eddd;border-radius:.42em;padding:.08em .54em;max-width:100%}
-.word p{line-height:1.78;margin-top:.35em;text-wrap:pretty}
+.word p{line-height:1.78;margin-top:.35em}
 .word p+p{margin-top:.65em}
 .word sup{line-height:0}
 .word sup button{font-size:.84em}
