@@ -9,7 +9,7 @@ ctx.packs=paths.map(([file])=>JSON.parse(fs.readFileSync('docs/'+file,'utf8')))
 for(const file of paths[37])assert(fs.statSync('docs/'+file).size>0,file)
 vm.runInContext(`
 data=packs.flat();loaded=true
-const c=zionPsalms,rows=packs[37],ids=[10854,10855,10856,10857,10858,10859,10860,30861,10863]
+const c=zionPsalms,rows=packs[37],ids=[10854,10855,10856,10857,10858,10859,10860,30861,10863,10967,10968,30969,10971,10972,10973,10974,10975]
 assert.equal(c.pack,37)
 assert.equal(c.name,'詩篇')
 assert.equal(bookFiles[c.pack][0],'study/psalms6.json')
@@ -34,6 +34,13 @@ offline()
 assert(dialog.innerHTML.includes('data-a="pin:37"')&&dialog.innerHTML.includes('下載詩篇選讀（八）'))
 for(const [i,d] of c.schedule.entries()){
  assert(shelf.includes('read:'+d.id+'"'))
+ if(d.parts)for(const id of d.parts){
+  location.hash='#read-'+id;routing(true);assert.equal(selected,d.id)
+  const v=initial()
+  v.done[id]='2026-12-01';assert(!validate(v).done[d.id])
+  for(const part of d.parts)v.done[part]='2026-12-03'
+  assert.equal(validate(v).done[d.id],'2026-12-03')
+ }
  assert.equal(deep(d),i<rows.length)
  location.hash='#read-'+d.id;routing(true)
  const html=article()
