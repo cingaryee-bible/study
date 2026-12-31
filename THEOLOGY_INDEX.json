@@ -267791,6 +267791,407 @@
       "meditation": "10 的感謝與 13、20 的稱呼。",
       "faith": "不把株連美化，不鼓勵冒險。",
       "range": "6"
+    },
+    "10923": {
+      "id": 10923,
+      "book": "但以理書",
+      "day": 937,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "כְּבַר אֱנָשׁ",
+          "kəḇar ʾĕnāš",
+          "像人子的，像一個人的",
+          "但 7:13",
+          "起首的 כ 表示相似。「人之子」在這裏形容人的樣式，讀來跟前面「像獅子」相應。單看這個短語，還未說出這一位的名字。要認識他的身分，還須看他在哪裏領受怎樣的國。[6][11][12][13]"
+        ],
+        [
+          "הַקְרְבוּהִי",
+          "haqrəḇûhî",
+          "他們使他近前",
+          "但 7:13",
+          "使役式完成式第三人稱複數，接單數受詞「他」。施行引領的沒有具名，中文順着受引領的那位來譯。這次「來」的終點清楚寫在句裏，就是亙古常在者面前。[6][4][2][5]"
+        ],
+        [
+          "יְבַלֵּא",
+          "yəḇallēʾ",
+          "他要逐漸磨損、折磨",
+          "但 7:25",
+          "亞蘭文 Pael 未完成式第三人稱陽性單數。這個帶有磨耗意味的動詞，讓我們聽見第 21 節打勝仗以後，還有日復一日使人疲乏的壓迫。[6][3][2]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜但以理書 5",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 7",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 7:8–27 及人子附論，意象、判決、時期和小角",
+          "https://biblehub.com/commentaries/cambridge/daniel/7.htm",
+          "學術註釋"
+        ],
+        [
+          "中文標準譯本｜但以理書 7",
+          "https://www.bible.com/zh-TW/bible/312/DAN.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 7",
+          "https://www.bible.com/zh-TW/bible/40/DAN.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC，但以理書 7，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+          "原文底本"
+        ],
+        [
+          "Mitchell L. Chase｜Daniel（The Gospel Coalition Bible Commentary），7:1–28，四獸、人子、聖民與基督",
+          "https://www.thegospelcoalition.org/commentary/daniel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Human-headed winged lion (lamassu)，32.143.2，館藏資料、照片與年代",
+          "https://www.metmuseum.org/art/collection/search/322609",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 322609，公有領域與影像記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/322609",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בר，兒子（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1247.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אנש，人（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/606.htm",
+          "原文詞典"
+        ],
+        [
+          "Richard W. Nysse，Michael J. Chan 修訂｜Enter the Bible，Introductory Issues in Daniel，“One like the Son of man” / Translation issues",
+          "https://enterthebible.org/courses/daniel/lessons/introductory-issues-in-daniel/",
+          "研究導讀"
+        ],
+        [
+          "和合本修訂版・神版｜馬可福音 14:60–65",
+          "https://www.bible.com/zh-TW/bible/2625/MRK.14.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟示錄 13:1–10",
+          "https://www.bible.com/zh-TW/bible/2625/REV.13.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:10",
+          "question": "誰坐下來？",
+          "phrases": [
+            "**庭審**已經開始",
+            "**他坐着**要行審判",
+            "**審判**已經開始"
+          ],
+          "explanation": "亞蘭文把審判或法庭放在「坐下」這動詞之前。和修聚焦於坐席者，旁註和另兩譯着眼於開庭。到第 26 節，這幅畫面會重現。[3][4][2][5][6]"
+        },
+        {
+          "ref": "7:13",
+          "question": "「來」的目的地是哪裏？",
+          "phrases": [
+            "被引領來到**亙古永存者面前**",
+            "被領到**亙古常在者面前**",
+            "到萬古常存者那裡，**被引領到他面前**"
+          ],
+          "explanation": "新譯保留先抵達再被引領近前的兩個動作。比較三譯，盡頭都在剛才展開案卷的地方。[4][2][5][6]"
+        },
+        {
+          "ref": "7:17",
+          "question": "四個王還是四個國？",
+          "phrases": [
+            "興起的**四個王**",
+            "興起的**四個王**",
+            "興起的**四個王**"
+          ],
+          "explanation": "三譯正文都讀「王」，和修旁註保留「國度」的古譯異讀。到第 23 節，解釋第四獸確實用了「國」，可以看出王與所掌管的國關係密切。[4][2][5][6]"
+        },
+        {
+          "ref": "7:22",
+          "question": "判決怎樣臨到眾聖者？",
+          "phrases": [
+            "為至高者的聖徒們**伸張公正**",
+            "為至高者的眾聖者**伸冤**",
+            "為至高者的聖民**伸張正義**"
+          ],
+          "explanation": "原句有判決賜給他們的意思。三譯都按上節他們敗給小角來讀，這一判是為他們討回公道。[3][4][2][5][6]"
+        },
+        {
+          "ref": "7:25",
+          "question": "三段時間怎樣數？",
+          "phrases": [
+            "**一期、二期、半期**",
+            "**一年、兩年、又半年**",
+            "**一載、二載、半載**"
+          ],
+          "explanation": "原文依次是單數、複數和半個時期。三譯都把中間讀成兩個。和修及新譯旁註還可看出，「年」和「二」各有解釋的成分。[4][2][5][6]"
+        }
+      ],
+      "passage": "但以理書 7",
+      "focus": [
+        "7:10",
+        "7:13",
+        "7:17",
+        "7:22",
+        "7:25"
+      ],
+      "images": [
+        [
+          "daniel-lion.jpg",
+          "石雕有人面、鬈鬚、高冠、雙翼和獅身，前腿直立，側面的腳向前跨步。",
+          "人首翼獅｜尼姆魯德，新亞述時期，約主前 883–859 年，石膏岩雕像",
+          "The Met · 32.143.2 · Gift of John D. Rockefeller Jr., 1932 · CC0",
+          "https://www.metmuseum.org/art/collection/search/322609",
+          "亞述人把這類形象安放在王宮入口，視為守護者。雕工給了牠五條腿，從正面看站定，側看卻在邁步。再讀第 4 節，圖中人面獅身的形象，跟異象中失去翅膀、獲得人心的動物有何不同？不能藉此斷定但以理看見的就是這座像。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "人子與聖民",
+        "審判",
+        "伸冤"
+      ],
+      "history": [
+        "伯沙撒元年回敘，亞述人首翼獅。"
+      ],
+      "arguments": [
+        "有人的心和人的眼。",
+        "一位得國與一群得國。"
+      ],
+      "connections": [
+        "可 14、啟 13、但 5。"
+      ],
+      "debates": [
+        "四王古譯、小角、時期、人子群體或代表。"
+      ],
+      "applications": [
+        "記念受壓信徒。"
+      ],
+      "studyFocus": "兩次受賜國度怎樣相照？",
+      "meditation": "21–22 的勝負、27–28 仍驚惶。",
+      "faith": "從受審的耶穌讀人子與聖徒的盼望。",
+      "range": "7"
+    },
+    "10924": {
+      "id": 10924,
+      "book": "但以理書",
+      "day": 938,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הַתָּמִיד",
+          "hattāmîḏ",
+          "那經常獻的祭",
+          "但 8:11–13",
+          "「經常」加上定冠詞，獨立作名詞用。原文不必每次再寫「祭」，聽眾從聖所和早晚的語境就能領會。三節連續出現這個詞，讓人聽出一件本應持續的事被截斷。[2][12][8]"
+        ],
+        [
+          "וְנִצְדַּק",
+          "wəniṣdaq",
+          "就會獲得公正的處置",
+          "但 8:14",
+          "字根 צדק 跟公義有關。這裏用 Niphal 第三人稱陽性單數，主語是跟在後面的聖所。想到先前它被踐踏，就能明白為甚麼恢復應有的地位，對聖所來說也包括重新潔淨、奉獻。[2][7][4][1][5]"
+        ],
+        [
+          "הָבֵן … מֵבִין",
+          "hāḇēn … mēḇîn",
+          "使人明白、要明白……明白的人",
+          "但 8:16–17、27",
+          "兩道命令都是 Hiphil 陽性單數命令式。第一道有「這人」作受詞，第二道直接對這人說。末句則用同一字根的分詞，前面加上表示沒有的詞。聽完整段解釋，再讀這末句格外出人意表。[2][13][1]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜但以理書 8",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC，但以理書 8，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+          "原文底本"
+        ],
+        [
+          "Richard W. Nysse，Michael J. Chan 修訂｜Enter the Bible，Introductory Issues in Daniel，Hebrew and Aramaic",
+          "https://enterthebible.org/courses/daniel/lessons/introductory-issues-in-daniel/",
+          "研究導讀"
+        ],
+        [
+          "中文標準譯本｜但以理書 8",
+          "https://www.bible.com/zh-TW/bible/312/DAN.8.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 8",
+          "https://www.bible.com/zh-TW/bible/40/DAN.8.CNV",
+          "繁體經文"
+        ],
+        [
+          "Mitchell L. Chase｜Daniel（The Gospel Coalition Bible Commentary），8:1–27，亞歷山大、安提阿古四世、常獻祭和潔淨聖所",
+          "https://www.thegospelcoalition.org/commentary/daniel/",
+          "福音派註釋"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 8:1–27，兩羊、日數、稱義的語境及末句異解",
+          "https://biblehub.com/commentaries/cambridge/daniel/8.htm",
+          "學術註釋"
+        ],
+        [
+          "和合本修訂版・神版｜出埃及記 29:38–42",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.29.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Silver tetradrachm of Lysimachos，05.44.430，館藏資料、照片與年代",
+          "https://www.metmuseum.org/art/collection/search/247148",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 247148，公有領域與影像記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/247148",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תמיד，經常、常獻的祭（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8548.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בין，明白與使人明白（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/995.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 74:3–12",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.74.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:12",
+          "question": "與祭一同交出去的是誰？",
+          "phrases": [
+            "**天軍**與常獻的祭",
+            "有**軍隊**和經常獻的祭",
+            "**聖民**連同常獻的祭"
+          ],
+          "explanation": "原詞可以指軍旅。新譯旁註指出跟上文「天象」同字，正文則按第 24 節受害的人來理解。和修讓我們繼續追問天上景象與地上苦難的關係。[4][1][5][2]"
+        },
+        {
+          "ref": "8:14",
+          "question": "聖所會怎樣？",
+          "phrases": [
+            "聖所就必**重歸為聖**",
+            "聖所就必**潔淨**",
+            "聖所才得**潔淨**"
+          ],
+          "explanation": "中標旁註保留「義」，和修旁註列「重行奉獻禮」。前者提醒我們留意字根，後者讓人想到恢復敬拜的行動。[7][4][1][5][2]"
+        },
+        {
+          "ref": "8:21",
+          "question": "哪一個名字已經譯成當代人熟悉的說法？",
+          "phrases": [
+            "就是**希臘王**",
+            "就是**希臘王**",
+            "就是**希臘王**"
+          ],
+          "explanation": "原文是雅完。中標和和修都用旁註交代這個名稱。即使三譯都點明希臘，下一句仍然只說「第一個王」，辨認人名還有一步。[7][4][1][5][2]"
+        },
+        {
+          "ref": "8:26",
+          "question": "要數甚麼？",
+          "phrases": [
+            "兩千三百個**晚上和早晨**",
+            "二千三百**日**",
+            "二千三百個**晚上和早晨**"
+          ],
+          "explanation": "原文只說晚和早，三譯都從第 14 節補回數字。和修在正文數日子，旁註也交代原來的用語和獻祭的背景。[7][4][1][5][2]"
+        },
+        {
+          "ref": "8:27",
+          "question": "誰不明白？",
+          "phrases": [
+            "**無法領悟**它",
+            "但還是**不能了解**",
+            "**不明白**它的意思"
+          ],
+          "explanation": "原句很短，直譯近於「沒有明白的人」。也有人讀作旁人沒有察覺但以理的遭遇。第 15–17 節一直關注但以理自己能否明白，三譯都把末句接回他身上。[7][4][1][5][2]"
+        }
+      ],
+      "passage": "但以理書 8",
+      "focus": [
+        "8:12",
+        "8:14",
+        "8:21",
+        "8:26",
+        "8:27"
+      ],
+      "images": [
+        [
+          "daniel-coin.jpg",
+          "銀幣上的側面人像頭束髮帶，耳朵上方伸出一道彎卷的角。",
+          "利西馬古斯的四德拉克馬銀幣｜馬其頓，主前 297–281 年",
+          "The Met · 05.44.430 · Gift of J. Pierpont Morgan, 1905 · CC0",
+          "https://www.metmuseum.org/art/collection/search/247148",
+          "館方辨認這是頭上帶公綿羊角的亞歷山大大帝。但 8:20–21 把公綿羊給了瑪代和波斯，希臘王卻在公山羊一邊。兩處都見角，意義要按各自的語境判斷。一枚銀幣不能替經文分配角色。[9][10][11]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "聖所",
+        "限期",
+        "明白"
+      ],
+      "history": [
+        "希臘化銀幣、主前 167–164 年。"
+      ],
+      "arguments": [
+        "折角、站立。",
+        "兩個國名與未解的問題。"
+      ],
+      "connections": [
+        "出 29、詩 74。"
+      ],
+      "debates": [
+        "軍隊或聖民、二千三百早晚、27 誰不明白。"
+      ],
+      "applications": [
+        "疲倦時記下一個問題。"
+      ],
+      "studyFocus": "加百列給了哪些答案，仍沒交代甚麼？",
+      "meditation": "扶起、領會和保留問題。",
+      "faith": "聖所得恢復，不推算今日期限。",
+      "range": "8"
     }
   },
   "canonical": {
