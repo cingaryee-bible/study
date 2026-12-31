@@ -265871,6 +265871,232 @@
       "meditation": "7、25、29 所見與兩種牆務。",
       "faith": "肯定代求背景，按語境辨阻止掠奪的實際責任。",
       "range": "22"
+    },
+    "10914": {
+      "id": 10914,
+      "book": "以西結書",
+      "day": 928,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַתֵּרֶא",
+          "wattēreʾ",
+          "她看見了",
+          "結 23:11",
+          "ראה 的 Qal 敘事式，第三人稱陰性單數。句子讓看見的動作先出現，才說明是妹妹。讀者的目光還停留在姊姊被擄的場面，就發現妹妹也在看。[2][4][10]"
+        ],
+        [
+          "וַתִּשְׁלַח",
+          "wattišlaḥ",
+          "她就差遣",
+          "結 23:16",
+          "שלח 的 Qal 敘事式，主語仍是耶路撒冷。接在看見和戀慕之後，賓語是使者。從這個詞開始，讀者看見一座城已經為自己嚮往的勢力採取行動。[2][4][5][11]"
+        ],
+        [
+          "כּוֹס אֲחוֹתֵךְ",
+          "kôs ʾăḥôṯēḵ",
+          "你姊姊的杯",
+          "結 23:32",
+          "杯是附屬形，後面姊妹一字帶第二人稱陰性單數詞尾。原文把整個賓語放在「你必喝」前面。妹妹拿到手的東西，姊姊已經嘗過。[2][4][12]"
+        ],
+        [
+          "שָׁכַחַתְּ אוֹתִי",
+          "šāḵaḥatt ʾôṯî",
+          "你忘記我",
+          "結 23:35",
+          "Qal 完成式，向一座城說話。上一章第 12 節把「我」放在忘記之前，這一節放在後面，接着又用把我丟在背後這個動作，畫出忘記的樣子。[2][4][13][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 23",
+          "https://www.bible.com/zh-TW/bible/312/EZK.23.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 23",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 23",
+          "https://www.bible.com/zh-TW/bible/40/EZK.23.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 23，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 23:1–49，兩座城、結盟、杯與流血",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/23.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），23:1–49，倚賴軍力、背信和偶像",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Terracotta kylix (drinking cup)，74.51.1374，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/240951",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 240951，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/240951",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ראה，看見（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7200.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שלח，差遣（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7971.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כוס，杯（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3563.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שכח，忘記（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7911.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜王下 17:3–8，亞述與撒瑪利亞",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.17.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 3，6–11，猶大看見姊姊的遭遇",
+          "https://www.bible.com/zh-TW/bible/2625/JER.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 22，3–4、12，忘記神與流血",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Luther Seminary｜Enter the Bible，Ezekiel 16:1–63，兩章共用的性暴力修辭及其閱讀風險",
+          "https://enterthebible.org/passage/ezekiel-161-63-israel-the-unfaithful-wife/",
+          "經文研究"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 16，44–46、60–63，另一幅姊妹的圖畫",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "23:4",
+          "question": "她們原屬於誰？",
+          "phrases": [
+            "她們**歸屬我**",
+            "她們都**歸於我**",
+            "她們都**嫁了給我**"
+          ],
+          "explanation": "新譯把婚姻比喻說明。原文用「她們成為我的」這種簡短說法，下一句便提到所生的兒女。[1][2][3][4]"
+        },
+        {
+          "ref": "23:11",
+          "question": "看過之後怎樣？",
+          "phrases": [
+            "看見了**這一切**",
+            "**雖然**看見了",
+            "**雖然**看見了"
+          ],
+          "explanation": "中標把我們帶回剛才發生的事。和修、新譯的「雖然」已經讓人預感，所看見的沒有攔住妹妹。[1][2][3]"
+        },
+        {
+          "ref": "23:14",
+          "question": "牆上的人是怎樣的？",
+          "phrases": [
+            "用**赤紅色顏料**塗畫",
+            "**鮮紅色**的迦勒底人雕刻的像",
+            "用**鮮紅的顏料**所畫"
+          ],
+          "explanation": "雕刻還是繪畫，各譯用詞稍異。三譯都保留那抹鮮明的紅色，使人想起前面亞述人的藍衣。[1][2][3]"
+        },
+        {
+          "ref": "23:32",
+          "question": "杯有多大？",
+          "phrases": [
+            "又深又廣…**容量極大**",
+            "又深又廣，**盛得很多**",
+            "又深又闊，**容量甚大**"
+          ],
+          "explanation": "三譯都先量深廣，再說能盛多少。留到第 34 節才吩咐喝乾，讀者已經知道那意味甚麼。[1][2][3]"
+        },
+        {
+          "ref": "23:38",
+          "question": "相隔了多久？",
+          "phrases": [
+            "在**同一天**",
+            "**同一天**又玷污",
+            "**同一天**，她們還向我作了這事"
+          ],
+          "explanation": "新譯把時間提早說出。若還不清楚和哪一件事發生在同一天，下一節就把兩件事並排寫出來。[1][2][3]"
+        }
+      ],
+      "passage": "以西結書 23",
+      "focus": [
+        "23:4",
+        "23:11",
+        "23:14",
+        "23:32",
+        "23:38"
+      ],
+      "images": [
+        [
+          "ezekiel-two-handled-cup.jpg",
+          "淺褐色陶杯兩側各有一耳，杯腹有深色橫紋，底部有短足。",
+          "雙耳陶飲杯｜東希臘，約主前七世紀末至六世紀",
+          "The Met · 74.51.1374 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/240951",
+          "這只陶杯兩端有耳，杯口寬，杯身頗淺。先知卻要人想像一只又廣又深、盛得很多的杯。這件鄰近時期的飲器只供比較。拿到手上的杯愈大，喝乾它又意味着甚麼？[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 274,
+      "themes": [
+        "兩城的背信",
+        "軍力與偶像",
+        "兒女",
+        "杯"
+      ],
+      "history": [
+        "亞述攻陷撒瑪利亞，耶路撒冷另遣使者。"
+      ],
+      "arguments": [
+        "看見姊姊又看見壁畫。",
+        "同日兒女和聖所。"
+      ],
+      "connections": [
+        "耶 3、王下 17、結 16、22。"
+      ],
+      "debates": [
+        "女性暴力修辭的界線、42 異讀、兩組姊妹。"
+      ],
+      "applications": [
+        "為人選校先聽受影響者。"
+      ],
+      "studyFocus": "故事裏那些沒有名字的兒女去了哪裏？",
+      "meditation": "兩次看見和屬神的生命。",
+      "faith": "承認 48 對讀者可能帶來的創傷，拒絕用審判威嚇受害人。",
+      "range": "23"
     }
   },
   "canonical": {
