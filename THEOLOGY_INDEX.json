@@ -280212,6 +280212,510 @@
       "meditation": "兩批人進城，不預設另讀。",
       "faith": "分辨敘事、奏文與神命，不把古代家庭處置強加今日。",
       "range": "全卷"
+    },
+    "10989": {
+      "id": 10989,
+      "book": "以斯拉記",
+      "day": 998,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הֵעִיר",
+          "hēʿîr",
+          "他激動了",
+          "拉 1:1、5",
+          "兩處是一樣的使役形，動作由神發起，指向人的心靈。和修在王身上用「激發」，在另一群人身上用「感動」。原文兩次都讓神作主語。王發通告，族長等人卻要離開住處，同一個動詞引出兩件不同的事。[1][2][3][4][7]"
+        ],
+        [
+          "חִזְּקוּ בִידֵיהֶם",
+          "ḥizzəqû ḇîḏêhem",
+          "他們使他們的手有力",
+          "拉 1:6",
+          "第一個「他們」是四周的人，第二個指要上去的人。這說法可以指鼓勵、支持。句子跟着列出銀器和牲畜等具體物資。下次讀到有人的手失去力量，可以回來看看，有甚麼曾使他們的手有力。[2][4][5][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記 1",
+          "https://www.bible.com/zh-TW/bible/312/EZR.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 1",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 1",
+          "https://www.bible.com/zh-TW/bible/40/EZR.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 拉 1:1、3、5–8、11，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 1，1、4–11 節，通告、資助與器物總數",
+          "https://biblehub.com/commentaries/cambridge/ezra/1.htm",
+          "研經註釋"
+        ],
+        [
+          "Russell Meek｜Ezra（The Gospel Coalition Bible Commentary），1:1–11，居魯士、耶利米與被擄者",
+          "https://www.thegospelcoalition.org/commentary/ezra/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עור，使人醒起、激動（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5782.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חזק，使手有力（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2388.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜耶 29:10–14",
+          "https://www.bible.com/zh-TW/bible/2625/JER.29.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 45:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.45.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王下 25:13–17",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עלה，上去與帶上去（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5927.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜出 12:35–36",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Silver stemless cup，08.258.52，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/248124",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 248124，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/248124",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:6",
+          "question": "四圍的人怎樣讓人走得動？",
+          "phrases": [
+            "來**支持**他們",
+            "珍寶**支持**他們",
+            "禮物**協助**他們"
+          ],
+          "explanation": "三譯都把手有力的畫面譯成幫助。再讀前面那串名詞，原來四圍的人能把自己手上的東西交出來，叫另一群人有力量去做眼前的工作。[1][2][3][4][8]"
+        },
+        {
+          "ref": "1:8",
+          "question": "從王到領袖之間，還有一道甚麼手續？",
+          "phrases": [
+            "**清點了**交給",
+            "**點交**給",
+            "**按數**交給"
+          ],
+          "explanation": "標準譯本把數點和交給分開來說，和修兩個字把兩個動作合起來，新譯本讓人聽見交接有數可查。這就解釋了為甚麼在出發以前，要停下來讀一份清單。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以斯拉記 1",
+      "focus": [
+        "1:6",
+        "1:8"
+      ],
+      "images": [
+        [
+          "ezra-998-248124.jpg",
+          "銀杯杯身扁淺，兩旁各有一個向上彎的把手。",
+          "雙耳銀杯｜意大利南部希臘工藝，主前四世紀末",
+          "The Met · 08.258.52 · Rogers Fund, 1908 · CC0",
+          "https://www.metmuseum.org/art/collection/search/248124",
+          "先想想，只知道一件器物是銀造的，能看出它從哪裏來、屬於誰嗎？這件銀杯出自意大利的墓葬，時地均與本章不同。不可把它當作設巴薩手上的器皿。[14][15][16]"
+        ]
+      ],
+      "devotionalLength": 267,
+      "themes": [
+        "歸回與應驗",
+        "歸還與給予"
+      ],
+      "history": [
+        "王的通告、族長與司庫"
+      ],
+      "arguments": [
+        "激動兩方",
+        "贈予與歸還",
+        "兩個上去"
+      ],
+      "connections": [
+        "耶 29",
+        "賽 45",
+        "王下 25",
+        "出 12"
+      ],
+      "debates": [
+        "器皿合計不同",
+        "王的私人信仰不可推定"
+      ],
+      "applications": [
+        "收拾借物與歸還署名"
+      ],
+      "studyFocus": "末節兩個上去和前文的期待。",
+      "meditation": "兩個心與兩批銀器。",
+      "faith": "神能使用外邦王，不以通告代替個人信仰見證。",
+      "range": "1"
+    },
+    "10990": {
+      "id": 10990,
+      "book": "以斯拉記",
+      "day": 999,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְלֹא נִמְצָאוּ",
+          "wəlōʾ nimṣāʾû",
+          "卻沒有被找到",
+          "拉 2:62",
+          "動詞是複數的被動形式。發動尋查的是這些人，按名冊卻找不到他們。三譯都用日常的主動說法「找不到」或「尋不着」。句子先報告尋查的結果，再寫對職分的處置，中間沒有一句說他們捏造了身世。[1][2][3][4][7]"
+        ],
+        [
+          "כְּכֹחָם",
+          "kəḵōḥām",
+          "按他們的力量",
+          "拉 2:69",
+          "名詞指力量，開頭的介詞是「按照」，末尾的「他們」承接上一節有些族長。經文給了捐獻的總額，沒有給每戶相同的數目。先看看每個人實有的能力，再來讀這些大數字。[1][2][3][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記 2",
+          "https://www.bible.com/zh-TW/bible/312/EZR.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 2",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.2.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 2",
+          "https://www.bible.com/zh-TW/bible/40/EZR.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 拉 2:59–63、69，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 2，名單結構、59–64 節的譜系與人數",
+          "https://biblehub.com/commentaries/cambridge/ezra/2.htm",
+          "研經註釋"
+        ],
+        [
+          "Russell Meek｜Ezra（The Gospel Coalition Bible Commentary），2:1–70，群體及祭司資格",
+          "https://www.thegospelcoalition.org/commentary/ezra/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מצא，尋見及其被動式（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4672.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כח，第二義項，力量與能力（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3581.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜拉 1:4–11",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 28:29–30",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.28.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 7:5–7、66–67",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cuneiform tablet: record of sale，86.11.150，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/321729",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 321729，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321729",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:63",
+          "question": "限制要維持多久？",
+          "phrases": [
+            "**直到**有一位使用烏陵和土明的祭司興起",
+            "**直到**有會用烏陵和土明的祭司興起來",
+            "**直等到**有能用烏陵和土明來決疑的祭司興起來"
+          ],
+          "explanation": "新譯本把「決疑」的功能說出來。三譯都有等待的意思，卻沒有給讀者一個期限。第 63 節提及的這位祭司，在這張名單裏還沒有出來宣布結果。[1][2][3][4][5]"
+        },
+        {
+          "ref": "2:69",
+          "question": "是先說金額，還是先說人的能力？",
+          "phrases": [
+            "**照著自己的能力**",
+            "**量力**捐入",
+            "**按照自己的力量**"
+          ],
+          "explanation": "和修用兩個字，另兩譯把誰的能力也說明。三譯都在金銀數字以前給讀者這個尺度。第 68 節寫甘心，第 69 節接着講能力。[1][2][3][8]"
+        }
+      ],
+      "passage": "以斯拉記 2",
+      "focus": [
+        "2:63",
+        "2:69"
+      ],
+      "images": [
+        [
+          "ezra-999-321729.jpg",
+          "方形泥版上有密集的楔形文字，靠下的幾行之間留有空隙。",
+          "買賣記錄泥版｜美索不達米亞，巴比倫，約主前 552 年",
+          "The Met · 86.11.150 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321729",
+          "這份文書能證明有人曾經把一宗交易寫下來。換成要核實一個人的祭司世系，需要另一種記錄。這件泥版並非歸回者家譜，也不能推斷族譜的材質。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 260,
+      "themes": [
+        "歸屬與祭司",
+        "公義判斷"
+      ],
+      "history": [
+        "家族、地名與祭司職分"
+      ],
+      "arguments": [
+        "失譜者仍見於名冊",
+        "職務限制與等候",
+        "按力捐獻"
+      ],
+      "connections": [
+        "尼 7 名冊",
+        "出 28 決斷胸袋"
+      ],
+      "debates": [
+        "分項與總數",
+        "缺譜與定罪須分開"
+      ],
+      "applications": [
+        "公正填寫紀錄"
+      ],
+      "studyFocus": "從不得吃至聖物辨清裁決範圍和未決問題。",
+      "meditation": "第 61–62 節和名冊各群。",
+      "faith": "不以譜系遺失推定虛假或神已棄絕。",
+      "range": "2"
+    },
+    "10991": {
+      "id": 10991,
+      "book": "以斯拉記",
+      "day": 1000,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "כְּאִישׁ אֶחָד ／ כְּאֶחָד",
+          "kəʾîš ʾeḥāḏ / kəʾeḥāḏ",
+          "如同一人／一同",
+          "拉 3:1、9",
+          "第 1 節把整群百姓比作一個人。第 9 節也有「一」，省去了「人」字，說幾家人一同監督。在這兩處，讀者能看見他們如何合作。至於各人心裏是甚麼滋味，詩歌響起來以後才慢慢顯露。[1][2][3][4][7]"
+        ],
+        [
+          "וְאֵין הָעָם מַכִּירִים",
+          "wəʾên hāʿām makkîrîm",
+          "百姓分辨不出來",
+          "拉 3:13",
+          "否定詞放在「百姓」之前，接着是表示辨認的複數分詞。不能分辨的首先是百姓自己。讀者已先聽過第 12 節，反倒比身處聲浪裏的人更知道那裏有兩種聲音。[2][4][5][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記 3",
+          "https://www.bible.com/zh-TW/bible/312/EZR.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 3",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.3.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 3",
+          "https://www.bible.com/zh-TW/bible/40/EZR.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 拉 3:1、3、9、12–13，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 3，3、6、12–13 節，祭壇與殿、懼怕和哭聲",
+          "https://biblehub.com/commentaries/cambridge/ezra/3.htm",
+          "研經註釋"
+        ],
+        [
+          "Russell Meek｜Ezra（The Gospel Coalition Bible Commentary），3:1–13，祭壇與奠基",
+          "https://www.thegospelcoalition.org/commentary/ezra/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אחד，一與一同（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/259.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נכר，辨認（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5234.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜拉 2:68–70",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜民 29:1、12",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.29.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 23:33–43",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜代下 5:11–14",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜該 2:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/HAG.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Enceinte du Temple, Vue générale de la face Sud 1，2005.100.373.5，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/286905",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 286905，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/286905",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:3",
+          "question": "懼怕與築壇有甚麼關係？",
+          "phrases": [
+            "**雖然**各地的民眾恐嚇他們",
+            "**因為**他們懼怕鄰邦民族",
+            "**因為**他們懼怕當地的居民"
+          ],
+          "explanation": "和修和新譯本把懼怕讀成築壇的原因，標準譯本把威脅當作他們跨過的阻礙。原句有可表示原因的 כִּי，後面表示恐懼的名詞前又有介詞，接法不尋常。經文沒有說築好祭壇，四周的威脅就消失了。[1][2][3][4][5]"
+        },
+        {
+          "ref": "3:13",
+          "question": "聲音混在一起，誰聽不清？",
+          "phrases": [
+            "**人們**甚至無法分辨",
+            "**百姓**不能分辨",
+            "以致**分不清**"
+          ],
+          "explanation": "標準譯本和和修都明說百姓，新譯本讓我們順着上文讀下來。最後一句把聲音送到遠處。先別把站在遠處聽的人，當成唯一無法分辨的人。[1][2][3][4]"
+        }
+      ],
+      "passage": "以斯拉記 3",
+      "focus": [
+        "3:3",
+        "3:13"
+      ],
+      "images": [
+        [
+          "ezra-1000-286905.jpg",
+          "褐色遠景照片裏，上方石牆橫過畫面，前方地面高低起伏。",
+          "耶路撒冷聖殿區南面遠景｜奧古斯特・薩爾茲曼，1854 年，紙底片鹽紙相片",
+          "The Met · 2005.100.373.5 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/286905",
+          "站在這樣遠的地方，能否分辨誰在哭、誰在笑？照片距離建殿年代逾二千年，借遠近讀第 13 節，不能據此定位當年的祭壇。[14][15][16]"
+        ]
+      ],
+      "devotionalLength": 264,
+      "themes": [
+        "同心與差異",
+        "重建敬拜"
+      ],
+      "history": [
+        "節期與工程時序",
+        "祭壇先於奠基"
+      ],
+      "arguments": [
+        "眾人聚集",
+        "監工一同",
+        "聲音難分"
+      ],
+      "connections": [
+        "民 29、利 23",
+        "代下 5",
+        "該 2"
+      ],
+      "debates": [
+        "因或雖然",
+        "哭泣原因未明"
+      ],
+      "applications": [
+        "在慶賀與合照裏記念失去"
+      ],
+      "studyFocus": "第 8–13 節同一工程可有兩種聲音。",
+      "meditation": "從 1、9、12 節明辨動作和感受。",
+      "faith": "不以喜樂作為忠心服侍的唯一記號。",
+      "range": "3"
     }
   },
   "canonical": {
