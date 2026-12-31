@@ -448,13 +448,22 @@ function source([s,url,category,pg]){
  let type=category||(/biblehub/.test(url)?'原文工具':/metmuseum|britishmuseum|art\.|museum/.test(url)?'館藏資料':/usccb|hkbs|bible.org|biblegateway/.test(url)?'經文及註釋':/map/.test(url)?'地圖':/thetorah/.test(url)?'研究文章':'參考資料')
  return '<small>'+esc(type)+(pg?' · '+esc(pg):'')+'</small>'+link(url,esc(s)+' ↗')
 }
-function wordNote([term,pronunciation,gloss,reference,...notes]){
+const markedPhrase=s=>esc(s).replace(/\*\*([^*]+)\*\*/g,'<mark>$1</mark>')
+function wordLines({lang,version,lines}){
+ const dir=lang==='he'||lang==='arc'?'rtl':'ltr'
+ return '<ol class="word-lines">'+lines.map(([original,literal,excerpt])=>
+  '<li><div class="word-original"><bdi lang="'+esc(lang)+'" dir="'+dir+'">'+markedPhrase(original)+'</bdi></div>'+
+  '<div><span>直譯</span>'+markedPhrase(literal)+'</div>'+
+  (excerpt?'<div class="word-version"><span>'+esc(version)+'</span>'+markedPhrase(excerpt)+'</div>':'')+'</li>'
+ ).join('')+'</ol>'
+}
+function wordNote([term,pronunciation,gloss,reference,...notes],example){
  const hebrew=/[\u0590-\u05ff]/.test(term)
  return '<section class="word">'+
  '<div class="lexeme"><div class="script"><bdi lang="'+(hebrew?'he':'grc')+'" dir="'+(hebrew?'rtl':'ltr')+'">'+esc(term)+'</bdi></div>'+
  '<i class="sound" dir="ltr">'+esc(pronunciation)+'</i></div>'+
- '<div class="sense"><h3>'+esc(gloss)+'</h3><small>'+esc(reference)+'</small></div>'+
- paras(notes)+'</section>'
+ '<div class="sense"><h3><span>這裏的意思</span><strong>'+esc(gloss)+'</strong></h3><small>'+esc(reference)+'</small></div>'+
+ (example?paras(notes.slice(0,1))+wordLines(example)+paras(notes.slice(1)):paras(notes))+'</section>'
 }
 function familyTree([heading,...notes]){
  const branch=(name,relation)=>'<li><b>'+name+'</b><small>'+relation+'</small></li>'
@@ -469,7 +478,7 @@ function translationComparison(l,vbook){
    // For a comparison in another book keep its full reference and explicit chapter.
    const path=crossPath||code+'/'+ref.split(':')[0]
    const rows=versions.map(([label,id],i)=>{
-    const phrase=esc(phrases[i]).replace(/\*\*([^*]+)\*\*/g,'<mark>$1</mark>')
+    const phrase=markedPhrase(phrases[i])
     const verse=versionRefs?.[id]||ref
     const name=verse===ref?label:label+' '+verse
     return '<tr><th scope="row">'+scripture([name,path],id,verse)+'</th><td>'+phrase+'</td></tr>'
@@ -524,7 +533,7 @@ function article(){
   l.sections.map((a,i)=>studySection(l,a,i)).join('')
  if(l.mapNotes)out+=prose(l.mapNotes)
  out+=articleGuides(l.id)
- out+=section(g?'從原文認出全書的線索':'原文細讀',l.words.map(wordNote).join('')+(l.comparisons||[]).map(a=>'<div class="soft">'+a.map(([t,s])=>'<p><b>'+esc(t)+'</b>　'+esc(s)+'</p>').join('')+'</div>').join(''),'words','pencil')
+ out+=section(g?'從原文認出全書的線索':'原文細讀',l.words.map(w=>wordNote(w,l.wordExamples?.[w[0]])).join('')+(l.comparisons||[]).map(a=>'<div class="soft">'+a.map(([t,s])=>'<p><b>'+esc(t)+'</b>　'+esc(s)+'</p>').join('')+'</div>').join(''),'words','pencil')
  if(!guided)out+=translationComparison(l,vbook)
  if(g)out+=(g.pair?prose(g.pair):'')+prose(g.themes)+prose(g.cautions)+section('帶着問題出發',paras(g.explore))
  else out+=prose(l.study)+(l.parallel?section('經文對讀',scripture(l.parallel)+paras([l.parallel[2]])):'')

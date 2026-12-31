@@ -23,7 +23,18 @@ for(const l of items){
  const expected=[...(lesson(l.id).image?.[5]||'').matchAll(/\\[(\\d+)\\]/g)].map(m=>m[1])
  const rendered=[...caption.matchAll(/data-a="ref:(\\d+)"/g)].map(m=>m[1])
  assert.deepEqual(rendered,expected,'Genesis caption '+l.id)
- assert.equal((html.match(/class="word"/g)||[]).length,lesson(l.id).words.length);assert(html.includes('lang="he" dir="rtl"'));assert(html.includes('class="sound" dir="ltr"'));assert(html.includes('class="sense"'))
+ const words=lesson(l.id).words
+ assert.equal((html.match(/class="word"/g)||[]).length,words.length);assert(html.includes('lang="he" dir="rtl"'));assert(html.includes('class="sound" dir="ltr"'))
+ for(const [,,gloss,ref] of words)assert(html.includes('<span>這裏的意思</span><strong>'+esc(gloss)+'</strong></h3><small>'+esc(ref)+'</small>'))
+ if(l.id===11){
+  assert.equal(words.find(w=>w[0]==='זֹאת')[2],'這一位')
+  const lines=html.split('<ol class="word-lines">')[1].split('</ol>')[0].split('<li>').slice(1)
+  assert.equal(lines.length,3)
+  for(const [i,line] of lines.entries()){
+   assert(line.includes('<bdi lang="he" dir="rtl">')&&!line.includes('**'))
+   assert.deepEqual([...line.matchAll(/<mark>([^<]+)<\\/mark>/g)].map(m=>m[1]),[i===2?'זֹּאת':'זֹאת','這一位','這她她'[i]])
+  }
+ }else assert(!html.includes('class="word-lines"')||lesson(l.id).wordExamples)
  assert(!/undefined|NaN|\\[object Object\\]/.test(html),'bad article '+l.id)
  assert(html.includes('禱告')&&html.includes('完成今日研讀'))
  for(const m of html.matchAll(/data-a="ref:(\\d+)"/g))assert(lesson(l.id).sources[+m[1]-1],l.id+' citation '+m[1])

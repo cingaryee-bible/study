@@ -21,11 +21,21 @@ article .word+.word{margin-top:1.7em}
 .lexeme bdi{background:linear-gradient(transparent 75%,#f9e3a6 75% 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;overflow-wrap:anywhere}
 .lexeme .sound{color:#8b4920;font:italic 1em/1.6 Georgia,"Times New Roman",serif}
 .sense{margin:.54em 0 .4em;gap:.25em .65em}
-article .sense h3{font-size:1.1em;line-height:1.5;font-weight:750;margin:0}
+article .sense h3{font-size:1em;line-height:1.75;margin:0}
+.sense h3 span,.word-lines span{font-size:.85em;font-weight:600;white-space:nowrap;color:var(--green);margin-right:.6em}
+.sense h3 strong{font-size:1.1em;font-weight:750;text-decoration:underline .16em #edc16a;text-underline-offset:.16em}
 .sense small{font-size:.82em;font-weight:600;line-height:1.5;color:#704723;background:#f6eedb;border-radius:.45em;padding:.09em .55em}
 .word p{line-height:1.9;margin:.48em 0 0}
 .word p+p{margin-top:.85em}
 .word sup{line-height:0}
+article .word-lines{padding-left:1.32em;margin:.8em 0}
+.word-lines li{margin:0;padding:.55em 0;line-height:1.75}
+.word-lines li+li{border-top:1px solid var(--line)}
+.word-lines li::marker{font-weight:700;color:var(--green)}
+.word-lines bdi{display:inline-block;vertical-align:top;max-width:100%;text-align:start;font:normal 1.25em/1.65 "Times New Roman","Noto Serif Hebrew","SBL Hebrew",serif;letter-spacing:0;color:#214f3b;overflow-wrap:anywhere}
+.word-lines mark{background:#ffedb7;color:inherit}
+.word-lines div:not(.word-original) mark{display:inline-block;max-width:100%;font-weight:700;line-height:1.3}
+.word-lines .word-version{font-size:.92em;color:#65533d}
 @media(max-width:490px){.lexeme{display:block}.lexeme .sound{display:block;margin-top:.12em}.sense{margin-top:.5em}}
 
 .segment summary{align-items:center;gap:10px}
