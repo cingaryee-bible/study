@@ -267142,6 +267142,422 @@
       "meditation": "未見結局、壯士受害。",
       "faith": "不以平安無傷衡量信心。",
       "range": "3"
+    },
+    "10920": {
+      "id": 10920,
+      "book": "但以理書",
+      "day": 934,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שְׁלֵה … רַעְנַן",
+          "šəlēh … raʿnan",
+          "安穩……茂盛",
+          "但 4:4",
+          "兩個陽性單數形容詞並排，形容王在家中和在宮裏的光景。後一個詞常用來形容草木繁茂。還沒正式說夢，王描述自己的話裏已經露出一點樹的影子。[2][10][5]"
+        ],
+        [
+          "פְרֻק",
+          "p̄əruq",
+          "斷絕，除去",
+          "但 4:27",
+          "亞蘭文 Peal 命令式，向王一個人發出。原句只寫一次，兩行共用。上半行把公義放在這個動詞旁邊，下半行把公義說得更清楚，是要王恩待受苦的人。[2][11][3][1][4]"
+        ],
+        [
+          "מַנְדְּעִי",
+          "mandaʿî",
+          "我的理解力",
+          "但 4:34、36",
+          "名詞接第一人稱單數後綴。兩次都是它作主語，配「返回」這個動詞。第一次接着是讚美，第二次才說到王的光榮、威嚴同樣回來。[2][12][1]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜但以理書 4",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC，但以理書 4，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+          "原文底本"
+        ],
+        [
+          "中文標準譯本｜但以理書 4",
+          "https://www.bible.com/zh-TW/bible/312/DAN.4.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 4",
+          "https://www.bible.com/zh-TW/bible/40/DAN.4.CNV",
+          "繁體經文"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 4:4、9–27、34–37，茂盛、時期、諫言古譯及理智",
+          "https://biblehub.com/commentaries/cambridge/daniel/4.htm",
+          "學術註釋"
+        ],
+        [
+          "Mitchell L. Chase｜Daniel（The Gospel Coalition Bible Commentary），4:1–37，大樹、諫言、復位與頌詞",
+          "https://www.thegospelcoalition.org/commentary/daniel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Nebuchadnezzar Recovering His Reason，62.602.164，館藏資料、照片與年代",
+          "https://www.metmuseum.org/art/collection/search/408112",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 408112，公有領域與影像記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/408112",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שלה，安穩（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7954.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פרק，除去（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6562.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מנדע，理解力（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4486.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 31:3–14",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 11:1–9",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.11.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "4:9",
+          "question": "是聽夢，還是說夢？",
+          "phrases": [
+            "**講說**我所看到的夢中異象",
+            "夢中所見的異象和夢的解釋**告訴我**",
+            "夢中所見的異象和夢的意思**告訴我**"
+          ],
+          "explanation": "三譯正文把夢境和解釋一併交給但以理說。和修旁註保留希臘文另一讀法，先聽異象，再說解釋，接第 10 節王親口講夢格外順暢。[3][1][4][2]"
+        },
+        {
+          "ref": "4:16",
+          "question": "「七」有多長？",
+          "phrases": [
+            "**七個時期**從他流過",
+            "經過**七個時期**",
+            "經過**七年的時期**"
+          ],
+          "explanation": "原句把七段時間當作經過的主體，沒有直接用「年」。新譯採用一種古老的解釋，和修把七年放在旁註。[5][3][1][4][2]"
+        },
+        {
+          "ref": "4:26",
+          "question": "王要知道甚麼？",
+          "phrases": [
+            "明白了**上天掌權**",
+            "知道**天在掌權**",
+            "承認**上天的至高者是掌權的**"
+          ],
+          "explanation": "「天」在這裏作主語。新譯從上一節把掌權的至高者點明，讓讀者看出兩句在講同一件事。[3][1][4][2]"
+        },
+        {
+          "ref": "4:27",
+          "question": "誰需要王的憐憫？",
+          "phrases": [
+            "恩待**受苦人**",
+            "憐憫**窮人**",
+            "憐憫**受欺壓者**"
+          ],
+          "explanation": "原句指一群受困苦的人。新譯尤其叫我們問，他們的困境跟掌權者所行的事有甚麼關係？[5][3][1][4][2]"
+        },
+        {
+          "ref": "4:34",
+          "question": "回來的是甚麼？",
+          "phrases": [
+            "我的**理智**回到我身上",
+            "我的**知識**復歸於我",
+            "我的**理智**恢復過來"
+          ],
+          "explanation": "上文人的心換成獸心，這裏恢復的是領悟和判斷的能力。和修的「知識」也可從王如今知道誰掌權來讀。[12][3][1][4][2]"
+        }
+      ],
+      "passage": "但以理書 4",
+      "focus": [
+        "4:9",
+        "4:16",
+        "4:26",
+        "4:27",
+        "4:34"
+      ],
+      "images": [
+        [
+          "daniel-look.jpg",
+          "長髮男子屈腿伏在石旁，一手伸在石上，面孔朝向左上方的光。",
+          "《尼布甲尼撒恢復理智》｜Robert Blyth 據 John Hamilton Mortimer 原作蝕刻，1782 年",
+          "The Met · 62.602.164 · Rogers Fund, 1962 · CC0",
+          "https://www.metmuseum.org/art/collection/search/408112",
+          "把王宮頂上的目光跟這張臉比較。畫家給「舉目」添了光線和背景。再讀第 34–36 節，若要把謀士和大臣也畫進去，應該另選哪一刻？[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 261,
+      "themes": [
+        "憐憫窮人",
+        "權柄",
+        "驕傲"
+      ],
+      "history": [
+        "王室公告與 Blyth 版畫。"
+      ],
+      "arguments": [
+        "說自己茂盛。",
+        "樹下鳥獸到窮人。"
+      ],
+      "connections": [
+        "結 31、創 11。"
+      ],
+      "debates": [
+        "底本節號、4:9 希臘文、七年、斷絕或贖回。"
+      ],
+      "applications": [
+        "聚餐換手。"
+      ],
+      "studyFocus": "但以理解夢為何提到窮人？",
+      "meditation": "樹和城各供應了誰？",
+      "faith": "不可用病況定罪或以施捨換平安。",
+      "range": "4"
+    },
+    "10921": {
+      "id": 10921,
+      "book": "但以理書",
+      "day": 935,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "קִטְרֵי … קִטְרִין",
+          "qiṭrê … qiṭrîn",
+          "關節、結",
+          "但 5:6、12、16",
+          "同一個亞蘭文名詞，先用複數附屬形連着腰部，再用複數獨立形指有待解開的結。王的腰像鬆了節，他急需的恰好是一個懂得解結的人。第 16 節用「解開」的不定詞來說這門本領。[8][12][6]"
+        ],
+        [
+          "יְדַעְתָּ",
+          "yəḏaʿtā",
+          "你知道",
+          "但 5:22",
+          "Peal 完成式，第二人稱陽性單數。王剛才說「我聽說」，但以理卻用「你知道」點明他對前事已有認識。他必須回應自己已經明白的事。[8][2]"
+        ],
+        [
+          "פְּרֵס … פְּרִיסַת … פָּרָס",
+          "pərēs … pərîsaṯ … pārās",
+          "毗勒斯……被分……波斯",
+          "但 5:28",
+          "先把牆上末詞換成單數來讀，再接陰性單數的被動動詞，配合「你的國」。句尾的波斯又有同一組輔音。從分量、分割到得國者的名字，但以理引導聽眾聽出三重回響。[8][13][6]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜但以理書 5",
+          "https://www.bible.com/zh-TW/bible/312/DAN.5.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 5",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 5",
+          "https://www.bible.com/zh-TW/bible/40/DAN.5.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 1",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Mitchell L. Chase｜Daniel（The Gospel Coalition Bible Commentary），5:1–31，王室、第三位、筵席、讀字與判詞",
+          "https://www.thegospelcoalition.org/commentary/daniel/",
+          "福音派註釋"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 5:6–16、22、25–28，解結、稱謂、重量單位與雙關",
+          "https://biblehub.com/commentaries/cambridge/daniel/5.htm",
+          "學術註釋"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 4",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC，但以理書 5，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+          "原文底本"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Belshazzar's Feast，51.501.6341，館藏資料、照片與年代",
+          "https://www.metmuseum.org/art/collection/search/374030",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 374030，公有領域與影像記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/374030",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שרא，鬆開（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8271.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פרס，分量（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6537.htm",
+          "原文詞典"
+        ],
+        [
+          "Richard W. Nysse，Michael J. Chan 修訂｜Enter the Bible，Introductory Issues in Daniel，Belshazzar—son of Nebuchadnezzar? / Darius the Mede",
+          "https://enterthebible.org/courses/daniel/lessons/introductory-issues-in-daniel/",
+          "研究導讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מנה，數算（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4483.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מנא，彌那（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4484.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 115:1–11",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.115.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 1:1–7",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "5:6",
+          "question": "王的身體怎樣？",
+          "phrases": [
+            "腰骨**鬆脫**",
+            "腰骨好像**脫節**",
+            "**兩腳無力**"
+          ],
+          "explanation": "原句提到腰部的結鬆開。新譯按緊接着雙膝相碰的情景描寫下肢，中標、和修保留腰部的意象。[12][1][2][3][8]"
+        },
+        {
+          "ref": "5:22",
+          "question": "伯沙撒跟先王甚麼關係？",
+          "phrases": [
+            "他的**繼位人**",
+            "他的**兒子**",
+            "他的**子孫**"
+          ],
+          "explanation": "原句用「兒子」。中標旁註交代字義，正文說出王位承接的關係。和修旁註另提孫子。怎樣看待前王的經歷，是這個稱謂在勸責中所起的作用。[14][1][2][3][8]"
+        },
+        {
+          "ref": "5:25",
+          "question": "最後一詞開頭的聲音呢？",
+          "phrases": [
+            "提客勒，**賠珥新**",
+            "提客勒，**烏法珥新**",
+            "提客勒，**烏法珥新**"
+          ],
+          "explanation": "「烏」把原句連詞「和」的讀音也帶進來。中標直接音譯後面的複數名詞。三譯都把首詞重複兩次。[6][1][2][3][8]"
+        },
+        {
+          "ref": "5:26",
+          "question": "神數算了甚麼？",
+          "phrases": [
+            "數算了你國的**年日**",
+            "數算你國的**年日**",
+            "數算了你國度的**年日**"
+          ],
+          "explanation": "原句只寫數算你的國。中標註明「的年日」是補語。末了說神已使它終結，三譯因而都把時間的含義譯出來。[15][1][2][3][8]"
+        },
+        {
+          "ref": "5:28",
+          "question": "解釋末詞時怎樣讀？",
+          "phrases": [
+            "**賠珥新**",
+            "**毗勒斯**",
+            "**毘勒斯**"
+          ],
+          "explanation": "中標沿用上文稱呼，方便辨認。另兩譯換成單數的讀音，和修和新譯旁註都把兩節連起來。留心變化，便不會多算了一個詞。[6][1][2][3][8]"
+        }
+      ],
+      "passage": "但以理書 5",
+      "focus": [
+        "5:6",
+        "5:22",
+        "5:25",
+        "5:26",
+        "5:28"
+      ],
+      "images": [
+        [
+          "daniel-feast.jpg",
+          "席間人物轉頭仰望右上方的亮處，左面的燈架和桌上的器皿從暗處浮現。",
+          "Jan Muller《伯沙撒的筵席》｜約 1598 年，雕版畫",
+          "The Met · 51.501.6341 · The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1951 · CC0",
+          "https://www.metmuseum.org/art/collection/search/374030",
+          "先找燈，再找牆上的字。畫家替我們安排了視線，也選了文字的排列。第 5 節只交代兩者的相對位置。館藏解說把設宴者誤寫為尼布甲尼撒，請按第 1 節辨認伯沙撒。版畫可供欣賞後人怎樣讀這一幕，人物身分和題字以經文為準。[2][9][10][11]"
+        ]
+      ],
+      "devotionalLength": 262,
+      "themes": [
+        "王國交替",
+        "器皿",
+        "氣息與榮耀"
+      ],
+      "history": [
+        "拿波尼度之子、版畫題字與原頁誤植。"
+      ],
+      "arguments": [
+        "解結與數算。",
+        "顯出的手與王的氣息。"
+      ],
+      "connections": [
+        "詩 115、但 1、4。"
+      ],
+      "debates": [
+        "兒子或繼位人、位列第三、四詞三解。"
+      ],
+      "applications": [
+        "慶功聚會後重述好消息。"
+      ],
+      "studyFocus": "誰有生殺之權，誰掌氣息？",
+      "meditation": "知道前事與怎樣稱頌。",
+      "faith": "王有責任按所知道的謙卑。",
+      "range": "5"
     }
   },
   "canonical": {
