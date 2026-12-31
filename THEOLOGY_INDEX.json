@@ -282491,6 +282491,263 @@
       "meditation": "名單外妻兒的處境。",
       "faith": "不以歸回事件迫人離婚或留下受害。",
       "range": "10"
+    },
+    "11001": {
+      "id": 11001,
+      "book": "以斯拉記",
+      "day": 1011,
+      "kind": "整合",
+      "revision": 2,
+      "words": [
+        [
+          "כָּל־הַקָּהָל",
+          "kol-haqqāhāl",
+          "全會眾",
+          "拉 2:64，10:12",
+          "「全」後面接着有定冠詞的單數名詞「會眾」。這個集合名詞能把許多人放在一起說。前一次接着報出合計人數，後一次用複數動詞寫他們回答。哪些人被算在內，要從每一處的上下文去看。[2][11][13][18]"
+        ],
+        [
+          "קוֹל גָּדוֹל",
+          "qôl gāḏôl",
+          "大聲音",
+          "拉 3:12，10:12",
+          "「聲音」後面用「大」來形容。第三章前面還有介詞 בְּ，說老人怎樣大聲哭號。到了第十章，會眾回答也用這兩個字。兩處都讓人聽得見，至於聲音代表甚麼，要看它和哪個動作連在一起。[5][11][13][15][16][19]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記 2",
+          "https://www.bible.com/zh-TW/bible/312/EZR.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 2",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.2.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 2",
+          "https://www.bible.com/zh-TW/bible/40/EZR.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜以斯拉記 3",
+          "https://www.bible.com/zh-TW/bible/312/EZR.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 3",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.3.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 3",
+          "https://www.bible.com/zh-TW/bible/40/EZR.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜以斯拉記 8",
+          "https://www.bible.com/zh-TW/bible/312/EZR.8.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 8",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.8.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 8",
+          "https://www.bible.com/zh-TW/bible/40/EZR.8.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜以斯拉記 10",
+          "https://www.bible.com/zh-TW/bible/312/EZR.10.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 10",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.10.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 10",
+          "https://www.bible.com/zh-TW/bible/40/EZR.10.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 拉 2:64，3:11–12，8:20，10:1、12，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 2，第 59–65 節，家系及會眾數目",
+          "https://biblehub.com/commentaries/cambridge/ezra/2.htm",
+          "研經註釋"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 3，第 11–13 節，唱和與呼聲",
+          "https://biblehub.com/commentaries/cambridge/ezra/3.htm",
+          "研經註釋"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 10，第 1、12–15、44 節，回答、異議及末句",
+          "https://biblehub.com/commentaries/cambridge/ezra/10.htm",
+          "研經註釋"
+        ],
+        [
+          "Russell Meek｜Ezra（The Gospel Coalition Bible Commentary），8:1–23，河邊召集及禁食禱告",
+          "https://www.thegospelcoalition.org/commentary/ezra/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קהל，會眾（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6951.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קול，聲音（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6963.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ענה，回答與歌唱分列（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6030.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜該 2:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/HAG.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 12:40–43",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Un Sung Kwak｜Rhetoric in 1 Esdras 3:1–5:6，表 5.4 與註 468，拉 10:44 平行記載",
+          "https://ora.ox.ac.uk/objects/uuid%3A090e3de6-1e33-4599-b574-b061ab688765/files/d2227mq343#page=196",
+          "文本研究"
+        ],
+        [
+          "和合本修訂版・神版｜拉 4:24",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 5:1–2",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 1:1–6",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Enceinte du Temple, Vue générale de la face Est, Pl. 1，2005.100.373.12，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/286912",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 286912，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/286912",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:65",
+          "question": "總數之後還有誰？",
+          "phrases": [
+            "**此外**還有他們的僕婢",
+            "**此外**，還有他們的僕婢",
+            "**此外**，還有他們的僕婢"
+          ],
+          "explanation": "三譯第一個詞都一樣。這個「此外」說明剛才的數字沒有包括這裏另列的人。至於他們在神面前有多少價值，這個統計方法不能告訴我們。[1][2][3][14]"
+        },
+        {
+          "ref": "3:11",
+          "question": "你聽得見有人彼此回應嗎？",
+          "phrases": [
+            "**歌唱**說",
+            "他們**彼此唱和**",
+            "向耶和華**歌唱**"
+          ],
+          "explanation": "和修讓我們聽見彼此的回應。另外兩譯只說歌唱。下一句都寫到眾百姓大聲呼喊。即使不知道詩班怎樣排列，仍能留意誰接着發聲。[4][5][6][15]"
+        },
+        {
+          "ref": "8:20",
+          "question": "每一個人都怎樣被記起？",
+          "phrases": [
+            "全都被**列入了名單**",
+            "全都是**按名指定**的",
+            "全都是**按名呼召**的"
+          ],
+          "explanation": "標準譯本讓人想到一份名單，和修和新譯本讓人聽見指名的行動。翻看這一節，給我們讀到的卻只有合計人數和他們要做的事。[7][8][9][13]"
+        },
+        {
+          "ref": "10:12",
+          "question": "這一次，大家怎樣回應？",
+          "phrases": [
+            "全體會眾**大聲回應**說",
+            "全會眾**大聲回答**說",
+            "全體會眾都**大聲回答**說"
+          ],
+          "explanation": "三譯都讓我們聽見會眾一起回答。若要知道他們答應了甚麼，記得把引號裏面的話一直讀完，讀到他們提出按日期來辦理。[10][11][12][16]"
+        }
+      ],
+      "passage": "以斯拉記整合",
+      "focus": [
+        "2:65",
+        "3:11",
+        "8:20",
+        "10:12"
+      ],
+      "images": [
+        [
+          "ezra-1011-286912.jpg",
+          "遠望一列城牆，牆後露出低矮屋頂，近處有一條小路橫過山坡。",
+          "耶路撒冷，從東面遠望殿區之一｜Auguste Salzmann，1854 年，鹽紙相片",
+          "The Met · 2005.100.373.12 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/286912",
+          "站在這麼遠的地方，能不能分辨聚集的人各自在做甚麼？回想 3:13，經文特意交代哪一樣東西傳到了遠處。這是十九世紀的城景，照片不能復原當時的殿和人群。[27][28][29]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "群體記憶和共同回應"
+      ],
+      "history": [
+        "名冊及殿前兩場聚集"
+      ],
+      "arguments": [
+        "數目後的此外",
+        "回答後的只是",
+        "孩子的去留"
+      ],
+      "connections": [
+        "該 2",
+        "尼 12",
+        "拉 5 接亞 1"
+      ],
+      "debates": [
+        "唱和與回答非同義",
+        "妻兒後續未決"
+      ],
+      "applications": [
+        "同禱有時開口有時聆聽"
+      ],
+      "studyFocus": "3:11、10:12 輔音相近，聲音所說的不同。",
+      "meditation": "重讀第三章的聲音。",
+      "faith": "不把全會眾的回應當作人人有同一經歷。",
+      "range": "以斯拉記 2:59–65、以斯拉記 3:1–6、10–13、以斯拉記 8:15–23、以斯拉記 10:1–4、9–15、44"
     }
   },
   "canonical": {
