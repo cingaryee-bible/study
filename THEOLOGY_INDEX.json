@@ -275968,6 +275968,404 @@
       "meditation": "三次聆聽及 17、23 節命令。",
       "faith": "神的審判絕不授權人欺壓受苦者。",
       "range": "51"
+    },
+    "10962": {
+      "id": 10962,
+      "book": "以賽亞書",
+      "day": 975,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מָלַךְ אֱלֹהָיִךְ",
+          "mālaḵ ʾĕlōhāyiḵ",
+          "你的神作王了",
+          "賽 52:7",
+          "這種宣告在君王登位時可以聽到。動詞放在前面，說話的人用陰性單數的「你的」，把消息直接報給錫安。第 5 節受人褻瀆的那個名字，現在整座城要再聽一次，祂在這裏掌權。[2][4][6][8]"
+        ],
+        [
+          "וּמְאַסִּפְכֶם",
+          "ûməʾassip̄ḵem",
+          "又作你們的後衛",
+          "賽 52:12",
+          "這是帶着「你們」的分詞，指走在隊伍後面收隊的那一位。認出前頭有人帶路還不夠。詩人把讀者的視線帶到最後，看看在行列的另一端是誰。[2][4][5][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 52",
+          "https://www.bible.com/zh-TW/bible/312/ISA.52.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 52",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.52.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 52",
+          "https://www.bible.com/zh-TW/bible/40/ISA.52.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 賽 52:1–12，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "原文底本"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 52，3、7–8、11–12 節，贖價及歸途",
+          "https://biblehub.com/commentaries/cambridge/isaiah/52.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 52，2、7、11 節異讀及譯註",
+          "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 51:9–52:12 四組重複命令",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מלך，作王（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4427.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אסף，作隊伍的後衛（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/622.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 51:5、9、17、23",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.51.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 48:20–21，離開巴比倫",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.48.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 12:11、31–39，匆忙出發",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅 10:13–17，奉差遣與聽見",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Porte Saint-Étienne, Intérieur，2005.100.373.144，材質、年代及圖像",
+          "https://www.metmuseum.org/art/collection/search/287035",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 287035，圖像及公有領域資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/287035",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "52:11",
+          "question": "第一次叫他們出來，從哪裏出來？",
+          "phrases": [
+            "要從**巴比倫**出來",
+            "你們要從**巴比倫**出來",
+            "要從**那裡**出來"
+          ],
+          "explanation": "第一道吩咐用 מִשָּׁם，即「從那裏」。標準譯本旁註也交代了這一點。新譯本到第二次才補出巴比倫。若想知道這個地名從哪裏來，可以回看 48:20 明說的地方。[1][2][3][4][11]"
+        },
+        {
+          "ref": "52:12",
+          "question": "怎樣離開？",
+          "phrases": [
+            "出來**不必匆忙**",
+            "出來**必不致匆忙**",
+            "出來，**不必著急**"
+          ],
+          "explanation": "兩個「不」接連出現，匆忙和奔逃都否定了。和修讀來像給整群人的保證。其餘兩譯的「不必」也讓人聽出，接連催人出發和催人慌忙奔走是兩回事。[1][2][3][4]"
+        }
+      ],
+      "passage": "以賽亞書 52:1–12",
+      "focus": [
+        "52:11",
+        "52:12"
+      ],
+      "images": [
+        [
+          "isaiah-975-287035.jpg",
+          "從城內望向城門，拱洞開在厚石牆間，光線照在不平的路上。",
+          "耶路撒冷，聖司提反門內側｜奧古斯特・薩爾茲曼，1854 年，紙底片鹽紙相片",
+          "The Met · 2005.100.373.144 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/287035",
+          "站在城裏等候，跟站在城外遠望，可以看見的事有甚麼分別？照片拍下十九世紀的城門，幫我們想像視野的變化。這不是先知時代的門，也無從認定報信者走過此路。[14][15][16]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "救贖與作王",
+        "出離與聖潔"
+      ],
+      "history": [
+        "城門視野與守望者",
+        "器皿歸途"
+      ],
+      "arguments": [
+        "喚醒錫安",
+        "守望者傳唱",
+        "催促卻不必奔逃"
+      ],
+      "connections": [
+        "賽 48、51",
+        "出 12",
+        "羅 10"
+      ],
+      "debates": [
+        "坐下與被擄異讀",
+        "巴比倫補譯",
+        "匆忙的對照"
+      ],
+      "applications": [
+        "預留交接時間"
+      ],
+      "studyFocus": "12 節首尾的看顧與 8 節返回的主。",
+      "meditation": "9 節廢墟和 12 節隊伍。",
+      "faith": "上主主動救贖，潔淨是回應。",
+      "range": "52:1–12"
+    },
+    "10963": {
+      "id": 10963,
+      "book": "以賽亞書",
+      "day": 976,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "כֻּלָּנוּ",
+          "kullānû",
+          "我們眾人",
+          "賽 53:6",
+          "第一個字和最後一個字完全相同。「我們眾人」走迷，末了落在他身上的是「我們眾人」的罪孽。中間細說「各人」，讓站在群體中說話的每一位，都有自己那條偏行的路要承認。[4][5][6][7]"
+        ],
+        [
+          "אָשָׁם",
+          "ʾāšām",
+          "贖愆祭",
+          "賽 53:10",
+          "和修本節譯作「贖罪祭」。同一個希伯來名詞在利 5:15 譯作「贖愆祭」，那段講到所犯的過失要有賠補。這裏借用祭的用語，把僕人的性命和別人留下的罪責放在一起。詩沒有交代一套實際獻祭的儀節。[5][7][11][13][15]"
+        ],
+        [
+          "יַצְדִּיק",
+          "yaṣdîq",
+          "他要使人稱義",
+          "賽 53:11",
+          "動詞緊接着形容僕人是義的那個字，兩個字同根。往後讀，知道得着宣告的是許多人。第 9 節先替一位無辜者作證，這裏卻說這位義僕要使別人也得着有利的判決。下半句說他親自擔當他們的罪孽。[5][7][11][14]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 52",
+          "https://www.bible.com/zh-TW/bible/312/ISA.52.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 52",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.52.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 52",
+          "https://www.bible.com/zh-TW/bible/40/ISA.52.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜以賽亞書 53",
+          "https://www.bible.com/zh-TW/bible/312/ISA.53.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 53",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.53.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 53",
+          "https://www.bible.com/zh-TW/bible/40/ISA.53.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 賽 52:13–53:12，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "原文底本"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 52，13–15 節，僕人的高升與面貌",
+          "https://biblehub.com/commentaries/cambridge/isaiah/52.htm",
+          "研經註釋"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 53，1–9、11 節，說話者與敘述角度",
+          "https://biblehub.com/commentaries/cambridge/isaiah/53.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 52，14–15 節，代詞與「灑」的語法",
+          "https://www.biblegateway.com/passage/?search=Isaiah+52&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "NET Bible｜Isaiah 53，8–11 節，斷句、祭與稱義",
+          "https://www.biblegateway.com/passage/?search=Isaiah+53&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 52:13–53:12，受苦、代贖與高升",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אָשָׁם，賠償與贖愆祭（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/817.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צדק，宣告為義（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6663.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜利 5:14–16，賠補與贖愆祭",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜徒 8:26–39，腓利所讀的僕人之歌",
+          "https://www.bible.com/zh-TW/bible/2625/ACT.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜林前 15:3–8、35–44，受死、埋葬與復活的身體",
+          "https://www.bible.com/zh-TW/bible/2625/1CO.15.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜彼前 2:21–25，歸回牧人",
+          "https://www.bible.com/zh-TW/bible/2625/1PE.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜太 8:14–17，耶穌醫治病人",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Ram figurine，74.57.15，材質、年代及圖像",
+          "https://www.metmuseum.org/art/collection/search/244796",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 244796，圖像及公有領域資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/244796",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "52:13",
+          "question": "僕人做事，有甚麼值得我們等着看？",
+          "phrases": [
+            "我的僕人必**行事通達**",
+            "我的僕人行事必**有智慧**",
+            "我的僕人必**行事亨通**"
+          ],
+          "explanation": "有人着眼於行事明智，有人看重事情得以成就。眼前那張臉叫人一時難以相信這樣的評語。到 53:10 才明說，是誰所喜悅的事在他手中亨通。[1][2][3][5][8][10]"
+        },
+        {
+          "ref": "53:10",
+          "question": "誰把生命獻上？",
+          "phrases": [
+            "當**他**把自己的性命作為贖罪祭時",
+            "當**他的生命**作為贖罪祭時",
+            "**耶和華**若以他的性命作贖罪祭"
+          ],
+          "explanation": "תָּשִׂים 可以是「她放置」或「你放置」，「性命」是陰性名詞。標準譯本理解為僕人獻上自己，和修正文留下空間，新譯本把動作歸給耶和華。到第 12 節，僕人自己「傾倒」生命，和上主的旨意並排出現。[4][5][6][7][11]"
+        },
+        {
+          "ref": "53:11",
+          "question": "誰認識誰？",
+          "phrases": [
+            "使許多人因**認識他**得稱為義",
+            "因**自己的認識**",
+            "使許多人因**認識他**而得稱為義"
+          ],
+          "explanation": "בְּדַעְתּוֹ 中「他」可以表示認識的人，也可以表示被認識的對象。和修讓我們注意僕人自己所知道的，另外兩譯讓我們想到人認識僕人。三譯接着都把擔當罪孽這件事放在僕人身上。[4][5][6][7][11]"
+        }
+      ],
+      "passage": "以賽亞書 52:13–53:12",
+      "focus": [
+        "52:13",
+        "53:10",
+        "53:11"
+      ],
+      "images": [
+        [
+          "isaiah-976-244796.jpg",
+          "淺褐色陶製公羊側身而立，長吻朝左，頭旁的角捲成一圈。",
+          "公綿羊陶像｜塞浦路斯，約主前 600–480 年",
+          "The Met · 74.57.15 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/244796",
+          "從一隻站着不動的羊看回第 6、7 節。先看動詞，才知道哪一隻羊轉身、哪一隻被牽走。這件陶像所表現的是公羊。詩用了羊群、羔羊和剪毛的羊幾幅不同圖畫，不能靠一件陶像辨明每一隻。[20][21][22]"
+        ]
+      ],
+      "devotionalLength": 271,
+      "themes": [
+        "僕人與代贖",
+        "認罪與稱義",
+        "受死復活"
+      ],
+      "history": [
+        "公羊陶像與羊群比喻",
+        "贖愆祭"
+      ],
+      "arguments": [
+        "君王閉口",
+        "我們改判",
+        "僕人無聲而代求"
+      ],
+      "connections": [
+        "利 5",
+        "徒 8",
+        "林前 15",
+        "彼前 2",
+        "太 8"
+      ],
+      "debates": [
+        "灑或驚奇",
+        "誰獻祭",
+        "光字",
+        "認識的主體"
+      ],
+      "applications": [
+        "不替他人負罪，承認自己的選擇"
+      ],
+      "studyFocus": "首尾兩次稱謂，閉口、不開口與代求。",
+      "meditation": "53:4–6 判斷及 7、12 節。",
+      "faith": "基督代贖與身體復活，拒絕以醫治評估信心。",
+      "range": "52:13–15、53"
     }
   },
   "canonical": {
