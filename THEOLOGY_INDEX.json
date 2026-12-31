@@ -265210,6 +265210,447 @@
       "meditation": "母獅與荒城分別聽見甚麼。",
       "faith": "不抹去領袖造成的傷害，也讓哀歌唱完。",
       "range": "19"
+    },
+    "10911": {
+      "id": 10911,
+      "book": "以西結書",
+      "day": 925,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אִדָּרֵשׁ",
+          "ʾiddārēš",
+          "讓人來求問我",
+          "結 20:3、31",
+          "דרש 的 Niphal 未完成式，第一人稱單數。第 3 節前面還是長老主動來求問，後面在起誓的句子裏，換成神決定是否容人求問。第 31 節同一詞形連用兩次。[2][4][10]"
+        ],
+        [
+          "נָתַתִּי",
+          "nāṯattî",
+          "我給了",
+          "結 20:25",
+          "נתן 的 Qal 完成式，第一人稱單數。第 11 節的「賜給」也是這個動詞，這裏更有獨立的「我」。譯成「任憑」已包含對神怎樣施行審判的理解。[1][2][3][4][11]"
+        ],
+        [
+          "וָאֲטַמֵּא",
+          "wāʾăṭammēʾ",
+          "我使他們不潔",
+          "結 20:26",
+          "טמא 的 Piel 敘事式，說話的「我」仍是神。第 31 節同一字根卻說「你們」被玷污。兩處並讀，不能把作供物的人的責任挪走，也不能略去神施行審判的主動語氣。[2][4][12]"
+        ],
+        [
+          "וְהַעֲבַרְתִּי",
+          "wəhaʿăḇartî",
+          "我要使人經過",
+          "結 20:37",
+          "עבר 的 Hiphil 連續完成式。第 31 節是百姓使兒子經火，這一次卻是神使「你們」從杖下經過。輪到大人自己面對神的察驗了。[2][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 20",
+          "https://www.bible.com/zh-TW/bible/312/EZK.20.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 20",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 20",
+          "https://www.bible.com/zh-TW/bible/40/EZK.20.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 20，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 20:1–49，律例、頭生與曠野的審判",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/20.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），20:1–44，求問與幾代人的悖逆",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Staff，14.3.61，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/555681",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 555681，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/555681",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דרש，求問（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1875.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נתן，給（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5414.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，טמא，玷污（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2930.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עבר，經過（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5674.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜出 13:11–16，長子要贖出",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.13.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 12:29–32，禁止焚燒兒女",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 31:12–17，安息日的記號",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.31.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 21，1–5，向南方與向耶路撒冷",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 14，1–6，長老求問",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "20:12",
+          "question": "安息日怎樣連着雙方？",
+          "phrases": [
+            "我和他們之間的**記號**",
+            "在我與他們中間作**記號**",
+            "作我與他們之間的**憑據**"
+          ],
+          "explanation": "「憑據」提醒我們，這一天能讓人認明一段關係。三譯下一句都說到神親自使人分別為聖。[1][2][3][16]"
+        },
+        {
+          "ref": "20:22",
+          "question": "怒氣要傾倒時，神做了甚麼？",
+          "phrases": [
+            "為我的名**克制**行事",
+            "我卻**縮手**而未如此行",
+            "為了我名的緣故**縮手**"
+          ],
+          "explanation": "中標正文解釋縮手的意思，旁註還原手的動作。這隻手到了第 34 節又要伸出來。[1][2][3]"
+        },
+        {
+          "ref": "20:25",
+          "question": "不能給人生命的律例怎樣來？",
+          "phrases": [
+            "我也**任憑**他們有",
+            "我也**任**他們遵行",
+            "我也把不好的律例和不能藉以存活的典章**賜給**他們"
+          ],
+          "explanation": "新譯保留了「給」字，讓第 11 節和本節迎面相撞。另兩譯先替讀者指出一條理解的路。[1][2][3][11]"
+        },
+        {
+          "ref": "20:26",
+          "question": "甚麼使他們不潔？",
+          "phrases": [
+            "因這些**供物**而不潔",
+            "在這**供物**上玷污自己",
+            "都經火作**供物**"
+          ],
+          "explanation": "三譯都明說經火。第 26 節原文只寫使頭生的經過，到了第 31 節才明說是經火。[1][2][3][4][13]"
+        },
+        {
+          "ref": "20:37",
+          "question": "從誰的杖下經過？",
+          "phrases": [
+            "從**杖**下經過",
+            "從**杖**下經過",
+            "從**牧人的杖**下經過"
+          ],
+          "explanation": "新譯點出牧人查看羊群的畫面。下半句再說到約，讀者便知道這次查看與誰能進入那地有關。[1][2][3][5]"
+        }
+      ],
+      "passage": "以西結書 20",
+      "focus": [
+        "20:12",
+        "20:22",
+        "20:25",
+        "20:26",
+        "20:37"
+      ],
+      "images": [
+        [
+          "ezekiel-long-staff.jpg",
+          "一根狹長的木杖，略帶弧度，從一端向另一端漸細。",
+          "木杖｜埃及孟斐斯地區，約主前 1981–1802 年",
+          "The Met · 14.3.61 · Rogers Fund and Edward S. Harkness Gift, 1914 · CC0",
+          "https://www.metmuseum.org/art/collection/search/555681",
+          "這根埃及木杖長約一米三七，年代遠早於以西結，館方沒有指明是牧杖。試想像一根杖橫在面前，整群人從下面逐一經過。第 37 節這個動作發生在哪一段路上？[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 278,
+      "themes": [
+        "求問",
+        "曠野兩代",
+        "神的名",
+        "律例"
+      ],
+      "history": [
+        "被擄第七年，長老面前重述出埃及。"
+      ],
+      "arguments": [
+        "他們變成你們。",
+        "從列邦出來未必進地。"
+      ],
+      "connections": [
+        "出 13、31、申 12、結 14、21。"
+      ],
+      "debates": [
+        "25–26 主動審判與任憑，37 古譯，章界。"
+      ],
+      "applications": [
+        "問家中慣例由誰承受代價。"
+      ],
+      "studyFocus": "25 的給可否只讀成任憑？",
+      "meditation": "四次為我名的緣故，兩代人的選擇。",
+      "faith": "保留神主動語態與人責任，拒絕用獻祭傷害孩子。",
+      "range": "20"
+    },
+    "10912": {
+      "id": 10912,
+      "book": "以西結書",
+      "day": 926,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "חַרְבִּי",
+          "ḥarbî",
+          "我的刀",
+          "結 21:3",
+          "希伯來文本第 8 節。名詞帶第一人稱單數詞尾，說話的是耶和華。第 19 節，原文用同一名詞接上「巴比倫王」，在同一場兵禍中，先知讓我們看見兩重行動。[2][4][10]"
+        ],
+        [
+          "הֵאָנַח",
+          "hēʾānaḥ",
+          "你要嘆息",
+          "結 21:6",
+          "希伯來文本第 11 節。Niphal 命令式，陽性單數。神要先知在眾目睽睽之下嘆氣。下一節旁觀的人用同一字根問他，神給先知的命令已變成旁人的問題。[2][4][11]"
+        ],
+        [
+          "לִקְסָם קָסֶם",
+          "liqsām qāsem",
+          "為要占卜",
+          "結 21:21",
+          "希伯來文本第 26 節。介詞接 Qal 不定詞，後面再接同根名詞。這裏說明巴比倫王站在路口的用意。下文的動作都圍繞着這個目的。[1][2][4][12]"
+        ],
+        [
+          "הַמִּשְׁפָּט",
+          "hammišpāṭ",
+          "那權利，審判權",
+          "結 21:27",
+          "希伯來文本第 32 節。帶冠詞的名詞跟在「屬於他」之後，指那位有權承受的人。王冠可以從一人頭上摘下來，卻要等神決定誰有權接過去。[2][4][5][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 21",
+          "https://www.bible.com/zh-TW/bible/312/EZK.21.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 21",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 21",
+          "https://www.bible.com/zh-TW/bible/40/EZK.21.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 21:6–37（中文 21:1–32），經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 21:1–32，從林火到刀劍，岔路與王權",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/21.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），20:45–21:32，先知的嘆息與刀的去向",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Arrowhead，1977.234.22，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/326253",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 326253，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/326253",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חרב，刀（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2719.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אנח，嘆息（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/584.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קסם，占卜（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7080.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，משפט，判斷、權利（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4941.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 20，45–49，南方的火",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 18，19–24，各人的罪與生命",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜申 18:9–15，禁止占卜和聽從先知",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 4，1–3，磚上的耶路撒冷",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 17，15–20、24，背誓與高低逆轉",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "21:3",
+          "question": "刀要剪除誰？",
+          "phrases": [
+            "把**義人和惡人**都剪除",
+            "把**義人和惡人**從你中間剪除",
+            "把**義人和惡人**都從你那裡剪除"
+          ],
+          "explanation": "三譯都保留這對叫人不安的稱呼，下一節還要說一次。先知沒有先把義人移到戰場之外。[1][2][3]"
+        },
+        {
+          "ref": "21:7",
+          "question": "消息傳來，誰站不穩？",
+          "phrases": [
+            "**所有的膝蓋**都將癱軟如水",
+            "**膝弱如水**",
+            "他們的膝都像水一般的**柔弱**"
+          ],
+          "explanation": "和修用四個字寫盡無力感。中標反覆說「所有的」，保留原文四次重複的節奏。[1][2][3][4]"
+        },
+        {
+          "ref": "21:21",
+          "question": "王搖動甚麼？",
+          "phrases": [
+            "搖晃**箭矢**",
+            "**搖籤**",
+            "**搖籤**"
+          ],
+          "explanation": "中標讓人看見物件，另兩譯交代用途。和修旁註把箭放回我們眼前。[1][2][3][4]"
+        },
+        {
+          "ref": "21:27",
+          "question": "還要等誰？",
+          "phrases": [
+            "配得**審判權**的那一位",
+            "那**應得的**人",
+            "那**統治的**人"
+          ],
+          "explanation": "中標、新譯分別指出審判和治理，和修讓人等着下半句說明，究竟是誰把國賜下。[1][2][3][13]"
+        }
+      ],
+      "passage": "以西結書 21",
+      "focus": [
+        "21:3",
+        "21:7",
+        "21:21",
+        "21:27"
+      ],
+      "images": [
+        [
+          "ezekiel-arrowhead.jpg",
+          "細長的鐵箭頭，尖端朝上，表面可見深淺不一的凹痕。",
+          "鐵箭頭｜黎凡特地區，以東，約主前八至七世紀",
+          "The Met · 1977.234.22 · Purchase, H. Dunscombe Colt Gift, 1977 · CC0",
+          "https://www.metmuseum.org/art/collection/search/326253",
+          "和修第 21 節的「籤」，原文竟是箭。這件以東器物只讓人看看箭頭的形狀，跟巴比倫王的占卜沒有直接關係。留意在這段經文裏，箭和刀分別在甚麼時候出場。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "刀與林火",
+        "先知嘆息",
+        "岔路",
+        "王權"
+      ],
+      "history": [
+        "王在亞捫、猶大間決定去向，原文章節錯開五節。"
+      ],
+      "arguments": [
+        "神的刀與王的刀。",
+        "被記得與不再被記得。"
+      ],
+      "connections": [
+        "結 4、17、18、20，申 18。"
+      ],
+      "debates": [
+        "義惡同遭刀，10 權杖的主語，27 應得的人。"
+      ],
+      "applications": [
+        "在電話旁聽得下別人的停頓。"
+      ],
+      "studyFocus": "各人負責，為何刀下仍有義人？",
+      "meditation": "從先知的身體看眾人。",
+      "faith": "區分審判罪責和戰亂波及，占卜記事並非許可。",
+      "range": "21"
     }
   },
   "canonical": {
