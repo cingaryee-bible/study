@@ -272681,6 +272681,713 @@
       "meditation": "43:7–9 兩種近，5、27 先後與人。",
       "faith": "按祭壇作受詞解禮儀，守基督一次獻上永遠有效。",
       "range": "43"
+    },
+    "10944": {
+      "id": 10944,
+      "book": "以西結書",
+      "day": 958,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שְׁמַרְתֶּם מִשְׁמֶרֶת",
+          "šəmartem mišmereṯ",
+          "你們盡看守之責",
+          "結 44:8",
+          "שמר 的 Qal 完成式，第二人稱陽性複數，接同根名詞。前面有否定詞，責備他們沒有守住託付。第 15 節用同一字根稱許撒督的子孫，當年有人盡了同一項責任。[2][4][10]"
+        ],
+        [
+          "יִקְרְבוּ אֵלַי",
+          "yiqrəḇû ʾēlay",
+          "他們要親近我",
+          "結 44:15",
+          "קרב 的 Qal 未完成式，第三人稱陽性複數。後面的「獻給」則用同根 Hiphil 不定詞。人先可以走近神，然後才可以把祭物帶到神面前。[2][4][11]"
+        ],
+        [
+          "יְקַדְּשׁוּ",
+          "yəqaddəšû",
+          "使人成為聖",
+          "結 44:19",
+          "קדש 的 Piel 未完成式，受詞是百姓。換下衣服要避免的是百姓因聖衣被分別出來。在這句話裏，祭司要留意衣服會怎樣影響人。[2][4][5][12]"
+        ],
+        [
+          "נַחֲלָתָם",
+          "naḥălāṯām",
+          "他們的產業",
+          "結 44:28",
+          "名詞的詞尾指祭司，放在第一人稱「我」之後。前文立下祭司往哪裏事奉的規定，到了這裏，神也親自說明他們的生活依靠誰。[2][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 44",
+          "https://www.bible.com/zh-TW/bible/312/EZK.44.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 44",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 44",
+          "https://www.bible.com/zh-TW/bible/40/EZK.44.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 44，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 44:1–31，東門、利未人、祭司和聖衣",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/44.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），44:1–31，聖所職責與生活的分別",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Linen fragment，16.10.406d，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/566041",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 566041，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/566041",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שמר，守護（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8104.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קרב，親近、獻上（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7126.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קדש，分別為聖（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6942.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נחלה，產業（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5159.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 43，1–5，榮光由東而來",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.43.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 42，13–14，聖的房間與衣服",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜利 10:8–11，祭司須分辨和教導",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 22，25–28，失職的祭司",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜民 18:8–20，祭司的份",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 47，21–23，寄居者得地為業",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.47.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 45，1–5，房屋用地",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.45.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "44:3",
+          "question": "君王從哪裏離開？",
+          "phrases": [
+            "從它的**通道出來**",
+            "也必**由此而出**",
+            "必須從**原路出來**"
+          ],
+          "explanation": "新譯把路線說得很清楚。可以坐在門內，不等於可以把這道已關上的外門開來通行。[1][2][3][5]"
+        },
+        {
+          "ref": "44:8",
+          "question": "誰替誰值守？",
+          "phrases": [
+            "安排外人…**代替你們**值守",
+            "派別人…**替你們**盡看守之責",
+            "委派別人…**代你們**看守"
+          ],
+          "explanation": "三譯都把代替誰說明。只讀上一節，很容易把眼光全部放在被領進來的人身上。[1][2][3]"
+        },
+        {
+          "ref": "44:15",
+          "question": "撒督的子孫屬於哪一家？",
+          "phrases": [
+            "那些**利未祭司**",
+            "**利未家**的祭司",
+            "有**祭司利未人**"
+          ],
+          "explanation": "稱呼稍有不同，都讓人看見撒督的子孫也出於利未。前後兩段分別說到同一群體中兩種不同的回應。[1][2][3][6]"
+        },
+        {
+          "ref": "44:19",
+          "question": "聖衣會給人甚麼影響？",
+          "phrases": [
+            "成為**祭獻的聖物**",
+            "使百姓**成為聖**",
+            "使人民**成聖**"
+          ],
+          "explanation": "中標旁註說「祭獻的」是輔助詞語。這裏先從聖所的用途來理解「聖」，人不能僅因接觸一件衣服，品格就有了改變。[1][2][3][5]"
+        },
+        {
+          "ref": "44:23",
+          "question": "百姓要學懂甚麼？",
+          "phrases": [
+            "**區分聖與俗**",
+            "**分辨聖與俗**",
+            "**分別聖俗**"
+          ],
+          "explanation": "三譯還各有第二對，潔淨和不潔淨。留意先知沒有把「俗」直接換作「不潔淨」。[1][2][3][16]"
+        }
+      ],
+      "passage": "以西結書 44",
+      "focus": [
+        "44:3",
+        "44:8",
+        "44:15",
+        "44:19",
+        "44:23"
+      ],
+      "images": [
+        [
+          "ezekiel-linen-fragment.jpg",
+          "亞麻布殘片的下緣留有一列垂下的長線，布面多處缺損。",
+          "亞麻布殘片｜埃及底比斯，約主前 1580–1458 年",
+          "The Met · 16.10.406d · Rogers Fund, 1916 · CC0",
+          "https://www.metmuseum.org/art/collection/search/566041",
+          "從殘存的布邊可以分辨出一束束的線。這塊埃及亞麻布比先知早得多，只供觀察質料，無從復原祭司衣式。第 17–19 節對細麻衣的吩咐，除了何時穿上，還包括何時換下。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 273,
+      "themes": [
+        "聖所的門",
+        "利未人與撒督",
+        "聖衣",
+        "產業"
+      ],
+      "history": [
+        "祭司供職與喪親的禮儀，亞麻布僅供觀察。"
+      ],
+      "arguments": [
+        "未盡職責與重新受託。",
+        "兩次服侍百姓。"
+      ],
+      "connections": [
+        "利 10、民 18、結 22、42、43、45、47。"
+      ],
+      "debates": [
+        "19 古譯與成聖方向、進聖所和分地有別。"
+      ],
+      "applications": [
+        "相熟的人要求提早得知結果。"
+      ],
+      "studyFocus": "走迷的利未人為何受命看守聖殿？",
+      "meditation": "兩批利未人的職責與伺候人的界線。",
+      "faith": "聖俗、潔淨與道德不混同，避免把外人禁令泛化。",
+      "range": "44"
+    },
+    "10945": {
+      "id": 10945,
+      "book": "以西結書",
+      "day": 959,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "תְרוּמָה",
+          "ṯərûmâ",
+          "分出來獻上的一份",
+          "結 45:1、13",
+          "陰性單數名詞。第 1 節指從全地分出的一份，第 13 節指從收成分出的供物。和修先說「一份」，後說「供物」，原文用一個詞把分地和獻祭連起來。[2][4][10]"
+        ],
+        [
+          "מֹאזְנֵי צֶדֶק",
+          "mōʾznê ṣeḏeq",
+          "公道的天平",
+          "結 45:10",
+          "天平是雙數附屬形，接名詞「公正」。隨後的量斗、量筒也各自帶着這個名詞。上一節吩咐王行公義，這一節把同根的字逐件寫在量器旁邊。[1][2][4][11]"
+        ],
+        [
+          "וְעַל הַנָּשִׂיא",
+          "wəʿal hannāśîʾ",
+          "至於王該負的責任",
+          "結 45:17",
+          "第 16 節君王這個名詞前面的介詞指向他，供物交給他。第 17 節換成 עַל，直譯是在他身上，接下來列出落在他肩頭的事。[2][4][5][12]"
+        ],
+        [
+          "שֹׁגֶה",
+          "šōḡeh",
+          "誤犯的人",
+          "結 45:20",
+          "שגה 的 Qal 主動分詞，陽性單數，形容前面的人走錯、犯錯。跟下文無知的人並列。這個詞本身沒有指明受害人的身分，或把罪限定為某一項。[2][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 45",
+          "https://www.bible.com/zh-TW/bible/312/EZK.45.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 45",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.45.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 45",
+          "https://www.bible.com/zh-TW/bible/40/EZK.45.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 45，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 45:1–25，土地寬度異讀、公平量器及供物比例",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/45.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），45:1–46:24，君王所得之地與代百姓預備祭物的責任",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Weight in the shape of a duck，1980.324.2，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/326647",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 326647，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/326647",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תרומה，分別獻上的一份（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8641.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צדק，公正（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6664.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נשיא，君王、領袖（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5387.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שגה，走錯、失誤（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7686.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜利 19:33–37，寄居者和公正量器",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.19.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜撒上 8:10–18，王取用的田地和出產",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 48，8–14、20，祭司、利未人和城的用地",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.48.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 44，28–30，祭司的產業",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜來 7:26–28，大祭司所獻的祭",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 46，16–18，王的子孫與百姓的地",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.46.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 42，16–20，五百竿及和修旁註五百肘",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "45:1",
+          "question": "這份地有多寬？",
+          "phrases": [
+            "寬**一萬肘**",
+            "寬**二萬肘**",
+            "寬**十公里**"
+          ],
+          "explanation": "和修旁註說正文採七十士譯本，希伯來文本是一萬。新譯以公里表達，也採較寬的讀法。中標則保留希伯來文本的數字。[1][2][3][4]"
+        },
+        {
+          "ref": "45:5",
+          "question": "利未人分得甚麼？",
+          "phrases": [
+            "他們的**居住區**",
+            "他們**二十間房屋**的地業",
+            "作**居住的城市**"
+          ],
+          "explanation": "這次和修保留希伯來文本列出的房間數目，中標、新譯按古譯本說到居住的地方。不能單憑一節預先判定某一譯本每次會採哪個底本。[1][2][3]"
+        },
+        {
+          "ref": "45:9",
+          "question": "王要停手的事是甚麼？",
+          "phrases": [
+            "對我子民的**剝奪**",
+            "不可再**勒索**我的百姓",
+            "不要再**掠奪**我子民的產業"
+          ],
+          "explanation": "和修提醒人留心權勢帶來的威逼，新譯把第 8 節所分配的地業帶進這句責備。[1][2][3]"
+        },
+        {
+          "ref": "45:10",
+          "question": "公道怎樣量出來？",
+          "phrases": [
+            "公正的**量斗**、公正的量筒",
+            "公道的**伊法**、公道的罷特",
+            "公道的**量器**"
+          ],
+          "explanation": "中標讓我們看見形狀不同的器具，和修留下名稱，方便跟着下一節把兩種單位放到同一尺度上。[1][2][3][11]"
+        },
+        {
+          "ref": "45:20",
+          "question": "為哪種過犯行禮？",
+          "phrases": [
+            "為**過失犯罪**的人",
+            "為**誤犯罪**的",
+            "為犯了**誤殺罪**的"
+          ],
+          "explanation": "新譯理解得較具體。原文和上下文都沒有明說殺人，按中標和和修較寬的意思來讀，能容納其他無意的過失。[1][2][3][13]"
+        }
+      ],
+      "passage": "以西結書 45",
+      "focus": [
+        "45:1",
+        "45:5",
+        "45:9",
+        "45:10",
+        "45:20"
+      ],
+      "images": [
+        [
+          "ezekiel-duck-weight.jpg",
+          "深色石砝碼雕成一隻伏下的鴨子，頭頸貼在背部，底面平直。",
+          "鴨形石砝碼｜美索不達米亞，約主前三千紀末至二千紀初",
+          "The Met · 1980.324.2 · Gift of Louise Crane, in memory of her mother, Mrs. W. Murray Crane, 1980 · CC0",
+          "https://www.metmuseum.org/art/collection/search/326647",
+          "這件較早的砝碼，館方記錄重 2470.1 克。看外形不易猜到分量，放在天平上，卻能決定另一端要放進多少貨物。這裏只借它看秤重用具，不能據此換算以西結的舍客勒。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 260,
+      "themes": [
+        "王的田界",
+        "公道量器",
+        "贖罪與責任"
+      ],
+      "history": [
+        "土地寬度古譯異文，糧油羊各有比例。"
+      ],
+      "arguments": [
+        "給王的地有界。",
+        "交給王及王所承擔。"
+      ],
+      "connections": [
+        "利 19、撒上 8、結 44、46、48、來 7。"
+      ],
+      "debates": [
+        "1、5 底本轉換，12 彌那，20 誤犯非限誤殺。"
+      ],
+      "applications": [
+        "主動向分賬者提供算法。"
+      ],
+      "studyFocus": "六分之一究竟指甚麼單位？",
+      "meditation": "自算供物再看王的責任。",
+      "faith": "王也要贖罪，與基督一次獻上有別。",
+      "range": "45"
+    },
+    "10946": {
+      "id": 10946,
+      "book": "以西結書",
+      "day": 960,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יִפָּתֵחַ",
+          "yippāṯēaḥ",
+          "門要打開",
+          "結 46:1",
+          "פתח 的 Niphal 未完成式，第三人稱陽性單數，主語是門。原文把這個動詞說了兩次，安息日一次，初一再一次。第 12 節改為有人為王把門打開。[2][4][10]"
+        ],
+        [
+          "בְּתוֹכָם",
+          "bəṯôḵām",
+          "在他們中間",
+          "結 46:10",
+          "介詞和表示「中間」的名詞連在一起，詞尾是「他們」。原文一提到君王就接上這個位置，然後才說他何時進、何時出。新譯把這幾個字獨立譯出來。[2][3][4][11]"
+        ],
+        [
+          "בַּבֹּקֶר בַּבֹּקֶר",
+          "babbōqer babbōqer",
+          "每天早晨",
+          "結 46:13–15",
+          "介詞連冠詞和名詞，整組詞重複，表達一次又一次。第 13 至 15 節，每一節都有這樣的一對早晨，羔羊、細麵和油都在這個時候備妥。[2][4][12]"
+        ],
+        [
+          "שְׁנַת הַדְּרוֹר",
+          "šənaṯ haddərôr",
+          "自由之年",
+          "結 46:17",
+          "年字用附屬形，接上帶冠詞的「自由」。若只看這個詞，可能先想到人的釋放。讀到下半句，先知特別指出這年到來時，產業要歸還給誰。[2][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 46",
+          "https://www.bible.com/zh-TW/bible/312/EZK.46.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 46",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.46.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 46",
+          "https://www.bible.com/zh-TW/bible/40/EZK.46.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 46，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 46:1–24，內院門、節期路線、自由年和兩處廚房",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/46.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），45:1–46:24，君王在敬拜和分地上的職分",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cooking pot，67.246.21，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/325902",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 325902，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/325902",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פתח，開啟（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6605.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תוך，在其中（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8432.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בקר，早晨（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1242.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דרור，自由、釋放（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1865.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 44，1–3、19、29，外門、聖衣與祭物",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 45，7–9、16–17，王的地業和責任",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.45.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜利 25:8–13、23–24，宣告自由和地業歸回",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 34，8–14，宣告自由和釋放奴僕",
+          "https://www.bible.com/zh-TW/bible/2625/JER.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜王上 21:1–4、15–19，拿伯的地業",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.21.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜民 28:1–8，早晨和黃昏的燔祭",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.28.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 47，1–2，殿門檻下的水",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.47.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "46:1",
+          "question": "安息日之外，何時開門？",
+          "phrases": [
+            "在**新月節**那天",
+            "安息日和**初一**",
+            "在**月朔**之日"
+          ],
+          "explanation": "三個稱呼指向每月開始的那一天。中標說出節期意味，和修用日曆上的稱呼。[1][2][3][5]"
+        },
+        {
+          "ref": "46:9",
+          "question": "從哪裏離開？",
+          "phrases": [
+            "從**對面的門**出去",
+            "要**往前直行**，從對面的門出去",
+            "從**對面的門**出去"
+          ],
+          "explanation": "和修把前進的方向也寫出來。北來的繼續向南，南來的繼續向北，兩邊都不用折返。[1][2][3]"
+        },
+        {
+          "ref": "46:10",
+          "question": "王在哪裏？",
+          "phrases": [
+            "君王也與他們**一同進來**",
+            "王也跟他們**一同進入**",
+            "君王要**在人民當中**"
+          ],
+          "explanation": "中標和和修把同行寫進動作，新譯先讓人看見王站在百姓當中，再寫他的出入。[1][2][3][11]"
+        },
+        {
+          "ref": "46:13",
+          "question": "誰每天預備？",
+          "phrases": [
+            "**君王**每天要",
+            "每日，**你**要取",
+            "每天**你**要預備"
+          ],
+          "explanation": "原文動詞是第二人稱單數。中標按前文理解為君王，旁註保留「你」。這一節沒有再寫出君王的稱號。[1][2][3][4]"
+        },
+        {
+          "ref": "46:18",
+          "question": "王從哪裏分給孩子？",
+          "phrases": [
+            "從**自己的地業**中",
+            "從**自己的地業**中",
+            "從**自己的基業**中"
+          ],
+          "explanation": "君王的賞賜不能以別人失去土地為代價。「自己」這兩個字，把王的慷慨限制在他有權給出的範圍裏。[1][2][3]"
+        }
+      ],
+      "passage": "以西結書 46",
+      "focus": [
+        "46:1",
+        "46:9",
+        "46:10",
+        "46:13",
+        "46:18"
+      ],
+      "images": [
+        [
+          "ezekiel-earthen-cooking-pot.jpg",
+          "紅褐色陶鍋有圓鼓的腹部，口沿左右各接一個把手。",
+          "雙耳陶鍋｜黎凡特地區，納巴泰，約主後一世紀",
+          "The Met · 67.246.21 · Gift of the American Expedition to Petra, 1967 · CC0",
+          "https://www.metmuseum.org/art/collection/search/325902",
+          "這件年代較晚的陶鍋，讓我們看看人怎樣可以從兩邊提起一鍋食物。第 20 節特別指出有些祭物不能帶到外院去。這裏只作炊具參照，無從推定異象中爐灶上的鍋形。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "君王與百姓",
+        "東門",
+        "自由年",
+        "兩處廚房"
+      ],
+      "history": [
+        "內外兩道東門，祭司與僕役的煮食地方。"
+      ],
+      "arguments": [
+        "王走後關門的兩個時間。",
+        "兒女所得不可取自別家。"
+      ],
+      "connections": [
+        "結 44、45、47、利 25、耶 34、王上 21、民 28。"
+      ],
+      "debates": [
+        "自由年對應何制，晨祭沉默的限度、13 誰預備。"
+      ],
+      "applications": [
+        "守住承諾的開放時間。"
+      ],
+      "studyFocus": "王退出以後，門為誰開到晚上？",
+      "meditation": "兩種場合與王贈地的界線。",
+      "faith": "節期同行和王的職責並存，給未說明的年數留餘地。",
+      "range": "46"
     }
   },
   "canonical": {
