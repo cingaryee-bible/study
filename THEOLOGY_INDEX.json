@@ -274670,6 +274670,471 @@
       "meditation": "燈芯與僕人，囚犯盼望。",
       "faith": "按馬太明引說明在基督應驗，拒絕以殘障衡量信心。",
       "range": "42"
+    },
+    "10953": {
+      "id": 10953,
+      "book": "以賽亞書",
+      "day": 967,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אַתֶּם עֵדַי",
+          "ʾattem ʿēḏay",
+          "你們是我的見證人",
+          "賽 43:10、12",
+          "代詞和名詞都用複數。第 10 節跟着卻稱「我的僕人」，用單數。以色列這個群體蒙揀選，眾人各自也站在作證的位置。[1][2][3][4][11]"
+        ],
+        [
+          "אַל־תִּזְכְּרוּ … לֹא אֶזְכֹּר",
+          "ʾal-tizkərû … lōʾ ʾezkōr",
+          "你們不要記念……我不會記念",
+          "賽 43:18、25",
+          "同一個動詞，第一次是向一群人發出的禁令，第二次是上主對自己行動的宣告。人的眼光不必停在舊事上，上主不再記念的卻特別指明是人的罪。[2][4][10]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 43",
+          "https://www.bible.com/zh-TW/bible/312/ISA.43.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 43",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.43.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 43",
+          "https://www.bible.com/zh-TW/bible/40/ISA.43.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本及逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 43，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/43.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 43，譯註及上下文",
+          "https://www.biblegateway.com/passage/?search=Isaiah+43&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 43",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model of a chariot with driver，74.51.1798，實物與照片",
+          "https://www.metmuseum.org/art/collection/search/241353",
+          "館藏原頁"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，זכר，記念（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2142.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עֵד，見證人（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5707.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜出 14:21–31，海水與戰車",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.14.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 42:3、18–25，燈火與戰爭",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.42.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "43:18",
+          "question": "要人暫且放下甚麼？",
+          "phrases": [
+            "不要**記念**先前的事",
+            "不要**追念**從前的事",
+            "不要**懷念**先前的事"
+          ],
+          "explanation": "新譯帶出留戀的意味。下一句又說不要思想，上主要引人轉去看已經萌發的事。[1][2][3][6]"
+        },
+        {
+          "ref": "43:25",
+          "question": "誰說自己不再記念？",
+          "phrases": [
+            "不會**記念**你的罪惡",
+            "我也不再**記得**你的罪惡",
+            "我也不再**記念**你的罪"
+          ],
+          "explanation": "和修的「記得」放在「塗去」旁邊讀，是上主不再把這筆舊帳記在他們身上。中標在兩節用同一個「記念」。[1][2][3][5]"
+        }
+      ],
+      "passage": "以賽亞書 43",
+      "focus": [
+        "43:18",
+        "43:25"
+      ],
+      "images": [
+        [
+          "isaiah-967-241353.jpg",
+          "小小的陶製戰車上，兩個人形的頭部高過車前的擋板。",
+          "陶製戰車模型｜塞浦路斯，約主前一千至六百年",
+          "The Met · 74.51.1798 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/241353",
+          "先把第 17 節讀到戰車和馬匹，想想這些車靠甚麼奔跑。再看詩句末了竟用甚麼小東西來比喻整隊軍兵。這件地中海東部的模型只能幫助想像人與車的相對位置。[8][9]"
+        ]
+      ],
+      "devotionalLength": 265,
+      "themes": [
+        "救贖與記念",
+        "見證"
+      ],
+      "history": [
+        "被擄與波斯擴張",
+        "陶製戰車"
+      ],
+      "arguments": [
+        "名字倒轉",
+        "燈芯與水",
+        "上主不記罪"
+      ],
+      "connections": [
+        "42章",
+        "出14"
+      ],
+      "debates": [
+        "贖價與列國的困境"
+      ],
+      "applications": [
+        "家庭照顧輪替"
+      ],
+      "studyFocus": "海中移水與沙漠給水。",
+      "meditation": "路與水、塗去罪。",
+      "faith": "拒絕用贖價授權犧牲別族。",
+      "range": "43"
+    },
+    "10954": {
+      "id": 10954,
+      "book": "以賽亞書",
+      "day": 968,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְיֹצֶרְךָ … יֹצְרֵי פֶסֶל … יְצַרְתִּיךָ",
+          "wəyōṣerəḵā … yōṣərê p̄esel … yəṣartîḵā",
+          "塑造你的那位……塑造雕像的人……我塑造了你",
+          "賽 44:2、9、21",
+          "頭兩處都是主動分詞，先是單數，然後變成複數。第 21 節，上主用第一人稱把同一動詞說出來。沿着這三處讀，先看誰在工作，再看誰是受造的。[2][4][10]"
+        ],
+        [
+          "שׁוּבָה אֵלַי כִּי גְאַלְתִּיךָ",
+          "šûḇâ ʾēlay kî ḡəʾaltîḵā",
+          "你要歸向我，因為我救贖了你",
+          "賽 44:22",
+          "前面是單數命令，後面是第一人稱完成式。「因為」帶出呼喚的理由。已經聽見自己蒙救贖的人，現在可以轉身，回到發出邀請的主那裏。[1][2][3][4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 44",
+          "https://www.bible.com/zh-TW/bible/312/ISA.44.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 44",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.44.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 44",
+          "https://www.bible.com/zh-TW/bible/40/ISA.44.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本及逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 44，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/44.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 44，譯註及上下文",
+          "https://www.biblegateway.com/passage/?search=Isaiah+44&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 44",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model Ax from a Carpenter's Shop，20.3.91，實物與照片",
+          "https://www.metmuseum.org/art/collection/search/544297",
+          "館藏原頁"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יצר，塑造（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3335.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 43:1、10、18、25，歸屬、見證與記念",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.43.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 41:2、6–7、25，工匠與東方來人",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.41.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "44:21",
+          "question": "誰不會忘記？",
+          "phrases": [
+            "你不會被我**忘記**",
+            "我必不**忘記**你",
+            "你必不會被我**忘記**"
+          ],
+          "explanation": "和修把施行動作的上主放在句首。中標和新譯用被動句，使「你」仍是句子主語。緊接吩咐人記住的命令，是上主自己記念人的應許。[1][2][3][4][6]"
+        },
+        {
+          "ref": "44:22",
+          "question": "甚麼是回來的理由？",
+          "phrases": [
+            "因為我**救贖**了你",
+            "因我**救贖**了你",
+            "因為我**救贖**了你"
+          ],
+          "explanation": "三譯都保留因果次序。若倒過來讀成「先回來，我才救你」，第 21 節末的應許就變了條件。[1][2][3][7]"
+        }
+      ],
+      "passage": "以賽亞書 44",
+      "focus": [
+        "44:21",
+        "44:22"
+      ],
+      "images": [
+        [
+          "isaiah-968-544297.jpg",
+          "長木柄上端密密地纏着細繩，固定着一片闊刃。",
+          "木工斧模型｜埃及，約主前 1981–1975 年",
+          "The Met · 20.3.91 · Rogers Fund and Edward S. Harkness Gift, 1920 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544297",
+          "留意木柄和斧刃接合之處。即使是砍樹用的器具，製作時也需要木料。這件早於先知年代的埃及模型讓我們留意材料的用途，沒有指明猶大工匠怎樣造像。[8][9]"
+        ]
+      ],
+      "devotionalLength": 261,
+      "themes": [
+        "受造與敬拜",
+        "恩典和歸回"
+      ],
+      "history": [
+        "埃及木工斧模型",
+        "居魯士"
+      ],
+      "arguments": [
+        "水與樹",
+        "兩群見證人",
+        "樹林回應"
+      ],
+      "connections": [
+        "41、43章"
+      ],
+      "debates": [
+        "18節主語",
+        "21節被動詞形"
+      ],
+      "applications": [
+        "作品的分量"
+      ],
+      "studyFocus": "樹木從受雨到作燃料、像和歌唱。",
+      "meditation": "樹木的水、歸回理由。",
+      "faith": "救贖在回轉的邀請之前，分辨偶像諷刺與跨文化描述。",
+      "range": "44"
+    },
+    "10955": {
+      "id": 10955,
+      "book": "以賽亞書",
+      "day": 969,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "לִמְשִׁיחוֹ לְכוֹרֶשׁ",
+          "limšîḥô ləḵôreš",
+          "對祂的受膏者，對居魯士",
+          "賽 45:1",
+          "兩個名詞前各有一個表示對象的介詞。後面的專名指明前面這位受膏者是誰。這稱號指出他蒙委任，經文沒有記載先知實際把油倒在波斯王頭上的儀式。[2][4][5][10]"
+        ],
+        [
+          "עֹשֶׂה שָׁלוֹם וּבוֹרֵא רָע",
+          "ʿōśeh šālôm ûḇôrēʾ rāʿ",
+          "施行平安，又造成災禍",
+          "賽 45:7",
+          "兩個主動分詞共用一個主語。רָע 在別處可以指道德上的惡，這裏跟平安相對，三譯都取災禍之意。破城與得釋放兩個畫面，正好說明為甚麼兩者都在這段出現。[1][2][3][4][6][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 45",
+          "https://www.bible.com/zh-TW/bible/312/ISA.45.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 45",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.45.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 45",
+          "https://www.bible.com/zh-TW/bible/40/ISA.45.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本及逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 45，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/45.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 45，譯註及上下文",
+          "https://www.biblegateway.com/passage/?search=Isaiah+45&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 45",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Porte de Damas, Intérieur，2005.100.373.147，實物與照片",
+          "https://www.metmuseum.org/art/collection/search/287038",
+          "館藏原頁"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מָשִׁיחַ，受膏者，賽 45:1（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4899.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רַע，禍患，賽 45:7（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7451.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 41:8–13，雅各的手",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.41.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 44:24–28，牧人與建城",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.44.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜腓 2:5–11，因耶穌的名屈膝",
+          "https://www.bible.com/zh-TW/bible/2625/PHP.2.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "45:1",
+          "question": "誰受委任？",
+          "phrases": [
+            "所膏立的**居魯士**",
+            "所膏的**居魯士**",
+            "所膏立的**古列**"
+          ],
+          "explanation": "新譯沿用不少人熟悉的「古列」，中標和和修作「居魯士」，都是同一位波斯王。三譯都把受膏的身分留給這位外邦人。[1][2][3][10]"
+        },
+        {
+          "ref": "45:7",
+          "question": "災禍跟上主有甚麼關係？",
+          "phrases": [
+            "也**造**災禍",
+            "又**降**災禍",
+            "也**降**災禍"
+          ],
+          "explanation": "中標保留造黑暗和造災禍用同一動詞的力度。和修和新譯用「降」，讀者聽到的是上主干預列國的際遇。這一句沒有把災禍交給另一位與祂抗衡的神明。[1][2][3][4][6]"
+        }
+      ],
+      "passage": "以賽亞書 45",
+      "focus": [
+        "45:1",
+        "45:7"
+      ],
+      "images": [
+        [
+          "isaiah-969-287038.jpg",
+          "從城內看一座石門，鋸齒形的城牆沿山坡伸展，中央的門洞顯得幽暗。",
+          "從城內看大馬士革門｜奧古斯特・薩爾茲曼，耶路撒冷，1854 年",
+          "The Met · 2005.100.373.147 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/287038",
+          "第 1 節的城門在征服者面前敞開。第 13 節，另一座城卻正在等候重建。這張近代照片讓我們從門內向外看，城牆的年代遠晚於居魯士。[8][9]"
+        ]
+      ],
+      "devotionalLength": 264,
+      "themes": [
+        "受膏與差遣",
+        "隱藏與公開"
+      ],
+      "history": [
+        "波斯王及近代耶路撒冷城門"
+      ],
+      "arguments": [
+        "提名與不認識",
+        "泥與陶匠",
+        "萬口應答"
+      ],
+      "connections": [
+        "41、44章",
+        "腓2"
+      ],
+      "debates": [
+        "15節說話者",
+        "7節災禍與道德惡"
+      ],
+      "applications": [
+        "向陌生職員道謝"
+      ],
+      "studyFocus": "不在暗中發言與隱藏的神。",
+      "meditation": "受膏者和地極的邀請。",
+      "faith": "不為帝國背書，不以災禍等同神行惡；辨基督道路。",
+      "range": "45"
     }
   },
   "canonical": {
