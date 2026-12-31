@@ -261353,6 +261353,282 @@
       "meditation": "讀前選一條問題，用兩組名字寫一個期待。",
       "faith": "尊重向以東說話的原處境，不把神諭套在今日的民族或私敵身上。",
       "range": "全卷"
+    },
+    "10894": {
+      "id": 10894,
+      "book": "俄巴底亞書",
+      "day": 908,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יוֹרִדֵנִי … אוֹרִידְךָ",
+          "yôriḏēnî … ʾôrîḏəḵā",
+          "把我拉下來……我要把你拉下來",
+          "俄 1:3–4",
+          "兩處都是 ירד 的使役式。先用第三人稱問誰能使我下來。回答用第一人稱，問話的「我」變成了被拉下來的「你」。兩句之間，詩把高度一再提高，從巖穴升到星宿，卻改變不了動詞的方向。[2][4][6]"
+        ],
+        [
+          "עֲמָדְךָ … תַּעֲמֹד",
+          "ʿămāḏəḵā … taʿămōḏ",
+          "你站着……你不可站",
+          "俄 1:11、14",
+          "同是 עמד 的基本式。先以不定詞連上代表你的字尾，說你站在一旁的那一天。後用第二人稱，配合 אַל（ʾal），成了禁令。兩處都站着，第一處說你跟外人的關係，第二處說你在逃亡者的路上做甚麼。[4][5][13][14]"
+        ],
+        [
+          "פְּלִיטָיו … פְלֵיטָה",
+          "pəlîṭāw … p̄əlêṭâ",
+          "他的逃亡者……逃脫、逃脫的人",
+          "俄 1:14、17",
+          "前一個名詞是複數，帶着「他的」這個字尾。另一個同根名詞是陰性單數，可以指逃脫或整群逃出生天的人。兩處都按和修讀作人時，錫安山上終於有了第 14 節有人想攔住的那一群。至於他們當中哪個人怎樣到了山上，書裏沒有說。[1][2][3][4][15][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜俄巴底亞書 1",
+          "https://www.bible.com/zh-TW/bible/312/OBA.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜俄巴底亞書 1",
+          "https://www.bible.com/zh-TW/bible/2625/OBA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜俄巴底亞書 1",
+          "https://www.bible.com/zh-TW/bible/40/OBA.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 俄 1:1–21，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Obad.xml",
+          "原文底本"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Obadiah 1–21，賊與拾葡萄者、禁令、杯與產業、西法拉",
+          "https://biblehub.com/commentaries/cambridge/obadiah/1.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ירד，Hiphil 使下來（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3381.htm",
+          "原文詞典"
+        ],
+        [
+          "Irv Busenitz｜Obadiah（The Gospel Coalition Bible Commentary），1–21，山地、弟兄、日子及列國",
+          "https://www.thegospelcoalition.org/commentary/obadiah/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נשא，欺騙（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5377.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜羅 12:17–21，伸冤與善待仇敵",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜[Expedition Camp, Petra]，2005.100.1282，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/285872",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 285872，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/285872",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עמד，站立（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5975.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נגד，從對面、遠處（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5048.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פליט，逃亡者（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6412.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פליטה，逃脫及逃生的人（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6413.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עשה，做與所受的待遇（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6213.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ישע，使役式及拯救者（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3467.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜士 3:9，拯救者",
+          "https://www.bible.com/zh-TW/bible/2625/JDG.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שריד，倖存者（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8300.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כרת，剪除、被剪除（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3772.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜申 23:7–8，弟兄",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶 49:7–16，論以東的次序",
+          "https://www.bible.com/zh-TW/bible/2625/JER.49.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:3",
+          "question": "心裏有甚麼？",
+          "phrases": [
+            "你心中的**狂傲**",
+            "你**狂傲**的心",
+            "你心中的**傲氣**"
+          ],
+          "explanation": "第 3 節的欺騙者在自己裏面。到第 7 節才有另一批人從外面來欺騙。兩次動詞都把「你」放在受騙者的位置。[1][2][3][4][8]"
+        },
+        {
+          "ref": "1:7",
+          "question": "末了誰不明白？",
+          "phrases": [
+            "**你**在這些事上毫無聰明",
+            "**他**卻毫無聰明",
+            "**你**卻毫不曉得"
+          ],
+          "explanation": "和修保留原句第三人稱，旁註也提供第二人稱譯法。緊接着第 8 節問以東的智慧人哪裏去了。即使不知道「他」指個別的人還是整個以東，讀者已聽出靠謀略保身的困難。[1][2][3][4][5]"
+        },
+        {
+          "ref": "1:11",
+          "question": "起初站在哪裏？",
+          "phrases": [
+            "你卻**站在一旁**",
+            "你竟**站在一旁**",
+            "你竟**袖手旁觀**"
+          ],
+          "explanation": "原句寫「站」和相對的位置。新譯把不施援手的含意說明出來。評語要讀到末尾才出現，站得遠也能像其中一員。[1][2][3][13][14]"
+        },
+        {
+          "ref": "1:13",
+          "question": "城裏的人屬於誰？",
+          "phrases": [
+            "在**我子民**遭難的日子",
+            "**我子民**遭災的日子",
+            "**我子民**遭災的日子"
+          ],
+          "explanation": "第 12 節從兄弟說起。到了這裏，神換用「我的」。這也使人停下來再讀第 11 節，外人究竟闖進了誰的城？[1][2][3][4]"
+        },
+        {
+          "ref": "1:15",
+          "question": "甚麼要回到你頭上？",
+          "phrases": [
+            "你的**報應**將歸到你頭上",
+            "你的**報應**必歸到自己頭上",
+            "你的**報應**必歸到你的頭上"
+          ],
+          "explanation": "前半先說做，接着說同樣的事要向你行。原文第二個動詞是被動式。這句沒有把施行報應的職責交給某一個受害者。[1][2][3][4][17]"
+        },
+        {
+          "ref": "1:16",
+          "question": "聖山上喝的是誰？",
+          "phrases": [
+            "**猶大人**在我的聖山上",
+            "**你們**在我聖山",
+            "**你們**怎樣在我的聖山上"
+          ],
+          "explanation": "שְׁתִיתֶם（šəṯîṯem，你們喝了）是第二人稱複數。中標作了受話者的判斷。若改用「你們」再讀，就能體會這是聽眾可能需要換位的一節。[1][2][3][4][5]"
+        },
+        {
+          "ref": "1:19",
+          "question": "尼革夫是誰的地方？",
+          "phrases": [
+            "**南地的人**將擁有以掃山地",
+            "他們必得**尼革夫**和以掃山",
+            "**南地的人**必佔有以掃山"
+          ],
+          "explanation": "和修把尼革夫列為所得的地方，註明指向南方。中標正文和新譯以地名代居民，讀作領受的一方。中標旁註也列另一種分法。若要根據這一節畫出精細邊界，得先說明採哪一種句法。[1][2][3][5]"
+        },
+        {
+          "ref": "1:21",
+          "question": "登山的是哪一群人？",
+          "phrases": [
+            "**得救的人**將登上錫安山",
+            "必有一些**解救者**上到錫安山",
+            "必有**拯救者**登錫安山"
+          ],
+          "explanation": "馬所拉文本的 מוֹשִׁעִים（môšîʿîm）是使役式主動分詞複數，與士 3:9 所說的拯救者可比較。和修旁註列七十士譯本的被救者讀法，中標則把主動的讀法放在註裏。不可只憑中文譯法倒推譯者採用哪份抄本。[1][2][3][4][5][18][19]"
+        }
+      ],
+      "passage": "俄巴底亞書 1",
+      "focus": [
+        "1:3",
+        "1:7",
+        "1:11",
+        "1:13",
+        "1:15",
+        "1:16",
+        "1:19",
+        "1:21"
+      ],
+      "images": [
+        [
+          "obadiah-rock.jpg",
+          "前景幾座淺色帳棚連成一排，後面是大片凹凸不平的峭壁，壁上有黑暗的洞口。",
+          "佩特拉的考察營地｜攝影者據考為 Leavitt Hunt，1852 年，鹽紙相片",
+          "The Met · 2005.100.1282 · Gilman Collection, Museum Purchase, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/285872",
+          "把前景的帳棚和後面的峭壁比一比。站在下面的人要看到崖上的地方，視線要移多遠？這是十九世紀在今日約旦拍的照片，借來看高低之差。第 3 節沒有寫佩特拉這個地名，不宜把相中的洞口認作先知所指的居所。[2][5][7][10][11][12]"
+        ]
+      ],
+      "devotionalLength": 287,
+      "themes": [
+        "弟兄與外人",
+        "神的審判",
+        "逃脫與國度"
+      ],
+      "history": [
+        "以東山地、同桌的盟友和尼革夫。十九世紀佩特拉照片只對照高度。"
+      ],
+      "arguments": [
+        "城門和財物倒序把你帶進外人的行列。",
+        "剪除和兩個逃生稱呼重現在判詞裏。"
+      ],
+      "connections": [
+        "申 23:7–8、耶 49:7–16、士 3:9、羅 12:17–21。"
+      ],
+      "debates": [
+        "禁令與追究、喝酒的是誰、產業和解救者異讀、18 節的審判。"
+      ],
+      "applications": [
+        "保護求助者的住處與身分。"
+      ],
+      "studyFocus": "1:14 的兩個稱呼，後來落在誰身上？",
+      "meditation": "兩個站位和兩個結局。",
+      "faith": "神施行審判，受害者可呼求公義，讀者沒有接到追殺倖存者的差遣。",
+      "range": "1"
     }
   },
   "canonical": {

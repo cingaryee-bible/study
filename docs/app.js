@@ -1771,7 +1771,17 @@ registerStudyExtras([
   "館方從造像辨認出磨穀的工作，照片裏看不見完整的磨。小圖取和修的「磨石」，畫成石板、手石和幾顆穀粒，形狀是想像。埃及雕像不作猶大器物的樣本。",
   [["中文標準譯本 · 哀 4","https://www.bible.com/zh-TW/bible/312/LAM.4.CSBT"],["和合本修訂版．神版 · 哀 4","https://www.bible.com/zh-TW/bible/2625/LAM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 哀 4","https://www.bible.com/zh-TW/bible/40/LAM.4.CNV"],["中文標準譯本 · 哀 5","https://www.bible.com/zh-TW/bible/312/LAM.5.CSBT"],["和合本修訂版．神版 · 哀 5","https://www.bible.com/zh-TW/bible/2625/LAM.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 哀 5","https://www.bible.com/zh-TW/bible/40/LAM.5.CNV"],["OSHB · 哀 4:4，5:4、9、13–14","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Lam.xml"],["BDB · טְחוֹן，限看 Brown-Driver-Briggs 條文","https://biblehub.com/hebrew/2911.htm"],["BDB · בָּחוּר，年輕人","https://biblehub.com/hebrew/970.htm"],["BDB · עֵץ，木、柴","https://biblehub.com/hebrew/6086.htm"],["Ellicott’s Commentary 等 · 哀 5:13，負磨或做磨穀的苦工","https://biblehub.com/commentaries/lamentations/5-13.htm"],["The Met · 1979.403","https://www.metmuseum.org/art/collection/search/552233"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.crossroadcat="白底黑橙三色的短尾貓，穿金邊藍綠短衣，揹着米白包袱，仰頭邁步，一爪向後伸。"
+exhibits.obaFlight=["obadiah-eagle.jpg","展翅的鷹｜法國 Antoine-Louis Barye，約 1833–34 年塑模，約 1875 年前鑄造。先看爪下的石頭，再看停在半空的雙翼。","The Met · 43.140 · Gift of Otto P. Schwarzschild, 1943 · CC0","https://www.metmuseum.org/art/collection/search/199389"]
+registerStudyExtras([
+ ["crossroadcat","岔路旅伴",[10891,10894],"obaFlight","耶利米哀歌 4:18–21","LAM/4","同一隻鷹，兩個方向",
+  "站在山路上往上望，兩卷書都提到鷹。哪一句說牠飛得快？哪一句說牠飛得高？",
+  "先聽哀歌裏逃跑的人說「我們」。追趕他們的比空中的鷹還快，山上和曠野都不安全。換到俄巴底亞書，神向自以為住得高的以東說「你」。即使高到能在星宿中搭窩，仍會被拉下來。兩處都用 נֶשֶׁר（nešer）這個詞，一處比較速度，另一處比較高度。哀歌第 19 節沒有指名追兵就是以東人。",
+  "從哀 4:19 讀到 21 節。以東的名字在哪裏才出現？再讀俄 1:3–4、14。先知從高處望到岔路口，以東若站在那裏，擋住的是誰的去路？",
+  "三色短尾貓的短衣、包袱和伸爪是想像，讓人從趕路者的位置看山路。銅鷹是後世雕塑，可幫助觀察展翅的姿勢，不能據此判定詩中的鳥種。",
+  [["中文標準譯本 · 哀 4","https://www.bible.com/zh-TW/bible/312/LAM.4.CSBT"],["和合本修訂版．神版 · 哀 4","https://www.bible.com/zh-TW/bible/2625/LAM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 哀 4","https://www.bible.com/zh-TW/bible/40/LAM.4.CNV"],["中文標準譯本 · 俄 1","https://www.bible.com/zh-TW/bible/312/OBA.1.CSBT"],["和合本修訂版．神版 · 俄 1","https://www.bible.com/zh-TW/bible/2625/OBA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 俄 1","https://www.bible.com/zh-TW/bible/40/OBA.1.CNV"],["OSHB · 哀 4:18–21，追趕者和鷹","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Lam.xml"],["OSHB · 俄 1:3–4、14，鷹與岔路","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Obad.xml"],["BDB · נֶשֶׁר，鷹類","https://biblehub.com/hebrew/5404.htm"],["BDB · פֶּרֶק，岔路口","https://biblehub.com/hebrew/6563.htm"],["T. T. Perowne · Obadiah 4、14，鷹巢與逃脫的人","https://biblehub.com/commentaries/cambridge/obadiah/1.htm"],["The Met · 43.140","https://www.metmuseum.org/art/collection/search/199389"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -1808,6 +1818,7 @@ function knowledge(i,j=0,present=modal){
   citytower:["詩篇 74:3–11","PSA/74"],
   baruchdeed:["耶利米書 36:14–32","JER/36"],
   grainstone:["耶利米哀歌 5:4–14","LAM/5"],
+  crossroadcat:["俄巴底亞書 1:3–14","OBA/1"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -1887,6 +1898,7 @@ function bag(){
 }
 function trailCompanion(l){
  if(l.book==='耶利米書'&&got(companionIds.seasoncat))return companionIds.seasoncat
+ if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
  if(l.book==='彌迦書'&&got(companionIds.surveyorcat))return companionIds.surveyorcat
