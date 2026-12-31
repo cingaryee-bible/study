@@ -277174,6 +277174,359 @@
       "meditation": "82:4 脫手與 83:16–18 三個願望。",
       "faith": "惟獨神為至高者。拒絕自我神化及私下報復。",
       "range": "82、83"
+    },
+    "30969": {
+      "id": 30969,
+      "book": "詩篇",
+      "day": 981,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אַשְׁרֵי",
+          "ʾašrê",
+          "有福啊",
+          "詩 84:4、5、12",
+          "這是宣告人有福的感歎語。第一次後面跟着複數的「住在祢家裏的人」，後兩次都用單數的 אָדָם（人）。向着一群終日在殿裏讚美的人望過去，詩人接着也看見那個仍在往前走的人。[2][7][10][11]"
+        ],
+        [
+          "שׁוּבֵנוּ",
+          "šûḇēnû",
+          "求祢使我們回轉",
+          "詩 85:4",
+          "向一位說話，詞尾卻帶着整個「我們」。第 8 節又用同一個詞根，這次轉身的是百姓自己。上主使我們回來，我們還會轉去哪裏？和修兩次都用了「轉」字，方向正好相反。[4][5][6][7][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 84",
+          "https://www.bible.com/zh-TW/bible/312/PSA.84.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 84",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.84.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 84",
+          "https://www.bible.com/zh-TW/bible/40/PSA.84.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜詩篇 85",
+          "https://www.bible.com/zh-TW/bible/312/PSA.85.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 85",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.85.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 85",
+          "https://www.bible.com/zh-TW/bible/40/PSA.85.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 84、85，兩首原文節數均多一節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 84，鳥巢、祭壇、大道和谷名",
+          "https://biblehub.com/commentaries/cambridge/psalms/84.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 85，歸回、說話者、末節的路",
+          "https://biblehub.com/commentaries/cambridge/psalms/85.htm",
+          "研經註釋"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 73–89，詩 84 三聲有福、朝聖和谷地",
+          "https://www.thegospelcoalition.org/commentary/psalm-73-psalm-89/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אַשְׁרֵי，有福（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/835.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁוּב，回轉（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 42:1–4",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.42.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 122:1–9",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.122.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Enceinte du Temple, Vue générale de la face Est, Pl. 2，2005.100.373.13，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/286913",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 286913，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/286913",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "84:6",
+          "question": "這山谷的名字讓你想到甚麼？",
+          "phrases": [
+            "經過**流淚谷**",
+            "經過「**流淚谷**」",
+            "經過**乾旱的山谷**"
+          ],
+          "explanation": "בָּכָא 的讀音令人聯想到哭泣，也有人聯繫到分泌樹脂的樹。新譯本從上下文突出谷地缺水。詩把過谷的人、泉源和秋雨寫在一起，沒有說每一次傷心都有指定期限。[1][2][3][7][8][10]"
+        },
+        {
+          "ref": "85:8",
+          "question": "平安的話之後，聽見哪一種語氣？",
+          "phrases": [
+            "**不讓**他們轉回愚昧",
+            "他們卻**不可**再轉向愚昧",
+            "**但願**他們不要轉向愚妄"
+          ],
+          "explanation": "原文在「轉」之前有表禁止或願望的 אַל。和修讀來像告誡，新譯本聽來像祈願，標準譯本讓前半句的應許一直延續下來。三譯的平安都牽涉人往後的去向。[4][5][6][7][9]"
+        }
+      ],
+      "passage": "詩篇 84–85",
+      "focus": [
+        "84:6",
+        "85:8"
+      ],
+      "images": [
+        [
+          "psalms-981-286913.jpg",
+          "遠望耶路撒冷的東牆，牆外有一片起伏的空地，建築物從牆後露出。",
+          "耶路撒冷聖殿區東面遠景（二）｜Auguste Salzmann，1854 年，紙底片鹽紙相片",
+          "The Met · 2005.100.373.13 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/286913",
+          "讓視線由城外走到牆邊。詩人的心走得比腳快，已經到了院宇。這張十九世紀的照片只供比較遠近，不能重建古代祭壇的位置或朝聖的路線。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 258,
+      "themes": [
+        "朝聖與同住",
+        "平安與回轉"
+      ],
+      "history": [
+        "錫安聖所和院宇",
+        "歸回處境"
+      ],
+      "arguments": [
+        "三次有福",
+        "已經與仍求",
+        "大道與腳蹤"
+      ],
+      "connections": [
+        "詩 42、122"
+      ],
+      "debates": [
+        "祭壇旁的鳥",
+        "谷名與祝福",
+        "歸回或復興"
+      ],
+      "applications": [
+        "身體限制與群體記憶"
+      ],
+      "studyFocus": "走往錫安者與榮耀要住進我們的地。",
+      "meditation": "詩 84 三福及 85:1–7。",
+      "faith": "有福不等於沒有苦境，平安呼召人離棄愚昧。",
+      "range": "84、85"
+    },
+    "10971": {
+      "id": 10971,
+      "book": "詩篇",
+      "day": 982,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יַחֵד לְבָבִי",
+          "yaḥēḏ ləḇāḇî",
+          "求祢使我的心合一",
+          "詩 86:11",
+          "命令式用在禱告中，向神懇求。「一」所說的是「我的心」。下一節改成「用我全部的心」，和修譯為「一心」。這位求主把心聚攏的人，盼望自己整顆心都能用來稱謝。[1][2][7][8][11]"
+        ],
+        [
+          "זֶה יֻלַּד שָׁם",
+          "zeh yullaḏ šām",
+          "這一個生在那裏",
+          "詩 87:4、6",
+          "זֶה 指向「這一個」，יֻלַּד 是被動式，說他出生了，שָׁם 指向「那裏」。和修先譯作「個個」，後來把整句化成「寫出人的出生地」。標準譯本和新譯本兩處都保留同一句話。把中間略有改動的一句放回去，可以聽清楚「那裏」跟哪座城相連。[4][5][6][7][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 86",
+          "https://www.bible.com/zh-TW/bible/312/PSA.86.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 86",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.86.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 86",
+          "https://www.bible.com/zh-TW/bible/40/PSA.86.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜詩篇 87",
+          "https://www.bible.com/zh-TW/bible/312/PSA.87.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 87",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.87.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 87",
+          "https://www.bible.com/zh-TW/bible/40/PSA.87.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 86–87，逐詞對讀",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 86，5、11、15 節與出 34",
+          "https://biblehub.com/commentaries/cambridge/psalms/86.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 87，第 4–7 節列國與錫安的公民身分",
+          "https://biblehub.com/commentaries/cambridge/psalms/87.htm",
+          "研經註釋"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 73–89，詩 86:9–12、87:4–6，萬國與錫安",
+          "https://www.thegospelcoalition.org/commentary/psalm-73-psalm-89/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יחד，使合一（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3161.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ילד，被動式及詩 87 三處（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3205.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜出 34:5–9",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.34.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 30:7",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.30.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Scribe's Palette and Brushes，14.1.393a–d，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544302，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544302",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "86:11",
+          "question": "詩人求誰使他專心？",
+          "phrases": [
+            "求你使我**一心**敬畏你的名",
+            "求你使我**專心**敬畏你的名",
+            "**專心**敬畏你的名"
+          ],
+          "explanation": "新譯本把後半句接在求指教的禱告上，另兩譯再說一次「求你」。希伯來文先求指路，中間有自己要行走的決心，接着又向神求。人知道了方向，還需要一顆肯走的心。[1][2][3][7][11]"
+        },
+        {
+          "ref": "87:6",
+          "question": "名冊上的話，聽來像記錄還是宣告？",
+          "phrases": [
+            "他將要**數點**",
+            "他要**寫出人的出生地**",
+            "必**記著**"
+          ],
+          "explanation": "標準譯本把「登記」與「數點」兩個動作分開，隨後還有一句引語。和修把後半節的意思放入記錄的內容。若逐個數，每數到一個，便又要說一次他屬於哪裏。[4][5][6][7][9]"
+        }
+      ],
+      "passage": "詩篇 86–87",
+      "focus": [
+        "86:11",
+        "87:6"
+      ],
+      "images": [
+        [
+          "psalms-982-544302.jpg",
+          "木製書寫板一端有兩個盛色料的小窩，旁邊排着三枝蘆葦筆。",
+          "書吏用具｜埃及，主前 664–332 年，木、墨與蘆葦",
+          "The Met · 14.1.393a–d · Rogers Fund, 1914 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "看一看調色的地方和筆尖，想像一個個寫下名字的動作。這件埃及用具並非錫安的名冊。詩也沒有指定神用哪一種工具來記錄。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 274,
+      "themes": [
+        "萬民與錫安",
+        "一心與敬拜"
+      ],
+      "history": [
+        "埃及稱拉哈伯",
+        "書吏用具"
+      ],
+      "arguments": [
+        "由求告到眾民",
+        "三句出生地",
+        "同一個名字"
+      ],
+      "connections": [
+        "出 34",
+        "賽 30",
+        "詩 83"
+      ],
+      "debates": [
+        "各地或錫安",
+        "詩 87 末句"
+      ],
+      "applications": [
+        "跨文化群體的稱呼"
+      ],
+      "studyFocus": "由錫安的陰性代詞回到兩次那裏。",
+      "meditation": "榮耀主名及名單。",
+      "faith": "創造萬民的主獨一，歸屬仍保留原有來歷。",
+      "range": "86、87"
     }
   },
   "canonical": {
