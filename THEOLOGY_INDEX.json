@@ -250042,6 +250042,310 @@
       "meditation": "誰沒出現在主人的話裏，吃喝與伸冤並列。",
       "faith": "敬拜與公義相連，王位中斷與基督家譜的不同焦點。",
       "range": "22"
+    },
+    "10851": {
+      "id": 10851,
+      "book": "耶利米書",
+      "day": 865,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "פְקַדְתֶּם … פֹקֵד … יִפָּקֵדוּ",
+          "p̄əqaḏtem … pōqēḏ … yippāqēḏû",
+          "看顧、追討、缺少",
+          "耶 23:2、4",
+          "同一個動詞 פקד。先是基本式的「你們」沒有看顧羊，隨即換成神用分詞說自己要追討牧人的惡行。到第 4 節轉用 Niphal 式，前面又有「不」。如今點看羊羣，再沒有一隻缺少。譯成三個不同的詞，才聽得清三次各是誰的遭遇。[2][4][5][14]"
+        ],
+        [
+          "צֶמַח צַדִּיק … צִדְקֵנוּ",
+          "ṣemaḥ ṣaddîq … ṣiḏqēnû",
+          "公義的苗裔……我們的義",
+          "耶 23:5–6",
+          "前一組是名詞和形容詞，新長出的嫩芽是公義的。後一個詞裏，與形容詞同根的名詞加上「我們的」。王施行公義，人稱呼他的名字時，宣認誰是我們的義？[2][4][6][7][8]"
+        ],
+        [
+          "בְּסוֹד יְהוָה … בְּסוֹדִי",
+          "bəsôḏ YHWH … bəsôḏî",
+          "在耶和華的會中……在我的會中",
+          "耶 23:18、22",
+          "סוֹד 可以指商議事情的親近圈子。兩次都有「站」的動詞。第一句問誰站過，第二句用第一人稱詞尾，神自己說，人若當真站在祂的會中，理當怎樣對待百姓。[1][2][3][4][9][16]"
+        ],
+        [
+          "מַשָּׂא",
+          "maśśāʾ",
+          "默示、重擔",
+          "耶 23:33–38",
+          "這個名詞可以指先知宣告的話，也可以指要承擔的重物。和修第 36 節把同一個名詞譯了兩種意思，讓我們從「耶和華的默示」一路讀到那人「自己的重擔」。留意這一節反覆出現的「話」究竟屬誰。[2][4][13][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米書 23，全章",
+          "https://www.bible.com/zh-TW/bible/312/JER.23.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 23，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米書 23，全章",
+          "https://www.bible.com/zh-TW/bible/40/JER.23.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 23:1–40，特別是 2、4、18、22、33、36 節，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פָּקַד 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6485.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צֶמַח 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6780.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צַדִּיק 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6662.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צֶדֶק 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6664.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，סוֹד 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5475.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שָׁמַע 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8085.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁוּב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תֶּבֶן 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8401.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מַשָּׂא 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4853.htm",
+          "原文詞典"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Stem Niphal，語態與動詞的不同用法",
+          "https://uhg.readthedocs.io/en/latest/stem_niphal.html",
+          "語法"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Stem Hiphil，使人作某事的句法",
+          "https://uhg.readthedocs.io/en/latest/stem_hiphil.html",
+          "語法"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 23，1–8、13–29、33–40 節，牧人、議會、遠近、斷詞與異讀",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/23.htm",
+          "經文註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），21:11–23:8、23:9–40，君王、基督和假預言",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 22，3、15–17、22、30 節，公義、牧人和王位",
+          "https://www.bible.com/zh-TW/bible/2625/JER.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 14，13–16 節，平安與差遣",
+          "https://www.bible.com/zh-TW/bible/2625/JER.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 16，14–17 節，離開北方之地的誓言",
+          "https://www.bible.com/zh-TW/bible/2625/JER.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀上 22:13–23，米該雅與天上寶座",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.22.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 1:30–33，大衛的王位",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜民數記 12:6–8，神在夢中向先知說話",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜帖撒羅尼迦前書 5:19–22，先知的講論與察驗",
+          "https://www.bible.com/zh-TW/bible/2625/1TH.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Winnowing Scoop，23.3.51，年代、出處、材質及照片",
+          "https://www.metmuseum.org/art/collection/search/575433",
+          "館藏資料"
+        ],
+        [
+          "The Met Collection API｜Object 575433，isPublicDomain 與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/575433",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採用 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "23:4",
+          "question": "最後還少甚麼？",
+          "phrases": [
+            "一個也不會**丟失**",
+            "沒有一個**失喪**的",
+            "一個也不會**失掉**"
+          ],
+          "explanation": "三譯都讓讀者留意一個也不能少。希伯來文末一個動詞，正好接回第 2 節那群失職牧人沒有做的事。[1][2][3][4][5]"
+        },
+        {
+          "ref": "23:6",
+          "question": "這個名字裏有誰？",
+          "phrases": [
+            "耶和華**我們的**公義",
+            "耶和華—**我們的**義",
+            "耶和華**我們的**義"
+          ],
+          "explanation": "前面說「他的日子」，名字裏卻是「我們」。那位王的公義，會讓猶大和以色列得到甚麼？[1][2][3][4][8]"
+        },
+        {
+          "ref": "23:17",
+          "question": "平安有沒有附帶條件？",
+          "phrases": [
+            "你們**必得平安**",
+            "你們**必享平安**",
+            "你們**必平安無事**"
+          ],
+          "explanation": "和修旁註指出，希臘古譯把「主的話」跟藐視連讀。無論讀作藐視神或藐視主的話，這些人都無須改變，便聽到平安的保證。[1][2][3][19]"
+        },
+        {
+          "ref": "23:22",
+          "question": "誰要聽見？",
+          "phrases": [
+            "使我的子民**聽**我的話語",
+            "使我的百姓**聽**我的話",
+            "向我的子民**宣告**我的信息"
+          ],
+          "explanation": "新譯本從說話的一方來譯。原文讓人聽見第 18 節的動詞再出現，先知聽見了，還要使百姓也聽見。[1][2][3][4][10][15]"
+        },
+        {
+          "ref": "23:23",
+          "question": "這一句究竟問近，還是問遠？",
+          "phrases": [
+            "只是**近處**的神而非遠處的神嗎",
+            "我是**靠近**你們的　神",
+            "只是**近處**的　神嗎"
+          ],
+          "explanation": "和修正文強調神就在近處，旁註保留反問，祂不也在遠處嗎？把第 24 節也讀完，兩種讀法都不能讓人以為換個地方就瞞得過祂。[1][2][3][4][16]"
+        },
+        {
+          "ref": "23:28",
+          "question": "穀物跟甚麼相比？",
+          "phrases": [
+            "**乾草**怎麼能與穀物相比呢",
+            "**糠粃**怎能與麥子比較呢",
+            "**禾稈**怎能和麥子相比呢"
+          ],
+          "explanation": "תֶּבֶן（teḇen）可以指經過打穀的碎稈。譯本讓人想起不同粗細的東西，卻都指出它跟可以吃的穀粒不能混為一談。[1][2][3][4][12]"
+        },
+        {
+          "ref": "23:33",
+          "question": "神要先知反問，還是直指對方？",
+          "phrases": [
+            "**什麼默示**",
+            "**甚麼默示**啊",
+            "**你們就是重擔**"
+          ],
+          "explanation": "按馬所拉文本的斷詞方式，是反問。若把相同的輔音另分成兩個詞，便聽見新譯本據七十士譯本所取的回答。和修旁註也保留這個讀法。兩者接下來都有撇棄的動作。[1][2][3][4][13][16]"
+        },
+        {
+          "ref": "23:39",
+          "question": "丟開以前先做甚麼？",
+          "phrases": [
+            "完全**忘記**你們",
+            "必**忘記**你們",
+            "把你們當作重擔**舉起來**"
+          ],
+          "explanation": "和修和新譯本各把另一種讀法放在註裏。舉起來讀得出第 36 節的重量，忘記則呼應第 40 節無法忘記的羞恥。這裏的動詞有異讀，跟第 33 節的斷詞問題要分開處理。[1][2][3][16]"
+        }
+      ],
+      "passage": "耶利米書 23",
+      "focus": [
+        "23:4",
+        "23:6",
+        "23:17",
+        "23:22",
+        "23:23",
+        "23:28",
+        "23:33",
+        "23:39"
+      ],
+      "images": [
+        [
+          "jeremiah-winnowing-scoop.jpg",
+          "一件扁平的木製工具，一邊筆直，另一邊由寬而彎的頂端收窄成柄。",
+          "簸穀的木鏟｜埃及底比斯，主前 664–525 年",
+          "The Metropolitan Museum of Art, New York · 23.3.51 · Rogers Fund, 1923 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/575433",
+          "館方解釋，木鏟原本成對使用，將打下來的穀物拋起，較輕的殼隨風飄去，穀粒便落下來。這件埃及工具讓人想像混在一起的東西如何分開。第 28 節比較草稈和穀物，沒有提及鏟子，也沒有說猶大人用哪種方法簸穀。[1][2][3][12][25][26][27]"
+        ]
+      ],
+      "devotionalLength": 261,
+      "themes": [
+        "牧人的責任",
+        "公義的苗裔",
+        "真假先知與回轉"
+      ],
+      "history": [
+        "君王如牧人、天上議會。The Met 23.3.51 簸穀木鏟只示分辨輕重。"
+      ],
+      "arguments": [
+        "神追討牧人也領回群羊。",
+        "應許安居和對頑梗者的保證有別。",
+        "誰的話成為誰的重擔。"
+      ],
+      "connections": [
+        "864 施行公平，耶 14、16，王上 22、民 12、路 1、帖前 5。"
+      ],
+      "debates": [
+        "近遠反問，33 同輔音斷詞，39 忘記或舉起，會中聽見與百姓回轉。"
+      ],
+      "applications": [
+        "群體受欺壓時辨清誰因安慰得力。"
+      ],
+      "studyFocus": "23:14–22 先知是否在議會中，從他怎樣對待惡人的手與耳朵來辨。",
+      "meditation": "看羊有沒有失掉，查平安給了誰。",
+      "faith": "按福音書認耶穌為承大衛王位者；察驗先知話語，不賦予夢等同聖經的權威。",
+      "range": "23"
     }
   },
   "canonical": {
