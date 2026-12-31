@@ -269075,6 +269075,327 @@
       "meditation": "醒來、安息、起來。",
       "faith": "承認復活和審判，不推算當代日期。",
       "range": "12"
+    },
+    "10929": {
+      "id": 10929,
+      "book": "但以理書",
+      "day": 943,
+      "kind": "整合",
+      "revision": 2,
+      "words": [
+        [
+          "נִמְצָא … הַנִּמְצָא",
+          "nimṣāʾ … hannimṣāʾ",
+          "被找到……被找到的",
+          "但 1:19，12:1",
+          "首處是希伯來文 Niphal 完成式，前面加否定詞，在眾少年中找不到可跟四人相比的。末處是帶冠詞的分詞，說凡被發現已記在冊上的人。前一句選出幾個出眾的人，後一句給在患難中屬神的百姓聽。[10][1][5]"
+        ],
+        [
+          "לַעֲמֹד … וְתַעֲמֹד",
+          "laʿămōḏ … wəṯaʿămōḏ",
+          "侍立……你要起來",
+          "但 1:4，12:13",
+          "開頭是不定詞，說少年要有能力在王宮站立服事。末處用第二人稱單數，明明對但以理本人說。兩段中間，10:11「站起來」的命令也用這個字根。三次站起來，各有不同的意思。[10][19][1][12][5]"
+        ],
+        [
+          "לְהוֹדָעֻתַנִי … יְהוֹדְעִנַּנִי",
+          "ləhôḏāʿuṯanî … yəhôḏəʿinnanî",
+          "使我知道……他使我知道",
+          "但 2:26，7:16",
+          "這兩章選段是亞蘭文。前者是使役式不定詞，後者為同式的未完成式。兩個動詞末尾都帶着「我」這個受詞。第一個「我」是王，第二個「我」是但以理。換了人說話，讀者也跟着走到侍立者的另一邊。[10][7][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜但以理書 1",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 1:3–7、17–20，揀選和侍立",
+          "https://biblehub.com/commentaries/cambridge/daniel/1.htm",
+          "學術註釋"
+        ],
+        [
+          "中文標準譯本｜但以理書 1",
+          "https://www.bible.com/zh-TW/bible/312/DAN.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 1",
+          "https://www.bible.com/zh-TW/bible/40/DAN.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 12",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 12:1–3、8–13，智慧人的身分、復活和所得份額",
+          "https://biblehub.com/commentaries/cambridge/daniel/12.htm",
+          "學術註釋"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 2",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Mitchell L. Chase｜Daniel（The Gospel Coalition Bible Commentary），1:3–20、2:26–30、7:9–18、10:9–12、11:32–35、12:1–13，蒙賜智慧、國度、教導和復活",
+          "https://www.thegospelcoalition.org/commentary/daniel/",
+          "福音派註釋"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 7",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC，但以理書 1、2、7、10–12 章選段，希伯來文與亞蘭文詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+          "原文底本"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 7:9–18，天庭和解釋者",
+          "https://biblehub.com/commentaries/cambridge/daniel/7.htm",
+          "學術註釋"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 10",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 10:9–12，觸摸與站立",
+          "https://biblehub.com/commentaries/cambridge/daniel/10.htm",
+          "學術註釋"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 11",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 11:32–35，智慧人和受壓中的教導",
+          "https://biblehub.com/commentaries/cambridge/daniel/11.htm",
+          "學術註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Daniel interprets Nebuchadnezzar's Dream，53.600.3520，館藏資料、照片與年代",
+          "https://www.metmuseum.org/art/collection/search/382751",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 382751，公有領域與影像記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/382751",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עמד，站立、供職（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5975.htm",
+          "原文詞典"
+        ],
+        [
+          "中文標準譯本｜但以理書 2",
+          "https://www.bible.com/zh-TW/bible/312/DAN.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 2",
+          "https://www.bible.com/zh-TW/bible/40/DAN.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜但以理書 7",
+          "https://www.bible.com/zh-TW/bible/312/DAN.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 7",
+          "https://www.bible.com/zh-TW/bible/40/DAN.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜但以理書 10",
+          "https://www.bible.com/zh-TW/bible/312/DAN.10.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 10",
+          "https://www.bible.com/zh-TW/bible/40/DAN.10.CNV",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שכל，有見識（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7919.htm",
+          "原文詞典"
+        ],
+        [
+          "中文標準譯本｜但以理書 11",
+          "https://www.bible.com/zh-TW/bible/312/DAN.11.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 11",
+          "https://www.bible.com/zh-TW/bible/40/DAN.11.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜但以理書 12",
+          "https://www.bible.com/zh-TW/bible/312/DAN.12.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 12",
+          "https://www.bible.com/zh-TW/bible/40/DAN.12.CNV",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בין，理解與使人明白（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/995.htm",
+          "原文詞典"
+        ],
+        [
+          "Richard W. Nysse，Michael J. Chan 修訂｜Enter the Bible，Introductory Issues in Daniel，Hebrew and Aramaic / Two sections",
+          "https://enterthebible.org/courses/daniel/lessons/introductory-issues-in-daniel/",
+          "研究導讀"
+        ],
+        [
+          "和合本修訂版・神版｜馬太福音 13:36–43",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.13.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 25:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:19",
+          "question": "王在眾人中找到誰？",
+          "phrases": [
+            "**找不到**一個像但以理",
+            "**找不到**人能與但以理",
+            "**沒有一個**比得上但以理"
+          ],
+          "explanation": "原句的動詞是「被找到」，帶否定詞。第 12 章還會出現這個動詞，那時要找的，已經是記錄在冊的人。[5][3][1][4][10]"
+        },
+        {
+          "ref": "2:26",
+          "question": "誰想知道？",
+          "phrases": [
+            "顯明**給我**嗎",
+            "告訴**我**嗎",
+            "你能**向我**說明"
+          ],
+          "explanation": "原句裏的「我」附在表示使人知道的動詞後面。把王的問話接到第 30 節，再聽聽但以理說誰可以知道。[7][20][7][21][10]"
+        },
+        {
+          "ref": "7:16",
+          "question": "這次換了誰？",
+          "phrases": [
+            "把事情的釋義顯明**給我**",
+            "使**我**知道這事的解釋",
+            "使**我**知道這些事的意思"
+          ],
+          "explanation": "來到天庭，說「我」的是但以理。連兩章譯作解釋、釋義、意思的名詞，也是同一個亞蘭文字。[9][7][22][9][23][10]"
+        },
+        {
+          "ref": "10:11",
+          "question": "他站起來時心情怎樣？",
+          "phrases": [
+            "**戰戰兢兢地**站了起來",
+            "**戰戰兢兢地**站起來",
+            "**戰戰兢兢地**站起來"
+          ],
+          "explanation": "三譯都把發抖的動作附在站立這個動詞旁。站起來和仍在戰兢，可以同時發生。[24][12][25][10]"
+        },
+        {
+          "ref": "11:33",
+          "question": "甚麼人有見識？",
+          "phrases": [
+            "子民中那些**明達的人**",
+            "民間的**智慧人**",
+            "民中的**智慧人**"
+          ],
+          "explanation": "中標這裏的「明達」也見於 1:4 少年的入選條件。兩處原文都是同一個分詞，只是這次後面接着要使別人明白。[26][1][27][14][28][10]"
+        },
+        {
+          "ref": "12:1",
+          "question": "在冊上找到的是甚麼？",
+          "phrases": [
+            "凡是**被記在那冊子上的**",
+            "凡**記錄在冊上的**",
+            "**名字記錄在冊上的**"
+          ],
+          "explanation": "原句只有被發現已經記在書上的人。新譯補出「名字」，把我們帶回 1:19 唸出眾少年名字的時刻。那裏只有四人，這一句卻說凡記錄在冊的。[1][29][5][30][10]"
+        },
+        {
+          "ref": "12:3",
+          "question": "哪些人像星辰？",
+          "phrases": [
+            "使**許多人**歸於義的",
+            "領**許多人**歸於義的",
+            "使**許多人**歸義的"
+          ],
+          "explanation": "回到 11:33，聽他們講解的也是「許多人」。現在同一群智慧人帶給旁人的益處，有了更清楚的方向。[14][6][29][5][30][10]"
+        }
+      ],
+      "passage": "但以理書整合，選讀 但以理書 1:3–7、17–20、但以理書 2:26–30、但以理書 7:9–18、但以理書 10:9–12、但以理書 11:32–35、但以理書 12:1–3、8–13",
+      "focus": [
+        "1:19",
+        "2:26",
+        "7:16",
+        "10:11",
+        "11:33",
+        "12:1",
+        "12:3"
+      ],
+      "images": [
+        [
+          "daniel-listeners.jpg",
+          "帳幔下的王穿紅衣坐在高處，右方穿白衣的少年仰面向他，身後有人俯身伸手。",
+          "Franz von Hauslab the Younger《但以理為尼布甲尼撒解夢》｜1815–1883 年間，水彩、不透明水彩及石墨",
+          "The Met · 53.600.3520 · Harris Brisbane Dick Fund, 1953 · CC0",
+          "https://www.metmuseum.org/art/collection/search/382751",
+          "按畫面中人物目光的方向，猜猜誰手裏有權，誰在等待一個答案。現在讀 7:15–16。假如要給那兩節另畫一幅，得替但以理換一個怎樣的位置？這是畫家想像的宮廷，沒有為異象中的人物留下畫像。[16][17][18]"
+        ]
+      ],
+      "devotionalLength": 264,
+      "themes": [
+        "名字",
+        "站立",
+        "明白",
+        "復活"
+      ],
+      "history": [
+        "希伯來文外圍與亞蘭文夢境，Hauslab 宮廷水彩。"
+      ],
+      "arguments": [
+        "找到和站立。",
+        "使我知道，從比別人明白到幫別人明白。"
+      ],
+      "connections": [
+        "但 1、2、7、10–12，太 13，接結 25。"
+      ],
+      "debates": [
+        "兩批智慧人不可等同，判斷身分及成書的限度。"
+      ],
+      "applications": [
+        "初讀者並坐。"
+      ],
+      "studyFocus": "有智慧的人為何承認不明白？",
+      "meditation": "比較的對象與受益者、12:8–13。",
+      "faith": "記名與復活的盼望超越宮廷揀選。",
+      "range": "但以理書 1:3–7、17–20、但以理書 2:26–30、但以理書 7:9–18、但以理書 10:9–12、但以理書 11:32–35、但以理書 12:1–3、8–13"
     }
   },
   "canonical": {
