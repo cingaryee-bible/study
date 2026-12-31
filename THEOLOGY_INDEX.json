@@ -270814,6 +270814,424 @@
       "meditation": "31:4–10 所受滋養，32:31–32 兩種感受。",
       "faith": "容許真實失落，不以哀歌繪製死後地圖或鼓勵幸災樂禍。",
       "range": "31、32"
+    },
+    "10936": {
+      "id": 10936,
+      "book": "以西結書",
+      "day": 950,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "צֹפֶה",
+          "ṣōp̄eh",
+          "守望的人",
+          "結 33:6–7",
+          "動詞的主動分詞在這裏指擔任守望職分的人。比喻中他靠眼睛看，應用在先知身上，神特意提到的是他要從神口中聽話。[2][4][13]"
+        ],
+        [
+          "שׁוּבוּ",
+          "šûḇû",
+          "你們要回轉",
+          "結 33:11、15",
+          "第 11 節複數命令接連兩次。第 15 節同一字根改用使役形式，叫抵押品回到原主那裏。人的回轉成了一件別人也會察覺的事。[2][4][14]"
+        ],
+        [
+          "עֲגָבִים",
+          "ʿăḡāḇîm",
+          "愛情",
+          "結 33:31–32",
+          "第 31 節在聽眾的口裏，第 32 節跟「歌」連在一起。有人依古譯把前一處改讀作謊話。若保留原來兩個相同的字，唱歌的人還未出現，聽眾已先唱起愛的調子。[1][2][3][4][15]"
+        ],
+        [
+          "שָׁמַע",
+          "šāmaʿ",
+          "聽見、聽從",
+          "結 33:4、7、31–32",
+          "聽見角聲、聽神的話和聽先知說話都用這個動詞。它能有聽從的意思，但第 4 和第 31 節都特別將聽見和隨後怎樣做分開，不能自動把順服讀進去。[2][4][18]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 33",
+          "https://www.bible.com/zh-TW/bible/312/EZK.33.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 33",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 33",
+          "https://www.bible.com/zh-TW/bible/40/EZK.33.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 33，按底本節號，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 33:1–33，守望責任、日期異讀與聽眾",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/33.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），33:1–33，重新受命、絕望與城破的消息",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Standing female lyre player，74.51.1672，文物與照片",
+          "https://www.metmuseum.org/art/collection/search/241227",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 241227，授權與影像資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/241227",
+          "圖像資料"
+        ],
+        [
+          "The Met｜公有領域館藏，Open Access 及 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 3，17–21、26–27，守望與開口",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 18，2、23、30–32，父親、回轉與存活",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 24，23–27，衰殘與逃脫者",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צפה，守望（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/6822.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שוב，回轉與歸還（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עגבים，愛情及第 31 節校勘（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5690.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜創 13:8–9、14–17，亞伯蘭與土地",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.13.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜雅 1:22–25，聽道與照鏡",
+          "https://www.bible.com/zh-TW/bible/2625/JAS.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שמע，聽（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/8085.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "33:4",
+          "question": "不理會警報，甚麼歸到自己頭上？",
+          "phrases": [
+            "他的**血債**",
+            "這人的**血**",
+            "他的**罪**"
+          ],
+          "explanation": "新譯註腳保留原來的血。標準譯把血和責任放在一起。讀到第 6 節，神要向沒吹角的人追討血債，便看見守望者也在同一個問題之內。[1][2][3][4]"
+        },
+        {
+          "ref": "33:11",
+          "question": "哪一譯讓耳朵聽到重複的呼喚？",
+          "phrases": [
+            "**回轉吧，轉離**你們邪惡的道路",
+            "你們**回轉，回轉**離開惡道吧",
+            "**回轉吧！離開**你們所行的"
+          ],
+          "explanation": "原文連用兩次相同的命令。和修留下第二聲「回轉」，標準譯與新譯隨即指出方向，要從所行的惡離開。[1][2][3][4][14]"
+        },
+        {
+          "ref": "33:15",
+          "question": "這次是哪樣東西回去？",
+          "phrases": [
+            "**歸還抵押**",
+            "**歸還抵押品**",
+            "把**抵押歸還**"
+          ],
+          "explanation": "這三個譯法都能讓人看到原先放在債主那裏的東西交了回去。後半句另用一個償還的動詞，涉及搶奪所得。兩種東西的來歷有別。[1][2][3][4][14]"
+        },
+        {
+          "ref": "33:32",
+          "question": "先知像歌，還是像歌手？",
+          "phrases": [
+            "像是**一首情歌**",
+            "如同**一個唱情歌的人**",
+            "不過是**首情歌**"
+          ],
+          "explanation": "希伯來正文直說像一首情歌。和修順着聲音和技巧寫出唱歌的人，在註腳保留歌。兩種譯法都叫人留意，他們給了先知怎樣的位置。[1][2][3][4][15]"
+        }
+      ],
+      "passage": "以西結書 33",
+      "focus": [
+        "33:4",
+        "33:11",
+        "33:15",
+        "33:32"
+      ],
+      "images": [
+        [
+          "ezekiel-lyreplayer.jpg",
+          "淺色陶塑女子站立，長衣垂到腳邊，身旁豎起一件上端分叉的樂器，手伸到琴前。",
+          "彈里拉琴的女子陶像｜塞浦路斯，約主前 600–480 年",
+          "The Met · 74.51.1672 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/241227",
+          "手和琴在甚麼地方相遇？第 32 節同時說到聲音和奏樂的技巧。這件陶像讓人看見彈奏的姿態，至於聽眾喜歡的是哪種琴聲，經文沒有交代。[2][7][8][9]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "守望者",
+        "悔改與存活",
+        "財利與聽道"
+      ],
+      "history": [
+        "被擄者聽城破消息，區分城中餘民與異地聽眾。"
+      ],
+      "arguments": [
+        "百姓立守望者到神親立。",
+        "前夜開口，報信後兩群人的倚靠。"
+      ],
+      "connections": [
+        "結 3、18、24，創 13，雅 1。"
+      ],
+      "debates": [
+        "33:21 年份、緘默範圍、31 愛或謊話、32 情歌與歌者。"
+      ],
+      "applications": [
+        "核實多收的款項，按正途補還。"
+      ],
+      "studyFocus": "角聲和情歌之間，15 抵押品如何讓回轉被看見？",
+      "meditation": "33:10–11 誓言，30–32 聽眾的動作。",
+      "faith": "警戒向人開出活路，承擔自己的責任，不替他人決定。",
+      "range": "33"
+    },
+    "10937": {
+      "id": 10937,
+      "book": "以西結書",
+      "day": 951,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "רֹעִים",
+          "rōʿîm",
+          "牧人",
+          "結 34:2、8",
+          "原是牧放這動作的複數分詞。第 2 節把牧人和牧養的動詞緊放在一起。職分的名字，正好說出他們欠羊群甚麼。[2][4][10]"
+        ],
+        [
+          "וְדָרַשְׁתִּי",
+          "wəḏāraštî",
+          "我要追討、尋找",
+          "結 34:10–11",
+          "接連兩次一模一樣的第一人稱動詞，後面都是「我的羊」。第 10 節多了「從他們手裏」，所以是向牧人追討。下一節，尋找便到了羊流落的地方。[2][4][11]"
+        ],
+        [
+          "אֲחַזֵּק",
+          "ʾăḥazzēq",
+          "我要使之強壯",
+          "結 34:16",
+          "神要使患病的恢復力量。緊接着出現同一字根的形容詞，指那已經強壯的。力量原可成為病羊所得的福，為甚麼下一句又提審判？第 21 節請我們看強羊如何運用力量。[2][3][4][12]"
+        ],
+        [
+          "אָדָם",
+          "ʾāḏām",
+          "人",
+          "結 34:31",
+          "原文由「你們是我的羊」轉到「你們是人」，連兩個「你們」的語法性別也由陰性換成陽性。比喻說到最後，讀者看見牧人一直呼喚的以色列人。[1][2][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 34",
+          "https://www.bible.com/zh-TW/bible/312/EZK.34.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 34",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 34",
+          "https://www.bible.com/zh-TW/bible/40/EZK.34.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 34，按底本節號，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 34:1–31，領袖、強羊和大衛",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/34.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），34:1–31，拯救與審判、大衛的後裔與平安之約",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Ram figurine，74.51.1762，文物與照片",
+          "https://www.metmuseum.org/art/collection/search/241317",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 241317，授權與影像資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/241317",
+          "圖像資料"
+        ],
+        [
+          "The Met｜公有領域館藏，Open Access 及 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רעה，牧放與牧人（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7462.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דרש，追討與尋找（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/1875.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חזק，使強健（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2388.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אדם，人（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/120.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜耶 23:1–5，牧人和大衛公義的苗裔",
+          "https://www.bible.com/zh-TW/bible/2625/JER.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜約 10:11–16，好牧人捨命",
+          "https://www.bible.com/zh-TW/bible/2625/JHN.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 33，6、8、10–11，討血債與怎能存活",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "34:3",
+          "question": "牧人從羊身上得到甚麼？",
+          "phrases": [
+            "吃**脂油**",
+            "吃**肥油**",
+            "吃**脂油**"
+          ],
+          "explanation": "和修旁註還有古譯的奶。若讀奶，便和穿羊毛一樣，是活羊能供應的東西。按正文讀脂油，跟下文宰羊的關係就更近。[1][2][3][4]"
+        },
+        {
+          "ref": "34:11",
+          "question": "神找到羊，還會做甚麼？",
+          "phrases": [
+            "**顧念**他們",
+            "將牠們**尋見**",
+            "把牠們**找出來**"
+          ],
+          "explanation": "標準譯另註可譯找回。第 12 節以牧人尋找四散的羊來形容這動作。到第 16 節，神的顧念還包括親手包紮傷處。[1][2][3][4]"
+        },
+        {
+          "ref": "34:16",
+          "question": "病羊將重新得到甚麼？",
+          "phrases": [
+            "患病的，我要**扶助**",
+            "有病的，我必**醫治**",
+            "患病的，我必**養壯**"
+          ],
+          "explanation": "新譯保存了原來強壯的意思，因而與下文「肥壯的」連得很近。請留意和修下半節的異讀，牧人會怎樣待強羊？[1][2][3][4][12]"
+        },
+        {
+          "ref": "34:31",
+          "question": "讀者在哪裏從比喻回到人身上？",
+          "phrases": [
+            "你們是**子民**",
+            "你們這些**人**",
+            "你們是**我的羊**"
+          ],
+          "explanation": "和修把「人」放到句首，標準譯承接上一節的子民，在註腳留下直譯。新譯讓羊的比喻直接連着神與百姓的關係。[1][2][3][4][13]"
+        }
+      ],
+      "passage": "以西結書 34",
+      "focus": [
+        "34:3",
+        "34:11",
+        "34:16",
+        "34:31"
+      ],
+      "images": [
+        [
+          "ezekiel-ram.jpg",
+          "淺褐色陶羊四足站立，頸部向上伸，頭側可見一道彎曲的角，胸前留有刻痕。",
+          "手塑公綿羊｜塞浦路斯，約主前 600–480 年",
+          "The Met · 74.51.1762 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/241317",
+          "從角看到肩，再看身側。第 21 節形容推擠時，哪些部位都用上了？這隻陶羊只是站着。要看出強羊怎樣傷害別的羊，得聽經文怎樣形容牠們在一起的情形。[2][7][8][9]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "牧養與公義",
+        "散居與歸回",
+        "平安的約"
+      ],
+      "history": [
+        "古代近東王權與牧者意象，流散到各國。"
+      ],
+      "arguments": [
+        "討回與尋找同詞。",
+        "羊成為牧人口中的食物，羊也使羊四散。"
+      ],
+      "connections": [
+        "結 33，耶 23，約 10。"
+      ],
+      "debates": [
+        "34:3 脂油或奶、16 看管或除滅、23 大衛後裔、31 人稱。"
+      ],
+      "applications": [
+        "升降機入口與共用資源。"
+      ],
+      "studyFocus": "四次拯救，為何回到草場仍要救羊？",
+      "meditation": "34:4、16 聽應許，18–22 站在後來者的位置。",
+      "faith": "辨明受害者無須為被逐擔責，基督捨命牧養。",
+      "range": "34"
     }
   },
   "canonical": {

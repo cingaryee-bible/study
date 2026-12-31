@@ -617,6 +617,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ watchcat:{name:"聽見警告以後",ids:[10897,10904,10905,10909,10913,10915,10936]},
  windowcat:{name:"在王宮裏事奉誰",ids:[10916,10917,10918,10919,10920,10921,10922]},
  singer:{name:'從有福的人到受造世界的讚美',ids:[20073,10073,10074,10075,10076,10077,10078,10079]},
  letter:{name:'從聽道、行道到舌頭與智慧',ids:[10119,10120,10121,10122,10123,10124,10125]},
@@ -1850,7 +1851,17 @@ registerStudyExtras([
   "窗的方向和跪下的動作見 6:10。借長毛貓閉眼合爪，陪我們停在一天三次的禱告前。酒紅袍、金邊和木窗造型均屬插畫想像，沒有照搬象牙板的圖案。",
   [["中文標準譯本 · 但 1","https://www.bible.com/zh-TW/bible/312/DAN.1.CSBT"],["和合本修訂版．神版 · 但 1","https://www.bible.com/zh-TW/bible/2625/DAN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 但 1","https://www.bible.com/zh-TW/bible/40/DAN.1.CNV"],["中文標準譯本 · 但 6","https://www.bible.com/zh-TW/bible/312/DAN.6.CSBT"],["和合本修訂版．神版 · 但 6","https://www.bible.com/zh-TW/bible/2625/DAN.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 但 6","https://www.bible.com/zh-TW/bible/40/DAN.6.CNV"],["OSHB · 但 1:8 和 6:11，後者即和修 6:10","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml"],["BDB · שׂים，放置","https://biblehub.com/hebrew/7760.htm"],["BDB · 亞蘭文 יְדָא，稱謝","https://biblehub.com/hebrew/3029.htm"],["S. R. Driver · 但 1:8，膳食與請求","https://biblehub.com/commentaries/cambridge/daniel/1.htm"],["S. R. Driver · 但 6:10，開着的窗與平日的禱告","https://biblehub.com/commentaries/cambridge/daniel/6.htm"],["The Met · 61.197.7","https://www.metmuseum.org/art/collection/search/325350"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.watchcat="肉桂色大耳虎斑貓，白嘴邊，穿湖水藍短衣、繫金黃圍巾，一爪搭在城牆上，一爪舉起，豎耳向遠處張望。"
+exhibits.ezLookout=["ezekiel-watch-wall.jpg","耶路撒冷，聖殿區東面遠景｜Auguste Salzmann，1854 年，紙底片鹽紙相片。站在牆外看過去，試想從牆的另一邊可以看見甚麼。照片比先知晚了二千多年，牆上也沒有拍到經文裏的守望者。","The Met · 2005.100.373.12 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0","https://www.metmuseum.org/art/collection/search/286912"]
+registerStudyExtras([
+ ["watchcat","守望旅伴",[10897,10936],"ezLookout","以西結書 3:16–21","EZK/3","是誰挑選守望者？",
+  "先找第 33 章裏兩次立守望者的話。同一個職分，誰有權選人？",
+  "比喻裏，那地的百姓從自己中間選一個人。他見刀劍臨到，就要吹角。到了 33:7，百姓成了要受警戒的人。這一回，是神立以西結。把 3:17 跟 33:7 並排，兩次都用 צֹפֶה（ṣōp̄eh，守望者），兩次接着都吩咐這個看守的人，先聽神口中的話。",
+  "讀 33:3–6，把「看見」和「聽見」分給不同的人。到第 7 節，先知要用耳朵做的，跟百姓聽角聲有甚麼分別？",
+  "貓咪豎起耳朵，伸爪提醒身邊的人。城牆取意於遠望的需要，石塊形狀、服色和站位都是想像。經文沒有指定先知站在哪道牆上。",
+  [["中文標準譯本 · 結 3","https://www.bible.com/zh-TW/bible/312/EZK.3.CSBT"],["和合本修訂版．神版 · 結 3","https://www.bible.com/zh-TW/bible/2625/EZK.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 3","https://www.bible.com/zh-TW/bible/40/EZK.3.CNV"],["中文標準譯本 · 結 33","https://www.bible.com/zh-TW/bible/312/EZK.33.CSBT"],["和合本修訂版．神版 · 結 33","https://www.bible.com/zh-TW/bible/2625/EZK.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 33","https://www.bible.com/zh-TW/bible/40/EZK.33.CNV"],["OSHB · 結 3:17、33:2–7，聽與警戒","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml"],["BDB · צפה，察看、守望","https://biblehub.com/hebrew/6822.htm"],["BDB · זהר，警戒，結 3:17 和 33:7","https://biblehub.com/hebrew/2094.htm"],["Davidson · 結 3:16–21，守望者的責任","https://biblehub.com/commentaries/cambridge/ezekiel/3.htm"],["Davidson · 結 33:1–9，比喻與應用","https://biblehub.com/commentaries/cambridge/ezekiel/33.htm"],["The Met · 2005.100.373.12","https://www.metmuseum.org/art/collection/search/286912"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -1919,6 +1930,7 @@ function knowledge(i,j=0,present=modal){
   crossroadcat:["俄巴底亞書 1:3–14","OBA/1"],
   brickcity:["以西結書 12:3–12","EZK/12"],
   windowcat:["但以理書 6:7–11","DAN/6"],
+  watchcat:["以西結書 33:1–9","EZK/33"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2000,6 +2012,7 @@ function bag(){
 function trailCompanion(l){
  if(l.book==='耶利米書'&&got(companionIds.seasoncat))return companionIds.seasoncat
  if(l.book==='但以理書'&&got(companionIds.windowcat))return companionIds.windowcat
+ if(l.book==='以西結書'&&got(companionIds.watchcat))return companionIds.watchcat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
