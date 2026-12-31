@@ -263676,6 +263676,687 @@
       "meditation": "居民的話與異地的聖所。",
       "faith": "神主動賜心，人除掉可憎之物。",
       "range": "11"
+    },
+    "10904": {
+      "id": 10904,
+      "book": "以西結書",
+      "day": 918,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אוּלַי יִרְאוּ",
+          "ʾûlay yirʾû",
+          "或者他們能看見",
+          "結 12:2–3",
+          "表示可能的副詞，接 ראה 的 Qal 未完成式第三人稱複數。第 2 節的「看」到了這裏仍是同一個動詞。刻意重用這字，讓我們留意神給這些人多一次機會，看懂眼前的事。[2][4][10]"
+        ],
+        [
+          "מוֹפֶתְכֶם",
+          "môp̄eṯḵem",
+          "你們的預兆",
+          "結 12:6、11",
+          "名詞接第二人稱陽性複數字尾。第 6 節說神怎樣立他，第 11 節他要向旁觀的人指明自己就是給他們的預兆。接着那個「他們」，才指出行動所預示的遭遇會臨到誰。[1][2][4][11]"
+        ],
+        [
+          "עָשִׂיתִי ／ יֵעָשֶׂה",
+          "ʿāśîṯî / yēʿāśeh",
+          "我做了／將會被施行",
+          "結 12:11、25、28",
+          "第 11 節先是 Qal 完成式第一人稱單數，再是 Nifal 未完成式第三人稱單數。以西結做完的事，將要發生在別人身上。第 25 節又從被動轉回主動，末了神說要親自成就祂說的事。[4][12]"
+        ],
+        [
+          "הַמָּשָׁל",
+          "hammāšāl",
+          "那句俗語",
+          "結 12:22–23",
+          "帶冠詞的名詞。第 23 節又用了同根動詞，指人們傳講那句話。這裏的俗語用相對的兩句短話，把一種看待時間的態度變成了大家熟悉的說法。[2][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 12",
+          "https://www.bible.com/zh-TW/bible/312/EZK.12.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 12",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 12",
+          "https://www.bible.com/zh-TW/bible/40/EZK.12.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 12，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 12:1–28，分時搬運、君王被擒、兩句俗語的區別",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/12.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），12:1–28，四次話語臨到、君王與居民",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cloth bag with hones，24.1.6a–d，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/546318",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 546318，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/546318",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ראה，看見與領會（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7200.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מופת，預兆（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4159.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עשה，做及被施行（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6213.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，משל，俗語（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4912.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 11，24–25，回到被擄者中間",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜王下 25:1–7，西底家出逃與被擒",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 4，16–17，定量的餅和水",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "12:3",
+          "question": "還有甚麼可能？",
+          "phrases": [
+            "**或許**他們會思索",
+            "**或者**可以領悟",
+            "**或者**他們可以看得明白"
+          ],
+          "explanation": "新譯保留了「看」。中標與和修則把需要看懂的意思說了出來。三譯都在「悖逆之家」這個稱呼之後，為人留下轉變的可能。[1][2][3][4][10]"
+        },
+        {
+          "ref": "12:6",
+          "question": "誰成了給人看的記號？",
+          "phrases": [
+            "立你作以色列家的**預表**",
+            "使你成為以色列家的**預兆**",
+            "立你作以色列家的一個**兆頭**"
+          ],
+          "explanation": "中標的「預表」在這裏已有下文解釋。第 11 節要聽眾把先知的行動和即將被擄的遭遇相對照。[1][2][3][11]"
+        },
+        {
+          "ref": "12:11",
+          "question": "事情將發生在誰身上？",
+          "phrases": [
+            "在**你們**身上發生",
+            "**他們**所遭遇的",
+            "**他們**的遭遇"
+          ],
+          "explanation": "中標在註裏交代原文作「他們」。和修、新譯保留人稱轉換，讀者可以從第 10 節找出「他們」指誰。[1][2][3][4]"
+        },
+        {
+          "ref": "12:22",
+          "question": "日子越過越久，異象怎樣了？",
+          "phrases": [
+            "異象都**消亡**",
+            "一切異象卻**落了空**",
+            "所有異象都**落空**了"
+          ],
+          "explanation": "中標把異象寫得像會逝去的東西。另兩譯把人的判斷說出來，既然還未發生，就當作不會發生。這才是第 23 節要反駁的話。[1][2][3][5]"
+        },
+        {
+          "ref": "12:25",
+          "question": "神的回答把誰放回句子裏？",
+          "phrases": [
+            "在**你們**的年日裡成就",
+            "**你們**在世的日子",
+            "在**你們**還活著的日子成就"
+          ],
+          "explanation": "把三句的「你們」讀重一點。原先大家談論日子怎樣過，現在神說的是聽眾自己還會活着看見的事。[1][2][3][4]"
+        }
+      ],
+      "passage": "以西結書 12",
+      "focus": [
+        "12:3",
+        "12:6",
+        "12:11",
+        "12:22",
+        "12:25"
+      ],
+      "images": [
+        [
+          "ezekiel-linen-bag.jpg",
+          "淺褐色布袋有幾處磨損，袋旁放着大小不同的石塊。",
+          "亞麻布袋和磨石｜埃及利什特南部，中王國時期，約主前 1981–1640 年",
+          "The Met · 24.1.6a–d · Rogers Fund and Edward S. Harkness Gift, 1924 · CC0",
+          "https://www.metmuseum.org/art/collection/search/546318",
+          "館方把砂岩磨石和布袋一同展示。一個人要移居，會帶走哪些家當？這一組實物比先知早得多，用來想想甚麼可以隨身帶走。第 3–7 節說得很仔細的，反而是誰要看着他收拾。經文沒有列物件清單，也沒有指定用布袋。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 272,
+      "themes": [
+        "被擄的預兆",
+        "看見與領悟",
+        "神的話成就"
+      ],
+      "history": [
+        "西底家離城被擒。埃及亞麻布袋只示隨身物件。"
+      ],
+      "arguments": [
+        "眼前的動作引出質問。",
+        "做的主體轉換，兩次反駁推延。"
+      ],
+      "connections": [
+        "結 11、王下 25、結 4，轉向結 13。"
+      ],
+      "debates": [
+        "12:5–6、12 古譯，11 人稱，蒙臉的省略，門與牆洞。"
+      ],
+      "applications": [
+        "大廈樓梯的雜物。"
+      ],
+      "studyFocus": "12:7、9、11、25–28，誰做甚麼？",
+      "meditation": "12:2–7 的看、22 和 27 兩種說法。",
+      "faith": "以西結受命的處境不能轉成今日一切異象都有效的保證。",
+      "range": "12"
+    },
+    "10905": {
+      "id": 10905,
+      "book": "以西結書",
+      "day": 919,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "לֹא שְׁלָחָם",
+          "lōʾ šəlāḥām",
+          "沒有差遣他們",
+          "結 13:6",
+          "שלח 的 Qal 完成式，第三人稱陽性單數，詞尾指他們。上一句他們才說話出於耶和華，下一句仍然由耶和華作主語，動詞前面卻有一個「沒有」。[2][4][10]"
+        ],
+        [
+          "בַּפְּרָצוֹת",
+          "bappərāṣôṯ",
+          "在各處缺口",
+          "結 13:5",
+          "介詞連冠詞和複數名詞。圍牆已經有了破口，這時才看得出守城的人會站在哪裏。在攻擊臨到前，先知原有機會為百姓做些事。[4][5][11]"
+        ],
+        [
+          "נְפָשׁוֹת",
+          "nəp̄āšôṯ",
+          "性命，人",
+          "結 13:18–20",
+          "נפש 的複數。試沿着「獵取」找出賓語，接着再讀第 19 節的死和活。這些可以被欺騙、也可以獲釋的，就是神口中的百姓。[2][4][12]"
+        ],
+        [
+          "לְבִלְתִּי שׁוּב",
+          "ləḇiltî šûḇ",
+          "使他不回轉",
+          "結 13:22",
+          "否定語接 Qal 不定詞，緊接在惡人的手得到加強之後。讀到最後的存活，才知道一句讓人放心走下去的話，可能叫他錯過甚麼。[2][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 13",
+          "https://www.bible.com/zh-TW/bible/312/EZK.13.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 13",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 13",
+          "https://www.bible.com/zh-TW/bible/40/EZK.13.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 13，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 13:1–23，破口、灰泥、縫製帶子與獵取",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/13.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），13:1–23，錯謬的聲音和神所救的百姓",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Handle for a Model Bird Trap，30.8.221，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/554466",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 554466，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/554466",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שלח，差遣（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7971.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פרץ，破口（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6556.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נפש，人、性命（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5315.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שוב，轉回（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 6，13–15，說平安和醫治損傷",
+          "https://www.bible.com/zh-TW/bible/2625/JER.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 22，27–30，粉刷、領袖和缺口",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 12，22–28，異象與成就",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "13:5",
+          "question": "有甚麼地方需要人？",
+          "phrases": [
+            "堵**破口**",
+            "堵住**缺口**",
+            "堵塞**破口**"
+          ],
+          "explanation": "三譯都讓人看見城防已經出了問題。「沒有」這兩個字，指出本該在那裏出現的人沒有來。[1][2][3][11]"
+        },
+        {
+          "ref": "13:6",
+          "question": "說完以後還在等甚麼？",
+          "phrases": [
+            "**期待**那些話語成就",
+            "**指望**那話必站立得住",
+            "**希望**自己的話能夠應驗"
+          ],
+          "explanation": "和修讓我們聯想到上一節。原來需要站得住的是以色列家，現在先知關心的成了自己說的話。原文兩處動詞不同，這個呼應在和修特別鮮明。[1][2][3][4]"
+        },
+        {
+          "ref": "13:10",
+          "question": "牆有甚麼毛病？",
+          "phrases": [
+            "建造**脆弱的牆**",
+            "築**牆壁**",
+            "築起**薄牆**"
+          ],
+          "explanation": "中標和新譯先替讀者看出危險。和修讓我們等到下一節，看看這道牆遇上風雨會怎樣。[1][2][3][5]"
+        },
+        {
+          "ref": "13:18",
+          "question": "被獵的是甚麼？",
+          "phrases": [
+            "獵取**靈魂**",
+            "獵取人的**性命**",
+            "獵取人的**性命**"
+          ],
+          "explanation": "中標的「靈魂」要放回這群人的遭遇裏讀。第 20 節再說到獵取時，和修直接寫成「人」。[1][2][3][12]"
+        },
+        {
+          "ref": "13:22",
+          "question": "哪一種傷害來自謊話？",
+          "phrases": [
+            "使義人心裡**傷痛**",
+            "使義人**傷心**",
+            "使他們**灰心**"
+          ],
+          "explanation": "新譯寫出人失去勇氣的一面。神把自己跟製造這份傷害的謊話分開，叫人知道可以向誰求救。[1][2][3]"
+        }
+      ],
+      "passage": "以西結書 13",
+      "focus": [
+        "13:5",
+        "13:6",
+        "13:10",
+        "13:18",
+        "13:22"
+      ],
+      "images": [
+        [
+          "ezekiel-bird-handle.jpg",
+          "細長手柄呈鳥頭形，能看見眼睛和尖長的喙。",
+          "捕鳥器模型的象牙手柄｜埃及新王國時期，約主前 1550–1300 年",
+          "The Met · 30.8.221 · Theodore M. Davis Collection, Bequest of Theodore M. Davis, 1915 · CC0",
+          "https://www.metmuseum.org/art/collection/search/554466",
+          "用捕鳥的器具，手柄竟也做成鳥的樣子。這只是模型的一部分，並非經文所說的驅邪帶。重看第 20 節，沿着那些手的動作讀下去，原來被捕住的人可以得到釋放。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 262,
+      "themes": [
+        "辨認假先知",
+        "救人脫困",
+        "回轉"
+      ],
+      "history": [
+        "以色列中縫製帶子及占卜，埃及手柄只示捕鳥。"
+      ],
+      "arguments": [
+        "補缺席、粉刷忙。",
+        "我的百姓既聽謊言又待拯救。"
+      ],
+      "connections": [
+        "耶 6、結 12、22。"
+      ],
+      "debates": [
+        "牆的建造者、11 古譯、驅邪帶繫在哪裏。"
+      ],
+      "applications": [
+        "鼓勵人的話和有權改變安排的手。"
+      ],
+      "studyFocus": "第 9、19–23 節，神為何仍稱他們為我的百姓？",
+      "meditation": "兩種牆務和義人惡人的需要。",
+      "faith": "同一責備指向兩批人，避免把神諭套在所有女性。",
+      "range": "13"
+    },
+    "10906": {
+      "id": 10906,
+      "book": "以西結書",
+      "day": 920,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הַאִדָּרֹשׁ אִדָּרֵשׁ",
+          "haʾiddārōš ʾiddārēš",
+          "我真能讓他們求問嗎？",
+          "結 14:3",
+          "兩個形式都出於 דרש。Nifal 的獨立不定詞後面再接同字根第一人稱的動詞，前面還有問句標記。神的反問把焦點從人的求問轉到祂要不要接受這樣的求問。[2][4][14]"
+        ],
+        [
+          "שׁוּבוּ ／ הָשִׁיבוּ",
+          "šûḇû / hāšîḇû",
+          "回轉／轉過來",
+          "結 14:6",
+          "先用 Qal 複數命令式，隨後兩次用 Hiphil 命令式。最後一次明說要轉的是臉。叫人回轉的話，正好回應第 3 節他們把絆腳石放在甚麼地方。[2][4][16]"
+        ],
+        [
+          "יְפֻתֶּה ／ פִּתֵּיתִי",
+          "yəp̄utteh / pittêṯî",
+          "受騙／我使他受騙",
+          "結 14:9",
+          "先是 Pual 被動式，隨後是 Piel 完成式第一人稱單數，受詞明說是那位先知。這句話很難消化，卻不能單靠改寫動詞就把神從這場審判中抽離。[2][4][15]"
+        ],
+        [
+          "יָתֵד",
+          "yāṯēḏ",
+          "釘，樁",
+          "結 15:3",
+          "陰性單數名詞。緊跟着的動詞說明這枚釘的用途，在上面掛一件器物。既要掛得穩，木材能不能承重就成了比喻中關鍵的一問。[4][10][11][12][17]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 14",
+          "https://www.bible.com/zh-TW/bible/312/EZK.14.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 14",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 14",
+          "https://www.bible.com/zh-TW/bible/40/EZK.14.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 14–15，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 14:1–23，求問與審判、四組假設及倖存者",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/14.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），14:1–15:8，求問、倖存者的行為和葡萄木",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Peg from Wah's Coffin，20.3.202e，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/576354",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 576354，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/576354",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "中文標準譯本｜以西結書 15",
+          "https://www.bible.com/zh-TW/bible/312/EZK.15.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 15",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 15",
+          "https://www.bible.com/zh-TW/bible/40/EZK.15.CNV",
+          "繁體經文"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 15:1–8，木材、被焚和比喻的應用",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/15.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דרש，求問（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1875.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פתה，引誘、受騙（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6601.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שוב，回轉（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יתד，釘子（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3489.htm",
+          "原文詞典"
+        ],
+        [
+          "Reuven Chaim Klein｜Identifying the Daniel Character in Ezekiel，Jewish Bible Quarterly 46.4，頁 231 起，兩種身分說及其困難",
+          "https://jbqnew.jewishbible.org/assets/Uploads/464/jbq_464_kleindaniel.pdf",
+          "經文研究"
+        ],
+        [
+          "NET Bible｜Ezekiel 14:14 註 1、28:3 註 2，人物身分",
+          "https://classic.net.bible.org/passage.php?passage=eze+14%3A14%3B28%3A3",
+          "經文研究"
+        ],
+        [
+          "和合本修訂版・神版｜創 18:22–33，亞伯拉罕為城求情",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 17，5–10，水、根和果子",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "14:5",
+          "question": "神要得回甚麼？",
+          "phrases": [
+            "**奪回**以色列家的心",
+            "**奪回**以色列家的心",
+            "**奪回**以色列家的心"
+          ],
+          "explanation": "原文有抓住之意，以色列家是受詞，心是要抓住他們的地方。三譯都以「奪回」點出他們已經疏遠了神。[1][2][3][4][6]"
+        },
+        {
+          "ref": "14:9",
+          "question": "先知為甚麼受騙？",
+          "phrases": [
+            "使這先知**受了引誘**",
+            "**騙了**那先知",
+            "**任**那先知受欺騙"
+          ],
+          "explanation": "新譯以容許來理解神的行動。中標和和修較直接保留原文的主動語氣。「任」是一種理解這句話的途徑，原文沒有另外一個表示容許的動詞。[1][2][3][4][15]"
+        },
+        {
+          "ref": "14:14",
+          "question": "三人的義能救誰？",
+          "phrases": [
+            "救**自己的**性命",
+            "救**自己的**命",
+            "救**自己的**性命"
+          ],
+          "explanation": "三譯都把「自己」讀得很清楚。留意第 16 節用最親近的人，讓聽眾感到這兩個字的分量。[1][2][3][5]"
+        },
+        {
+          "ref": "14:22",
+          "question": "兒女怎樣出來？",
+          "phrases": [
+            "**帶出**兒女",
+            "**帶着**兒子女兒",
+            "連同兒女**被帶出來**"
+          ],
+          "explanation": "新譯保留被動的語氣。倖存者來到的場面，三譯都讓我們見到兒女，卻都沒有寫成是靠三位義人的功勞出來。[1][2][3][4]"
+        },
+        {
+          "ref": "15:3",
+          "question": "要做甚麼用具？",
+          "phrases": [
+            "製作**鉤子**",
+            "做**釘子**",
+            "做**釘子**掛器皿"
+          ],
+          "explanation": "中標從用途想像形狀。和修和新譯讓人想到一根打進去的釘。重點在下半句，能不能放心把東西掛上去？[10][11][12][17]"
+        },
+        {
+          "ref": "15:5",
+          "question": "要比較哪兩個時候？",
+          "phrases": [
+            "它**完好**的時候",
+            "它**完整**的時候",
+            "它**完整**的時候"
+          ],
+          "explanation": "把木頭放進火裏以前，第一個問題已經問完。讀第二問時，別忘記第一問的答案。[10][11][12][13]"
+        }
+      ],
+      "passage": "以西結書 14–15",
+      "focus": [
+        "14:5",
+        "14:9",
+        "14:14",
+        "14:22",
+        "15:3",
+        "15:5"
+      ],
+      "images": [
+        [
+          "ezekiel-wood-peg.jpg",
+          "灰底上並列三枚長短不一的木釘，有的末端削得較尖。",
+          "木釘｜埃及底比斯，瓦赫的墓，約主前 1981–1975 年",
+          "The Met · 20.3.202e · Rogers Fund and Edward S. Harkness Gift, 1920 · CC0",
+          "https://www.metmuseum.org/art/collection/search/576354",
+          "館方把棺木用的木釘放在一起拍攝，這條館藏紀錄所列的一枚長 5.5 厘米。這些釘子用途與結 15:3 所說的掛物不同，木材品種也不能由照片認定。試想要把一端削細、另一端承受重量，會怎樣選木料？[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 254,
+      "themes": [
+        "求問與回轉",
+        "個人責任",
+        "存留與失信"
+      ],
+      "history": [
+        "以色列長老坐在先知面前，埃及木釘只示木材。"
+      ],
+      "arguments": [
+        "三人不能替別人免災，兒女卻出現。",
+        "餘木仍在不表示可以繼續背叛。"
+      ],
+      "connections": [
+        "創 18、結 17、但以理身分爭議。"
+      ],
+      "debates": [
+        "14:9 主動與容許、14 但以理、22 兒女與安慰、15 果子未提。"
+      ],
+      "applications": [
+        "禱告時最想保留的決定。"
+      ],
+      "studyFocus": "倖存者與燒剩木頭可否證明平安？",
+      "meditation": "14:3–6 面向與心，14:22 至 15:8 的所見。",
+      "faith": "災中保命有別於靠行為稱義，神審判與人的罪責並列。",
+      "range": "14、15"
     }
   },
   "canonical": {
