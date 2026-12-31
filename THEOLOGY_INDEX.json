@@ -257671,6 +257671,838 @@
       "meditation": "10–11 所失與所託。",
       "faith": "不把應許一律擴展到所有國家，不為歸回定年份。",
       "range": "49"
+    },
+    "10881": {
+      "id": 10881,
+      "book": "耶利米書",
+      "day": 894,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יְבַקֵּשׁוּ … יְבֻקַּשׁ",
+          "yəbaqqēšû … yəḇuqqaš",
+          "他們要尋求……要被尋找",
+          "耶 50:4、20",
+          "同根的未完成式，先是主動的 Piel 第三人稱陽性複數，後是被動的 Pual 第三人稱陽性單數。人尋求神，接着人的罪被查找。後一句沒有點明誰來查。[23][6][4][5]"
+        ],
+        [
+          "רִיב יָרִיב אֶת־רִיבָם",
+          "rîḇ yārîḇ ʾeṯ-rîḇām",
+          "祂必為他們的案件申辯",
+          "耶 50:34",
+          "先是獨立不定詞，再是基本式第三人稱陽性單數未完成式，受詞又有同根名詞帶「他們的」詞尾。同一個聲音連響三次，讓人聽見這位救贖主如何着力為他們爭辯。[25][6][4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本・繁體｜耶利米書 50，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.50.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 50，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.50.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 50，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.50.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 2、50，希伯來文底本及形態標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，核對人稱、詞幹及語法",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Jeremiah 50，2、7、9、20–21、34、38、41 節，稱號、兩次尋找、伸冤和雙關",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2050&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 50，2、21、23、41–46 節，名稱、大錘和重現的詩句",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/50.htm",
+          "學術註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），50–51 章，巴比倫受審與兩家歸回",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Standing male holding a lamb，51.25.11，年代、來源及圖像",
+          "https://www.metmuseum.org/art/collection/search/324125",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜324125，媒材、署名、原圖與公有領域記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/324125",
+          "館藏資料"
+        ],
+        [
+          "The Met｜51.25.11，館方原圖",
+          "https://images.metmuseum.org/CRDImages/an/web-large/DP-34802-001.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 1，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 2，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 6，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 23，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 25，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 31，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 39，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 49，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.49.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜約翰福音 10:10–16，好牧人",
+          "https://www.bible.com/zh-TW/bible/2625/JHN.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H816 אשם，負罪（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/816.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H1245 בקש，尋找（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1245.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H4672 מצא，尋見（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4672.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7378 ריב，申辯、爭訟（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7378.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H2719 חרב，刀劍（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2719.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H2721 חרב，乾旱（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2721.htm",
+          "原文詞典"
+        ],
+        [
+          "Livius｜ABC 7，Nabonidus Chronicle，第三欄 12–20 行，據 A. K. Grayson 英譯修訂",
+          "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle?level=3",
+          "歷史文獻"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "50:5",
+          "question": "問路的人有沒有彼此招呼？",
+          "phrases": [
+            "他們將**前來**",
+            "來吧，**他們要**",
+            "來吧！**我們要**"
+          ],
+          "explanation": "和修保留命令式轉到第三人稱的變化，旁註依古譯本另作讓我們。中標正文從旁敘述，旁註也讓我們聽到彼此邀請。[4][1][2][3]"
+        },
+        {
+          "ref": "50:7",
+          "question": "敵人竟怎樣稱呼神？",
+          "phrases": [
+            "**公義的牧場**",
+            "**真正居所**",
+            "**真正的居所**"
+          ],
+          "explanation": "和修旁註另作公義。中標讓我們想起牧人和走失的羊。敵人也懂得說出羊該安歇在哪裏。[6][1][2][3]"
+        },
+        {
+          "ref": "50:9",
+          "question": "箭射出去，好像甚麼？",
+          "phrases": [
+            "**善戰的勇士**",
+            "**善射勇士的箭**",
+            "**善戰的勇士**"
+          ],
+          "explanation": "和修說明善射據部分古卷，原文作使人喪子。前一讀法着眼射得準，後一讀法使人想到接到死訊的家庭。[6][1][2][3]"
+        },
+        {
+          "ref": "50:20",
+          "question": "誰來查找？",
+          "phrases": [
+            "**查找**以色列的罪孽",
+            "**你尋找**以色列的罪孽",
+            "**人要尋查**以色列的罪孽"
+          ],
+          "explanation": "和修把讀者放進去試着找，新譯本泛指人，中標沒有說明是誰。三譯都把原因留到最後。[1][2][3]"
+        },
+        {
+          "ref": "50:24",
+          "question": "輪到巴比倫，找到了嗎？",
+          "phrases": [
+            "一**被找到**",
+            "你**被尋着**",
+            "你**被發現**"
+          ],
+          "explanation": "三譯都換成對着巴比倫說「你」。巴比倫自己不知道的事，設下羅網的神一清二楚。[1][2][3]"
+        },
+        {
+          "ref": "50:34",
+          "question": "救贖主要做甚麼？",
+          "phrases": [
+            "一定會為他們**伸冤**",
+            "必定為他們**伸冤**",
+            "認真地為他們的**案件申辯**"
+          ],
+          "explanation": "聽新譯本，好像已經進到法庭。前兩譯強調神必會這樣做，第三譯也說出祂會怎樣做。[6][1][2][3]"
+        },
+        {
+          "ref": "50:38",
+          "question": "水源又怎樣？",
+          "phrases": [
+            "**乾旱**攻擊它的水源",
+            "**乾旱**臨到它的眾水",
+            "**乾旱**必攻擊它的河流"
+          ],
+          "explanation": "和修和新譯本都註另一讀法「刀劍」。חֶרֶב（ḥereḇ，刀劍）和 חֹרֶב（ḥōreḇ，乾旱）輔音相同。三譯這裏讓母音改變，接着就說水乾了。[4][26][27][6][1][2][3]"
+        }
+      ],
+      "passage": "耶利米書 50",
+      "focus": [
+        "50:5",
+        "50:7",
+        "50:9",
+        "50:20",
+        "50:24",
+        "50:34",
+        "50:38"
+      ],
+      "images": [
+        [
+          "jeremiah-894-324125.jpg",
+          "陶製男像胸前橫抱着一隻羊羔，手指分開，雙手分別托着羊身兩端。",
+          "抱羊的男子立像｜美索不達米亞 Eshnunna（今 Tell Asmar），約主前 2000–1750 年",
+          "The Metropolitan Museum of Art, New York · Rogers Fund and Gifts of Lucy W. Drexel, Theodore M. Davis, Helen Miller Gould, Albert Gallatin, Egypt Exploration Fund and Egyptian Research Account, by exchange, 1950 · 51.25.11 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/324125",
+          "館方稱這是手抱羊羔的男子，沒有指明他的職分。把這雙手放在心裏，讀第 6、17、19 節。迷路、被趕散、得以飽足，羊每次遇見的是誰？這件較早的陶像並非今天經文的插圖。[2][9][10][11][12]"
+        ]
+      ],
+      "devotionalLength": 272,
+      "themes": [
+        "迷羊與赦罪",
+        "巴比倫受審",
+        "伸冤"
+      ],
+      "history": [
+        "兩帝國與 ABC 7。The Met 51.25.11 抱羊立像。"
+      ],
+      "arguments": [
+        "問路、羊、兩頭獅子。",
+        "錘斷與伸冤。",
+        "北方的反轉。"
+      ],
+      "connections": [
+        "847、848、852、865、867、881、893、約 10。"
+      ],
+      "debates": [
+        "彼勒、箭、被動、乾旱、攻陷與荒涼。"
+      ],
+      "applications": [
+        "不以他人的過犯自辯。"
+      ],
+      "studyFocus": "2:3 與 50:7 אשם，20–24 מצא。",
+      "meditation": "7、14、20 兩個理由的不同。",
+      "faith": "不以審判合理化施害或鼓動私仇。",
+      "range": "50"
+    },
+    "10882": {
+      "id": 10882,
+      "book": "耶利米書",
+      "day": 895,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מֵעִיר … הֵעִיר",
+          "mēʿîr … hēʿîr",
+          "正在激起……已經激起",
+          "耶 51:1、11",
+          "עור 的使役式，先是陽性單數分詞，後是第三人稱陽性單數完成式。兩次都跟 רוּחַ（rûaḥ）連用。和修先譯颳起風，後譯激起人的心。[19][18][4][5]"
+        ],
+        [
+          "אוֹצָרֹת … מֵאֹצְרֹתָיו",
+          "ʾôṣārōṯ … mēʾōṣərōṯāw",
+          "財寶……從祂的倉庫",
+          "耶 51:13、16",
+          "同一名詞的複數。後者有「從」和「祂的」。一個字可以指所積存的珍寶，也可以指用來貯藏的庫房。先知從巴比倫的財富說到神放風的地方。[17][4][5]"
+        ],
+        [
+          "וְנִפַּצְתִּי בְךָ",
+          "wənippaṣtî ḇəḵā",
+          "我用你打碎",
+          "耶 51:20–23",
+          "נפץ 的 Piel 第一人稱單數，介詞帶第二人稱陽性單數詞尾。原文把這組字說了九次。第 24 節「你們眼前」已轉為複數。[20][6][4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本・繁體｜耶利米書 51，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.51.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 51，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.51.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 51，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.51.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 10、51:1–32，希伯來文底本及形態標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，核對人稱、詞幹及語法",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Jeremiah 51，1–32 節，風、棄絕、兩個我們、創造詩、兵器的身分和聯軍",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2051&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 51，5、7–14、20–24 節，杯、聲音、兵器的身分",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/51.htm",
+          "學術註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），50–51 章，巴比倫、聖殿與偶像",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Arrowhead，57.27.85，年代、來源及圖像",
+          "https://www.metmuseum.org/art/collection/search/324377",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜324377，媒材、署名、原圖與公有領域記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/324377",
+          "館藏資料"
+        ],
+        [
+          "The Met｜57.27.85，館方原圖",
+          "https://images.metmuseum.org/CRDImages/an/web-large/ME57_27_85.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 10，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 25，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 50，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.50.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 46:6–11，萬軍之耶和華、雅各和戰車",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.46.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H214 אוצר，財寶、庫房（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/214.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7307 רוח，風、心志、氣息（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7307.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H5782 עור，喚起（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5782.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H5310 נפץ，打碎（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5310.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "51:1",
+          "question": "神要激起甚麼？",
+          "phrases": [
+            "一股**毀滅的風**",
+            "颳起**毀滅的風**",
+            "激動**毀滅者的心**"
+          ],
+          "explanation": "名詞可指風或心志，後面的分詞可以形容這風，也可以指毀滅者。和修容易接到第 2 節，新譯本較早聽到第 11 節的回聲。[6][1][2][3]"
+        },
+        {
+          "ref": "51:2",
+          "question": "誰來簸揚？",
+          "phrases": [
+            "派遣**揚穀的人**",
+            "差**陌生人**",
+            "打發**外族人**"
+          ],
+          "explanation": "中標按古譯本，以工作來稱呼人，另兩譯指出從外面來的人。和修旁註也列出前一種讀法。[1][2][3]"
+        },
+        {
+          "ref": "51:3",
+          "question": "准人拉弓，還是攔阻？",
+          "phrases": [
+            "**要讓**弓箭手拉開弓",
+            "**不要叫**拉弓的拉弓",
+            "**不要容**拉弓的拉他的弓"
+          ],
+          "explanation": "首兩行的希伯來文很難讀。中標和和修正文、旁註的取捨剛好相反。一讀像是發令進攻，一讀像是要使守軍來不及應戰。[6][1][2][3]"
+        },
+        {
+          "ref": "51:5",
+          "question": "兩家像誰？",
+          "phrases": [
+            "休棄為**寡婦**",
+            "所**遺棄**",
+            "卻不會被他們的　神萬軍之耶和華**遺棄**"
+          ],
+          "explanation": "中標讀出喪偶的比喻。原文這個形容詞用陽性單數，把兩家合起來看。三譯都把有罪的「他們」理解為這兩家。若接上第 4 節，則可指迦勒底人，下一節也確實提到巴比倫的罪。[6][4][1][2][3]"
+        },
+        {
+          "ref": "51:11",
+          "question": "磨利箭頭之後預備甚麼？",
+          "phrases": [
+            "裝滿**箭袋**",
+            "抓住**盾牌**",
+            "拿起**盾牌**"
+          ],
+          "explanation": "中標據希臘古譯，新譯本也在註裏列出。前者和磨箭連成一對動作，後者讓人同時想到防守。[7][1][2][3]"
+        },
+        {
+          "ref": "51:13",
+          "question": "甚麼到頭了？",
+          "phrases": [
+            "**財路**切斷了",
+            "**貪婪**之量已滿盈",
+            "你被**剪除**的時刻到了"
+          ],
+          "explanation": "和修旁註還有生命的線被剪斷。可從多有財寶讀到貪婪，也可從尺度想到織到盡頭、可以剪斷的線。[6][7][1][2][3]"
+        },
+        {
+          "ref": "51:19",
+          "question": "誰是雅各的福分？",
+          "phrases": [
+            "雅各擁有的**份**",
+            "雅各所得的**福分**",
+            "那作雅各**產業的**"
+          ],
+          "explanation": "新譯本更容易讀出，雅各所得的就是創造萬物的那一位。下半句轉過來，誰又是祂的產業？[1][2][3]"
+        },
+        {
+          "ref": "51:20",
+          "question": "怎樣想像這件兵器？",
+          "phrases": [
+            "我的**鐵錘**",
+            "我爭戰的**斧子**",
+            "我的**鐵鎚**"
+          ],
+          "explanation": "這個名詞 מַפֵּץ（mappēṣ）罕見，跟反覆出現的打碎同根。比較能肯定的是怎樣使用，未能由此確定金屬和形狀。[6][20][1][2][3]"
+        },
+        {
+          "ref": "51:24",
+          "question": "誰親眼看見？",
+          "phrases": [
+            "在**以色列人**眼前",
+            "在**你們**眼前",
+            "在**你們**眼前"
+          ],
+          "explanation": "中標在註裏說明原文是你們。代詞的數目轉變，也提醒我們不要把第 20 節的「你」直接填到這裏。[6][1][2][3]"
+        }
+      ],
+      "passage": "耶利米書 51:1–32",
+      "focus": [
+        "51:1",
+        "51:2",
+        "51:3",
+        "51:5",
+        "51:11",
+        "51:13",
+        "51:19",
+        "51:20",
+        "51:24"
+      ],
+      "images": [
+        [
+          "jeremiah-895-324377.jpg",
+          "一枚深色鐵箭頭，兩端較窄，表面粗糙，中間有一道縱紋。",
+          "鐵箭頭｜新亞述時期，尼姆魯德（古 Kalhu），約主前 612 年",
+          "The Metropolitan Museum of Art, New York · Rogers Fund, 1957 · 57.27.85 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/324377",
+          "館方記錄較長的一邊約 5.5 厘米。先看箭頭表面，再讀第 11 節，想想一個人在出戰前要花多少工夫預備。這件較早的亞述出土物不能指認為瑪代人攻擊巴比倫所用。[2][9][10][11][12]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "創造與偶像",
+        "金杯",
+        "軍隊與平民"
+      ],
+      "history": [
+        "幼發拉底河及水道。The Met 57.27.85 亞述鐵箭頭。"
+      ],
+      "arguments": [
+        "金杯和兩個我們。",
+        "起誓者造大地。",
+        "打碎的名單、送信者相遇。"
+      ],
+      "connections": [
+        "855 以色列一詞、867 杯、870 戰車，894 大錘。"
+      ],
+      "debates": [
+        "3 禁令或命令、5 主體、11 盾牌或箭袋、19 以色列、20 斧子。"
+      ],
+      "applications": [
+        "點算能夠與不能貯存的東西。"
+      ],
+      "studyFocus": "眾水與財寶、兩個庫房，風與心。",
+      "meditation": "13–17 庫房，20–23 看見列邦裏的人。",
+      "faith": "不替被擄者取斧，不抹走聖殿被毀。",
+      "range": "51:1–32"
+    },
+    "10883": {
+      "id": 10883,
+      "book": "耶利米書",
+      "day": 896,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "בְּלָעַנִי … בִּלְעוֹ",
+          "bəlāʿanî … bilʿô",
+          "他吞下我……它所吞的",
+          "耶 51:34、44",
+          "前者按馬索拉朗讀傳統，是基本式第三人稱陽性單數完成式，帶「我」。後者是帶詞尾的同根名詞。吞下人的是王，要把吞進去的東西交出來的，竟是他國中所拜的彼勒。[20][21][6][4][5]"
+        ],
+        [
+          "רָב אֶת־רִיבֵךְ",
+          "rāḇ ʾeṯ-rîḇēḵ",
+          "為你的案件申辯",
+          "耶 51:36",
+          "第一個字是主動分詞，接着是同根的名詞，帶第二人稱陰性單數詞尾，向着被當作女子的城說。下一句報仇也把動詞和同根名詞放在一起。[22][23][4][5]"
+        ],
+        [
+          "תִּשְׁקַע … וְלֹא תָקוּם",
+          "tišqaʿ … wəlōʾ ṯāqûm",
+          "必沉下去……不再起來",
+          "耶 51:64",
+          "兩個基本式未完成式都是第三人稱陰性單數。句子的主語是巴比倫。書卷讓人看見下沉的動作，解明這個動作的話卻指着一座城。[24][4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本・繁體｜耶利米書 51，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.51.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 51，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.51.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 51，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.51.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 51，希伯來文底本及形態標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，核對人稱、詞幹及語法",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Jeremiah 51，33–64 節，讀寫異文、申訴、示沙克與宣讀的吩咐",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2051&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 51，44–49、58–64 節，職務、書卷與結語",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/51.htm",
+          "學術註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），50–51 章，報應的主體與投卷入河",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Weight in the shape of a duck，57.27.39，年代、來源及圖像",
+          "https://www.metmuseum.org/art/collection/search/324633",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜324633，媒材、署名、原圖與公有領域記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/324633",
+          "館藏資料"
+        ],
+        [
+          "The Met｜57.27.39，館方原圖",
+          "https://images.metmuseum.org/CRDImages/an/web-large/DP-32044-001.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 28，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 32，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 36，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 50，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.50.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 25:6–9，招兵稱銀重",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 137:1–7，巴比倫河邊不肯忘記的人",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.137.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟示錄 18:20–24，大城、石頭和血",
+          "https://www.bible.com/zh-TW/bible/2625/REV.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H1104 בלע，吞下（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1104.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H1105 בלע，所吞的東西（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1105.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7378 ריב，申辯（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7378.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H5358 נקם，報仇（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5358.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H8257 שקע，下沉（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8257.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H3286 יעף，困乏（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3286.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7121 קרא，宣讀（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7121.htm",
+          "原文詞典"
+        ],
+        [
+          "Albert Pietersma、Marc Saunders｜Ieremias，NETS，頁 907，28:58–64 與 29:1 的銜接",
+          "https://ccat.sas.upenn.edu/nets/edition/34-ieremias-nets.pdf",
+          "古譯研究"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "51:34",
+          "question": "吞下的是誰？",
+          "phrases": [
+            "海獸吞掉**我**",
+            "大魚將**我**吞下",
+            "怪獸把**我們**吞下"
+          ],
+          "explanation": "希伯來文寫下的幾個受詞是複數，傳統讀出來卻是單數。新譯本讓整群人開口，中標和和修讓一個「我」訴說整座城的遭遇。[4][6][1][2][3]"
+        },
+        {
+          "ref": "51:35",
+          "question": "誰要說出血債？",
+          "phrases": [
+            "**耶路撒冷**說",
+            "**耶路撒冷人**要說",
+            "**耶路撒冷**要說"
+          ],
+          "explanation": "和修讓城裏的人說「我們」，另兩譯讓城自己開口說「我」。再看第 36 節，神怎樣稱呼這座城？[1][2][3]"
+        },
+        {
+          "ref": "51:36",
+          "question": "神要為她做甚麼？",
+          "phrases": [
+            "為你**伸冤**",
+            "為你**伸冤**",
+            "為你的**案件申訴**"
+          ],
+          "explanation": "新譯本讓第 35 節讀來更像一份訴詞。三譯接着都用「為你」，應答她對報仇的要求。[1][2][3]"
+        },
+        {
+          "ref": "51:50",
+          "question": "人走遠了，心在哪裏？",
+          "phrases": [
+            "在心中**追想**",
+            "心中**追想**",
+            "心中**惦念**"
+          ],
+          "explanation": "原文以耶路撒冷作主語，可意譯為讓耶路撒冷浮上心頭。三譯都讓遠行的人主動記念。[4][1][2][3]"
+        },
+        {
+          "ref": "51:59",
+          "question": "西萊雅擔任甚麼職務？",
+          "phrases": [
+            "**侍從官**",
+            "王宮的**大臣**",
+            "掌管**住宿事務**的官員"
+          ],
+          "explanation": "原文官銜裏有安歇的意思。新譯本把它連到出行住宿的安排，其他兩譯沒有指定職務細節。[7][6][1][2][3]"
+        },
+        {
+          "ref": "51:64",
+          "question": "誰要降災？",
+          "phrases": [
+            "因**耶和華**將要降下的災禍",
+            "因**耶和華**所要降與它的災禍",
+            "因**耶和華**所要降給它的災禍"
+          ],
+          "explanation": "中標和新譯本都註明原文作「我」。西萊雅奉命說出的話中，竟直接傳來神自己的聲音。[4][1][2][3]"
+        }
+      ],
+      "passage": "耶利米書 51:33–64",
+      "focus": [
+        "51:34",
+        "51:35",
+        "51:36",
+        "51:50",
+        "51:59",
+        "51:64"
+      ],
+      "images": [
+        [
+          "jeremiah-896-324633.jpg",
+          "一小塊灰褐色的石頭雕成伏着的鴨，頭回轉，嘴貼在背上。",
+          "鴨形石砝碼｜新亞述時期，約主前七至六世紀，傳出自尼姆魯德附近的 Resif",
+          "The Metropolitan Museum of Art, New York · Rogers Fund, 1957 · 57.27.39 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/324633",
+          "早前讀代下二十五章，用這枚砝碼想像稱銀子。這次看它的外形。長 7.6 厘米，重 297 克，若要拴在一卷書上，繩子放在哪裏才不易滑脫？這只是一個幫助想像動作的比較。第 63 節只說一塊石頭，沒有說用砝碼，館方也未能確定這件器物的出土地。[17][2][9][10][11][12]"
+        ]
+      ],
+      "devotionalLength": 254,
+      "themes": [
+        "申訴",
+        "伸冤",
+        "書卷與記憶"
+      ],
+      "history": [
+        "西底家第四年。The Met 57.27.39 石砝碼，出地存疑，想像拴石。"
+      ],
+      "arguments": [
+        "控訴和吐還。",
+        "逃與記起。",
+        "西萊雅讀後沉卷。"
+      ],
+      "connections": [
+        "878 年分、882 巴錄、885、894、詩 137、啟 18。"
+      ],
+      "debates": [
+        "讀寫人稱、官職、困乏、NETS 另序。"
+      ],
+      "applications": [
+        "容許掛念和痛苦並存。"
+      ],
+      "studyFocus": "兩個困乏間的吩咐和結語。",
+      "meditation": "50、51 追想與慚愧。",
+      "faith": "非報復授權，未取代受害人說話。",
+      "range": "51:33–64"
     }
   },
   "canonical": {
