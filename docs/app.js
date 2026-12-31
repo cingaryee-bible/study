@@ -1705,7 +1705,17 @@ registerStudyExtras([
   "經文列出三種器具，末一種在中文標準譯本、和修本和新譯本分別譯作罐子、釜和煎盤。小圖只畫其中的一口鍋。提耳和口沿借自年代早得多的塞浦路斯殘件，鍋身的弧度、顏色和熱氣由畫者補上。單憑殘件不能知道耶路撒冷的利未人用哪一款鍋。",
   [["中文標準譯本 · 代下 35","https://www.bible.com/zh-TW/bible/312/2CH.35.CSBT"],["和合本修訂版．神版 · 代下 35","https://www.bible.com/zh-TW/bible/2625/2CH.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 代下 35","https://www.bible.com/zh-TW/bible/40/2CH.35.CNV"],["Bible Hub · 35:13 原文與詞形","https://biblehub.com/text/2_chronicles/35-13.htm"],["Bible Hub · 35:15 原文與詞形","https://biblehub.com/text/2_chronicles/35-15.htm"],["BDB · בשׁל，烹煮","https://biblehub.com/hebrew/1310.htm"],["BDB · רוץ，跑、急送","https://biblehub.com/hebrew/7323.htm"],["Bible Hub · 35:13 註釋對讀","https://biblehub.com/commentaries/2_chronicles/35-13.htm"],["The Met · 74.51.5685","https://www.metmuseum.org/art/collection/search/244563"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.seasoncat="一隻銀底深灰斑點的埃及貓，穿金邊深綠背心，雙爪抱住開花的杏枝，仰頭微笑，尾巴有深色環紋。"
+exhibits.jerAlmond=["jeremiah-almond.jpg","扁桃（杏仁樹）植物圖版｜左邊的枝條有花和花蕾，右邊的一枝卻有綠葉和果實。遮住其中一邊，你會靠甚麼認出它？","Franz Eugen Köhler · Köhler’s Medizinal-Pflanzen · 1897 · Wikimedia Commons · 公有領域，縮圖轉存","https://commons.wikimedia.org/wiki/File:Prunus_dulcis_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-250.jpg"]
+registerStudyExtras([
+ ["seasoncat","候時旅伴",[10833,10840],"jerAlmond","耶利米書 1:5–12","JER/1","四次說到「知道」",
+  "耶利米說自己不知道，百姓也不知道。誰肯把這句話說出口？",
+  "試把第 1 章的兩句話跟第 8 章的一行詩排在一起。先是上主說「我尚未將你造在母腹中，就已認識你」，耶利米答「我不知道怎麼說」。再聽詩句的頭尾。鸛鳥「知道自己的季節」，百姓卻「不知道耶和華的法則」。四處都用了 ידע（yādaʿ，認識、知道）。留意最後一次，說「不知道」的是誰？那是上主對百姓的評語。到了下一節，我們才聽見這班人怎樣形容自己。他們說自己有智慧，還有耶和華的律法。倒是那個坦白說自己不知道的年輕人，聽見上主問他看見甚麼，就答得出是一根杏樹枝。",
+  "再試着從「我的話」找到「耶和華的話」。第 1 章 9 節放進先知口中的「我的話」是複數 דְבָרַי（ḏəḇāray）。第 12 節上主看守的「我的話」是單數 דְּבָרִי（dəḇārî）。到第 8 章 9 節，背棄的「話」也是單數。對照讀，誰把話放進人的口中，誰卻把話推開？",
+  "和修本的「杏樹」指結杏仁的扁桃。經文只說一根枝，沒有說耶利米看見花。插畫參考植物圖版加上花朵，讓銀底斑點埃及貓仰頭等候飛鳥。品種和金邊背心是創作，花也不能用來推算先知所處的季節。鳥兒「守候」用 שׁמר（šāmar），跟杏樹諧音的「看守」才是 שׁקד（šāqaḏ）。",
+  [["中文標準譯本 · 耶 1","https://www.bible.com/zh-TW/bible/312/JER.1.CSBT"],["和合本修訂版．神版 · 耶 1","https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 耶 1","https://www.bible.com/zh-TW/bible/40/JER.1.CNV"],["中文標準譯本 · 耶 8","https://www.bible.com/zh-TW/bible/312/JER.8.CSBT"],["和合本修訂版．神版 · 耶 8","https://www.bible.com/zh-TW/bible/2625/JER.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 耶 8","https://www.bible.com/zh-TW/bible/40/JER.8.CNV"],["Bible Hub · 1:5 原文與詞形","https://biblehub.com/text/jeremiah/1-5.htm"],["Bible Hub · 1:6 原文與詞形","https://biblehub.com/text/jeremiah/1-6.htm"],["Bible Hub · 1:9 原文與詞形","https://biblehub.com/text/jeremiah/1-9.htm"],["Bible Hub · 1:11 原文與詞形","https://biblehub.com/text/jeremiah/1-11.htm"],["Bible Hub · 1:12 原文與詞形","https://biblehub.com/text/jeremiah/1-12.htm"],["Bible Hub · 8:7 原文與詞形","https://biblehub.com/text/jeremiah/8-7.htm"],["Bible Hub · 8:9 原文與詞形","https://biblehub.com/text/jeremiah/8-9.htm"],["BDB · דבר，話","https://biblehub.com/hebrew/1697.htm"],["BDB · מאס，棄絕","https://biblehub.com/hebrew/3988.htm"],["BDB · ידע，認識、知道","https://biblehub.com/hebrew/3045.htm"],["BDB · שׁקד，杏樹","https://biblehub.com/hebrew/8247.htm"],["BDB · שׁקד，看守","https://biblehub.com/hebrew/8245.htm"],["BDB · שׁמר，留心時令","https://biblehub.com/hebrew/8104.htm"],["Bible Hub · 8:7 註釋對讀","https://biblehub.com/commentaries/jeremiah/8-7.htm"],["Köhler · Prunus dulcis，圖版和解說","https://commons.wikimedia.org/wiki/File:Prunus_dulcis_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-250.jpg"]]]
+])
+const postReadingKinds=new Set(['seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -1736,6 +1746,7 @@ function knowledge(i,j=0,present=modal){
   crown:['列王紀上 11:5','1KI/11'],
   ark:['出埃及記 40:20–21','EXO/40'],shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
   oilcat:['列王紀下 8:1–6','2KI/8'],pledgecoat:['出埃及記 22:26–27','EXO/22'],figcat:['阿摩司書 7:14–15','AMO/7'],
+  seasoncat:["耶利米書 8:7–9","JER/8"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -1814,6 +1825,7 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
+ if(l.book==='耶利米書'&&got(companionIds.seasoncat))return companionIds.seasoncat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
  if(l.book==='彌迦書'&&got(companionIds.surveyorcat))return companionIds.surveyorcat

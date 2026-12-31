@@ -245576,6 +245576,860 @@
       "meditation": "7、14 誰仍在痛？16–17 已知哪條路卻未走？",
       "faith": "不以平安抹掉傷痛，也不拿棄銀的判語宣告人的末路。",
       "range": "6"
+    },
+    "10839": {
+      "id": 10839,
+      "book": "耶利米書",
+      "day": 853,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הֵיטֵיב תֵּיטִיבוּ … עָשׂוֹ תַעֲשׂוּ",
+          "hêṭêḇ têṭîḇû … ʿāśô ṯaʿăśû",
+          "實在改正……誠然施行",
+          "耶 7:5",
+          "每一對都是獨立不定詞放在同根的未完成式第二人稱陽性複數之前，加強語氣。前一對是 יטב（yṭb）的使役式（Hiphil），後一對是 עשׂה（ʿśh）的基本式（Qal）。百姓重複說殿的名字，上主也有話要加重來說。改正，行公平，這兩件事都要當真。[1][4][5][6][17][18]"
+        ],
+        [
+          "וְשִׁכַּנְתִּי … שִׁכַּנְתִּי",
+          "wəšikkantî … šikkantî",
+          "我就使……住下，我曾使……居住",
+          "耶 7:7、12",
+          "兩處都是 שכן（škn）的 Piel 第一人稱單數。第 7 節完成式加連詞，承接條件說將要做的。第 12 節完成式回望從前。跟在動詞後面的，先是「你們」，後是「我的名」。讓人住在這地的那一位，也曾讓自己的名住在示羅。[1][4][5][19][24][25]"
+        ],
+        [
+          "הַשְׁכֵּם",
+          "haškēm",
+          "早起，在這裏說一再、殷勤",
+          "耶 7:13、25",
+          "שכם（škm）的使役式（Hiphil）獨立不定詞。兩次後面各跟着另一個動作，第一次是說話，第二次是差遣。中標旁註讓人看見「一大早」的畫面，正文說出的是上主怎樣一再主動找祂的子民。[1][2][4][5][26][27][36]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜耶利米書 7，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/2625/JER.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本・繁體｜耶利米書 7，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/312/JER.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 7，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/40/JER.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible・WLC，Jer.xml｜耶 7，希伯來正文、分節及詞形標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible・Morphology Codes｜詞類、詞幹、詞形、人稱、性數與詞尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible・Jeremiah 7 附譯註｜3–12、18、21–24、29、31 節，語氣、難字與段落",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%207&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane・Cambridge Bible for Schools and Colleges，Jeremiah 7｜3–15、18、21–23 節，建築、示羅、祭祀與五經成書的讀法",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/7.htm",
+          "學術註釋"
+        ],
+        [
+          "C. F. Keil・Keil and Delitzsch Biblical Commentary，Jeremiah 7｜21–26 節，西奈立約與聽命",
+          "https://biblehub.com/commentaries/kad/jeremiah/7.htm",
+          "學術註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art・Preparing and Cooking Cakes, Tomb of Rekhmire｜31.6.30，館藏資料、年代及圖像權利",
+          "https://www.metmuseum.org/art/collection/search/544624",
+          "博物館藏"
+        ],
+        [
+          "The Met・Collection API｜31.6.30，材質、署名、公有領域及原圖記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544624",
+          "館藏資料"
+        ],
+        [
+          "The Met・31.6.30｜實際採用的館方圖檔",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/31.6.30_EGDP013034.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met・Open Access｜公有領域作品圖像及 CC0 使用條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶 6:13–20，平安、拒聽及祭物",
+          "https://www.bible.com/zh-TW/bible/2625/JER.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶 5:1、26–28，行公平、求誠實及孤兒的冤情",
+          "https://www.bible.com/zh-TW/bible/2625/JER.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:3，改正和使人居住",
+          "https://biblehub.com/text/jeremiah/7-3.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:4，三次殿及句末的複數代詞",
+          "https://biblehub.com/text/jeremiah/7-4.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:5，改正與實行各用兩個同根動詞形式",
+          "https://biblehub.com/text/jeremiah/7-5.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H3190 יטב，改善、使好（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/3190.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:7，使你們居住",
+          "https://biblehub.com/text/jeremiah/7-7.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:9，問句和獨立不定詞串列",
+          "https://biblehub.com/text/jeremiah/7-9.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:10，站立、得保全與目的",
+          "https://biblehub.com/text/jeremiah/7-10.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H5337 נצל，逃脫、獲救（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/5337.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:11，強盜的洞穴與你們眼中",
+          "https://biblehub.com/text/jeremiah/7-11.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:12，使我的名居住",
+          "https://biblehub.com/text/jeremiah/7-12.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H7931 שכן，Piel 用法，特別是耶 7:3、7、12（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/7931.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:13，一再說、呼喚、不聽及不答",
+          "https://biblehub.com/text/jeremiah/7-13.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H7925 שכם，早起與持續殷勤的用法（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/7925.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:16，禁止代求及我不聽你",
+          "https://biblehub.com/text/jeremiah/7-16.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:18，餅、天后的稱號及祭禮",
+          "https://biblehub.com/text/jeremiah/7-18.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H4446 מלכת，天后一詞的難處（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/4446.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:21，燔祭、祭物與吃肉",
+          "https://biblehub.com/text/jeremiah/7-21.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H2077 זבח，宰牲獻祭、祭牲（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/2077.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:22，沒有吩咐與出埃及那日",
+          "https://biblehub.com/text/jeremiah/7-22.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:23，吩咐、聽及行走",
+          "https://biblehub.com/text/jeremiah/7-23.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:24，向後、向前",
+          "https://biblehub.com/text/jeremiah/7-24.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:25，每日一再差遣",
+          "https://biblehub.com/text/jeremiah/7-25.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:26，他們不聽",
+          "https://biblehub.com/text/jeremiah/7-26.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:27，先知說話、呼喚與百姓不回應",
+          "https://biblehub.com/text/jeremiah/7-27.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 7:31，我不曾吩咐",
+          "https://biblehub.com/text/jeremiah/7-31.htm",
+          "原文語法"
+        ],
+        [
+          "和合本修訂版・神版｜撒上 4:3–11，從示羅抬來的約櫃被擄",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 78:56–64，離棄示羅的帳幕",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.78.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 1:6–9，燔祭全燒",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 19:3–6，蒙拯救的百姓要聽從守約",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 24:3–8，獻祭、約書和遵行的承諾",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Matthew H. Patton・Jeremiah，The Gospel Coalition Bible Commentary｜7:1–20、7:21–8:3，藏身的洞穴、示羅與祭禮",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "福音派註釋"
+        ],
+        [
+          "和合本修訂版・神版｜耶 26:1–6，殿院、示羅和王年",
+          "https://www.bible.com/zh-TW/bible/2625/JER.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜可 11:15–17，耶穌在聖殿論賊窩",
+          "https://www.bible.com/zh-TW/bible/2625/MRK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶 44:16–19，後來爭論中的天后與祭餅",
+          "https://www.bible.com/zh-TW/bible/2625/JER.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H5975 עמד，站立（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/5975.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:4",
+          "question": "說話的人好像正指着甚麼？",
+          "phrases": [
+            "**這些**是耶和華的聖殿",
+            "**這**是耶和華的殿",
+            "**這**是耶和華的殿"
+          ],
+          "explanation": "原文三次說「耶和華的殿」，最後才有一個複數代詞。中標用「這些」，或可想見眼前的一組建築。另兩譯合起來指這座殿。單憑複數還不能指認他們正指着哪幾幢建築。[1][2][3][4][6][7][16]"
+        },
+        {
+          "ref": "7:7",
+          "question": "是誰住下來？",
+          "phrases": [
+            "讓**你們**安居在這地方",
+            "使**你們**仍然居住這地",
+            "讓**你們**在賜給你們列祖直到永遠的這地方居住"
+          ],
+          "explanation": "三譯正文都讓百姓作居住的人，符合現有希伯來文的動詞和受詞。和修第 3、7 節旁註還保留古譯的另一種理解，上主與他們同住。無論哪一讀法，都不能把第 5、6 節的條件略去。[1][2][3][4][15][19][25]"
+        },
+        {
+          "ref": "7:10",
+          "question": "他們說自己得着了甚麼？",
+          "phrases": [
+            "我們**得保全了**",
+            "我們**平安無事**",
+            "我們**安全啦**"
+          ],
+          "explanation": "原文 נִצַּלְנוּ（niṣṣalnû）是 נצל 的 Niphal 完成式第一人稱複數，可以譯作「我們獲救了」。中標突出脫險，另兩譯讓人聽到如今處境安全。這是他們的宣告。上主隨後問的，正是他們以為安全了便可以做甚麼。[1][2][3][4][5][21][22]"
+        },
+        {
+          "ref": "7:12",
+          "question": "示羅曾經讓甚麼住下來？",
+          "phrases": [
+            "我先前使**我的名安居**的地方",
+            "我先前在那裏立為**我名的居所**",
+            "先前**我名的居所**"
+          ],
+          "explanation": "和修和新譯本說出示羅的身分，中標保留「使……安居」的動作，提醒人想起第 7 節的「安居」。既是上主自己選擇的地方，為甚麼耶路撒冷的人還要去看它的結局？[1][2][3][6][19][24][25]"
+        },
+        {
+          "ref": "7:21",
+          "question": "燔祭和甚麼放在一起？",
+          "phrases": [
+            "歸入你們**別的祭物**",
+            "加在你們的**祭物**上",
+            "加在**平安祭**上"
+          ],
+          "explanation": "原文用表示宰牲獻祭的名詞。新譯本譯得具體，讓人想到可以吃肉的祭。即使跟另兩譯取較廣的意思，讀到要把燔祭也吃掉，熟悉燔祭條例的人還是會吃驚。[1][2][3][6][31][32][42]"
+        },
+        {
+          "ref": "7:24",
+          "question": "他們走的方向怎樣了？",
+          "phrases": [
+            "**背對著我**，不面向我",
+            "**不進反退**",
+            "**向後**不向前"
+          ],
+          "explanation": "希伯來文把「後」和「前」並列。中標用背和臉來表達人對上主的態度，另兩譯讓我們看見腳步。讀回第 23 節，上主本來請他們走的是誰所吩咐的路？[1][2][3][4][6][34][35]"
+        },
+        {
+          "ref": "7:26",
+          "question": "這一句是指祖先，還是眼前的聽眾？",
+          "phrases": [
+            "**你們**卻不聽從我",
+            "**你們**卻不聽我",
+            "**你們**卻沒有聽從"
+          ],
+          "explanation": "中標和新譯本旁註都指出原文是「他們」。第 25 節從祖先說到今日。用「他們」讓歷代的拒聽接在一起，三譯正文的「你們」則讓眼前的人聽出自己也有分。[1][2][3][4][36][37]"
+        }
+      ],
+      "passage": "耶利米書 7",
+      "focus": [
+        "7:4",
+        "7:7",
+        "7:10",
+        "7:12",
+        "7:21",
+        "7:24",
+        "7:26"
+      ],
+      "images": [
+        [
+          "jeremiah-cake.jpg",
+          "摹畫上方兩人的手分別伸向一隻大器皿和爐上的容器，下方一人俯身，旁邊有排列成行的長形物。",
+          "Nina de Garis Davies《製餅與烹調》紙本摹畫｜原畫出自埃及底比斯 Rekhmire 墓，約主前 1479–1396 年",
+          "The Metropolitan Museum of Art, New York · Rogers Fund, 1931 · 31.6.30 · Public Domain · CC0",
+          "https://www.metmuseum.org/art/collection/search/544624",
+          "試遮着畫的下半，只看上方兩邊伸出來的手。再看近爐火的器皿。做餅要經過多少人的手？回到第 18 節，由最後那個「餅」倒讀回去，最早參與的是誰？這是埃及墓畫的摹本，不能用來判斷猶大祭餅的形狀或所獻的對象。[1][9][10][11][12]"
+        ]
+      ],
+      "devotionalLength": 266,
+      "themes": [
+        "聖殿與公義",
+        "代求與傳話",
+        "聽從"
+      ],
+      "history": [
+        "殿門、示羅和陀斐特。The Met 31.6.30 製餅摹畫，不能定天后身分。"
+      ],
+      "arguments": [
+        "三次殿名與兩個加強的條件，7 和 12 住的對象。",
+        "站在主前之後再走出去。"
+      ],
+      "connections": [
+        "出 19、24、利 1；852 假平安、877 第 26 章、889–890 天后之爭。"
+      ],
+      "debates": [
+        "22 祭祀與出埃及、成書假說，示羅結局和日期不可補寫。"
+      ],
+      "applications": [
+        "認罪後走過家門，承擔早上說過的話。"
+      ],
+      "studyFocus": "7:13、16、23–28 不聽的主客互換，不能替他們求卻仍須向他們說。",
+      "meditation": "5–6 公平和 9–10 離殿之後仍做的事。",
+      "faith": "具體禁令不能當成不再代禱的普遍規則，悔改不逼受傷者和好。",
+      "range": "7"
+    },
+    "10840": {
+      "id": 10840,
+      "book": "耶利米書",
+      "day": 854,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יָשׁוּב … יָשׁוּב",
+          "yāšûḇ … yāšûḇ",
+          "轉去……轉回",
+          "耶 8:4",
+          "שוב（šwb）的基本式（Qal）未完成式第三人稱陽性單數，兩次一模一樣。人既能轉去，怎會不能轉回？第 5 節末是「不肯」，第 6 節又有同根的分詞 שָׁב（šāḇ，轉），這回竟是轉奔自己的路。[1][4][5][23][24][25]"
+        ],
+        [
+          "יָדְעָה … לֹא יָדְעוּ",
+          "yāḏəʿâ … lōʾ yāḏəʿû",
+          "牠知道……他們不知道",
+          "耶 8:7",
+          "兩個 ידע（ydʿ，知道）都是基本式完成式。前者第三人稱陰性單數，指鸛鳥。後者第三人稱複數，指百姓。中間的 שָׁמְרוּ（šāmərû，牠們守候）是 שׁמר（šmr）的基本式完成式第三人稱複數。第一章神看守自己的話用的是 שׁקד（šqd），別因中文相近就把兩個字根混在一起。[1][4][5][21][22][26][28][29]"
+        ],
+        [
+          "שֶׁבֶר … הָשְׁבָּרְתִּי",
+          "šeḇer … hāšbārtî",
+          "損傷……我受了損傷",
+          "耶 8:21",
+          "先是陽性單數名詞，後是同根動詞 שבר（šbr，打碎）的 Hophal 完成式第一人稱單數，有被動的意思。第 11 節，旁人處理這個傷處時那麼輕率。到了第 21 節，說話的人自己也給擊碎了。[1][4][5][33][34]"
+        ],
+        [
+          "הַשְׂכֵּל וְיָדֹעַ אוֹתִי",
+          "haśkēl wəyāḏōaʿ ʾôṯî",
+          "明白，認識我",
+          "耶 9:24",
+          "兩個獨立不定詞並排。前者是 שׂכל（śkl）的使役式，後者是 ידע（ydʿ）的基本式，接着是「我」。八章說百姓不知道耶和華的法則。這次上主親自說出祂所做、所愛的事。「認識我」有了內容。[1][4][5][13][26][29][48][56]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜耶利米書 8，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/2625/JER.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本・繁體｜耶利米書 8，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/312/JER.8.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 8，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/40/JER.8.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible・WLC，Jer.xml｜耶 8–9，希伯來正文、分節及詞形標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible・Morphology Codes｜詞類、詞幹、詞形、人稱、性數與詞尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible・Jeremiah 8 附譯註｜4–8、10–15、18–22 節，文士之筆、重複段落、呼救與藥膏",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%208&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane・Cambridge Bible for Schools and Colleges，Jeremiah 8｜4–9 節，回轉、鸛鳥、季節與法則",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/8.htm",
+          "學術註釋"
+        ],
+        [
+          "C. F. Keil・Keil and Delitzsch Biblical Commentary，Jeremiah 8｜4–12 節，律法與智慧人的話",
+          "https://biblehub.com/commentaries/kad/jeremiah/8.htm",
+          "學術註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art・Black Stork in a Landscape｜2000.266，館藏資料、年代及圖像權利",
+          "https://www.metmuseum.org/art/collection/search/454011",
+          "博物館藏"
+        ],
+        [
+          "The Met・Collection API｜2000.266，材質、署名、公有領域及原圖記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/454011",
+          "館藏資料"
+        ],
+        [
+          "The Met・2000.266｜實際採用的館方圖檔",
+          "https://images.metmuseum.org/CRDImages/is/web-large/DP234080.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met・Open Access｜公有領域作品圖像及 CC0 使用條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 9，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/2625/JER.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本・繁體｜耶利米書 9，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/312/JER.9.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 9，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/40/JER.9.CNV",
+          "繁體經文"
+        ],
+        [
+          "NET Bible・Jeremiah 9 附譯註｜1–3、10–12、17–20、25–26 節，發言者、善哭和割禮",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%209&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane・Cambridge Bible for Schools and Colleges，Jeremiah 9｜12、17–22 節，善哭者、舉哀和傳授",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/9.htm",
+          "學術註釋"
+        ],
+        [
+          "C. F. Keil・Keil and Delitzsch Biblical Commentary，Jeremiah 9｜希伯來編號 22–25 節，何所誇口及心的割禮",
+          "https://biblehub.com/commentaries/kad/jeremiah/9.htm",
+          "學術註釋"
+        ],
+        [
+          "和合本修訂版・神版｜耶 7:29–34，葬身之地、街道止息的聲音",
+          "https://www.bible.com/zh-TW/bible/2625/JER.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶 6:10–15、20、23–24、27–30，平安、乳香和熬煉",
+          "https://www.bible.com/zh-TW/bible/2625/JER.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶 1:11–12，杏枝與看守",
+          "https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 1:12，看守的分詞",
+          "https://biblehub.com/text/jeremiah/1-12.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 8:4，兩次轉向",
+          "https://biblehub.com/text/jeremiah/8-4.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 8:6，轉奔己路",
+          "https://biblehub.com/text/jeremiah/8-6.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H7725 שוב，轉回、轉向（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 8:7，鸛鳥的季節、守候、知道與不知道",
+          "https://biblehub.com/text/jeremiah/8-7.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H2624 חסידה，鸛鳥（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/2624.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H8104 שמר，守、留心（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/8104.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H3045 ידע，知道、認識（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/3045.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 8:8，智慧人與兩個虛假",
+          "https://biblehub.com/text/jeremiah/8-8.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 8:18，愁苦難句",
+          "https://biblehub.com/text/jeremiah/8-18.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 8:20，收割、夏季與未蒙救",
+          "https://biblehub.com/text/jeremiah/8-20.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 8:21，破碎的名詞與動詞",
+          "https://biblehub.com/text/jeremiah/8-21.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H7665 שבר，打碎、破碎（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/7665.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 8:22，基列的藥物及醫生",
+          "https://biblehub.com/text/jeremiah/8-22.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:1，水、眼與淚泉，希伯來 8:23",
+          "https://biblehub.com/text/jeremiah/9-1.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:3，不認識我，希伯來 9:2",
+          "https://biblehub.com/text/jeremiah/9-3.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:5，教舌頭說謊，希伯來 9:4",
+          "https://biblehub.com/text/jeremiah/9-5.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:6，不肯認識我，希伯來 9:5",
+          "https://biblehub.com/text/jeremiah/9-6.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:8，口說平安，希伯來 9:7",
+          "https://biblehub.com/text/jeremiah/9-8.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:12，智慧人和耶和華的口，希伯來 9:11",
+          "https://biblehub.com/text/jeremiah/9-12.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:14，先祖教導，希伯來 9:13",
+          "https://biblehub.com/text/jeremiah/9-14.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:17，有技巧的婦女，希伯來 9:16",
+          "https://biblehub.com/text/jeremiah/9-17.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H2450 חכם，有智慧、有技能，特別是哀哭婦女（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/2450.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:20，聽見與教導的命令，希伯來 9:19",
+          "https://biblehub.com/text/jeremiah/9-20.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H3925 למד，學習與教導（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/3925.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:23，智慧人、勇士、財主，希伯來 9:22",
+          "https://biblehub.com/text/jeremiah/9-23.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:24，認識我、施行和喜悅，希伯來 9:23",
+          "https://biblehub.com/text/jeremiah/9-24.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:25，割禮、包皮，希伯來 9:24",
+          "https://biblehub.com/text/jeremiah/9-25.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 9:26，列國與以色列的心，希伯來 9:25",
+          "https://biblehub.com/text/jeremiah/9-26.htm",
+          "原文語法"
+        ],
+        [
+          "Frank M. Yamada・Commentary on Jeremiah 8:18—9:1，Working Preacher｜哀哭者的聲音及分辨的限度",
+          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25-3/commentary-on-jeremiah-818-91",
+          "學者釋經"
+        ],
+        [
+          "和合本修訂版・神版｜申 10:12–19，心受割禮與照顧寄居者",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜林前 1:26–31，蒙召、在基督裏和誇耀主",
+          "https://www.bible.com/zh-TW/bible/2625/1CO.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶 4:4，心受割禮",
+          "https://www.bible.com/zh-TW/bible/2625/JER.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:20，示巴乳香的原字",
+          "https://biblehub.com/text/jeremiah/6-20.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H7919 שכל，領悟，特別是希伯來 9:23（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/7919.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:7",
+          "question": "第一隻鳥，三譯說得一樣仔細嗎？",
+          "phrases": [
+            "天上的**白鸛**",
+            "空中的**鸛鳥**",
+            "空中的**鸛鳥**"
+          ],
+          "explanation": "中標進一步指明白鸛，另兩譯保留較廣的名稱。חֲסִידָה（ḥăsîḏâ）指鸛。詩句沒有描寫羽色，卻讓這隻鳥先「知道」，把百姓的「不知道」留到句末。[1][2][3][7][26][27]"
+        },
+        {
+          "ref": "8:8",
+          "question": "文士的筆把甚麼變成虛假？",
+          "phrases": [
+            "文士虛謊的筆使**律法**成了虛謊",
+            "文士的**假筆**舞弄虛假",
+            "經學家虛假的筆已把**律法**變成謊言了"
+          ],
+          "explanation": "下半節原文兩次用「虛假」，沒有重寫「律法」。中標和新譯本把上半節的律法補作受詞，和修保留較含蓄的說法。下一節明說他們棄絕了耶和華的話，卻沒有具體列出文士改了哪一條法例。[1][2][3][4][6][8][30]"
+        },
+        {
+          "ref": "8:18",
+          "question": "開口第一句，是尋安慰，還是說傷痛難治？",
+          "phrases": [
+            "我的悲哀**無法醫治**",
+            "憂愁時我**尋找安慰**",
+            "我的愁苦**無法醫治**"
+          ],
+          "explanation": "起首的希伯來詞很難解。中標和新譯本旁註都說參照希臘古譯，和修也在旁註列出另一讀法。三譯正文都以第一人稱說出心裏難當的痛楚，卻沒有加上發言者的名字。[1][2][3][4][6][31][51]"
+        },
+        {
+          "ref": "8:20",
+          "question": "收割是在甚麼時候？",
+          "phrases": [
+            "**收割期**已過",
+            "**秋收**已過",
+            "**收割期**已過"
+          ],
+          "explanation": "原文先說收割過去，再說夏季結束。中標和新譯本沒有替收割指定季節。若把和修的「秋收」照自己熟悉的農時推算，很容易錯過末句的等待。兩個時段都過了，拯救仍未來到。[1][2][3][6][32]"
+        },
+        {
+          "ref": "9:1",
+          "question": "眼淚從哪裏來？",
+          "phrases": [
+            "我的頭為**水井**",
+            "我的頭為**水**",
+            "我的頭是**水井**"
+          ],
+          "explanation": "原文是「水」，和修保留這幅奇特的圖畫。另兩譯配合下句的泉源，讓水有了來處。中標、新譯本旁註還提示，這節在希伯來聖經是八章 23 節，緊隨基列求醫的問題。[1][4][13][14][15][36]"
+        },
+        {
+          "ref": "9:8",
+          "question": "口裏怎樣使鄰舍放心？",
+          "phrases": [
+            "與鄰舍說**平安**",
+            "跟鄰舍口說**平安**",
+            "跟鄰舍說話滿口**甜言蜜語**"
+          ],
+          "explanation": "新譯本讓人聽見刻意哄騙的語氣。中標和和修保留 שָׁלוֹם（šālôm，平安），把我們帶回八章 11 節。這次口裏的平安和心裏的埋伏，更直接放在一起。[1][4][13][14][15][40]"
+        },
+        {
+          "ref": "9:17",
+          "question": "要請來的婦女擅長甚麼？",
+          "phrases": [
+            "把**擅長哀哭**的女人召來",
+            "召**善哭**的婦女前來",
+            "把那些**擅長哀哭**的婦女請來"
+          ],
+          "explanation": "三譯都按上半節的哀歌說出她們的專長。希伯來文這個形容詞本身還可以譯作「有智慧的」。回看第 12 節，人正等候智慧人做甚麼？[13][14][15][16][17][41][43][44]"
+        },
+        {
+          "ref": "9:24",
+          "question": "上主喜悅的事，哪一譯另說一句？",
+          "phrases": [
+            "**我喜悅**這些事",
+            "知道**我喜悅**在世上施行慈愛、公平和公義",
+            "因為**我喜悅**這些事"
+          ],
+          "explanation": "和修把施行和喜悅連成一句。中標、新譯本像原文那樣把喜悅另說，請人回顧上主剛說過的「這些事」。讀完三樣不可誇的事，再數數祂所喜悅的有哪三樣。[13][14][15][18][48]"
+        },
+        {
+          "ref": "9:25",
+          "question": "哪一譯先說到心？",
+          "phrases": [
+            "**心**卻未受割禮的人",
+            "只在**肉身**受割禮的人",
+            "**內心**卻未受割禮的人"
+          ],
+          "explanation": "中標和新譯本已在這裏寫出心。和修留到第 26 節，較容易留意到希伯來文到末尾才明說以色列全家心中未受割禮。誰也不能拿身上的記號來誇口。[13][14][15][16][49][50]"
+        }
+      ],
+      "passage": "耶利米書 8–9",
+      "focus": [
+        "8:7",
+        "8:8",
+        "8:18",
+        "8:20",
+        "9:1",
+        "9:8",
+        "9:17",
+        "9:24",
+        "9:25"
+      ],
+      "images": [
+        [
+          "jeremiah-stork.jpg",
+          "一隻長腿大鳥站在水道旁，頸部白色，深色雙翼帶紫紅斑紋，長喙斜向右下。",
+          "《風景中的黑鸛》｜印度，約 1780 年，歐洲紙本不透明水彩",
+          "The Metropolitan Museum of Art, New York · Louis E. and Theresa S. Seley Purchase Fund for Islamic Art and Rogers Fund, 2000 · 2000.266 · Public Domain · CC0",
+          "https://www.metmuseum.org/art/collection/search/454011",
+          "沿着鳥的白頸看下去，會看見深色的翅膀和細長的紅腿。畫名雖稱黑鸛，館方按羽色和喙等特徵辨作白頸鸛。單憑這張印度鳥畫，不能替八章 7 節定下物種，也看不見牠何時飛來。耶利米請人留意的，正是要多看一段日子才會發現的事。鳥知道甚麼時候來，人又該知道甚麼？[1][7][9][10][11][12][26][27]"
+        ]
+      ],
+      "devotionalLength": 275,
+      "themes": [
+        "智慧與聆聽",
+        "傳授哀歌",
+        "以認識上主誇口"
+      ],
+      "history": [
+        "唱哀歌的婦女與專長。The Met 2000.266 畫題黑鸛，館方辨白頸鸛。"
+      ],
+      "arguments": [
+        "鳥知道時候，百姓自稱智慧。",
+        "人受教、舌頭受訓、婦女教哀歌，話從誰的口來？"
+      ],
+      "connections": [
+        "847 所見、850 受造、852 醫治、853 拒聽，864 認識主。"
+      ],
+      "debates": [
+        "希伯來 8:23 對中譯 9:1，8:18–9:2 聲音交錯，基列乳香與 6:20 用詞不同。"
+      ],
+      "applications": [
+        "把談話中慣用的失實評語收回，學一句公道的話。"
+      ],
+      "studyFocus": "8:8–9、9:5、12–24，問智慧人，請善哭的婦女，分清 13 已有的回答。",
+      "meditation": "8:6 人沒有問甚麼，9:5、8、24 言語與慈愛公平公義。",
+      "faith": "不能用懂律法代替聆聽，認識主也關乎為土地哀哭。",
+      "range": "8、9"
     }
   },
   "canonical": {
