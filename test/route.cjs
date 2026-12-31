@@ -1,6 +1,6 @@
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict')
 const node={addEventListener(){},showModal(){},close(){},querySelector(){return this},querySelectorAll(){return []}}
-const ctx=vm.createContext({reviewed:require('../CANONICAL_REVIEW_PROGRESS.json').fullTextRead.at(-1)[1],document:node,window:node,history:{},localStorage:{getItem(){return null},setItem(){}},console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum','chronicles2','zephaniah','habakkuk','jeremiah','psalms6','lamentations','obadiah','ezekiel','daniel','ezra','haggai'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
+const ctx=vm.createContext({reviewed:require('../CANONICAL_REVIEW_PROGRESS.json').fullTextRead.at(-1)[1],document:node,window:node,history:{},localStorage:{getItem(){return null},setItem(){}},console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum','chronicles2','zephaniah','habakkuk','jeremiah','psalms6','lamentations','obadiah','ezekiel','daniel','ezra','haggai','zechariah'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
@@ -47,6 +47,10 @@ for(const [i,l] of all.entries()){
   if(label==='創世記 1:31–2:3'){
    checkPassage(html,'GEN/1','1:31',['312'],l.day)
    checkPassage(html,'GEN/2','2:1–3',['312'],l.day)
+  }else if(label==='以斯拉記 4:24–5:2'){
+   assert.equal(path,'EZR/4')
+   checkPassage(html,'EZR/4','4:24',['312'],l.day)
+   checkPassage(html,'EZR/5','5:1–2',['312'],l.day)
   }else checkPassage(html,path,label,['312'],l.day)
  }
  assert(!/回應詩歌|聽歌詞，回到經文|youtube|youtu[.]be|<iframe|id="player"/i.test(html),'music on day '+l.day)

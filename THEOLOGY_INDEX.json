@@ -282748,6 +282748,198 @@
       "meditation": "重讀第三章的聲音。",
       "faith": "不把全會眾的回應當作人人有同一經歷。",
       "range": "以斯拉記 2:59–65、以斯拉記 3:1–6、10–13、以斯拉記 8:15–23、以斯拉記 10:1–4、9–15、44"
+    },
+    "21002": {
+      "id": 21002,
+      "book": "撒迦利亞書",
+      "day": 1012,
+      "kind": "書卷導論",
+      "revision": 2,
+      "words": [
+        [
+          "מָה־אֵלֶּה",
+          "māh-ʾēlleh",
+          "這些是甚麼？",
+          "亞 1:9",
+          "前面是問「甚麼」的字，後面是指着多樣事物說的「這些」。問句很短，沒有列出他指的是哪幾樣。試把眼光移回上一節，再跟着讀下去，看看回答先介紹了誰。[1][2][3][4][5][6][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜撒迦利亞書 1",
+          "https://www.bible.com/zh-TW/bible/312/ZEC.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒迦利亞書 1",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜撒迦利亞書 1",
+          "https://www.bible.com/zh-TW/bible/40/ZEC.1.CNV",
+          "繁體正文與 1:18 分章旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 亞 1:1、9 及 2:1–5，核對分章，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מה，疑問詞，亞 1:9（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4100.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אלה，指示代詞複數（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/428.htm",
+          "原文詞典"
+        ],
+        [
+          "Michael P. V. Barrett｜Zechariah（The Gospel Coalition Bible Commentary），姓名、年序及 1:7–17",
+          "https://www.thegospelcoalition.org/commentary/zechariah/",
+          "福音派註釋"
+        ],
+        [
+          "Michael Rogness｜Introductory Issues in Zechariah，天使、異象、9–14 章著作問題",
+          "https://enterthebible.org/courses/zechariah/lessons/introductory-issues-in-zechariah/",
+          "研究導讀"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Zechariah 1，第 1、7–11 節，日期與解說的天使",
+          "https://biblehub.com/commentaries/cambridge/zechariah/1.htm",
+          "研經註釋"
+        ],
+        [
+          "和合本修訂版・神版｜拉 4:24",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 5:1–2",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜該 1:1–15",
+          "https://www.bible.com/zh-TW/bible/2625/HAG.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 4:1–14",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 6:1–8",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 7:1–7",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 8:3–6、18–23",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 9:1–13",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 12:1–14",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 1:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/EST.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 14:1–21",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.14.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Enter the Bible｜Outline of Zechariah，異象次序、禁食與後段默示",
+          "https://enterthebible.org/courses/zechariah/lessons/outline-of-zechariah/",
+          "全卷結構"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model of a chariot with driver，74.51.1798，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/241353",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 241353，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/241353",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:9",
+          "question": "先知想知道甚麼？",
+          "phrases": [
+            "**這些**是什麼呢？",
+            "這是甚麼**意思**？",
+            "**這些**是甚麼？"
+          ],
+          "explanation": "標準譯本和新譯本保留「這些」，像是先知指向眼前的景象。和修讓我們聽出他要明白所見的意思。兩種問法都可以帶着讀。先看清有些甚麼，再聽解釋。[1][2][3][4][5][6]"
+        }
+      ],
+      "passage": "撒迦利亞書導論",
+      "focus": [
+        "1:9"
+      ],
+      "images": [
+        [
+          "zechariah-1012-241353.jpg",
+          "小陶像中有兩個人形並排站着，前方有一道弧形的邊緣。",
+          "馬車和御者模型｜塞浦路斯文化，約主前 1000–600 年，陶製",
+          "The Met · 74.51.1798 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/241353",
+          "看得見幾個人？有哪幾個部分，單從這個角度不易認出？館方把這件高 13.2 厘米的模型稱作馬車和御者。它早於先知，也來自另一地，不能當作第六章馬車的原貌。[22][23][24]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "異象提問與聽見",
+        "轉向與城的盼望"
+      ],
+      "history": [
+        "大流士第二、四年及歸回工地"
+      ],
+      "arguments": [
+        "從眼前所見到問句，八異象、禁食與兩段默示"
+      ],
+      "connections": [
+        "拉 4–5",
+        "該 1",
+        "斯 1"
+      ],
+      "debates": [
+        "王年與書卷編定",
+        "後六章歸屬",
+        "分章差異"
+      ],
+      "applications": [
+        "帶着問題讀經"
+      ],
+      "studyFocus": "1:9 三譯讀法，進階保留成書兩讀。",
+      "meditation": "紙上留問號，不須預讀下文。",
+      "faith": "先聽先知在處境中的話，不把戰亂硬配今日。",
+      "range": "全卷"
     }
   },
   "canonical": {
