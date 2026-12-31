@@ -244584,6 +244584,998 @@
       "meditation": "12–13 何處敢走近、何處想略過？4、19 怎樣稱父？",
       "faith": "國家與盟約的比喻，不能用來要求離婚者復合。慈愛與承認罪同讀。",
       "range": "3"
+    },
+    "10836": {
+      "id": 10836,
+      "book": "耶利米書",
+      "day": 850,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אִם תָּשׁוּב … אֵלַי תָּשׁוּב",
+          "ʾim tāšûḇ … ʾēlay tāšûḇ",
+          "你若回轉……向我回轉",
+          "耶 4:1",
+          "兩次的動詞同是基本式（Qal）未完成式第二人稱陽性單數，對着以色列說。前面由「若」引入，後面「向我」放在動詞之前。緊接着，從「我眼前」除掉可憎的東西，讓人具體看見這個方向。[1][2][3][4][5]"
+        ],
+        [
+          "הַשֵּׁא הִשֵּׁאתָ",
+          "haššēʾ hiššēʾṯā",
+          "你實在欺哄了",
+          "耶 4:10",
+          "同一動詞用使役式（Hiphil）連說兩次。前面是獨立不定詞，後面是第二人稱陽性單數完成式。前者加重後者的語氣。這聲音是在向神提出控訴。若把它抽出來當作敘述者對神的定論，便聽不見那一聲「哀哉」了。[1][2][3][4][8][9]"
+        ],
+        [
+          "רָאִיתִי … וְהִנֵּה",
+          "rāʾîṯî … wəhinnēh",
+          "我觀看……看哪",
+          "耶 4:23–26",
+          "四行都以「看見」的基本式完成式第一人稱單數開始，再用提示人注意的「看哪」。頭兩次先說看甚麼，地和山都點了名。後兩次「我觀看」緊接「看哪」，第三次一開口就說「無人」。讀出聲，聽聽兩個動作之間少了甚麼。[2][4][10][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米書 4，全章",
+          "https://www.bible.com/zh-TW/bible/312/JER.4.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 4，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米書 4，全章",
+          "https://www.bible.com/zh-TW/bible/40/JER.4.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 4:1–31，含 19 節書寫和誦讀異文，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁוּב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נוּד 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5110.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עָרְלָה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6190.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נָשָׁא II 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5377.htm",
+          "原文詞典"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Infinitive Absolute，同根動詞連用以加強語氣",
+          "https://uhg.readthedocs.io/en/latest/infinitive_absolute.html",
+          "語法"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，הִנֵּה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2009.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תֹּהוּ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8414.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בֹּהוּ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/922.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אֶרֶץ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/776.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כָּלָה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3617.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁוֹפָר 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7782.htm",
+          "原文詞典"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 4，4–6、10–12、15、19–21、23–31 節，警報地點、風、發言者與古譯",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/4.htm",
+          "經文註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），God’s Promise to Heal Their Faithlessness 和 The Plucking Up and Tearing Down of Judah，4:1–31，聲音及段落先後",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 1:1–5、20–28，天地、光、鳥與人",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 創世記 1:2，空虛混沌",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Gen.xml",
+          "原文底本"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 3，21–25 節，承認沒有聽從",
+          "https://www.bible.com/zh-TW/bible/2625/JER.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 1，10–16 節，看見甚麼與北方",
+          "https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 5，1–3 節，誓言與誠實",
+          "https://www.bible.com/zh-TW/bible/2625/JER.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 10:16–20，心受割禮與愛護寄居者",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 30:6–10，神施行割禮與聽從",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.30.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Shofar，89.4.2899，年代、出處、材質及照片",
+          "https://www.metmuseum.org/art/collection/search/503949",
+          "館藏資料"
+        ],
+        [
+          "The Met Collection API｜Object 503949，isPublicDomain 與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/503949",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採用 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 81:1–5，節期吹角",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.81.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 6，1、13–15 節，出城與平安",
+          "https://www.bible.com/zh-TW/bible/2625/JER.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 14，13–14 節，誰說平安",
+          "https://www.bible.com/zh-TW/bible/2625/JER.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נָתַץ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5422.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "4:1",
+          "question": "除掉偶像之後，人的腳步怎樣了？",
+          "phrases": [
+            "不再**流蕩**",
+            "不再**猶疑不定**",
+            "不**到處浪蕩**"
+          ],
+          "explanation": "נוּד（nûḏ）有來回移動的意思。標準和新譯保留腳步飄移的畫面，和修讓人想到內心搖擺。前一句已連說兩次回轉，這一句問的是人肯不肯定下方向。[1][2][3][4][6]"
+        },
+        {
+          "ref": "4:4",
+          "question": "哪一譯保留了割禮的身體圖像？",
+          "phrases": [
+            "除掉你們**心上的包皮**",
+            "將你們**心裏的污穢**除掉",
+            "除去**心裡的污穢**"
+          ],
+          "explanation": "原文直接說「心」的「包皮」。標準把這個出人意外的說法留在正文，和修放在旁註。後兩譯把圖像的意思譯了出來。讀到第 14 節，經文自己也用洗去惡念來說明心裏要有的改變。[1][2][3][4][7]"
+        },
+        {
+          "ref": "4:9",
+          "question": "君王和領袖失掉的是甚麼？",
+          "phrases": [
+            "**心志**都必消亡",
+            "**心**要失喪",
+            "**勇氣**消失"
+          ],
+          "explanation": "新譯用「勇氣」說明面對戰事時的驚惶。和修讓人聽見「心」字一直留在這段話中。先要人潔淨心，接着領袖失了心，後來連宣告災禍的話也刺透人心。[1][2][3][4]"
+        },
+        {
+          "ref": "4:19",
+          "question": "誰聽見角聲？",
+          "phrases": [
+            "我的**靈魂聽見了**號角聲",
+            "**我已聽見**角聲",
+            "我的靈啊！**我聽見了**號角的聲音"
+          ],
+          "explanation": "原文這裏有「我的性命、我的心靈」一詞。標準讓它作主語，新譯把它喊了出來，和修直接說「我」。希伯來文保存的寫法是第一人稱「我聽見」，誦讀傳統則是向陰性單數的「你」說話，可以理解為向自己的心靈呼喊。三譯都讓我們聽見警報落在一個人身上。[1][2][3][4][16]"
+        },
+        {
+          "ref": "4:23",
+          "question": "「看哪」要我們看甚麼？",
+          "phrases": [
+            "我觀看大地，**看哪**",
+            "我觀看地，**看哪**",
+            "我觀看地，**地是空虛混沌**"
+          ],
+          "explanation": "前兩譯讓讀者跟着「看哪」一起看。新譯本從地直接說到所見。再讀 24–26 節，試聽連續四次「我觀看」，每次的景物都少了一點原有的秩序。[1][2][3][4][10]"
+        },
+        {
+          "ref": "4:27",
+          "question": "哪一譯把範圍收在國土之內？",
+          "phrases": [
+            "**全地**都將變得荒涼",
+            "**全地**必然荒涼",
+            "**全國**都必荒涼"
+          ],
+          "explanation": "אֶרֶץ（ʾereṣ）可以說大地，也可以指一片國土。剛才還在說天和地，上一行卻讓我們看見被拆的城鎮。「全國」貼近敵軍所攻打的猶大，「全地」則保留那個天地都變了樣的視野。[1][2][3][4][13][17]"
+        },
+        {
+          "ref": "4:31",
+          "question": "哪一譯讓你聽見城裏許多人一起呼喊？",
+          "phrases": [
+            "那是**女子錫安**的聲音",
+            "原來是**錫安**的聲音",
+            "就是**錫安居民**的聲音"
+          ],
+          "explanation": "原文 בַּת־צִיּוֹן（baṯ ṣiyyôn，錫安女子）把全城寫成一個女子。新譯按所指的居民用「他們」，和修用「她」，兩譯旁註都說明原來的女性稱呼。留意這些人的呼救到了引語裏，仍是同一個「我」。[1][2][3][4][17]"
+        }
+      ],
+      "passage": "耶利米書 4",
+      "focus": [
+        "4:1",
+        "4:4",
+        "4:9",
+        "4:19",
+        "4:23",
+        "4:27",
+        "4:31"
+      ],
+      "images": [
+        [
+          "jeremiah-shofar.jpg",
+          "一件黃褐色的角，左端尖細，向右漸寬，末端向上彎。角身刻有一行希伯來文字和一排弧形花紋。",
+          "公綿羊角製的號角｜猶太文物，館方暫定十八世紀，未列確切產地",
+          "The Metropolitan Museum of Art, New York · 89.4.2899 · The Crosby Brown Collection of Musical Instruments, 1889 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/503949",
+          "角上的字出自詩篇 81:3，說到節期吹角。耶 4:5、19、21 也說到吹角或角聲，這次跟它一起來的又是甚麼聲音？這件樂器晚得多，借它認識一種可以吹響的角。它上面的字和紋飾不能移到當日的號角上。[2][15][25][26][27][28]"
+        ]
+      ],
+      "devotionalLength": 268,
+      "themes": [
+        "回轉與心",
+        "空虛混沌",
+        "錫安的聲音"
+      ],
+      "history": [
+        "北方來敵與守城，The Met 89.4.2899 後世號角館方暫定年代。"
+      ],
+      "arguments": [
+        "旗角由命令人聚集變為哀問。",
+        "末了空城中仍聽見錫安的聲音。"
+      ],
+      "connections": [
+        "849 回轉，創 1、申 10、30；851 誓言、852 逃離、858 平安。"
+      ],
+      "debates": [
+        "10 是否改字及平安所指、19 寫讀及第一人稱，不能都當成同一人。"
+      ],
+      "applications": [
+        "聽電台戰事報道，為失去住處的人代禱。"
+      ],
+      "studyFocus": "4:23–31 四次觀看，回響創造開始，27 未滅盡，末了由看至聽。",
+      "meditation": "5–6、21 旗角與 29 逃跑，聽見 31 喘息。",
+      "faith": "把審判和城內人的呼救都聽進去，不藉此定今天受難者的罪。",
+      "range": "4"
+    },
+    "10837": {
+      "id": 10837,
+      "book": "耶利米書",
+      "day": 851,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "תִּמְצְאוּ … נִמְצְאוּ",
+          "timṣəʾû … nimṣəʾû",
+          "你們找得到……被發現",
+          "耶 5:1、26",
+          "同一個動詞 מצא（mṣʾ）。開頭是基本式（Qal）未完成式第二人稱陽性複數，問你們能否找着。後來是 Niphal 完成式第三人稱複數，這回竟有惡人在百姓中被發現。第 26 節沒有說是誰找出來的，卻說了在哪裏找到。[1][4][5][14][15][16]"
+        ],
+        [
+          "מִשְׁפָּט … מִשְׁפַּט",
+          "mišpāṭ … mišpaṭ",
+          "公平、法則、案件",
+          "耶 5:1、4–5、28",
+          "陽性單數名詞。開頭獨立使用，說人實行公正。後幾處接着別的名詞，用附屬形。接着神，指神所定的規範。末了接着窮人，說到該為他們審理的案件。知道神的法則這回事，可以到誰面前去查問？[1][4][5][14][19][20][28]"
+        ],
+        [
+          "וַתַּעַבְדוּ … תַּעַבְדוּ",
+          "wattaʿaḇḏû … taʿaḇḏû",
+          "你們事奉了……你們將服事",
+          "耶 5:19",
+          "都是 עבד（ʿḇd）的基本式（Qal）第二人稱陽性複數。先用敘事未完成式回顧已經做的，後用未完成式說將來。前一次指敬奉，後一次指服役。兩次換了對象，也換了腳下的土地。[1][4][5][25][26]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜耶利米書 5，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/2625/JER.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本・繁體｜耶利米書 5，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/312/JER.5.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 5，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/40/JER.5.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible・WLC，Jer.xml｜耶 5，希伯來正文、分節及詞形標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible・Morphology Codes｜詞類、詞幹、詞形、人稱、性數與詞尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible・Jeremiah 5 附譯註｜1、7、12–14、22、26、28、31 節，受話者、難句與海浪的雙關",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%205&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane・Cambridge Bible for Schools and Colleges，Jeremiah 5｜1–9、17、26–31 節，城中尋人、兒女、詭詐與案件",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/5.htm",
+          "學術註釋"
+        ],
+        [
+          "C. F. Keil・Keil and Delitzsch Biblical Commentary，Jeremiah 5｜1–7、10–19 節，所多瑪、假誓、吞吃與服事",
+          "https://biblehub.com/commentaries/kad/jeremiah/5.htm",
+          "學術註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art・Netting Birds, Tomb of Khnumhotep｜33.8.18，館藏資料、年代及圖像權利",
+          "https://www.metmuseum.org/art/collection/search/544550",
+          "博物館藏"
+        ],
+        [
+          "The Met・Collection API｜33.8.18，材質、署名、公有領域及原圖記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544550",
+          "館藏資料"
+        ],
+        [
+          "The Met・33.8.18｜實際採用的館方圖檔",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/33.8.18_EGDP012980.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met・Open Access｜公有領域作品圖像及 CC0 使用條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶 4:1–2、27，起誓及不毀滅淨盡",
+          "https://www.bible.com/zh-TW/bible/2625/JER.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:1，尋找、找到、行公平、求誠實及赦免她",
+          "https://biblehub.com/text/jeremiah/5-1.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:26，在我百姓中被找到",
+          "https://biblehub.com/text/jeremiah/5-26.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H4672 מצא，找到及被發現（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/4672.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:3，眼目所向的誠實",
+          "https://biblehub.com/text/jeremiah/5-3.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H530 אמונה，堅定、信實（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/530.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:5，神的法則",
+          "https://biblehub.com/text/jeremiah/5-5.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H4941 משפט，公正、規例和案件（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/4941.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:7，赦免你及女性單數詞尾",
+          "https://biblehub.com/text/jeremiah/5-7.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:12，否定詞連代詞",
+          "https://biblehub.com/text/jeremiah/5-12.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:14，你們說和你的口",
+          "https://biblehub.com/text/jeremiah/5-14.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:17，吃的動詞單複數轉換",
+          "https://biblehub.com/text/jeremiah/5-17.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:19，兩次事奉及其對象",
+          "https://biblehub.com/text/jeremiah/5-19.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H5647 עבד，工作、服事、敬奉（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/5647.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:22，海與波浪越界的單複數",
+          "https://biblehub.com/text/jeremiah/5-22.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:28，越過、孤兒的案件及貧窮人的公道",
+          "https://biblehub.com/text/jeremiah/5-28.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H5674 עבר，經過、越過及耶 5:28 溢出的引申義（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/5674.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 5:31，他們的手",
+          "https://biblehub.com/text/jeremiah/5-31.htm",
+          "原文語法"
+        ],
+        [
+          "和合本修訂版・神版｜創 18:19、23–33，亞伯拉罕代求的起點與終點",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 24:17–22，審斷與收割如何顧念孤兒",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜番 1:9、12，巡查耶路撒冷與充滿詭詐的房屋",
+          "https://www.bible.com/zh-TW/bible/2625/ZEP.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶 3:1、6–10、20，婚姻與背信的比喻",
+          "https://www.bible.com/zh-TW/bible/2625/JER.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "5:1",
+          "question": "一句「有人」，要走多遠才找到？",
+          "phrases": [
+            "能找到**一個**施行公正、追求誠信的人",
+            "看是否**有人**行公平、求誠實",
+            "能找到**一個**行正義、求誠實的人"
+          ],
+          "explanation": "原文先說若找得到一個人，才說這人做甚麼。中標和新譯本讓我們在句中停在「一個」，和修把條件合起來。去找的地方遍及整座城，答允赦免的也是整座城。[1][2][3][6][14]"
+        },
+        {
+          "ref": "5:3",
+          "question": "眼目在找人身上的甚麼？",
+          "phrases": [
+            "你的眼目不是在尋找**誠信**嗎",
+            "你的眼目不是在尋找**誠實**嗎",
+            "你的眼目不是要看**誠實的事**嗎"
+          ],
+          "explanation": "第 1 節所求、第 3 節神眼目所向，都是 אֱמוּנָה（ʾĕmûnâ，信實）。中標兩處用「誠信」，新譯本在這裏加上「事」。夾在中間那句假誓，正好讓人看見甚麼叫不可信。[1][2][3][4][14][17][18]"
+        },
+        {
+          "ref": "5:7",
+          "question": "他們在娼妓家裏做甚麼？",
+          "phrases": [
+            "**群聚**在妓女的家中",
+            "**居住**在娼妓家裏",
+            "**一起擠**在妓院裡"
+          ],
+          "explanation": "和修旁註交代正文跟從希臘古譯，又列出「割劃自己」和另一種聚集的讀法。中標和新譯本取聚集之意。這個動詞很難確定，三譯卻都保留上半句的對照。上主使人飽足，人怎樣回應？[1][2][3][6][21]"
+        },
+        {
+          "ref": "5:12",
+          "question": "究竟不相信誰，還是不相信甚麼事會發生？",
+          "phrases": [
+            "**這**不會發生",
+            "**他**不會的",
+            "**他**不會作甚麼"
+          ],
+          "explanation": "希伯來文只有否定詞和一個代詞，沒有寫出動作。中標指向事情，另兩譯指向上主。三譯都接着寫出他們否認的事，刀劍和饑荒不會臨到自己。[1][2][3][6][22]"
+        },
+        {
+          "ref": "5:14",
+          "question": "「他們」和「你」，哪一個跟旁註有關？",
+          "phrases": [
+            "因為**他們**說了這話",
+            "因為**他們**說這話",
+            "因**他們**說了這話"
+          ],
+          "explanation": "三譯正文都分清說這話的百姓和受託的先知。中標旁註指出前者原作「你們」。按現存希伯來文直讀，上主可以先對着眾人說「你們」，隨即轉向一人說「你口中」。也有人認為前一處是抄寫之誤。[1][2][3][4][6][23]"
+        },
+        {
+          "ref": "5:17",
+          "question": "兒女是吃的人，還是被吞噬的人？",
+          "phrases": [
+            "吞噬**你的兒子和女兒**",
+            "是**你兒女該吃的**",
+            "吞滅**你的兒女**"
+          ],
+          "explanation": "「吃」的動詞在兒女之前忽然轉成複數。和修讓兒女作主語，他們的口糧被奪去。中標和新譯本沿着前後的列舉，讓敵軍吞噬兒女，和修旁註也列出希臘古譯的相近讀法。後一讀法可指戰禍奪去性命，不宜把它當作食人的報道。[1][2][3][4][7][8][24]"
+        },
+        {
+          "ref": "5:26",
+          "question": "誰給找到了？",
+          "phrases": [
+            "在我的子民中**有**惡人",
+            "在我百姓當中**有**惡人",
+            "在我的子民中**發現了**惡人"
+          ],
+          "explanation": "「有」讓我們看清惡人就在神的百姓當中。「發現了」還能聽見開頭那句「能找到」的回音。讀完下半節，更叫人吃驚的是這些人自己也在等人。[1][2][3][14][15][16]"
+        },
+        {
+          "ref": "5:28",
+          "question": "貧窮人缺了甚麼？",
+          "phrases": [
+            "不為窮人**審理案件**",
+            "不為貧窮人**辯護**",
+            "不為窮人**伸冤**"
+          ],
+          "explanation": "和修、新譯本寫出窮人沒有得到的幫助。中標用「審理案件」，較容易看見原文的名詞「案件」和動詞「審理」出自同一字根。第 1 節說的公平就在這裏受考驗。[1][2][3][4][14][20][28]"
+        }
+      ],
+      "passage": "耶利米書 5",
+      "focus": [
+        "5:1",
+        "5:3",
+        "5:7",
+        "5:12",
+        "5:14",
+        "5:17",
+        "5:26",
+        "5:28"
+      ],
+      "images": [
+        [
+          "jeremiah-birdnet.jpg",
+          "摹畫左方一大一小兩人手握繩索，右方網內擠滿各色雀鳥，有的伸頸，有的展翅。",
+          "Nina de Garis Davies 紙本彩繪摹本《捕鳥》｜原畫出自埃及貝尼哈桑 Khnumhotep 墓，約主前 1897–1878 年",
+          "The Metropolitan Museum of Art, New York · Rogers Fund, 1933 · 33.8.18 · Public Domain · CC0",
+          "https://www.metmuseum.org/art/collection/search/544550",
+          "先沿着左邊伸出的繩索往右看，鳥都聚在哪裏？再讀第 26 節末，看看耶利米用哪一個字換掉了鳥。到了第 27 節，鏡頭轉向屋內，籠裏的鳥又用來形容甚麼？這是後人摹繪的埃及墓畫，可以幫助我們想像群鳥落網，不能據此還原猶大的捕鳥器具，更不能把畫中的網當作下一節的籠子。[1][9][10][11][12]"
+        ]
+      ],
+      "devotionalLength": 286,
+      "themes": [
+        "誠實與誓言",
+        "公平審理",
+        "受造秩序"
+      ],
+      "history": [
+        "收割與網羅。The Met 33.8.18 摹繪埃及墓中捕鳥。"
+      ],
+      "arguments": [
+        "找一個人至發現惡人，窮人與大人物同受檢視。",
+        "重問兩次之前受害者不同。"
+      ],
+      "connections": [
+        "60 所多瑪、340 收割、823 滿屋、850 誓言，852、854 法則。"
+      ],
+      "debates": [
+        "17 單複數、31 手的指向，28 越界或過甚。"
+      ],
+      "applications": [
+        "學費津助欠缺一般糧單，查明可行的核實途徑。"
+      ],
+      "studyFocus": "5:22、28 עבר，海浪不能越過，人卻越過；不替孤兒審案也能越界。",
+      "meditation": "3 可信的保證，28 誰仍在等公平處理？",
+      "faith": "敬畏主與公平待人不可拆開，不用貧窮判斷誰必然無知。",
+      "range": "5"
+    },
+    "10838": {
+      "id": 10838,
+      "book": "耶利米書",
+      "day": 852,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הַקְשִׁיבוּ … לֹא נַקְשִׁיב",
+          "haqšîḇû … lōʾ naqšîḇ",
+          "要留心聽……我們不聽",
+          "耶 6:17",
+          "兩次都是 קשב（qšb，留心）的使役式（Hiphil）。先是第二人稱陽性複數命令式，後是第一人稱複數未完成式加否定詞。聽眾幾乎把吩咐原話送回去，只添上一個「不」。第 10 節說不能聽，到這裏聽見他們親口拒絕。[1][4][5][16][21][22]"
+        ],
+        [
+          "יַחֲזִיקוּ … הֶחֱזִיקַתְנוּ",
+          "yaḥăzîqû … heḥĕzîqaṯnû",
+          "他們握緊……它抓住了我們",
+          "耶 6:23–24",
+          "兩次都是 חזק（ḥzq）的使役式（Hiphil）。先是未完成式第三人稱陽性複數，再是完成式第三人稱陰性單數，帶「我們」的受詞詞尾。敵人手握武器，百姓的手卻發軟。隔了一句，也有東西牢牢抓住他們，就是痛苦。[1][4][5][26][27][28]"
+        ],
+        [
+          "וַיִּמְאֲסוּ … נִמְאָס … מָאַס",
+          "wayyimʾăsû … nimʾās … māʾas",
+          "他們厭棄……被棄的……他拋棄了",
+          "耶 6:19、30",
+          "動詞 מאס（mʾs，拒棄）。先是基本式（Qal）敘事未完成式第三人稱陽性複數。再是 Niphal 陽性單數分詞，修飾銀子。最後是基本式完成式第三人稱陽性單數。百姓厭棄律法，銀子被棄，是誰作最後的判斷？下半句才點出耶和華。[1][4][5][23][33][34]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜耶利米書 6，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/2625/JER.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本・繁體｜耶利米書 6，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/312/JER.6.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 6，全章及隨文註記",
+          "https://www.bible.com/zh-TW/bible/40/JER.6.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible・WLC，Jer.xml｜耶 6，希伯來正文、分節及詞形標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible・Morphology Codes｜詞類、詞幹、詞形、人稱、性數與詞尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible・Jeremiah 6 附譯註｜1、7、11、16、19–20、24、27、29 節，逃難方向、受話者及試金難句",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%206&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane・Cambridge Bible for Schools and Colleges，Jeremiah 6｜1–6、13–17、27–30 節，攻城的時間、警告及冶煉",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/6.htm",
+          "學術註釋"
+        ],
+        [
+          "C. F. Keil・Keil and Delitzsch Biblical Commentary，Jeremiah 6｜10–15 節，傷勢、宣告平安與不知羞恥",
+          "https://biblehub.com/commentaries/kad/jeremiah/6.htm",
+          "學術註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art・Bowl｜69.24.13，館藏資料、年代及圖像權利",
+          "https://www.metmuseum.org/art/collection/search/325970",
+          "博物館藏"
+        ],
+        [
+          "The Met・Collection API｜69.24.13，材質、署名、公有領域及原圖記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/325970",
+          "館藏資料"
+        ],
+        [
+          "The Met・69.24.13｜實際採用的館方圖檔",
+          "https://images.metmuseum.org/CRDImages/an/web-large/ME69_24_13.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met・Open Access｜公有領域作品圖像及 CC0 使用條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶 5:21、26–31，拒聽、欺壓、先知與祭司",
+          "https://www.bible.com/zh-TW/bible/2625/JER.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶 4:4–6、10，心受割禮、逃往錫安及平安的疑問",
+          "https://www.bible.com/zh-TW/bible/2625/JER.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:1，地名與吹號、大毀滅",
+          "https://biblehub.com/text/jeremiah/6-1.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:10，未受割禮的耳與不能留心聽",
+          "https://biblehub.com/text/jeremiah/6-10.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:14，損傷與三個平安",
+          "https://biblehub.com/text/jeremiah/6-14.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H7965 שלום，完好、安康、平安（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/7965.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:16，道路、尋問、走及拒絕",
+          "https://biblehub.com/text/jeremiah/6-16.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H1870 דרך，道路與行事方式（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/1870.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:17，命令、角聲及回應",
+          "https://biblehub.com/text/jeremiah/6-17.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H7181 קשב，留心聽（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/7181.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:19，地當聽，百姓不肯留意及厭棄",
+          "https://biblehub.com/text/jeremiah/6-19.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:20，菖蒲與美好",
+          "https://biblehub.com/text/jeremiah/6-20.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H2896 טוב，好、美善（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/2896.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:23，執弓槍與敵軍聲音",
+          "https://biblehub.com/text/jeremiah/6-23.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:24，聽到消息及被痛苦抓住",
+          "https://biblehub.com/text/jeremiah/6-24.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H2388 חזק，抓緊及被痛苦抓住的比喻（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/2388.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:25，田野、道路及禁止前往",
+          "https://biblehub.com/text/jeremiah/6-25.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:27，試驗、堡壘與他們的道路",
+          "https://biblehub.com/text/jeremiah/6-27.htm",
+          "原文語法"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:29，冶煉動詞和獨立不定詞並用",
+          "https://biblehub.com/text/jeremiah/6-29.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H6884 צרף，提煉、試驗（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/6884.htm",
+          "原文詞典"
+        ],
+        [
+          "Bible Hub・希伯來文逐詞分析｜耶 6:30，被棄的銀子及拋棄者",
+          "https://biblehub.com/text/jeremiah/6-30.htm",
+          "原文語法"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H3988 מאס，拒絕、被棄（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/3988.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 1:15–17、21–26，銀渣、官長與煉淨",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 95:7–11，聽、道路、安息",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.95.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "The Met・Ingot｜69.24.11，出土時所在的碗及同藏的銀件",
+          "https://www.metmuseum.org/art/collection/search/325968",
+          "博物館藏"
+        ],
+        [
+          "Brown、Driver、Briggs・希伯來文詞典｜H8085 שמע，聽到、聽從（Bible Hub 所載詞條）",
+          "https://biblehub.com/hebrew/8085.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜耶 1:18，先知被設立為堅城",
+          "https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "6:1",
+          "question": "除了角聲，遠處還能看見甚麼？",
+          "phrases": [
+            "升起**烽火**",
+            "升**信號**",
+            "升**烽火**"
+          ],
+          "explanation": "和修把警報的方式留得較寬，中標和新譯本讓人看見烽火。原文「提哥亞」與「吹」的讀音接近，「升起」和「信號」也有聲音的呼應。連着兩次發出警報，聽見和看見的人都要趕緊逃難。[1][2][3][6][15]"
+        },
+        {
+          "ref": "6:10",
+          "question": "這些耳朵怎樣了？",
+          "phrases": [
+            "不能**傾聽**",
+            "不能**聽見**",
+            "不能**聽聞**"
+          ],
+          "explanation": "中標的「傾聽」容易使人聯想下半節他們的態度。同一動詞在第 17 節三譯都用「留心聽」。到了第 24 節，他們明明還能聽見消息。這裏說的困難跟他們怎樣看神的話有關。[1][2][3][16][21][22][27]"
+        },
+        {
+          "ref": "6:14",
+          "question": "醫治出了甚麼問題？",
+          "phrases": [
+            "**輕率地**醫治我子民的創傷",
+            "**輕忽地**醫治我百姓的損傷",
+            "**草率地**醫治我子民的損傷"
+          ],
+          "explanation": "三譯都保留醫治的動作，又指出做得太輕率。聽第 1 節的「大毀滅」，再看這裏的「損傷」，原文竟用同一個名詞。起初已說明有多嚴重，到了他們口中卻只聽見平安。[1][2][3][4][8][15][17]"
+        },
+        {
+          "ref": "6:16",
+          "question": "路口有沒有一個問題要先問？",
+          "phrases": [
+            "看哪一條是**美善的道路**",
+            "哪裏是**完善的道路**",
+            "看哪一條是**美善的路**"
+          ],
+          "explanation": "三譯都保留「哪」字。尋問古老的路徑，還要辨別哪一條好。若以為沿用多年的一切都值得照做，第 19 節提醒人要留心上主說過的話。[1][2][3][6][19][20][23]"
+        },
+        {
+          "ref": "6:20",
+          "question": "甚麼東西也稱得上「美好」？",
+          "phrases": [
+            "遙遠之地**美好的菖蒲**",
+            "遠方出的**香菖蒲**",
+            "遠地出的**菖蒲**"
+          ],
+          "explanation": "中標保留原文的「好」，和修說出香氣，新譯本只點出物品。第 16 節那條「美善的路」和這裏的菖蒲都用 הַטּוֹב（haṭṭôḇ）。他們肯送來好東西，卻不肯走上好路。[1][2][3][4][19][24][25]"
+        },
+        {
+          "ref": "6:24",
+          "question": "人直接聽到軍隊的聲音了嗎？",
+          "phrases": [
+            "我們聽見**這風聲**",
+            "我們聽見**這樣的風聲**",
+            "我們聽到**有關他們的消息**"
+          ],
+          "explanation": "接在海浪般的聲響後面，「風聲」容易叫人想到耳邊的聲音。新譯本譯明是消息。光是聽聞敵軍的事，城裏的人就已經手軟，毋須假定兵馬已到了眼前。[1][2][3][6][26][27]"
+        },
+        {
+          "ref": "6:27",
+          "question": "先知要試驗甚麼？",
+          "phrases": [
+            "察驗他們的**道路**",
+            "考驗他們的**行為**",
+            "鑒別他們的**行徑**"
+          ],
+          "explanation": "中標讓人認出第 16 節的「路」，和修和新譯本譯出它在這裏的意思。即使上半節的職分有不同讀法，下半節清楚交代了他要查明百姓究竟怎樣行事。[1][2][3][6][19][20][30]"
+        },
+        {
+          "ref": "6:30",
+          "question": "銀子的新名字，哪一部分最重要？",
+          "phrases": [
+            "被厭棄的**銀渣**",
+            "被拋棄的**銀子**",
+            "被棄的**銀渣**"
+          ],
+          "explanation": "原文是「銀」，和修照字面譯。另兩譯用「銀渣」寫出試驗失敗的結果。三譯都把「棄」字說了兩次，後半節才讓人明白為甚麼人要這樣稱呼他們。[1][2][3][4][33][34]"
+        }
+      ],
+      "passage": "耶利米書 6",
+      "focus": [
+        "6:1",
+        "6:10",
+        "6:14",
+        "6:16",
+        "6:20",
+        "6:24",
+        "6:27",
+        "6:30"
+      ],
+      "images": [
+        [
+          "jeremiah-silver-bowl.jpg",
+          "一隻淺碗破成許多片，左邊的大塊仍有弧形邊沿，右邊排列着大小不同的碎片。",
+          "青銅淺碗殘件｜伊朗西部 Tepe Nush-i Jan，約主前七至六世紀",
+          "The Metropolitan Museum of Art, New York · Purchase, H. Dunscombe Colt Gift, 1969 · 69.24.13 · Public Domain · CC0",
+          "https://www.metmuseum.org/art/collection/search/325970",
+          "第 746 日看過一條銀錠，今天看看盛着它的碗。館方記錄，出土時碗內有 231 件銀器和銀料，包括首飾、銀錠和碎銀，碎銀也可按重量支付。照片中散開的卻是碗的碎片。這個分別提醒我們，不能單看一件東西破碎就叫它廢物。第 29、30 節說銀子被棄，給了甚麼原因？這隻伊朗的碗並非經文裏的煉銀工具。[1][9][10][11][12][37]"
+        ]
+      ],
+      "devotionalLength": 277,
+      "themes": [
+        "平安與醫治",
+        "道路與聆聽",
+        "煉銀"
+      ],
+      "history": [
+        "圍城命令與冶煉。The Met 69.24.13 青銅碗殘件和銀藏，不作坩堝。"
+      ],
+      "arguments": [
+        "入城變出城，角聲轉為風聲。",
+        "不聽者後來聽見，厭棄者被棄。"
+      ],
+      "connections": [
+        "292 安息、746 銀錠、847 堅城、850–851 的平安與誓言，854 再問。"
+      ],
+      "debates": [
+        "14 旁註、25 寫讀、27 測試或城防，29–30 試煉結局。"
+      ],
+      "applications": [
+        "喪禮過後，尊重仍然悲傷的人。"
+      ],
+      "studyFocus": "6:16–17、24–27 走、聽、聽、走，說話者和道路怎樣改變？",
+      "meditation": "7、14 誰仍在痛？16–17 已知哪條路卻未走？",
+      "faith": "不以平安抹掉傷痛，也不拿棄銀的判語宣告人的末路。",
+      "range": "6"
     }
   },
   "canonical": {
