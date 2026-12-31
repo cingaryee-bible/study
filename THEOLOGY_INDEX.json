@@ -270115,6 +270115,705 @@
       "meditation": "4、11 成全美，13、27 人在清單哪裏。",
       "faith": "正視人口買賣，不把沉沒歸咎於工人或把猶大未載的交易當作控罪。",
       "range": "27"
+    },
+    "10933": {
+      "id": 10933,
+      "book": "以西結書",
+      "day": 947,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אָדָם",
+          "ʾādām",
+          "人",
+          "結 28:2、9",
+          "第 2 節開頭，神稱先知為「人子」，其中便有這個字。同節再說「你卻不過是人」，說話的使者和受話的王都在人的位置上。這裏用作普通名詞，未指名那位住過伊甸園的亞當。[2][4][11]"
+        ],
+        [
+          "הִבָּרַאֲךָ",
+          "hibbāraʾăḵā",
+          "你受造",
+          "結 28:13、15",
+          "第 13 節這個被動形式接在「在那日」後，第 15 節同一動詞換了詞尾的讀音，接在「從那日」後。一處說預備好的東西，另一處回望一段有起點的日子。[2][4][12]"
+        ],
+        [
+          "חָמָס",
+          "ḥāmās",
+          "強暴、侵害",
+          "結 28:16",
+          "這個名詞可指暴行或對人的侵害。讀到第 18 節貿易不公，就知道先知在談能傷害別人的事。至於商人用了甚麼手段，哀歌沒逐件交代。[2][3][4][13]"
+        ],
+        [
+          "יָשַׁב",
+          "yāšaḇ",
+          "坐、居住",
+          "結 28:2、25–26",
+          "第 2 節第一人稱單數，王宣稱自己已經坐下。末兩節三次用第三人稱複數，說一群人將會住下來。前後都要看地點和主語才知道怎樣譯。[2][4][14]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 28",
+          "https://www.bible.com/zh-TW/bible/312/EZK.28.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 28",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 28",
+          "https://www.bible.com/zh-TW/bible/40/EZK.28.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 28，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 28:1–26，君王自述、伊甸及第 14、16 節古譯",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/28.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），28:1–26，哀歌的誇述、受造者與西頓",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Openwork furniture plaque with sphinx striding through a floral landscape，64.37.2，文物與照片",
+          "https://www.metmuseum.org/art/collection/search/325661",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 325661，授權與影像資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/325661",
+          "圖像資料"
+        ],
+        [
+          "The Met｜公有領域館藏，Open Access 及 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 27，3、4、25–27、36，商船、海中及結語",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אדם，人（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/120.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ברא，受造（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/1254.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חמס，暴力與不義（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2555.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ישב，坐與居住（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3427.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 14，14、20，三個義人",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Reuven Chaim Klein｜Identifying the Daniel Character in Ezekiel，Jewish Bible Quarterly 46.4，頁 231–236、註 22，智慧、名字及身分爭議",
+          "https://jbqnew.jewishbible.org/assets/Uploads/464/jbq_464_kleindaniel.pdf",
+          "猶太研究"
+        ],
+        [
+          "和合本修訂版・神版｜創 3:5、22–24，伊甸園與基路伯",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 14:4、12–16，嘲諷巴比倫王",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.14.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חלל，污損及褻瀆（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2490.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "28:2",
+          "question": "王將自己的座位放在哪裏？",
+          "phrases": [
+            "坐在**神的座位**上",
+            "坐**諸神之位**",
+            "坐在**神的寶座**上"
+          ],
+          "explanation": "原文在「座位」後面形容神的字，形式上是複數，也可用來指獨一的神。和修讀出眾神的形象，標準譯與新譯集中在王想居神的位置。無論怎樣理解他的想像，回答都用單數的「人」拆穿他的話。[1][2][3][4][5][11]"
+        },
+        {
+          "ref": "28:3",
+          "question": "哪一譯讓人一聽就明白先知的語氣？",
+          "phrases": [
+            "你**自以為**比但以理還有智慧",
+            "你**比但以理更有智慧**",
+            "你**比但以理更有智慧**！"
+          ],
+          "explanation": "標準譯註明「自以為」是補上的。照原句讀，像是稱讚，讀到第 9 節的反問才聽出諷刺。這樣也保留第 4 節的事實，他確有經商的本領。[1][2][3][4][6]"
+        },
+        {
+          "ref": "28:13",
+          "question": "黃金用在哪裏？",
+          "phrases": [
+            "**衣襟和花邊**，是金線的工藝",
+            "你的寶石有**黃金的底座**",
+            "**寶石座**是用金製造的"
+          ],
+          "explanation": "末段兩個名詞難解。看前文的裝飾，可以想到縫在衣上的金線或固定寶石的金座。標準譯和和修旁註還提出樂器的讀法。別用這兩個難詞替王加上一個樂師職位。[1][2][3][4][5]"
+        },
+        {
+          "ref": "28:16",
+          "question": "貿易興盛之中，甚麼同時增加？",
+          "phrases": [
+            "充滿了**惡行**",
+            "**暴力**充斥其中",
+            "充滿了**強暴的事**"
+          ],
+          "explanation": "標準譯說得較廣。和修與新譯叫人留意受損的一方。第 18 節進一步把對人的侵害和褻瀆聖所連在一起。[1][2][3][4][13]"
+        },
+        {
+          "ref": "28:24",
+          "question": "荊棘從哪裏來？",
+          "phrases": [
+            "**侮慢**以色列家的人",
+            "**恨惡**以色列家的人",
+            "**恨惡**以色列家的人"
+          ],
+          "explanation": "標準譯將敵意具體說成輕看人。記住這個稱呼，第 26 節還會遇見。當荊棘終於不能再傷人，栽種才重新成為日常生活的一部分。[1][2][3][4]"
+        }
+      ],
+      "passage": "以西結書 28",
+      "focus": [
+        "28:2",
+        "28:3",
+        "28:13",
+        "28:16",
+        "28:24"
+      ],
+      "images": [
+        [
+          "ezekiel-ivorywing.jpg",
+          "鏤空的象牙殘片留下一隻向左上方揚起的翅膀，翎毛逐排刻出，下方還有獸足。",
+          "家具象牙飾片殘件｜尼姆魯德出土，新亞述時期，約主前九至八世紀",
+          "The Met · 64.37.2 · Rogers Fund, 1964 · CC0",
+          "https://www.metmuseum.org/art/collection/search/325661",
+          "館方將殘件辨認為有翼的人面獅身像。看一看翅膀如何從獸身伸展，再想想第 14 節如何讓人意會守護的姿態。經文沒有畫出基路伯的樣貌，這件飾片也不能替它補上一幅肖像。[2][5][7][8][9]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "君王與受造",
+        "智慧與不義",
+        "聖潔與安居"
+      ],
+      "history": [
+        "腓尼基兩海港，古代王權與自稱神明有別於實際崇拜。"
+      ],
+      "arguments": [
+        "海心坐下與海心死去。",
+        "指定、擺下、賜給，同一動詞指向安居。"
+      ],
+      "connections": [
+        "結 14、27，創 3、賽 14。"
+      ],
+      "debates": [
+        "但以理身分、13 金工、14 基路伯古譯、撒但墮落之後讀。"
+      ],
+      "applications": [
+        "保管鎖匙與人能否使用。"
+      ],
+      "studyFocus": "14、17、25 三次給予怎樣回答王起初說的話？",
+      "meditation": "28:4–5、17 智慧與榮美，25–26 等候安居。",
+      "faith": "承認神所賜尊榮，分辨先知譬喻與後世靈界詮釋。",
+      "range": "28"
+    },
+    "10934": {
+      "id": 10934,
+      "book": "以西結書",
+      "day": 948,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "תַּנִּים",
+          "tannîm",
+          "巨獸、海怪",
+          "結 29:3",
+          "經文的字尾像複數，跟着的「大」和「躺臥」都是陽性單數。詞典把這個寫法列在 tannîn 之下。從鈎住腮頰、身有鱗甲，可以想起尼羅河的鱷魚，詞本身卻不限定動物的品種。[2][4][6][14]"
+        ],
+        [
+          "כָּתֵף",
+          "kātēp̄",
+          "肩頭",
+          "結 29:7、18",
+          "兩處都有「每個肩頭」的意思。第 7 節由手掌突然跳到肩頭，有人提議改讀手掌。三個中譯都保留希伯來正文的肩，讀者也就能聽出下文另一個受傷的地方。[1][2][3][4][15]"
+        ],
+        [
+          "קֶרֶן",
+          "qeren",
+          "角",
+          "結 29:21",
+          "神要使一隻角長出來。角可以代表力量，單數也使人想到一位有力的領袖。這裏沒有名字，得力的對象是以色列家。[1][2][3][4][5][16]"
+        ],
+        [
+          "שָׁבַר",
+          "šāḇar",
+          "折斷",
+          "結 29:7，30:21–22",
+          "先說葦杖被折斷，到法老的手臂時，動詞換成主動，說話的神親自折斷。讀這兩幅畫時，可以聽到同一個字裏施力者的變化。[2][4][11][17]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 29",
+          "https://www.bible.com/zh-TW/bible/312/EZK.29.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 29",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 29",
+          "https://www.bible.com/zh-TW/bible/40/EZK.29.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 29–30，按底本節號，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 29:1–21，葦杖、腰背異讀及角",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/29.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），29:1–30:26，四段年代與埃及戰事，對照 Chisholm",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Crocodile figure，15.3.1100，文物與照片",
+          "https://www.metmuseum.org/art/collection/search/551967",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 551967，授權與影像資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/551967",
+          "圖像資料"
+        ],
+        [
+          "The Met｜公有領域館藏，Open Access 及 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "中文標準譯本｜以西結書 30",
+          "https://www.bible.com/zh-TW/bible/312/EZK.30.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 30",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 30",
+          "https://www.bible.com/zh-TW/bible/40/EZK.30.CNV",
+          "繁體經文"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 30:1–26，密奪、古實及折斷的膀臂",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/30.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תנין，巨獸（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/8577.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כתף，肩膀及 29:7 的校勘（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3802.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קרן，角（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7161.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שבר，折斷（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7665.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 26，7、12，推羅的擄物",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Robert B. Chisholm Jr.｜When Prophecy Appears to Fail, Check Your Hermeneutic，JETS 53/3（2010），570–572 頁及註 23，推羅與埃及",
+          "https://etsjets.org/wp-content/uploads/2010/10/files_JETS-PDFs_53_53-3_Chisholm_JETS_53-3_pp_561-577.pdf#page=10",
+          "福音派研究"
+        ],
+        [
+          "和合本修訂版・神版｜耶 37:5–8，撤離的迦勒底軍隊",
+          "https://www.bible.com/zh-TW/bible/2625/JER.37.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 36:4–7，亞述使者的葦杖",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.36.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 28，25–26，分散與招聚",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "29:3",
+          "question": "法老怎樣宣稱自己和河的關係？",
+          "phrases": [
+            "是我自己**修築**的",
+            "是我**為自己造**的",
+            "是我自己**造**的"
+          ],
+          "explanation": "修築令人想到水道工程，和修讀出一個「為自己」。到第 9 節，指控又響起一次，關鍵在法老把整條河的所有權和造成它的功勞一併歸給自己。[1][2][3][4][6]"
+        },
+        {
+          "ref": "29:7",
+          "question": "斷杖的人站得穩嗎？",
+          "phrases": [
+            "**閃了**他們所有人的腰",
+            "**閃了**他們的腰",
+            "**扭傷了**他們的腰"
+          ],
+          "explanation": "三譯都按前半節受傷的意思讀下去。和修註明跟從古譯，希伯來正文卻近於「穩住」。Davidson 提出調換兩個輔音使它成為搖晃的意思，這是校勘建議。[1][2][3][4][5]"
+        },
+        {
+          "ref": "29:21",
+          "question": "以色列得到的力量有甚麼形狀？",
+          "phrases": [
+            "有一個**犄角長出來**",
+            "使以色列家**壯大**",
+            "以色列家的**角生出來**"
+          ],
+          "explanation": "和修把原來的形象放在註腳。角漸漸生長，人的口重新打開。先知和百姓都領受了從前所沒有的能力。[1][2][3][4][16]"
+        },
+        {
+          "ref": "30:3",
+          "question": "「列國的時候」怎會帶着威脅？",
+          "phrases": [
+            "列國**受審判**的時候",
+            "列國**受罰**之期",
+            "列國**受罰**的時候"
+          ],
+          "explanation": "標準譯和和修都註明這個動作是補出的。拿走它試讀，前有哭號，後有刀劍，讀者仍聽得出這一日為何可怕。[4][10][11][12]"
+        },
+        {
+          "ref": "30:10",
+          "question": "神藉巴比倫除掉甚麼？",
+          "phrases": [
+            "埃及的**大軍**",
+            "埃及的**軍隊**",
+            "埃及的**財富**"
+          ],
+          "explanation": "這名詞可指大群人，也可指豐厚的資財。上文有財富被奪，下文有軍兵拔刀，兩種理解都能在本段找到線索。[4][10][11][12][13]"
+        }
+      ],
+      "passage": "以西結書 29–30",
+      "focus": [
+        "29:3",
+        "29:7",
+        "29:21",
+        "30:3",
+        "30:10"
+      ],
+      "images": [
+        [
+          "ezekiel-crocodile.jpg",
+          "一條長尾、四足的棕色小鱷魚伏在長方形木板上，闊嘴伸過板邊。",
+          "木雕鱷魚｜埃及利什特北，約主前 1300–1080 年",
+          "The Met · 15.3.1100 · Rogers Fund, 1915 · CC0",
+          "https://www.metmuseum.org/art/collection/search/551967",
+          "從上往下看，尾巴幾乎佔了這動物一半的長度。想像要從水裏拉出這樣的身軀，還有許多魚緊緊貼着它。鱷魚是了解第 3 節的一個可能，這件早期木雕也沒有標明所指是哪位法老。[2][6][7][8][9]"
+        ]
+      ],
+      "devotionalLength": 251,
+      "themes": [
+        "埃及與倚靠",
+        "列國的日子",
+        "歷史與預言"
+      ],
+      "history": [
+        "主前六世紀埃及援軍、推羅圍城與入侵埃及的證據界限。"
+      ],
+      "arguments": [
+        "海怪與黏着的魚，葦杖與握杖的手。",
+        "法老落刀，巴比倫接刀。"
+      ],
+      "connections": [
+        "結 26、28，耶 37、賽 36。"
+      ],
+      "debates": [
+        "29:7 腰異讀、四十年荒涼與戰果，30:10 軍隊或財富。"
+      ],
+      "applications": [
+        "出院照護的承諾與交接。"
+      ],
+      "studyFocus": "兩副受傷的肩頭為何跨過相隔多年的預言？",
+      "meditation": "29:6–7、16 分清責任，30:21–25 重估能力。",
+      "faith": "神使用列國仍指其兇暴，區分信靠強權與接受照顧。",
+      "range": "29、30"
+    },
+    "10935": {
+      "id": 10935,
+      "book": "以西結書",
+      "day": 949,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "רוּם",
+          "rûm",
+          "高起、使升高",
+          "結 31:4、10",
+          "第 4 節以深水為主語，使樹長得高。第 10 節換了簡單的動詞形式，升高的是它的心。兩句放在一起，便能分辨樹所領受的和它後來怎樣看自己。[2][4][14]"
+        ],
+        [
+          "הִרְעַשְׁתִּי",
+          "hirʿaštî",
+          "我使之震動",
+          "結 31:16",
+          "第一人稱的使役形式。原文說神使列國震動，又說震動是因樹倒下的響聲而來。兩種說法可以同時成立。[2][4][15]"
+        ],
+        [
+          "שְׁאוֹל",
+          "šəʾôl",
+          "陰間",
+          "結 31:16，32:21",
+          "第 31 章在字尾加上表示方向的音節，描寫往陰間去。到了第 32 章，聲音從陰間裏傳來。這裏的哀歌借死者的居所描寫列強的結局，沒有交代死後世界的全貌。[2][4][11][16]"
+        ],
+        [
+          "נָחַם",
+          "nāḥam",
+          "得安慰",
+          "結 31:16，32:31",
+          "這兩處都用表示得安慰的形式。上一次是複數，許多樹得安慰。下一次是單數，法老一人得安慰。要看上下文，才知道甚麼事能安慰他們。[2][4][11][17]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 31",
+          "https://www.bible.com/zh-TW/bible/312/EZK.31.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 31",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 31",
+          "https://www.bible.com/zh-TW/bible/40/EZK.31.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 31–32，按底本節號，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 31:1–18，亞述或樹名、用水及墜下的樹木",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/31.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），31:1–32:32，與亞述對照、安慰和列國之墓",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Sarcophagus of Harsiese，68.23a, b，文物與照片",
+          "https://www.metmuseum.org/art/collection/search/552623",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 552623，授權與影像資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/552623",
+          "圖像資料"
+        ],
+        [
+          "The Met｜公有領域館藏，Open Access 及 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "中文標準譯本｜以西結書 32",
+          "https://www.bible.com/zh-TW/bible/312/EZK.32.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 32",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 32",
+          "https://www.bible.com/zh-TW/bible/40/EZK.32.CNV",
+          "繁體經文"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 32:1–32，日期、第 27 節否定及古譯",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/32.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רום，使升高與心高（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7311.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רעש，使震動（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7493.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שאול，陰間（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7585.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נחם，得安慰（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5162.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜但 4:10–15、20–22，樹和走獸",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 14:9–11、18–20，陰間迎接巴比倫王",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.14.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 29，3–5，離水的海怪",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "31:10",
+          "question": "神在談樹，還是對着它說話？",
+          "phrases": [
+            "因為**它樹身高大**",
+            "因**它高大**",
+            "因為**它樹身高大**"
+          ],
+          "explanation": "三譯都順着下文用第三人稱。和修的註腳提醒我們，希伯來文第一個動詞是「你高了」，跟着才說「它」。這個轉變使聽比喻的法老忽然身在其中。[1][2][3][4]"
+        },
+        {
+          "ref": "32:2",
+          "question": "兩頭猛獸是並列還是有轉折？",
+          "phrases": [
+            "你**自比**列國的少壯獅子",
+            "**卻像**海裏的海怪",
+            "**又像**海中的海怪"
+          ],
+          "explanation": "標準譯讀出君王對自己的比擬，和修留下轉折，新譯把兩個形象並排。下文沒有再寫獅子捕獵，反而寫海怪怎樣被捕。[4][10][11][12][13]"
+        },
+        {
+          "ref": "32:17",
+          "question": "最後一篇哀歌是哪一個月？",
+          "phrases": [
+            "第十二年**十二月**十五日",
+            "第十二年**某月**十五日",
+            "十二年**十二月**十五日"
+          ],
+          "explanation": "希伯來正文只說這個月，順接第 1 節便是十二月。和修留空，註腳又記古希臘譯本作正月。因此不宜從相隔多少天建立論證。[4][10][11][12]"
+        },
+        {
+          "ref": "32:27",
+          "question": "米設和土巴能和勇士同葬嗎？",
+          "phrases": [
+            "他們**不能**與古時那些倒斃的強者躺臥在一起",
+            "他們**不得**與那未受割禮仆倒的勇士躺在一起",
+            "他們**不都是**與那些沒有受割禮而倒斃的勇士一起長眠嗎？"
+          ],
+          "explanation": "新譯用反問，把否定讀出肯定的意思。和修和標準譯把這兩群人分開。接着第 28 節直接轉向法老，沒有給他另一個葬身之處。[4][10][11][12][13]"
+        }
+      ],
+      "passage": "以西結書 31–32",
+      "focus": [
+        "31:10",
+        "32:2",
+        "32:17",
+        "32:27"
+      ],
+      "images": [
+        [
+          "ezekiel-stonecoffin.jpg",
+          "黑白照片中長方形石棺有微拱的蓋，側面下方留有成排長方小格，上方可見殘存人形。",
+          "祭司哈爾西塞的石灰岩棺｜埃及，主前 664–525 年",
+          "The Met · 68.23a, b · Gift of Fanaollah Sobhani, 1968 · CC0",
+          "https://www.metmuseum.org/art/collection/search/552623",
+          "館方按銘文辨認墓主是埃及祭司哈爾西塞，又按古埃及人的來世信仰，解釋側面圖像有護送亡者的用意。這是私人石棺，不能用來推斷法老如何下葬。對照 32:21–23，先知筆下迎接埃及人的，究竟是誰？[7][8][9][11]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "亞述與埃及",
+        "死亡與羞辱",
+        "嫉妒與安慰"
+      ],
+      "history": [
+        "亞述強權與埃及葬俗圖像，避免將陰間哀歌當墓制。"
+      ],
+      "arguments": [
+        "繁枝與殘枝，鳥獸重現。",
+        "海怪攪水到河水澄清，歌聲仍在。"
+      ],
+      "connections": [
+        "結 29，但 4，賽 14。"
+      ],
+      "debates": [
+        "31:3 樹名或國名，10 人稱，32:17 月份，27 否定、古時與罪孽。"
+      ],
+      "applications": [
+        "放榜、同路的安慰與比較。"
+      ],
+      "studyFocus": "31:16、32:31 兩次地底安慰後怎樣記起活人？",
+      "meditation": "31:4–10 所受滋養，32:31–32 兩種感受。",
+      "faith": "容許真實失落，不以哀歌繪製死後地圖或鼓勵幸災樂禍。",
+      "range": "31、32"
     }
   },
   "canonical": {
