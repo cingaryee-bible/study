@@ -253579,6 +253579,303 @@
       "meditation": "剩下的器皿，阿們與應驗。",
       "faith": "辨明應許和願望，當時的服役並非任何強權的保證。",
       "range": "27、28"
+    },
+    "10866": {
+      "id": 10866,
+      "book": "耶利米書",
+      "day": 879,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְדִרְשׁוּ … וְהִתְפַּלְלוּ",
+          "wəḏiršû … wəhiṯpalləlû",
+          "要尋求……要禱告",
+          "耶 29:7",
+          "兩個複數命令式。第一個要人求這城的福祉，第二個明說為她向耶和華祈求。第 13 節再用 דרשׁ，這次在動詞後面加上「我」，要全心尋求的是神。[1][2][3][4][5][6][7]"
+        ],
+        [
+          "מַחֲשְׁבוֹת שָׁלוֹם",
+          "maḥăšəḇôṯ šālôm",
+          "平安的意念",
+          "耶 29:11",
+          "前一個名詞是複數連屬形，和本節前面「我所想的」用同一詞根。這些計劃指向甚麼？第 7 節三次出現的「平安」，也在這裏回答這個問題。[2][4][6][10][11]"
+        ],
+        [
+          "וּמְצָאתֶם … וְנִמְצֵאתִי",
+          "ûməṣāṯem … wənimṣēʾṯî",
+          "你們尋見……我被尋見",
+          "耶 29:13–14",
+          "מצא 先用基本式第二人稱複數，後用 Niphal 式第一人稱單數。人全心尋求，神容讓人尋見。讀第二句時，「我」已經從被尋找的對象變成說出應許的主語。[1][2][3][4][14][15][17]"
+        ],
+        [
+          "אֶפְקֹד … פֹקֵד",
+          "ʾep̄qōḏ … pōqēḏ",
+          "我要眷顧……我要追討",
+          "耶 29:10、32",
+          "同一動詞 פקד，先是第一人稱未完成式，後是陽性單數分詞。頭一處神臨到你們，成就所說的好話。最後一次神追究示瑪雅的責任，他竟不能看見神要為百姓做的好事。[1][2][3][4][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米書 29，全章",
+          "https://www.bible.com/zh-TW/bible/312/JER.29.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 29，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米書 29，全章",
+          "https://www.bible.com/zh-TW/bible/40/JER.29.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 29:4–14、19、28–32，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דָּרַשׁ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1875.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שָׁלוֹם 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7965.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פָּלַל 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6419.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חֲלוֹם 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2472.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חָלַם 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2492.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מַחֲשָׁבָה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4284.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חָשַׁב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2803.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אַחֲרִית 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/319.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תִּקְוָה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8615.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בָּקַשׁ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1245.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מָצָא 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4672.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פָּקַד 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6485.htm",
+          "原文詞典"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Stem Niphal，被動和其他用法",
+          "https://uhg.readthedocs.io/en/latest/stem_niphal.html",
+          "語法"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Stem Hiphil，使役式的用法",
+          "https://uhg.readthedocs.io/en/latest/stem_hiphil.html",
+          "語法"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 29，3、7–15、24–32 節，夢、年期、希臘譯本及書信往返",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/29.htm",
+          "經文註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），29:1–32 及七十年專論，跨世代的盼望和先知的警告",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 24，1、5–10 節，兩筐無花果",
+          "https://www.bible.com/zh-TW/bible/2625/JER.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 25，11–14 節，七十年與巴比倫受審",
+          "https://www.bible.com/zh-TW/bible/2625/JER.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 28，3–4、15–16 節，兩年與叛逆的話",
+          "https://www.bible.com/zh-TW/bible/2625/JER.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 4:25–31，分散以後尋求神",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 137:1–7，巴比倫河邊的哭泣",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.137.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜提摩太前書 2:1–6，祈禱的對象與內容",
+          "https://www.bible.com/zh-TW/bible/2625/1TI.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 1，10 節，建立和栽植",
+          "https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cuneiform tablet: letter，86.11.101，年代、出處、材質及照片",
+          "https://www.metmuseum.org/art/collection/search/321699",
+          "館藏資料"
+        ],
+        [
+          "The Met Collection API｜Object 321699，isPublicDomain 與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321699",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採用 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "29:7",
+          "question": "平安先落在哪裏？",
+          "phrases": [
+            "它**有平安**，你們也就有平安",
+            "那城**得平安**，你們也隨着得平安",
+            "她**得平安**，你們也得平安"
+          ],
+          "explanation": "「它」、「那城」、「她」都指被擄所到的城。末句直譯是「在她的平安中，你們也有平安」。兩群人的生活已經分不開。[1][2][3][4][6]"
+        },
+        {
+          "ref": "29:8",
+          "question": "這是誰的夢？",
+          "phrases": [
+            "你們**做夢者**所得的夢",
+            "**你們**所做的夢",
+            "**自己**所作的夢"
+          ],
+          "explanation": "和修註另譯「他們」。新譯本註還保留使人做夢的讀法。希伯來文分詞看來是使役式，Streane 和詞典都考慮過抄寫時重複了一個字母的可能。經文清楚警戒聽信夢的人，卻難以確定他們怎樣參與做夢。[1][2][3][4][8][9][18][19]"
+        },
+        {
+          "ref": "29:10",
+          "question": "這七十年從誰的角度說？",
+          "phrases": [
+            "**巴比倫的**七十年期限",
+            "**為巴比倫所定的**七十年",
+            "**為巴比倫所定的**七十年"
+          ],
+          "explanation": "三譯都把七十年連到巴比倫。不是從各人讀信那天起算，也不能據此推斷每一位收信人有生之年都會回來。[1][2][3][19][20][22]"
+        },
+        {
+          "ref": "29:11",
+          "question": "「末後」要說甚麼？",
+          "phrases": [
+            "有**前途和希望**",
+            "末後**有指望**",
+            "美好的**前程和盼望**"
+          ],
+          "explanation": "原文兩個名詞由「和」連接。標準譯本和新譯本並列，和修把兩者合在一起，讓指望形容將來。仔細讀上文，這是一個可以盼望歸回的將來。[1][2][3][4][12][13]"
+        },
+        {
+          "ref": "29:14",
+          "question": "誰讓人尋見？",
+          "phrases": [
+            "我必**使你們找到**我",
+            "我必**被你們尋見**",
+            "我必**給你們尋見**"
+          ],
+          "explanation": "標準譯本突出神主動，和修和新譯本保留被尋見的語氣。緊接着的一連串動作，從招聚到領回，主語都是神。[1][2][3][4][15][17]"
+        },
+        {
+          "ref": "29:19",
+          "question": "句末仍是「他們」嗎？",
+          "phrases": [
+            "**他們**卻不聽從",
+            "**你們**也一樣不聽",
+            "同樣，**你們**也沒有聽從"
+          ],
+          "explanation": "和修註有古譯本作「他們」，和標準譯本正文相同。希伯來文由第三人稱複數轉為第二人稱複數。無論第 19 節採哪一讀法，第 20 節都直接叫被擄的人聽。[1][2][3][4]"
+        }
+      ],
+      "passage": "耶利米書 29",
+      "focus": [
+        "29:7",
+        "29:8",
+        "29:10",
+        "29:11",
+        "29:14",
+        "29:19"
+      ],
+      "images": [
+        [
+          "jeremiah-letter-clay.jpg",
+          "一片圓角的褐色泥板，表面一行行楔形刻痕一直伸到邊緣。",
+          "楔形文字信件泥板｜美索不達米亞，可能來自西帕爾，約主前七至四世紀",
+          "The Metropolitan Museum of Art, New York · 86.11.101 · Purchase, 1886 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/321699",
+          "館方把這件小泥板列為信件。試想第 29 節那位祭司手上也拿着一封信，信上的字怎樣傳到收信人以外的人耳中？本章沒有交代耶利米或示瑪雅用甚麼材料寫信，這塊泥板也沒有證明兩人通信的經過。[2][28][29][30]"
+        ]
+      ],
+      "devotionalLength": 263,
+      "themes": [
+        "被擄者與鄰舍",
+        "尋求與禱告",
+        "神的計劃"
+      ],
+      "history": [
+        "離鄉書信與建屋開園，泥板只作對照。"
+      ],
+      "arguments": [
+        "那城與此地。",
+        "尋見和被尋見。",
+        "示瑪雅的轉述。"
+      ],
+      "connections": [
+        "耶 24–25、28，詩 137，提前 2。"
+      ],
+      "debates": [
+        "七十年對象、希臘本短讀、困境與應許。"
+      ],
+      "applications": [
+        "雨後清理渠口，為一條街祈求。"
+      ],
+      "studyFocus": "29:7、11 的平安如何與盼望歸回同時存在？",
+      "meditation": "7 三次平安和 28 示瑪雅。",
+      "faith": "給被擄群體的約言，不拿來保證個人事事如意。",
+      "range": "29"
     }
   },
   "canonical": {
