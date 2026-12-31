@@ -247669,6 +247669,1164 @@
       "meditation": "12–13 的意料之外，17、20 誰的羊，交給了誰？",
       "faith": "拒絕以膚色論善惡，不以受辱的城市意象責備受害者。",
       "range": "13"
+    },
+    "10844": {
+      "id": 10844,
+      "book": "耶利米書",
+      "day": 858,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שִׁמְךָ עָלֵינוּ נִקְרָא",
+          "šimḵā ʿālênû niqrāʾ",
+          "祢的名被稱在我們身上",
+          "耶 14:9",
+          "נִקְרָא 是 קרא（qrʾ）的被動式（Niphal）第三人稱陽性單數完成式，主語是「祢的名」。我們屬於祢，求祢不要離開。十五章 16 節，先知換了語序，也把「在我們身上」換成「在我身上」。[1][4][5][6][25][26][43]"
+        ],
+        [
+          "זָכְרֵנִי וּפָקְדֵנִי",
+          "zāḵrēnî ûp̄āqḏēnî",
+          "求祢記念我，眷顧我",
+          "耶 15:15",
+          "兩個基本式（Qal）陽性單數命令式，末尾都帶「我」。זכר（zḵr）是記起，פקד（pqḏ）可指留意某人而採取行動。對着罪惡，可以是追究。對着受迫害的人，則可以是眷顧。請對讀十四章 10 節。[1][4][5][6][27][35][42][55]"
+        ],
+        [
+          "תָּשׁוּב … וַאֲשִׁיבְךָ",
+          "tāšûḇ … waʾăšîḇəḵā",
+          "你若回轉……我就使你歸回",
+          "耶 15:19",
+          "שׁוב（šûḇ）先用基本式第二人稱陽性單數未完成式，接着用使役式（Hiphil）第一人稱單數未完成式，帶「你」的詞尾。本節末了再用兩次基本式。百姓要轉向先知，先知卻不可轉向他們。[4][5][6][22][46][47][49]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜耶利米書 14，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "中文標準譯本｜耶利米書 14，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.14.CSBT",
+          "經文"
+        ],
+        [
+          "新譯本｜耶利米書 14，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.14.CNV",
+          "經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Jer.xml，第 14–15 章希伯來文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，詞類、動詞與代詞詞尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "詞形"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 15，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "中文標準譯本｜耶利米書 15，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.15.CSBT",
+          "經文"
+        ],
+        [
+          "新譯本｜耶利米書 15，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.15.CNV",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 13，17、20，羊羣與淚水",
+          "https://www.bible.com/zh-TW/bible/2625/JER.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 1，8–9、17–19，口、銅牆、同在與拯救",
+          "https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 4，10，質疑平安",
+          "https://www.bible.com/zh-TW/bible/2625/JER.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 6，13–14，先知與平安",
+          "https://www.bible.com/zh-TW/bible/2625/JER.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 8，10–11、15、21–22，平安與醫治",
+          "https://www.bible.com/zh-TW/bible/2625/JER.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 7，16，代求",
+          "https://www.bible.com/zh-TW/bible/2625/JER.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 11，14，代求",
+          "https://www.bible.com/zh-TW/bible/2625/JER.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜出埃及記 32，11–14，摩西為百姓懇求",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒母耳記上 7，8–9，撒母耳為以色列人呼求",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 21，9–16，瑪拿西、引誘和無辜人的血",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 33，9–17，瑪拿西引人犯罪、謙卑和回國",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 36，15–17，警告、無法可救與殺戮",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "NET Bible｜耶 14，1–10、13–22 節，發言者、平安、眼淚與遊走",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2014&version=NET",
+          "譯註"
+        ],
+        [
+          "NET Bible｜耶 15，1–21 節，代求、敵人、異文、溪水及回轉",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2015&version=NET",
+          "譯註"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 14:3，水池、空器皿和抱頭",
+          "https://biblehub.com/text/jeremiah/14-3.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 14:4，農夫蒙羞抱頭",
+          "https://biblehub.com/text/jeremiah/14-4.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 14:9，名被稱在我們身上",
+          "https://biblehub.com/text/jeremiah/14-9.htm",
+          "詞形"
+        ],
+        [
+          "Brown–Driver–Briggs｜קרא，呼叫及名字被稱在某人身上，Bible Hub H7121",
+          "https://biblehub.com/hebrew/7121.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 14:10，記起他們的罪孽",
+          "https://biblehub.com/text/jeremiah/14-10.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 14:13，平安、真實與第一人稱的應許",
+          "https://biblehub.com/text/jeremiah/14-13.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 14:14，奉名和三重否定",
+          "https://biblehub.com/text/jeremiah/14-14.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 14:17，眼淚與受傷的少女",
+          "https://biblehub.com/text/jeremiah/14-17.htm",
+          "詞形"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine｜A Handbook on Jeremiah，UBS，2003，耶 14:17，為百姓難過的是誰",
+          "https://tips.translation.bible/story/translation-commentary-on-jeremiah-1417/",
+          "翻譯註釋"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 14:18，兩個看哪、先知祭司的去向",
+          "https://biblehub.com/text/jeremiah/14-18.htm",
+          "詞形"
+        ],
+        [
+          "Brown–Driver–Briggs｜מרפא，列耶 14:19 與代下 36:16，Bible Hub H4832",
+          "https://biblehub.com/hebrew/4832.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 14:22，降雨和等候",
+          "https://biblehub.com/text/jeremiah/14-22.htm",
+          "詞形"
+        ],
+        [
+          "Brown–Driver–Briggs｜זכר，記起、記念，Bible Hub H2142",
+          "https://biblehub.com/hebrew/2142.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 15:6，疲倦與轉念",
+          "https://biblehub.com/text/jeremiah/15-6.htm",
+          "詞形"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine｜A Handbook on Jeremiah，UBS，2003，耶 15:6，不再寬容的意思",
+          "https://tips.translation.bible/story/translation-commentary-on-jeremiah-156/",
+          "翻譯註釋"
+        ],
+        [
+          "Brown–Driver–Briggs｜נחם，Niphal 改變心意或遺憾，Bible Hub H5162",
+          "https://biblehub.com/hebrew/5162.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 15:11，耶和華說及有爭議的動詞",
+          "https://biblehub.com/text/jeremiah/15-11.htm",
+          "詞形"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine｜A Handbook on Jeremiah，UBS，2003，耶 15:11，古希臘文、希伯來文和求情的人",
+          "https://tips.translation.bible/story/translation-commentary-on-jeremiah-1511/",
+          "翻譯註釋"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 15:14，使人過去和仇敵",
+          "https://biblehub.com/text/jeremiah/15-14.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 15:15，求記念、眷顧和報仇",
+          "https://biblehub.com/text/jeremiah/15-15.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 15:16，話被尋得、吃及名字被稱在我身上",
+          "https://biblehub.com/text/jeremiah/15-16.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 15:18，不肯痊癒和不可靠的水",
+          "https://biblehub.com/text/jeremiah/15-18.htm",
+          "詞形"
+        ],
+        [
+          "Brown–Driver–Briggs｜רפא，得醫治，Bible Hub H7495",
+          "https://biblehub.com/hebrew/7495.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 15:19，四次回轉、站立和口",
+          "https://biblehub.com/text/jeremiah/15-19.htm",
+          "詞形"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine｜A Handbook on Jeremiah，UBS，2003，耶 15:19，站立事奉與分別所說的話",
+          "https://tips.translation.bible/story/translation-commentary-on-jeremiah-1519/",
+          "翻譯註釋"
+        ],
+        [
+          "Brown–Driver–Briggs｜עמד，列耶 15:1、19，Bible Hub H5975",
+          "https://biblehub.com/hebrew/5975.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜שׁוב，回轉與使歸回，Bible Hub H7725",
+          "https://biblehub.com/hebrew/7725.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "The Met｜Terracotta jug，74.51.607，館藏資料與圖像使用標示",
+          "https://www.metmuseum.org/art/collection/search/240194",
+          "館藏"
+        ],
+        [
+          "The Met｜Collection API，74.51.607，原圖出處與公有領域欄位",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/240194",
+          "館藏資料"
+        ],
+        [
+          "The Met｜74.51.607，本頁所用館藏圖片",
+          "https://images.metmuseum.org/CRDImages/gr/web-large/DP121739.jpg",
+          "實圖"
+        ],
+        [
+          "The Met｜Open Access at The Met，公有領域藏品圖像的 CC0 授權",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Creative Commons｜CC0 1.0 公有領域貢獻宣告",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "圖像授權"
+        ],
+        [
+          "Brown–Driver–Briggs｜פקד，留意、追究或眷顧，列耶 14:10、15:15，Bible Hub H6485",
+          "https://biblehub.com/hebrew/6485.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 30，12–17，無法醫治的傷口",
+          "https://www.bible.com/zh-TW/bible/2625/JER.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "14:3",
+          "question": "回來時頭怎樣了？",
+          "phrases": [
+            "**蒙住**自己的頭",
+            "**抱頭**而回",
+            "**蒙著**自己的頭"
+          ],
+          "explanation": "原文說遮着頭。和修用抱頭，讓我們看見失望羞愧的動作。三譯都可以跟第 4 節的農夫連起來讀。[1][2][3][4][23][24]"
+        },
+        {
+          "ref": "14:13",
+          "question": "那些先知保證的平安有多可靠？",
+          "phrases": [
+            "**長久**的平安",
+            "**真正**的平安",
+            "**恆久**的平安"
+          ],
+          "explanation": "אֱמֶת（ʾĕmeṯ）可說真實，也可說穩妥持久。和修讀到真，第 14 節答以假。另兩譯讀到長久，第 15 節卻說連說這話的人也活不下去。[1][2][3][4][21][28][29]"
+        },
+        {
+          "ref": "14:17",
+          "question": "受傷的人怎樣被稱呼？",
+          "phrases": [
+            "**我的子民**受了極大的創傷",
+            "**少女—我百姓**受了重大的打擊",
+            "**我的同胞**遭受極大的毀滅"
+          ],
+          "explanation": "原文把百姓寫成一位年輕女子。和修保留形象。中文標準譯本讀來像神說話，新譯本「同胞」較像先知本人說話。兩個聲音都要仔細聽。[1][2][3][4][21][30][31]"
+        },
+        {
+          "ref": "14:18",
+          "question": "先知和祭司在做甚麼？",
+          "phrases": [
+            "在地上**往來奔走**",
+            "在各地**往來經商**",
+            "也**流亡**到他們素不認識的地方"
+          ],
+          "explanation": "סָחֲרוּ（sāḥărû）可指四處行走或做買賣。末了只說「他們不知道」，沒有寫明不知道甚麼。新譯本連着地方來讀，另兩譯理解為不知怎樣應付。經文難解，別據此斷定他們發戰爭財。[1][2][3][4][21][32]"
+        },
+        {
+          "ref": "15:1",
+          "question": "站在上主面前，為了甚麼？",
+          "phrases": [
+            "摩西和撒母耳**站在我面前**",
+            "摩西和撒母耳**站在我面前**",
+            "站在我面前**代求**"
+          ],
+          "explanation": "前兩譯保留站立的畫面，新譯本按兩人曾為百姓呼求的經歷，補出代求的用意。再看第 19 節，誰又獲准站在這裏？[4][6][7][8][16][17][48]"
+        },
+        {
+          "ref": "15:6",
+          "question": "上主厭倦了甚麼？",
+          "phrases": [
+            "厭倦向你施**憐憫**了",
+            "我已**憐憫**到厭煩了",
+            "我不會再**回心轉意**"
+          ],
+          "explanation": "原文有疲倦和改變心意兩個動作。中文標準譯本和和修說到先前的寬容，新譯本讀出不再收回審判的意思。請把這句放在屢次退後的耶路撒冷身上讀。[4][6][7][8][36][37][38]"
+        },
+        {
+          "ref": "15:14",
+          "question": "誰要到陌生的地方去？",
+          "phrases": [
+            "使你們在不認識的地方**服事**你們的仇敵",
+            "使你的仇敵**過去**",
+            "使你在你不認識的地方，**服事**你的仇敵"
+          ],
+          "explanation": "這裏有抄本差異。和修按 עבר（ʿbr）讀作使人過去。另兩譯反映 עבד（ʿbḏ），使人服事。末一個輔音分別是 ר 和 ד。希臘文、敘利亞文和部分希伯來文抄本支持後一讀。[4][6][7][8][22][41]"
+        },
+        {
+          "ref": "15:18",
+          "question": "先知用甚麼語氣問神？",
+          "phrases": [
+            "你對我**實在像**不可靠的溪流",
+            "**難道**你以詭詐待我",
+            "你對我**真的像**叫人失望、靠不住的溪流嗎"
+          ],
+          "explanation": "原文重複「是」這個動詞來加重語氣，沒有明寫疑問詞。中文標準譯本讀成斷言，和修與新譯本讀成反問。無論哪一讀，這話都很重。[4][6][7][8][22][44]"
+        },
+        {
+          "ref": "15:19",
+          "question": "要分別的是甚麼？",
+          "phrases": [
+            "離棄卑賤**選擇尊貴**",
+            "將寶物和無用之物**分別出來**",
+            "說寶貴的話，**不說無價值的話**"
+          ],
+          "explanation": "原文說從無用的取出寶貴的。和修留着挑選物件的畫面。中文標準譯本強調取捨，新譯本從下文的「口」讀出要分辨所說的話。[4][6][7][8][46][47]"
+        }
+      ],
+      "passage": "耶利米書 14–15",
+      "focus": [
+        "14:3",
+        "14:13",
+        "14:17",
+        "14:18",
+        "15:1",
+        "15:6",
+        "15:14",
+        "15:18",
+        "15:19"
+      ],
+      "images": [
+        [
+          "jeremiah-strainer-jug.jpg",
+          "橙紅色的圓腹陶壺上繪着一圈圈黑線，左邊有把手，壺嘴可見幾個小孔。",
+          "有濾孔的陶壺｜塞浦路斯，約主前 750–600 年，高 19.7 厘米",
+          "The Metropolitan Museum of Art, New York · 74.51.607 · The Cesnola Collection, Purchased by subscription, 1874–76 · 公有領域 · CC0",
+          "https://www.metmuseum.org/art/collection/search/240194",
+          "看看壺嘴，倒出液體時，那些小孔會把甚麼留下來？館方推想這類壺可能用來隔去浸泡的香草。耶利米沒有說打水的人用了哪樣器皿，這件塞浦路斯陶壺只供想像手裏捧着一個容器。十四章 3 節，僮僕回來時，手上的器皿裏有甚麼？[1][23][50][51][52][53][54]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "記念與追討",
+        "名下的子民與先知",
+        "抗議和回轉"
+      ],
+      "history": [
+        "旱災、瑪拿西與後人的責任。The Met 74.51.607 濾孔壺不能確定取水用途。"
+      ],
+      "arguments": [
+        "兩群人蒙頭，先知求告如同百姓。",
+        "話帶來喜樂，也引出痛苦和質問。"
+      ],
+      "connections": [
+        "842、845 瑪拿西與醫治，847 銅牆，850、852–854 平安，856 代求，880 傷痕。"
+      ],
+      "debates": [
+        "14:17 誰流淚及 18 行走，15:6、11、14、18 的聲音、異讀和語氣，19 回轉主客。"
+      ],
+      "applications": [
+        "頁邊的兩個日期，同一本聖經記歡喜與痛。"
+      ],
+      "studyFocus": "14:10、15:15 同一對 זכר 和 פקד，記罪追討與記念眷顧。",
+      "meditation": "14:12–15 的刀劍饑荒，15:16–20 哪一句要說，哪一句要聽？",
+      "faith": "不以先知的抗議代替神的回應，不以平安承諾抹掉傷痛。",
+      "range": "14、15"
+    },
+    "10845": {
+      "id": 10845,
+      "book": "耶利米書",
+      "day": 859,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אַל תָּבוֹא … לֹא תָבוֹא",
+          "ʾal tāḇôʾ … lōʾ ṯāḇôʾ",
+          "不要進去……不可進去",
+          "耶 16:5、8",
+          "動詞 בוא（bwʾ）兩次都用基本式（Qal）第二人稱陽性單數。第 5 節用 אַל 禁止，動詞按語氣讀作祈願式，這個詞形跟未完成式一樣。第 8 節用 לֹא 加未完成式。兩種說法都是不許先知進門，兩個地方卻剛好一悲一喜。[1][4][5][18][24][44]"
+        ],
+        [
+          "נַחֲלָתִי … נָחֲלוּ",
+          "naḥălāṯî … nāḥălû",
+          "我的產業……他們承受了",
+          "耶 16:18–19",
+          "名詞和動詞都可看出 נחל（nḥl）這三個輔音。前一個是陰性單數名詞，帶「我的」詞尾，指神的土地。後一個是基本式第三人稱複數完成式，主語是列國的祖先。神的產業給甚麼填滿？列國祖先承受的又是甚麼？[1][4][5][37][38][39][40]"
+        ],
+        [
+          "אוֹדִיעֵם … וְיָדְעוּ",
+          "ʾôḏîʿēm … wəyāḏəʿû",
+          "我要使他們知道……他們就知道",
+          "耶 16:21",
+          "ידע（yḏʿ）在這一句連用三次。先是使役式（Hiphil）分詞，接着仍用使役式，第一人稱單數未完成式，兩次都帶「他們」的詞尾。最後轉到基本式，帶連詞的第三人稱複數完成式。直到這裏，「他們」才成了句子的主語。知道的，是耶和華的名。[1][4][5][41][42][43]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜耶利米書 16，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "中文標準譯本｜耶利米書 16，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.16.CSBT",
+          "經文"
+        ],
+        [
+          "新譯本｜耶利米書 16，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.16.CNV",
+          "經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Jer.xml，第 16 章希伯來文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "希伯來文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，詞類、動詞與代詞詞尾",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "詞形"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 15，6、15–18，伸手、獨坐和吃下神的話",
+          "https://www.bible.com/zh-TW/bible/2625/JER.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 7，32–34，無人埋葬與止息的聲音",
+          "https://www.bible.com/zh-TW/bible/2625/JER.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 2，7，玷污我的地和產業",
+          "https://www.bible.com/zh-TW/bible/2625/JER.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 10，18，「這一次」和拋出去",
+          "https://www.bible.com/zh-TW/bible/2625/JER.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 14，1–2，為死人割劃自己和額上的頭髮",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜利未記 19，28，為死者割劃身體的禁令",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 23，7–8，再述起誓的話",
+          "https://www.bible.com/zh-TW/bible/2625/JER.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 33，10–11，城裏再聽到婚禮的聲音",
+          "https://www.bible.com/zh-TW/bible/2625/JER.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文"
+        ],
+        [
+          "NET Bible｜耶 16，2–6、10–21 節，平安、起誓、漁獵、先後與末句人稱",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2016&version=NET",
+          "譯註"
+        ],
+        [
+          "Cambridge Bible for Schools and Colleges｜耶 16，5–8、14–18 節，喪禮飲食、文字問題和段落關係",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/16.htm",
+          "註釋"
+        ],
+        [
+          "C. F. Keil｜Keil and Delitzsch Biblical Commentary，耶 16:16–18，漁獵兩種讀法及下文",
+          "https://biblehub.com/commentaries/kad/jeremiah/16.htm",
+          "註釋"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:2，兩次否定，這地方",
+          "https://biblehub.com/text/jeremiah/16-2.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:5，不要進入、喪家與平安",
+          "https://biblehub.com/text/jeremiah/16-5.htm",
+          "詞形"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine｜A Handbook on Jeremiah，UBS，2003，耶 16:5，喪家的含義和失去平安",
+          "https://tips.translation.bible/story/translation-commentary-on-jeremiah-165/",
+          "翻譯註釋"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:7，為他們擘、安慰的杯",
+          "https://biblehub.com/text/jeremiah/16-7.htm",
+          "詞形"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine｜A Handbook on Jeremiah，UBS，2003，耶 16:7，給喪家飲食的習俗",
+          "https://tips.translation.bible/story/translation-commentary-on-jeremiah-167/",
+          "翻譯註釋"
+        ],
+        [
+          "Brown–Driver–Briggs｜פרס，擘開，列耶 16:7 的省略及擬改，Bible Hub H6536",
+          "https://biblehub.com/hebrew/6536.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜תנחומים，安慰，Bible Hub H8575",
+          "https://biblehub.com/hebrew/8575.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:8，宴樂的家、進入、坐、吃、喝",
+          "https://biblehub.com/text/jeremiah/16-8.htm",
+          "詞形"
+        ],
+        [
+          "Brown–Driver–Briggs｜משתה，筵席，Bible Hub H4960",
+          "https://biblehub.com/hebrew/4960.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:9，使止息與四次聲音",
+          "https://biblehub.com/text/jeremiah/16-9.htm",
+          "詞形"
+        ],
+        [
+          "Brown–Driver–Briggs｜קול，聲音，Bible Hub H6963",
+          "https://biblehub.com/hebrew/6963.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:10，罪孽與罪",
+          "https://biblehub.com/text/jeremiah/16-10.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:11，兩次離棄",
+          "https://biblehub.com/text/jeremiah/16-11.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:12，聽從和頑梗",
+          "https://biblehub.com/text/jeremiah/16-12.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:13，趕出去、不認識與事奉",
+          "https://biblehub.com/text/jeremiah/16-13.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:14，日子將到，領上來",
+          "https://biblehub.com/text/jeremiah/16-14.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:15，領上來、趕散、使歸回",
+          "https://biblehub.com/text/jeremiah/16-15.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:16，派人召集、捕捉和地點",
+          "https://biblehub.com/text/jeremiah/16-16.htm",
+          "詞形"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine｜A Handbook on Jeremiah，UBS，2003，耶 16:16，捕魚和打獵所指的對象",
+          "https://tips.translation.bible/story/translation-commentary-on-jeremiah-1616/",
+          "翻譯註釋"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:17，眼目與兩個否定",
+          "https://biblehub.com/text/jeremiah/16-17.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:18，先、加倍、屍首和產業",
+          "https://biblehub.com/text/jeremiah/16-18.htm",
+          "詞形"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:19，三個我的、列國從地極來、祖先承受",
+          "https://biblehub.com/text/jeremiah/16-19.htm",
+          "詞形"
+        ],
+        [
+          "Brown–Driver–Briggs｜נחלה，所得的產業，Bible Hub H5159",
+          "https://biblehub.com/hebrew/5159.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜נחל，承受，Bible Hub H5157",
+          "https://biblehub.com/hebrew/5157.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Bible Hub｜Hebrew Text Analysis，耶 16:21，兩次使知道和他們知道",
+          "https://biblehub.com/text/jeremiah/16-21.htm",
+          "詞形"
+        ],
+        [
+          "Barclay M. Newman、Philip C. Stine｜A Handbook on Jeremiah，UBS，2003，耶 16:21，他們的所指與末句的宣告",
+          "https://tips.translation.bible/story/translation-commentary-on-jeremiah-1621/",
+          "翻譯註釋"
+        ],
+        [
+          "Brown–Driver–Briggs｜ידע，知道或使知道，Bible Hub H3045",
+          "https://biblehub.com/hebrew/3045.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "Brown–Driver–Briggs｜בוא，來、進入，Bible Hub H935",
+          "https://biblehub.com/hebrew/935.htm",
+          "希伯來文詞典"
+        ],
+        [
+          "The Met｜Fish hook，17.6.133，館藏資料與圖像使用標示",
+          "https://www.metmuseum.org/art/collection/search/558134",
+          "館藏"
+        ],
+        [
+          "The Met｜Collection API，17.6.133，原圖出處與公有領域欄位",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/558134",
+          "館藏資料"
+        ],
+        [
+          "The Met｜17.6.133，本頁所用館藏圖片",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/LC-17_6_133_EGDP024493.jpg",
+          "實圖"
+        ],
+        [
+          "The Met｜Open Access at The Met，公有領域藏品圖像的 CC0 授權",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Creative Commons｜CC0 1.0 公有領域貢獻宣告",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "圖像授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "16:2",
+          "question": "先知要放下哪些盼望？",
+          "phrases": [
+            "不可娶妻，**不可**有兒女",
+            "不可在這地方娶妻，**為自己**生兒育女",
+            "不可娶妻，**不可**生兒育女"
+          ],
+          "explanation": "原文兩次說不可，也兩次說「為你」。中文標準譯本和新譯本保留兩個禁止。和修把兩件事合起來，保留「為自己」，讀來更覺得這話跟先知本人有關。[1][2][3][4][17]"
+        },
+        {
+          "ref": "16:5",
+          "question": "平安怎樣離開？",
+          "phrases": [
+            "從這子民身上**收回**我的平安",
+            "我已使我的平安、慈愛、憐憫**離開**這百姓",
+            "從這人民身上**收回**我的平安"
+          ],
+          "explanation": "原文動詞由「我」發出。和修寫百姓失去甚麼，另兩譯把「收回」放在前面。第 5 節用這件事解釋先知為甚麼不去弔唁。[1][2][3][4][18][19]"
+        },
+        {
+          "ref": "16:6",
+          "question": "「大、小」說的是甚麼？",
+          "phrases": [
+            "**尊貴的和卑微的**都必死",
+            "他們**連大帶小**",
+            "**尊大的和卑微的**都必死"
+          ],
+          "explanation": "和修保留原文字面上的大小，可以想到不同年紀。另兩譯想到不同地位。無論按哪一種，下一句都說連安葬的人也沒有。[1][2][3][4]"
+        },
+        {
+          "ref": "16:7",
+          "question": "杯裏裝的是甚麼？",
+          "phrases": [
+            "一杯**安慰酒**喝",
+            "一杯酒**安慰他們**",
+            "喝一杯**安慰酒**"
+          ],
+          "explanation": "原文只說「安慰的杯」。三譯按習俗都補了酒。和修把安慰寫成遞杯的目的，另兩譯則讓我們聽見這杯的名稱。[1][2][3][4][15][20][21][23]"
+        },
+        {
+          "ref": "16:13",
+          "question": "離開的力道有多重？",
+          "phrases": [
+            "從這地**拋出去**",
+            "從這地**趕出**",
+            "從這地**趕出去**"
+          ],
+          "explanation": "原文是把人拋出。和修和新譯本說被迫離鄉，中文標準譯本也讀出擲出去的動作。第 855 日，十章 18 節和修也用了「拋出去」。[1][2][3][4][9][31]"
+        },
+        {
+          "ref": "16:16",
+          "question": "漁夫來捕捉誰？",
+          "phrases": [
+            "捕撈**他們**",
+            "捕獲**他們**",
+            "捕捉**以色列人**"
+          ],
+          "explanation": "原文只有複數詞尾。新譯本從第 15 節讀出「以色列人」。前兩譯留着「他們」，讓我們往下再找，甚麼人需要躲藏？[1][2][3][4][33][34][35]"
+        },
+        {
+          "ref": "16:18",
+          "question": "偶像給比作甚麼？",
+          "phrases": [
+            "**毫無生氣**的可憎偶像",
+            "可憎之偶像的**屍首**",
+            "**毫無生氣**、可憎的偶像"
+          ],
+          "explanation": "和修保留「屍首」這個刺耳的比喻，叫人想起第 4 節那些無人埋葬的屍首。另兩譯讀出偶像沒有生命，呼應第 20 節人製造神明的反問。[1][2][3][4][14][37]"
+        },
+        {
+          "ref": "16:21",
+          "question": "有幾次「知道」？",
+          "phrases": [
+            "使他們**知道**我的手",
+            "使他們**知道**我的手",
+            "叫他們**認識**我的手"
+          ],
+          "explanation": "同一個動詞連續三次，前兩譯都用「知道」。新譯本到第二次，說到手和能力，轉用「認識」。第三次，三譯都讀到知道上主的名。[1][2][3][4][41][42][43]"
+        }
+      ],
+      "passage": "耶利米書 16",
+      "focus": [
+        "16:2",
+        "16:5",
+        "16:6",
+        "16:7",
+        "16:13",
+        "16:16",
+        "16:18",
+        "16:21"
+      ],
+      "images": [
+        [
+          "jeremiah-fish-hook.jpg",
+          "綠褐色的小金屬魚鈎，下半部向左彎回，尖端朝上，另一端折成小圈。",
+          "魚鈎｜埃及，約主前 1300–1080 年，青銅或銅合金，長 2.8 厘米",
+          "The Metropolitan Museum of Art, New York · 17.6.133 · Gift of Albert M. Lythgoe, 1917 · 公有領域 · CC0",
+          "https://www.metmuseum.org/art/collection/search/558134",
+          "順着金屬的弧線，從繫線的一端看到尖端。第 16 節提到許多漁夫，卻沒有說他們用鈎還是用網。這個小鈎來自更早的埃及，只讓我們從魚的處境想一想，被捕獲會怎樣？再看看接下來的獵人，要搜到多隱蔽的地方。[1][34][35][45][46][47][48][49]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "婚喪的缺席",
+        "列國與歸回",
+        "世代責任"
+      ],
+      "history": [
+        "哀哭、擘餅、安慰酒與婚筵。The Met 17.6.133 埃及銅魚鈎，經文未定漁具。"
+      ],
+      "arguments": [
+        "先知的家與兩扇門，哀哭和喜樂都消失。",
+        "祖先的背叛與這一代的選擇。"
+      ],
+      "connections": [
+        "848 產業、853 聲音止息、855 這一次、858 獨坐，865 誓言、883 聲音歸回。"
+      ],
+      "debates": [
+        "7 餅的擬改，16 捕獵的用意，18 加倍或全償，21 他們指誰。"
+      ],
+      "applications": [
+        "喜帖上兩個名字，從遠方為人祝福。"
+      ],
+      "studyFocus": "16:5、8 兩個禁令的語序相對，9 四次 קוֹל，數出即將失去的聲音。",
+      "meditation": "7 安慰的小事，11–12 除了上一代，我們呢？",
+      "faith": "哀傷者仍需安慰，先知個別的禁令不作普遍婚喪規範。",
+      "range": "16"
+    },
+    "10846": {
+      "id": 10846,
+      "book": "耶利米書",
+      "day": 860,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יִבְטַח … מִבְטַחוֹ",
+          "yiḇṭaḥ … miḇṭaḥô",
+          "他倚靠……他的倚靠",
+          "耶 17:5、7",
+          "兩節的「倚靠」都是基本式（Qal）未完成式第三人稱陽性單數。第 7 節再用一個同根名詞，帶上「他的」這個字尾。前半句說人的動作，後半句把耶和華的名字再提一遍，說出他之所以站得穩，是因為誰成了他的倚靠。[1][2][3][5][8][9]"
+        ],
+        [
+          "עָקֹב … אָנֻשׁ",
+          "ʿāqōḇ … ʾānuš",
+          "詭詐……病重難治",
+          "耶 17:9",
+          "兩個陽性單數形容詞都形容「心」。前一個提醒人，心可以欺騙。後一個把病重的語氣也帶進來。先聽完下一節誰能洞察，再讀到第 14 節，就會明白為甚麼這位先知開口求神醫治。[1][2][3][5][11][12][14]"
+        ],
+        [
+          "שָׁמֹעַ תִּשְׁמְעוּן",
+          "šāmōaʿ tišməʿûn",
+          "你們果真聽從",
+          "耶 17:24",
+          "先用獨立不定詞，接着用同一動詞的基本式未完成式第二人稱陽性複數，強調確實聽從。第 23 節說祖先怎樣不聽，到了這裏，神仍對今天經過城門的人用「若」字。這一次聽進去，肩膀上的擔子就得放下。[1][2][3][5][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米書 17，全章",
+          "https://www.bible.com/zh-TW/bible/312/JER.17.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 17，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米書 17，全章",
+          "https://www.bible.com/zh-TW/bible/40/JER.17.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 16，17–21 節，察看與避難所",
+          "https://www.bible.com/zh-TW/bible/2625/JER.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 17:1–27，含 8、13 節誦讀異文，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שָׁמִיר 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8068.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אֲשֵׁרָה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/842.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בָּטַח 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/982.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מִבְטָח 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4009.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פְּרִי 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6529.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עָקֹב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6121.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אָנַשׁ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/605.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קֹרֵא 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7124.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רָפָא 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7495.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מַשָּׂא 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4853.htm",
+          "原文詞典"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Infinitive Absolute，加強同根動詞的語氣",
+          "https://uhg.readthedocs.io/en/latest/infinitive_absolute.html",
+          "語法"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 17，1–2、5–11、13、16、19–27 節，刻痕、樹、鷓鴣、先知的身分及安息日",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/17.htm",
+          "經文註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），17:1–18:23，兩種倚靠、禱告與城門委任",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 1，17–19 節，不要驚惶",
+          "https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 2，11–13 節，活水的泉源",
+          "https://www.bible.com/zh-TW/bible/2625/JER.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 31，31–34 節，寫在心上",
+          "https://www.bible.com/zh-TW/bible/2625/JER.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 1:1–6，溪水旁的樹",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 5:12–15，安息與為奴的記憶",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅馬書 12:17–21，伸冤與不以惡報惡",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jar handle with a seal impression，34.126.67，年代、出處、材質及照片",
+          "https://www.metmuseum.org/art/collection/search/323177",
+          "館藏資料"
+        ],
+        [
+          "The Met Collection API｜Object 323177，isPublicDomain 與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/323177",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採用 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 13:15–19，安息日與城門",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.13.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 18，1–4 節，陶匠家中的吩咐",
+          "https://www.bible.com/zh-TW/bible/2625/JER.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 7，1–7 節，殿門前的聽眾",
+          "https://www.bible.com/zh-TW/bible/2625/JER.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "17:5",
+          "question": "甚麼成了這個人的力量？",
+          "phrases": [
+            "以血肉之軀為**力量**",
+            "以血肉為**膀臂**",
+            "恃憑肉體為自己的**力量**"
+          ],
+          "explanation": "標準譯本的旁註保留「膀臂」。和修把這幅圖放在正文，另兩譯說出它所指的力量。這人的膀臂所靠的和他的心所離開的，要在同一句裏讀。[1][2][3][5]"
+        },
+        {
+          "ref": "17:8",
+          "question": "熱浪來了，這棵樹是察覺不到，還是不怕？",
+          "phrases": [
+            "他也**不害怕**",
+            "**毫不察覺**",
+            "並**不害怕**"
+          ],
+          "explanation": "希伯來文寫下的 ירא 可讀作「懼怕」，傳統誦讀 יִרְאֶה（yirʾeh）是「看見」。和修正文呼應第 6 節「不見」，旁註列出另一讀法。另兩譯的「不害怕」跟下一行的「不擔憂」相照應。兩種讀法都保留了旱年。[1][2][3][5][17]"
+        },
+        {
+          "ref": "17:9",
+          "question": "第二個形容詞，哪一譯讓你最想接着讀第 14 節？",
+          "phrases": [
+            "**無法救治**",
+            "**壞到極處**",
+            "**無法醫治**"
+          ],
+          "explanation": "和修譯出嚴重程度。另兩譯保留病重的比喻，標準譯本旁註也列「敗壞至極」。這句問話到了第 10 節有了回答。能識透人心的那一位，正是第 14 節受懇求的那一位。[1][2][3][5][12][14]"
+        },
+        {
+          "ref": "17:10",
+          "question": "哪一譯讓我們又看見第 8 節的枝頭？",
+          "phrases": [
+            "他行為所結的**果實**",
+            "他做事的**結果**",
+            "各人所作的事應得的**結果**"
+          ],
+          "explanation": "標準譯本保留了「果實」的圖像，另兩譯把意思帶進「結果」。第 11 節那人有了財富，是否就證明他結了好果子？要看看他怎樣得到，也要看到他人生的最後一程。[1][2][3][5][10]"
+        },
+        {
+          "ref": "17:13",
+          "question": "離開了誰？這句話的稱呼有沒有改變？",
+          "phrases": [
+            "那些**轉離我的**",
+            "**離我而去的**",
+            "**偏離你的**"
+          ],
+          "explanation": "上半節還在向神說話，和修下半節轉成「我」。標準用引號把這個轉折標出來，新譯本沿用「你」，把「我」放在旁註。希伯來文誦讀的字尾是第一人稱。末句再說出耶和華的名，讓人明白他們離棄的是誰。[1][2][3][5][17]"
+        },
+        {
+          "ref": "17:16",
+          "question": "先知說自己沒有放棄甚麼？",
+          "phrases": [
+            "沒有逃避作跟隨你的**牧人**",
+            "沒有逃避作**牧人**跟隨你",
+            "作**牧人的職分**"
+          ],
+          "explanation": "三譯正文都保留「牧人」。旁註另有不催逼或不求神降災的讀法，跟下一句不盼災難意思更接近。無論哪一讀法，到了第 18 節都得再問，先知為何又求災禍臨到迫害他的人？[1][2][3][17][18]"
+        },
+        {
+          "ref": "17:25",
+          "question": "城得以存留，兩個譯本還讓我們看見誰？",
+          "phrases": [
+            "這城必**有人居住**",
+            "這城必**存到永遠**",
+            "這城必永遠**有人居住**"
+          ],
+          "explanation": "和修着眼於城長存。另兩譯說明它一直有人居住。跟第 26 節連起來讀，城門裏有車馬，有本城居民，也有從遠道而來、要去敬拜的人。[1][2][3][5]"
+        }
+      ],
+      "passage": "耶利米書 17",
+      "focus": [
+        "17:5",
+        "17:8",
+        "17:9",
+        "17:10",
+        "17:13",
+        "17:16",
+        "17:25"
+      ],
+      "images": [
+        [
+          "jeremiah-jar-handle.jpg",
+          "紅褐陶器的把手殘片，上緣有一道斷口，把手上壓着橢圓形印記，中間的圖案向兩側伸展。",
+          "帶印紋的陶罐把手｜拉吉，鐵器時代第二期，約主前八世紀末至七世紀",
+          "The Metropolitan Museum of Art, New York · 34.126.67 · Gift of Harris D. and H. Dunscombe Colt, 1934 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/323177",
+          "陶罐大部分已不在了，仍能看清把手上的印記。把印壓在陶土上和用鐵筆刻字是兩種做法。試借這片殘件想一想，第 1 節為何不用一吹就散的東西來比喻猶大的罪？經文沒有說城門口的擔子裏有這種罐。[2][6][25][26][27]"
+        ]
+      ],
+      "devotionalLength": 252,
+      "themes": [
+        "倚靠與根",
+        "察看內心",
+        "安息與城門"
+      ],
+      "history": [
+        "祭壇角、城門與工作。The Met 34.126.67 拉吉陶罐印紋把手，不同於鐵筆刻字。"
+      ],
+      "arguments": [
+        "水邊的樹仍逢旱年，果子走到第 10 節。",
+        "先知的禱告與城門前的聽從。"
+      ],
+      "connections": [
+        "848 活水泉源、853 城門與殿門、詩 1、申 5、羅 12，861 若、881 心版。"
+      ],
+      "debates": [
+        "8 和 13 寫讀、16 牧人，16–18 不期望災禍卻求報應，不假定 11 與 19 同一人群。"
+      ],
+      "applications": [
+        "何時傳出文件，安排自己與接手者的安歇。"
+      ],
+      "studyFocus": "17:5–11、19–27 從根和果子，讀到安息日怎樣經過城門。",
+      "meditation": "8 旱與果子，10、21–22 自己怎樣安排工作？",
+      "faith": "不從乾旱斷定人無信心，不把禱告變成私人報復，也不據此裁決各宗派守日。",
+      "range": "17"
     }
   },
   "canonical": {
