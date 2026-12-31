@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="4683e047f21e0667">
+<meta name="journal-build" content="da17c1e449f77873">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -28,11 +28,21 @@ article .word+.word{margin-top:1.7em}
 .lexeme bdi{background:linear-gradient(transparent 75%,#f9e3a6 75% 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;overflow-wrap:anywhere}
 .lexeme .sound{color:#8b4920;font:italic 1em/1.6 Georgia,"Times New Roman",serif}
 .sense{margin:.54em 0 .4em;gap:.25em .65em}
-article .sense h3{font-size:1.1em;line-height:1.5;font-weight:750;margin:0}
+article .sense h3{font-size:1em;line-height:1.75;margin:0}
+.sense h3 span,.word-lines span{font-size:.85em;font-weight:600;white-space:nowrap;color:var(--green);margin-right:.6em}
+.sense h3 strong{font-size:1.1em;font-weight:750;text-decoration:underline .16em #edc16a;text-underline-offset:.16em}
 .sense small{font-size:.82em;font-weight:600;line-height:1.5;color:#704723;background:#f6eedb;border-radius:.45em;padding:.09em .55em}
 .word p{line-height:1.9;margin:.48em 0 0}
 .word p+p{margin-top:.85em}
 .word sup{line-height:0}
+article .word-lines{padding-left:1.32em;margin:.8em 0}
+.word-lines li{margin:0;padding:.55em 0;line-height:1.75}
+.word-lines li+li{border-top:1px solid var(--line)}
+.word-lines li::marker{font-weight:700;color:var(--green)}
+.word-lines bdi{display:inline-block;vertical-align:top;max-width:100%;text-align:start;font:normal 1.25em/1.65 "Times New Roman","Noto Serif Hebrew","SBL Hebrew",serif;letter-spacing:0;color:#214f3b;overflow-wrap:anywhere}
+.word-lines mark{background:#ffedb7;color:inherit}
+.word-lines div:not(.word-original) mark{display:inline-block;max-width:100%;font-weight:700;line-height:1.3}
+.word-lines .word-version{font-size:.92em;color:#65533d}
 @media(max-width:490px){.lexeme{display:block}.lexeme .sound{display:block;margin-top:.12em}.sense{margin-top:.5em}}
 
 .segment summary{align-items:center;gap:10px}
@@ -1151,13 +1161,22 @@ function source([s,url,category,pg]){
  let type=category||(/biblehub/.test(url)?'原文工具':/metmuseum|britishmuseum|art\.|museum/.test(url)?'館藏資料':/usccb|hkbs|bible.org|biblegateway/.test(url)?'經文及註釋':/map/.test(url)?'地圖':/thetorah/.test(url)?'研究文章':'參考資料')
  return '<small>'+esc(type)+(pg?' · '+esc(pg):'')+'</small>'+link(url,esc(s)+' ↗')
 }
-function wordNote([term,pronunciation,gloss,reference,...notes]){
+const markedPhrase=s=>esc(s).replace(/\*\*([^*]+)\*\*/g,'<mark>$1</mark>')
+function wordLines({lang,version,lines}){
+ const dir=lang==='he'||lang==='arc'?'rtl':'ltr'
+ return '<ol class="word-lines">'+lines.map(([original,literal,excerpt])=>
+  '<li><div class="word-original"><bdi lang="'+esc(lang)+'" dir="'+dir+'">'+markedPhrase(original)+'</bdi></div>'+
+  '<div><span>直譯</span>'+markedPhrase(literal)+'</div>'+
+  (excerpt?'<div class="word-version"><span>'+esc(version)+'</span>'+markedPhrase(excerpt)+'</div>':'')+'</li>'
+ ).join('')+'</ol>'
+}
+function wordNote([term,pronunciation,gloss,reference,...notes],example){
  const hebrew=/[\u0590-\u05ff]/.test(term)
  return '<section class="word">'+
  '<div class="lexeme"><div class="script"><bdi lang="'+(hebrew?'he':'grc')+'" dir="'+(hebrew?'rtl':'ltr')+'">'+esc(term)+'</bdi></div>'+
  '<i class="sound" dir="ltr">'+esc(pronunciation)+'</i></div>'+
- '<div class="sense"><h3>'+esc(gloss)+'</h3><small>'+esc(reference)+'</small></div>'+
- paras(notes)+'</section>'
+ '<div class="sense"><h3><span>這裏的意思</span><strong>'+esc(gloss)+'</strong></h3><small>'+esc(reference)+'</small></div>'+
+ (example?paras(notes.slice(0,1))+wordLines(example)+paras(notes.slice(1)):paras(notes))+'</section>'
 }
 function familyTree([heading,...notes]){
  const branch=(name,relation)=>'<li><b>'+name+'</b><small>'+relation+'</small></li>'
@@ -1172,7 +1191,7 @@ function translationComparison(l,vbook){
    // For a comparison in another book keep its full reference and explicit chapter.
    const path=crossPath||code+'/'+ref.split(':')[0]
    const rows=versions.map(([label,id],i)=>{
-    const phrase=esc(phrases[i]).replace(/\*\*([^*]+)\*\*/g,'<mark>$1</mark>')
+    const phrase=markedPhrase(phrases[i])
     const verse=versionRefs?.[id]||ref
     const name=verse===ref?label:label+' '+verse
     return '<tr><th scope="row">'+scripture([name,path],id,verse)+'</th><td>'+phrase+'</td></tr>'
@@ -1227,7 +1246,7 @@ function article(){
   l.sections.map((a,i)=>studySection(l,a,i)).join('')
  if(l.mapNotes)out+=prose(l.mapNotes)
  out+=articleGuides(l.id)
- out+=section(g?'從原文認出全書的線索':'原文細讀',l.words.map(wordNote).join('')+(l.comparisons||[]).map(a=>'<div class="soft">'+a.map(([t,s])=>'<p><b>'+esc(t)+'</b>　'+esc(s)+'</p>').join('')+'</div>').join(''),'words','pencil')
+ out+=section(g?'從原文認出全書的線索':'原文細讀',l.words.map(w=>wordNote(w,l.wordExamples?.[w[0]])).join('')+(l.comparisons||[]).map(a=>'<div class="soft">'+a.map(([t,s])=>'<p><b>'+esc(t)+'</b>　'+esc(s)+'</p>').join('')+'</div>').join(''),'words','pencil')
  if(!guided)out+=translationComparison(l,vbook)
  if(g)out+=(g.pair?prose(g.pair):'')+prose(g.themes)+prose(g.cautions)+section('帶着問題出發',paras(g.explore))
  else out+=prose(l.study)+(l.parallel?section('經文對讀',scripture(l.parallel)+paras([l.parallel[2]])):'')
