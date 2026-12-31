@@ -99,6 +99,11 @@ for(const [i,l] of all.entries()){
     checkPassage(comp,'1CH/22','22:9',['312','2625'],l.day)
     checkPassage(comp,'1CH/22','22:8',['40'],l.day)
     assert(comp.includes('新譯本 22:8')&&!comp.includes('/40/1CH.22.9.CNV'))
+   }else if(l.day===905&&ref==='5:22'){
+    // YouVersion CNV presents Lam 5:21 and 5:22 together, starting at 5:21.
+    checkPassage(comp,'LAM/5','5:22',['312','2625'],l.day)
+    checkPassage(comp,'LAM/5','5:21–22',['40'],l.day)
+    assert(comp.includes('新譯本 5:21–22')&&!comp.includes('/40/LAM.5.22.CNV'))
    }else checkPassage(comp,expectedChapter(ref),ref,['312','2625','40'],l.day)
   }
   if(i&&deep(all[i-1])&&![155,175,553].includes(l.day))assert.notEqual(full.image[0],lesson(all[i-1].id).image[0],'repeat image '+l.day)
