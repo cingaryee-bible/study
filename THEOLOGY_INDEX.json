@@ -243572,6 +243572,236 @@
       "meditation": "15–16 所愛惜和向之發怒的對象，12–13 西底家怎樣回應？",
       "faith": "管教中仍稱百姓屬祂，祝福不強迫受傷者重見對方。",
       "range": "36"
+    },
+    "20833": {
+      "id": 20833,
+      "book": "耶利米書",
+      "day": 846,
+      "kind": "書卷導論",
+      "revision": 2,
+      "words": [
+        [
+          "דִּבְרֵי … דְבַר",
+          "diḇrê … ḏəḇar",
+          "……的話",
+          "耶 1:1–2",
+          "是同一個名詞 דָּבָר（dāḇār，話）的兩種形式。第一個是複數，第二個是單數，都連着後面的名字，稱為「連屬形」。卷首集合了耶利米的話，接下來問這話從誰而來。單數也可以指整篇信息，並非神只說過一句。到三十六章 10–11 節，前一節說巴錄念的是耶利米的話，下一節說聽的人聽見了誰的話？[1][2][3][5][6][7][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米書 1，全章",
+          "https://www.bible.com/zh-TW/bible/312/JER.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 1，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米書 1，全章",
+          "https://www.bible.com/zh-TW/bible/40/JER.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 36，1–23 節，諸王及兩次提到耶利米的口",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 36，1–11、15–18、21–32 節，口述、宣讀與重寫",
+          "https://www.bible.com/zh-TW/bible/2625/JER.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 1:1–4，36:18，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דָּבָר 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1697.htm",
+          "原文詞典"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜State Construct，名詞連屬的形式和作用",
+          "https://uhg.readthedocs.io/en/latest/state_construct.html",
+          "語法"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אֶל 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/413.htm",
+          "原文詞典"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Suffix Pronominal，介詞所帶的人稱字尾",
+          "https://uhg.readthedocs.io/en/latest/suffix_pronominal.html",
+          "語法"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 1，1–4 節，卷首標題、王年與期限",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/1.htm",
+          "經文註釋"
+        ],
+        [
+          "Michael B. Shepherd｜A Commentary on Jeremiah（2023），頁 12–14、22–25、30–32，古譯、書卷、年代及差遣",
+          "https://www.kregel.com/books/pdfs/excerpts/9780825446085.pdf",
+          "研讀註釋"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 25，1–15 節，約西亞至約雅敬與列國",
+          "https://www.bible.com/zh-TW/bible/2625/JER.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 26，1–12 節，約雅敬登基、殿院與眾人的回應",
+          "https://www.bible.com/zh-TW/bible/2625/JER.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 29，1–14 節，信的收件人及七十年",
+          "https://www.bible.com/zh-TW/bible/2625/JER.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 31，27–34 節，看守兩家與新的約",
+          "https://www.bible.com/zh-TW/bible/2625/JER.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 32，1–17、42–44 節，圍城中的交易",
+          "https://www.bible.com/zh-TW/bible/2625/JER.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 43，1–10 節，抵達埃及後",
+          "https://www.bible.com/zh-TW/bible/2625/JER.43.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 51，59–64 節，宣讀與卷末語",
+          "https://www.bible.com/zh-TW/bible/2625/JER.51.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 52，4–16、28–34 節，城陷、被擄與約雅斤",
+          "https://www.bible.com/zh-TW/bible/2625/JER.52.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Scribe's Palette and Brushes，14.1.393a–d，年代、出處、材質及照片",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "館藏資料"
+        ],
+        [
+          "The Met Collection API｜Object 544302，isPublicDomain 與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544302",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採用 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Georg Fischer｜Jeremiah: Septuagint，Textual History of the Bible 1B §7.3，作者稿 1b、2(v)、3b，列國之言與昆蘭殘卷的兩種解釋",
+          "https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/126866/FischerG_231_Manuskript.pdf?isAllowed=y&sequence=1",
+          "文本研究"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 20，1–2、7–18 節，先知向耶和華說的話",
+          "https://www.bible.com/zh-TW/bible/2625/JER.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 46，1–2 節，列國與迦基米施的戰事",
+          "https://www.bible.com/zh-TW/bible/2625/JER.46.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 45，1–5 節，巴錄寫書的那一年",
+          "https://www.bible.com/zh-TW/bible/2625/JER.45.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 7，1–15 節，殿門前的聽眾",
+          "https://www.bible.com/zh-TW/bible/2625/JER.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 28，1–11 節，兩位先知在殿中交談",
+          "https://www.bible.com/zh-TW/bible/2625/JER.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 24，1–7 節，耶哥尼雅被擄後的景象",
+          "https://www.bible.com/zh-TW/bible/2625/JER.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 21，1–4 節，西底家差人求問",
+          "https://www.bible.com/zh-TW/bible/2625/JER.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "NET Bible｜代下 36，6–17、21–23 節譯註，銅鏈、異文、親屬、一再差遣、安息與年數",
+          "https://www.biblegateway.com/passage/?search=2%20Chronicles%2036&version=NET",
+          "譯註"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:4",
+          "question": "還未讀到下一節，怎樣知道「我」是誰？",
+          "phrases": [
+            "耶和華的話語臨到**我**",
+            "**耶利米說**，耶和華的話臨到我",
+            "耶和華的話臨到**我**"
+          ],
+          "explanation": "原文第二節是 אֵלָיו（ʾēlāw，向他），第四節是 אֵלַי（ʾēlay，向我）。同一介詞，末尾的人稱從第三人稱陽性單數轉成第一人稱單數。《和合本修訂版》把換了說話者這件事明說出來。另兩譯直接讓「我」接下去，跟希伯來文一樣。回看第二節，就知道先前的「他」是誰。[1][2][3][6][9][10]"
+        }
+      ],
+      "passage": "耶利米書導論，試讀 1:1–4，參 36:8–11、17–18、32",
+      "focus": [
+        "1:4"
+      ],
+      "images": [
+        [
+          "jeremiah-palette.jpg",
+          "淺色背景上，三枝細長的蘆葦筆分開橫放。下方長方木盤左端有開裂的黑墨，中央有一條長槽。",
+          "文士的調墨盤與蘆葦筆｜埃及底比斯，晚期王朝，主前 664–332 年",
+          "The Metropolitan Museum of Art, New York · 14.1.393a–d · Rogers Fund, 1914 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "數一數木盤外面有幾枝筆。館方還指出，木盤上那塊黑墨未曾用過。這套埃及文具讓我們看見筆和墨可以怎樣一同存放。巴錄在耶 36:18 提到筆墨，沒有說筆用甚麼造，也沒有說墨放在哪裏。[5][21][22][23]"
+        ]
+      ],
+      "devotionalLength": 254,
+      "themes": [
+        "誰在說話",
+        "傳講與書寫",
+        "被擄與重建"
+      ],
+      "history": [
+        "約西亞至西底家、兩次被擄及其後。The Met 14.1.393a–d 埃及書寫工具用作比較。"
+      ],
+      "arguments": [
+        "卷首人名、王年與第一身。",
+        "同卷書讀作耶利米的話和上主的話，文士的參與沒有抹去差遣。"
+      ],
+      "connections": [
+        "845 代下 36 所說的口，847 口中受託、862 抗議、885 成卷、898 結尾。"
+      ],
+      "debates": [
+        "希伯來與古希臘的篇幅和次序、兩次下筆與抄本史不能直接等同。"
+      ],
+      "applications": [
+        "記起讀經給我們聽的聲音，三位王各記一事。"
+      ],
+      "studyFocus": "1:1–4 從連屬的複數轉單數，1:4 說話的人稱。36:8–11、17–18 檢查卷上是誰的話。",
+      "meditation": "哪個稱呼讓我認識先知？誰給我讀經，希望和誰一起讀？",
+      "faith": "人手抄寫、口述和公開宣讀並未削弱神話語的權柄。",
+      "range": "全卷"
     }
   },
   "canonical": {
