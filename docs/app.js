@@ -449,21 +449,28 @@ function source([s,url,category,pg]){
  return '<small>'+esc(type)+(pg?' · '+esc(pg):'')+'</small>'+link(url,esc(s)+' ↗')
 }
 const markedPhrase=s=>esc(s).replace(/\*\*([^*]+)\*\*/g,'<mark>$1</mark>')
-function wordLines({lang,version,lines}){
+function wordLines({lang,version,lines},notes){
  const dir=lang==='he'||lang==='arc'?'rtl':'ltr'
- return '<ol class="word-lines">'+lines.map(([original,literal,excerpt])=>
+ const count='零一二三四五六七八九十'[lines.length]||lines.length
+ const hasExcerpt=version&&lines.some(line=>line[2])
+ const title=count+'句原文'+(hasExcerpt?'、直譯與'+version:'與直譯')+'對照'
+ const book='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 4.5q5.1-1.9 9 1.5 4-3.4 9-1.5v14q-5.1-1.9-9 1.5-4-3.4-9-1.5Z"/><path d="M12 6v14"/></svg>'
+ return '<details class="more-lines"><summary>'+book+esc(title)+'</summary>'+
+ '<ol class="word-lines">'+lines.map(([original,literal,excerpt])=>
   '<li><div class="word-original"><bdi lang="'+esc(lang)+'" dir="'+dir+'">'+markedPhrase(original)+'</bdi></div>'+
   '<div><span>直譯</span>'+markedPhrase(literal)+'</div>'+
   (excerpt?'<div class="word-version"><span>'+esc(version)+'</span>'+markedPhrase(excerpt)+'</div>':'')+'</li>'
- ).join('')+'</ol>'
+ ).join('')+'</ol>'+paras(notes)+'</details>'
 }
 function wordNote([term,pronunciation,gloss,reference,...notes],example){
  const hebrew=/[\u0590-\u05ff]/.test(term)
+ // Keep the meaning and translation explanation visible. Only fold the examples and their further notes.
+ const compare=example?.lines?.length
  return '<section class="word">'+
  '<div class="lexeme"><div class="script"><bdi lang="'+(hebrew?'he':'grc')+'" dir="'+(hebrew?'rtl':'ltr')+'">'+esc(term)+'</bdi></div>'+
- '<i class="sound" dir="ltr">'+esc(pronunciation)+'</i></div>'+
- '<div class="sense"><h3><span>這裏的意思</span><strong>'+esc(gloss)+'</strong></h3><small>'+esc(reference)+'</small></div>'+
- (example?paras(notes.slice(0,1))+wordLines(example)+paras(notes.slice(1)):paras(notes))+'</section>'
+ '<h3><strong>'+esc(gloss)+'</strong></h3></div>'+
+ '<div class="sense"><i class="sound" dir="ltr">'+esc(pronunciation)+'</i><small>'+esc(reference)+'</small></div>'+
+ (compare?paras(notes.slice(0,2))+wordLines(example,notes.slice(2)):paras(notes))+'</section>'
 }
 function familyTree([heading,...notes]){
  const branch=(name,relation)=>'<li><b>'+name+'</b><small>'+relation+'</small></li>'
