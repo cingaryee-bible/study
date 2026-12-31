@@ -259443,6 +259443,455 @@
       "meditation": "1:1–2 昔今與夜哭。",
       "faith": "不把對神的苦問解作失信，分清作品與人物之聲。",
       "range": "全卷"
+    },
+    "10887": {
+      "id": 10887,
+      "book": "耶利米哀歌",
+      "day": 900,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מְנַחֵם",
+          "mənaḥēm",
+          "安慰的人",
+          "哀 1:2、9、16、17、21",
+          "נחם 的 Piel 主動分詞，陽性單數，指做這件事的人。有四次用了「沒有」，另一次在第 16 節，是這人離我甚遠。第 17 節說找不到人安慰她，到了第 21 節，換了一個小小的人稱字尾，成了沒有人安慰我。[4][5][8]"
+        ],
+        [
+          "רְאֵה … וְהַבִּיטָה",
+          "rəʾēh … wəhabbîṭāh",
+          "請看……請留意",
+          "哀 1:11–12",
+          "先是 ראה 基本式，再是 נבט 的使役式，都是陽性單數命令式，向耶和華懇求。下一節 הַבִּיטוּ וּרְאוּ（habbîṭû ûrəʾû），兩個動詞次序對調，還一起變成複數。路上的每個人也受邀，來看她剛請神看的事。[2][4][5][9][10]"
+        ],
+        [
+          "מֵשִׁיב נַפְשִׁי",
+          "mēšîḇ nap̄šî",
+          "使我恢復生氣的人",
+          "哀 1:16",
+          "שׁוב 的使役式主動分詞，陽性單數，後接「我的性命」。第 11 節用同一詞根的使役式不定詞，說百姓換糧要保住性命。放在「安慰的人」旁邊，這句就讓我們聽到她想重新有力量活下去。[4][5][7][11][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米哀歌 1，繁體正文及隨文註記",
+          "https://www.bible.com/zh-TW/bible/312/LAM.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米哀歌 1，繁體正文及隨文註記",
+          "https://www.bible.com/zh-TW/bible/2625/LAM.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米哀歌 1，繁體正文及隨文註記",
+          "https://www.bible.com/zh-TW/bible/40/LAM.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Westminster Leningrad Codex，耶利米哀歌 1，原文、分節與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Lam.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，詞類、詞幹、詞形、人稱、性數及詞綴",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "語法"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Lamentations 1，1–11、12–22 節及過路人的呼聲",
+          "https://biblehub.com/commentaries/cambridge/lamentations/1.htm",
+          "學術註釋"
+        ],
+        [
+          "NET Bible｜Lamentations 1，9–13、16、19、21 節，譯法、詞義與異讀",
+          "https://www.biblegateway.com/passage/?search=lamentations%201&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נחם 條，頁內 Brown-Driver-Briggs",
+          "https://biblehub.com/hebrew/5162.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ראה 條，頁內 Brown-Driver-Briggs",
+          "https://biblehub.com/hebrew/7200.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נבט 條，頁內 Brown-Driver-Briggs",
+          "https://biblehub.com/hebrew/5027.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁוב 條，頁內 Brown-Driver-Briggs",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נֶפֶשׁ 條，頁內 Brown-Driver-Briggs",
+          "https://biblehub.com/hebrew/5315.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 31:11–17，錫安的五穀與安慰，拉結為兒女哀哭",
+          "https://www.bible.com/zh-TW/bible/2625/JER.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 69:19–26，無人安慰，苦膽和醋",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.69.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Fish Net，25.3.225，物件紀錄、出處及定年",
+          "https://www.metmuseum.org/art/collection/search/552467",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜Object 552467，材質、署名及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/552467",
+          "館藏資料"
+        ],
+        [
+          "The Met｜25.3.225，館方圖片",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/62372.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像的 CC0 使用條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:9",
+          "question": "怎樣知道說話的人換了？",
+          "phrases": [
+            "求你看顧**我的**苦難",
+            "求你看顧**我的**苦難",
+            "**她說**"
+          ],
+          "explanation": "新譯本明說她開口了。原文沒有「她說」兩字，卻把「她的」換成「我的」。留意這是在詩的上半段。[1][2][3][4][6]"
+        },
+        {
+          "ref": "1:11",
+          "question": "貴重物品換糧，想讓人得到甚麼？",
+          "phrases": [
+            "為要**恢復精力**",
+            "要**救性命**",
+            "為了**維持生命**"
+          ],
+          "explanation": "垂危的人要有力氣活下去。把這幾字留下，待會兒看看她盼望安慰她的人能為她做甚麼。[1][2][3][7][11][12]"
+        },
+        {
+          "ref": "1:12",
+          "question": "路人聽見的是一句祝願，還是一句追問？",
+          "phrases": [
+            "這對你們**不算什麼嗎**",
+            "**願**這事不要發生在你們身上",
+            "你們**毫不在意嗎**"
+          ],
+          "explanation": "和修把它讀成願災禍遠離路人，另兩譯追問路人介不介意。無論從哪一句讀起，下一句都是請人留意她的痛。[1][2][3][6][7]"
+        },
+        {
+          "ref": "1:16",
+          "question": "這回她需要誰來幫助？",
+          "phrases": [
+            "那安慰我、使我**恢復精神**的",
+            "那安慰我、使我**重新得力**的",
+            "那安慰我、使我**重新振作**的"
+          ],
+          "explanation": "三譯都把安慰和重新有力連在一起。回看第 11 節，這個用語也能說到一口糧給人的幫助。[1][2][3][7][11]"
+        },
+        {
+          "ref": "1:21",
+          "question": "她怎樣知道有人聽見？",
+          "phrases": [
+            "人們**聽見**我嘆息",
+            "有人**聽見**我嘆息",
+            "有人**聽見**我的唉哼"
+          ],
+          "explanation": "三譯照希伯來正文把聽見當成已發生的事。往下再找一次「聽見」，一群人的反應是歡喜。她最盼望的事仍沒有人做。[1][2][3][4][7]"
+        }
+      ],
+      "passage": "耶利米哀歌 1",
+      "focus": [
+        "1:9",
+        "1:11",
+        "1:12",
+        "1:16",
+        "1:21"
+      ],
+      "images": [
+        [
+          "lamentations-rolled-net.jpg",
+          "黑白照片中，深色的細網緊緊捲在一起，網身纏着一圈圈淺色細繩。",
+          "捲起的麻繩漁網｜埃及底比斯，羅馬時期，或屬公元一世紀",
+          "The Metropolitan Museum of Art, New York · Rogers Fund, 1925 · 25.3.225 · Public Domain · CC0",
+          "https://www.metmuseum.org/art/collection/search/552467",
+          "看過第 661 日的漁網，今天可以把它想成放在腳前。照片中網是收起來的。第 13 節說，網張開以後，人的腳怎麼了？這是埃及漁具，詩人沒有交代網的種類。要留意的是，誰動手張網，又是誰在往後退。[2][15][16][17][18]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "錫安無人安慰",
+        "換糧",
+        "認罪和申訴"
+      ],
+      "history": [
+        "被擄、祭司斷氣，羅馬時期漁具不能判定詩中網種。"
+      ],
+      "arguments": [
+        "五次安慰，三次當事人請神看，仇敵聽見卻歡喜。"
+      ],
+      "connections": [
+        "耶 31 安慰與拉結，詩 69 膽醋。"
+      ],
+      "debates": [
+        "12 祝願或追問，21 聽啊或聽見了。"
+      ],
+      "applications": [
+        "為失去氣力的人預備一餐。"
+      ],
+      "studyFocus": "11、16、19 使性命回來的三個用法。",
+      "meditation": "對照換糧、斷氣和安慰的人離開。",
+      "faith": "受辱者認罪仍可控告嘲笑她的人。",
+      "range": "1"
+    },
+    "10888": {
+      "id": 10888,
+      "book": "耶利米哀歌",
+      "day": 901,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הֵשִׁיב … לֹא הֵשִׁיב",
+          "hēšîḇ … lōʾ hēšîḇ",
+          "收回……沒有收回",
+          "哀 2:3、8",
+          "兩次都是 שׁוב 使役式第三人稱陽性單數完成式。第 3 節明說是右手，第 8 節只說手。保護的手收回了，毀壞的手卻沒有停下。多出來的否定詞，叫人聽出這兩句一樣沉重。[2][4][5][6][8][9]"
+        ],
+        [
+          "מוֹעֲדוֹ … מוֹעֵד",
+          "môʿăḏô … môʿēḏ",
+          "他的聚會之處……節期",
+          "哀 2:6–7、22",
+          "這個陽性單數名詞可指約定聚會的地方，也可指指定的日子。第 6 節首處帶第三人稱陽性單數字尾，說主自己的會所，接着說節期。等到第 7、22 節，同一個字再響起，來赴會的是誰呢？[1][2][3][4][5][7][10]"
+        ],
+        [
+          "שִׁפְכִי",
+          "šip̄ḵî",
+          "你要傾倒",
+          "哀 2:19",
+          "שׁפך 基本式第二人稱陰性單數命令式，請錫安把心像水一樣傾倒出來。回看第 4、11、12 節，還有三次傾倒。把每次所傾出的東西寫在一起，就更能明白這次為何要向主傾心。[4][5][7][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米哀歌 2，繁體正文及隨文註記",
+          "https://www.bible.com/zh-TW/bible/312/LAM.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米哀歌 2，繁體正文及隨文註記",
+          "https://www.bible.com/zh-TW/bible/2625/LAM.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米哀歌 2，繁體正文及隨文註記",
+          "https://www.bible.com/zh-TW/bible/40/LAM.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Westminster Leningrad Codex，耶利米哀歌 2，原文、分節與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Lam.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，詞類、詞幹、詞形、人稱、性數及詞綴",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "語法"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Lamentations 2，1–10、11–17、18–22 節，右手與說話者的轉換",
+          "https://biblehub.com/commentaries/cambridge/lamentations/2.htm",
+          "學術註釋"
+        ],
+        [
+          "NET Bible｜Lamentations 2，4、6–8、11–14、18–20 節，張弓、傾倒、比較與第三人稱",
+          "https://www.biblegateway.com/passage/?search=lamentations%202&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יָמִין 條，頁內 Brown-Driver-Briggs",
+          "https://biblehub.com/hebrew/3225.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁוב 條，頁內 Brown-Driver-Briggs",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מוֹעֵד 條，頁內 Brown-Driver-Briggs",
+          "https://biblehub.com/hebrew/4150.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁפך 條，頁內 Brown-Driver-Briggs",
+          "https://biblehub.com/hebrew/8210.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דָּגָן 條，頁內 Brown-Driver-Briggs",
+          "https://biblehub.com/hebrew/1715.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 21:10–16，耶路撒冷的準繩",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.21.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 48:1–3、9–13，錫安為全地所喜悅",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.48.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 50:1–6，全然美麗的錫安與召聚",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.50.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 52:12–14，焚燒聖殿和拆毀城牆",
+          "https://www.bible.com/zh-TW/bible/2625/JER.52.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米哀歌 1:4、9–13、16–18，誰能安慰，求神觀看",
+          "https://www.bible.com/zh-TW/bible/2625/LAM.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cubit measuring rod，15.3.1128，物件紀錄、出處及定年",
+          "https://www.metmuseum.org/art/collection/search/557017",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜Object 557017，材質、署名及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/557017",
+          "館藏資料"
+        ],
+        [
+          "The Met｜15.3.1128，館方圖片",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/LC-15_3_1128_EGDP026824.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像的 CC0 使用條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:4",
+          "question": "收回的右手，現在怎樣了？",
+          "phrases": [
+            "**右手**就位",
+            "舉起**右手**",
+            "他的**右手**已經預備好"
+          ],
+          "explanation": "三譯或寫出姿勢，或點出準備好了。上半句說張弓，下半句說殺戮，這隻手讓城裏的人想起敵人來。[1][2][3][6][7]"
+        },
+        {
+          "ref": "2:6",
+          "question": "甚麼地方被毀了？",
+          "phrases": [
+            "自己所定的**會所**",
+            "自己的**會幕**",
+            "屬他的**聚會之處**"
+          ],
+          "explanation": "和修讓人想起前一句帳幕，另兩譯更着重聚會。緊接着被忘記的節期，在原文又用了一次同一個名詞。[1][2][3][4][10]"
+        },
+        {
+          "ref": "2:12",
+          "question": "孩子開口要甚麼？",
+          "phrases": [
+            "**五穀**和酒在哪裡呢",
+            "**餅**和酒在哪裏呢",
+            "**五穀**和酒在哪裡呢"
+          ],
+          "explanation": "דָּגָן（dāḡān）是陽性單數名詞，指穀物。和修讓人直接想到入口的餅，另兩譯把糧食的來源保留下來。孩子倒在廣場上，眼前連這些日用的食物也沒有了。[1][2][3][4][5][7][12]"
+        },
+        {
+          "ref": "2:13",
+          "question": "他想找個可相比的，為的是甚麼？",
+          "phrases": [
+            "好**安慰你**呢",
+            "好**安慰你**呢",
+            "好**安慰你**呢"
+          ],
+          "explanation": "句首的動詞可以有作見證或比較的理解，和修註腳兩者並列。後面三譯都說得很清楚，他這樣費心找話，是想安慰她。[1][2][3][6][7]"
+        },
+        {
+          "ref": "2:18",
+          "question": "這一節從誰的心開始？",
+          "phrases": [
+            "**你的心**要向主呼求",
+            "**他們的心**哀求主",
+            "你要**一心**向主哀求"
+          ],
+          "explanation": "和修保留第三人稱，標準譯本在註腳也列出這讀法。另兩譯正文把它跟隨後對城牆的呼籲一起讀。無論如何，到下一節都是向主傾心。[1][2][3][4][7]"
+        }
+      ],
+      "passage": "耶利米哀歌 2",
+      "focus": [
+        "2:4",
+        "2:6",
+        "2:12",
+        "2:13",
+        "2:18"
+      ],
+      "images": [
+        [
+          "lamentations-measuring-rod.jpg",
+          "淡色背景上橫放着一根細長的木尺，邊沿稍彎，表面有深淺不一的紋路。",
+          "木量尺｜埃及利什特北部，約主前 1981–1640 年",
+          "The Metropolitan Museum of Art, New York · Rogers Fund, 1915 · 15.3.1128 · Public Domain · CC0",
+          "https://www.metmuseum.org/art/collection/search/557017",
+          "眼前的木尺長 70.5 厘米。第 8 節說拉開的是準繩，與手上拿起一把尺的動作有別。這兩種量度工具都使人想到先定好範圍再動工。耶和華已定意要在這範圍裏做甚麼？回看王下 21:13，準繩早已出現在耶路撒冷受審的預告裏。[2][13][18][19][20][21]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "主如仇敵",
+        "過節",
+        "為孩子舉手"
+      ],
+      "history": [
+        "耶 52 迦勒底軍拆牆，王下 21 準繩，埃及木尺作比較。"
+      ],
+      "arguments": [
+        "手收回保護卻不停止毀滅，聖殿有仇敵喧嚷。"
+      ],
+      "connections": [
+        "詩 48、50 的讚美到過路人口中，哀 1 問有何可比。"
+      ],
+      "debates": [
+        "13 證明和比較，18 第三人稱和呼籲。"
+      ],
+      "applications": [
+        "不急用自身經歷安慰人，為孩子禱告和供應。"
+      ],
+      "studyFocus": "主的怒氣、眼見者的肝膽、孩子的性命、錫安的心，四次傾倒。",
+      "meditation": "12–13 孩子的話與比喻，19 舉手。",
+      "faith": "神成就命定仍可問為何，承認苦難不讓犯罪合理化。",
+      "range": "2"
     }
   },
   "canonical": {
