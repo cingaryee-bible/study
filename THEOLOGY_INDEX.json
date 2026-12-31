@@ -256148,6 +256148,789 @@
       "meditation": "10 遺忘的群體與 17–18 懼怕。",
       "faith": "不可按生還情況判信心，也不以神諭合理化暴行。",
       "range": "39"
+    },
+    "10875": {
+      "id": 10875,
+      "book": "耶利米書",
+      "day": 888,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אִסְפוּ … וַיַּאַסְפוּ",
+          "ʾisp̄û … wayyaʾasp̄û",
+          "收聚吧……他們收聚了",
+          "耶 40:10、12",
+          "אסף 的兩個基本式。對眾人的命令式，到敘事裏成了第三人稱複數的行動。第 12 節再寫到酒和夏天的果子，沒有逐項重列油。[21][7][8]"
+        ],
+        [
+          "וְאַכֶּה … יַכֶּכָּה",
+          "wəʾakkeh … yakkeḵā",
+          "讓我殺……他殺你",
+          "耶 40:15",
+          "נכה 的使役式。第一人稱意願式，接着是第三人稱未完成式帶第二人稱詞尾。約哈難提議自己動手，為要阻止另一個人做同一個動作。[22][7][8]"
+        ],
+        [
+          "וַיָּשֻׁבוּ",
+          "wayyāšuḇû",
+          "他們回來、轉身",
+          "耶 40:12，41:14",
+          "שוב 的基本式敘事未完成式，第三人稱陽性複數。第一處從各國回到猶大，第二處從擄走他們的人那裏轉向約哈難。第二次轉身，卻未能回到原先安頓的地方。[23][7][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本・繁體｜耶利米書 40，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.40.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 40，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 40，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.40.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本・繁體｜耶利米書 41，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.41.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 41，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 41，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.41.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 40、41，希伯來文底本及形態標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，核對人稱、詞幹及語法",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Jeremiah 40，1、5、15 節，釋放記述、句法和殺人提議",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2040&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 40，1–6 節，拉瑪與護衛長的話",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/40.htm",
+          "學術註釋"
+        ],
+        [
+          "NET Bible｜Jeremiah 41，1、5–9 節，七月、弔喪及坑中死者",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2041&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 41，1、6、9 節，席間款待、迎接與水坑",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/41.htm",
+          "學術註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），39:11–40:6，護衛長給先知的選擇",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Oil jug，34.126.44，年代、來源及圖像",
+          "https://www.metmuseum.org/art/collection/search/323154",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜323154，媒材、署名、原圖與公有領域記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/323154",
+          "館藏資料"
+        ],
+        [
+          "The Met｜34.126.44，館方原圖",
+          "https://images.metmuseum.org/CRDImages/an/web-large/me34_126_44.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 39，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 26，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 25:22–26，七月及埃及",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H622 אסף，收聚農作物（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/622.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H5221 נכה，擊打、殺害（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5221.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7725 שוב，回去或轉身（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "40:1",
+          "question": "釋放前，耶利米在哪裏？",
+          "phrases": [
+            "與所有**將被擄**",
+            "鎖在耶路撒冷和猶大**被擄**到巴比倫的人中",
+            "在所有從耶路撒冷和猶大**被擄**到巴比倫去的人中間"
+          ],
+          "explanation": "中標點明這群人的去向。三譯所說的釋放地點都是拉瑪，不能讀成耶利米先到了巴比倫。[9][1][2][3]"
+        },
+        {
+          "ref": "40:10",
+          "question": "基大利吩咐怎樣處理收成？",
+          "phrases": [
+            "只管**收聚**酒",
+            "當**積蓄**酒",
+            "只管**收存**酒"
+          ],
+          "explanation": "「收聚」帶出從各處帶回來的動作，「積蓄」讓人想到還要為日後生活預備。[1][2][3]"
+        },
+        {
+          "ref": "40:16",
+          "question": "省長如何評價警告？",
+          "phrases": [
+            "以實瑪利的話是**假的**",
+            "以實瑪利的話是**假的**",
+            "都是**謊話**"
+          ],
+          "explanation": "這是基大利對約哈難的判斷。下一章讓讀者有機會檢驗，說這話的人是否看清了危險。[1][2][3]"
+        },
+        {
+          "ref": "41:6",
+          "question": "邀請從哪裏來？",
+          "phrases": [
+            "**邊走邊哭**",
+            "**隨走隨哭**",
+            "**邊走邊哭**"
+          ],
+          "explanation": "三譯都寫出以實瑪利的動作，他口裏邀人去見的，正是他已經殺死的人。[4][5][6]"
+        },
+        {
+          "ref": "41:8",
+          "question": "田裏有甚麼？",
+          "phrases": [
+            "油和**蜂蜜**",
+            "油和**蜜**",
+            "油和**蜜**"
+          ],
+          "explanation": "中標指明是蜂蜜。三譯都有油，這是上章基大利叫大家收起來的東西之一。[4][5][6]"
+        },
+        {
+          "ref": "41:9",
+          "question": "死者與基大利有何關係？",
+          "phrases": [
+            "因基大利的**緣故**",
+            "因基大利**事件**",
+            "他和基大利所**擊殺**的人"
+          ],
+          "explanation": "新譯本附註原意未定。這裏語句難解，不能靠這半句把已死的基大利說成殺害八十人一行的同謀。[11][4][5][6]"
+        }
+      ],
+      "passage": "耶利米書 40–41",
+      "focus": [
+        "40:1",
+        "40:10",
+        "40:16",
+        "41:6",
+        "41:8",
+        "41:9"
+      ],
+      "images": [
+        [
+          "jeremiah-888-323154.jpg",
+          "深灰色小陶壺，圓肩、短頸，一個把手由口沿接到肩上。",
+          "陶油壺｜拉吉，約主前八世紀末至七世紀",
+          "The Metropolitan Museum of Art, New York · Gift of Harris D. and H. Dunscombe Colt, 1934 · 34.126.44 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/323154",
+          "第 10 節，油和酒可以收入器皿。四十一章 8 節，油又在田間的儲藏中出現。看這把壺便容易想像，收成以後還要有東西盛載。這是拉吉出土的油壺，不能證實米斯巴的人用同樣的壺，更不知道那十個人用甚麼收藏。[2][5][14][15][16][17]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "歸回與分散",
+        "信任與欺騙",
+        "暴行之後"
+      ],
+      "history": [
+        "米斯巴、拉瑪、基遍與北方朝聖者。The Met 34.126.44 拉吉油壺。"
+      ],
+      "arguments": [
+        "解鎖後先知選擇。",
+        "省長接待與死後的邀請。",
+        "獲救仍怕。"
+      ],
+      "connections": [
+        "877 亞希甘、887 先知、王下 25、889 埃及。"
+      ],
+      "debates": [
+        "兩次釋放、40:5、七月年份、41:9 坑中屍首。"
+      ],
+      "applications": [
+        "為食物的存放及烹調預備。"
+      ],
+      "studyFocus": "40:6、8、12 和 41:6 誰仍可以來到基大利那裏？",
+      "meditation": "40:10–12 積蓄，41:13–18 脫險後的懼怕。",
+      "faith": "記錄護衛長的話不作神諭，禁止以結果肯定暗殺。",
+      "range": "40、41"
+    },
+    "10876": {
+      "id": 10876,
+      "book": "耶利米書",
+      "day": 889,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שְׁלַחְתֶּם … שְׁלָחַנִי",
+          "šəlaḥtem … šəlāḥanî",
+          "你們差遣……祂差遣我",
+          "耶 42:20–21",
+          "兩處都是 שלח 的基本式完成式。第二人稱陽性複數轉為第三人稱陽性單數，後者還接了「我」。差遣的方向也調轉了。[22][7][8]"
+        ],
+        [
+          "נִחַמְתִּי",
+          "niḥamtî",
+          "我感到遺憾、我轉意",
+          "耶 42:10",
+          "Niphal 完成式第一人稱單數。所指的是已經降下的災禍。句子把神的態度連到祂接下來願意怎樣對待留下的人，不是說先前的審判弄錯了。[23][10][7][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本・繁體｜耶利米書 42，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.42.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 42，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 42，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.42.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本・繁體｜耶利米書 43，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.43.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 43，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.43.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 43，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.43.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 42、43，希伯來文底本及形態標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，核對人稱、詞幹及語法",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Jeremiah 42，1、10、20 節，人物、條件及自欺",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2042&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 42，10、20 節，轉意和判詞",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/42.htm",
+          "學術註釋"
+        ],
+        [
+          "NET Bible｜Jeremiah 43，2、9–10、12 節，宮門的構造、代詞、牧人與外衣",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2043&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 43，8–13 節，答比匿與難解的建築詞",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/43.htm",
+          "學術註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），42:1–43:7，誰在說話和拒絕的對象",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cuneiform cylinder with inscription of Nebuchadnezzar II describing the rebuilding of the temple of the mother-goddess Ninmah/Belet-ili at Babylon，86.11.59，年代、來源及圖像",
+          "https://www.metmuseum.org/art/collection/search/321675",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜321675，媒材、署名、原圖與公有領域記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321675",
+          "館藏資料"
+        ],
+        [
+          "The Met｜86.11.59，館方原圖",
+          "https://images.metmuseum.org/CRDImages/an/web-large/DP-23655-005.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 41，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 24，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 1，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜馬太福音 2:13–15，另一個往埃及的吩咐",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7971 שלח，差遣（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7971.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H5162 נחם，遺憾及轉意（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5162.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H1129 בנה，建立（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1129.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "42:3",
+          "question": "眾人怎樣稱神？",
+          "phrases": [
+            "**你的神**耶和華",
+            "耶和華—**你的　神**",
+            "耶和華**你的　神**"
+          ],
+          "explanation": "他們請先知替「我們」尋路，此刻用的卻是向着先知的單數稱呼。[1][2][3]"
+        },
+        {
+          "ref": "42:6",
+          "question": "甚麼樣的答案也肯接受？",
+          "phrases": [
+            "無論是**好是壞**",
+            "無論是**好是歹**",
+            "不論是**甜是苦**"
+          ],
+          "explanation": "新譯本用味道表達好歹。三譯都讓說話的人以「我們」承諾聽從。[1][2][3]"
+        },
+        {
+          "ref": "42:10",
+          "question": "上主如何看已降下的災禍？",
+          "phrases": [
+            "感到**後悔**",
+            "感到**遺憾**",
+            "**回心轉意**"
+          ],
+          "explanation": "前兩種讀法保留哀痛，第三種把讀者帶到應許的轉變。再看前面的兩個「不」，神將不再怎樣對待他們？[23][1][2][3]"
+        },
+        {
+          "ref": "42:20",
+          "question": "受騙的人是誰？",
+          "phrases": [
+            "實在是**自欺**",
+            "行詭詐**害自己**",
+            "自己**欺騙自己**"
+          ],
+          "explanation": "和修寫出他們損害自己的後果。這個難句也可理解為犯了一個會丟掉性命的錯。[9][1][2][3]"
+        },
+        {
+          "ref": "43:2",
+          "question": "有甚麼是他們否認的？",
+          "phrases": [
+            "沒有**派遣**你",
+            "並沒有**差遣**你",
+            "並沒有**差遣**你"
+          ],
+          "explanation": "同一段話裏，他們仍稱耶和華為我們的神。衝突在於誰有權代表祂傳話。[4][5][6]"
+        },
+        {
+          "ref": "43:9",
+          "question": "大石藏在哪裏？",
+          "phrases": [
+            "磚窯的**灰泥中**",
+            "砌磚的**石墩上**",
+            "磚窯的**灰泥中**"
+          ],
+          "explanation": "描述建築的用詞罕見，具體構造有爭議。三譯同意是在法老宮門口，猶大人看得見藏石的動作。[11][12][4][5][6]"
+        },
+        {
+          "ref": "43:12",
+          "question": "牧人怎樣處理外衣？",
+          "phrases": [
+            "牧人**清掃**外衣",
+            "牧人**披上**外衣",
+            "牧人**披上**衣服"
+          ],
+          "explanation": "中標把征服寫成掃清，和修和新譯本讓人想起披衣。另有主語的差別，新譯本按希臘古譯由「他」焚廟，和修在句首保留「我」。[11][4][5][6]"
+        }
+      ],
+      "passage": "耶利米書 42–43",
+      "focus": [
+        "42:3",
+        "42:6",
+        "42:10",
+        "42:20",
+        "43:2",
+        "43:9",
+        "43:12"
+      ],
+      "images": [
+        [
+          "jeremiah-889-321675.jpg",
+          "紅褐色泥製圓筒上有一行行楔形字，筒身中間較寬，兩端收窄。",
+          "尼布甲尼撒二世建廟銘文｜新巴比倫，約主前 604–562 年",
+          "The Metropolitan Museum of Art, New York · Purchase, 1886 · 86.11.59 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/321675",
+          "館方據銘文指出，國王記述他重建巴比倫人所敬拜的「母神」Ninmah 的廟。館方對出土地巴比倫存疑。在這位王留下的文字裏，他是建廟的人。讀到四十三章 10–13 節，先知又怎樣形容同一位王和埃及廟宇的將來？這件器物沒有記述他抵達答比匿。[5][14][15][16][17]"
+        ]
+      ],
+      "devotionalLength": 262,
+      "themes": [
+        "求問與聽命",
+        "差遣",
+        "建立栽植"
+      ],
+      "history": [
+        "遷埃及、答比匿。The Met 86.11.59 建廟銘文非征服證據。"
+      ],
+      "arguments": [
+        "三個人稱和十天。",
+        "拒聽仍稱我們的神。",
+        "法老宮門藏石。"
+      ],
+      "connections": [
+        "847 同在、866 被擄者、888 米斯巴、太 2。"
+      ],
+      "debates": [
+        "耶撒尼亞、他或我、宮門用詞與外衣。"
+      ],
+      "applications": [
+        "禱告區分需要與方案。"
+      ],
+      "studyFocus": "42:20–21 來回差遣，43:1–2 否認，10 神召王。",
+      "meditation": "42:11、14 恐懼與稱呼。",
+      "faith": "不阻人避難，不以自稱奉差要求服從。",
+      "range": "42、43"
+    },
+    "10877": {
+      "id": 10877,
+      "book": "耶利米書",
+      "day": 890,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "תָּקִימְנָה … יָקוּם",
+          "tāqîmnâ … yāqûm",
+          "你們堅定……它站得住",
+          "耶 44:25、28",
+          "同一個 קום。前者是使役式，第二人稱陰性複數，特別向婦女說，把所許的願立定吧。後者是基本式第三人稱陽性單數，所說的「話」能否站立、應驗？人的堅持與話的可靠在這裏分開了。[22][9][7][8]"
+        ],
+        [
+          "בָּנִיתִי … אֲנִי הֹרֵס",
+          "bānîṯî … ʾănî hōrēs",
+          "我建立了……我正在拆毀",
+          "耶 45:4",
+          "先是基本式完成式第一人稱單數，跟着獨立的「我」和主動分詞。兩個相反動作都由上主說出，下半節栽植和拔出也有同樣結構。[24][7][8]"
+        ],
+        [
+          "תְּבַקֶּשׁ לְךָ",
+          "təḇaqqeš ləḵā",
+          "你為自己尋求",
+          "耶 45:5",
+          "Piel 未完成式第二人稱陽性單數，介詞帶同一人稱的詞尾。下一句用否定詞和同一動詞禁止巴錄這樣求。受話者和「為自己」都不可略去。[23][7][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本・繁體｜耶利米書 44，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.44.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 44，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 44，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.44.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本・繁體｜耶利米書 45，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.45.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 45，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.45.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 45，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.45.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 44、45，希伯來文底本及形態標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，核對人稱、詞幹及語法",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Jeremiah 44，17–19、25、28–30 節，說話者、許願與預兆",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2044&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 44，15–19 節，還願、餅和說話的人",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/44.htm",
+          "學術註釋"
+        ],
+        [
+          "NET Bible｜Jeremiah 45，1、3–5 節，書卷、愁苦、上主的話和列國",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2045&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 45，全章，對大事的期望與得回性命",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/45.htm",
+          "學術註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），44:1–45:5，兩種解釋和巴錄的期望",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model food offering, cake，20.3.261，年代、來源及圖像",
+          "https://www.metmuseum.org/art/collection/search/572202",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜572202，媒材、署名、原圖與公有領域記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/572202",
+          "館藏資料"
+        ],
+        [
+          "The Met｜20.3.261，館方原圖",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/LC-20_3_261_EGDP037730.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 7，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 36，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 39，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 42，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H6965 קום，堅立誓願和話語應驗（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6965.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H1245 בקש，尋求（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1245.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H1129 בנה，建立（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1129.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7998 שלל，所得的戰利品（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7998.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "44:15",
+          "question": "哪些人知道燒香的事？",
+          "phrases": [
+            "知道**妻子**",
+            "知道**自己妻子**",
+            "知道**自己的妻子**"
+          ],
+          "explanation": "三譯都先交代了丈夫知情，才讓讀者聽見後面的反問。[1][2][3]"
+        },
+        {
+          "ref": "44:17",
+          "question": "他們把甚麼視為有福的證據？",
+          "phrases": [
+            "得以**飽食**",
+            "得以**吃飽**",
+            "**吃得飽**"
+          ],
+          "explanation": "第 18 節又提起缺乏。要聽懂這群人的堅持，不能跳過餐桌上的轉變。[1][2][3]"
+        },
+        {
+          "ref": "44:19",
+          "question": "反問說丈夫做到哪一步？",
+          "phrases": [
+            "丈夫**同意**",
+            "丈夫沒有**參與**",
+            "丈夫**不知道**"
+          ],
+          "explanation": "原文大意是「沒有我們的丈夫嗎」，可以指知情、認可或參與。和修也註明開頭「婦女們說」據古譯本補入。[9][1][2][3]"
+        },
+        {
+          "ref": "44:28",
+          "question": "誰的話終能怎樣？",
+          "phrases": [
+            "話語會**成就**",
+            "話**站得住**",
+            "話**實現**"
+          ],
+          "explanation": "和修讓人聽見站立的動作，另兩譯說出檢驗的方法，要看話能否成為事實。[22][1][2][3]"
+        },
+        {
+          "ref": "45:3",
+          "question": "寫字的人還欠甚麼？",
+          "phrases": [
+            "不得**安息**",
+            "不得**安歇**",
+            "得不著**安寧**"
+          ],
+          "explanation": "三譯都把呻吟或嘆息和困乏連起來。不要只記得第 5 節的警告，卻忘了神先重述的這句話。[4][5][6]"
+        },
+        {
+          "ref": "45:5",
+          "question": "巴錄獲保留甚麼？",
+          "phrases": [
+            "使你**保住**自己的性命",
+            "**保全**你的性命",
+            "使你**撿回**自己的性命"
+          ],
+          "explanation": "中標旁註保留性命如戰利品的比喻，還記得以伯‧米勒也聽過這句話嗎？[20][25][4][5][6]"
+        }
+      ],
+      "passage": "耶利米書 44–45",
+      "focus": [
+        "44:15",
+        "44:17",
+        "44:19",
+        "44:28",
+        "45:3",
+        "45:5"
+      ],
+      "images": [
+        [
+          "jeremiah-890-572202.jpg",
+          "一件圓而稍扁的泥製餅模型，灰褐色，邊緣和表面有裂痕。",
+          "泥製供餅模型｜埃及底比斯 Wah 墓，約主前 1981–1975 年",
+          "The Metropolitan Museum of Art, New York · Rogers Fund and Edward S. Harkness Gift, 1920 · 20.3.261 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/572202",
+          "遠看像餅，館方記錄的材料卻是泥。這是較早的埃及墓葬用品，不是猶大人給「天后」所做的餅。第 19 節提到製餅的模樣，卻沒有留下圖樣。用這件實物練習分辨造型和材質，不能據此指認受敬奉的是哪一位神明。[2][14][15][16][17]"
+        ]
+      ],
+      "devotionalLength": 263,
+      "themes": [
+        "偶像與因果",
+        "誰的話站立",
+        "巴錄的嘆息"
+      ],
+      "history": [
+        "埃及聚落與合弗拉。The Met 20.3.261 埃及隨葬供餅模型。"
+      ],
+      "arguments": [
+        "同一群人記得飽足和災禍，先知說主記念燒香。",
+        "倒回約雅敬第四年。"
+      ],
+      "connections": [
+        "853 舉家做餅，885 執筆，887 生命，889 建立栽植。"
+      ],
+      "debates": [
+        "44:19、25 說話者，45 大事和執筆內容。"
+      ],
+      "applications": [
+        "為記錄眾人需要的人留一行。"
+      ],
+      "studyFocus": "44、45 兩次轉述人的話和人要保住的命。",
+      "meditation": "17–23 因果、45:3–5 哀嘆與勸告。",
+      "faith": "不以順利證明神明，不以警告否定哀聲。",
+      "range": "44、45"
     }
   },
   "canonical": {
