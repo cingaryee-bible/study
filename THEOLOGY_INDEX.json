@@ -273916,6 +273916,282 @@
       "meditation": "餘地的用途、做工的人和城名。",
       "faith": "保留以西結殿城分別與啟示錄羔羊為殿。",
       "range": "48"
+    },
+    "10949": {
+      "id": 10949,
+      "book": "以西結書",
+      "day": 963,
+      "kind": "整合",
+      "revision": 2,
+      "words": [
+        [
+          "רוּחִי",
+          "rûḥî",
+          "我的靈／我的氣息",
+          "結 36:27，37:14",
+          "名詞 רוּחַ 加上第一人稱單數詞尾。兩節的「我」都是耶和華。36:26 剛提到「新靈」，下一節就說「我的靈」。37:8 還缺少的氣息，到了第 14 節，同樣由這位說「我的」主賜下。兩段的下文讓人從行動和生命兩方面領會這個字。[2][4][5][12][13]"
+        ],
+        [
+          "לִי לְעָם",
+          "lî ləʿām",
+          "作我的子民",
+          "結 36:28，37:23、27",
+          "兩個詞都以介詞 לְ 開頭，第一個帶「我」的代詞詞尾，第二個接「子民」。在原句裏，前面配合「成為」的動詞，三次都說到以色列人跟神的關係。頭一次向「你們」說，後兩次說到「他們」。試把 37:23 和 27 分開讀，聽聽這幾個音在哪一次留到句末。[2][5][12][15]"
+        ],
+        [
+          "מִשְׁכָּנִי ／ אֶשְׁכָּן",
+          "miškānî / ʾeškān",
+          "我的居所／我要居住",
+          "結 37:27，43:7",
+          "前面是帶第一人稱單數詞尾的名詞，後面是同根動詞的第一人稱單數未完成式。第 37 章說神的居所會在他們中間。第 43 章，先知從殿裏聽見一個聲音說「我」要住下來。[5][8][12][19][20]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 36",
+          "https://www.bible.com/zh-TW/bible/312/EZK.36.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 36",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 36",
+          "https://www.bible.com/zh-TW/bible/40/EZK.36.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜以西結書 37",
+          "https://www.bible.com/zh-TW/bible/312/EZK.37.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 37",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 37",
+          "https://www.bible.com/zh-TW/bible/40/EZK.37.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜以西結書 43",
+          "https://www.bible.com/zh-TW/bible/312/EZK.43.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 43",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.43.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 43",
+          "https://www.bible.com/zh-TW/bible/40/EZK.43.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜以西結書 48",
+          "https://www.bible.com/zh-TW/bible/312/EZK.48.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 48",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.48.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 36:20、27–28，37:14、23、27，43:7，48:35，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רוּחַ，氣息與靈（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7307.htm",
+          "原文詞典"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 36:17–28，列國、新心與土地",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/36.htm",
+          "研經註釋"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 37:11–14、21–28，群體的盼望、聖所及居所的介詞",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/37.htm",
+          "研經註釋"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 43:7–9，殿與王宮相鄰",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/43.htm",
+          "研經註釋"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 48:30–35，城門與城名",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/48.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel，The Gospel Coalition Bible Commentary，37:21–28 平安的約與長存的聖所",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מִשְׁכָּן，居所（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4908.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שָׁכַן，居住（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7931.htm",
+          "原文詞典"
+        ],
+        [
+          "新譯本｜以西結書 48",
+          "https://www.bible.com/zh-TW/bible/40/EZK.48.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 1",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 11",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Brick with inscription of Nebuchadnezzar II recording his work on Ezida, the temple of the god Nabu at Borsippa，86.11.355，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/321979",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 321979，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321979",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜賽 39:5–8",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.39.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 40:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.40.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 46:1，尼波的譯名",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.46.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "36:20",
+          "question": "列國談起這群人時，哪一個動作聽起來格外刺耳？",
+          "phrases": [
+            "從他的土地**被趕出去了**",
+            "卻從耶和華的地**出來**",
+            "他們卻要從耶和華的地**出來**"
+          ],
+          "explanation": "中標點明這趟離開是被迫的。和修、新譯保留「出來」，要回頭讀第 19 節，才知道是誰把他們分散的。[1][2][3][12]"
+        },
+        {
+          "ref": "37:14",
+          "question": "「活過來」之前，神賜下甚麼？",
+          "phrases": [
+            "使我的**氣息**進入你們裡面",
+            "將我的**靈**放在你們裏面",
+            "把我的**靈**放在你們裡面"
+          ],
+          "explanation": "中標把這一節連回第 8、10 節的身體。和修和新譯讓人聽見 36:27 的應許。三譯都保留了「我的」，說話的主也要使他們在自己的土地上安頓下來。[4][5][6][13]"
+        },
+        {
+          "ref": "37:27",
+          "question": "上主要在哪裏安居？",
+          "phrases": [
+            "我的居所要在他們**中間**",
+            "我的居所必在他們**中間**",
+            "我的居所必在他們**當中**"
+          ],
+          "explanation": "原文的介詞也可表示「在他們上面」。第 26、28 節兩次用「在他們中間」一類的說法講到聖所，有助理解三譯為何都選擇從相伴來讀。[4][5][6][12][15]"
+        },
+        {
+          "ref": "43:7",
+          "question": "說話的人怎樣指向這地方？",
+          "phrases": [
+            "我要居住在**這裡**",
+            "我要住在**這裏**",
+            "我要住在**那裡**"
+          ],
+          "explanation": "按希伯來文的副詞讀，是「那裏」。新譯保留指向的距離，和修、中標讓讀者站在先知聽見聲音的地方。三譯都在下半句補明是住在以色列人中間。[7][8][9][12]"
+        },
+        {
+          "ref": "48:35",
+          "question": "城的名字聽起來像一句怎樣的話？",
+          "phrases": [
+            "耶和華**在這裡**",
+            "耶和華的**所在**",
+            "耶和華的**所在**"
+          ],
+          "explanation": "和修、新譯讓我們看見地名，中標讀起來像有人正在告訴我們，誰住在城中。回讀 43:7，從殿裏出來的那句話，到了城門口還聽得見。[10][11][21][17]"
+        }
+      ],
+      "passage": "以西結書整合，選讀 以西結書 36:17–28、以西結書 37:7–14、21–28、以西結書 43:1–9、以西結書 48:30–35",
+      "focus": [
+        "36:20",
+        "37:14",
+        "37:27",
+        "43:7",
+        "48:35"
+      ],
+      "images": [
+        [
+          "ezekiel-namebrick.jpg",
+          "長方形泥磚，窄面刻有兩行楔形文字。",
+          "尼布甲尼撒二世的建築銘文磚｜新巴比倫時期，約主前 604–562 年",
+          "The Met · 86.11.355 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321979",
+          "館方釋讀，銘文記下君王為波爾西帕的以西達廟所做的工程。廟中供奉古巴比倫人敬拜的「神明」尼波。對照結 48:35，異象中的城用誰的名字讓人記得它？這塊磚可見當時王室怎樣記功，並非以西結所見聖殿的遺物。[24][25][26][29]"
+        ]
+      ],
+      "devotionalLength": 262,
+      "themes": [
+        "聖名與列國",
+        "聖靈與生命",
+        "立約同住"
+      ],
+      "history": [
+        "王室建築銘文與被擄者在列國中的處境"
+      ],
+      "arguments": [
+        "先後三次稱謂",
+        "神的行動先於百姓回應",
+        "殿中聲音與城名"
+      ],
+      "connections": [
+        "結 1、11 東門與河邊",
+        "賽 39–40 兒孫、百姓和神"
+      ],
+      "debates": [
+        "37:27 居所位置",
+        "37:11 集體復甦及圖像的界限"
+      ],
+      "applications": [
+        "為搬遷的會友代禱"
+      ],
+      "studyFocus": "36:28 與 37:23、27 句序對讀，回應列國所知。",
+      "meditation": "37:14 與 36:27 的下文，列國的眼光。",
+      "faith": "神先潔淨並賜靈，順服為所賜的生命所結之果。",
+      "range": "以西結書 36:17–28、以西結書 37:7–14、21–28、以西結書 43:1–9、以西結書 48:30–35"
     }
   },
   "canonical": {
