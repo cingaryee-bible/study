@@ -263093,6 +263093,205 @@
       "meditation": "記得的地方與手中之物。",
       "faith": "結局指向以色列地，不把苦難當個人罪證。",
       "range": "6、7"
+    },
+    "30900": {
+      "id": 30900,
+      "book": "以西結書",
+      "day": 915,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הֲרָאִיתָ ／ אֵין יְהוָה רֹאֶה",
+          "hărāʾîṯā / ʾên YHWH rōʾeh",
+          "你看見了嗎／耶和華看不見",
+          "結 8:12，9:9",
+          "同一個 ראה，先用疑問詞加 Qal 完成式第二人稱陽性單數，問先知剛才看見了甚麼。到了長老口中，否定詞配主動分詞，斷言耶和華沒有察看。這一句話偏偏出現在神指給先知看的一幕裏。[2][4][14]"
+        ],
+        [
+          "וְהִתְוִיתָ תָּו",
+          "wəhiṯwîṯā tāw",
+          "你要做一個記號",
+          "結 9:4、6",
+          "Hiphil 動詞接同源名詞，像說「標上標記」。這名詞也是希伯來字母的末一個字母的名稱，有人因而想像古時字形。第 6 節卻只憑「有記號」說明要避開誰，沒有描述筆畫。它在這裏所起的作用，比我們猜想的圖案更確定。[4][6][11][13][15][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 8",
+          "https://www.bible.com/zh-TW/bible/312/EZK.8.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 8",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 8",
+          "https://www.bible.com/zh-TW/bible/40/EZK.8.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 8–9，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 8:1–18，異象、房間與敬拜",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/8.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），8:1–11:25，四幕所見和穿細麻衣的人",
+          "https://www.thegospelcoalition.org/commentary/Ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Scribe's Palette and Brushes，14.1.393a–d，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544302，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544302",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "中文標準譯本｜以西結書 9",
+          "https://www.bible.com/zh-TW/bible/312/EZK.9.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 9",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 9",
+          "https://www.bible.com/zh-TW/bible/40/EZK.9.CNV",
+          "繁體經文"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 9:1–11，墨盒、記號及先知的呼求",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/9.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ראה，看見（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7200.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תוה，做記號（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8427.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תו，記號（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8420.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜耶 7:8–11，神看見",
+          "https://www.bible.com/zh-TW/bible/2625/JER.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創 4:13–16，記號與保護",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.4.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:2",
+          "question": "第一眼像人，還是像火？",
+          "phrases": [
+            "好像**人的樣貌**",
+            "彷彿**火的形狀**",
+            "好像**人的樣子**"
+          ],
+          "explanation": "和修保留希伯來正文的 אֵשׁ（火）。中標和新譯的旁註都說明按希臘譯本讀作人。讀到腰部以下，三譯都仍然寫火。只有第一個「像甚麼」要分開處理。[1][2][3][4]"
+        },
+        {
+          "ref": "8:12",
+          "question": "暗中做的事，誰會理會？",
+          "phrases": [
+            "耶和華**不會查看**我們",
+            "耶和華**看不見**我們",
+            "耶和華**看不見**我們"
+          ],
+          "explanation": "中標使我們聽見他們以為無人過問。和修與新譯則讓人聽清楚同一節兩次說起「看見」。這句話是長老的自白，讀者已經看見它有多不可靠。[1][2][3][14]"
+        },
+        {
+          "ref": "9:4",
+          "question": "為誰做記號？",
+          "phrases": [
+            "為城中一切可憎行為**哀嘆**",
+            "為城中所做可憎之事**嘆息哀哭**",
+            "因城中所行的一切可憎的事而**歎息悲哀**"
+          ],
+          "explanation": "希伯來文連用兩個分詞，中標合在一處，和修和新譯分開表達。三譯都交代他們為甚麼難過。跟上一章門口的哭泣相比，關鍵在這個「為」字。[4][10][11][12]"
+        },
+        {
+          "ref": "9:9",
+          "question": "這次以哪句話作結？",
+          "phrases": [
+            "耶和華**不會查看**",
+            "他**看不見我們**",
+            "他**看不見我們**了"
+          ],
+          "explanation": "原文這次省去 8:12 的「我們」，中標也停在查看。和修與新譯補回所指的人。三譯都把離棄放在前面，讓看不見成了整句的結論。[4][10][11][12]"
+        }
+      ],
+      "passage": "以西結書 8–9",
+      "focus": [
+        "8:2",
+        "8:12",
+        "9:4",
+        "9:9"
+      ],
+      "images": [
+        [
+          "ezekiel-915-544302.jpg",
+          "一塊狹長的木製書寫用具，旁邊並排放着三枝細長的蘆葦筆。",
+          "書記的調色板與筆｜埃及，主前 664–332 年，木、墨和蘆葦",
+          "The Met · 14.1.393a–d · Rogers Fund, 1914 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544302",
+          "放在一起的筆和墨，能讓人想到寫字以前的準備。結 9:2 只說文士用的墨盒。這套埃及實物供比較書寫用具，不能據此畫出穿細麻衣的人繫在腰間的是哪一款。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 263,
+      "themes": [
+        "神的察看",
+        "冤屈與代求"
+      ],
+      "history": [
+        "搭模斯的哀哭與東向敬拜，書寫用具。"
+      ],
+      "arguments": [
+        "暗室的話到全城倒序重現。",
+        "墨盒的人先行又回報。"
+      ],
+      "connections": [
+        "耶 7:8–11、創 4:13–16。"
+      ],
+      "debates": [
+        "8:2 異讀，異象與歷史，記號字形。"
+      ],
+      "applications": [
+        "街頭的嘆息與城市代禱。"
+      ],
+      "studyFocus": "長老的視線、榮耀的移動與神的觀察。",
+      "meditation": "8:4、12，9:4、8–9 的呼求。",
+      "faith": "不以異象合理化暴力，不從生死判定信心。",
+      "range": "8、9"
     }
   },
   "canonical": {
