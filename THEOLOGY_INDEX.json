@@ -271232,6 +271232,725 @@
       "meditation": "34:4、16 聽應許，18–22 站在後來者的位置。",
       "faith": "辨明受害者無須為被逐擔責，基督捨命牧養。",
       "range": "34"
+    },
+    "10938": {
+      "id": 10938,
+      "book": "以西結書",
+      "day": 952,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "דָּם",
+          "dām",
+          "血、流血的責任",
+          "結 35:6",
+          "這個短字一節出現四次。先說以東自己要流血，再說血會追趕它。到了「你既不恨惡血」，聽者才知道它曾如何看待別人流血。[2][4][14]"
+        ],
+        [
+          "שְׁאָט",
+          "šəʾāṭ",
+          "輕蔑",
+          "結 36:5",
+          "這個名詞和內心的歡喜放在一起。原來望着一片廢墟而喜樂，也可以是輕看那裏原先居住的人的方式。[4][10][11][15]"
+        ],
+        [
+          "וּטְהַרְתֶּם",
+          "ûṭəhartem",
+          "你們就潔淨了",
+          "結 36:25",
+          "第二人稱複數，描述水灑下之後人的狀況。下半節同一字根換成「我要潔淨你們」，指出行動出於神。[4][11][16]"
+        ],
+        [
+          "בָּשָׂר",
+          "bāśār",
+          "肉、身體",
+          "結 36:26",
+          "先說從你們的肉體除掉石心，再說賜下一顆肉心。這裏「肉」和冷硬的石頭相對，指能夠回應神的活心。[4][11][13][17]"
+        ],
+        [
+          "רוּחִי",
+          "rûḥî",
+          "我的靈",
+          "結 36:27",
+          "上一節的「新靈」到這裏加上第一人稱詞尾。前句和新心同行，後句明言是神自己的靈，並說明祂使人的行為起甚麼變化。[4][11][18]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 35",
+          "https://www.bible.com/zh-TW/bible/312/EZK.35.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 35",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 35",
+          "https://www.bible.com/zh-TW/bible/40/EZK.35.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 35–36，按底本節號，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 35:1–15，西珥和二國、流血",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/35.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），35:1–36:38，地業、禮儀潔淨與聖名",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Terracotta juglet，74.51.570，文物與照片",
+          "https://www.metmuseum.org/art/collection/search/240157",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 240157，授權與影像資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/240157",
+          "圖像資料"
+        ],
+        [
+          "The Met｜公有領域館藏，Open Access 及 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "中文標準譯本｜以西結書 36",
+          "https://www.bible.com/zh-TW/bible/312/EZK.36.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 36",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 36",
+          "https://www.bible.com/zh-TW/bible/40/EZK.36.CNV",
+          "繁體經文"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 36:1–38，兩處山地、新心與求問",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/36.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דם，血及血債（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/1818.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שאט，鄙視（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7589.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，טהר，潔淨與使潔淨（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2891.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בשר，肉（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/1320.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רוח，靈（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7307.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜利 15:19–21，禮儀不潔的期限",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.15.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜民 19:16–19，除污的水",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.19.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 18，31–32，造新心新靈",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 20，1–3，長老求問",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶 31:31–34，寫在心上的律法",
+          "https://www.bible.com/zh-TW/bible/2625/JER.31.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜約 3:5–10，水和聖靈",
+          "https://www.bible.com/zh-TW/bible/2625/JHN.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜俄巴底亞書 1，10–14，以東與兄弟",
+          "https://www.bible.com/zh-TW/bible/2625/OBA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "35:10",
+          "question": "佔地的人漏算了誰？",
+          "phrases": [
+            "**儘管耶和華在那裡**",
+            "其實耶和華**仍在那裏**",
+            "但其實耶和華**還是在那裡**"
+          ],
+          "explanation": "希伯來文末句極短，只說耶和華在那裏。和修與新譯讀出即使人已經離開，神對這片地的關係仍在。[1][2][3][4]"
+        },
+        {
+          "ref": "36:5",
+          "question": "說「我的」那一位換了嗎？",
+          "phrases": [
+            "把**我的土地**歸自己為產業",
+            "將**我的地**佔為己有",
+            "把**我的地**歸給自己為業"
+          ],
+          "explanation": "開頭是仇敵說「我們」，現在「我」指耶和華，第 12 節賜人產業的也是祂。這是一場關於誰有權分配土地的爭論。[4][10][11][12]"
+        },
+        {
+          "ref": "36:25",
+          "question": "水有何特點？",
+          "phrases": [
+            "**潔淨之水**",
+            "**清水**",
+            "**潔淨的水**"
+          ],
+          "explanation": "形容水的字跟下文人得潔淨的動詞同根。經文說明所要除去的是污穢和偶像，沒有指定器具和儀式的程序。[4][10][11][12][16]"
+        },
+        {
+          "ref": "36:37",
+          "question": "神既已應許，人還可以做甚麼？",
+          "phrases": [
+            "**再次接受**以色列家求問",
+            "**回應**以色列家的求問",
+            "**還要讓**以色列家求我"
+          ],
+          "explanation": "標準譯讀出重新開放的機會，和修着眼於回應。這是神已經說要成就的事，祂仍讓以色列家為此求問。[4][10][11][12][22]"
+        }
+      ],
+      "passage": "以西結書 35–36",
+      "focus": [
+        "35:10",
+        "36:5",
+        "36:25",
+        "36:37"
+      ],
+      "images": [
+        [
+          "ezekiel-juglet.jpg",
+          "小陶壺有收窄的頸，一條弧形把手接到壺口，圓腹繪着深色的線條和圖案。",
+          "小陶壺｜塞浦路斯，主前 750–480 年",
+          "The Met · 74.51.570 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/240157",
+          "一手握着把手，怎樣才可以從小口倒出少量的水？看過器形，再找 36:25，經文其實只指明誰灑水，水落在誰身上。這件陶壺只供觀察形狀，沒有證據指它用來行潔淨禮。[7][8][9][11]"
+        ]
+      ],
+      "devotionalLength": 254,
+      "themes": [
+        "地業",
+        "聖名與潔淨",
+        "新心新靈"
+      ],
+      "history": [
+        "西珥指以東，兩國兩地與被擄，分辨經期禮儀不潔與道德責任。"
+      ],
+      "arguments": [
+        "山給人吃、山吞吃人、山供果子。",
+        "三次議論與神的名。"
+      ],
+      "connections": [
+        "俄 1、利 15、民 19、結 18、20、耶 31、約 3。"
+      ],
+      "debates": [
+        "36:17 禮儀、25 灑水、26 新心由誰造、37 求問。"
+      ],
+      "applications": [
+        "整理住處與重新開始。"
+      ],
+      "studyFocus": "神如何讓旁觀者看見城重建，又使居民記起惡行？",
+      "meditation": "35:10–13 受辱被聽見，36:24–32 恩典與懊悔次序。",
+      "faith": "不以經期定罪，不將土地應許變為現代奪地授權。",
+      "range": "35、36"
+    },
+    "10939": {
+      "id": 10939,
+      "book": "以西結書",
+      "day": 953,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "עֲצָמוֹת",
+          "ʿăṣāmôṯ",
+          "骨頭",
+          "結 37:7、11",
+          "第 7 節先是複數的骨，接着以單數說每塊骨靠近與它相配的骨。第 11 節添上第一人稱複數詞尾，成了「我們的骨頭」。[2][4][10]"
+        ],
+        [
+          "רוּחַ",
+          "rûaḥ",
+          "風、氣息、靈",
+          "結 37:1–14",
+          "第 9 節同一字出現四次，當中有一次是複數，直譯四風。第 1 節帶領先知的靈、第 10 節使人站起來的氣息、第 14 節神賜下自己的靈，也都用這個字。上下文讓幾個意思彼此照應。[2][4][11]"
+        ],
+        [
+          "קָרַב",
+          "qāraḇ",
+          "走近、使靠近",
+          "結 37:7、17",
+          "第 7 節眾骨自己接近，動詞用陰性複數。第 17 節換成向先知一人發出的命令，要他使兩根木杖彼此靠近。[2][4][12]"
+        ],
+        [
+          "עֵץ",
+          "ʿēṣ",
+          "樹、木料",
+          "結 37:16–20",
+          "這個詞本身可以泛指木頭。這裏是兩件可以寫字、拿起、並在一起的木器，三譯都作木杖。它們的長短和怎樣接合，經文沒有說明。[1][2][3][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 37",
+          "https://www.bible.com/zh-TW/bible/312/EZK.37.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 37",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 37",
+          "https://www.bible.com/zh-TW/bible/40/EZK.37.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 37，按底本節號，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 37:1–28，震動、民族復興與南北兩杖",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/37.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），37:1–28，兩次說預言、第三次稱呼及合一",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Writing Board，11.150.25，文物與照片",
+          "https://www.metmuseum.org/art/collection/search/553112",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 553112，授權與影像資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/553112",
+          "圖像資料"
+        ],
+        [
+          "The Met｜公有領域館藏，Open Access 及 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עצם，骨頭（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/6106.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רוח，風、氣息、靈（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7307.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קרב，靠近、使靠近（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7126.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עץ，木料（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/6086.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רעש，震動和聲響（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7494.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜創 2:7，吹入生命氣息",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נשמה，創 2:7 的生命之氣（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5397.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜王上 12:19–21，南北分裂",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜但 12:2，睡在塵埃中的人醒來",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜林前 15:20–22，基督復活與初熟的果子",
+          "https://www.bible.com/zh-TW/bible/2625/1CO.15.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 36，26–28，神的靈與安居",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "37:7",
+          "question": "第一個響聲來自地上，還是骨頭本身？",
+          "phrases": [
+            "看哪，是**地震**",
+            "看哪，有**地震**",
+            "**格格作響**"
+          ],
+          "explanation": "這個名詞可以表示震動和隨之而來的響聲。新譯把聲音和骨接在一起，和修、標準譯把震動單獨寫出。三譯都要等到下一次說預言才有呼吸。[1][2][3][4][5][14]"
+        },
+        {
+          "ref": "37:9",
+          "question": "先知轉身向誰說？",
+          "phrases": [
+            "向**氣息**發預言",
+            "向**風**說預言",
+            "向**氣息**說預言"
+          ],
+          "explanation": "和修先說風，後面又呼喚氣息。新譯旁註將四方還原成四風。從四面吹來的風，到了人裏面，就有了呼吸的意思。[1][2][3][4][11]"
+        },
+        {
+          "ref": "37:11",
+          "question": "最後一句怎樣形容絕望？",
+          "phrases": [
+            "我們被**剪除**了",
+            "我們**滅絕淨盡**了",
+            "我們都**滅亡**了"
+          ],
+          "explanation": "標準譯保留被割斷的畫面。想起前面一地散開的骨頭，聽見「剪除」，再看下文兩根杖怎樣相連。[1][2][3][4]"
+        },
+        {
+          "ref": "37:23",
+          "question": "神要救他們離開何處？",
+          "phrases": [
+            "所犯的一切**背道之罪**",
+            "一切**犯罪所住的地方**",
+            "一切**背道的罪**"
+          ],
+          "explanation": "和修保留希伯來正文的住處，接上從列國領回的應許。標準譯與新譯採背道的讀法，緊扣下文的除污。第 21 至 23 節把歸回和潔淨都列入這次拯救。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以西結書 37",
+      "focus": [
+        "37:7",
+        "37:9",
+        "37:11",
+        "37:23"
+      ],
+      "images": [
+        [
+          "ezekiel-writingboard.jpg",
+          "淺色木板的一角破去，板面密密寫着深色墨字，幾行文字之間可見直線。",
+          "墨書木板｜埃及，據銘文推測來自埃德富，主前 570–525 年",
+          "The Met · 11.150.25 · Rogers Fund, 1911 · CC0",
+          "https://www.metmuseum.org/art/collection/search/553112",
+          "木頭上可以留下供人細讀的文字。試想若要同時看清兩件木器上的名字，手要怎樣拿？這是埃及書寫板，只供對照材質和書寫，不能代替第 16 節的兩根木杖。[2][7][8][9]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "枯骨與生命",
+        "全家與合一",
+        "永約聖所"
+      ],
+      "history": [
+        "北國以法蓮、南國猶大與被擄歸回，埃及書寫板僅看材質。"
+      ],
+      "arguments": [
+        "三次發預言換聽者。",
+        "骨和木的相近同根，神的手促成一國。"
+      ],
+      "connections": [
+        "結 36、創 2、王上 12、但 12、林前 15。"
+      ],
+      "debates": [
+        "37:7 聲響，9 風氣息靈，23 住處或背道，復活與民族復興。"
+      ],
+      "applications": [
+        "等候結果時未說完的禱告。"
+      ],
+      "studyFocus": "為甚麼能站立以後還要寫兩根杖？",
+      "meditation": "37:2–4 先行走後聽命，16–24 全家包括誰。",
+      "faith": "持守基督復活的盼望，按神的解說先讀以色列全家，不保證個人如願。",
+      "range": "37"
+    },
+    "10940": {
+      "id": 10940,
+      "book": "以西結書",
+      "day": 954,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "רֹאשׁ",
+          "rōʾš",
+          "頭、為首",
+          "結 38:2–3",
+          "放在領袖的稱號後面，可以說明地位，也有人讀成與米設、土巴並排的名字。即使視為專名，讀音也不能證明它和某個現代國名有關。[1][2][3][4][5][6][14]"
+        ],
+        [
+          "שָׁלָל",
+          "šālāl",
+          "擄物",
+          "結 38:12–13，39:10",
+          "歌革把掠奪的動詞和同根的擄物放在一起，商人跟着複述。第 39 章再用這個字根，卻成了居民搶奪那些搶奪他們的人。[2][4][11][15]"
+        ],
+        [
+          "לְמַעַן טַהֵר",
+          "ləmaʿan ṭahēr",
+          "為使潔淨",
+          "結 39:12、14",
+          "第 12 節不定詞前有表示目的的「為要」，說明為甚麼埋葬。第 14 節改用較短的介詞，動詞則加上指向土地的代詞詞尾。第 16 節才報告工作完成。[4][11][16]"
+        ],
+        [
+          "עֶצֶם אָדָם",
+          "ʿeṣem ʾādām",
+          "一塊人的骨頭",
+          "結 39:15",
+          "和修寫作骸骨。希伯來文的骨是單數，與「人」相連。即使只見一塊，也要在旁邊立下標記。[2][4][11][17]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 38",
+          "https://www.bible.com/zh-TW/bible/312/EZK.38.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 38",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 38",
+          "https://www.bible.com/zh-TW/bible/40/EZK.38.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 38–39，按底本節號，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 38:1–23，羅施、北方來敵和神的行動",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/38.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），38:1–39:29，歌革身分、列國方位、末後爭戰",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Arrowhead，58.31.39，文物與照片",
+          "https://www.metmuseum.org/art/collection/search/324776",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 324776，授權與影像資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/324776",
+          "圖像資料"
+        ],
+        [
+          "The Met｜公有領域館藏，Open Access 及 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "中文標準譯本｜以西結書 39",
+          "https://www.bible.com/zh-TW/bible/312/EZK.39.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 39",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 39",
+          "https://www.bible.com/zh-TW/bible/40/EZK.39.CNV",
+          "繁體經文"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 39:1–29，軍器作柴、海東邊與葬地",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/39.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ראש，頭與首領（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7218.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שלל，戰利品（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7998.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，טהר，使潔淨（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2891.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עצם，單塊骨頭（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/6106.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 37，7、10、14，聚合的骸骨與站立的軍隊",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.37.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜民 19:16–19，骸骨與潔淨",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.19.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟 19:17–21，招呼飛鳥",
+          "https://www.bible.com/zh-TW/bible/2625/REV.19.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟 20:7–10，地上四方的歌革和瑪各",
+          "https://www.bible.com/zh-TW/bible/2625/REV.20.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 29，3–4，法老與鈎子",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 36，18–23，列國對被擄的看法",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "38:2",
+          "question": "歌革治下有兩個還是三個名字？",
+          "phrases": [
+            "米設和圖巴的**為首領袖**",
+            "米設和土巴的**大王**",
+            "**羅施**、米設和土巴的首領"
+          ],
+          "explanation": "標準譯註腳亦列羅施的讀法。若按新譯讀，稱號後面便多了一個專名。按和修讀，同一字加強了歌革的地位。[1][2][3][4][5][6][14]"
+        },
+        {
+          "ref": "38:13",
+          "question": "跟商人一起的是誰？",
+          "phrases": [
+            "它們所有的**少壯獅子**",
+            "他們的**少壯獅子**",
+            "他施**各城鎮**的商人"
+          ],
+          "explanation": "新譯註明參照古希臘文等古譯，把地名與周圍城鎮相連。希伯來正文的獅子帶着比喻色彩，單憑這個形象，難確定他們在商人當中有甚麼職位。[1][2][3][4]"
+        },
+        {
+          "ref": "39:11",
+          "question": "歌革的墳地在哪一處海旁？",
+          "phrases": [
+            "**鹽海東邊**路人經過的山谷",
+            "**海東邊**的旅人谷",
+            "朝東往**死海**去的人所經過的谷"
+          ],
+          "explanation": "希伯來文只說海。鹽海和死海指同一水域，標準譯指明海的東邊，新譯着眼在旅人前進的方向。山谷阻斷行程十分清楚，位置卻不宜說得太實。[4][10][11][12][13]"
+        },
+        {
+          "ref": "39:29",
+          "question": "神應許不再做甚麼？",
+          "phrases": [
+            "不再向他們**隱藏我的臉**",
+            "不再**轉臉不顧**他們",
+            "不再**掩面不顧**他們"
+          ],
+          "explanation": "標準譯保留藏起面容的動作，和修與新譯說出關係上的意思。這句回答第 23 和 24 節神為何曾經掩面，也把全段落在祂賜下的靈上。[4][10][11][12]"
+        }
+      ],
+      "passage": "以西結書 38–39",
+      "focus": [
+        "38:2",
+        "38:13",
+        "39:11",
+        "39:29"
+      ],
+      "images": [
+        [
+          "ezekiel-ironarrow.jpg",
+          "深色鐵鏃上端尖細，中段較闊，表面凹凸，向下漸收成窄條。",
+          "鐵箭鏃｜尼姆魯德出土，新亞述時期，約主前 612 年",
+          "The Met · 58.31.39 · Rogers Fund, 1958 · CC0",
+          "https://www.metmuseum.org/art/collection/search/324776",
+          "箭鏃只是箭的一部分。39:9 說軍器可以燒火，想一想還有哪些部分可能用木做成。這件鐵器來自另一處遺址，與歌革的軍隊沒有可考的關係。[7][8][9][11][13]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "歌革與列國",
+        "神的聖名",
+        "戰後潔淨"
+      ],
+      "history": [
+        "古代小亞細亞與各方聯軍，旅人谷位置有疑。"
+      ],
+      "arguments": [
+        "歌革自謀與神牽引。",
+        "兵器作柴與埋葬，兩種時間。"
+      ],
+      "connections": [
+        "結 29、36、37，民 19，啟 19–20。"
+      ],
+      "debates": [
+        "38:2 羅施或稱號，13 獅子或城鎮，39:11 葬地與末日比附。"
+      ],
+      "applications": [
+        "雨災後的日程與長久善後。"
+      ],
+      "studyFocus": "39:9–16 為何要從七年七月寫到一塊骨頭？",
+      "meditation": "38:8–13 安居的兩面，39:12–16 立記號。",
+      "faith": "神制止侵害，不憑近音指認今日國家，分清啟示錄重讀。",
+      "range": "38、39"
     }
   },
   "canonical": {
