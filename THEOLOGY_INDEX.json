@@ -255149,6 +255149,503 @@
       "meditation": "10–13 聲音、24–26 說法和失落。",
       "faith": "保留利未祭司所盼，基督一次獻上已成全贖罪。",
       "range": "33"
+    },
+    "10871": {
+      "id": 10871,
+      "book": "耶利米書",
+      "day": 884,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַתָּשֻׁבוּ … וַתָּשִׁבוּ",
+          "wattāšuḇû … wattāšiḇû",
+          "你們轉回……你們使人回來",
+          "耶 34:15–16",
+          "兩個都是 שוב 的第二人稱陽性複數。第 15 節開首的基本式到第 16 節原樣再現，方向卻顛倒。再來的使役式（Hiphil）多了受詞。主人自己改主意，卻要別人走回頭路。[18][7][8]"
+        ],
+        [
+          "דְּרוֹר",
+          "dərôr",
+          "自由",
+          "耶 34:15、17",
+          "陽性單數名詞。兩次配上宣告的動詞，聽見的對象由鄰舍換成奴役鄰舍的人。第 17 節下半還把一連串災禍接在後面，才聽出這句話的反諷。[19][7][8]"
+        ],
+        [
+          "שָׁמְעוּ … שְׁמַעְתֶּם",
+          "šāməʿû … šəmaʿtem",
+          "他們聽從……你們聽從",
+          "耶 35:14",
+          "同是基本式完成式，從第三人稱複數轉成第二人稱陽性複數。第二處前面有否定詞。分別要到今天手邊的一杯酒，和猶大人今天的行為中去看。[21][7][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本・繁體｜耶利米書 34，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.34.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 34，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 34，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.34.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本・繁體｜耶利米書 35，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.35.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 35，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 35，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.35.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 34、35，希伯來文底本及形態標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，核對人稱、詞幹及語法",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Jeremiah 34，5、8、14、18、21 節，葬禮、釋放年限與牛犢",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2034&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 34，4–7、18 節，死法與立約儀式",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/34.htm",
+          "學術註釋"
+        ],
+        [
+          "NET Bible｜Jeremiah 35，5、11、19 節，喝酒的邀請、遷居與侍立",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2035&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 35，4、19 節，殿內位置和利甲族的應許",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/35.htm",
+          "學術註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），34:1–35:19，改變心意、兩位王及利甲族的對照",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Terracotta jug，74.51.530，年代、來源及圖像",
+          "https://www.metmuseum.org/art/collection/search/240117",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜240117，媒材、署名、原圖與公有領域記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/240117",
+          "館藏資料"
+        ],
+        [
+          "The Met｜74.51.530，館方原圖",
+          "https://images.metmuseum.org/CRDImages/gr/web-large/DP121732.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7725 שוב，轉身及使人回來（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H1865 דרור，自由、反諷用法（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1865.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H3772 כרת，切開、立約（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3772.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H8085 שמע，聽和聽從（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8085.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 15:12–18，釋放及贈予",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.15.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 15:9–18，立約經過肉塊",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.15.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 33，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "34:15",
+          "question": "神怎樣看第一次轉身？",
+          "phrases": [
+            "你們**回轉**了",
+            "如今你們**回轉**",
+            "現今你們**悔改**"
+          ],
+          "explanation": "新譯本把轉向正路的意思說出來，下句「行我眼中看為正的事」是判斷的根據。[1][2][3]"
+        },
+        {
+          "ref": "34:16",
+          "question": "他們叫誰回來？",
+          "phrases": [
+            "**隨心**自由離去",
+            "得**自由**的僕人婢女",
+            "**隨意**離去"
+          ],
+          "explanation": "中標和新譯本讓我們留意當初可以隨自己心願離去的是誰。現在還可以嗎？[1][2][3]"
+        },
+        {
+          "ref": "34:17",
+          "question": "宣告自由之後聽見甚麼？",
+          "phrases": [
+            "**讓你們遭遇**刀劍",
+            "**自由地交給**刀劍",
+            "**容讓你們遭受**刀劍"
+          ],
+          "explanation": "和修在後半再說一次自由，讀得出反諷。原文後半直接列出三樣災禍。[19][1][2][3]"
+        },
+        {
+          "ref": "34:18",
+          "question": "怎樣把違約的人與牛犢連起來？",
+          "phrases": [
+            "**如同**他們所劈成兩半",
+            "**成了**那劈成兩半的牛犢",
+            "把牛犢**劈開兩半**"
+          ],
+          "explanation": "原文「牛犢」前欠一個明確的連接詞。中標和和修把牠看作違約者的下場，新譯本着重交代立誓時做過的事。讀下去第 20 節才知道違約者的下場。[9][1][2][3]"
+        },
+        {
+          "ref": "35:5",
+          "question": "滿酒的盛器旁邊還有甚麼？",
+          "phrases": [
+            "**酒壺**和杯子",
+            "**碗**和杯",
+            "**酒壺**和酒杯"
+          ],
+          "explanation": "器形有別，三譯卻同樣把杯寫出來。先知已把喝酒需要的東西都放到眼前。[4][5][6]"
+        },
+        {
+          "ref": "35:14",
+          "question": "時間怎樣考驗聽從？",
+          "phrases": [
+            "**直到今日**也不喝酒",
+            "**直到今日**都不喝酒",
+            "**直到今日**都不喝酒"
+          ],
+          "explanation": "猶大也有過一次聽從。問題在於，今天鄰舍還自由嗎？[2][4][5][6]"
+        }
+      ],
+      "passage": "耶利米書 34–35",
+      "focus": [
+        "34:15",
+        "34:16",
+        "34:17",
+        "34:18",
+        "35:5",
+        "35:14"
+      ],
+      "images": [
+        [
+          "jeremiah-884-240117.jpg",
+          "淺色陶壺有細頸和弧形把手，圓腹畫有一隻深色的大鳥。",
+          "彩繪陶壺｜塞浦路斯，主前 750–600 年",
+          "The Metropolitan Museum of Art, New York · The Cesnola Collection, Purchased by subscription, 1874–76 · 74.51.530 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/240117",
+          "試想像一個人把盛滿了酒的器皿連杯一起放在桌上。第 5 節詳述已擺在眼前的東西，卻沒有一句說已倒進誰的杯裏。這把同時代附近海島的壺只供比看盛器和飲杯的分別，無從知道壺裏盛過甚麼，也不能藉它判定三譯哪一種器形合適。[5][4][6][14][15][16][17]"
+        ]
+      ],
+      "devotionalLength": 266,
+      "themes": [
+        "自由與毀約",
+        "聽命與避難"
+      ],
+      "history": [
+        "拉吉和亞西加、殿中立約。The Met 74.51.530 塞浦路斯陶壺。"
+      ],
+      "arguments": [
+        "兩度轉身改變別人的去向。",
+        "先知請喝酒，拒絕者竟被稱許。"
+      ],
+      "connections": [
+        "申 15、創 15、883 不斷，897 回看西底家。"
+      ],
+      "debates": [
+        "平安而終和被擄、牛犢的句法、利甲族職分。"
+      ],
+      "applications": [
+        "排更不收回已承諾的休息。"
+      ],
+      "studyFocus": "34:18 兩次切和 35:19 不斷的侍立。",
+      "meditation": "34:15–16 誰承擔改動，35:6–11 遷居和持守。",
+      "faith": "褻瀆神名與奴役，拒把家訓強加所有人。",
+      "range": "34、35"
+    },
+    "10872": {
+      "id": 10872,
+      "book": "耶利米書",
+      "day": 885,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הָרָעָה … הָרָעָה",
+          "hārāʿâ … hārāʿâ",
+          "那災禍……那惡的",
+          "耶 36:3",
+          "第一個是陰性名詞，指神打算降下的災禍。第二個是陰性形容詞，形容各人所行的路。聽見將要臨到的禍，能否改變正在走的路？[13][4][5]"
+        ],
+        [
+          "יִקְרָא … כֹּתֵב",
+          "yiqrāʾ … kōṯēḇ",
+          "他口述……我寫",
+          "耶 36:18",
+          "前者是基本式未完成式第三人稱陽性單數。這個字在第 10 節指宣讀，巴錄用它說先知向他口述。後者是主動分詞，配上「我」，把說和寫放在一起。[14][15][4][5]"
+        ],
+        [
+          "נוֹסַף",
+          "nôsap̄",
+          "添了",
+          "耶 36:32",
+          "被動式（Niphal）完成式。剛才明說巴錄寫，句末卻只說有話加進去，沒有在這個動詞旁另寫增添者的名字。[16][6][4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本・繁體｜耶利米書 36，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.36.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 36，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 36，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.36.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 36，希伯來文底本及形態標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，核對人稱、詞幹及語法",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Jeremiah 36，5、23–24、30、32 節，受阻、書欄與持刀者、約雅斤及增寫",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2036&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 36，22–24 節，火盆、文士的刀及動詞主語",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/36.htm",
+          "學術註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），36:1–32，兩次撕裂與書卷的使命",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Knife Razor，12.182.7d，年代、來源及圖像",
+          "https://www.metmuseum.org/art/collection/search/554328",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜554328，媒材、署名、原圖與公有領域記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/554328",
+          "館藏資料"
+        ],
+        [
+          "The Met｜12.182.7d，館方原圖",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/LC-12_182_7d_EGDP028128.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7451 רע、רעה，邪惡與災害（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7451.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7121 קרא，宣讀與口述（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7121.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H3789 כתב，書寫（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3789.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H3254 יסף，增添（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3254.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志下 34:18–21、26–28，約西亞聽書",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.34.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 24:6–12，兒子短暫登基",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 26，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Michael B. Shepherd｜A Commentary on Jeremiah，導論註 7–8，昆蘭抄本與長短傳本",
+          "https://www.kregel.com/books/pdfs/excerpts/9780825446085.pdf",
+          "文本研究"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "36:3",
+          "question": "寫下一切災禍時，神仍等候甚麼？",
+          "phrases": [
+            "**或許**猶大家聽到",
+            "**或者**猶大家聽見",
+            "**或者**猶大家聽見"
+          ],
+          "explanation": "這個副詞留出聽眾回轉的可能，第 7 節先知交代巴錄時再用一次。[4][1][2][3]"
+        },
+        {
+          "ref": "36:10",
+          "question": "巴錄讀的是誰的話？",
+          "phrases": [
+            "書卷上**耶利米**的話語",
+            "書卷上**耶利米**的話",
+            "書上**耶利米**的話"
+          ],
+          "explanation": "原先不能進殿的那個人，現在他的話在殿裏傳開了。中標把巴錄的名字譯作巴錄克。[1][2][3]"
+        },
+        {
+          "ref": "36:11",
+          "question": "米該亞聽到的是誰的話？",
+          "phrases": [
+            "書卷上**耶和華**的一切話語",
+            "書卷上**耶和華**的一切話",
+            "書上**耶和華**的一切話"
+          ],
+          "explanation": "只隔了一節，換了名字，沒有換書。第 4 節已經把這話的來歷說明。[1][2][3]"
+        },
+        {
+          "ref": "36:23",
+          "question": "這動作做了多少次？",
+          "phrases": [
+            "**每當**猶底宣讀了三、四段",
+            "猶底**念了**三、四段",
+            "**每逢**猶底宣讀完三四段"
+          ],
+          "explanation": "中標與新譯本把反覆的動作說得很清楚。和修旁註還提出「欄」，可想成卷上相鄰的幾欄字，未必按內容分段。[6][1][2][3]"
+        },
+        {
+          "ref": "36:24",
+          "question": "聽完有何反應？",
+          "phrases": [
+            "都**不懼怕**",
+            "都**不懼怕**",
+            "都**不驚懼**"
+          ],
+          "explanation": "回到第 16 節，另一群聽眾連望着彼此的動作都寫下了。[1][2][3]"
+        },
+        {
+          "ref": "36:32",
+          "question": "新卷多了哪類話？",
+          "phrases": [
+            "許多**類似**的話語",
+            "許多**相仿**的話",
+            "很多**類似**的話"
+          ],
+          "explanation": "三譯先寫上一卷的話，才說到添加。經文既沒有說只剩摘要，也沒有說兩卷逐字等長。[1][2][3]"
+        }
+      ],
+      "passage": "耶利米書 36",
+      "focus": [
+        "36:3",
+        "36:10",
+        "36:11",
+        "36:23",
+        "36:24",
+        "36:32"
+      ],
+      "images": [
+        [
+          "jeremiah-885-554328.jpg",
+          "細長金屬器具橫放，左端伸出較寬的短刃，右端呈圓弧。",
+          "小剃刀｜埃及底比斯，約主前 1550–1300 年，青銅或銅合金",
+          "The Metropolitan Museum of Art, New York · Rogers Fund, 1912 · 12.182.7d · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/554328",
+          "第 23 節的文士用刀，平日可以用來整理書寫材料。現在它被用來做甚麼？這柄較早的埃及剃刀可供觀察短刃和長柄的比例。館方沒有說它是猶大文具，經文也沒有指明那把刀的材質。[6][7][9][10][11][12]"
+        ]
+      ],
+      "devotionalLength": 254,
+      "themes": [
+        "警告與赦免",
+        "傳述與執筆",
+        "王拒聽"
+      ],
+      "history": [
+        "約雅敬四至五年、禁食與火盆。The Met 12.182.7d 埃及小剃刀。"
+      ],
+      "arguments": [
+        "三處聽眾與兩個或者。",
+        "卷毀而話增。"
+      ],
+      "connections": [
+        "843 撕衣、846 誰的話、877 或者、王下 24、890 巴錄。"
+      ],
+      "debates": [
+        "誰拿刀，約雅斤短暫在位，書卷增寫與昆蘭抄本。"
+      ],
+      "applications": [
+        "讀筆記中沒摘錄的警告。"
+      ],
+      "studyFocus": "23–24 由割書到未撕衣，25–26 追捕。",
+      "meditation": "3 赦免、19 和 25 保護與進諫。",
+      "faith": "人手寫成與神所託付並存，不把重寫等同現存抄本。",
+      "range": "36"
     }
   },
   "canonical": {
