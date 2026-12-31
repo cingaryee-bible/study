@@ -278779,6 +278779,547 @@
       "meditation": "3、7 節的看見，13–14 的喜樂。",
       "faith": "拒絕以慈惠交換禱告蒙允。",
       "range": "58"
+    },
+    "10979": {
+      "id": 10979,
+      "book": "以賽亞書",
+      "day": 990,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "לֹא קָצְרָה יַד־יְהוָה",
+          "lōʾ qāṣərâ yaḏ YHWH",
+          "耶和華的手並沒有縮短",
+          "賽 59:1",
+          "原文是「手」，動詞用陰性單數，跟這隻手配合。和修用「膀臂」傳達伸手救人的能力。第 16 節才真的換用「膀臂」一詞。開頭的否定，到了這裏有了動作。[1][2][3][4][12]"
+        ],
+        [
+          "אֵין מַפְגִּיעַ",
+          "ʾên map̄gîaʿ",
+          "沒有人出面代求",
+          "賽 59:16",
+          "否定詞後面是一個分詞，指介入其間的人。代求是為別人出面的一種方式。前一句說沒有人，後一句說上主以自己的膀臂行動，眼前所缺的是肯站出來扭轉局面的人。[2][4][5][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 59",
+          "https://www.bible.com/zh-TW/bible/312/ISA.59.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 59",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.59.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 59",
+          "https://www.bible.com/zh-TW/bible/40/ISA.59.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "F. Delitzsch｜Biblical Commentary，Isaiah 59，逐節釋義",
+          "https://biblehub.com/commentaries/kad/isaiah/59.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 59，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+59&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 59",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Wooden Box with Bronze Balance Scale，14.2.2a-e",
+          "https://www.metmuseum.org/art/collection/search/473394",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜14.2.2a-e，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/473394",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פגע，賽 59:16 的介入者（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/6293.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יד，手（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/3027.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 58:3–9",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.58.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 63:1–6",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.63.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅 11:25–32",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.11.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "59:14",
+          "question": "公平是自己退後的嗎？",
+          "phrases": [
+            "公正**被逐退**",
+            "公平**轉而退後**",
+            "公平**被迫後退**"
+          ],
+          "explanation": "原文是被動式。和修畫出方向，標準譯本和新譯本聽來更有外力。再讀一次第 13 節，哪些說出來的話足以把公平趕走？[1][2][3][4][5]"
+        },
+        {
+          "ref": "59:16",
+          "question": "「無人」後面，還可以補上甚麼？",
+          "phrases": [
+            "沒有一人**行善**",
+            "他見**無人**",
+            "他見無人**行善**"
+          ],
+          "explanation": "和修保留原文的簡短。另兩譯補出行善，說明不是街上空無一人。這不能抹去上一節那位離開邪惡、自己卻受害的人。[1][2][3][4][6]"
+        }
+      ],
+      "passage": "以賽亞書 59",
+      "focus": [
+        "59:14",
+        "59:16"
+      ],
+      "images": [
+        [
+          "isaiah-990-473394.jpg",
+          "打開的長木盒旁放着一座天平，一根橫桿兩端懸着圓盤。",
+          "木盒與銅合金天平｜拜占庭時期的埃及，主後 500–600 年",
+          "The Met · 14.2.2a-e · Rogers Fund, 1914 · CC0",
+          "https://www.metmuseum.org/art/collection/search/473394",
+          "拿走一隻秤盤，還能比較重量嗎？第 4 節連控訴和辯白的雙方都出了問題。這是後世量重量的器具，不能當作先知時代法庭的陳設。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "公共公義",
+        "認罪",
+        "救贖與立約"
+      ],
+      "history": [
+        "訴訟和廣場",
+        "天平只為類比"
+      ],
+      "arguments": [
+        "你們他們我們",
+        "公義從遠處到鎧甲"
+      ],
+      "connections": [
+        "賽 58、63",
+        "羅 11"
+      ],
+      "debates": [
+        "代求與介入",
+        "補語行善"
+      ],
+      "applications": [
+        "工作報告寫明責任"
+      ],
+      "studyFocus": "9–17 節兩次跌倒、兩處遠方與扶持。",
+      "meditation": "3、7、9 的人稱，14–15 的廣場。",
+      "faith": "不由禱告未蒙允推定受苦者犯罪，不把報復交予人。",
+      "range": "59"
+    },
+    "10980": {
+      "id": 10980,
+      "book": "以賽亞書",
+      "day": 991,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "קוּמִי אוֹרִי",
+          "qûmî ʾôrî",
+          "妳要起來，妳要發光",
+          "賽 60:1",
+          "兩個命令都是對一位女性說的。接着她有兒女、有城牆，第 14 節又有人叫她錫安。先把「妳」放回這座受過欺壓的城裏，才聽得出這聲呼喚的分量。[1][2][4][5]"
+        ],
+        [
+          "וְנֹגְשַׂיִךְ",
+          "wənōḡəśayiḵ",
+          "和妳的監工們",
+          "賽 60:17",
+          "動詞分詞用作複數名詞，指向人催逼、督工的一群。58:3 和修的「剝削」也用同一詞根。如今誰來督工？原文只接上一個名詞，「公義」。最能催逼人的位置，竟交給公義去坐。[2][4][6][11][14]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 60",
+          "https://www.bible.com/zh-TW/bible/312/ISA.60.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 60",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.60.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 60",
+          "https://www.bible.com/zh-TW/bible/40/ISA.60.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 60，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/60.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 60，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+60&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 60",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Porte de Damas, Vue extérieure，2005.100.373.146",
+          "https://www.metmuseum.org/art/collection/search/287037",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜2005.100.373.146，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/287037",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נגשׂ，驅使人工作、督工，賽 60:17（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/5065.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שלום，平安與安穩（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/7965.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 59:9–15",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.59.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 58:3、7–12",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.58.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 49:18–23",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.49.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟 21:22–27",
+          "https://www.bible.com/zh-TW/bible/2625/REV.21.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "60:1",
+          "question": "第一聲呼喚有沒有喊出名字？",
+          "phrases": [
+            "**錫安**哪，起來",
+            "**興起**，發光",
+            "**錫安**哪！起來"
+          ],
+          "explanation": "標準譯本和新譯本先替讀者認出對象。和修跟隨馬所拉文本，先讓人聽見命令，再逐步看清這位母親是誰。[1][2][3][4][5]"
+        },
+        {
+          "ref": "60:17",
+          "question": "誰來管這座城？",
+          "phrases": [
+            "使**平安**作你的管理者",
+            "以**和平**為你的官長",
+            "立**和平**作你的官長"
+          ],
+          "explanation": "平安讓人想到日子過得安穩，和平讓人想到暴力止息。下一節說出城裏再聽不到的聲音，兩種理解在那裏會合。[1][2][3][12]"
+        }
+      ],
+      "passage": "以賽亞書 60",
+      "focus": [
+        "60:1",
+        "60:17"
+      ],
+      "images": [
+        [
+          "isaiah-991-287037.jpg",
+          "石牆在城門兩旁向外突出，門洞在陽光下顯得很暗，城頭有一排鋸齒形缺口。",
+          "耶路撒冷大馬士革門外觀｜Auguste Salzmann，1854 年，紙底片鹽紙相片",
+          "The Met · 2005.100.373.146 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/287037",
+          "從城外看，穿過石牆只得一道狹窄的入口。試想車隊和帶着孩子的家庭在這裏相遇。照片所見的門遠晚於以賽亞書，不能用來重畫異象中的城牆。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "錫安與萬國",
+        "榮光",
+        "和平公義"
+      ],
+      "history": [
+        "海陸交通和城門"
+      ],
+      "arguments": [
+        "兒女先於財富",
+        "城門改名",
+        "永遠的光"
+      ],
+      "connections": [
+        "賽 49、58、59",
+        "啟 21"
+      ],
+      "debates": [
+        "17 節監工詞義",
+        "列國受制意象"
+      ],
+      "applications": [
+        "清點物資時看見人"
+      ],
+      "studyFocus": "從門常開的目的讀到不再有殘暴。",
+      "meditation": "60:4、9、17–18 兒女和城中的聲音。",
+      "faith": "不替今日群體強迫別人服務背書。",
+      "range": "60"
+    },
+    "30981": {
+      "id": 30981,
+      "book": "以賽亞書",
+      "day": 992,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שְׁנַת רָצוֹן לַיהוָה",
+          "šənaṯ rāṣôn laYHWH",
+          "耶和華施恩的一年",
+          "賽 61:2",
+          "「年」跟「喜悅、恩待」連起來。上一行要向被擄者宣告釋放，令人想起利未記 25:10 的宣告自由。這裏沒說明是哪一個第五十年，重點在有人奉差來宣告這種自由。[2][4][5][6][18]"
+        ],
+        [
+          "בָּנָיִךְ",
+          "bānāyiḵ",
+          "妳的兒子們",
+          "賽 62:5",
+          "按馬所拉文本，受話的是一位女性，前面娶的動詞也是複數。和修將兒子理解為城的百姓。若改讀 בֹּנַיִךְ（bōnayiḵ），意思就跟建造她的人有關，跟下半節的神更加對稱。這是同一句的異讀。[4][11][12][13][15][16]"
+        ],
+        [
+          "הַמַּזְכִּרִים אֶת־יְהוָה",
+          "hammazkîrîm ʾeṯ YHWH",
+          "提醒耶和華的人",
+          "賽 62:6",
+          "這個分詞可以說到提起祂的名，也可以說到提醒祂。下一節連祂也不能歇息，畫面像有人一直把祂應許的事放到祂面前。[12][14][15][17]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 61",
+          "https://www.bible.com/zh-TW/bible/312/ISA.61.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 61",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.61.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 61",
+          "https://www.bible.com/zh-TW/bible/40/ISA.61.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 61，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/61.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 61，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+61&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 61、62",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Signet Ring with Tutankhamun's Throne Name，22.9.3",
+          "https://www.metmuseum.org/art/collection/search/549200",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜22.9.3，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/549200",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "中文標準譯本｜以賽亞書 62",
+          "https://www.bible.com/zh-TW/bible/312/ISA.62.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 62",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.62.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 62",
+          "https://www.bible.com/zh-TW/bible/40/ISA.62.CNV",
+          "繁體經文"
+        ],
+        [
+          "F. Delitzsch｜Biblical Commentary，Isaiah 62，逐節釋義",
+          "https://biblehub.com/commentaries/kad/isaiah/62.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 62，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+62&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בעל，娶、擁有（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/1166.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，זכר，使人記念、提及，賽 62:6（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/2142.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜利 25:8–13",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路 4:16–21",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 58:6–12",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.58.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 49:18–21",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.49.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "61:2",
+          "question": "哪個譯法會讓人想到歸回自己的家？",
+          "phrases": [
+            "耶和華所悅納的**禧年**",
+            "耶和華的**恩年**",
+            "耶和華悅納人的**禧年**"
+          ],
+          "explanation": "「恩年」保留原句的說法。標準譯本和新譯本用「禧年」引人回看律法中產業歸還、各人回家的那一年。再讀第 4 節，歸家的人仍有廢墟要修。[1][2][3][5][18]"
+        },
+        {
+          "ref": "62:5",
+          "question": "誰像新郎一樣娶她？",
+          "phrases": [
+            "**重建你的**也怎樣娶你",
+            "**你的百姓**也要照樣娶你",
+            "**那建造你的**也必怎樣娶你"
+          ],
+          "explanation": "標準譯本的旁註交代了死海古卷和馬所拉文本的差別。若讀「建造」，可連到神的喜悅。按和修讀「百姓」，則可回想離散的兒女終於歸來，重新和這片土地連在一起。[11][12][13][15][21]"
+        }
+      ],
+      "passage": "以賽亞書 61–62",
+      "focus": [
+        "61:2",
+        "62:5"
+      ],
+      "images": [
+        [
+          "isaiah-992-549200.jpg",
+          "金戒的橢圓形戒面上刻有一組象形符號，兩側漸漸收窄。",
+          "刻有圖坦卡門登基名的金印戒｜埃及，約主前 1328–1318 年",
+          "The Met · 22.9.3 · Gift of Edward S. Harkness, 1922 · CC0",
+          "https://www.metmuseum.org/art/collection/search/549200",
+          "戒面上的一個名字標明身分。賽 62:2–4 卻把起名、華冠和婚禮分別放在幾行詩裏。這件較早的埃及王名印戒只供觀察名字怎樣留在物件上，經文沒有寫交換戒指。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 258,
+      "themes": [
+        "受膏與自由",
+        "公義與安居",
+        "歸屬"
+      ],
+      "history": [
+        "禧年背景",
+        "婚禮命名和農作"
+      ],
+      "arguments": [
+        "悲傷者成修城者",
+        "歸屬有收穫為證"
+      ],
+      "connections": [
+        "利 25",
+        "賽 49、58",
+        "路 4"
+      ],
+      "debates": [
+        "62:5 兒子與建造者",
+        "61:10 聲音"
+      ],
+      "applications": [
+        "保留受助者自己接手的選擇"
+      ],
+      "studyFocus": "修復後誰能住下、享用收成。",
+      "meditation": "61:3–4、62:8–9 身分及勞作。",
+      "faith": "耶穌宣告受膏使命應驗，未取消審判。",
+      "range": "61、62"
     }
   },
   "canonical": {
