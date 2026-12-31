@@ -277527,6 +277527,375 @@
       "meditation": "榮耀主名及名單。",
       "faith": "創造萬民的主獨一，歸屬仍保留原有來歷。",
       "range": "86、87"
+    },
+    "10972": {
+      "id": 10972,
+      "book": "詩篇",
+      "day": 983,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הִרְחַקְתָּ",
+          "hirḥaqtā",
+          "祢使人遠離",
+          "詩 88:8、18",
+          "這是「遠」的使役式，詞尾指出做這件事的是「祢」。兩節都用這個動詞起頭。第 8 節先說出被隔開的是誰，第 18 節卻緊接着說「離開我」，再一一數出他們是誰。[2][4][8]"
+        ],
+        [
+          "מְיֻדָּעַי מַחְשָׁךְ",
+          "məyuddāʿay maḥšāḵ",
+          "我的熟人，黑暗",
+          "詩 88:18",
+          "前一個詞來自「認識」，指和我相熟的人，第 8 節也用過。後一個詞可以指黑暗或暗處。原文把兩個詞並排放着，沒有寫出動詞，連「在」也沒有。讀者要回看前半句，想想該怎樣把兩者連起來。[4][5][6][9][10]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 88",
+          "https://www.bible.com/zh-TW/bible/312/PSA.88.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 88",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.88.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 88",
+          "https://www.bible.com/zh-TW/bible/40/PSA.88.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 88（詩題佔第 1 節，正文節數比中譯多一節），經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 88，個人與群體的理解、遺忘之地和末行兩解",
+          "https://biblehub.com/commentaries/cambridge/psalms/88.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Psalm 88，9–13、18 節譯註",
+          "https://www.biblegateway.com/passage/?search=Psalm+88&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalm 88，三次呼求與中段六問",
+          "https://www.thegospelcoalition.org/commentary/psalm-73-psalm-89/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רחק，使人遠離（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7368.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ידע，熟悉的人（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3045.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מַחְשָׁךְ，黑暗、暗處（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4285.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 87:7，歌唱和跳舞",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.87.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 42:3–11，波浪和再度稱謝",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.42.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜林前 15:20–23，復活的先後",
+          "https://www.bible.com/zh-TW/bible/2625/1CO.15.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Enceinte du Temple, Vue générale de la face Est, Pl. 1，2005.100.373.12，材質、年代及圖像",
+          "https://www.metmuseum.org/art/collection/search/286912",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 286912，圖像及公有領域資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/286912",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "88:13",
+          "question": "誰在開口？",
+          "phrases": [
+            "**至於我**，我向你呼救",
+            "**至於我**，我要呼求你",
+            "我**卻**向你呼求"
+          ],
+          "explanation": "標準譯本和和修用「至於我」另起話頭，新譯本用「卻」把話接回上文。第 10–12 節還在問死人怎能開口。如今有一個仍能發聲的人，正在呼求。[1][2][3][4][7]"
+        },
+        {
+          "ref": "88:18",
+          "question": "熟人去了哪裏？",
+          "phrases": [
+            "我的同伴**只有黑暗**",
+            "使我所認識的人都**在黑暗裏**",
+            "**黑暗成了**我的知己"
+          ],
+          "explanation": "標準譯本和新譯本讓黑暗佔了朋友的位置。和修把前半句的動作接下去，讀來像是朋友都隱沒在黑暗裏，腳註另有「我所知的盡是黑暗」。第 8 節還有熟人，讀到末行，詩人已經見不到他們了。[1][2][3][5][6]"
+        }
+      ],
+      "passage": "詩篇 88",
+      "focus": [
+        "88:13",
+        "88:18"
+      ],
+      "images": [
+        [
+          "psalms6-983-286912.jpg",
+          "泛黃的照片中，城內有密集的房屋，一道長牆把它們與前景的空地隔開。",
+          "從東面遠望耶路撒冷聖殿區圍牆｜奧古斯特・薩爾茲曼，1854 年",
+          "The Met · 2005.100.373.12 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/286912",
+          "沿着圍牆望去，能辨出一座座房子，卻很難認得出一張臉。第 8 節說到有相識的人，自己卻出不去。借這張十九世紀的照片體會這種距離，詩裏沒有交代詩人被關在哪裏。[14][15][16]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "無解的哀歌",
+        "在生之日稱謝"
+      ],
+      "history": [
+        "可拉後裔與聖詠團長",
+        "十九世紀耶路撒冷"
+      ],
+      "arguments": [
+        "三次呼求",
+        "兩次隔遠",
+        "早晨仍有為何"
+      ],
+      "connections": [
+        "詩 42、87",
+        "林前 15"
+      ],
+      "debates": [
+        "末句暗處或黑暗作伴",
+        "反問與復活"
+      ],
+      "applications": [
+        "陪伴唱不下去的人"
+      ],
+      "studyFocus": "5、10–13 節誰記得神的作為。",
+      "meditation": "5、9 節兩雙手與 18 節親友。",
+      "faith": "基督已復活，仍可求眼前的拯救。不替受苦者定罪。",
+      "range": "88"
+    },
+    "10973": {
+      "id": 10973,
+      "book": "詩篇",
+      "day": 984,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "חַסְדֵי יְהוָה",
+          "ḥasḏê YHWH",
+          "耶和華的種種恩惠",
+          "詩 89:1",
+          "譯作「慈愛」的名詞是複數。詩人把神一次又一次向人施的恩擺在全詩最前面。第 49 節再用複數，加上「祢的」和「從前的」。當年一件件數得出來的，如今在哪裏呢？[1][2][4][7][8]"
+        ],
+        [
+          "לֹא־אֲחַלֵּל בְּרִיתִי",
+          "lōʾ ʾăḥallēl bərîṯî",
+          "我必不褻瀆我的約",
+          "詩 89:34",
+          "第 31、34、39 節三次用同一個動詞。和修按上下文譯成「背棄」、「毀損」、「踐踏」。讀中文，很容易錯過詩人把神剛說過的話轉過來向祂申訴的那一刻。[2][4][9]",
+          "這個詞可以指干犯神聖的事物。先是子孫可能干犯律例，然後神保證自己絕不干犯所立的約。最後，詩人卻看見受膏者的冠冕受辱。誰使這頂冠冕蒙羞？[4][5][6]",
+          "以上三句依次出自第 31、34、39 節。最後一句的動詞在原文下半節，受詞是冠冕。上半節說到厭惡與僕人所立的約，用的是另一個動詞。直譯中「〔使它落〕」補出向地的動作，原文沒有另一個表示拋擲的動詞。這一字之別，讓我們看見詩人怎樣從地上的冠冕想到神的誓言。[2][4][6][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 89",
+          "https://www.bible.com/zh-TW/bible/312/PSA.89.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 89",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.89.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 89",
+          "https://www.bible.com/zh-TW/bible/40/PSA.89.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 89（詩題佔第 1 節，正文節數比中譯多一節），經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 89，大衛之約、盾牌、王冠和卷末頌讚",
+          "https://biblehub.com/commentaries/cambridge/psalms/89.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Psalm 89，3、18、31、34、39 節譯註",
+          "https://www.biblegateway.com/passage/?search=Psalm+89&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalm 89，失位的君王、海與拉哈伯及詩的首尾",
+          "https://www.thegospelcoalition.org/commentary/psalm-73-psalm-89/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חֶסֶד，慈愛及諸般恩惠（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2617.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חלל，破壞律例與約、污辱冠冕（Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2490.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 88:11，誰述說慈愛與信實",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.88.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 51:9–10，拉哈伯與過海",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.51.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜撒下 7:12–16，後裔與管教",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王下 24:8–15，約雅斤被擄",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王下 25:7–11，王宮被焚與城牆拆毀",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 90:1–4、12–13，世代與等候",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.90.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路 1:31–33，大衛的王位",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜徒 13:32–37，應許與基督復活",
+          "https://www.bible.com/zh-TW/bible/2625/ACT.13.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Scribe's Palette，12.181.203，材質、年代及圖像",
+          "https://www.metmuseum.org/art/collection/search/554341",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 554341，圖像及公有領域資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/554341",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "89:3",
+          "question": "現在是誰說「我」？",
+          "phrases": [
+            "**你曾說**：「我與我所揀選的人立了約",
+            "「**我**與我所揀選的人立了約",
+            "**你曾說**：‘我和我所揀選的人立了約"
+          ],
+          "explanation": "標準譯本和新譯本補出「你曾說」，讓人聽見詩人引述神的話。和修另開引號，保留原文直接以「我」換人的讀法。單憑「我」還聽不出來，一讀到「我的僕人大衛」，就知道說話的已經是神。[1][2][3][4][6]"
+        },
+        {
+          "ref": "89:18",
+          "question": "這裏說的是哪一位王？",
+          "phrases": [
+            "我們的王**屬於**以色列的聖者",
+            "我們的王**是**以色列的聖者",
+            "我們的君王**是**以色列的聖者"
+          ],
+          "explanation": "標準譯本把原文的介詞讀作「屬於」，地上的王如同護衛百姓的盾牌，歸神所有，正好引出下文的大衛。和修和新譯本直接稱聖者為王，呼應第 14 節神的寶座。第 19 節開始，誰揀選誰、誰堅固誰就十分清楚了。[1][2][3][4][5][6]"
+        }
+      ],
+      "passage": "詩篇 89",
+      "focus": [
+        "89:3",
+        "89:18"
+      ],
+      "images": [
+        [
+          "psalms6-984-554341.jpg",
+          "長形木板一端留着墨跡，中央有狹長的凹槽，旁邊平放着兩枝筆。",
+          "書吏的木製調色板｜埃及，約主前 1550–1300 年",
+          "The Met · 12.181.203 · Rogers Fund, 1912 · CC0",
+          "https://www.metmuseum.org/art/collection/search/554341",
+          "把目光從墨跡移到筆尖，再回到第 1 節。文字可以傳到後世，詩人卻特別說要用口傳揚。這塊埃及木板讓我們想像書寫時的動作，與本詩的抄寫沒有已知的直接關係。[18][19][20]"
+        ]
+      ],
+      "devotionalLength": 270,
+      "themes": [
+        "大衛之約",
+        "神的信實與王權"
+      ],
+      "history": [
+        "約雅斤被擄及城牆倒塌",
+        "拉哈伯與海"
+      ],
+      "arguments": [
+        "三次起誓",
+        "三隻右手",
+        "王冠寶座兩次落地"
+      ],
+      "connections": [
+        "撒下 7",
+        "賽 51",
+        "王下 24、25",
+        "詩 88、90",
+        "路 1",
+        "徒 13"
+      ],
+      "debates": [
+        "盾牌與王",
+        "干犯三用",
+        "未定哪次戰敗"
+      ],
+      "applications": [
+        "連疑問也傳給下一代"
+      ],
+      "studyFocus": "29–45 節日月作證和地上的王冠、寶座。",
+      "meditation": "1、49 節的傳揚和 47、50 節的記念。",
+      "faith": "主耶穌承受大衛王位，不以卷末頌讚掩去受辱。",
+      "range": "89"
     }
   },
   "canonical": {
