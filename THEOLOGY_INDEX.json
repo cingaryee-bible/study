@@ -269396,6 +269396,725 @@
       "meditation": "比較的對象與受益者、12:8–13。",
       "faith": "記名與復活的盼望超越宮廷揀選。",
       "range": "但以理書 1:3–7、17–20、但以理書 2:26–30、但以理書 7:9–18、但以理書 10:9–12、但以理書 11:32–35、但以理書 12:1–3、8–13"
+    },
+    "10930": {
+      "id": 10930,
+      "book": "以西結書",
+      "day": 944,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הֶאָח",
+          "heʾāḥ",
+          "啊哈",
+          "結 25:3，26:2",
+          "這是感歎詞。要分辨這一聲歡喜帶着甚麼意思，可以聽第 3 節接連三次用 אֶל（ʾel，向着）引出的對象。說話的人每次都在別人的失落裏看見可喜之事。到推羅發出同一聲感歎，還會把心裏的盤算說出來。[4][14][23]"
+        ],
+        [
+          "מַחְאֲךָ יָד",
+          "maḥăḵā yāḏ",
+          "你拍手",
+          "結 25:6–7",
+          "מחא 的 Qal 不定詞附上指「你」的字尾，跟「你跺腳」平行，都接在 יַעַן（yaʿan，因為）後面。到了「所以」，再次出現「手」，這次 יָדִי（yāḏî）多了一個「我的」字尾。從人拍手到神伸手，句子把回應和起因連在一起。[4][15][24]"
+        ],
+        [
+          "שָׁאטְךָ ／ בִּשְׁאָט",
+          "šāʾṭəḵā / bišʾāṭ",
+          "你的輕蔑／帶着輕蔑",
+          "結 25:6、15",
+          "兩處同一個名詞，都跟 בְּנֶפֶשׁ（bənep̄eš，在心裏）相連。一處從歡笑表露出來，一處隨着報復發作。第一段跟末一段隔得很遠，這個不常用的字卻把兩個鄰國拉到一起。[4][5][16]"
+        ],
+        [
+          "נִקְמָתִי",
+          "niqmāṯî",
+          "我的報復",
+          "結 25:14、17",
+          "這個陰性名詞帶第一人稱單數字尾。第 14 節用了兩次，先接在「我要施行」的意思之後，再接在「他們就知道」之後。這個「知道」有親身經歷的分量，並沒有說以東人因此甘心敬拜。[4][17][18][19]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 25",
+          "https://www.bible.com/zh-TW/bible/312/EZK.25.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 25",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 25",
+          "https://www.bible.com/zh-TW/bible/40/EZK.25.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 25，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 25:1–17，拉巴、東方人、10 節斷句、報復",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/25.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），24:15–25:17，報信前的七國神諭、四鄰與因果句",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Camel Rider，26.3.294，文物與照片",
+          "https://www.metmuseum.org/art/collection/search/552567",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 552567，授權與影像資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/552567",
+          "圖像資料"
+        ],
+        [
+          "The Met｜公有領域館藏，Open Access 及 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 24，21–27，聖所與口信",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但 12:1–3，大艱難與拯救",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 33，21–22，逃來的人",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 5，7–8，神面向耶路撒冷",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，הֶאָח，感歎聲（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/1889.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מחא，拍掌（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/4222.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שאט，輕蔑（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7589.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נקם，報復的動詞（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5358.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נקמה，報復的名詞（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5360.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ידע，經歷，25:14（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3045.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜哀 2:15–19，過路人的拍掌與錫安的哀求",
+          "https://www.bible.com/zh-TW/bible/2625/LAM.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜俄 1:10–15，對以東的責問",
+          "https://www.bible.com/zh-TW/bible/2625/OBA.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅 12:17–21，給教會的吩咐",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 26，2，推羅的話",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יען，引出原因（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3282.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "25:3",
+          "question": "這是怎樣的一聲歡呼？",
+          "phrases": [
+            "你竟然說『**啊哈**』",
+            "你因這些事說『**啊哈**』",
+            "你說：“**哈哈**！”"
+          ],
+          "explanation": "中標加重了詫異，和修提醒我們聽清楚前面三件事。新譯把聲音譯得像笑聲。第 6 節才把人為何歡喜明白說出。[1][2][3][14]"
+        },
+        {
+          "ref": "25:6",
+          "question": "先看見哪個動作？",
+          "phrases": [
+            "**擊掌**頓足",
+            "**拍手**頓足",
+            "**手舞足蹈**"
+          ],
+          "explanation": "新譯讓人看見全身的動作。對照中標和和修，會發現那雙手被特別點明，接下來神也要伸手。[1][2][3][4][15]"
+        },
+        {
+          "ref": "25:10",
+          "question": "誰成為東方人的產業？",
+          "phrases": [
+            "把它**連同亞捫人**",
+            "將**亞捫**交給他們為業",
+            "把摩押**連同亞捫人**"
+          ],
+          "explanation": "新譯把「它」所指的摩押說明。和修讓東方人從摩押邊境進去，動作指向亞捫。三譯在下一節都把我們帶回摩押所受的審判。[1][2][3][4][5]"
+        },
+        {
+          "ref": "25:14",
+          "question": "以東人會知道甚麼？",
+          "phrases": [
+            "這是**我的報復**",
+            "施報的**是我**",
+            "這是**我的報復**"
+          ],
+          "explanation": "和修把重音放在施報者身上。把中標和新譯這個名詞讀回上半節，看見出手的是以色列，以東人要認出的卻是誰。[1][2][3][4][18]"
+        }
+      ],
+      "passage": "以西結書 25",
+      "focus": [
+        "25:3",
+        "25:6",
+        "25:10",
+        "25:14"
+      ],
+      "images": [
+        [
+          "ezekiel-camel-rider.jpg",
+          "紅褐色陶製殘件，人物緊靠駱駝長長的脖子，駱駝的頭向前伸。",
+          "騎駱駝的人｜埃及底比斯，主前 664–332 年，陶",
+          "The Met · 26.3.294 · Rogers Fund, 1926 · CC0",
+          "https://www.metmuseum.org/art/collection/search/552567",
+          "想像這個騎手來到一座都城，他會在哪裏讓駱駝停下來吃草？第 5 節令人驚訝的正是那片牧地的名字。圖中人和駱駝出自埃及墓地，只供想像人畜相處的大小和姿勢，不能用來認定東方人的身分。[2][5][7][8][9]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "四鄰",
+        "輕蔑與報復",
+        "認識耶和華"
+      ],
+      "history": [
+        "亞捫都城拉巴與東方營地，四鄰順時針。"
+      ],
+      "arguments": [
+        "從神宣告聖所受辱到鄰國為此拍手。",
+        "報復的名詞重複，手的主人轉換。"
+      ],
+      "connections": [
+        "但 12、結 5、24、26、33、哀 2、俄 1、羅 12。"
+      ],
+      "debates": [
+        "摩押與亞捫的分句、西珥異讀、報復與伸冤。"
+      ],
+      "applications": [
+        "讓譏笑失業者的圖片止於手機。"
+      ],
+      "studyFocus": "14 節子民的手能否自行代表神的怒氣？",
+      "meditation": "25:3–6 歡喜與失落，12–17 留下最難讀的話。",
+      "faith": "神審判猶大仍追討輕蔑，不授權報私仇，不指責脫險者鬆一口氣。",
+      "range": "25"
+    },
+    "10931": {
+      "id": 10931,
+      "book": "以西結書",
+      "day": 945,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "נָסֵבָּה אֵלָי",
+          "nāsēbbâ ʾēlay",
+          "轉向我",
+          "結 26:2",
+          "סבב 的 Niphal 完成式，陰性單數。前面的「門扇」是複數，「破了」和「轉過來」卻都用陰性單數。可把兩扇看作一道門，也可聽出推羅在說整座城的遭遇。無論怎樣理解，推羅最關心的都在「向我」兩字。[4][5][11][22]"
+        ],
+        [
+          "אִמָּלְאָה",
+          "ʾimmālʾâ",
+          "我要得着豐滿",
+          "結 26:2",
+          "מלא 的 Niphal 第一人稱單數，帶上表意願的長尾形。剛才兩次提到她的遭遇，輪到說「我」時，一句充滿盼望的話便冒了出來。原文把另一座城荒廢的事留在這番話的末尾。[3][4][12]"
+        ],
+        [
+          "תִּרְעַשְׁנָה ／ יִרְעֲשׁוּ",
+          "tirʿašnâ / yirʿăšû",
+          "震動",
+          "結 26:10、15",
+          "同一動詞 רעש 的 Qal 未完成式，前一次配陰性複數的城牆，後一次配陽性複數的海島。兩句都有 מִקּוֹל（miqqôl，因着聲響）。把主語換過來，便聽得出這震動傳到多遠。[4][13][14]"
+        ],
+        [
+          "וְיָרְדוּ ／ וְהוֹרַדְתִּיךְ",
+          "wəyārəḏû / wəhôraḏtîḵ",
+          "他們下來／我使你下去",
+          "結 26:16、20",
+          "ירד 在第 16 節是 Qal，君王自己走下來。在第 20 節換成 Hiphil 使動式，還把「你」接在字尾。沿海的君王仍能坐在地面，推羅卻被帶到地面以下。[4][5][15]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 26",
+          "https://www.bible.com/zh-TW/bible/312/EZK.26.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 26",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 26",
+          "https://www.bible.com/zh-TW/bible/40/EZK.26.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 26，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 26:1–21，月份、門、攻城、哀歌及第 20 節的異讀",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/26.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），26:1–28:26，海港、城名和三段結尾",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Chariot group，74.51.1799，文物與照片",
+          "https://www.metmuseum.org/art/collection/search/241354",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 241354，授權與影像資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/241354",
+          "圖像資料"
+        ],
+        [
+          "The Met｜公有領域館藏，Open Access 及 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 25，3，亞捫人的歡呼",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，סבב，轉向（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5437.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מלא，充滿（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/4390.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רעש，震動（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7493.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קול，聲響（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/6963.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ירד，下去與使下降（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3381.htm",
+          "原文詞典"
+        ],
+        [
+          "Robert B. Chisholm Jr.｜When Prophecy Appears to Fail, Check Your Hermeneutic，JETS 53/3（2010），570–572 頁及註 23，推羅與埃及",
+          "https://etsjets.org/wp-content/uploads/2010/10/files_JETS-PDFs_53_53-3_Chisholm_JETS_53-3_pp_561-577.pdf#page=10",
+          "福音派研究"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 29，17–20，得不到的犒賞",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜賽 23:1–3、14–18，商埠與琴聲",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟 18:9–11、21–22，哀哭與靜默",
+          "https://www.bible.com/zh-TW/bible/2625/REV.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 27，27、36，傾覆的日子",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 28，19，同一句結尾",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דלת，門扇（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/1817.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "26:1",
+          "question": "月份寫清楚了嗎？",
+          "phrases": [
+            "第十一年**正月**一日",
+            "第十一年**某月**初一",
+            "第十一年**某月**初一日"
+          ],
+          "explanation": "中標旁註交代原文只說「那個月」，也記下有抄本讀十一月。現存希伯來底本只列年和日，這裏保留月份未詳。第 2 節才交代推羅看到怎樣的耶路撒冷。[1][2][3][4][5]"
+        },
+        {
+          "ref": "26:2",
+          "question": "推羅想取代誰？",
+          "phrases": [
+            "被我**取代**了",
+            "向我**敞開**",
+            "向我**打開**了"
+          ],
+          "explanation": "和修與新譯讓人看見門轉開，中標則點出推羅期望接替的位置。三譯都把門的破壞，連到說話者期待的收益。[1][2][3][11]"
+        },
+        {
+          "ref": "26:12",
+          "question": "現在有多少人在行動？",
+          "phrases": [
+            "**他們**將擄掠",
+            "**人**必擄獲",
+            "**他們**必擄去"
+          ],
+          "explanation": "和修到下半節也寫出「他們」。原文接連用複數動詞，與前面集中寫巴比倫王不同。這是否等於換了一支軍隊？還要看前後文。[1][2][3][4][16]"
+        },
+        {
+          "ref": "26:16",
+          "question": "脫下衣袍以後呢？",
+          "phrases": [
+            "以**恐慌為衣**",
+            "**披上戰兢**",
+            "**披上戰兢**"
+          ],
+          "explanation": "中標把衣服補進譯文。原文把「戰兢」放在「他們穿上」之前，下一行又寫身體不停發抖。君王的恐懼像衣服一樣，人人看得見。[1][2][3][4]"
+        },
+        {
+          "ref": "26:20",
+          "question": "活人之地有誰？",
+          "phrases": [
+            "你在活人之地**再無榮耀**",
+            "**我要**在活人之地顯榮耀",
+            "**不再**在活人的境界重現"
+          ],
+          "explanation": "和修隨希伯來文本換成神說自己要做的事。中標正文仍說推羅，旁註保留另一讀法。新譯註明參考古譯本，承接上文推羅不能再在人間出現的意思。三者對句末的主語和動作都有取捨。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以西結書 26",
+      "focus": [
+        "26:1",
+        "26:2",
+        "26:12",
+        "26:16",
+        "26:20"
+      ],
+      "images": [
+        [
+          "ezekiel-chariot.jpg",
+          "泥色的陶塑，幾個向前伸的馬頭靠在一起，後方可見立起的人形。",
+          "戰車陶塑｜塞浦路斯，約主前 600–480 年",
+          "The Met · 74.51.1799 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/241354",
+          "把目光從挨在一起的馬頭移向後面的人，想想這隊人馬駛過狹窄的街道時，會有甚麼聲音。塞浦路斯的作品只供想像車馬相隨的情景，沒有描繪巴比倫圍攻推羅。[2][7][8][9]"
+        ]
+      ],
+      "devotionalLength": 253,
+      "themes": [
+        "審判與期望",
+        "海港與利益",
+        "先知預言"
+      ],
+      "history": [
+        "推羅岩島與陸地城邑，巴比倫圍城與後世戰事有別。"
+      ],
+      "arguments": [
+        "兩道門與兩次震動。",
+        "歌聲消失，受傷者的呻吟穿過海面。"
+      ],
+      "connections": [
+        "結 25、27–29、賽 23、啟 18。"
+      ],
+      "debates": [
+        "26:1 月份、20 主語、12 複數與 29:17–20 未得犒賞。"
+      ],
+      "applications": [
+        "記住街道的聲音和搬遷的需要。"
+      ],
+      "studyFocus": "騎兵使城牆震動，到海島震動，中間有甚麼聲音改變了？",
+      "meditation": "26:2、10 城門，13–16 在城內外聽。",
+      "faith": "神能預告，仍保留受圍與未得犒賞的張力，不擅補日期和條件。",
+      "range": "26"
+    },
+    "10932": {
+      "id": 10932,
+      "book": "以西結書",
+      "day": 946,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "כָּלְלוּ יָפְיֵךְ",
+          "kāləlu yop̄yēḵ",
+          "他們成全了你的美麗",
+          "結 27:4、11",
+          "兩次都是 כלל 的 Qal 完成式第三人稱複數，接上帶「你的」字尾的名詞。第 4 節說出建造者，第 11 節在懸掛盾牌之後加上「他們」。一句話把木材、帆布、水手和守城的人圍在一起。[4][11]"
+        ],
+        [
+          "בְּנֶפֶשׁ אָדָם",
+          "bənep̄eš ʾāḏām",
+          "以人身、人口",
+          "結 27:13",
+          "介詞 בְּ 引出用來交換的東西。נֶפֶשׁ 跟「人」相連，指人本身。若只把它譯成離身的靈魂，下一項並列的銅器和句尾交換貨物的動作就難以解釋了。[4][5][12]"
+        ],
+        [
+          "וַתִּכְבְּדִי",
+          "wattiḵbəḏî",
+          "你變得沉重",
+          "結 27:25",
+          "כבד 的 Qal 第二人稱陰性單數，接在「你被裝滿了」之後。這個字可說分量，也可說地位。一艘船真的有重量，城邦則因財富而顯赫。兩個畫面到了這裏，還可以同時看見。[1][2][3][4][13][14]"
+        ],
+        [
+          "שְׁבָרֵךְ",
+          "šəḇārēḵ",
+          "它擊破了你",
+          "結 27:26",
+          "Qal 完成式，動詞以東風為主語，受詞「你」仍是那艘船。上一章推羅為眾民之門破了而歡喜，用的是同一個字根 שבר。現在船身破了，她能往哪裏去？[4][10][15]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 27",
+          "https://www.bible.com/zh-TW/bible/312/EZK.27.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 27",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 27",
+          "https://www.bible.com/zh-TW/bible/40/EZK.27.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 27，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 27:1–36，船的比喻、行商、人口、地名與風浪",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/27.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），26:1–28:26，海上城邦與三段結尾",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Terracotta model of a ship，74.51.1750，文物與照片",
+          "https://www.metmuseum.org/art/collection/search/241305",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 241305，授權與影像資料",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/241305",
+          "圖像資料"
+        ],
+        [
+          "The Met｜公有領域館藏，Open Access 及 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "使用條款"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 26，2、12、15–21，豐盛與傾倒",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כלל，成全美麗（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3634.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נפש，人身、人口（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5315.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כבד，重量與尊榮（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3513.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מלא，裝滿（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/4390.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שבר，折斷、撞破（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7665.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קינה，哀歌（Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7015.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 28，16–19，貿易與暴力",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜摩 1:6–10，迦薩和推羅交出人口",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟 18:11–19，貨物清單與船員的哀嘆",
+          "https://www.bible.com/zh-TW/bible/2625/REV.18.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "27:8",
+          "question": "怎樣的人可以掌舵？",
+          "phrases": [
+            "你那裡有**智慧人**",
+            "你們中間的**智慧人**",
+            "你中間的**技師**"
+          ],
+          "explanation": "新譯讓人看見這種智慧可以是手上的本領。第 9 節同樣說到智慧，這次用在補船縫的人身上。[1][2][3][4]"
+        },
+        {
+          "ref": "27:13",
+          "question": "和銅器並列的是甚麼？",
+          "phrases": [
+            "**人口**和銅器",
+            "**人口**和銅器",
+            "**奴隸**和銅器"
+          ],
+          "explanation": "原文寫出人，新譯把交易所意味的身分也譯了出來。清單只記下了他們對商人的價值。[1][2][3][4][5][12]"
+        },
+        {
+          "ref": "27:16",
+          "question": "這批商人來自哪裏？",
+          "phrases": [
+            "**以東人**",
+            "**亞蘭**",
+            "**亞蘭人**"
+          ],
+          "explanation": "中標採用部分抄本的讀法，和修跟隨希伯來底本，兩者都以旁註保留另一讀法。不能把兩個名稱當成清單上兩隊不同的商人。[1][2][3][4]"
+        },
+        {
+          "ref": "27:25",
+          "question": "「滿」讓人看見甚麼？",
+          "phrases": [
+            "你**富足**了",
+            "在海中**滿載貨物**",
+            "在海的中心，**滿載貨物**"
+          ],
+          "explanation": "中標讓人聽見貿易的成果。和修和新譯把成果放到甲板上，讀者能感到整艘船往水裏壓的重量。[1][2][3][13][14]"
+        },
+        {
+          "ref": "27:27",
+          "question": "修船的人也在嗎？",
+          "phrases": [
+            "**維修工**",
+            "**修補船縫的**",
+            "**修補裂縫的**"
+          ],
+          "explanation": "中標用職稱，和修和新譯把工作寫出來。原文把第 9 節同一項手藝再寫一遍，終於還是有一道裂縫，他們補不了。[1][2][3][4]"
+        }
+      ],
+      "passage": "以西結書 27",
+      "focus": [
+        "27:8",
+        "27:13",
+        "27:16",
+        "27:25",
+        "27:27"
+      ],
+      "images": [
+        [
+          "ezekiel-ship.jpg",
+          "淺褐色陶船，兩端上翹，船舷一側留有一排小孔，船身中間可以看見幾道橫條。",
+          "陶船模型｜塞浦路斯，主前六世紀",
+          "The Met · 74.51.1750 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/241305",
+          "沿船舷的小孔看過去，你會在哪裏安放船槳？第 5–9 節從哪裏找木材，從哪裏找人？模型讓我們在地中海東部另一座島上看見造船的痕跡。沒有一艘實船能代表先知寫進詩裏的整座城。[1][2][5][7][8][9]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "美麗與手藝",
+        "人口與商品",
+        "哀歌"
+      ],
+      "history": [
+        "東地中海船舶與商路，塞浦路斯陶模。"
+      ],
+      "arguments": [
+        "造你的人與掛盾者成全美麗。",
+        "海心三次連現，裝滿、擊破、沉沒。"
+      ],
+      "connections": [
+        "結 26、28，摩 1，啟 18。"
+      ],
+      "debates": [
+        "16 亞蘭或以東，19 人或酒，25 重量或繁華。"
+      ],
+      "applications": [
+        "衣物標籤與勞工處境。"
+      ],
+      "studyFocus": "4、25–27 海心原地，單數轉複數，誰一同沉下去？",
+      "meditation": "4、11 成全美，13、27 人在清單哪裏。",
+      "faith": "正視人口買賣，不把沉沒歸咎於工人或把猶大未載的交易當作控罪。",
+      "range": "27"
     }
   },
   "canonical": {
