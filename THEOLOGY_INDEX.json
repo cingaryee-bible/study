@@ -249483,6 +249483,565 @@
       "meditation": "7–9 怎樣體諒開口的艱難，13 和 18 哪句留在心裏？",
       "faith": "多 1:2 不說謊的神與受苦者的控訴，容讓兩者都被聽見，不讓受苦的人獨力承擔。",
       "range": "20"
+    },
+    "10849": {
+      "id": 10849,
+      "book": "耶利米書",
+      "day": 863,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "נִלְחָם … נִלְחָמִים … וְנִלְחַמְתִּי",
+          "nilḥām … nilḥāmîm … wənilḥamtî",
+          "他攻打……你們爭戰……我要爭戰",
+          "耶 21:2、4、5",
+          "三處都是 לחם 的 Niphal 式，這個動詞在這裏有交戰的意思。頭兩處是分詞，由單數到複數，先指巴比倫王，再指抵抗他的人。第三處轉為第一人稱，動詞本已帶着「我」，後面還有獨立的「我」。王要先知求問的那一位親自參戰了。[2][4][5][14]"
+        ],
+        [
+          "וְנָפַל עַל",
+          "wənāp̄al ʿal",
+          "投向、歸降",
+          "耶 21:9",
+          "נפל 的基本式常譯作跌倒。這裏的第三人稱單數動詞接上介詞和軍隊的名字，要連着「出去」和「存活」來理解。這個走出城的人，是到圍困他們的一方去投降。[1][2][3][4][9]"
+        ],
+        [
+          "דִּינוּ … וְהַצִּילוּ",
+          "dînû … wəhaṣṣîlû",
+          "你們要審斷……要救出",
+          "耶 21:12",
+          "兩個複數命令，先用基本式，後用使役式。大衛家的人要審理，還要救出那個已遭搶奪的人。第 2 節請先知為「我們」做一件事，到了這裏，王家聽見自己要為別人做的兩件事。[2][4][11][12][13][15]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米書 21，全章",
+          "https://www.bible.com/zh-TW/bible/312/JER.21.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 21，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米書 21，全章",
+          "https://www.bible.com/zh-TW/bible/40/JER.21.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 21:1–14，特別是 9、12 節寫讀之別，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，לָחַם 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3898.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，סָבַב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5437.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יָד 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3027.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，זְרוֹעַ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2220.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נָפַל 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5307.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שָׁלָל 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7998.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דִּין 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1777.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נָצַל 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5337.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מִשְׁפָּט 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4941.htm",
+          "原文詞典"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Stem Niphal，按所用動詞分辨語態",
+          "https://uhg.readthedocs.io/en/latest/stem_niphal.html",
+          "語法"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Verb Imperative，第二人稱指令",
+          "https://uhg.readthedocs.io/en/latest/verb_imperative.html",
+          "語法"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 21，分段、1–5、8–14 節，圍城、投降、審判時間和地形",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/21.htm",
+          "經文註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），21:1–10、21:11–23:8，兩次求問與王家的責任",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 20，1–3、18 節，總管的父名及先知的問題",
+          "https://www.bible.com/zh-TW/bible/2625/JER.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 19:1–7、32–37，希西家遣人、亞述王撤回",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.19.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 26:5–10，手和膀臂",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.26.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 30:15–20，擺在面前的生死",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.30.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜撒母耳記下 15:1–6，早晨在城門路旁等候的人",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.15.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 22，1–5 節，重述王家的職責",
+          "https://www.bible.com/zh-TW/bible/2625/JER.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Relief panel，17.190.2079，年代、出處、材質及照片",
+          "https://www.metmuseum.org/art/collection/search/322488",
+          "館藏資料"
+        ],
+        [
+          "The Met Collection API｜Object 322488，isPublicDomain 與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/322488",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採用 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "21:2",
+          "question": "誰要退去？",
+          "phrases": [
+            "使巴比倫王從我們面前**撤離**",
+            "使巴比倫王**離開**我們而去",
+            "使尼布甲尼撒**離開**我們回去"
+          ],
+          "explanation": "原文末句沒有重寫王的名字。三譯都從上半節補明，是剛才提到那位來攻的王。來人盼望改變方向的是他。[1][2][3][4][16]"
+        },
+        {
+          "ref": "21:4",
+          "question": "神要轉動甚麼？",
+          "phrases": [
+            "我必把它們**掉轉過來**",
+            "兵器**轉回來**",
+            "**轉回**堆積在這城的中心"
+          ],
+          "explanation": "讀原句，神說「我」之後很快就出現使之轉向的動詞，接着說明受詞是猶大人手中的兵器。三譯把動作留到交代完交戰雙方才說出來。[1][2][3][4][6]"
+        },
+        {
+          "ref": "21:5",
+          "question": "誰也加入這場仗？",
+          "phrases": [
+            "**親自**攻擊你們",
+            "**親自**攻擊你們",
+            "**親自**攻擊你們"
+          ],
+          "explanation": "三譯都特意把「我」的分量譯出來。若只看到大能的膀臂，還可以想到拯救。請把「你們」也讀出來，聽聽那份震撼。[1][2][3][4][5][8]"
+        },
+        {
+          "ref": "21:9",
+          "question": "出城的人得回甚麼？",
+          "phrases": [
+            "他必**保住**自己的性命",
+            "**保全**自己的性命",
+            "**撿回**自己的性命"
+          ],
+          "explanation": "原文有個打仗的字 שָׁלָל（šālāl），戰利品。標準譯本在旁註留着這個比喻。如今能帶着戰利品離開的，竟是個投降的人。他所得的，是自己這條命。[1][2][3][4][10][16]"
+        },
+        {
+          "ref": "21:12",
+          "question": "哪一份工作每天都要做？",
+          "phrases": [
+            "每清晨**秉公審斷**",
+            "每早晨你們要**施行公平**",
+            "每早晨應**秉公審判**"
+          ],
+          "explanation": "和修的「公平」容易令人想到待人的態度。另兩譯讓人看見審案的場面。請看看下一個動詞接的是哪一方當事人。[1][2][3][11][13][22]"
+        },
+        {
+          "ref": "21:13",
+          "question": "這句話向誰說？",
+          "phrases": [
+            "平原磐石上的**城**啊",
+            "平原磐石上的**居民**啊",
+            "在巖石平原上的**耶路撒冷**啊"
+          ],
+          "explanation": "起頭是陰性單數，後面「你們說」轉成複數。把城當成一個人來叫，接着引述住在城裏的人所說的話，就能讀通這個轉換。新譯本按本章處境補明城名。[1][2][3][4][16]"
+        }
+      ],
+      "passage": "耶利米書 21",
+      "focus": [
+        "21:2",
+        "21:4",
+        "21:5",
+        "21:9",
+        "21:12",
+        "21:13"
+      ],
+      "images": [
+        [
+          "jeremiah-arms-carrier.jpg",
+          "淺色石膏浮雕上，一人面向右方，雙手持長柄武器及弓，腰間另有一把向後斜伸的劍。",
+          "持兵器的侍從｜新亞述時期，寧錄，約主前 883–859 年",
+          "The Metropolitan Museum of Art, New York · 17.190.2079 · Gift of J. Pierpont Morgan, 1917 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/322488",
+          "沿着人物的手找出弓，再看他腰間的劍。館方推想，他攜帶的可能是王的兵器，下半幅是現代復原。這幅亞述宮廷浮雕早於西底家，不能拿來辨認猶大守軍的裝備。它讓我們分開兩件事來看，兵器現在握在誰手裏，誰能決定它朝哪一方？[2][24][25][26]"
+        ]
+      ],
+      "devotionalLength": 273,
+      "themes": [
+        "求問與審判",
+        "生命的路",
+        "大衛家與公平"
+      ],
+      "history": [
+        "西底家遣使，撒下 15 城門聽訟。The Met 17.190.2079 亞述侍從，非猶大兵器復原。"
+      ],
+      "arguments": [
+        "誰攻打誰，手與膀臂易位。",
+        "生死兩路，讓投降者帶走性命。"
+      ],
+      "connections": [
+        "862 同名不同父、申 26、30、王下 19、撒下 15、864 王家。"
+      ],
+      "debates": [
+        "12 寫讀之分，11–14 不同時期或王室神諭起頭，13 地形不明。"
+      ],
+      "applications": [
+        "群體危機中每天為申訴留時間。"
+      ],
+      "studyFocus": "21:4–12 兵器與雙手，7 三次交在手裏，10 城被交，12 卻要救出。",
+      "meditation": "9 能帶走甚麼，12 每早晨指向哪件事？",
+      "faith": "不能用先知對猶大的特定宣告替今日軍事行動定神意。",
+      "range": "21"
+    },
+    "10850": {
+      "id": 10850,
+      "book": "耶利米書",
+      "day": 864,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "חִנָּם … וּפֹעֲלוֹ",
+          "ḥinnām … ûp̄ōʿălô",
+          "白白地……他的工錢",
+          "耶 22:13",
+          "前一個詞在句中作副詞，說鄰舍白做了工。後面的名詞帶第三人稱單數詞尾，可指他的工作，在「不給他」這個語境中指他應得的報酬。讀到蓋房的主人，白白用人的工就成了一個明確的動作，他不給。[2][4][7][8][15]"
+        ],
+        [
+          "דָּן דִּין",
+          "dān dîn",
+          "審理案件，為人伸冤",
+          "耶 22:16",
+          "先是基本式第三人稱單數完成式，再接同根名詞。若問約西亞審理哪一宗案，那個名詞緊接的便是困苦和貧窮的人。上一章要求王家每天做的事，現在有了一位做過的王。[2][4][9][10][19]"
+        ],
+        [
+          "הַדַּעַת אֹתִי",
+          "haddaʿaṯ ʾōṯî",
+          "認識我",
+          "耶 22:16",
+          "דַּעַת 是帶冠詞的名詞，在這裏卻像動詞一樣，後面有直接受詞「我」。讀到這句才發現，剛才那個關乎窮人的判決，也讓人看出這位王是否認識說話的神。[1][2][3][4][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米書 22，全章",
+          "https://www.bible.com/zh-TW/bible/312/JER.22.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 22，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米書 22，全章",
+          "https://www.bible.com/zh-TW/bible/40/JER.22.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 22:1–30，參 9:23（中譯 9:24）、21:12，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מִשְׁפָּט 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4941.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צֶדֶק 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6664.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חִנָּם 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2600.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פֹּעַל 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6467.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דִּין 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1777.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דִּין 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1779.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דַּעַת 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1847.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חוֹתָם 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2368.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עֲרִירִי 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6185.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צָלַח 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6743.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עָבַד 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5647.htm",
+          "原文詞典"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Verb Imperative，複數命令式",
+          "https://uhg.readthedocs.io/en/latest/verb_imperative.html",
+          "語法"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 22，1–12、13–19、20–23、24–30 節，王名、樓房、異讀和後嗣",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/22.htm",
+          "經文註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），21:11–23:8，三王與大衛家的公義",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 21，11–14 節，公平與火",
+          "https://www.bible.com/zh-TW/bible/2625/JER.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 9，23–24 節，認識耶和華",
+          "https://www.bible.com/zh-TW/bible/2625/JER.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 23:29–37，約西亞、約哈斯和約雅敬",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 24:5–17，約雅敬、約雅斤和西底家",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜歷代志上 3:15–19，沙龍、耶哥尼雅和後裔",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 24:14–18，雇工、寄居者、孤兒寡婦",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜馬太福音 1:11–17，耶哥尼雅和被擄以後的家譜",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Signet Ring with Tutankhamun's Throne Name，22.9.3，年代、出處、材質及照片",
+          "https://www.metmuseum.org/art/collection/search/549200",
+          "館藏資料"
+        ],
+        [
+          "The Met Collection API｜Object 549200，isPublicDomain 與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/549200",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採用 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "22:3",
+          "question": "王家應當施行甚麼？",
+          "phrases": [
+            "施行**公正和公義**",
+            "施行**公平和公義**",
+            "施行**公正和公義**"
+          ],
+          "explanation": "先是 מִשְׁפָּט（mišpāṭ），再來是 צְדָקָה（ṣəḏāqâ）。第 15 節談論父親時，希伯來文將同一對詞照原次序再說一遍。[1][2][3][4][5]"
+        },
+        {
+          "ref": "22:13",
+          "question": "白做工的那一位跟主人有甚麼關係？",
+          "phrases": [
+            "讓**同胞**無償地勞動",
+            "白白使**鄰舍**做工",
+            "使自己的**同胞**白白作工"
+          ],
+          "explanation": "譯作鄰舍或同胞都保留了人與人之間的關係。若只說王建樓花費甚多，便看不見一個付出勞力、應當得到工錢的人。[1][2][3][7][8][15]"
+        },
+        {
+          "ref": "22:15",
+          "question": "誰跟誰爭勝？",
+          "phrases": [
+            "是要以香柏木**炫耀**嗎",
+            "要蓋香柏木樓房**爭勝**的嗎",
+            "用香柏木爭勝來**表明王的身分**嗎"
+          ],
+          "explanation": "三譯都留着香柏木。新譯本把這場比試要表明的事說得很清楚。先知沒有列出另一座更大的宮殿，反倒讓父親的飯桌出場。[1][2][3][17][18]"
+        },
+        {
+          "ref": "22:16",
+          "question": "父親做的事讓人認出誰？",
+          "phrases": [
+            "**認識我**，不就在於此嗎",
+            "**認識我**不就在此嗎",
+            "這不是**認識我**的真義嗎"
+          ],
+          "explanation": "第 15 節說「你的父親」，到這裏卻是「我」。請把第 16 節署名的那一句也讀出來，就能辨認這個「我」。[1][2][3][4][11]"
+        },
+        {
+          "ref": "22:23",
+          "question": "陣痛來時聽到甚麼？",
+          "phrases": [
+            "怎樣地**哀鳴**啊",
+            "何等**可憐**",
+            "怎樣**呻吟**呢"
+          ],
+          "explanation": "和修正文讓人聽見旁觀者的憐惜，旁註交代七十士譯本和其他古譯本有呻吟的讀法。另兩譯讓我們聽見受苦者的聲音。單從中文相近，仍不能斷定各譯所取的底本。[1][2][3][17]"
+        },
+        {
+          "ref": "22:24",
+          "question": "那枚印戒如何離開右手？",
+          "phrases": [
+            "從手上**扯下來**",
+            "從其上**摘下來**",
+            "從手上**脫下來**"
+          ],
+          "explanation": "標準譯本的「扯」尤其用力。往下看哥尼雅怎樣被交出去，人就知道神斷開了怎樣的關係。[1][2][3][4][12][18]"
+        },
+        {
+          "ref": "22:30",
+          "question": "這是一道怎樣的命令？",
+          "phrases": [
+            "**登記**為無子女",
+            "**登記**為無子",
+            "這人**算為**無子"
+          ],
+          "explanation": "原文以複數命令「你們寫下」開始。再讀下半節的「因為」，登記要說明哪一項後果？那個寶座和治理的地方不能漏讀。[1][2][3][4][13][14][16]"
+        }
+      ],
+      "passage": "耶利米書 22",
+      "focus": [
+        "22:3",
+        "22:13",
+        "22:15",
+        "22:16",
+        "22:23",
+        "22:24",
+        "22:30"
+      ],
+      "images": [
+        [
+          "jeremiah-signet-worn.jpg",
+          "橢圓形的金戒面上有多列刻入的圖文，戒面和指環部分連在一起。",
+          "刻有圖坦卡門登基名的金印戒｜埃及第十八王朝，約主前 1328–1318 年",
+          "The Metropolitan Museum of Art, New York · 22.9.3 · Gift of Edward S. Harkness, 1922 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/549200",
+          "館方從磨損的痕跡判斷，這枚金戒指曾經常用來蓋印。請把視線從刻字的表面移到戒圈。耶 22:24 用到的是印戒戴在手上又被摘下的一刻。埃及這件實物只供比較構造，不能用來推定哥尼雅的印戒用甚麼金屬、刻甚麼字。[2][12][26][27][28]"
+        ]
+      ],
+      "devotionalLength": 271,
+      "themes": [
+        "大衛家的公義",
+        "認識上帝",
+        "無子與王位"
+      ],
+      "history": [
+        "王室的香柏木建築與被擄者。The Met 22.9.3 埃及印戒，從印面轉看可被摘下的戒圈。"
+      ],
+      "arguments": [
+        "第 3 節吩咐與父親的榜樣夾着兒子的工程。",
+        "沙龍不歸、約雅敬無哀、哥尼雅無人繼位。"
+      ],
+      "connections": [
+        "863 每晨、耶 9:23–24、申 24、王下 23–24、代上 3、太 1、865 大衛。"
+      ],
+      "debates": [
+        "約雅敬葬禮不可重構。23 呻吟與可憐，30 登記無子和家譜有後分辨。"
+      ],
+      "applications": [
+        "出版委託、欣賞成品與按時支付報酬。"
+      ],
+      "studyFocus": "22:3、13–17 兩個欠缺，兩次福樂，伸冤如何顯出認識神。",
+      "meditation": "誰沒出現在主人的話裏，吃喝與伸冤並列。",
+      "faith": "敬拜與公義相連，王位中斷與基督家譜的不同焦點。",
+      "range": "22"
     }
   },
   "canonical": {
