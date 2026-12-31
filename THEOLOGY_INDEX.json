@@ -281415,6 +281415,385 @@
       "meditation": "尚不知道結局的人",
       "faith": "不把猶大處境套在失業者身上",
       "range": "全卷"
+    },
+    "10995": {
+      "id": 10995,
+      "book": "哈該書",
+      "day": 1005,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "עֶת … הַעֵת",
+          "ʿeṯ … haʿēṯ",
+          "時候／是時候嗎？",
+          "該 1:2、4",
+          "百姓一句話裏「時候」說了兩次，神在問句開頭再用一次。和修把前兩處合成一次，第 4 節用「還住……嗎」反問。新譯本在問句也保留「時候」，讓人聽出神直接把百姓的理由問了回去。[2][3][4][5][14]"
+        ],
+        [
+          "שִׂימוּ לְבַבְכֶם עַל־דַּרְכֵיכֶם",
+          "śîmû ləḇaḇḵem ʿal darkêḵem",
+          "你們要把心放在自己的路上",
+          "該 1:5、7",
+          "「路」是複數，指他們一路以來的行事。兩次都是向眾人發出的命令。留心眼前自己做過的事和所得的結果，才好想下一步往哪裏走。[2][4][6]"
+        ],
+        [
+          "חָרֵב … חֹרֶב",
+          "ḥārēḇ … ḥōreḇ",
+          "荒涼的／乾旱",
+          "該 1:9、11",
+          "一個形容殿，一個說天氣。兩個字的子音相同，讀起來只換了元音。第 9 節問為甚麼，第 11 節的乾旱就讓人重新聽到上一句那座荒涼的殿。[4][5][15][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜哈該書 1",
+          "https://www.bible.com/zh-TW/bible/312/HAG.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜哈該書 1",
+          "https://www.bible.com/zh-TW/bible/2625/HAG.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜哈該書 1",
+          "https://www.bible.com/zh-TW/bible/40/HAG.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Haggai，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hag.xml",
+          "希伯來文"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Haggai 1，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/haggai/1.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Haggai 1，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Haggai+1&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Michael P. V. Barrett｜The Gospel Coalition Bible Commentary，Haggai 1",
+          "https://www.thegospelcoalition.org/commentary/haggai/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Surveyor's Mallet From Foundation Deposit B, Hatshepsut's Temple，22.3.245",
+          "https://www.metmuseum.org/art/collection/search/547573",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜22.3.245，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/547573",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜拉 4:24",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 5:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王上 6:9、15–18",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עת，時候（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/6256.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חרב，荒廢（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/2720.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חרב，乾旱（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/2721.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜申 28:22–24、38–40",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.28.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 3:10–12",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.3.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:4",
+          "question": "哪一譯讓你一眼看出這問題接着百姓哪句話？",
+          "phrases": [
+            "這殿宇還荒廢的**時候**",
+            "你們自己**還住**天花板的房屋嗎",
+            "豈是你們住在有天花板的房屋的**時候**嗎"
+          ],
+          "explanation": "標準譯本把時間連到殿荒廢的日子，和修把眼光放在他們仍住的房屋。新譯本問，輪到你們住的時候了嗎？這樣一問，就得把第 2 節的準則拿出來再量一次。[1][2][3][4]"
+        },
+        {
+          "ref": "1:9",
+          "question": "讀出各人趕回家的腳步。",
+          "phrases": [
+            "為各自的房屋**奔忙**",
+            "只為自己的房屋**奔走**",
+            "為自己的房屋**奔馳**"
+          ],
+          "explanation": "原文用跑步的動詞。「奔忙」叫人想到日常忙碌，「奔馳」讓人聽出速度。和修加上一個「只」，照出這些勞力集中在哪裏。第 8 節請人上山取木料，正是邀請他們改變腳步的方向。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "哈該書 1",
+      "focus": [
+        "1:4",
+        "1:9"
+      ],
+      "images": [
+        [
+          "haggai-1005-547573.jpg",
+          "木槌由細長的手柄伸延至粗圓的槌頭",
+          "測量木槌｜埃及底比斯，約主前 1473–1458 年",
+          "The Met · 22.3.245 · Rogers Fund and Edward S. Harkness Gift, 1922 · CC0",
+          "https://www.metmuseum.org/art/collection/search/547573",
+          "這柄木槌出土於哈特謝普蘇特神廟的奠基埋藏。為建築定界也要動手，卻還看不見一面完整的牆。這是古埃及的器具。第 8 節明說猶大人要取來的材料是木料，沒有列出工具。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "誰可以先住進去"
+      ],
+      "history": [
+        "波斯治下兩項工程，埃及測量槌作示意"
+      ],
+      "arguments": [
+        "兩次省察，先聽後行"
+      ],
+      "connections": [
+        "申 28、王上 6、拉 4–5、出 3"
+      ],
+      "debates": [
+        "鑲板非必奢華，不臆測 23 日"
+      ],
+      "applications": [
+        "翻約定與日曆"
+      ],
+      "studyFocus": "這百姓如何被稱呼，同在之言何時說出",
+      "meditation": "陪家中長輩覆診，讓平日陪診的人歇息",
+      "faith": "不推定困難即不順服，不作籌款保證",
+      "range": "1"
+    },
+    "10996": {
+      "id": 10996,
+      "book": "哈該書",
+      "day": 1006,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַעֲשׂוּ",
+          "waʿăśû",
+          "你們要做工",
+          "該 2:4",
+          "前面三次叫人剛強，都用單數，連第三次的百姓也當作一個整體來稱呼。到「做工」忽然轉作複數。現在，一起領受吩咐的是剛才逐一點過名的眾人。[2][4][5]"
+        ],
+        [
+          "חֶמְדַּת כָּל־הַגּוֹיִם",
+          "ḥemdaṯ kol haggôyim",
+          "萬國所珍愛的",
+          "該 2:7",
+          "名詞形式是單數，前面說來到的動詞卻是複數。加上第 8 節提到金銀，這裏可理解為許多貴重之物。和修另譯「萬國所羨慕的必來到」。有基督徒把所盼望的榮耀連到基督，單憑這個名詞卻不容易指明來者是一個人。[2][4][6][7][16]"
+        ],
+        [
+          "וְשַׂמְתִּיךָ כַּחוֹתָם",
+          "wəśamtîḵā kaḥôṯām",
+          "我要使你像一枚印",
+          "該 2:23",
+          "「你」是單數，指所羅巴伯。名詞前面有表示比擬的字。印可以代表主人的權柄。神在此把省長比作祂所用的印，下一句親口說明祂揀選了他。[2][4][15][17]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜哈該書 2",
+          "https://www.bible.com/zh-TW/bible/312/HAG.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜哈該書 2",
+          "https://www.bible.com/zh-TW/bible/2625/HAG.2.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜哈該書 2",
+          "https://www.bible.com/zh-TW/bible/40/HAG.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Haggai，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hag.xml",
+          "希伯來文"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Haggai 2，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/haggai/2.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Haggai 2，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Haggai+2&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Michael P. V. Barrett｜The Gospel Coalition Bible Commentary，Haggai 2",
+          "https://www.thegospelcoalition.org/commentary/haggai/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Bulla，1978.93.13",
+          "https://www.metmuseum.org/art/collection/search/326387",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜1978.93.13，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/326387",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜該 1:2–15",
+          "https://www.bible.com/zh-TW/bible/2625/HAG.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 3:8–13",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 6:24–29",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜民 19:11–13、22",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.19.RCUV",
+          "經文對讀"
+        ],
+        [
+          "USCCB｜Haggai 2，18、23 節註，復建日與印的作用",
+          "https://bible.usccb.org/bible/haggai/2",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חמדה，所喜愛的（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/2532.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חותם，印（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/2368.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜耶 22:24–30",
+          "https://www.bible.com/zh-TW/bible/2625/JER.22.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜太 1:12–16",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜來 12:25–29",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 7:1–10",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.7.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:9",
+          "question": "「後來」靠近殿，還是靠近榮耀？",
+          "phrases": [
+            "這殿宇**後來的榮耀**",
+            "這**後來的殿**的榮耀",
+            "這殿宇**後來的榮耀**"
+          ],
+          "explanation": "原文的殿和榮耀都是陽性單數，形容詞可以跟兩者任一個配合。和修容易讓人比較前後兩座建築。另兩譯比較同一座殿前後的榮耀，呼應第 3 節說「這殿」從前的榮耀。[1][2][3][4][5][6]"
+        },
+        {
+          "ref": "2:18",
+          "question": "從今天開始，要朝哪一邊看？",
+          "phrases": [
+            "**今天之前**",
+            "**從今日起**",
+            "從今日起**回想過往**"
+          ],
+          "explanation": "第 15 節明說要想想還沒疊石頭的日子。標準譯本和新譯本在這裏也把回望點明。和修的「從今日起」又讓人聽到第 19 節開啟將來的應許。同一個日期可以站在回憶和盼望之間。[1][2][3][5][6]"
+        }
+      ],
+      "passage": "哈該書 2",
+      "focus": [
+        "2:9",
+        "2:18"
+      ],
+      "images": [
+        [
+          "haggai-1006-326387.jpg",
+          "一片淺棕色的泥封，表面留有凹陷的印痕",
+          "泥封｜波斯帝國帕薩爾加德，約主前六世紀中至四世紀末",
+          "The Met · 1978.93.13 · Purchase, H. Dunscombe Colt Gift, 1978 · CC0",
+          "https://www.metmuseum.org/art/collection/search/326387",
+          "這塊未經燒製的泥保留了印痕。試分清楚，用來按下去的印，跟這塊承受印記的泥，哪一個比較接近 2:23 的比喻？沒有證據把這塊泥封和所羅巴伯本人連在一起。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 271,
+      "themes": [
+        "誰使這殿有榮耀"
+      ],
+      "history": [
+        "波斯泥封與印，祭司答律法"
+      ],
+      "arguments": [
+        "記憶舊殿、潔淨、未收先應許、選印"
+      ],
+      "connections": [
+        "拉 3、7，耶 22，太 1，來 12"
+      ],
+      "debates": [
+        "珍寶或人、後來修飾語、奠基數讀"
+      ],
+      "applications": [
+        "與接手者分享學習"
+      ],
+      "studyFocus": "同一天兩次信息給農夫和省長",
+      "meditation": "記念詩班的人與新手",
+      "faith": "不保證收成，不把省長寫作登基",
+      "range": "2"
     }
   },
   "canonical": {
