@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="f9ecc6b52da916cb">
+<meta name="journal-build" content="b969c5d799c96a0b">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -1081,7 +1081,7 @@ function psalmLibrary(){
  return `<div class="soft stack"><div class="spread"><div><h2>詩篇選讀</h2><p class="muted">Day 73–80、175–181、288–293、327–332、466–476、523–533、666–675、868–${psalmItems.at(-1).day} · 已完成 ${psalmDone()} / ${psalmItems.length} 篇</p></div>${btn('offline',psalmPinned||newPins[0]||newPins[8]||newPins[14]||newPins[25]||newPins[33]?'離線管理':'下載選讀','btn')}</div>
  <div class="bar"><div style="width:${100*psalmDone()/psalmItems.length}%"></div></div>
  ${btn('read:'+current.id,current.name+'　'+current.title+'　›','mark-start')}</div>
- <h3 class="mark-part">受造世界怎樣讚美？</h3>
+ <h3 class="mark-part">從有福的人到受造世界的讚美</h3>
  <div class="paper unit psalm-list">${psalmItems.slice(0,8).map(entry).join('')}</div><h3 class="mark-part">後代怎樣記述出埃及？</h3><div class="paper unit psalm-list">${psalmItems.slice(8,15).map(entry).join('')}</div>
  <h3 class="mark-part">曠野的禱告 · 詩篇 90–96</h3><div class="paper unit psalm-list">${psalmItems.slice(15,21).map(entry).join('')}</div>
  <h3 class="mark-part">把律法讀成禱告 · 詩篇 119</h3><div class="paper unit psalm-list">${psalmItems.slice(21,27).map(entry).join('')}</div>
@@ -1343,6 +1343,41 @@ function download(filename,s,type='text/plain'){
 function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id)).map(l=>'Day '+l.day+'　'+l.name+'　'+l.title+'\n\n'+noteText(l.id)).join('\n\n──────────\n\n')}
 
 // Unlock rules are independent of reading order and earlier chapters.
+// Companions mark a reading unit. Store stable lesson IDs, never day numbers.
+// The much shorter field-note lists are still used for links and museum notes.
+const companionUnits={
+ singer:{name:'從有福的人到受造世界的讚美',ids:[20073,10073,10074,10075,10076,10077,10078,10079]},
+ letter:{name:'從聽道、行道到舌頭與智慧',ids:[10119,10120,10121,10122,10123,10124,10125]},
+ trailcat:{name:'摩西蒙召與以色列人出發',ids:[10157,10158,10159,10166,10167,10168,10169]},
+ priestcat:{name:'從祭司就職到贖罪日',ids:[10231,10232,10233,10234,10235,10236,10237,10238,10239]},
+ scoutcat:{name:'從西奈出發到百姓拒絕進入迦南',ids:[10273,10274,10275,10276,10277,10278,10279]},
+ scrollcat:{name:'重刻石版與交託律法書',ids:[10314,10315,10316,10317,10339,10340,10341,10342,10343]},
+ horncat:{name:'過約旦河、耶利哥與艾城',ids:[10346,10347,10348,10349,10350,10351,10352]},
+ valorcat:{name:'從士師興起到基甸的家',ids:[10367,10368,10369,10370,10371,10372,10373]},
+ gleanercat:{name:'田角的吩咐與路得的故事',ids:[10257,10386,10387,10388,10389,10390,10391]},
+ boycat:{name:'牧童受膏與逃亡的開始',ids:[10443,10444,10445,10446,10447,10448,10449]},
+ courtcat:{name:'從為掃羅彈琴到迎接約櫃',ids:[10443,10471,10472,10473,10474,10475,10476]},
+ taxcat:{name:'耶穌醫治、呼召與差遣',ids:[10426,10427,10428,10429,10430,10431,10432]},
+ disciplecat:{name:'從湖邊蒙召到復活後受差',ids:[10399,10536,10537,10538,10539,10540,10541,10542,10543,10544]},
+ gatecat:{name:'從守門的家族到聖殿分工',ids:[10552,10553,10554,10555,10556,10557,10558,10559,10560]},
+ craftcat:{name:'所羅門求智慧、建殿與獻殿',ids:[10566,10567,10568,10569,10570,10571,10572]},
+ vinecat:{name:'雅歌全卷',ids:[20587,10587,10588,10589,10590,10591,10592,10593,10594]},
+ marketcat:{name:'箴言裏的買賣與待人之道',ids:[10596,10597,10598,10599,10600,10601,10602]},
+ seedcat:{name:'從凡事有時到趁早撒種',ids:[10612,10613,10614,10615,10616,10617,10618,10619,10620]},
+ prophetcat:{name:'亞哈作王時的先知',ids:[10626,10627,10628,10629,10630,10631,10632,10633,10634]},
+ deercat:{name:'義人受苦的禱告',ids:[10654,10655,10656,10657,10658,10659,10660,10661,10662,10663]},
+ starcat:{name:'約伯仰望星宿，直到神從旋風回答',ids:[10643,10672,10673,10674,10675,10676,10677,10678]},
+ oilcat:{name:'以利沙接過外衣以後',ids:[10684,10685,10686,10687,10688,10689,10690]},
+ figcat:{name:'從列國受審到大衛倒塌的帳幕重建',ids:[10701,10702,10703,10704,10705,10706,10707,10708,10709]},
+ lilycat:{name:'從消散的朝露到重新開花',ids:[10716,10717,10718,10719,10720,10721,10722,10723,10724]},
+ sailcat:{name:'約拿書全卷',ids:[10725,10726,10727,10728,10729,10730]},
+ troughcat:{name:'以賽亞的呼召與百姓的耳朵',ids:[20731,10731,10732,10733,10734,10735,10736,10737]},
+ surveyorcat:{name:'彌迦書全卷',ids:[20765,10765,30766,30768,10770,10771,10772]},
+ palmscat:{name:'所羅門建殿與獻殿的禱告',ids:[20793,10793,10794,10795,10796,10797,10798]},
+ pausecat:{name:'西番雅書與哈巴谷書',ids:[10809,10810,10811,10812,10813,10814,10815,10816,10817,10818]},
+ seasoncat:{name:'耶利米蒙召與百姓不肯聽的話',ids:[10833,10834,10835,10836,10837,10838,10839,10840]},
+ crossroadcat:{name:'耶利米哀歌與俄巴底亞書',ids:[10886,10887,10888,10889,10890,10891,10892,10893,20894,10894,10895]},
+}
 const rewards=[
  ['古巴比倫印紋',5,'star','讀到第四日，記下光體與時節的關係。'],
  ['庭園模型',8,'tree','細看樹蔭和水池的佈局。模型來自埃及，只供對照。'],
@@ -1384,8 +1419,8 @@ const legBase=79,legLists=route.segments.slice(0,8).map(s=>all.slice(s.start-1,s
 rewards.push(...canon.slice(1).map(b=>[b,'book','book','']),
  ...firstLegs.map(([name,note],i)=>[name,legLists[i].map(l=>l.id),'leg',note]),
  ['湖畔旅伴',markItems.slice(0,7).map(l=>l.id),'lake','藍色領巾配上漁網。再看西門和安得烈放下的是甚麼，雅各和約翰離開時還有誰留在船上。',10031],
- ['詩歌旅伴',[10073,10074],'singer','嫩綠領巾讓人想起溪邊的樹。試把詩篇第一篇開頭和第二篇結尾的「有福」連起來讀。',10073],
- ['送信旅伴',jamesItems.slice(0,3).map(l=>l.id),'letter','紅領巾和一封信。讀雅各書的上款時，想想這封信要去到哪些散居各地的人手裏。',10119],
+ ['詩歌旅伴',companionUnits.singer.ids,'singer','嫩綠領巾讓人想起溪邊的樹。試把詩篇第一篇開頭和第二篇結尾的「有福」連起來讀。',10073],
+ ['送信旅伴',companionUnits.letter.ids,'letter','紅領巾和一封信。讀雅各書的上款時，想想這封信要去到哪些散居各地的人手裏。',10119],
  ['麻繩漁網',10031,'net','看看捲起來的漁網。捕魚以外，誰要花時間整理這張網？'],
  ['香膏瓶',10092,'jar','這件小玻璃瓶讓人想像香料怎樣盛載。馬可記下的女人拿着玉瓶，她做了甚麼令旁觀者不滿？'],
  ['弓形豎琴',10078,'harp','沿着弧形木架找琴弦的位置。埃及館藏供比較形制，詩篇第三十三篇提到哪些樂器？'],
@@ -1723,7 +1758,7 @@ function notesFor(i){
  // The two older models share a drawing, but point to different museum records.
  return fieldNotes[i===4?'wall':i===9?'granary':rewards[i]?.[2]]
 }
-rewards.push(...[["曠野旅伴",[10157,10158,10169],"trailcat","比較出 12:11，那一夜眾人吃飯反而要穿上鞋。兩次指示要人準備迎接甚麼？",10158],["蒲草箱",[10157],"basket2","把創 6:14 和出 2:3 並讀，兩個容器都經過甚麼處理？"],["木磚模",[10156,10160],"mould","法老抽走了哪一道工序的供應？每天交磚的數目有沒有變？"],["米利暗的手鼓",[10171],"timbrel","一人發起，眾人應答。試把詩 136 的重複句交給另一組人朗讀。"],["約櫃",[10208,10220],"ark","讀出 37:1–9 的製作記錄，再讀出 40:20–21。誰把甚麼放進去？幔子最後遮住甚麼？"],["以弗得",[10211,10222],"ephod","再看出 39:3，工匠怎樣令金可以和線一同編織？"],["會幕的幔子",[10209,10223],"veil","讀利 16:2，誰不可隨時進去？再看來 10:19–22，誰可以靠着耶穌的血進到神面前？"],["素祭的細麵",[10225],"meal","若連兩隻鳥也負擔不起，利 5:11–13 容許人帶細麵。這次獻的是甚麼祭？為甚麼不加油和乳香？"]])
+rewards.push(...[["曠野旅伴",companionUnits.trailcat.ids,"trailcat","比較出 12:11，那一夜眾人吃飯反而要穿上鞋。兩次指示要人準備迎接甚麼？",10158],["蒲草箱",[10157],"basket2","把創 6:14 和出 2:3 並讀，兩個容器都經過甚麼處理？"],["木磚模",[10156,10160],"mould","法老抽走了哪一道工序的供應？每天交磚的數目有沒有變？"],["米利暗的手鼓",[10171],"timbrel","一人發起，眾人應答。試把詩 136 的重複句交給另一組人朗讀。"],["約櫃",[10208,10220],"ark","讀出 37:1–9 的製作記錄，再讀出 40:20–21。誰把甚麼放進去？幔子最後遮住甚麼？"],["以弗得",[10211,10222],"ephod","再看出 39:3，工匠怎樣令金可以和線一同編織？"],["會幕的幔子",[10209,10223],"veil","讀利 16:2，誰不可隨時進去？再看來 10:19–22，誰可以靠着耶穌的血進到神面前？"],["素祭的細麵",[10225],"meal","若連兩隻鳥也負擔不起，利 5:11–13 容許人帶細麵。這次獻的是甚麼祭？為甚麼不加油和乳香？"]])
 // Append after the original 110 prizes. Saved prize ids are shared across devices.
 const yearLegs=[
  ['田邊留穗','祭壇旁的聖潔走到田邊，成了留給別人的一角。下一卷仍從會幕傳出聲音，這次要數點誰？'],
@@ -1989,6 +2024,7 @@ function registerStudyExtras(extras){
  for(const [kind,name,ids,key,passage,code,label,question,body,ask,design,references] of extras){
   const prize=[name,ids,kind,ask]
   if(palDescriptions[kind]){
+   prize[1]=companionUnits[kind].ids
    companionIds[kind]=rewards.length
    prize.push(ids[0])
   }
@@ -2528,11 +2564,40 @@ function articleGuides(id){
  if(!list?.length)return ''
  return '<aside class="lesson-guides"><b>'+icon('books')+'研讀小知識</b><div class="piece-list">'+list.map(([i,j,t])=>btn(asGuide(i,j),t,'pill')).join('')+'</div></aside>'
 }
+function companionUnitName(r){
+ if(r[2]==='lake')return markGroups[0][2]
+ if(typeof r[1]==='string')return units[Number(r[1].slice(1))][0]
+ return companionUnits[r[2]].name
+}
+function unitProgress(r){
+ const ids=needed(r)
+ return '已讀 '+ids.filter(done).length+' / '+ids.length+' 篇'
+}
+function companionChecklist(i,folded=false){
+ const r=rewards[i],owned=got(i),name=esc(companionUnitName(r))
+ const heading=(owned?'閱讀單元 · ':'怎樣收藏？')+name
+ const entries=ids=>ids.map(n=>entry(by(n))).join('')
+ const ids=needed(r),left=missing(r)
+ let body
+ if(owned)body=entries(ids.filter(n=>page!=='read'||n!==selected))
+ else{
+  body=txt(unitProgress(r)+'。讀齊這個單元，旅伴就會加入。次序不限。')
+  if(left.length<ids.length)body+='<h3>尚欠 '+left.length+' 篇</h3>'+entries(left)+
+   '<details><summary>已讀篇目</summary>'+entries(ids.filter(done))+'</details>'
+  else body+=entries(ids)
+ }
+ return folded?'<details class="soft gap"><summary>'+heading+'</summary>'+body+'</details>':
+  '<h3>怎樣收藏？</h3>'+txt('閱讀單元 · '+name)+body
+}
 function knowledge(i,j=0,present=modal){
  const r=rewards[i],cards=notesFor(i)
  if(!cards?.[j])return
  const [part,ids,key,passage,code,question,body,ask,references=[]]=cards[j]
- if(afterReading(i))return present('研讀小知識',row(drawGift(i),'<b>'+r[0]+'</b>')+'<h3>怎樣收藏？</h3>'+txt('完成以下研讀，就可以打開這份小知識。')+ids.map(id=>entry(by(id))).join(''))
+ if(afterReading(i)){
+  const how=r[4]?companionChecklist(i):'<h3>怎樣收藏？</h3>'+txt('完成以下研讀，就可以打開這份小知識。')+ids.map(id=>entry(by(id))).join('')
+  const head=r[4]?'<div class="guide-head">'+drawGift(i)+'<b>'+r[0]+'</b></div>':row(drawGift(i),'<b>'+r[0]+'</b>')
+  return present('研讀小知識',head+how)
+ }
  const [path,label]=exhibits[key],obj='https://www.metmuseum.org/art/collection/search/'+path.split('/')[0]
  const file='https://collectionapi.metmuseum.org/api/collection/v1/iiif/'+path+'/main-image'
  const design=costumes[r[2]]||'小圖為手帳插畫。館藏照片來自紐約大都會藝術博物館，供比較實物。'
@@ -2574,13 +2639,14 @@ function knowledge(i,j=0,present=modal){
  const seeAlso=alsoByItem[r[2]]?.map(v=>scripture(v)).join('')||(cross?scripture(cross):'')
  const linked=ids.filter(id=>page!=='read'||id!==selected)
  present('研讀小知識', '<div class="field-guide"><div class="guide-head">'+drawGift(i)+'<div><h3>'+r[0]+'</h3><small>'+(!collectible(i)?'歷史文化':got(i)?'已收藏　'+esc(dateOf(i)):'可先研讀 · 尚未收藏')+'</small></div></div>'+
+ (r[4]?companionChecklist(i,true):'')+
  pieces+'<h3 class="guide-q">'+question+'</h3>'+txt(body,'guide-copy')+
  '<div class="soft gap">'+txt(ask,'guide-copy')+'<div class="piece-list">'+scripture([passage,code])+seeAlso+'</div></div>'+
  '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones','crown','pausecat','wallbeam'].includes(r[2])?religionNotice:'')+
  '<p class="muted"><b>插畫演繹</b>　'+design+'</p>'+
  (references.length?'<div class="piece-list">'+references.map(([title,url])=>link(url,esc(title)+' ↗','pill')).join('')+'</div>':'')+
  (linked.length?'<details><summary>相關研讀 · '+linked.length+' 篇</summary>'+linked.map(id=>entry(by(id))).join('')+'</details>':'')+
- (!collectible(i)||got(i)?'':'<details><summary>怎樣收藏？尚欠 '+left.length+' 篇</summary>'+txt('完成以下研讀後，圖鑑會自動上色。閱讀小知識不會變更你的進度。','muted')+left.map(n=>entry(by(n))).join('')+'</details>')+
+ (!collectible(i)||got(i)||r[4]?'':'<details><summary>怎樣收藏？尚欠 '+left.length+' 篇</summary>'+txt('完成以下研讀後，圖鑑會自動上色。閱讀小知識不會變更你的進度。','muted')+left.map(n=>entry(by(n))).join('')+'</details>')+
  (page==='read'?btn('close',present===modal?'返回原文':'返回收藏','btn wide top'):'')+'</div>')
 }
 function guideShelf(){
@@ -2591,7 +2657,7 @@ function guideShelf(){
    const r=rewards[i],cards=notesFor(i)
    return '<div class="paper top guide-row">'+btn(asGuide(i),drawGift(i)+'<span class="sr-text">'+r[0]+'小知識</span>','guide-icon')+
     '<div class="stretch"><b>'+r[0]+'</b>'+(collectible(i)&&got(i)?'<small>　✓ 已收藏</small>':'')+
-    (afterReading(i)?btn(asGuide(i),'讀後開啟 · 第 '+needed(r).map(dayOf).join('、')+' 日','guide-link'):companion?'<div class="piece-list">'+cards.map(([name],j)=>btn(asGuide(i,j),name,'pill')).join('')+'</div>':btn(asGuide(i),cards[0][5],'guide-link'))+'</div></div>'
+    (afterReading(i)?btn(asGuide(i),companion?'讀後開啟 · '+unitProgress(r):'讀後開啟 · 第 '+needed(r).map(dayOf).join('、')+' 日','guide-link'):companion?'<div class="piece-list">'+cards.map(([name],j)=>btn(asGuide(i,j),name,'pill')).join('')+'</div>':btn(asGuide(i),cards[0][5],'guide-link'))+'</div></div>'
   }).join('')
  }).join('')+'</div>'
 }
@@ -2612,7 +2678,7 @@ function bag(){
  const group=i=>rewards[i][4]?1:2
  const grid=n=>{
   const list=ids.filter(i=>!['leg','book'].includes(rewards[i][2])&&group(i)===n).sort((a,b)=>Math.max(...needed(rewards[a]).map(dayOf))-Math.max(...needed(rewards[b]).map(dayOf)))
-  return '<h3 class="top collection-heading">'+['','旅伴造型','歷史道具'][n]+'　'+list.filter(got).length+' / '+list.length+'</h3><div class="rewardgrid gap'+(n===1?' pal-grid':'')+'">'+list.map(i=>btn('gift:'+i,drawGift(i)+rewards[i][0]+'<small>'+(got(i)?'✓ 已收藏':afterReading(i)?'讀後開啟':'看小知識')+'</small>','collect paper '+(got(i)?'':'unfilled'))).join('')+'</div>'
+  return '<h3 class="top collection-heading">'+['','旅伴造型','歷史道具'][n]+'　'+list.filter(got).length+' / '+list.length+'</h3><div class="rewardgrid gap'+(n===1?' pal-grid':'')+'">'+list.map(i=>btn('gift:'+i,drawGift(i)+rewards[i][0]+'<small>'+(got(i)?'✓ 已收藏':rewards[i][4]?unitProgress(rewards[i]):afterReading(i)?'讀後開啟':'看小知識')+'</small>','collect paper '+(got(i)?'':'unfilled'))).join('')+'</div>'
  }
  let out=menu+row('<b>已收藏 '+state.prizes.filter(collectible).length+' 組</b>',btn('journey','前往旅程'))
  if(!cat||cat===1||cat===2)out+=btn('cat:4',icon('books')+'研讀小知識 · 查看圖鑑','btn wide top')
@@ -2623,7 +2689,7 @@ function bag(){
   '<h3 class="top">旅程紀念章　'+legLists.filter((_,k)=>got(legId(k))).length+' / '+legLists.length+'</h3>'+txt('Day 1–744 · 按章查看每段的銜接及進度。')+
   '<div class="rewardgrid gap">'+firstLegs.map(([name],k)=>btn('gift:'+legId(k),legSeal(k)+'<span class="sr-text">'+name+'</span><span>'+(k===24?'第一年紀念':k===8?'全段紀念':'Day '+legLists[k][0].day+'–'+legLists[k].at(-1).day)+'</span>','collect paper '+(got(legId(k))?'':'unfilled'))).join('')+'</div>'
  }
- if(!cat||cat===1)out+=grid(1)
+ if(!cat||cat===1)out+=txt('讀齊一個閱讀單元，旅伴就會加入。點選旅伴可查看篇目及補讀。','muted gap')+grid(1)
  if(!cat||cat===2)out+=grid(2)
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
@@ -2715,6 +2781,7 @@ function revealRewards(ids){
    <div class="reward-stage${postal?' postal-stage':''}"><div class="reward-art">${drawGift(i)}</div><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i></div>
    <h2 id="reward-title" tabindex="-1">${esc(r[0])}</h2>
    <div class="reward-info">
+   ${r[4]?txt('完成閱讀單元 · '+esc(companionUnitName(r))):''}
    ${r[4]||(!cards.length&&!postal&&r[3])?txt(esc(r[3]),'muted'):''}
    ${cards.length?'<div class="reward-questions"><b>'+icon('books')+'研讀小知識</b>'+cards.map(([name,,,,,q],j)=>btn(asGuide(i,j),'<span>'+(cards.length>1?esc(name)+' · ':'')+esc(q)+'</span><span aria-hidden="true">›</span>')).join('')+'</div>':''}
    </div><div class="reward-foot"><button class="wide primary" data-step="pack">${icon('bag')}${action}</button></div>

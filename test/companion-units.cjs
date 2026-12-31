@@ -1,0 +1,74 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
+const node={addEventListener(){},querySelector(){return this},querySelectorAll(){return []},showModal(){this.open=true}}
+const ctx=vm.createContext({document:node,window:node,localStorage:{getItem:()=>null,setItem(){}},history:{},console,setTimeout,clearTimeout,assert,shell:fs.readFileSync('docs/sw.js','utf8'),files:fs.readdirSync('docs/pals')})
+for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
+// An independent map in reading order catches a wrong ID, a missing introduction,
+// or an accidental return to using one or two field-note links as the unlock rule.
+vm.runInContext(`
+const range=(start,end)=>Array.from({length:end-start+1},(_,j)=>start+j)
+const expected={
+ 2:range(10,17),5:range(49,58),8:range(102,112),10:range(131,138),88:range(29,35),
+ 89:range(73,80),90:range(120,126),102:[...range(158,160),...range(167,170)],
+ 132:range(233,241),136:range(276,282),139:[...range(318,321),...range(343,347)],
+ 142:range(351,357),143:range(373,379),146:[259,...range(392,397)],
+ 150:range(449,455),152:[449,...range(478,483)],155:range(432,438),159:[405,...range(543,551)],
+ 167:range(560,568),169:range(575,581),173:range(596,604),175:range(606,612),178:range(623,631),
+ 182:range(637,645),196:range(666,675),198:[655,...range(684,690)],199:range(697,703),
+ 204:range(714,722),207:range(730,738),208:range(739,744),210:range(745,752),
+ 215:range(780,786),219:range(805,811),221:range(822,831),225:range(847,854),231:range(899,909)
+}
+const cats=rewards.flatMap((r,i)=>r[4]?[i]:[])
+assert.deepEqual(cats,Object.keys(expected).map(Number))
+assert.deepEqual(Object.keys(companionUnits).sort(),cats.slice(5).map(i=>rewards[i][2]).sort())
+const early='2026-01-01',late='2026-02-09'
+let cases=0
+for(const i of cats){
+ const r=rewards[i],ids=needed(r),name=companionUnitName(r),links=notesFor(i).flatMap(card=>card[1])
+ assert(name.trim()&&by(r[4]),r[0])
+ assert.deepEqual(ids.map(dayOf),expected[i],name)
+ if(companionUnits[r[2]])assert(links.every(n=>ids.includes(n)),name)
+ state=initial()
+ state.done=Object.fromEntries(links.map(n=>[n,early]))
+ assert(!unlock().includes(i),name)
+ for(const last of ids){
+  state=initial()
+  for(const n of ids.slice().reverse())if(n!==last)state.done[n]=early
+  assert(!unlock().includes(i)&&!got(i),name)
+  assert.deepEqual(missing(r),[last])
+  assert.equal(unitProgress(r),'已讀 '+(ids.length-1)+' / '+ids.length+' 篇')
+  if(last===ids[0]){
+   const before=JSON.stringify(state)
+   page='bag';gift(i)
+   const html=dialog.innerHTML
+   assert(html.includes(name)&&html.includes('尚欠 1 篇')&&html.includes(unitProgress(r)))
+   assert(html.indexOf('read:'+last+'"')<html.indexOf('已讀篇目'))
+   assert(ids.every(n=>html.includes('read:'+n+'"')))
+   assert.equal(JSON.stringify(state),before)
+  }
+  state.done[last]=late
+  assert(unlock().includes(i)&&got(i),name)
+  assert.deepEqual(unlock(),[])
+  assert.equal(dateOf(i),late)
+  assert.equal(state.prizes.filter(k=>k===i).length,1)
+  cases++
+ }
+ // An earlier reader already has this reward and only the old readings.
+ const old=initial()
+ old.done=Object.fromEntries(links.map(n=>[n,early]))
+ old.prizes=[i];old.collected[i]=early
+ state=validate(JSON.parse(JSON.stringify(old)))
+ assert(got(i)&&!unlock().includes(i)&&!afterReading(i))
+ assert.equal(dateOf(i),early)
+ gift(i)
+ assert(dialog.innerHTML.includes(name)&&!dialog.innerHTML.includes('怎樣收藏'))
+ for(const n of ids)state.done[n]=late
+ assert(!unlock().includes(i)&&state.prizes.filter(k=>k===i).length===1)
+ assert.equal(dateOf(i),early)
+}
+// An artifact can be collected without completing the companion's unit.
+state=initial()
+state.done[10816]=early
+assert.deepEqual(unlock(),[222])
+assert(!got(221)&&got(222))
+console.log('PASS:',cats.length,'companion units,',cases,'single omissions and catch-ups, old awards, independent artifacts')
+`,ctx)

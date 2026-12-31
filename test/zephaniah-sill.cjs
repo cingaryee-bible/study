@@ -31,7 +31,7 @@ async function main(){
  assert.equal(notesFor(older)[0][5],'手鼓一定是圓的嗎？')
  assert.equal(rewards[218][2],'framedrum');assert.equal(rewards[219][2],'palmscat')
  assert.deepEqual(needed(rewards[218]),[10777,10783])
- assert.deepEqual(needed(rewards[219]),[10797,10798])
+ assert.deepEqual(needed(rewards[219]),[20793,10793,10794,10795,10796,10797,10798])
  assert(postReadingKinds.has('stonesill'))
  assert.deepEqual(needed(r),[a,b]);assert.deepEqual(missing(r),[a,b])
  for(const [id,day,ch,end] of [[a,823,1,18],[b,824,2,15]]){

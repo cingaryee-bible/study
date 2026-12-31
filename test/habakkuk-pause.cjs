@@ -26,7 +26,8 @@ async function main(){
  assert.equal(r[2],'pausecat');assert.equal(r[0],'歇步旅伴');assert.equal(r[4],a)
  assert.equal(companionIds.pausecat,i)
  assert.equal(rewards.filter(x=>x[2]===r[2]).length,1)
- assert.deepEqual(needed(r),[a,b]);assert.deepEqual(missing(r),[a,b])
+ const expectedUnit=[10809,10810,10811,10812,10813,10814,10815,10816,10817,10818]
+ assert.deepEqual(needed(r),expectedUnit);assert.deepEqual(missing(r),expectedUnit)
  for(const [id,day,ch,end] of [[a,825,3,20],[b,828,1,17]]){
   assert.equal(by(id).day,day);assert.equal(by(id).segment,54)
   assert.equal(lesson(id).studyFile,id===a?'zephaniah':'habakkuk')
@@ -57,7 +58,7 @@ async function main(){
    page='read';selected=id
    assert(!articleGuides(id).includes(asGuide(i))&&!article().includes(asGuide(i)))
   }
-  assert(guideShelf().includes('讀後開啟 · 第 825、828 日')&&!guideShelf().includes(q)&&!guideShelf().includes(label))
+  assert(guideShelf().includes('讀後開啟 · '+unitProgress(r))&&!guideShelf().includes(q)&&!guideShelf().includes(label))
   assert(drawGift(i).includes(' silhouette')&&!drawGift(i).includes(palDescriptions.pausecat))
   for(const open of [gift,knowledge]){
    open(i)
@@ -69,11 +70,13 @@ async function main(){
  }
  for(const [first,last] of [[a,b],[b,a]]){
   state=initial();cat=0;locked()
+  for(const id of expectedUnit)if(!ids.includes(id))state.done[id]='2026-10-08'
+  assert.deepEqual(unlock(),[220,222])
   state.done[first]='2026-10-12'
-  assert.deepEqual(unlock(),[]);assert.deepEqual(missing(r),[last]);locked()
+  assert.deepEqual(unlock(),[bookId(by(first).book)]);assert.deepEqual(missing(r),[last]);locked()
   state.done[last]='2026-10-19'
-  assert.deepEqual(unlock(),[i]);assert.deepEqual(unlock(),[])
-  assert.equal(dateOf(i),'2026-10-19');assert(!got(218));assert(!got(210));assert(!got(bookId('西番雅書'))&&!got(bookId('哈巴谷書')))
+  assert.deepEqual(unlock(),[bookId(by(last).book),i]);assert.deepEqual(unlock(),[])
+  assert.equal(dateOf(i),'2026-10-19');assert(!got(218));assert(!got(210));assert(got(bookId('西番雅書'))&&got(bookId('哈巴谷書')))
   assert(drawGift(i).includes('pals/pausecat.webp')&&drawGift(i).includes(palDescriptions.pausecat)&&!drawGift(i).includes(' silhouette'))
   assert(guideShelf().includes(asGuide(i))&&guideShelf().includes(label))
   for(const id of ids){
@@ -93,7 +96,7 @@ async function main(){
   assert(!html.includes('怎樣收藏')&&!/undefined|NaN|object Object/.test(html))
   delete state.done[first];assert.deepEqual(unlock(),[]);assert(got(i))
   state.done[first]='2026-12-22';assert.deepEqual(unlock(),[]);assert.equal(dateOf(i),'2026-10-19')
-  state.prizes.push(210,215,217,218,219,220)
+  state.prizes.push(210,215,217,218,219)
   for(const id of [10797,10798,10819])assert.equal(trailCompanion(by(id)),219)
   for(const d of routeDays)assert.equal(trailCompanion(d),i)
   for(const d of all.filter(d=>d.segment!==54))assert.notEqual(trailCompanion(d),i)
@@ -118,15 +121,16 @@ async function main(){
   notes:{10812:{lines:['甲','','舊禱告',''],time:2},10815:{lines:['乙','','',''],time:3}}}
  old.collected=Object.fromEntries(old.prizes.map((p,j)=>[p,'2026-05-0'+(j+1)]))
  const one='2026-06-08',two='2026-06-13'
- for(const done of [{10812:one},{10815:two},{10813:one,10814:two},{10812:one,10814:two},{10813:one,10815:two}]){
+ for(const done of [{10812:one,10815:two},{10812:one},{10815:two},{10813:one,10814:two},{10812:one,10814:two},{10813:one,10815:two}]){
   const prior=await launch({...old,done},'#read-10812')
   assert(prior.run('!got(221)&&!got(bookId("西番雅書"))&&!got(bookId("哈巴谷書"))&&!unlock().length'))
   assert.deepEqual(prior.saved().prizes,old.prizes)
   assert.deepEqual(prior.saved().collected,old.collected)
  }
  for(const done of [{10812:one,10815:two},{10812:two,10815:one}]){
+  for(const id of [10809,10810,10811,10813,10814,10816,10817,10818])done[id]=one
   const restored=await launch({...old,done},'#read-10813')
-  const expected=[...old.prizes,221]
+  const expected=[...old.prizes,47,48,221,222]
   assert.deepEqual(restored.writes[0].prizes,expected)
   let copy=restored.saved()
   for(const id of [10812,10815]){
@@ -136,7 +140,7 @@ async function main(){
    assert(reopened.run('page="bag";knowledge(221);dialog.innerHTML.includes("59.99.1")'))
    copy=reopened.saved()
    assert.deepEqual(copy.prizes,expected)
-   assert.deepEqual(copy.collected,{...old.collected,221:two})
+   assert.deepEqual(copy.collected,{...old.collected,47:done[10815],48:done[10812],221:two,222:one})
    assert.deepEqual(copy.done,done);assert.deepEqual(copy.stars,old.stars)
    assert.deepEqual(copy.notes[10812].lines,old.notes[10812].lines)
    assert.deepEqual(copy.notes[10815].lines,old.notes[10815].lines)

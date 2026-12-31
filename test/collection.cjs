@@ -56,7 +56,7 @@ for(let i=131;i<210;i++){
  const code=notesFor(i)[0][4]
  assert(ids.some(n=>by(n).refs.some(x=>x[1]===code)),code)
  for(const n of ids){
-  assert(articleGuides(n).includes(asGuide(i)),n)
+  assert.equal(articleGuides(n).includes(asGuide(i)),notesFor(i).some(card=>card[1].includes(n)),n)
   state.done[n]='2026-01-01'
  }
  state.done[ids[0]]='2026-03-09'
@@ -110,15 +110,21 @@ assert(!got(210)&&!got(211)&&trailCompanion(by(10731))===undefined)
 assert.equal(rewards[208][2],'sailcat')
 assert.equal(rewards[209][2],'eastbooth')
 const originals=state.prizes.slice()
-for(const [idx,kind,id,chapter] of [[210,'troughcat',10731,1],[211,'vinehook',10732,2]]){
+for(const [idx,kind,id,chapter] of [[211,'vinehook',10732,2],[210,'troughcat',10731,1]]){
  assert.equal(rewards[idx][2],kind)
  assert.equal(dayOf(id),745+chapter)
- assert.deepEqual(needed(rewards[idx]),[id])
+ assert.deepEqual(needed(rewards[idx]),idx===210?[20731,10731,10732,10733,10734,10735,10736,10737]:[id])
  assert(!articleGuides(id).includes(asGuide(idx)))
  assert(!got(idx)&&!unlock().includes(idx))
  state.done[id]='2026-08-08'
+ if(idx===210){
+  assert.deepEqual(unlock(),[])
+  for(const n of [20731,10733,10734,10735,10736])state.done[n]='2026-08-07'
+  assert.deepEqual(missing(rewards[idx]),[10737])
+  state.done[10737]='2026-08-08'
+ }
  assert.deepEqual(unlock(),[idx])
- assert.equal(dateOf(idx),'2026-08-08')
+ assert.equal(dateOf(idx),idx===210?'2026-09-09':'2026-08-08')
  assert(!unlock().length)
  assert(articleGuides(id).includes(asGuide(idx)))
  knowledge(idx)
@@ -126,7 +132,7 @@ for(const [idx,kind,id,chapter] of [[210,'troughcat',10731,1],[211,'vinehook',10
  assert(dialog.innerHTML.includes('https://www.metmuseum.org/art/collection/search/'))
  assert(dialog.innerHTML.includes('插畫演繹')&&!dialog.innerHTML.includes('怎樣收藏'))
  delete state.done[id];unlock();assert(got(idx));state.done[id]='2026-09-09';assert(!unlock().length)
- assert.equal(dateOf(idx),'2026-08-08')
+ assert.equal(dateOf(idx),idx===210?'2026-09-09':'2026-08-08')
 }
 // Neither half of the yoke reading is sufficient, even in reverse order.
 assert.equal(rewards[212][2],'brokenyoke')
@@ -222,10 +228,14 @@ assert.equal(state.notes[1].lines[0],'原有筆記')
 for(const d of all.filter(l=>l.book==='以賽亞書'))assert.equal(trailCompanion(d),210)
 // New Micah rewards must leave the entire older collection intact.
 const beforeMicah=state.prizes.slice()
-for(const [n,i] of [[30766,215],[10770,216]]){
+for(const [n,i] of [[10770,216],[30766,215]]){
  assert(!got(i))
  state.done[n]='2026-10-01'
- assert.deepEqual(unlock(),[i])
+ if(i===215){
+  assert.deepEqual(unlock(),[])
+  for(const id of [20765,10765,30768,10771,10772])state.done[id]='2026-10-01'
+ }
+ assert.deepEqual(unlock(),i===215?[bookId('彌迦書'),215]:[216])
  assert.equal(dateOf(i),'2026-10-01')
 }
 assert.deepEqual(state.prizes.slice(0,beforeMicah.length),beforeMicah)
@@ -262,8 +272,9 @@ const beforePalms=state.prizes.slice()
 assert(!got(219)&&got(218))
 assert.equal((bag().match(/ silhouette/g)||[]).length,13)
 assert.equal((guideShelf().match(/ silhouette/g)||[]).length,13)
-assert.deepEqual(needed(rewards[219]),[10797,10798])
+assert.deepEqual(needed(rewards[219]),[20793,10793,10794,10795,10796,10797,10798])
 assert.notEqual(trailCompanion(by(10797)),219)
+for(const id of [20793,10793,10794,10795,10796])state.done[id]='2026-10-18'
 state.done[10797]='2026-10-20'
 assert.deepEqual(unlock(),[]);assert.deepEqual(missing(rewards[219]),[10798])
 assert(!articleGuides(10797).includes(asGuide(219))&&!articleGuides(10798).includes(asGuide(219)))
@@ -291,14 +302,31 @@ assert.equal(dateOf(218),'2026-10-12');assert.equal(dateOf(219),'2026-10-23')
 assert(drawGift(220).includes('<path')&&drawGift(220).includes('<ellipse')&&bag().includes('歷史道具　68 / 76'))
 assert(articleGuides(10810).includes(asGuide(220))&&articleGuides(10811).includes(asGuide(220)))
 assert.equal(trailCompanion(by(10798)),219)
+// A single day unlocks the wall and beam. The shared companion still needs the rest of the unit.
+const beamPrizes=state.prizes.slice()
+assert.equal((bag().match(/ silhouette/g)||[]).length,11)
+assert.equal((guideShelf().match(/ silhouette/g)||[]).length,11)
+assert.equal(rewards[222][2],'wallbeam')
+assert.deepEqual(needed(rewards[222]),[10816])
+assert.deepEqual(missing(rewards[222]),[10816])
+assert(!guideShelf().includes('哪兩件東西倒轉了次序，也不再說話？')&&!articleGuides(10816).includes(asGuide(222)))
+state.done[10816]='2026-11-07'
+assert.deepEqual(unlock(),[222]);assert.deepEqual(unlock(),[])
+assert.deepEqual(state.prizes.slice(0,beamPrizes.length),beamPrizes)
+assert.equal(dateOf(222),'2026-11-07');assert(!got(221))
+assert(drawGift(222).includes('<path')&&drawGift(222).includes('<ellipse')&&bag().includes('歷史道具　69 / 76'))
+assert(articleGuides(10816).includes(asGuide(222))&&!articleGuides(10815).includes(asGuide(222)))
+assert(guideShelf().includes('哪兩件東西倒轉了次序，也不再說話？')&&trailCompanion(by(10816))!==221)
+assert(bookFiles[35].includes('study/habakkuk-courtyard.jpg')&&!bookFiles[34].includes('study/habakkuk-courtyard.jpg'))
 // The two books share one companion. Finishing the last Zephaniah reading also earns its stamp.
 const beforePause=state.prizes.slice()
 assert(got(218)&&got(219)&&got(220)&&!got(221)&&!got(bookId('西番雅書')))
-assert.equal((bag().match(/ silhouette/g)||[]).length,11)
-assert.equal((guideShelf().match(/ silhouette/g)||[]).length,11)
-assert.deepEqual(needed(rewards[221]),[10812,10815])
+assert.equal((bag().match(/ silhouette/g)||[]).length,10)
+assert.equal((guideShelf().match(/ silhouette/g)||[]).length,10)
+assert.deepEqual(needed(rewards[221]),[10809,10810,10811,10812,10813,10814,10815,10816,10817,10818])
+for(const id of [10809,10813,10814,10817,10818])state.done[id]='2026-11-08'
 state.done[10815]='2026-11-09'
-assert.deepEqual(unlock(),[]);assert.deepEqual(missing(rewards[221]),[10812])
+assert.deepEqual(unlock(),[bookId('哈巴谷書')]);assert.deepEqual(missing(rewards[221]),[10812])
 assert(!articleGuides(10812).includes(asGuide(221))&&!articleGuides(10815).includes(asGuide(221)))
 state.done[10812]='2026-11-11'
 assert.deepEqual(unlock(),[bookId('西番雅書'),221]);assert.deepEqual(unlock(),[])
@@ -310,22 +338,6 @@ assert(drawGift(221).includes(palDescriptions.pausecat)&&bag().includes('旅伴�
 assert(articleGuides(10812).includes(asGuide(221))&&articleGuides(10815).includes(asGuide(221)))
 for(const n of [10809,10812,10814,10815,10818])assert.equal(trailCompanion(by(n)),221)
 for(const n of [10798,10819])assert.equal(trailCompanion(by(n)),219)
-// A single day unlocks the wall and beam. Preserve the preceding cross-volume prize.
-const beamPrizes=state.prizes.slice()
-assert.equal((bag().match(/ silhouette/g)||[]).length,10)
-assert.equal((guideShelf().match(/ silhouette/g)||[]).length,10)
-assert.equal(rewards[222][2],'wallbeam')
-assert.deepEqual(needed(rewards[222]),[10816])
-assert.deepEqual(missing(rewards[222]),[10816])
-assert(!guideShelf().includes('哪兩件東西倒轉了次序，也不再說話？')&&!articleGuides(10816).includes(asGuide(222)))
-state.done[10816]='2026-11-13'
-assert.deepEqual(unlock(),[222]);assert.deepEqual(unlock(),[])
-assert.deepEqual(state.prizes.slice(0,beamPrizes.length),beamPrizes)
-assert.equal(dateOf(222),'2026-11-13');assert.equal(dateOf(221),'2026-11-11')
-assert(drawGift(222).includes('<path')&&drawGift(222).includes('<ellipse')&&bag().includes('歷史道具　69 / 76'))
-assert(articleGuides(10816).includes(asGuide(222))&&!articleGuides(10815).includes(asGuide(222)))
-assert(guideShelf().includes('哪兩件東西倒轉了次序，也不再說話？')&&trailCompanion(by(10816))===221)
-assert(bookFiles[35].includes('study/habakkuk-courtyard.jpg')&&!bookFiles[34].includes('study/habakkuk-courtyard.jpg'))
 // The bed spans the two 2 Chronicles visits. Preserve both intervening prophets.
 const beforeBed=state.prizes.slice()
 assert(got(218)&&got(219)&&got(220)&&got(221)&&got(222)&&!got(223))
@@ -342,7 +354,7 @@ state.done[10805]='2026-11-20'
 assert.deepEqual(unlock(),[223]);assert.deepEqual(unlock(),[])
 assert.deepEqual(state.prizes.slice(0,beforeBed.length),beforeBed)
 assert.equal(dateOf(223),'2026-11-20')
-assert.equal(dateOf(222),'2026-11-13');assert.equal(dateOf(221),'2026-11-11')
+assert.equal(dateOf(222),'2026-11-07');assert.equal(dateOf(221),'2026-11-11')
 assert.equal(dateOf(220),'2026-11-04');assert.equal(dateOf(219),'2026-10-23')
 assert(drawGift(223).includes('<path')&&drawGift(223).includes('<ellipse')&&drawGift(223).includes('<circle'))
 assert(bag().includes('歷史道具　70 / 76')&&bag().includes('旅伴造型　34 / 36'))
@@ -374,11 +386,12 @@ assert(drawGift(224).includes('<path')&&drawGift(224).includes('<ellipse'))
 assert(got(224)&&!got(225))
 assert.equal((bag().match(/ silhouette/g)||[]).length,7)
 assert.equal((guideShelf().match(/ silhouette/g)||[]).length,7)
-assert.deepEqual(needed(rewards[225]),[10833,10840])
-assert.deepEqual(missing(rewards[225]),[10833,10840])
+assert.deepEqual(needed(rewards[225]),[10833,10834,10835,10836,10837,10838,10839,10840])
+assert.deepEqual(missing(rewards[225]),[10833,10834,10835,10836,10837,10838,10839,10840])
 assert.equal(rewards[225][2],'seasoncat')
 assert.equal(rewards[225][0],'候時旅伴')
 const before225=state.prizes.slice()
+for(const id of [10834,10835,10836,10837,10838,10839])state.done[id]='2026-12-01'
 state.done[10840]='2026-12-02'
 assert.deepEqual(unlock(),[]);assert.deepEqual(missing(rewards[225]),[10833])
 for(const id of [10833,10840])assert(!articleGuides(id).includes(asGuide(225)))
@@ -394,6 +407,7 @@ assert(bookFiles[36].includes('study/jeremiah-almond.jpg'))
 assert(drawGift(225).includes(palDescriptions.seasoncat))
 for(const id of [20833,10833,10840,10864,10885])assert.equal(trailCompanion(by(id)),225)
 assert.notEqual(trailCompanion(by(10854)),225)
+delete state.done[10834];assert.deepEqual(unlock(),[])
 assert(got(225)&&!got(226))
 assert.equal((bag().match(/ silhouette/g)||[]).length,6)
 assert.equal((guideShelf().match(/ silhouette/g)||[]).length,6)
@@ -497,10 +511,12 @@ assert(drawGift(230).includes('<path')&&drawGift(230).includes('<ellipse'))
 assert(got(230)&&!got(231))
 assert.equal((bag().match(/ silhouette/g)||[]).length,1)
 assert.equal((guideShelf().match(/ silhouette/g)||[]).length,1)
-assert.deepEqual(needed(rewards[231]),[10891,10894])
-assert.deepEqual(missing(rewards[231]),[10894])
+assert.deepEqual(needed(rewards[231]),[10886,10887,10888,10889,10890,10891,10892,10893,20894,10894,10895])
+assert.deepEqual(missing(rewards[231]),[10886,10887,10888,10889,10890,10893,20894,10894,10895])
 assert.equal(rewards[231][2],'crossroadcat')
 assert.equal(rewards[231][0],'岔路旅伴')
+for(const id of [10886,10887,10888,10889,10890,10893,20894,10895])state.done[id]='2026-12-18'
+assert.deepEqual(unlock(),[bookId('耶利米哀歌')])
 const before231=state.prizes.slice()
 assert.deepEqual(unlock(),[]);assert.deepEqual(missing(rewards[231]),[10894])
 for(const id of [10891,10894])assert(!articleGuides(id).includes(asGuide(231)))

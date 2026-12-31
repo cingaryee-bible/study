@@ -26,7 +26,8 @@ async function main(){
  assert.equal(r[2],'palmscat');assert.equal(r[0],'舉手旅伴');assert.equal(r[4],a)
  assert.equal(companionIds.palmscat,i)
  assert.equal(rewards.filter(x=>x[2]===r[2]).length,1)
- assert.deepEqual(needed(r),[a,b]);assert.deepEqual(missing(r),[a,b])
+ const expectedUnit=[20793,10793,10794,10795,10796,10797,10798]
+ assert.deepEqual(needed(r),expectedUnit);assert.deepEqual(missing(r),expectedUnit)
  for(const [id,day,ch,end] of [[a,810,6,42],[b,811,7,22]]){
   assert.equal(by(id).day,day);assert.equal(by(id).segment,53)
   assert.equal(lesson(id).studyFile,'chronicles2')
@@ -51,7 +52,7 @@ async function main(){
    page='read';selected=id
    assert(!articleGuides(id).includes(asGuide(i))&&!article().includes(asGuide(i)))
   }
-  assert(guideShelf().includes('讀後開啟 · 第 810、811 日')&&!guideShelf().includes(q)&&!guideShelf().includes(label))
+  assert(guideShelf().includes('讀後開啟 · '+unitProgress(r))&&!guideShelf().includes(q)&&!guideShelf().includes(label))
   assert(drawGift(i).includes(' silhouette')&&!drawGift(i).includes(palDescriptions.palmscat))
   for(const open of [gift,knowledge]){
    open(i)
@@ -63,6 +64,7 @@ async function main(){
  }
  for(const [first,last] of [[a,b],[b,a]]){
   state=initial();cat=0;locked()
+  for(const id of expectedUnit)if(!ids.includes(id))state.done[id]='2026-10-08'
   state.done[first]='2026-10-12'
   assert.deepEqual(unlock(),[]);assert.deepEqual(missing(r),[last]);locked()
   state.done[last]='2026-10-19'
@@ -111,13 +113,14 @@ async function main(){
   notes:{10797:{lines:['甲','','舊禱告',''],time:2},10798:{lines:['乙','','',''],time:3}}}
  old.collected=Object.fromEntries(old.prizes.map((p,j)=>[p,'2026-05-0'+(j+1)]))
  const one='2026-06-08',two='2026-06-13'
- for(const done of [{10797:one},{10798:two},{10796:one,10799:two},{10797:one,10799:two},{10796:one,10798:two}]){
+ for(const done of [{10797:one,10798:two},{10797:one},{10798:two},{10796:one,10799:two},{10797:one,10799:two},{10796:one,10798:two}]){
   const prior=await launch({...old,done},'#read-10797')
   assert(prior.run('!got(219)&&!got(bookId("歷代志下"))&&!unlock().length'))
   assert.deepEqual(prior.saved().prizes,old.prizes)
   assert.deepEqual(prior.saved().collected,old.collected)
  }
  for(const done of [{10797:one,10798:two},{10797:two,10798:one}]){
+  for(const id of [20793,10793,10794,10795,10796])done[id]=one
   const restored=await launch({...old,done},'#read-10796')
   const expected=[...old.prizes,219]
   assert.deepEqual(restored.writes[0].prizes,expected)
