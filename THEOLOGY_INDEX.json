@@ -279320,6 +279320,517 @@
       "meditation": "61:3–4、62:8–9 身分及勞作。",
       "faith": "耶穌宣告受膏使命應驗，未取消審判。",
       "range": "61、62"
+    },
+    "30983": {
+      "id": 30983,
+      "book": "以賽亞書",
+      "day": 993,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "לֹא יַכִּירָנוּ",
+          "lōʾ yakkîrānû",
+          "他不認得我們",
+          "賽 63:16",
+          "動詞的結尾帶着「我們」。這一行的主語以色列和上一行的亞伯拉罕並列，指先祖雅各。兩位先祖的名字之後，同一聲「我們的父」卻兩次向耶和華說。[2][4][5]"
+        ],
+        [
+          "לוּא קָרַעְתָּ שָׁמַיִם",
+          "lûʾ qāraʿtā šāmayim",
+          "但願祢撕開諸天",
+          "賽 64:1",
+          "開頭的小詞表達願望，因而這裏雖用完成式，仍可譯成熱切的祈求。若在所列希伯來文底本尋找，這句在 63:19 末尾，接着才是第 64 章。[4][12][14][15]"
+        ],
+        [
+          "יֹצְרֵנוּ",
+          "yōṣərēnû",
+          "塑造我們的那位",
+          "賽 64:8",
+          "分詞帶有「我們」的字尾。泥和手已經指明他的手藝。45:9 的泥質問陶匠在做甚麼，這裏的泥卻憑着和陶匠的關係求他垂看。[4][12][14][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 63",
+          "https://www.bible.com/zh-TW/bible/312/ISA.63.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 63",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.63.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 63",
+          "https://www.bible.com/zh-TW/bible/40/ISA.63.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 63，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/63.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 63，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+63&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 63、64",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jar，02.4.30",
+          "https://www.metmuseum.org/art/collection/search/547755",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜02.4.30，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/547755",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "中文標準譯本｜以賽亞書 64",
+          "https://www.bible.com/zh-TW/bible/312/ISA.64.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 64",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.64.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 64",
+          "https://www.bible.com/zh-TW/bible/40/ISA.64.CNV",
+          "繁體經文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 64，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/64.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 64，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+64&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "和合本修訂版・神版｜賽 45:9–12",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.45.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 59:14–20",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.59.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟 19:11–16",
+          "https://www.bible.com/zh-TW/bible/2625/REV.19.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "63:9",
+          "question": "患難當中，祂跟百姓是甚麼關係？",
+          "phrases": [
+            "也**受患難**",
+            "他也**同受苦難**",
+            "他**不再是敵對者**"
+          ],
+          "explanation": "希伯來抄傳留下兩個線索。正文寫 לא（不），旁註請人讀 לוֹ（對祂）。照旁註讀，百姓的患難也成了祂的患難。按否定讀，下一字又可解作敵人，新譯本的讀法便和第 10 節轉為仇敵形成反差。三譯下句都說百姓蒙救。[1][2][3][4][5][6]"
+        },
+        {
+          "ref": "64:8",
+          "question": "禱告的人怎樣稱自己？",
+          "phrases": [
+            "我們是**陶泥**",
+            "我們是**泥**",
+            "我們**不過是泥土**"
+          ],
+          "explanation": "原句將我們和泥並排。「陶泥」配合下半句陶匠的工作，「不過」則讓人讀出自己的有限。請把整節讀完，連同末句的「我們」一起聽。[11][12][13][14]"
+        }
+      ],
+      "passage": "以賽亞書 63–64",
+      "focus": [
+        "63:9",
+        "64:8"
+      ],
+      "images": [
+        [
+          "isaiah-993-547755.jpg",
+          "一隻紅褐色陶罐，器腹往下逐漸收窄",
+          "尼羅河泥陶罐｜埃及，約主前 3100–2649 年",
+          "The Met · 02.4.30 · Gift of Egypt Exploration Fund, 1902 · CC0",
+          "https://www.metmuseum.org/art/collection/search/547755",
+          "從罐口沿着兩邊看下去，泥留住了匠人給它的形狀。這隻早於先知多個世紀的埃及陶器，可幫助我們想像 64:8 所說手裏的泥，無從辨認經文中的作坊。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 260,
+      "themes": [
+        "灰燼中的父親"
+      ],
+      "history": [
+        "禱文所見焚殿，埃及陶罐只示手藝"
+      ],
+      "arguments": [
+        "審判、追憶、質問、認罪再呼父"
+      ],
+      "connections": [
+        "賽 59、啟 19"
+      ],
+      "debates": [
+        "63:9 正文與誦讀，64 章分節"
+      ],
+      "applications": [
+        "為未說完的禱告留時間"
+      ],
+      "studyFocus": "64:6–9 我們全體的去向",
+      "meditation": "陪伴喊父之後的沉默",
+      "faith": "不授人施暴權，不代神答哀求",
+      "range": "63、64"
+    },
+    "10985": {
+      "id": 10985,
+      "book": "以賽亞書",
+      "day": 994,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הִנֵּנִי הִנֵּנִי",
+          "hinnēnî hinnēnî",
+          "我在這裏！我在這裏！",
+          "賽 65:1",
+          "兩次都指向說話者自己。上一章百姓說沒有人求告神的名，如今祂已經在招呼連求問都沒有的人。[1][2][4][11]"
+        ],
+        [
+          "וּמָנִיתִי אֶתְכֶם לַחֶרֶב",
+          "ûmānîṯî ʾeṯḵem laḥereḇ",
+          "我要把你們交給刀劍",
+          "賽 65:12",
+          "動詞有分派、指定的意思。讀出 mānîṯî，再聽上一行受人供奉的名字 מְנִי（mənî），就聽見兩者的聲音很近。這句話質問那些求好命的人，究竟是誰決定他們的遭遇？[3][4][5][6]"
+        ],
+        [
+          "אֲנִי בוֹרֵא",
+          "ʾănî ḇôrēʾ",
+          "我創造",
+          "賽 65:18",
+          "分詞前面有一個清楚的「我」。第 17 節所造的是天地，到了第 18 節下半，同一個分詞把耶路撒冷和居民的喜樂也包括在這創造裏。[2][4][15]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 65",
+          "https://www.bible.com/zh-TW/bible/312/ISA.65.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 65",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.65.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 65",
+          "https://www.bible.com/zh-TW/bible/40/ISA.65.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 65，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/65.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 65，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+65&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 65",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model of a Porch and Garden，20.3.13",
+          "https://www.metmuseum.org/art/collection/search/544256",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜20.3.13，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544256",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜賽 64:7–12",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.64.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅 10:18–21",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 11:6–9",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.11.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟 21:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/REV.21.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ברא，創造（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/1254.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "65:1",
+          "question": "沒開口求問的人，神讓他們做甚麼？",
+          "phrases": [
+            "我讓他們**尋求我**",
+            "我要讓他們**找到**",
+            "我讓他們**尋著**"
+          ],
+          "explanation": "第一個動詞有讓人來求問的意思，下一句才明說讓人找着。標準譯本讓人聽見這一步之差，另兩譯先讓讀者看見尋找會有結果。[1][2][3][4][5][6]"
+        },
+        {
+          "ref": "65:8",
+          "question": "為甚麼留下這串葡萄？",
+          "phrases": [
+            "因為有**祝福**在其中",
+            "因為它還有**用處**",
+            "因為有**好處**在裡面"
+          ],
+          "explanation": "「用處」和「好處」讓人想到可以榨出來的汁。「祝福」貼近原來的名詞，也替我們留下一個線索，到了第 23 節，哪些人是蒙福的後裔？[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以賽亞書 65",
+      "focus": [
+        "65:1",
+        "65:8"
+      ],
+      "images": [
+        [
+          "isaiah-994-544256.jpg",
+          "庭園模型，幾排樹圍着長方形水池，一端有柱廊",
+          "庭園與柱廊模型｜埃及底比斯，約主前 1981–1975 年",
+          "The Met · 20.3.13 · Rogers Fund and Edward S. Harkness Gift, 1920 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544256",
+          "留意房前的樹和池，整個院子可以捧在手裏。這是埃及墓中的模型，不能用來推斷猶大人的庭園儀式。回到第 21 節，先知想像的園子裏，人能吃到自己種的果子。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 265,
+      "themes": [
+        "呼喚在新城有了回聲"
+      ],
+      "history": [
+        "古代命運神供桌，埃及庭園模型"
+      ],
+      "arguments": [
+        "伸手、分辨僕人、更新"
+      ],
+      "connections": [
+        "賽 11、64，羅 10，啟 21"
+      ],
+      "debates": [
+        "百歲指未及或罪人，先知原處與保羅引用"
+      ],
+      "applications": [
+        "問候搬家的家庭"
+      ],
+      "studyFocus": "12、24 四個動作換了主語",
+      "meditation": "久住才能等到結果",
+      "faith": "拒用夭折推斷個人受咒詛",
+      "range": "65"
+    },
+    "10986": {
+      "id": 10986,
+      "book": "以賽亞書",
+      "day": 995,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְאֶל־זֶה אַבִּיט",
+          "wəʾel zeh ʾabbîṭ",
+          "我要看顧這一個人",
+          "賽 66:2",
+          "「向這一個」放在動詞前。前半節才連說這一切，後半節把視線收窄，好讓人看清楚接下來的三個描述。[2][4][6]"
+        ],
+        [
+          "אָנֹכִי אֲנַחֶמְכֶם",
+          "ʾānōḵî ʾănaḥemḵem",
+          "我要安慰你們",
+          "賽 66:13",
+          "動詞本身已表明說話的是「我」，前面還有一個獨立的「我」。這節先說母親怎樣安慰一個人，再說耶和華要這樣安慰眾人，最後說他們在耶路撒冷得安慰。[2][4][14]"
+        ],
+        [
+          "וְגַם מֵהֶם אֶקַּח",
+          "wəḡam mēhem ʾeqqaḥ",
+          "我也要從他們中間選取",
+          "賽 66:21",
+          "「他們」沒有附上名字。近處有被帶回來的弟兄，前面又有把人帶回來的列國之民。若讀作後者，連列國中也有人蒙揀選參與聖所的事奉。兩種讀法在語法上都說得通。[2][4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 66",
+          "https://www.bible.com/zh-TW/bible/312/ISA.66.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 66",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.66.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 66",
+          "https://www.bible.com/zh-TW/bible/40/ISA.66.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 66，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/66.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 66，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+66&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 66",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Painted limestone funerary stele with a woman in childbirth，04.17.1",
+          "https://www.metmuseum.org/art/collection/search/247106",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜04.17.1，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/247106",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜徒 7:44–50",
+          "https://www.bible.com/zh-TW/bible/2625/ACT.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜可 9:42–50",
+          "https://www.bible.com/zh-TW/bible/2625/MRK.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 49:14–23",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.49.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נחם，安慰（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/5162.htm",
+          "原文詞典"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "66:2",
+          "question": "神先看見一個怎樣的人？",
+          "phrases": [
+            "就是**謙卑**",
+            "所看顧的是**困苦**",
+            "就是**謙卑**"
+          ],
+          "explanation": "原詞可描述處境卑微，也可說人謙卑。和修的「困苦」使人留意第 5 節他怎樣被排擠，另兩譯讓我們留意他怎樣聽神的話。[1][2][3][5][6]"
+        },
+        {
+          "ref": "66:13",
+          "question": "誰在母親身旁？",
+          "phrases": [
+            "母親怎樣安慰**兒子**",
+            "如同母親安慰**兒女**",
+            "**人**怎樣受他母親的安慰"
+          ],
+          "explanation": "原文說一個人由自己的母親安慰，沒有交代年紀。前兩譯從母親這邊說親屬關係。新譯本讓我們先站在接受安慰的那一方，即使長大了，也還聽得懂這個比喻。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以賽亞書 66",
+      "focus": [
+        "66:2",
+        "66:13"
+      ],
+      "images": [
+        [
+          "isaiah-995-247106.jpg",
+          "石灰岩墓碑上的彩繪已褪色，仍可辨出產婦和身旁的人物",
+          "描繪婦人分娩的彩繪墓碑｜希臘，主前四世紀末至三世紀初",
+          "The Met · 04.17.1 · Gift of Darius Ogden Mills, 1904 · CC0",
+          "https://www.metmuseum.org/art/collection/search/247106",
+          "一場分娩留在墓碑上。看過這幅畫，再讀第 7 節那種出人意料的生產次序。這是較晚的希臘作品，無法告訴我們錫安的婦女實際怎樣生育。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 266,
+      "themes": [
+        "被趕走的人聽見喜樂"
+      ],
+      "history": [
+        "較晚希臘分娩墓碑，殿內外"
+      ],
+      "arguments": [
+        "戰兢、錫安生產、列國、城外"
+      ],
+      "connections": [
+        "賽 49，徒 7，可 9"
+      ],
+      "debates": [
+        "祭司從誰而取，末節屍首"
+      ],
+      "applications": [
+        "分擔家事來電"
+      ],
+      "studyFocus": "5、10、14 喜樂由誰看見",
+      "meditation": "大人還可受安慰",
+      "faith": "母親喻不保證生育，不替人判定永恆",
+      "range": "66"
     }
   },
   "canonical": {
