@@ -278273,6 +278273,512 @@
       "meditation": "99:8 的兩面及 100:3 羊群。",
       "faith": "赦免不抹去公義，歸屬先於人的表現。",
       "range": "99、100"
+    },
+    "10976": {
+      "id": 10976,
+      "book": "以賽亞書",
+      "day": 987,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יָד וָשֵׁם",
+          "yāḏ wāšēm",
+          "紀念碑和名字",
+          "賽 56:5",
+          "第一個字通常指手，也用來指立起的紀念物。與名字並列，又有殿和牆的位置，和修便譯作「紀念碑」。第 2 節人要禁止自己的手作惡，這裏同一個字卻要按另一個意思來讀。[2][4][5][6][11]"
+        ],
+        [
+          "עוֹד אֲקַבֵּץ",
+          "ʿôḏ ʾăqabbēṣ",
+          "我還要召集",
+          "賽 56:8",
+          "說話者是正在召集以色列的那位。接着，動詞轉成第一人稱，宣告祂還要做的事。最後又有同根的被動形式，說到早已被召集的人。這一個「還」為誰留下位置？[2][4][6][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 56",
+          "https://www.bible.com/zh-TW/bible/312/ISA.56.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 56",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.56.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 56",
+          "https://www.bible.com/zh-TW/bible/40/ISA.56.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 56，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/56.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 56，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+56&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 56",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Stela of Rehuerdjersen，12.182.1",
+          "https://www.metmuseum.org/art/collection/search/544348",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜12.182.1，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544348",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יד，手、紀念物（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/3027.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קבץ，聚集（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/6908.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜申 23:1–8",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜可 11:15–19",
+          "https://www.bible.com/zh-TW/bible/2625/MRK.11.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 100:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.100.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 55:1–7、12–13",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.55.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "56:3",
+          "question": "哪個稱呼叫人聽出枯樹的比喻從何而來？",
+          "phrases": [
+            "也不要讓**被閹割的人**說",
+            "**太監**也不要說",
+            "**被閹割了的人**也不要說"
+          ],
+          "explanation": "和修保留常見身分稱呼，另兩譯直接說出身體的遭遇。第 5 節提到沒有後代的憂慮，幫助我們明白這裏所指的太監為何這樣形容自己。[1][2][3][5]"
+        },
+        {
+          "ref": "56:5",
+          "question": "留給後人的，是甚麼？",
+          "phrases": [
+            "賜給他們**紀念柱**和名號",
+            "有**紀念碑**，有名號",
+            "有**記念**，有名號"
+          ],
+          "explanation": "碑和柱使人想到可以看見的東西。新譯本着重它的功用。經文沒有給這件紀念物量過尺寸，卻特地說出這個名能保留多久。[1][2][3][11]"
+        }
+      ],
+      "passage": "以賽亞書 56",
+      "focus": [
+        "56:3",
+        "56:5"
+      ],
+      "images": [
+        [
+          "isaiah-987-544348.jpg",
+          "灰白石碑圓頂平底，正面刻着一行行排列緊密的文字和圖形。",
+          "Rehuerdjersen 石碑｜埃及，約主前 1900–1850 年，石灰岩，或來自阿拜多斯",
+          "The Met · 12.182.1 · Rogers Fund, 1912 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544348",
+          "館方至今仍能用一個人的名字辨認這件石碑。這幅圖幫我們想像名字怎樣留在人前。它比先知的時代早得多，無從推斷上主承諾的紀念碑會是甚麼樣子。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "聖約與歸屬",
+        "萬民禱告",
+        "領袖責任"
+      ],
+      "history": [
+        "家名與紀念碑"
+      ],
+      "arguments": [
+        "兩句不要說的倒序回答",
+        "還要與一樣"
+      ],
+      "connections": [
+        "詩 100",
+        "賽 55",
+        "申 23",
+        "可 11"
+      ],
+      "debates": [
+        "會與殿的關係",
+        "56:8 召集誰"
+      ],
+      "applications": [
+        "舊相簿的人名"
+      ],
+      "studyFocus": "兩種明天和守望者的責任。",
+      "meditation": "56:5、8、12 名號與期待。",
+      "faith": "救恩臨近是守公義的原因，外邦人並未取代以色列。",
+      "range": "56"
+    },
+    "10977": {
+      "id": 10977,
+      "book": "以賽亞書",
+      "day": 988,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אֶשְׁכּוֹן",
+          "ʾeškôn",
+          "我居住",
+          "賽 57:15",
+          "這個第一人稱動詞只寫一次。先標明至高至聖的地方，再加上與祂同住的人。和修再寫一次「同住」，好讓我們聽清楚第二層關係。[2][4][6][11]"
+        ],
+        [
+          "לְהַחֲיוֹת",
+          "ləhaḥăyôṯ",
+          "為要使人活過來",
+          "賽 57:15",
+          "這個使人得生的動詞倒寫了兩次，兩次都用來說明目的。一次指謙卑人的靈，一次指痛悔人的心。上主與他們同住，盼望他們重新得力。[2][4][6][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 57",
+          "https://www.bible.com/zh-TW/bible/312/ISA.57.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 57",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.57.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 57",
+          "https://www.bible.com/zh-TW/bible/40/ISA.57.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 57，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/57.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 57，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+57&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 57",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Bottle，34.126.34",
+          "https://www.metmuseum.org/art/collection/search/323144",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜34.126.34，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/323144",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שכן，居住（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/7931.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חיה，使人活過來（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/2421.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 56:10–12",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.56.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 6:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 48:17–22",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.48.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "57:9",
+          "question": "手裏的油要送到誰那裏？",
+          "phrases": [
+            "朝覲**摩洛**",
+            "到**摩洛**那裏",
+            "走到**君王**那裡"
+          ],
+          "explanation": "馬所拉文本讀作「王」。相同的輔音若按另一種方式標音，可讀作摩洛。和修採後一讀法，旁註也列出「王」。這節不能單獨證明第 5 節的祭儀對象。[1][2][3][4][5][6]"
+        },
+        {
+          "ref": "57:18",
+          "question": "看見他的行為之後，甚麼事出人意料？",
+          "phrases": [
+            "但我還是要**醫治他**",
+            "要**醫治他**",
+            "我卻要**醫治他**"
+          ],
+          "explanation": "原文把「他的道路」放在句首。和修讓兩個動作緊接，標準譯本和新譯本用「但」與「卻」讀出反差。若忘記第 17 節他仍然背道，就聽不見這意外。[1][2][3][4]"
+        }
+      ],
+      "passage": "以賽亞書 57",
+      "focus": [
+        "57:9",
+        "57:18"
+      ],
+      "images": [
+        [
+          "isaiah-988-323144.jpg",
+          "紅褐色陶瓶口沿外翻，頸部略收，左右各有一隻圓耳。",
+          "雙耳陶瓶｜拉吉，約主前八世紀末至七世紀",
+          "The Met · 34.126.34 · Gift of Harris D. and H. Dunscombe Colt, 1934 · CC0",
+          "https://www.metmuseum.org/art/collection/search/323144",
+          "想像有人帶着液體遠行，會怎樣拿穩這樣的瓶子？第 9 節只說帶了油和香水，沒有說用甚麼裝。館方也沒有憑這件器物判斷攜帶者向誰致意。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "哀傷與安歇",
+        "至聖者同住",
+        "醫治"
+      ],
+      "history": [
+        "油香料與使節",
+        "高處祭儀的詩歌控訴"
+      ],
+      "arguments": [
+        "兩處不放在心上",
+        "神看見仍要醫治",
+        "兩種聲音"
+      ],
+      "connections": [
+        "賽 56、6、48"
+      ],
+      "debates": [
+        "57:1 介詞",
+        "57:9 王或摩洛"
+      ],
+      "applications": [
+        "為哀傷留一個日期"
+      ],
+      "studyFocus": "從忘記義人到忘記神，與 17 節的路對照。",
+      "meditation": "1、15、18 的遺忘、甦醒和哀傷者。",
+      "faith": "不為早逝作普遍歸因，保留哀告。",
+      "range": "57"
+    },
+    "10978": {
+      "id": 10978,
+      "book": "以賽亞書",
+      "day": 989,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "חֵפֶץ … חֲפָצֶיךָ … חֶפְצְךָ",
+          "ḥēp̄eṣ / ḥăp̄āṣeḵā / ḥep̄ṣəḵā",
+          "心願／你的事務／你的心願",
+          "賽 58:3、13",
+          "和修分別說「私利」、「自己高興的事」和「自己的喜悅」，不易聽出這個名詞在禁食日出現一次，在安息日又出現兩次。它可以指人所喜歡的，也可指人所忙的事務。第 3 節緊接着提到工人，使我們聽出這份喜好會讓別人付出代價。[1][2][3][4][5][11]",
+          "第 3 節和第 13 節最後一處，連「追求」也用同一個動詞。若以為講完善待窮人，先知忽然改談安息日禁止哪些娛樂，便會錯過兩天裏同一個選擇。由誰的需要來安排今天？[4][5][6]",
+          "第 13 節要人「轉回你的腳」。原文在「做」前面沒有再寫一個否定詞，和修和這裏的直譯都補出「不」，表明接着說的是人要停下來的事。[2][4][6]"
+        ],
+        [
+          "נַפְשֶׁךָ",
+          "nap̄šeḵā",
+          "你自己／你的心",
+          "賽 58:10",
+          "這個名詞可指人自己，也能指人的胃口或渴望。這裏前半行要人為飢餓者付出自己，後半行又用同一個名詞，說到困苦者要得滿足。第 3 節還在問神有沒有注意我們自己捱餓，現在要留心的換了人。[1][2][4][6][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 58",
+          "https://www.bible.com/zh-TW/bible/312/ISA.58.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 58",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.58.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 58",
+          "https://www.bible.com/zh-TW/bible/40/ISA.58.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 58，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/58.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 58，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+58&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 58",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Loaf of Bread，36.3.73",
+          "https://www.metmuseum.org/art/collection/search/548984",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜36.3.73，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/548984",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חפץ，喜悅、事務，賽 58:3、13（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/2656.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נפש，人本身、胃口，賽 58:10（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/5315.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜申 5:12–15",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜太 6:16–18",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 56:1–2、10–12",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.56.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "58:3",
+          "question": "神在禁食那天看見了誰？",
+          "phrases": [
+            "欺壓一切為你們**做工**的人",
+            "剝削為你們**做苦工**的人",
+            "欺壓為你們**作工**的人"
+          ],
+          "explanation": "原文所指的，有人理解為被追討欠款的人，三譯則同樣讀作勞動者。和修把工作的重擔也譯了出來。兩種理解都讓掌握資源的人看見對方承受的強迫。[1][2][3][5][6]"
+        },
+        {
+          "ref": "58:10",
+          "question": "給飢餓的人，能給到哪裏？",
+          "phrases": [
+            "為飢餓的人**獻上身心**",
+            "向飢餓的人**施憐憫**",
+            "你的心若**顧念**飢餓的人"
+          ],
+          "explanation": "標準譯本使人看見自己也有份付出，和修和新譯本說出顧念人的心腸。下半句替這份心意留下一個可以查問的結果，那個人飽了嗎？[1][2][3][4][12]"
+        }
+      ],
+      "passage": "以賽亞書 58",
+      "focus": [
+        "58:3",
+        "58:10"
+      ],
+      "images": [
+        [
+          "isaiah-989-548984.jpg",
+          "褐色圓餅中間下陷，表面已有裂紋。",
+          "籃中出土的圓餅｜埃及底比斯，約主前 1491–1473 年",
+          "The Met · 36.3.73 · Rogers Fund, 1936 · CC0",
+          "https://www.metmuseum.org/art/collection/search/548984",
+          "試想像把一個餅分開。第 7 節說到分的是誰的食物？這件從墓葬中保存下來的餅，比先知的時代早了許多，無法據此推算猶大一家人一天所需的分量。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 260,
+      "themes": [
+        "禁食與公平",
+        "安息的喜樂"
+      ],
+      "history": [
+        "勞工或債戶",
+        "分餅"
+      ],
+      "arguments": [
+        "禁食的私利在安息日再現",
+        "兩次光亮"
+      ],
+      "connections": [
+        "賽 56",
+        "申 5",
+        "太 6"
+      ],
+      "debates": [
+        "58:3 工人或欠債者",
+        "10 節身心與顧念"
+      ],
+      "applications": [
+        "讓同事真正下班"
+      ],
+      "studyFocus": "第 9 節回應後還有軛和指頭。",
+      "meditation": "3、7 節的看見，13–14 的喜樂。",
+      "faith": "拒絕以慈惠交換禱告蒙允。",
+      "range": "58"
     }
   },
   "canonical": {
