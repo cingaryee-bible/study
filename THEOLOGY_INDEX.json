@@ -253876,6 +253876,666 @@
       "meditation": "7 三次平安和 28 示瑪雅。",
       "faith": "給被擄群體的約言，不拿來保證個人事事如意。",
       "range": "29"
+    },
+    "10867": {
+      "id": 10867,
+      "book": "耶利米書",
+      "day": 880,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וּמִמֶּנָּה יִוָּשֵׁעַ",
+          "ûmimmennâ yiwwāšēaʿ",
+          "他要從其中得救",
+          "耶 30:7",
+          "前面的介詞帶陰性單數代詞，回指剛說過的患難時刻。後面是 ישׁע 的 Niphal 式第三人稱陽性單數，得救的是雅各。患難已在眼前，神卻能從當中救他出來。[1][2][3][4][5][19]"
+        ],
+        [
+          "וְנַקֵּה לֹא אֲנַקֶּךָּ",
+          "wənaqqēh lōʾ ʾănaqqekkā",
+          "必不免你受罰",
+          "耶 30:11",
+          "先用 נקה 的獨立不定詞，否定詞放在同根限定動詞之前，語氣很重。這裏要同時聽見前面一句，神不會滅盡雅各，與祂必定管教雅各，說的同是「你」。[2][4][6][8][20]"
+        ],
+        [
+          "אֹכְלַיִךְ יֵאָכֵלוּ",
+          "ʾōḵəlayiḵ yēʾāḵēlû",
+          "吞吃你的必被吞吃",
+          "耶 30:16",
+          "前一個是主動分詞複數，詞尾是陰性單數的「你」，指錫安。後一個是同根的 Niphal 式複數動詞。短短兩個字，原來動口吞吃的，成了被吃的。[1][2][3][4][13][19]"
+        ],
+        [
+          "וְהִקְרַבְתִּיו וְנִגַּשׁ",
+          "wəhiqrāḇtîw wəniggaš",
+          "我要使他靠近，他便近前",
+          "耶 30:21",
+          "前一個動詞 קרב 用使役式，神作主語，君王作受詞。後一個動詞 נגשׁ 用 Niphal 式，在這裏是君王自己走近。能夠來到神面前，是因為神先准許他這樣做。[1][2][3][4][16][17][19]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米書 30，全章",
+          "https://www.bible.com/zh-TW/bible/312/JER.30.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 30，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米書 30，全章",
+          "https://www.bible.com/zh-TW/bible/40/JER.30.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 30:5–21，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יָשַׁע 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3467.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יָסַר 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3256.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מִשְׁפָּט 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4941.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נָקָה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5352.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אָנַשׁ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/605.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שֶׁבֶר 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7667.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מַכָּה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4347.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דָּרַשׁ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1875.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אָכַל 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/398.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אֲרוּכָה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/724.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רָפָא 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7495.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קָרַב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7126.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נָגַשׁ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5066.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עָרַב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6148.htm",
+          "原文詞典"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Stem Niphal，受動、主動和其他用法",
+          "https://uhg.readthedocs.io/en/latest/stem_niphal.html",
+          "語法"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Infinitive Absolute，同根重複及否定詞",
+          "https://uhg.readthedocs.io/en/latest/infinitive_absolute.html",
+          "語法"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 29，7、13 節，求平安與尋求神",
+          "https://www.bible.com/zh-TW/bible/2625/JER.29.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 30，5–21、23–24 節，說話者、管教、轉折詞和君王的身分",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/30.htm",
+          "經文註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），30:1–24，應許逆轉先前的審判和申 32 的醫治",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 28，10–14 節，木軛、鐵軛",
+          "https://www.bible.com/zh-TW/bible/2625/JER.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 23，5–6、19–20 節，公義的苗裔和旋風",
+          "https://www.bible.com/zh-TW/bible/2625/JER.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 6，13–15 節，輕忽地醫治",
+          "https://www.bible.com/zh-TW/bible/2625/JER.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 10，24–25 節，管教和吞滅雅各",
+          "https://www.bible.com/zh-TW/bible/2625/JER.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 32:35–39，擊傷和醫治",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.32.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜何西阿書 3:4–5，尋求神和大衛王",
+          "https://www.bible.com/zh-TW/bible/2625/HOS.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 1:31–33，雅各家和大衛的王位",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cuneiform cylinder: inscription of Nebuchadnezzar II describing the construction of the outer city wall of Babylon，86.11.60，年代、出處、材質及照片",
+          "https://www.metmuseum.org/art/collection/search/321676",
+          "館藏資料"
+        ],
+        [
+          "The Met Collection API｜Object 321676，isPublicDomain 與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321676",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採用 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "30:5",
+          "question": "誰聽見了？",
+          "phrases": [
+            "**你們**聽見戰兢的聲音",
+            "**我們**聽見顫抖的聲音",
+            "**我**聽見了戰慄喊叫的聲音"
+          ],
+          "explanation": "希伯來文是第一人稱複數，和修保留「我們」。標準譯本註明依希臘譯本，新譯本用單數。即使保留「我們」，仍要問是誰在說話，也可能是神引述眾人的呼聲。[1][2][3][4][22]"
+        },
+        {
+          "ref": "30:8",
+          "question": "神對誰說要折斷軛？",
+          "phrases": [
+            "從**他們的頸項**上",
+            "**你頸項**上仇敵的軛",
+            "從**他們的頸項**上"
+          ],
+          "explanation": "和修讓人聽見神直接向雅各說話，到了末句才稱他為「他」。新譯本兩處註明依希臘譯本改用第三人稱，把前後的話接在一起。[1][2][3][4][22]"
+        },
+        {
+          "ref": "30:11",
+          "question": "懲治有甚麼準則？",
+          "phrases": [
+            "以**公正**管教你",
+            "從**寬**懲治你",
+            "按**公正**懲治你"
+          ],
+          "explanation": "標準譯本和新譯本保留公平審斷的意思，和修側重管教有分寸。對照耶 10:24 那句求按公平管教的禱告，人所懼怕的正是被罰到歸於無有。[1][2][3][4][6][7][27]"
+        },
+        {
+          "ref": "30:14",
+          "question": "忘記她的是誰？",
+          "phrases": [
+            "你所**親愛的**",
+            "你所**親愛的**",
+            "你所有的**盟友**"
+          ],
+          "explanation": "前兩譯保留親密關係的比喻。新譯本把所愛的人理解為昔日倚靠的盟邦。無論怎樣譯，他們都沒有前來，為第 17 節別人譏諷她的話留下了把柄。[1][2][3][4][12][22]"
+        },
+        {
+          "ref": "30:16",
+          "question": "前面說罪孽，後面為何說拯救？",
+          "phrases": [
+            "**雖然如此**，所有吞吃你的",
+            "**因此**，凡吞吃你的",
+            "**但是**，吞吃你的"
+          ],
+          "explanation": "原文 לָכֵן（lāḵēn）常引出結果，和修保留「因此」。另兩譯聽出話鋒轉向。若按和修讀，就得往回多看幾節，尋找這個結果的原因。[1][2][3][4][22]"
+        },
+        {
+          "ref": "30:21",
+          "question": "親近神何以需要勇氣？",
+          "phrases": [
+            "誰敢**冒生命危險**接近我呢",
+            "誰敢**放膽**親近我呢",
+            "誰敢**冒生命的危險**來親近我呢"
+          ],
+          "explanation": "標準譯本註明直譯是「抵押自己的心」。拿自己的性命作保，兩譯說出了風險。和修點出人需要有膽量。前一句卻先說神使他能靠近。[1][2][3][4][16][17][18]"
+        }
+      ],
+      "passage": "耶利米書 30",
+      "focus": [
+        "30:5",
+        "30:8",
+        "30:11",
+        "30:14",
+        "30:16",
+        "30:21"
+      ],
+      "images": [
+        [
+          "jeremiah-builder-words.jpg",
+          "一枚橫放的泥筒中間稍鼓，從左至右分欄壓上密密的楔形文字。",
+          "尼布甲尼撒二世記巴比倫外城牆工程的泥筒｜新巴比倫，約主前 604–562 年",
+          "The Metropolitan Museum of Art, New York · 86.11.60 · Purchase, 1886 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/321676",
+          "一位君王用這篇銘文記下建造外城牆的事。耶利米也受命寫下建城的話，卻連城中將聽見的聲音都記了下來。兩者各為哪座城而寫？館方對這件泥筒的出土地仍有保留，銘文沒有記載錫安重建。[2][31][32][33]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "安慰之書",
+        "醫治與公義",
+        "君王親近神"
+      ],
+      "history": [
+        "以色列和猶大歸回。The Met 86.11.60 記巴比倫外城牆工程。"
+      ],
+      "arguments": [
+        "受管教卻不滅盡。",
+        "病榻無醫法庭無人，吞吃者被吃。",
+        "城中聲音復興與暴風。"
+      ],
+      "connections": [
+        "878 折軛、879 求平安、耶 6、10、23、申 32、何 3、路 1。"
+      ],
+      "debates": [
+        "5 說話人、8 人稱、16 連詞與調序說、21 祭司之推論。"
+      ],
+      "applications": [
+        "過一段日子繼續關心正在受苦的家。"
+      ],
+      "studyFocus": "30:11–17 因此如何接上文，14、17 誰探望。",
+      "meditation": "傷口和探望、重建中的聲音。",
+      "faith": "雅各家王位的盼望，不搬用錫安受擊打的原因解釋別人的病。",
+      "range": "30"
+    },
+    "10868": {
+      "id": 10868,
+      "book": "耶利米書",
+      "day": 881,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הֲשִׁיבֵנִי וְאָשׁוּבָה",
+          "hăšîḇēnî wəʾāšûḇâ",
+          "求你使我回轉，我便回轉",
+          "耶 31:18",
+          "שׁוב 先用使役式命令語氣，求神使「我」回轉。後用基本式第一人稱意願式，由「我」回轉。第 16、17 節剛應許兒女回鄉，現在又聽見一個孩子求神使他能回頭的禱告。[1][2][3][4][7][19]"
+        ],
+        [
+          "זָכֹר אֶזְכְּרֶנּוּ",
+          "zāḵōr ʾezkərennû",
+          "我仍深深記念他",
+          "耶 31:20",
+          "同根的獨立不定詞放在第一人稱動詞前，受詞是「他」。本節末「我必要憐憫他」也這樣重複。第 34 節同一位神再次用「記得」，卻在前面加了「不」，所指的是他們的罪。[2][4][8][9][20]"
+        ],
+        [
+          "בְּרִית חֲדָשָׁה",
+          "bərîṯ ḥăḏāšâ",
+          "新的約",
+          "耶 31:31",
+          "「新」用陰性單數，配合前面的名詞「約」。第 22 節同一個形容詞獨立使用，指一件新事。這裏寫明立約的雙方，還用第 32 節的「不像」領我們去看這個約新在何處。[1][2][3][4][11][12]"
+        ],
+        [
+          "וְעַל־לִבָּם אֶכְתֲּבֶנָּה",
+          "wəʿal-libbām ʾeḵtəḇennâ",
+          "我要把它寫在他們心上",
+          "耶 31:33",
+          "動詞是第一人稱單數，末尾陰性單數代詞所指的，就是上句「我的律法」。心是寫字的地方，律法是寫下的內容。把這兩樣分清楚，便知道神應許的和人隨從自己的心意有多大分別。[2][4][14][15][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米書 31，全章",
+          "https://www.bible.com/zh-TW/bible/312/JER.31.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 31，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米書 31，全章",
+          "https://www.bible.com/zh-TW/bible/40/JER.31.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 31:3、7、15–22、27–40，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מָשַׁךְ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4900.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חֶסֶד 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2617.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁוּב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，זָכַר 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2142.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רָחַם 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7355.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，סָבַב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5437.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חָדָשׁ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2319.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בְּרִית 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1285.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בָּעַל 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1166.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תּוֹרָה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8451.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כָּתַב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3789.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，לֵב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3820.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יָדַע 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3045.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，סָלַח 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5545.htm",
+          "原文詞典"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Verb Cohortative，第一人稱意願及前有命令式的用法",
+          "https://uhg.readthedocs.io/en/latest/verb_cohortative.html",
+          "語法"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Infinitive Absolute，動詞前同根重複",
+          "https://uhg.readthedocs.io/en/latest/infinitive_absolute.html",
+          "語法"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 31，3、15–22、26、29–40 節，拉瑪、環繞、古譯與城界",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/31.htm",
+          "經文註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），31:1–40，北國、拉結、新約與先前的話",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 30，18–22 節，重建與子民",
+          "https://www.bible.com/zh-TW/bible/2625/JER.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 1，10–12 節，六項動作和看守",
+          "https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 30:22–24，拉結和約瑟",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.30.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 48:1–7，約瑟的兒子",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.48.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 40，1 節，拉瑪與被擄的人",
+          "https://www.bible.com/zh-TW/bible/2625/JER.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜馬太福音 2:16–18，伯利恆的哭泣",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 18:1–4，酸葡萄的俗語",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 6:4–9，記在心上和教導兒女",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 17，1 節，心版上的罪",
+          "https://www.bible.com/zh-TW/bible/2625/JER.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 24，7 節，認識神的心",
+          "https://www.bible.com/zh-TW/bible/2625/JER.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 22:19–20，立新約的杯",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.22.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜希伯來書 8:6–13，新約的中保及引文",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜希伯來書 10:14–18，赦免與獻祭",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Terracotta statuette of a woman playing the tambourine，74.51.1681，年代、出處、材質及照片",
+          "https://www.metmuseum.org/art/collection/search/241236",
+          "館藏資料"
+        ],
+        [
+          "The Met Collection API｜Object 241236，isPublicDomain 與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/241236",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採用 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "31:3",
+          "question": "是從遠處，還是在往昔？",
+          "phrases": [
+            "從**遠方**向他顯現",
+            "從**遠方**向我顯現",
+            "在**古時**曾向以色列顯現"
+          ],
+          "explanation": "新譯本註另譯「從遠處」，又說按希臘譯本指明以色列。標準譯本將「我」放在註內。和修沿希伯來文的「向我」，讀起來像以色列親口述說自己的經歷。[1][2][3][4][21]"
+        },
+        {
+          "ref": "31:3",
+          "question": "慈愛怎樣臨到她？",
+          "phrases": [
+            "我對你**長懷慈愛**",
+            "我以慈愛**吸引你**",
+            "我對你的慈愛**延續不息**"
+          ],
+          "explanation": "משׁך 可以指拉近，也可以指延續。標準譯本和新譯本都把吸引放在註裏。一種讀法讓我們想到遠方的人要被帶回來，另一種照應上句的永遠。[1][2][3][4][5][6]"
+        },
+        {
+          "ref": "31:7",
+          "question": "歡唱時仍然可以祈求嗎？",
+          "phrases": [
+            "耶和華啊，**求你拯救**你的子民",
+            "耶和華啊，**求你拯救**你的百姓",
+            "耶和華啊！**求你拯救**你的子民"
+          ],
+          "explanation": "三譯正文都是祈求。和修註記希臘譯本說主已經拯救。按正文讀，還在呼求的人已經可以頌讚，下一節神便說要領哪些人回來。[1][2][3][4]"
+        },
+        {
+          "ref": "31:19",
+          "question": "以法蓮回想的是哪一次轉身？",
+          "phrases": [
+            "我**回轉**之後就後悔",
+            "我**背離**以後就懊悔",
+            "我**回轉**以後，就深深悔悟"
+          ],
+          "explanation": "שׁוּבִי（šûḇî）只說「我轉身」，方向要從上下文讀出來。和修回看昔日背離，另兩譯承接前節求回轉。和修的「捶胸」也要看註，原來悲傷的動作是拍腿。[1][2][3][4][7]"
+        },
+        {
+          "ref": "31:22",
+          "question": "女子怎樣待男子？",
+          "phrases": [
+            "女人**圍護**男人",
+            "女子**護衛**男子",
+            "女的要**環繞**男的"
+          ],
+          "explanation": "新譯本留下環繞的動作，另兩譯理解為保護。有人把它讀成以色列主動親近丈夫，也有從懷孕來理解的提議。短短一句沒有交代兩人的身分，難以斷定是哪幅圖畫。[1][2][3][4][10][21][22]"
+        },
+        {
+          "ref": "31:32",
+          "question": "立約者的關係像甚麼？",
+          "phrases": [
+            "我是他們的**主人**",
+            "我雖作他們的**丈夫**",
+            "我雖然是他們的**丈夫**"
+          ],
+          "explanation": "בָּעַלְתִּי（bāʿaltî）有作主和作丈夫的用法。標準譯本也將丈夫列在註裏。按三譯正文讀，兩種說法都突出立約者與他們原有的關係。[1][2][3][4][13]"
+        },
+        {
+          "ref": "31:34",
+          "question": "誰能認識耶和華？",
+          "phrases": [
+            "**無論尊卑**，都必認識我",
+            "從**最小的到最大的**都必認識我",
+            "從**最小到最大的**都必認識我"
+          ],
+          "explanation": "和修和新譯本照着原文從小到大說，標準譯本突出身分的分別。讀到這裏，要記得上文的鄰舍和弟兄，沒有一群人只可以透過別人認識神。[1][2][3][4][17]"
+        }
+      ],
+      "passage": "耶利米書 31",
+      "focus": [
+        "31:3",
+        "31:3",
+        "31:7",
+        "31:19",
+        "31:22",
+        "31:32",
+        "31:34"
+      ],
+      "images": [
+        [
+          "jeremiah-playing-drum.jpg",
+          "一位頭戴尖帽的女子雙臂彎曲，把一件扁圓形的樂器拿在胸前。",
+          "手持手鼓的女子陶像｜塞浦路斯，約主前 600–480 年",
+          "The Metropolitan Museum of Art, New York · 74.51.1681 · The Cesnola Collection, Purchased by subscription, 1874–76 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/241236",
+          "這件陶像讓我們看見一雙手捧着館方辨認為手鼓的樂器。第 4 節說少女以色列會「再」拿起手鼓，接着她會往哪裏去？這是塞浦路斯的作品，沒有描繪以色列歸回或當地舞蹈的步法。[2][36][37][38]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "記念兒子",
+        "以色列和猶大",
+        "新約與赦罪"
+      ],
+      "history": [
+        "撒瑪利亞山、以法蓮、拉瑪與擄民，城界。The Met 74.51.1681 塞浦路斯手鼓陶像。"
+      ],
+      "arguments": [
+        "母親的哭聲和兒子的嘆息。",
+        "回轉、建立、立約、量城。",
+        "記得與不再記得。"
+      ],
+      "connections": [
+        "880 百姓，耶 1、17、24、40，創 30、48、申 6、太 2、結 18、路 22、來 8、10。"
+      ],
+      "debates": [
+        "3 遠方、7 祈求、19 回轉或背離、22 環繞、32 丈夫或主人及古希臘譯法。"
+      ],
+      "applications": [
+        "一家人談起做錯事的孩子。"
+      ],
+      "studyFocus": "31:18–20、29–34 心版上刻的字和神親自寫的律法，赦免為何不可少。",
+      "meditation": "孩子與父親分別怎樣說，寫下甚麼。",
+      "faith": "以基督為中保，保留與以色列及猶大立約和不棄後裔。",
+      "range": "31"
     }
   },
   "canonical": {
