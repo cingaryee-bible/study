@@ -262087,6 +262087,591 @@
       "meditation": "認識河邊的人，選一條線。",
       "faith": "尊重異象和象徵行動的原聽眾，不能規定別人如何哀傷。",
       "range": "全卷"
+    },
+    "10896": {
+      "id": 10896,
+      "book": "以西結書",
+      "day": 911,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "רוּחַ",
+          "rûaḥ",
+          "風、靈",
+          "結 1:4、12、20–21",
+          "第 4 節這個名詞跟「暴風」連用，寫北方吹來的大風。第 12 節加定冠詞，決定活物往哪裏去。第 20、21 節再把它跟「活物」連在一起，說輪中有活物的靈。可以讀成同一股使整體活動的力量。若一律譯成自然界的風，最後兩句就很難讀通。至於怎樣理解這靈跟神的關係，要繼續看它做了甚麼。[1][2][3][4][7][9]"
+        ],
+        [
+          "לֹא יִסַּבּוּ",
+          "lōʾ yissabbû",
+          "他們不轉身",
+          "結 1:9、12、17",
+          "סבב 的 Niphal 未完成式，第三人稱陽性複數，前面加否定詞。前兩次指活物，第三次指輪子。用的是同一句話，容許我們由已經看過的四張臉，去想像接着出場的輪子怎樣前進。[4][15]"
+        ],
+        [
+          "קוֹל מְדַבֵּר",
+          "qôl məḏabbēr",
+          "說話的聲音",
+          "結 1:28",
+          "קוֹל 可以指響聲，也可以指嗓音。跟着的是 דבר 的加強式主動分詞，陽性單數。可以聽作一個聲音正在說話，也可以像和修，聽見一位說話者的聲音。直到章末，讀者才可以肯定先知聽見的聲音裏有言語，還要等下一句才知道說甚麼。[1][2][3][4][16][17]"
+        ],
+        [
+          "מַרְאֵה דְּמוּת כְּבוֹד־יְהוָה",
+          "marʾēh dəmûṯ kəḇôḏ YHWH",
+          "耶和華榮耀形像的樣式",
+          "結 1:28",
+          "先是眼前所見的樣子，接着是相似的形像，然後才是榮耀和耶和華的名字。原句一個名詞接一個名詞，前面三個都在連屬的位置。這句比單說「我看見了神」多了哪幾層？[2][4][11][18][19][20]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 1",
+          "https://www.bible.com/zh-TW/bible/312/EZK.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 1",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 1",
+          "https://www.bible.com/zh-TW/bible/40/EZK.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 1:1–28，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "Luther Seminary｜Enter the Bible · Ezekiel 1:1–3 Introduction",
+          "https://enterthebible.org/passage/ezekiel-11-3-introduction/",
+          "經文研究"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 1–28，輪、穹蒼、兩次垂翼和第 25 節的推測",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/1.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），1:4–28，靈、方向、北方與審判",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אופן，輪（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/212.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רוח，風與靈（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7307.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רקיע，展開的穹蒼（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7549.htm",
+          "原文詞典"
+        ],
+        [
+          "Luther Seminary｜Enter the Bible · Ezekiel 1:4–28 Vision of the Glory of the Lord",
+          "https://enterthebible.org/passage/ezekiel-14-28-vision-of-the-glory-of-the-lord/",
+          "經文研究"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Chariot wheel，74.51.490，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/240076",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 240076，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/240076",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，סבב，轉動（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5437.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קול，聲音（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6963.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דבר，說話（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1696.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מראה，樣子（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4758.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דמות，形像（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1823.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כבוד，榮耀（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3519.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חשמל，物質未定（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2830.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רפה，垂下（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7503.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜創 9:12–17，雲中記號",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 24:9–11，腳下的藍寶石",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟 4:2–8，寶座和活物",
+          "https://www.bible.com/zh-TW/bible/2625/REV.4.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:4",
+          "question": "火中央像甚麼？",
+          "phrases": [
+            "如同閃耀的**琥珀**",
+            "好像閃耀的**金屬**",
+            "好像有發光的**金屬**"
+          ],
+          "explanation": "חַשְׁמַל（ḥašmal）所指的物質很難確定。讀到第 27 節又出現這個名詞，可以循着它發出的光認出前面的景象，無須先判斷是哪種材料。[1][2][3][4][21]"
+        },
+        {
+          "ref": "1:9",
+          "question": "走路時哪裏不轉？",
+          "phrases": [
+            "行走時並不**轉身**",
+            "行走時並不**轉彎**",
+            "走動的時候，不必**轉身**"
+          ],
+          "explanation": "和修先讓人注意路線，另兩譯讓人注意身體。看清下一節朝向不同方向的臉，再看第 17 節，向四方走跟不必轉身，可以同時成立。[1][2][3][15]"
+        },
+        {
+          "ref": "1:17",
+          "question": "輪子能往哪裏去？",
+          "phrases": [
+            "**四個方向**都可前行",
+            "向**四方**直行",
+            "向**四方**移動"
+          ],
+          "explanation": "三譯都把方向數出來了。試把這句接在第 16 節之後，輪中套輪這個難以想像的形狀，至少已經有一個可以看懂的作用。[1][2][3][6][8]"
+        },
+        {
+          "ref": "1:21",
+          "question": "活物站住時呢？",
+          "phrases": [
+            "輪子也**站住**",
+            "輪子也**站住**",
+            "輪子也**不動**"
+          ],
+          "explanation": "把能站住的動作也用在輪子上，中標和和修讓我們聽出主語雖然換了，兩邊仍用同一動詞。新譯把輪子停下來的狀態寫明了。[1][2][3][4]"
+        },
+        {
+          "ref": "1:25",
+          "question": "翅膀垂下的話放在哪裏？",
+          "phrases": [
+            "當牠們站住**垂下翅膀**時",
+            "他們站住的時候，**翅膀垂下**",
+            "牠們站著不動的時候，**翅膀就垂下來**"
+          ],
+          "explanation": "中標把這句放在聲音前面，也在註裏交代原來的位置。和修、新譯把它放在後面，跟第 24 節的結尾彼此呼應。原文兩節末尾的三個詞相同。[1][2][3][4][22]"
+        },
+        {
+          "ref": "1:28",
+          "question": "誰在說話？",
+          "phrases": [
+            "聽見了**說話的聲音**",
+            "聽見一位**說話者**的聲音",
+            "聽見有**說話的聲音**"
+          ],
+          "explanation": "和修讓我們留意有一位正在說話。另兩譯把說話這件事跟剛才聽見的響聲分開。章末還未用引號寫出祂的話，讀者先跟以西結一起聽。[1][2][3][16][17]"
+        }
+      ],
+      "passage": "以西結書 1",
+      "focus": [
+        "1:4",
+        "1:9",
+        "1:17",
+        "1:21",
+        "1:25",
+        "1:28"
+      ],
+      "images": [
+        [
+          "ezekiel-wheel.jpg",
+          "褐色陶輪，中心有凸起的圓孔，輪面可見同心紋，邊緣有缺口和一道裂縫。",
+          "塞浦路斯陶製車輪｜約主前 750–600 年，直徑 15.3 厘米",
+          "The Met · 74.51.490 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/240076",
+          "看看輪心的孔，想想這樣的輪子順着地面滾動時，要改往橫向走，會遇到甚麼困難？再讀第 17、19 節。這個很小的陶輪只供比較。先知的輪能向四方前行，還能離地，圖中沒有這樣的構造。[2][6][12][13][14]"
+        ]
+      ],
+      "devotionalLength": 274,
+      "themes": [
+        "異鄉與神同在",
+        "榮耀的形像",
+        "行動與聆聽"
+      ],
+      "history": [
+        "迦巴魯河。塞浦路斯陶輪只說明平常的限制。"
+      ],
+      "arguments": [
+        "翅膀相接、輪在旁邊、行停同行。",
+        "視線越過穹蒼，聲音從上方來。"
+      ],
+      "connections": [
+        "出 24、創 9、啟 4，連到結 2。"
+      ],
+      "debates": [
+        "琥珀或金屬，輪的意象、風與靈、23 短讀及 25 重複。"
+      ],
+      "applications": [
+        "掌聲未起的幾秒。"
+      ],
+      "studyFocus": "24–25 兩次垂翼間的聲音怎樣領到 28？",
+      "meditation": "同行同停，像和聽見。",
+      "faith": "神在被擄者中向以西結顯現，不把異象化為製作說明。",
+      "range": "1"
+    },
+    "10897": {
+      "id": 10897,
+      "book": "以西結書",
+      "day": 912,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "בֶּן־אָדָם",
+          "ben-ʾādām",
+          "人子，凡人",
+          "結 2:1、3、6、8",
+          "原文用兩個相連的名詞來稱呼先知。剛才寶座上那一位有人的樣子，現在說話的那一位稱地上俯伏的人為人子。這個反覆出現的稱呼，讓我們聽清楚受差遣的是個怎樣的人。先按這卷書的用法讀，暫且不用福音書裏耶穌的自稱來解釋。[2][4][5][7][18][19]"
+        ],
+        [
+          "עֲמֹד ／ וַתַּעֲמִדֵנִי",
+          "ʿămōḏ / wattaʿămiḏēnî",
+          "站起來／使我站起來",
+          "結 2:1–2、3:24",
+          "同一個字根 עמד，先是對一個人說的 Qal 命令式，接着是 Hiphil 使動式。後一個動詞的主語是靈，字尾的「我」成了受助的那個人。第二次伏地之後，靈又這樣扶他起來。先知往後能站着聽，仍要倚靠賜力量的那一位。[2][4][10][20]"
+        ],
+        [
+          "שְׁמַע",
+          "šəmaʿ",
+          "你要聽",
+          "結 2:8、3:10",
+          "第 2 章連續兩次說「他們」聽不聽，隨即換成陽性單數的命令式。到了 3:10，這個命令再出現，讀到句末時，元音稍有變化。神還特別提到耳朵，也要他把話接進心裏。以色列家怎樣回答尚未知道，受差的人要先對神的話有回應。[1][2][4][10][21]"
+        ],
+        [
+          "צֹפֶה",
+          "ṣōp̄eh",
+          "守望的人",
+          "結 3:17",
+          "צפה 的 Qal 主動分詞，陽性單數，指在那裏察看的人。後面把工作說得更清楚，用了 זהר 的 Hiphil 形式，要他向人發出警告。這警告從何而來？句子首尾，先說「我立你」，又說是從「我」那裏來，中間還有「我口中」的話。[4][9][10][11][22][23]"
+        ],
+        [
+          "וָאֶפְתַּח ／ אֶפְתַּח",
+          "wāʾep̄taḥ / ʾep̄taḥ",
+          "我張開了／我將打開",
+          "結 3:2、27",
+          "兩次都是 פתח 的 Qal 第一人稱單數。開頭接續敘事，先知說自己張開了口。最後一次在神說的話裏，用未完成式指接着要做的事。兩次的「我」換了人，兩次被打開的卻是同一張口。[4][10][24]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 2",
+          "https://www.bible.com/zh-TW/bible/312/EZK.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 2",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 2",
+          "https://www.bible.com/zh-TW/bible/40/EZK.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 2–3，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 2:1–10，人子、差遣、書卷",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/2.htm",
+          "研經註釋"
+        ],
+        [
+          "Luther Seminary｜Enter the Bible · Ezekiel 2:1–3:15 The Call of the Prophet and the Scroll",
+          "https://enterthebible.org/passage/ezekiel-21-33-the-call-of-the-prophet-and-the-scroll/",
+          "經文研究"
+        ],
+        [
+          "Luther Seminary｜Enter the Bible · Introductory Issues in Ezekiel，Padgett，Mayfield 修訂，人子、先知蒙召",
+          "https://enterthebible.org/courses/ezekiel/lessons/introductory-issues-in-ezekiel/",
+          "研究導讀"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），2:1–3:27，先知的呼召、領受神的話與責任",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "中文標準譯本｜以西結書 3",
+          "https://www.bible.com/zh-TW/bible/312/EZK.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 3",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 3",
+          "https://www.bible.com/zh-TW/bible/40/EZK.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מגלה，書卷（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4039.htm",
+          "原文詞典"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 3:1–27，12 節的另一讀法、警告、繩索和閉口",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/3.htm",
+          "研經註釋"
+        ],
+        [
+          "Luther Seminary｜Enter the Bible · Ezekiel 3:16–21 The Prophet as a Watchman",
+          "https://enterthebible.org/passage/ezekiel-316-21-the-prophet-as-a-watchman/",
+          "經文研究"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model of Papyrus Roll，30.8.33，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/544837",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544837，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544837",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אדם，凡人和人子（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/120.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 1，26–28，人的樣子",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עמד，站和使站立（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5975.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שמע，聽與聽從（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8085.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צפה，觀望（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6822.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，זהר，警戒（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2094.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פתח，打開（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6605.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ברך，稱頌（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1288.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מר，苦（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4751.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 24，27，開口",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 33，21–22，口開了",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 15，15–18，吃下話語和靜坐",
+          "https://www.bible.com/zh-TW/bible/2625/JER.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜啟 10:8–11，口與肚子的分別",
+          "https://www.bible.com/zh-TW/bible/2625/REV.10.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:2",
+          "question": "是誰的動作？",
+          "phrases": [
+            "**使我**站了起來",
+            "**使我**站起來",
+            "**使我**站立起來"
+          ],
+          "explanation": "三譯都保留了這個「使」。接在上一句命令之後，讀者會發現，從站不起來到站起來的那一步，也發生在神說話的時候。[1][2][3][4]"
+        },
+        {
+          "ref": "2:8",
+          "question": "轉過來對誰說？",
+          "phrases": [
+            "**但是你**，人子啊",
+            "**但是你**，人子啊",
+            "人子啊！**至於你**"
+          ],
+          "explanation": "新譯先叫他，再分出他跟其他人。中標和和修在「他們」之後馬上轉到「你」。把下半節接着讀完，他也有可能像那些人一樣悖逆。[1][2][3][4]"
+        },
+        {
+          "ref": "2:10",
+          "question": "書卷攤開時看見甚麼？",
+          "phrases": [
+            "**正面和背面**都寫著字",
+            "**內外**都寫着字",
+            "**內外**都寫上字"
+          ],
+          "explanation": "想像一卷書慢慢攤開，原來向內的一面也看得見了。三譯都形容兩面有字，卻沒有說明兩邊寫的是同一篇還是兩篇。[1][2][3][5]"
+        },
+        {
+          "ref": "3:10",
+          "question": "心和耳朵，哪個先提？",
+          "phrases": [
+            "**記在心裡**、聽到耳中",
+            "**心裏要領會**，耳朵要聽",
+            "留心聽，**記在心裡**"
+          ],
+          "explanation": "新譯按我們熟悉的聽和記來說。原文跟中標及和修的次序一樣，先提心，後提耳朵。前面說過要有硬額頭，這裏又讓我們回想起第 7 節那顆不肯聽的心。[4][9][10][11]"
+        },
+        {
+          "ref": "3:12",
+          "question": "在轟鳴中有一句頌讚嗎？",
+          "phrases": [
+            "從他所在之處**升起**",
+            "是應當**稱頌**的",
+            "是應當**稱頌**的"
+          ],
+          "explanation": "和修和新譯讓人聽見一句頌讚。中標正文讓我們循着聲響，看榮耀離開原處，另在註中保留頌讚的讀法。下面再看這個分歧從哪裏來。[4][9][10][11][13]"
+        },
+        {
+          "ref": "3:17",
+          "question": "守望者向誰負責？",
+          "phrases": [
+            "**為我**警誡他們",
+            "**替我**警戒他們",
+            "**替我**警告他們"
+          ],
+          "explanation": "三個譯法都把差遣者寫出來。把「我」所指的那一位讀進去，便知道守望者要先聽誰說話，才知道應該警告甚麼。[4][9][10][11]"
+        },
+        {
+          "ref": "3:27",
+          "question": "先知還能夠說話嗎？",
+          "phrases": [
+            "我會**開你的口**",
+            "必使你**開口**",
+            "我必**開你的口**"
+          ],
+          "explanation": "和修把「使」字放在這裏，讓人記起兩次站起來。另兩譯讓人看清楚神親自打開了誰的口。這個應許要連着前半句的時間一同讀。[4][9][10][11][24]"
+        }
+      ],
+      "passage": "以西結書 2–3",
+      "focus": [
+        "2:2",
+        "2:8",
+        "2:10",
+        "3:10",
+        "3:12",
+        "3:17",
+        "3:27"
+      ],
+      "images": [
+        [
+          "ezekiel-scroll.jpg",
+          "藍色的長形小模型，側面有一條沿長邊伸展的細線，釉面留有裂紋。",
+          "紙莎草書卷模型｜埃及新王國時期，約主前 1396–1386 年，彩釉石英質材料",
+          "The Met · 30.8.33 · Theodore M. Davis Collection, Bequest of Theodore M. Davis, 1915 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544837",
+          "這個模型讓我們看見捲起的樣子。若有人把真書卷交給你，要做哪一個動作，才會知道背面也有字？讀回 2:9–10，看看是誰把它展開。這是埃及模型，不能據此認定異象中的書卷也用紙莎草製成。[2][12][15][16][17]"
+        ]
+      ],
+      "devotionalLength": 286,
+      "themes": [
+        "先知蒙召",
+        "聆聽",
+        "守望與責任"
+      ],
+      "history": [
+        "提勒‧亞畢的被擄者。埃及彩釉模型示意書卷。"
+      ],
+      "arguments": [
+        "先聽才說。",
+        "警戒為了存活，神決定開口之時。"
+      ],
+      "connections": [
+        "耶 15、啟 10，續結 24、33。"
+      ],
+      "debates": [
+        "3:12 頌讚或升起、苦、絆腳石、繩索與啞口。"
+      ],
+      "applications": [
+        "分享經文以前，讀給自己聽。"
+      ],
+      "studyFocus": "3:2、27 是誰打開誰的口？這怎樣界定 17–21 節的責任？",
+      "meditation": "2:7–8 及 3:17–21、26–27 的聽與說。",
+      "faith": "神扶起、差遣和限制先知，不把個人的判斷當作神的命令。",
+      "range": "2、3"
     }
   },
   "canonical": {
