@@ -263292,6 +263292,390 @@
       "meditation": "8:4、12，9:4、8–9 的呼求。",
       "faith": "不以異象合理化暴力，不從生死判定信心。",
       "range": "8、9"
+    },
+    "10902": {
+      "id": 10902,
+      "book": "以西結書",
+      "day": 916,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַיֵּצֵא",
+          "wayyēṣēʾ",
+          "他出去了",
+          "結 10:7、18",
+          "יצא 的 Qal 敘事式第三人稱陽性單數。第 7 節要從接火的動作認出主語。第 18 節則在動詞後明說是耶和華的榮耀。中文分別用「出去」和「離開」，希伯來文讓我們先後聽到同一個聲音。[2][4][10]"
+        ],
+        [
+          "וַיַּעֲמֹד",
+          "wayyaʿămōḏ",
+          "站住、停下",
+          "結 10:6、18",
+          "עמד 的 Qal 敘事式第三人稱陽性單數。前一次那人站在輪子旁，等候火炭交到手裏。後一次榮耀停在基路伯上，接着他們就一起升起。動詞後面的方位詞讓我們看出，兩次停下各為下一個動作預備了甚麼。[4][11]"
+        ],
+        [
+          "וָאֵדַע",
+          "wāʾēḏaʿ",
+          "我就知道",
+          "結 10:20",
+          "ידע 的 Qal 敘事式第一人稱單數。第 15 節認出眼前的是曾經看見的活物，這裏再說自己知道那些活物是甚麼。讀者在第 1 節就聽過的名字，在先知的經歷裏有一段辨認的過程。[4][5][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 10",
+          "https://www.bible.com/zh-TW/bible/312/EZK.10.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 10",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 10",
+          "https://www.bible.com/zh-TW/bible/40/EZK.10.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 10，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 10:1–22，取火、門檻和四臉",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/10.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），10:1–22，聖殿與榮耀離去",
+          "https://www.thegospelcoalition.org/commentary/Ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Openwork furniture plaque with winged sphinx，61.197.3，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/325346",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 325346，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/325346",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יצא，出去（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3318.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עמד，站立（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5975.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ידע，知道（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3045.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 1，10、13、28 節，河邊所見",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜出 25:20–22，基路伯之間",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 6:6–7，火炭",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.6.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "10:2",
+          "question": "火炭要裝在哪裏？",
+          "phrases": [
+            "取**一滿捧**火炭",
+            "取出火炭裝滿**兩手掌**",
+            "用**兩手**捧滿火炭"
+          ],
+          "explanation": "中標讓人看見分量。和修和新譯把兩手寫出來，第 7 節我們便會留意那雙手怎樣接過火炭。[1][2][3][4]"
+        },
+        {
+          "ref": "10:18",
+          "question": "榮耀離開了哪裏？",
+          "phrases": [
+            "從聖殿的**門檻**之上離開",
+            "離開殿的**入口處**",
+            "離開殿的**門檻**"
+          ],
+          "explanation": "門檻讓我們看見腳下那條分界。和修讓人辨認這是第 4 節的同一個地方。接着還要經過院子才到東門。[1][2][3][5]"
+        },
+        {
+          "ref": "10:20",
+          "question": "活物上面有誰？",
+          "phrases": [
+            "在以色列神的**榮耀**下方",
+            "在以色列**神之下**",
+            "在以色列神**榮耀**下面"
+          ],
+          "explanation": "第 19 節明說榮耀，第 20 節希伯來文只說在以色列的神之下。中標和新譯把前一句的名詞帶過來，和修保留了這次更直接的說法。[1][2][3][4]"
+        }
+      ],
+      "passage": "以西結書 10",
+      "focus": [
+        "10:2",
+        "10:18",
+        "10:20"
+      ],
+      "images": [
+        [
+          "ezekiel-916-325346.jpg",
+          "鏤雕象牙板上，有戴着頭飾的人面四足獸，背上展開翅膀。",
+          "有翼人面獸象牙雕板｜尼姆魯德，主前九至八世紀",
+          "The Met · 61.197.3 · Rogers Fund, 1961 · CC0",
+          "https://www.metmuseum.org/art/collection/search/325346",
+          "順着翅膀的下緣望過去，再讀第 8 節。古代工匠會把不同受造物的特徵放在同一個形體上。這件出土雕板提供一個比較的例子，無從據此認定基路伯的樣貌。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 270,
+      "themes": [
+        "榮耀與聖殿",
+        "異象中的辨認"
+      ],
+      "history": [
+        "有翼混合形象與聖殿內外。"
+      ],
+      "arguments": [
+        "取火而出",
+        "榮耀停在東門",
+        "回認河邊活物。"
+      ],
+      "connections": [
+        "出 25、賽 6、結 1，待 11、43。"
+      ],
+      "debates": [
+        "10:14 牛與基路伯，20 榮耀補詞，22 古譯。"
+      ],
+      "applications": [
+        "唱過的經文。"
+      ],
+      "studyFocus": "10:2–7、18–19，兩次出去。",
+      "meditation": "交火、移動與認出。",
+      "faith": "不以殿的存在保證平安。",
+      "range": "10"
+    },
+    "10903": {
+      "id": 10903,
+      "book": "以西結書",
+      "day": 917,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "רַחֲקוּ ／ הִרְחַקְתִּים",
+          "raḥăqû / hirḥaqtîm",
+          "你們離遠吧／我使他們遠去",
+          "結 11:15–16",
+          "同出 רחק。按傳下來的母音，先是 Qal 複數命令式，後是 Hiphil 完成式第一人稱單數，字尾指「他們」。神把居民口中的「遠」接過來，指出誰使人走遠，也說明到了遠地，祂自己會在哪裏。[2][4][10]"
+        ],
+        [
+          "מִקְדָּשׁ מְעַט",
+          "miqdāš məʿaṭ",
+          "聖所、些許",
+          "結 11:16",
+          "前一個名詞指聖所。作聖所的主語是神自己。מְעַט 可以指一小段時間，也可以說程度有限。前者把我們帶到第 17 節將來的歸回，後者提醒我們，人在異鄉仍欠缺了原來在聖所享有的生活。[1][2][4][5][11][12]"
+        ],
+        [
+          "לֵב אֶחָד",
+          "lēḇ ʾeḥāḏ",
+          "一顆心",
+          "結 11:19",
+          "數詞「一」跟在「心」後面。前面的「他們」是複數，一群人領受一顆心。和修譯作「合一的心」。第 20 節把他們共同的方向說出來，讓我們知道這份合一落在怎樣的生活上。[1][2][3][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 11",
+          "https://www.bible.com/zh-TW/bible/312/EZK.11.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 11",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 11",
+          "https://www.bible.com/zh-TW/bible/40/EZK.11.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 11，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 11:1–25，蓋屋的語氣、聖所與心的古譯",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/11.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），11:1–25，領袖、餘民與異象結束",
+          "https://www.thegospelcoalition.org/commentary/Ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model of a House，07.231.10，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/544249",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544249，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544249",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רחק，遠離及 11:15 的母音（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7368.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מקדש，聖所（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4720.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מעט，少許，結 11:16（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4592.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אחד，一（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/259.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 8，1、16 節，長老與朝東的人",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 9，8 節，先知的呼喊",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶 24:5–7，被擄的人",
+          "https://www.bible.com/zh-TW/bible/2625/JER.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 32，38–39 節，同心同道",
+          "https://www.bible.com/zh-TW/bible/2625/JER.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "11:3",
+          "question": "蓋房子的日子近了嗎？",
+          "phrases": [
+            "建造房屋的時候**不是臨近了嗎**",
+            "蓋房屋的時候**尚未臨近**",
+            "建造房屋的時候**還沒有到**"
+          ],
+          "explanation": "否定句可以按字面讀，也有人讀作反問。本文隨和修作陳述。即使讀成反問，仍要聽下一句，領袖們把自己放在鍋裏。[1][2][3][4][5]"
+        },
+        {
+          "ref": "11:15",
+          "question": "居民當面趕人走，還是談論遠去的人？",
+          "phrases": [
+            "**你們遠離**耶和華吧",
+            "**你們遠離**耶和華吧",
+            "**他們遠離了**耶和華"
+          ],
+          "explanation": "輔音相同，改讀母音可以把命令讀成已發生的事。兩種讀法都要接着聽他們用「我們」把土地歸給誰。[1][2][3][4][10]"
+        },
+        {
+          "ref": "11:16",
+          "question": "「少許」放在哪裏？",
+          "phrases": [
+            "作聖所，**略微庇護**他們",
+            "**暫時**作他們的聖所",
+            "**暫作**他們的聖所"
+          ],
+          "explanation": "中標從庇護的程度來領會。下節就講聚集，本文跟和修讀成時間。即使照中標讀，作聖所的仍是神，地方仍是列邦。[1][2][3][5][12]"
+        },
+        {
+          "ref": "11:19",
+          "question": "一群人領受甚麼？",
+          "phrases": [
+            "賜給他們**合一的心**",
+            "使他們有**合一的心**",
+            "把**一顆心**賜給他們"
+          ],
+          "explanation": "新譯保留數目，另兩譯點出群體意味。下半節還有一個比喻，讓我們從這顆心的質地再想一次。[1][2][3][4][13]"
+        }
+      ],
+      "passage": "以西結書 11",
+      "focus": [
+        "11:3",
+        "11:15",
+        "11:16",
+        "11:19"
+      ],
+      "images": [
+        [
+          "ezekiel-917-544249.jpg",
+          "紅褐色陶屋模型，前面有柱子，右邊一道短梯向上通到平台。",
+          "房屋模型｜埃及，約主前 1750–1700 年",
+          "The Met · 07.231.10 · Gift of The Egyptian Research Account and British School of Archaeology in Egypt, 1907 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544249",
+          "試沿着小梯級往上看。打算蓋屋，多少包含了對將來的想像。第 3 節的人有甚麼把握？這座陶屋年代早得多，只借來幫助觀察，不能用來復原耶路撒冷的住宅或裁定經文的語氣。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 269,
+      "themes": [
+        "被擄與同在",
+        "合一和順服"
+      ],
+      "history": [
+        "東門議論與建屋盼望。"
+      ],
+      "arguments": [
+        "鍋裏換人",
+        "先知呼求",
+        "異地聖所",
+        "說給被擄者聽。"
+      ],
+      "connections": [
+        "耶 24、32，待結 24、36、43。"
+      ],
+      "debates": [
+        "11:3、15–16、19 異讀和語氣。"
+      ],
+      "applications": [
+        "合照與群體的邊界。"
+      ],
+      "studyFocus": "11:13–17、25，誰在聽。",
+      "meditation": "居民的話與異地的聖所。",
+      "faith": "神主動賜心，人除掉可憎之物。",
+      "range": "11"
     }
   },
   "canonical": {
