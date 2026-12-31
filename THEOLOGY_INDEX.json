@@ -273388,6 +273388,437 @@
       "meditation": "兩種場合與王贈地的界線。",
       "faith": "節期同行和王的職責並存，給未說明的年數留餘地。",
       "range": "46"
+    },
+    "10947": {
+      "id": 10947,
+      "book": "以西結書",
+      "day": 961,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַיַּעֲבִרֵנִי ／ יֵעָבֵר",
+          "wayyaʿăḇirēnî / yēʿāḇēr",
+          "他使我過去／能被渡過",
+          "結 47:3–5",
+          "עבר 先用 Hiphil 敘事式，字尾的「我」是被帶着走的人。第 5 節先用第一人稱說自己無法過去，末了換成 Niphʿal 未完成式，前面有否定詞，說這條河不能涉過。先知本人的經驗，成了這條河的描述。[2][4][10]"
+        ],
+        [
+          "יֵרָפְאוּ",
+          "yērāphəʾû",
+          "得醫治",
+          "結 47:9、11",
+          "רפא 的 Niphʿal 未完成式第三人稱陽性複數。和修第 8 節的旁註讓我們聽見這個「醫治」的意思。第 9 節和第 11 節原文用了相同的詞形，後一次前面多了「不」。海和岸邊的水窪要分開讀。[1][2][3][4][11]"
+        ],
+        [
+          "הַגֵּרִים הַגָּרִים",
+          "haggērîm haggārîm",
+          "寄居的外人",
+          "結 47:22",
+          "前一個是複數名詞，後一個是 גור 的 Qal 主動分詞複數。兩個聲音很接近的詞，先說身分，再寫他們正在此地生活的實況。第 23 節換成單數，逐一說到這樣的人可以在哪裏得地。[4][12][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 47",
+          "https://www.bible.com/zh-TW/bible/312/EZK.47.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 47",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.47.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 47",
+          "https://www.bible.com/zh-TW/bible/40/EZK.47.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 47，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 47:1–23，雙數、隱‧基底、疆界與寄居者",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/47.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），47:1–23，水源、供應和分地",
+          "https://www.thegospelcoalition.org/commentary/Ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Faience aryballos (oil flask) in the form of a fish，41.162.122，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/254294",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 254294，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/254294",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עבר，涉過，結 47:5（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5674.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רפא，得醫治，結 47:8–11（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7495.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，גֵּר，寄居者（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1616.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，גור，寄居（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1481.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 44，1–2、7–9 節，東門與聖所",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜民 34:13–15，約旦河東的支派",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.34.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 14:8，分流兩海",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.14.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 19:33–34，愛寄居者",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.19.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟 22:1–2，生命水的河",
+          "https://www.bible.com/zh-TW/bible/2625/REV.22.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "47:3",
+          "question": "量的是河的深度嗎？",
+          "phrases": [
+            "往東出去測量了**一千肘**",
+            "量了**一千肘**",
+            "量了**五百公尺**的距離"
+          ],
+          "explanation": "新譯換算為約數。中標旁註約五百三十公尺。這是往東的距離，深度要從下一句才知道。[1][2][3]"
+        },
+        {
+          "ref": "47:8",
+          "question": "是哪一片水？",
+          "phrases": [
+            "流入**死海**",
+            "直到**海**",
+            "流入**死海**"
+          ],
+          "explanation": "原文在這裏沒有「死」字。方向、亞拉巴和下文的地名讓我們認出這片海。和修旁註另列一種古譯的描述。[1][2][3][4][5]"
+        },
+        {
+          "ref": "47:9",
+          "question": "有幾條河？",
+          "phrases": [
+            "**這些河水**所到的任何地方",
+            "**這兩條河**所到之處",
+            "**這河**流過的地方"
+          ],
+          "explanation": "和修保留句首名詞的雙數。中標沒有指定數目，新譯讀成一條，跟這節末句的單數相合。這個落差值得保留。[1][2][3][4]"
+        },
+        {
+          "ref": "47:22",
+          "question": "外人在甚麼事上跟本地人相同？",
+          "phrases": [
+            "與你們一同在以色列各支派中**抽籤**分得繼業",
+            "在以色列支派中與你們**同得地業**",
+            "與你們一起**抽籤**分地為業"
+          ],
+          "explanation": "和修把抽籤放在本節開頭，末句強調分得的結果。另兩譯在結尾讓人再看一次，誰跟誰一起參與分配。[1][2][3][4]"
+        }
+      ],
+      "passage": "以西結書 47",
+      "focus": [
+        "47:3",
+        "47:8",
+        "47:9",
+        "47:22"
+      ],
+      "images": [
+        [
+          "ezekiel-961-254294.jpg",
+          "灰綠釉魚形小瓶，魚背上有瓶口，尾鰭向外展開。",
+          "魚形油瓶｜東希臘，主前六世紀",
+          "The Met · 41.162.122 · Rogers Fund, 1941 · CC0",
+          "https://www.metmuseum.org/art/collection/search/254294",
+          "把瓶口遮起來，看還認得出甚麼。館方把這條魚辨作埃及尼羅河的魚種。第 10 節先說各從其類，再用大海比喻魚的眾多。這隻小瓶只幫我們細看一種魚的形狀，不能證明死海當時有這種魚。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 290,
+      "themes": [
+        "醫治和供應",
+        "寄居與地業"
+      ],
+      "history": [
+        "亞拉巴、曬網和鹽地。"
+      ],
+      "arguments": [
+        "四次丈量",
+        "兩岸維生",
+        "外人在本支派得地。"
+      ],
+      "connections": [
+        "利 19、民 34、亞 14、啟 22，待 48。"
+      ],
+      "debates": [
+        "47:9 雙數，外人得地與 44 章聖所。"
+      ],
+      "applications": [
+        "搬遷、安頓與新鄰居。"
+      ],
+      "studyFocus": "47:9–12、21–23，三處中間與那裏。",
+      "meditation": "河岸與分地。",
+      "faith": "生命從神而來，地業是領受的恩賜。",
+      "range": "47"
+    },
+    "10948": {
+      "id": 10948,
+      "book": "以西結書",
+      "day": 962,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הַתְּרוּמָה",
+          "hattərûmāh",
+          "劃出來獻上的一份",
+          "結 48:8",
+          "名詞 תְּרוּמָה 帶定冠詞，接着有「你們要獻上」的動詞。讀者剛看過一份一份領受的地，這裏就讀到自己要拿出來的一份。第 20 節再說這件事時，已經把城的用地算了進去。[1][2][4][10]"
+        ],
+        [
+          "חֹל",
+          "ḥōl",
+          "普通用途",
+          "結 48:15",
+          "名詞，這裏指有別於聖所用地的日常用途。新譯的「俗地」可以跟「聖區」對讀。這塊地不是因為沾染了污穢才叫俗地，後面列出的住屋與空地，就說明它為何而留。[2][3][4][11]"
+        ],
+        [
+          "הָעֹבֵד ／ יַעַבְדוּהוּ",
+          "hāʿōḇēḏ / yaʿaḇḏûhû",
+          "做工的／他們要耕種它",
+          "結 48:19",
+          "同一個 עבד，先是帶冠詞的 Qal 主動分詞單數，後是複數動詞，字尾指向所耕種的地。前半說到為城做工，後半說到在土地上勞作。第 18 節的一頓飯把兩樣工作接了起來。[1][2][3][4][5][12]"
+        ],
+        [
+          "שֵׁם ／ שָׁמָּה",
+          "šēm / šāmmāh",
+          "名字／在那裏",
+          "結 48:35",
+          "前一個是名詞，後一個是地方副詞。第 1 節以眾支派的名字起頭，第 31 節有各門所用的支派名字。到最後再讀到「城的名字」，耳朵聽見相近的音，卻已經從一個名字轉到一個地方。耶和華在那裏。[4][13][14]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 48",
+          "https://www.bible.com/zh-TW/bible/312/EZK.48.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 48",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.48.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 48",
+          "https://www.bible.com/zh-TW/bible/40/EZK.48.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以西結書 48，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 48:1–35，城與耕地、第 19 節兩讀及城名",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/48.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），48:1–35，利未、約瑟與神同住",
+          "https://www.thegospelcoalition.org/commentary/Ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cuneiform tablet: field survey，86.11.352，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/321976",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 321976，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321976",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תרומה，所獻的一份（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8641.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חל，日常用途，結 48:15（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2455.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עבד，服事和耕作，結 48:19（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5647.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שֵׁם，名字（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8034.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שָׁם，地方副詞，結 48:35（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8033.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 47，13–14 節，約瑟的兩份",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.47.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜創 48:5，兩個兒子",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.48.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜民 18:20–24，利未人的供應",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 40，2 節，彷彿一座城",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 43，4–7 節，住在百姓中間",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.43.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜啟 21:2–3、12–13、22，城門和殿",
+          "https://www.bible.com/zh-TW/bible/2625/REV.21.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "48:8",
+          "question": "沿猶大地界要留出甚麼？",
+          "phrases": [
+            "你們要獻上的**供地**",
+            "你們所當獻的**聖地**",
+            "你們所要獻出的**聖區**"
+          ],
+          "explanation": "中標從人拿出一份來說，和修與新譯讓人想到當中的聖所。第 20–22 節還要細分，方形的供地和王的地各有多大。[1][2][3][10]"
+        },
+        {
+          "ref": "48:15",
+          "question": "城的用地作何用途？",
+          "phrases": [
+            "是**公用**的",
+            "要作**公用**",
+            "要作**俗地**"
+          ],
+          "explanation": "「公用」帶出居民共享的面向，「俗地」保留跟聖地的分別。三譯下一句都提到人在這裏居住。[1][2][3][11]"
+        },
+        {
+          "ref": "48:19",
+          "question": "誰耕種城兩邊的地？",
+          "phrases": [
+            "在城裡**服事**的人",
+            "在城內**做工**的",
+            "城裡的**工人**"
+          ],
+          "explanation": "中標讀起來像為全城效力，和修和新譯讓人看見勞動。三譯都把後面的動作讀成耕種，服事這座城可以有很具體的樣子。[1][2][3][12]"
+        },
+        {
+          "ref": "48:35",
+          "question": "把城名讀出來，像聽見誰站在哪裏說話？",
+          "phrases": [
+            "耶和華**在這裡**",
+            "耶和華的**所在**",
+            "耶和華的**所在**"
+          ],
+          "explanation": "中標讓站在城裏的人說出一個完整的句子。後兩譯給這個地方起名。希伯來文末尾的副詞也可以直讀作「在那裏」，像遠方望見此城的人終於認出它來。[1][2][3][4][14]"
+        }
+      ],
+      "passage": "以西結書 48",
+      "focus": [
+        "48:8",
+        "48:15",
+        "48:19",
+        "48:35"
+      ],
+      "images": [
+        [
+          "ezekiel-962-321976.jpg",
+          "橫放的泥版上有幾排楔形文字，版面有一道斜斜的裂縫。",
+          "田地丈量泥版｜阿契美尼德時期，約主前 499 年",
+          "The Met · 86.11.352 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321976",
+          "這塊只有約 8.4 厘米寬的泥版記下田地的丈量。看看刻痕佔了多少地方，再留意先知在尺寸以外，還寫下了哪些人要靠土地吃飯。這是較晚的實物，不能據它復原異象的地圖。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 283,
+      "themes": [
+        "同住與城名",
+        "支派與供應"
+      ],
+      "history": [
+        "丈量土地、城郊農耕和利未供應。"
+      ],
+      "arguments": [
+        "七加五",
+        "城內外兩種餘地",
+        "十二門與城名。"
+      ],
+      "connections": [
+        "結 40、43、47，創 48、民 18、啟 21。"
+      ],
+      "debates": [
+        "48:8 單位、19 耕種或居住、35 在那裏。"
+      ],
+      "applications": [
+        "清晨的市場與每天的飯。"
+      ],
+      "studyFocus": "48:4–5、13–19、31–35，利未與約瑟。",
+      "meditation": "餘地的用途、做工的人和城名。",
+      "faith": "保留以西結殿城分別與啟示錄羔羊為殿。",
+      "range": "48"
     }
   },
   "canonical": {
