@@ -29,6 +29,11 @@ for(const l of items){
   assert(html.includes(esc(term)+'</bdi></div><h3><strong>'+esc(gloss)+'</strong></h3></div>'))
   assert(html.includes('<div class="sense"><i class="sound" dir="ltr">'+esc(sound)+'</i><small>'+esc(ref)+'</small></div>'))
  }
+ if(l.id===12){
+  const phrase=words.find(w=>w[0]==='לֹא מוֹת תְּמֻתוּן')
+  assert.equal(phrase[2],'你們決不會死','創 3:4 中文詞義要譯出蛇說的話')
+  assert(html.includes('<h3><strong>你們決不會死</strong></h3>'))
+ }
  if(l.id===11){
   const word=words.find(w=>w[0]==='זֹאת')
   assert.equal(word[2],'這一位')
