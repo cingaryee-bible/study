@@ -277896,6 +277896,383 @@
       "meditation": "1、49 節的傳揚和 47、50 節的記念。",
       "faith": "主耶穌承受大衛王位，不以卷末頌讚掩去受辱。",
       "range": "89"
+    },
+    "10974": {
+      "id": 10974,
+      "book": "詩篇",
+      "day": 985,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אוֹר זָרֻעַ",
+          "ʾôr zāruaʿ",
+          "光被撒下",
+          "詩 97:11",
+          "按馬所拉文本，第二個字是被動分詞，像種子被撒在田裏。和修的旁註也記下古譯等所見的另一讀法，光照耀起來。即使按撒播來讀，也可能着眼於光散佈開來，這行沒有說義人要等多久才得光照。[2][4][5][6][15]"
+        ],
+        [
+          "נְהָרוֹת יִמְחֲאוּ־כָף",
+          "nəhārôṯ yimḥăʾû kāp̄",
+          "願江河拍掌",
+          "詩 98:8",
+          "第一個字是複數，通常指江河。緊接着海的澎湃，有註釋理解為海中的水流。無論想起哪一處，拍掌這個人的動作，如今交給了奔流的水。下一行又把歡唱交給山。[4][7][11][12][14][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 97",
+          "https://www.bible.com/zh-TW/bible/312/PSA.97.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 97",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.97.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 97",
+          "https://www.bible.com/zh-TW/bible/40/PSA.97.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Psalm，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "希伯來文"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 97，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/psalms/97.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Psalm 97，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Psalm+97&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalm 97、98",
+          "https://www.thegospelcoalition.org/commentary/psalm-90-psalm-106/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Landscape with Riverbed and Mountains，30.49.7",
+          "https://www.metmuseum.org/art/collection/search/363013",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜30.49.7，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/363013",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "中文標準譯本｜詩篇 98",
+          "https://www.bible.com/zh-TW/bible/312/PSA.98.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 98",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.98.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 98",
+          "https://www.bible.com/zh-TW/bible/40/PSA.98.CNV",
+          "繁體經文"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 98，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/psalms/98.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，זרע，撒種（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/2232.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נהר，江河（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/5104.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 89:46–52",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.89.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 96:1、10–13",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.96.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 55:10–13",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.55.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "97:11",
+          "question": "光在做甚麼，還是有人在分發光？",
+          "phrases": [
+            "**撒播**光明是為了義人",
+            "**散播**亮光是為義人",
+            "有亮光**照耀**義人"
+          ],
+          "explanation": "標準譯本把撒播寫了兩次，讀者容易聽見光和喜樂互相呼應。原文下半句沒有再寫動詞。新譯本正文選了照耀，旁註也讓我們讀到散播。[1][2][3][4][6]"
+        },
+        {
+          "ref": "98:8",
+          "question": "掌聲從哪裏傳來？",
+          "phrases": [
+            "願**江河**拍掌",
+            "願**大水**拍掌",
+            "願**江河**拍手"
+          ],
+          "explanation": "和修讓上一節的海聲延續下去。標準譯本和新譯本讓我們沿着江河往內陸聽。三譯都把掌聲放在山的歡呼之前。[11][12][13][16]"
+        }
+      ],
+      "passage": "詩篇 97–98",
+      "focus": [
+        "97:11",
+        "98:8"
+      ],
+      "images": [
+        [
+          "psalms6-985-363013.jpg",
+          "兩邊山勢向中間收窄，河床上散落着石塊，背後還有一重重的山。",
+          "《河床與群山》｜英國畫家 Alexander Cozens，1770–1786 年間，灰黃淡彩",
+          "The Met · 30.49.7 · Harris Brisbane Dick Fund, 1930 · CC0",
+          "https://www.metmuseum.org/art/collection/search/363013",
+          "先沿河床看到遠處，再從山頭看回水邊。畫面靜止，詩 98:8 卻給這兩處各配了一種聲音。這是後世風景畫，沒有用來辨認詩中的地方。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 261,
+      "themes": [
+        "作王與公正",
+        "拯救",
+        "受造與歡呼"
+      ],
+      "history": [
+        "古代拜像及宮廷迎王的聲音"
+      ],
+      "arguments": [
+        "山熔化與山歡呼",
+        "惡人的手和主的右手"
+      ],
+      "connections": [
+        "詩 89、96",
+        "賽 55"
+      ],
+      "debates": [
+        "光被撒下和光照耀",
+        "江河及洋流"
+      ],
+      "applications": [
+        "手上的批核與款項"
+      ],
+      "studyFocus": "兩次在主面前，讀回 97:10 和 98:1。",
+      "meditation": "97:2、8、10 的判斷與 98:1–4 的受眾。",
+      "faith": "敬拜獨一主，沒有把審判等同於人的私怨。",
+      "range": "97、98"
+    },
+    "10975": {
+      "id": 10975,
+      "book": "詩篇",
+      "day": 986,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "קָדוֹשׁ הוּא",
+          "qāḏôš hûʾ",
+          "祂是聖潔的",
+          "詩 99:3、5",
+          "形容詞在前，後面用一個「祂」。第 9 節再唱這一句，先加「因為」，又把「祂」換成「耶和華我們的神」。開頭連大地也要在祂面前震動的那一位，人如今一同稱祂為自己的神。[2][4][7][16]"
+        ],
+        [
+          "דְּעוּ",
+          "dəʿû",
+          "你們要知道",
+          "詩 100:3",
+          "這是給眾人的命令。跟在它後面的話，起初講「祂」是神，轉眼就提到「我們」。知道神是誰，也包括承認我們怎樣屬於祂。[4][11][12][17]"
+        ],
+        [
+          "וְלוֹ אֲנַחְנוּ ／ וְלֹא אֲנַחְנוּ",
+          "wəlô ʾănaḥnû / wəlōʾ ʾănaḥnû",
+          "我們屬祂／並非我們自己",
+          "詩 100:3",
+          "這是同一處的兩個讀法。照馬所拉傳統提示讀出來，是「我們屬祂」。按寫下的輔音則可讀作「並非我們自己」，承接上句說造我們的是祂。二者聽起來很相近。下一句「祂的民」使前一讀法格外順暢。[4][14][15]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 99",
+          "https://www.bible.com/zh-TW/bible/312/PSA.99.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 99",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.99.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 99",
+          "https://www.bible.com/zh-TW/bible/40/PSA.99.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Psalm，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "希伯來文"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 99，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/psalms/99.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Psalm 99，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Psalm+99&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalm 99、100",
+          "https://www.thegospelcoalition.org/commentary/psalm-90-psalm-106/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Threshold pavement slab with a carpet design，X.153",
+          "https://www.metmuseum.org/art/collection/search/328745",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜X.153，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/328745",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "中文標準譯本｜詩篇 100",
+          "https://www.bible.com/zh-TW/bible/312/PSA.100.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 100",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.100.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 100",
+          "https://www.bible.com/zh-TW/bible/40/PSA.100.CNV",
+          "繁體經文"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 100，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/psalms/100.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Psalm 100，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Psalm+100&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קדוש，聖潔的（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/6918.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ידע，知道、認識（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/3045.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 95:6–11",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.95.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 56:3–8",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.56.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "99:8",
+          "question": "哪一件事留在句末？",
+          "phrases": [
+            "照著他們的行為**報應**他們",
+            "按他們所做的**報應**他們",
+            "你是一位**赦免**人的　神"
+          ],
+          "explanation": "和修與標準譯本先說赦免。新譯本以「雖然」提早交代報應，把赦免放到末了。原文把兩個分詞並列。順序有別，三譯都沒有因為其中一件事而抹去另一件。[1][2][3][4][6]"
+        },
+        {
+          "ref": "100:3",
+          "question": "造了我們的那位，今天和我們是甚麼關係？",
+          "phrases": [
+            "我們**屬於他**",
+            "也是**屬他的**",
+            "我們是**屬他的**"
+          ],
+          "explanation": "三譯正文都採誦讀的形式，標準譯本和新譯本的註記也列出「不是我們自己」。照正文念，下一個「他的」聽起來像為這種歸屬畫了一幅圖。[11][12][13][15]"
+        }
+      ],
+      "passage": "詩篇 99–100",
+      "focus": [
+        "99:8",
+        "100:3"
+      ],
+      "images": [
+        [
+          "psalms6-986-328745.jpg",
+          "長方形石板周邊有小花紋，兩格大圖案左右對稱，彷彿鋪了一張地氈。",
+          "刻有地氈花紋的門檻鋪石｜新亞述，約主前七世紀，石膏石，或來自尼尼微",
+          "The Met · X.153 · Museum Accession · CC0",
+          "https://www.metmuseum.org/art/collection/search/328745",
+          "跨過門檻，腳下的花紋也會告訴來客快到甚麼地方。這是亞述的例子，不能據此繪出耶路撒冷聖殿的地面。詩 100:4 只交代進門的人會說甚麼。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "聖潔與赦免",
+        "受造與歸屬",
+        "敬拜"
+      ],
+      "history": [
+        "古代宮殿門檻只借觀察入門"
+      ],
+      "arguments": [
+        "三次聖潔",
+        "他們到我們",
+        "進門與知道"
+      ],
+      "connections": [
+        "詩 95",
+        "賽 56"
+      ],
+      "debates": [
+        "詩 99:8 代詞及 100:3 書寫誦讀"
+      ],
+      "applications": [
+        "聚會通道與座位"
+      ],
+      "studyFocus": "聖潔的王如何接納需要赦免的人。",
+      "meditation": "99:8 的兩面及 100:3 羊群。",
+      "faith": "赦免不抹去公義，歸屬先於人的表現。",
+      "range": "99、100"
     }
   },
   "canonical": {

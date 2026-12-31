@@ -634,6 +634,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ clapcat:{name:"從節期的呼聲到普世的歡呼",ids:[10967,10968,30969,10971,10972,10973,10974,10975]},
  cradlecat:{name:"從安慰百姓到走出巴比倫",ids:[10950,10951,10952,10953,10954,10955,30956,10958]},
  watchcat:{name:"聽見警告以後",ids:[10897,10904,10905,10909,10913,10915,10936]},
  windowcat:{name:"在王宮裏事奉誰",ids:[10916,10917,10918,10919,10920,10921,10922]},
@@ -1919,7 +1920,17 @@ registerStudyExtras([
   "巢裏露出兩隻雛鳥，讓人看見一個家要安頓的下一代。幼鳥的數目、顏色和築巢材料是插畫想像。",
   [["中文標準譯本 · 詩 84","https://www.bible.com/zh-TW/bible/312/PSA.84.CSBT"],["和合本修訂版．神版 · 詩 84","https://www.bible.com/zh-TW/bible/2625/PSA.84.RCUV"],["新譯本 · 詩 84","https://www.bible.com/zh-TW/bible/40/PSA.84.CNV"],["OSHB · 詩 84:3，希伯來文第 4 節","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["BDB · צפור，雀鳥","https://biblehub.com/hebrew/6833.htm"],["BDB · דרור，燕子","https://biblehub.com/hebrew/1866.htm"],["BDB · קן，巢","https://biblehub.com/hebrew/7064.htm"],["A. F. Kirkpatrick · 詩 84:3–4，幼鳥與祭壇","https://biblehub.com/commentaries/cambridge/psalms/84.htm"],["The Met · 07.228.9","https://www.metmuseum.org/art/collection/search/544124"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.clapcat="奶油色虎斑重點色貓穿紫色短袍、斜繫藍綠披帶，仰頭歡唱，雙爪拍掌，腳旁有兩朵水花。"
+exhibits.psClaps=["psalms-hands.jpg","成對拍板｜埃及，約主前 1900–1640 年，河馬牙雕。留心掌形和伸出的手指，兩件相對可敲擊打拍。這是埃及的樂器，詩 98:8 寫的是水，沒有說人用這種拍板。","The Met · 22.1.143a, b · Rogers Fund and Edward S. Harkness Gift, 1922 · CC0","https://www.metmuseum.org/art/collection/search/546840"]
+registerStudyExtras([
+ ["clapcat","拍掌旅伴",[10967,10974,10975],"psClaps","詩篇 98:4–9","PSA/98","同一句號召，唱了兩次",
+  "先讀詩 98:4 的前半句，再讀詩 100:1。和修的「全地」和「普天下」，是兩個不同的地方嗎？",
+  "這兩處連用詞和先後次序都相同。הָרִיעוּ לַיהוָה כָּל־הָאָרֶץ（hārîʿû laYHWH kol-hāʾāreṣ），「全地啊，要向耶和華歡呼！」在詩 81:1，這個「要歡呼」向着雅各的神發出。到詩 98，海和地也有聲音，連奔流的水也拍起掌來。再唱一次同一句話，詩 100 接着就請全地進門。",
+  "讀詩 100:2–4，找出兩次邀請人進來的話。第一次走到誰的面前，第二次又走進哪些地方？",
+  "貓咪照着水的動作拍掌。水花和披帶是想像，身旁沒有添加樂器，讓人留意詩裏是誰在拍掌。",
+  [["中文標準譯本 · 詩 81","https://www.bible.com/zh-TW/bible/312/PSA.81.CSBT"],["和合本修訂版．神版 · 詩 81","https://www.bible.com/zh-TW/bible/2625/PSA.81.RCUV"],["新譯本 · 詩 81","https://www.bible.com/zh-TW/bible/40/PSA.81.CNV"],["中文標準譯本 · 詩 98","https://www.bible.com/zh-TW/bible/312/PSA.98.CSBT"],["和合本修訂版．神版 · 詩 98","https://www.bible.com/zh-TW/bible/2625/PSA.98.RCUV"],["新譯本 · 詩 98","https://www.bible.com/zh-TW/bible/40/PSA.98.CNV"],["中文標準譯本 · 詩 100","https://www.bible.com/zh-TW/bible/312/PSA.100.CSBT"],["和合本修訂版．神版 · 詩 100","https://www.bible.com/zh-TW/bible/2625/PSA.100.RCUV"],["新譯本 · 詩 100","https://www.bible.com/zh-TW/bible/40/PSA.100.CNV"],["OSHB · 詩 81:1、98:4、8、100:1","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["BDB · רוע，發出歡呼","https://biblehub.com/hebrew/7321.htm"],["Kirkpatrick · 詩 98:4–9，全地與拍掌","https://biblehub.com/commentaries/cambridge/psalms/98.htm"],["Kirkpatrick · 詩 100:1，重現詩 98:4","https://biblehub.com/commentaries/cambridge/psalms/100.htm"],["The Met · 22.1.143a, b","https://www.metmuseum.org/art/collection/search/546840"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -1991,6 +2002,7 @@ function knowledge(i,j=0,present=modal){
   watchcat:["以西結書 33:1–9","EZK/33"],
   reedline:["以西結書 47:3–5","EZK/47"],
   cradlecat:["以賽亞書 46:3–4","ISA/46"],
+  clapcat:["詩篇 100:1–4","PSA/100"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2074,6 +2086,7 @@ function trailCompanion(l){
  if(l.book==='但以理書'&&got(companionIds.windowcat))return companionIds.windowcat
  if(l.book==='以西結書'&&got(companionIds.watchcat))return companionIds.watchcat
  if(l.book==='以賽亞書'&&l.segment===63&&got(companionIds.cradlecat))return companionIds.cradlecat
+ if(l.book==='詩篇'&&l.segment===64&&got(companionIds.clapcat))return companionIds.clapcat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
