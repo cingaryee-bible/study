@@ -280716,6 +280716,523 @@
       "meditation": "從 1、9、12 節明辨動作和感受。",
       "faith": "不以喜樂作為忠心服侍的唯一記號。",
       "range": "3"
+    },
+    "10992": {
+      "id": 10992,
+      "book": "以斯拉記",
+      "day": 1001,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מְרַפִּים יְדֵי עַם יְהוּדָה",
+          "mərappîm yəḏê ʿam yəhûḏâ",
+          "使猶大百姓的手發軟",
+          "拉 4:4",
+          "希伯來文以複數分詞描寫當地人做的事。第 1 章，四圍的人送來物資，使別人的手有力。這裏也有一群鄰近的人，這一次卻叫人的手軟下來。第 5 節把阻力拉長到兩位王在位的年間。[2][4][7][10]"
+        ],
+        [
+          "מְלַח הֵיכְלָא מְלַחְנָא",
+          "məlaḥ hêḵəlāʾ məlaḥnāʾ",
+          "我們吃了宮廷的鹽",
+          "拉 4:14",
+          "亞蘭文先放「宮廷的鹽」，再用一個與鹽同根的動詞，詞尾表明「我們」。寫信的人拿吃誰家的鹽來表示自己受誰供養、為誰效力。他們為自己的忠誠作證，隨即促請王查閱往事。[1][2][3][4][5][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記 4",
+          "https://www.bible.com/zh-TW/bible/312/EZR.4.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 4",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.4.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 4",
+          "https://www.bible.com/zh-TW/bible/40/EZR.4.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 拉 4:2 的書寫與誦讀，4:4、8、14、21、24，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 4，第 2、7–8、14、21、24 節，讀法與編排難題",
+          "https://biblehub.com/commentaries/cambridge/ezra/4.htm",
+          "研經註釋"
+        ],
+        [
+          "Russell Meek｜Ezra（The Gospel Coalition Bible Commentary），4:1–24，河西及波斯王的次序",
+          "https://www.thegospelcoalition.org/commentary/ezra/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רפה，使手發軟（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7503.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，亞蘭文 מלח，鹽（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4416.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜拉 3:13",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 1:3–6",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "USCCB｜The Book of Ezra，導論、回憶錄及波斯王年表",
+          "https://bible.usccb.org/bible/ezra/0",
+          "研究導讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 2:1–8",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Porte de Damas, Intérieur，2005.100.373.147，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/287038",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 287038，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/287038",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "4:21",
+          "question": "王給這道禁令留下甚麼餘地？",
+          "phrases": [
+            "**我若不下令**，這城就不可重建",
+            "**等到**我再降旨",
+            "**等候**我的諭令"
+          ],
+          "explanation": "標準譯本把條件放在句首，和修和新譯本把等候留到句末。三譯都保留了王日後可以另有命令的可能，信裏沒有答應一定會批准。[1][2][3][4]"
+        },
+        {
+          "ref": "4:24",
+          "question": "這裏的「直到」由誰的年號決定？",
+          "phrases": [
+            "一直停工到波斯王**大流士**執政的第二年",
+            "直停到波斯王**大流士**第二年",
+            "直到波斯王**大利烏**在位的第二年"
+          ],
+          "explanation": "新譯本的「大利烏」就是和修的「大流士」。往前找這個王名，第 5 節已經說到他。這一回我們遇到的是神殿的工程。[1][2][3][5]"
+        }
+      ],
+      "passage": "以斯拉記 4",
+      "focus": [
+        "4:21",
+        "4:24"
+      ],
+      "images": [
+        [
+          "ezra-1001-287038.jpg",
+          "兩邊高聳的石牆夾着一座拱形城門，門前有一段坡路。",
+          "耶路撒冷大馬士革門內側｜奧古斯特・薩爾茲曼，1854 年，紙底片鹽紙相片",
+          "The Met · 2005.100.373.147 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/287038",
+          "從城裏看門和牆，甚麼人能進出，跟整座城都有關。奏文把築牆和管治連在一起。相中城門遠晚於波斯時期，不能作為當年工程進度的證據。[13][14][15]"
+        ]
+      ],
+      "devotionalLength": 260,
+      "themes": [
+        "歸回的阻力",
+        "權力與見證"
+      ],
+      "history": [
+        "波斯王序、河西及亞蘭文奏文"
+      ],
+      "arguments": [
+        "使手發軟",
+        "建城控告",
+        "重返建殿"
+      ],
+      "connections": [
+        "拉 1 與 3",
+        "尼 2"
+      ],
+      "debates": [
+        "4:2 讀法",
+        "4:24 編排意圖"
+      ],
+      "applications": [
+        "寫信陳述與預測"
+      ],
+      "studyFocus": "4:24 如何接回 4:5，王名和工程的雙重證據。",
+      "meditation": "奏文和強制停工。",
+      "faith": "不把這一次拒絕合作變成排斥所有外人的命令。",
+      "range": "4"
+    },
+    "10993": {
+      "id": 10993,
+      "book": "以斯拉記",
+      "day": 1002,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אֲמַרְנָא",
+          "ʾămarnāʾ",
+          "我們說了",
+          "拉 5:4",
+          "馬所拉文本的亞蘭文動詞用第一人稱複數。若沿用這個人稱，像和修那樣讀成工地上的人回答，敘事就忽然有了一個「我們」。標準譯本的旁註還保留另一條線索，請看下方對讀。[1][2][3][4][5][7]"
+        ],
+        [
+          "עַבְדוֹהִי",
+          "ʿaḇḏôhî",
+          "祂的僕人們",
+          "拉 5:11",
+          "亞蘭文名詞是複數，後面帶單數第三人稱「祂的」。接下去說明所指的那一位是天和地的神。一群人應官員之問，先說明自己一同服事誰，才提到哪位王下過命令。[2][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記 5",
+          "https://www.bible.com/zh-TW/bible/312/EZR.5.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 5",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.5.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 5",
+          "https://www.bible.com/zh-TW/bible/40/EZR.5.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 拉 5:4–5、8、11–12 亞蘭文，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 5，4–5、8、11–16 節，人稱、進度和設巴薩",
+          "https://biblehub.com/commentaries/cambridge/ezra/5.htm",
+          "研經註釋"
+        ],
+        [
+          "Russell Meek｜Ezra（The Gospel Coalition Bible Commentary），5:1–17，調查期間的看顧與工程",
+          "https://www.thegospelcoalition.org/commentary/ezra/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，亞蘭文 אמר，說（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/560.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，亞蘭文 עבד，僕人（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5649.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜該 1:1–4、12–15",
+          "https://www.bible.com/zh-TW/bible/2625/HAG.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 1:1",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 4:11–24",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 1:7–11",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 3:8–10",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 1，8 節，設巴薩與所羅巴伯",
+          "https://biblehub.com/commentaries/cambridge/ezra/1.htm",
+          "研經註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Scribe's Palette，12.181.203，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/554341",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 554341，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/554341",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "5:4",
+          "question": "是官員追問，還是工人回答？",
+          "phrases": [
+            "又**問**他們",
+            "於是**我們告訴**他們",
+            "**他們又**這樣問"
+          ],
+          "explanation": "標準譯本註明依據七十士譯本等，讓官員接着發問，新譯本讀來也是這個方向。第 9、10 節確實有兩條問題。和修保留亞蘭文的「我們」，讀成有人告知名字。現有的奏文沒有逐個抄出那些名字。[1][2][3][4][5]"
+        },
+        {
+          "ref": "5:8",
+          "question": "官員怎樣形容工作的進度？",
+          "phrases": [
+            "這工作得到**認真**執行",
+            "這項工程進行**迅速**",
+            "進行得**審慎而迅速**"
+          ],
+          "explanation": "這裏的副詞可使人想到勤勉、趕緊辦理。標準譯本凸顯辦事態度，和修着重速度，新譯本兩者兼顧。三譯都把這項正面的觀察放在官員的報告裏。[1][2][3][5]"
+        }
+      ],
+      "passage": "以斯拉記 5",
+      "focus": [
+        "5:4",
+        "5:8"
+      ],
+      "images": [
+        [
+          "ezra-1002-554341.jpg",
+          "狹長木板一端有深色凹位，旁邊有一道長槽。",
+          "書吏調色板｜埃及底比斯，約主前 1550–1300 年，木與墨",
+          "The Met · 12.181.203 · Rogers Fund, 1912 · CC0",
+          "https://www.metmuseum.org/art/collection/search/554341",
+          "看着放墨的凹位，想想把別人的話記在自己信中，需要在哪裏讓讀者知道換了人。這是遠早於波斯時代的埃及書寫用具，無法知道總督的信由誰執筆。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 266,
+      "themes": [
+        "神的看顧",
+        "誠實作證"
+      ],
+      "history": [
+        "河西總督調查、奏文與書寫"
+      ],
+      "arguments": [
+        "官員所見與長老自述",
+        "神的眼目",
+        "兩處手"
+      ],
+      "connections": [
+        "拉 1、3、4",
+        "該 1",
+        "亞 1"
+      ],
+      "debates": [
+        "5:4 我們或他們",
+        "設巴薩與所羅巴伯"
+      ],
+      "applications": [
+        "交代工作亦承擔差錯"
+      ],
+      "studyFocus": "5:5、8、12，眼目與手。",
+      "meditation": "第 5、8、11–13 節即可回應。",
+      "faith": "神的看顧不等於沒有查問。",
+      "range": "5"
+    },
+    "10994": {
+      "id": 10994,
+      "book": "以斯拉記",
+      "day": 1003,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שְׁבֻקוּ",
+          "šəḇuqû",
+          "你們要放手",
+          "拉 6:7",
+          "這個亞蘭文命令用複數，要官員別干涉這項工程，讓它繼續。第 8 節另有吩咐，供應費用。兩句放在一起，才明白退開也可以是一種稱職的協助。[1][2][3][4][7]"
+        ],
+        [
+          "וְכֹל הַנִּבְדָּל",
+          "wəḵōl hanniḇdāl",
+          "以及每一個分別出來的人",
+          "拉 6:21",
+          "希伯來文用單數分詞，和「每一個」配合。接着讀，取決於他們離開甚麼，也取決於他們歸向誰。後面的「為要尋求」給這個分別加上了方向。[2][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記 6",
+          "https://www.bible.com/zh-TW/bible/312/EZR.6.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 6",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.6.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 6",
+          "https://www.bible.com/zh-TW/bible/40/EZR.6.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 拉 6:1–18 亞蘭文及 19–22 希伯來文，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 6，2、7、14–15、19–22 節，記錄、年序與筵席",
+          "https://biblehub.com/commentaries/cambridge/ezra/6.htm",
+          "研經註釋"
+        ],
+        [
+          "Russell Meek｜Ezra（The Gospel Coalition Bible Commentary），6:1–22，供應、完工日期和兩個王名",
+          "https://www.thegospelcoalition.org/commentary/ezra/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，亞蘭文 שבק，容許、不加干預（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7662.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בדל，分別出來（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/914.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜拉 5:17",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 1:1–8",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 7:15–24、27",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 12:43–49",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，亞蘭文 טעם，命令及拉 6:14 的兩種讀音（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2942.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜該 1:1–4",
+          "https://www.bible.com/zh-TW/bible/2625/HAG.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model of Papyrus Roll，30.8.33，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/544837",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544837，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544837",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "6:14",
+          "question": "哪兩種命令被放在一起？",
+          "phrases": [
+            "神的命令……亞達薛西的**命令**",
+            "神的命令……亞達薛西的**諭旨**",
+            "神的命令……亞達薛西的**命令**"
+          ],
+          "explanation": "到了下半句，和修把君王所發的稱為「諭旨」，標準譯本和新譯本仍用「命令」。亞蘭文同一個名詞在這裏兩次的元音有別。這句在概括建殿所依據的命令，不能只憑讀音的差別判定哪一紙公文有神聖權威。[1][2][3][4][13]"
+        },
+        {
+          "ref": "6:21",
+          "question": "這一羣人跟歸回者有甚麼關係？",
+          "phrases": [
+            "也有**歸附以色列的當地人**",
+            "並所有**歸附他們**",
+            "和所有**脫離當地民族的污穢**的人"
+          ],
+          "explanation": "標準譯本直接指出當地人，和修說明歸附，新譯本把注意力放在脫離污穢。原句沒有列出第二群人的族譜。要知道他們為何在場，還要讀下去，看他們一同尋求誰。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以斯拉記 6",
+      "focus": [
+        "6:14",
+        "6:21"
+      ],
+      "images": [
+        [
+          "ezra-1003-544837.jpg",
+          "藍色細長的卷狀模型，兩端平齊，放在淺色背景上。",
+          "紙莎草卷模型｜埃及帝王谷，約主前 1396–1386 年，石英釉陶",
+          "The Met · 30.8.33 · Theodore M. Davis Collection, Bequest of Theodore M. Davis, 1915 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544837",
+          "這是一個微型模型，讓我們認識收捲起來的外形。第 2 節只說找到一卷，無法據這件埃及隨葬品判定亞馬他所藏的材料和大小。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 261,
+      "themes": [
+        "重建與敬拜",
+        "逾越節與歸屬"
+      ],
+      "history": [
+        "王室檔案、供應與獻殿日期"
+      ],
+      "arguments": [
+        "兩個原處",
+        "王令與先知",
+        "十二支派與赴席者"
+      ],
+      "connections": [
+        "拉 1、5、7",
+        "出 12",
+        "該 1"
+      ],
+      "debates": [
+        "亞達薛西、亞述王",
+        "6:21 參席者兩解"
+      ],
+      "applications": [
+        "謝飯記念不同來路的會眾"
+      ],
+      "studyFocus": "第 16–22 節從完整數字到在場的人。",
+      "meditation": "十二、第二群人和兩次歡喜。",
+      "faith": "區分帝王刑罰和敬拜，勿以族裔代替尋求神。",
+      "range": "6"
     }
   },
   "canonical": {

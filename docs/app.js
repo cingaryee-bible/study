@@ -635,6 +635,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ basincat:{name:"從詔令到獻殿",ids:[10988,10989,10990,10991,10992,10993,10994]},
  clapcat:{name:"從節期的呼聲到普世的歡呼",ids:[10967,10968,30969,10971,10972,10973,10974,10975]},
  cradlecat:{name:"從安慰百姓到走出巴比倫",ids:[10950,10951,10952,10953,10954,10955,30956,10958]},
  watchcat:{name:"聽見警告以後",ids:[10897,10904,10905,10909,10913,10915,10936]},
@@ -1941,7 +1942,17 @@ registerStudyExtras([
   "插畫把凳面畫低，配上一圈青色木條。高度和花紋屬於想像。詩句沒有為我們留下家具圖樣。",
   [["中文標準譯本 · 賽 66","https://www.bible.com/zh-TW/bible/312/ISA.66.CSBT"],["和合本修訂版．神版 · 賽 66","https://www.bible.com/zh-TW/bible/2625/ISA.66.RCUV"],["新譯本 · 賽 66","https://www.bible.com/zh-TW/bible/40/ISA.66.CNV"],["OSHB · 賽 66:1–2、20","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · הֲדֹם，腳凳","https://biblehub.com/hebrew/1916.htm"],["J. Skinner · 賽 66:1–2，天地與殿宇","https://biblehub.com/commentaries/cambridge/isaiah/66.htm"],["The Met · 12.182.57","https://www.metmuseum.org/art/collection/search/544253"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.basincat="黑白燕尾服貓穿金邊藍綠外衣，兩隻白爪一起向前捧出一隻銀碗。"
+exhibits.ezraTransfer=["ezra-silver-bowl.jpg","放射紋銀碗｜阿契美尼德時期，約主前五至四世紀。從中央沿着一條紋路看到碗沿，想想點收時可以怎樣辨別不同的器物。這件銀器沒有證據屬於耶路撒冷的殿。","The Met · 55.122.1 · Gift of The Kevorkian Foundation, 1955 · CC0","https://www.metmuseum.org/art/collection/search/324437"]
+registerStudyExtras([
+ ["basincat","交收旅伴",[10989,10994],"ezraTransfer","以斯拉記 1:7–11","EZR/1","數完了，還要放在哪裏？",
+  "第 1 章點名誰收下器皿？到第 6 章的檔案裏，你還找得到這個人名嗎？",
+  "第 1 章寫下米提利達和設巴薩的名字。וַיִּסְפְּרֵם（wayyispərēm）是「他數了它們」，一個詞就把經手的人和一批器皿連起來。第 6 章的亞蘭文檔案把焦點落在地方。第 3 節的 אֲתַר（ʾăṯar）是獻祭的地方，到第 5 節同一個字再出現，說明器皿也有自己的位置。",
+  "重讀 6:3–5。把殿的尺寸、經費和器皿各圈一次。若只留下建築的尺寸，還能知道歸還器皿的用意嗎？",
+  "雙爪捧起銀器，提醒人交收的動作。衣襟金邊、碗沿和貓咪的毛色都是插畫設計，沒有據此還原司庫的服飾。",
+  [["中文標準譯本 · 拉 1","https://www.bible.com/zh-TW/bible/312/EZR.1.CSBT"],["和合本修訂版．神版 · 拉 1","https://www.bible.com/zh-TW/bible/2625/EZR.1.RCUV"],["新譯本 · 拉 1","https://www.bible.com/zh-TW/bible/40/EZR.1.CNV"],["中文標準譯本 · 拉 6","https://www.bible.com/zh-TW/bible/312/EZR.6.CSBT"],["和合本修訂版．神版 · 拉 6","https://www.bible.com/zh-TW/bible/2625/EZR.6.RCUV"],["新譯本 · 拉 6","https://www.bible.com/zh-TW/bible/40/EZR.6.CNV"],["OSHB · 拉 1:7–11 希伯來文、6:3–5 亞蘭文","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml"],["BDB · ספר，數點","https://biblehub.com/hebrew/5608.htm"],["BDB · אֲתַר，地方，亞蘭文","https://biblehub.com/hebrew/870.htm"],["H. E. Ryle · 拉 1:8，司庫與設巴薩","https://biblehub.com/commentaries/cambridge/ezra/1.htm"],["H. E. Ryle · 拉 6:5，器皿的去處","https://biblehub.com/commentaries/cambridge/ezra/6.htm"],["The Met · 55.122.1","https://www.metmuseum.org/art/collection/search/324437"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2015,6 +2026,7 @@ function knowledge(i,j=0,present=modal){
   cradlecat:["以賽亞書 46:3–4","ISA/46"],
   clapcat:["詩篇 100:1–4","PSA/100"],
   earthstool:["以賽亞書 66:18–21","ISA/66"],
+  basincat:["以斯拉記 6:3–5","EZR/6"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2099,6 +2111,7 @@ function trailCompanion(l){
  if(l.book==='以西結書'&&got(companionIds.watchcat))return companionIds.watchcat
  if(l.book==='以賽亞書'&&l.segment===63&&got(companionIds.cradlecat))return companionIds.cradlecat
  if(l.book==='詩篇'&&l.segment===64&&got(companionIds.clapcat))return companionIds.clapcat
+ if(l.book==='以斯拉記'&&l.segment===66&&got(companionIds.basincat))return companionIds.basincat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
