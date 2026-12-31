@@ -6,7 +6,7 @@ const ctx=vm.createContext({document:node,window:node,location,history:{pushStat
  localStorage:{getItem(){return '{"positions":{"1":550,"10029":2000}}'},setItem(k,v){this.raw=v}},
  innerHeight:800,scrollY:1000,scrollTo(x,y){ctx.scrollY=y},requestAnimationFrame:fn=>fn(),
  sessionStorage:{getItem(){return JSON.stringify({hash:location.hash,y:890,open:[2]})},removeItem(){}},
- console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum','chronicles2','zephaniah','habakkuk','jeremiah','psalms6','lamentations','obadiah','ezekiel'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
+ console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum','chronicles2','zephaniah','habakkuk','jeremiah','psalms6','lamentations','obadiah','ezekiel','daniel'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
@@ -45,7 +45,7 @@ for(const d of all.slice(155,256)){
 assert(got(bookId('出埃及記'))&&got(bookId('希伯來書')))
 assert(!got(bookId('利未記'))&&!got(bookId('詩篇')))
 assert(deep(all[254]))
-assert.equal(bookLists.length,41)
+assert.equal(bookLists.length,42)
 assert.equal(legLists.length,52)
 assert.equal(rewards[102][0],'曠野旅伴')
 assert.equal(legId(16),110)
@@ -82,7 +82,7 @@ for(const d of all.slice(256,370)){
 assert.equal(pictures.size,111)
 for(const b of ['利未記','民數記','申命記','約書亞記'])assert(got(bookId(b)))
 assert(got(118)&&!got(bookId('詩篇')))
-assert(deep(all[365])&&deep(all[544])&&deep(all[635])&&deep(all[744])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&!deep(all[929]))
+assert(deep(all[365])&&deep(all[544])&&deep(all[635])&&deep(all[744])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&deep(all[929])&&!deep(all[962]))
 legPage(24);offline()
 assert(validate(JSON.parse(JSON.stringify(state))).prizes.includes(118))
 console.log('PASS: 215 studies from Exodus, 36 offline packs, 52 journey stamps, linked sources, day 745 introduction and scroll')

@@ -266328,6 +266328,196 @@
       "meditation": "所愛與嘆息，留空間哀傷。",
       "faith": "喪妻之痛不能被工具化，預兆不作哀悼規範。",
       "range": "24"
+    },
+    "10916": {
+      "id": 10916,
+      "book": "但以理書",
+      "day": 930,
+      "kind": "書卷導論",
+      "revision": 2,
+      "words": [
+        [
+          "לַעֲמֹד … יַעַמְדוּ",
+          "laʿămōḏ … yaʿamḏû",
+          "站立，侍立",
+          "但 1:4–5",
+          "第一處是介詞接希伯來動詞 עמד 的基本式不定詞，說的是入選的能力。第二處變成複數，有將來的意味。前一句說在王宮裏，下一句說在王面前。原來，要在王面前站得住，才是這幾年學習的目標。讀下去，再看看還有誰站在誰面前。[2][5][21][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "和合本修訂版・神版｜結 24:1–2、25–27，圍城與報信",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 1",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Richard W. Nysse，Michael J. Chan 修訂｜Enter the Bible，Introductory Issues in Daniel，Exilic author、Extended “authorship”、Hebrew/Aramaic、Exile and future suffering",
+          "https://enterthebible.org/courses/daniel/lessons/introductory-issues-in-daniel/",
+          "研究導讀"
+        ],
+        [
+          "Mitchell L. Chase｜Daniel（The Gospel Coalition Bible Commentary），Invitation to Daniel，先知、年代與兩種結構",
+          "https://www.thegospelcoalition.org/commentary/daniel/",
+          "福音派註釋"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC，但 1:4–7、2:4、7:28–8:1，原文、詞形與語言交接",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דניאל，名字（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1840.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 7",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜結 25:1–3，亞捫人的話",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 10",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Amy C. Merrill Willis｜Bible Odyssey，Daniel，異象、成書時期與「末了」的意義",
+          "https://www.bibleodyssey.org/articles/daniel/",
+          "聖經研究"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Daniel 1:3–7，入宮、侍立與學習",
+          "https://biblehub.com/commentaries/cambridge/daniel/1.htm",
+          "學術註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cuneiform tablet: adoption declaration, Egibi archive，79.7.4，館藏資料、照片與年代",
+          "https://www.metmuseum.org/art/collection/search/321527",
+          "館藏原頁"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 5",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 6",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 8",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 12",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 2",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜但以理書 11",
+          "https://www.bible.com/zh-TW/bible/2625/DAN.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "The Met Collection API｜Object 321527，公有領域與影像記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321527",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עמד，站立與侍立（頁中 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5975.htm",
+          "原文詞典"
+        ],
+        [
+          "中文標準譯本｜但以理書 1",
+          "https://www.bible.com/zh-TW/bible/312/DAN.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜但以理書 1",
+          "https://www.bible.com/zh-TW/bible/40/DAN.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 29:4–7",
+          "https://www.bible.com/zh-TW/bible/2625/JER.29.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:4",
+          "question": "王要他們有甚麼能力？",
+          "phrases": [
+            "在王宮中**侍立**",
+            "在王宮**侍立**",
+            "在王宮裡**工作**"
+          ],
+          "explanation": "中標和和修讓我們看見人的姿勢，新譯把職務說出來。接下去第 5 節，新譯也用「侍立」。三譯都把讀者帶到王面前，等候他們學成的那一天。[22][2][23][5]"
+        }
+      ],
+      "passage": "但以理書導論，試讀 但以理書 1:1–7、但以理書 2:1–4、但以理書 7:1–3、15–16、但以理書 10:1–3、但以理書 12:1–4",
+      "focus": [
+        "1:4"
+      ],
+      "images": [
+        [
+          "daniel-tablet.jpg",
+          "灰色泥版上有一行行深淺不一的楔形印痕，右邊有缺口。",
+          "埃吉比家族檔案的收養聲明｜新巴比倫時期，約主前 546 年，泥版",
+          "The Met · 79.7.4 · Purchase, 1879 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321527",
+          "先看一行有多少筆畫，再看各行怎樣分開。這件文物讓我們看看當時書寫的一種方式。它沒有記載四人的學習，也不能用來判斷王宮如何替少年起名。[12][19][20]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "被擄與名字",
+        "站立與明白",
+        "啟示"
+      ],
+      "history": [
+        "新巴比倫文書與宮廷教育，前二世紀迫害。"
+      ],
+      "arguments": [
+        "兩組名字留下人的身分。",
+        "敘事與語言在不同位置轉換。"
+      ],
+      "connections": [
+        "結 24–25、耶 29、但 1、2、7、10–12。"
+      ],
+      "debates": [
+        "六世紀傳統與延展作者說，11 章末待 941。"
+      ],
+      "applications": [
+        "職銜以外的一個名字。"
+      ],
+      "studyFocus": "1:4–5 站在哪裏，向着誰？",
+      "meditation": "選一條主線，試讀自選。",
+      "faith": "討論形成過程不排除神啟示未來。",
+      "range": "全卷"
     }
   },
   "canonical": {
