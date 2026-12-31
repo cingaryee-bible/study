@@ -264567,6 +264567,649 @@
       "meditation": "棄嬰蒙顧、妹妹的手和接納。",
       "faith": "城市比喻不授權家暴，受害人可以離開危險及求助。",
       "range": "16"
+    },
+    "10908": {
+      "id": 10908,
+      "book": "以西結書",
+      "day": 922,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "חִידָה",
+          "ḥîḏâ",
+          "謎語",
+          "結 17:2",
+          "前面是同根的命令式 חוּד，接着「設比喻」又是一對同根的動詞和名詞。先知受命把一件事藏在故事裏，等聽眾來解。到第 12 節，神親口問他們懂了沒有。[2][4][10]"
+        ],
+        [
+          "תִּצְלָח",
+          "tiṣlaḥ",
+          "它會發旺嗎",
+          "結 17:9",
+          "צלח 的 Qal 未完成式，第三人稱陰性單數，指葡萄樹。第 15 節換成陽性單數，加上疑問詞首，問那位王能否成功。同一動詞，提醒讀者把兩個問題放在一起。[4][6][11]"
+        ],
+        [
+          "נָתַן יָדוֹ",
+          "nāṯan yāḏô",
+          "他交出自己的手",
+          "結 17:18",
+          "動詞本義是給，手字帶有「他的」這個詞尾。上下文都是立約起誓的事，這個動作有表示臣服、作出承諾的意思。和修把手的動作放到旁註裏。[2][4][12]"
+        ],
+        [
+          "בְרִיתִי",
+          "ḇərîṯî",
+          "我的約",
+          "結 17:19",
+          "名詞末尾表明約屬於說話的「我」。回看第 13 節，讀者明明看見巴比倫王與王室一員立約。現在得重新想，這約也牽涉到誰。[2][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 17",
+          "https://www.bible.com/zh-TW/bible/312/EZK.17.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 17",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 17",
+          "https://www.bible.com/zh-TW/bible/40/EZK.17.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 17，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 17:1–24，栽種、藩屬與大衛家",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/17.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），17:1–24，兩鷹、誓言及神的栽種",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Horse bit with attached cheekpieces，48.98.19，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/324042",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 324042，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/324042",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חידה，謎語（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2420.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צלח，茂盛、成功（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6743.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יד，手（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3027.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ברית，盟約（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1285.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜王下 24:10–20，約雅斤被擄和西底家登位",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜代下 36:11–13，指着神起誓",
+          "https://www.bible.com/zh-TW/bible/2625/2CH.36.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 12，12–14，撒網與被擄",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "17:9",
+          "question": "這棵樹還有前途嗎？",
+          "phrases": [
+            "它怎能**發旺**",
+            "這棵葡萄樹豈能**發旺**呢",
+            "這葡萄樹怎能**茂盛**呢"
+          ],
+          "explanation": "新譯的「茂盛」容易叫人想到眼前的枝葉。它明明已經長出枝子，問題是能否繼續這樣長下去。[1][2][3]"
+        },
+        {
+          "ref": "17:15",
+          "question": "換了主角，先知怎樣問？",
+          "phrases": [
+            "難道他能**成功**嗎",
+            "他豈能**亨通**呢",
+            "他能**亨通**嗎"
+          ],
+          "explanation": "這次事關一項決策能否成功。中譯換了字眼，原文卻保留了問葡萄樹時用的動詞。[1][2][3][11]"
+        },
+        {
+          "ref": "17:18",
+          "question": "他做過甚麼？",
+          "phrases": [
+            "已經**舉手臣服**",
+            "雖已**投降**",
+            "已**宣誓效忠**"
+          ],
+          "explanation": "三譯分別帶出可見的動作、臣服的處境和承諾的效力。原文字面只提到把手給出去，沒有交代手勢的細節。[1][2][3][12]"
+        },
+        {
+          "ref": "17:22",
+          "question": "誰來取嫩枝？",
+          "phrases": [
+            "我要**親自**",
+            "**我要**從香柏樹",
+            "**我要**從高大香柏樹"
+          ],
+          "explanation": "中標加重語氣。原文在取和栽兩個動詞後，都另有一個獨立的「我」。[1][2][3][4]"
+        }
+      ],
+      "passage": "以西結書 17",
+      "focus": [
+        "17:9",
+        "17:15",
+        "17:18",
+        "17:22"
+      ],
+      "images": [
+        [
+          "ezekiel-horse-bit.jpg",
+          "兩節青銅銜鐵在中央扣連，左右兩側各有一長條頰片和圓環。",
+          "連頰片的青銅馬銜｜伊朗，阿契美尼德時期，約主前六至四世紀",
+          "The Met · 48.98.19 · Rogers Fund, 1948 · CC0",
+          "https://www.metmuseum.org/art/collection/search/324042",
+          "讀到第 15 節的馬匹時，可以看看用來駕馭一匹馬的器具。這件較晚的波斯馬具只供參照。使者去埃及求馬，謎語裏那棵葡萄樹向鷹求的又是甚麼？[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 265,
+      "themes": [
+        "兩鷹",
+        "誓約",
+        "大衛家"
+      ],
+      "history": [
+        "主前 597 年約雅斤被擄，西底家另立。"
+      ],
+      "arguments": [
+        "原有的水和後來所求。",
+        "樹求鷹到鳥得蔭。"
+      ],
+      "connections": [
+        "王下 24、代下 36、結 12。"
+      ],
+      "debates": [
+        "誓言與強權、21 抄本、嫩枝與彌賽亞。"
+      ],
+      "applications": [
+        "記起對方已因承諾重排生活。"
+      ],
+      "studyFocus": "人的盟約何以成為神的約？",
+      "meditation": "伸手時牽涉到誰。",
+      "faith": "不把受制的立約浪漫化，保留彌賽亞盼望與經文未具名之別。",
+      "range": "17"
+    },
+    "10909": {
+      "id": 10909,
+      "book": "以西結書",
+      "day": 923,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הַמָּשָׁל",
+          "hammāšāl",
+          "這俗語",
+          "結 18:2",
+          "名詞帶冠詞。上一章同一名詞譯作「比喻」，神吩咐先知講給人猜。這一章說話的人換了，百姓用一句現成的話，給自己的遭遇下了結論。[2][4][10][17]"
+        ],
+        [
+          "הַנְּפָשׁוֹת",
+          "hannəp̄āšôṯ",
+          "眾人的性命",
+          "結 18:4",
+          "נפש 的複數。這一節用了這個名詞四次，先總說一切生命，接着分說父親、兒子的生命，最後落到那個犯罪的人身上。新譯全節乾脆用「人」來表達。[1][2][3][4][11]"
+        ],
+        [
+          "וַיִּרְאֶה",
+          "wayyirʾeh",
+          "他見了，他省察",
+          "結 18:14、28",
+          "ראה 的 Qal 敘事式，第三人稱陽性單數。第 14 節第二次說看見和第 28 節所用的詞形相同。一次看別人所做的事，一次看自己所走的路。[2][4][12]"
+        ],
+        [
+          "יִתָּכֵן",
+          "yittāḵēn",
+          "合乎公平",
+          "結 18:25",
+          "תכן 的 Niphal 未完成式。這個字有衡量的意思，在這裏用來評斷行事是否公允。百姓拿來量度神的那個字，神原樣拿回來，請他們量度自己的行為。[2][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 18",
+          "https://www.bible.com/zh-TW/bible/312/EZK.18.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 18",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 18",
+          "https://www.bible.com/zh-TW/bible/40/EZK.18.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 18，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 18:1–32，俗語、三代例證、抵押與生命",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/18.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），18:1–32，個人責任與轉向",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Loaf of Bread，36.3.79a, b，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/549046",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 549046，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/549046",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，משל，俗語、比喻（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4912.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נפש，生命、人（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5315.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ראה，看見（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7200.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תכן，衡量（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8505.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 31，29–30，酸葡萄",
+          "https://www.bible.com/zh-TW/bible/2625/JER.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜申 24:10–18，抵押、工資與父子",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 36，25–27，新心、新靈",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 17，1–2，設比喻",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 21，1–5，刀所及的義人和惡人",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "18:4",
+          "question": "父子共有甚麼身分？",
+          "phrases": [
+            "所有人的**性命**都是我的",
+            "所有的**生命**都是屬我的",
+            "所有的**人**都是屬我的"
+          ],
+          "explanation": "一個人連同他的性命屬於神。新譯容易讓人聽出，神現在正為兩個人分別說話。[1][2][3][11]"
+        },
+        {
+          "ref": "18:14",
+          "question": "看見便會跟着做嗎？",
+          "phrases": [
+            "看見了**就不**這樣做",
+            "他見了，**卻不**照樣去做",
+            "他**雖然**看見了"
+          ],
+          "explanation": "中標把先後寫得緊湊，和修、新譯讀出轉折。三譯都把「看見」說了兩遍。[1][2][3][4]"
+        },
+        {
+          "ref": "18:16",
+          "question": "他拿甚麼給人？",
+          "phrases": [
+            "給飢餓的人**食物**吃",
+            "把**食物**給飢餓的人吃",
+            "把**自己的食物**給飢餓的人"
+          ],
+          "explanation": "新譯譯出原文餅字上的所屬詞尾。他拒絕拿別人的東西，還願意分出自己的。[1][2][3][4]"
+        },
+        {
+          "ref": "18:28",
+          "question": "這次要看哪裏？",
+          "phrases": [
+            "他**思索**後",
+            "因為他**省察**",
+            "因為他**思量**了"
+          ],
+          "explanation": "和修的「省察」帶出方向，這次他要面對自己犯過的罪。第 14 節那個動詞在這裏又出現了。[1][2][3][12]"
+        },
+        {
+          "ref": "18:31",
+          "question": "新心怎樣來？",
+          "phrases": [
+            "為自己**獲得**",
+            "為自己**造**",
+            "為自己**造**"
+          ],
+          "explanation": "中標指向所得，另兩譯保留「做、造」的動作。原文把動詞寫成複數命令式，聽見呼喚的是整個以色列家。[1][2][3][4]"
+        }
+      ],
+      "passage": "以西結書 18",
+      "focus": [
+        "18:4",
+        "18:14",
+        "18:16",
+        "18:28",
+        "18:31"
+      ],
+      "images": [
+        [
+          "ezekiel-loaf.jpg",
+          "一塊扁薄的古代麵餅，表面凹凸不平，一端有一道橫條。",
+          "麵餅｜埃及底比斯，約主前 1491–1473 年",
+          "The Met · 36.3.79a, b · Rogers Fund, 1936 · CC0",
+          "https://www.metmuseum.org/art/collection/search/549046",
+          "這件比以西結早得多的埃及實物，讓我們看看一塊餅的大小形狀。第 16 節，原文說他把「自己的餅」給人。讀到全章論公義的話，別錯過這件每天都可能遇到的事。[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 266,
+      "themes": [
+        "三代人的責任",
+        "回轉",
+        "新心"
+      ],
+      "history": [
+        "被擄中流行的酸葡萄俗語。"
+      ],
+      "arguments": [
+        "抵押與自己的餅。",
+        "看見父罪與省察己過。"
+      ],
+      "connections": [
+        "耶 31、申 24、結 17、21、36。"
+      ],
+      "debates": [
+        "個人責任與共同遭難、造新心與神賜。"
+      ],
+      "applications": [
+        "衝口而出的一句責備，可以改說關心。"
+      ],
+      "studyFocus": "同一個兒子成了父親，俗語還成立嗎？",
+      "meditation": "聽神在 23、32 所喜悅的事。",
+      "faith": "分開承擔罪責與受他人牽累，拒絕從災難推罪。",
+      "range": "18"
+    },
+    "10910": {
+      "id": 10910,
+      "book": "以西結書",
+      "day": 924,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "קִינָה",
+          "qînâ",
+          "哀歌，輓歌",
+          "結 19:1、14",
+          "陰性單數名詞。開頭神叫先知唱一首哀歌，最後一節原文又連用兩次。這裏交代的不止是詩歌的種類，也讓人知道面對王室的結局可以有甚麼回應。[2][4][10]"
+        ],
+        [
+          "וַיִּלְמַד",
+          "wayyilmaḏ",
+          "牠學會了",
+          "結 19:3、6",
+          "למד 的 Qal 敘事式，第三人稱陽性單數。兩次後面都接捕獵的動作，再跟一句說到人。留意詩人分開了母獅的養育和小獅子所學會的事。[2][4][11]"
+        ],
+        [
+          "קוֹלוֹ",
+          "qôlô",
+          "牠的聲音",
+          "結 19:9",
+          "名詞帶第三人稱陽性單數詞尾。第 7 節聲音叫大地受牽連，第 9 節再提這聲音，卻在「聽見」前加上了否定詞。[2][4][12]"
+        ],
+        [
+          "מַטֵּה",
+          "maṭṭēh",
+          "枝幹，杖",
+          "結 19:14",
+          "這個字既可指枝子，也可指手杖。第 11 節是複數，到了第 14 節，火從一根枝幹出來，末了連一根夠強壯的也找不到了。[2][4][13]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以西結書 19",
+          "https://www.bible.com/zh-TW/bible/312/EZK.19.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 19",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以西結書 19",
+          "https://www.bible.com/zh-TW/bible/40/EZK.19.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 結 19，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml",
+          "原文底本"
+        ],
+        [
+          "A. B. Davidson｜Cambridge Bible for Schools and Colleges，Ezekiel 19:1–14，哀歌、兩王與葡萄樹",
+          "https://biblehub.com/commentaries/cambridge/ezekiel/19.htm",
+          "研經註釋"
+        ],
+        [
+          "Donna Petter｜Ezekiel（The Gospel Coalition Bible Commentary），19:1–14，君王和王朝的挽歌",
+          "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Panel with striding lion，31.13.2，出處、年代及照片",
+          "https://www.metmuseum.org/art/collection/search/322586",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 322586，圖像及公有領域標示",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/322586",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access at The Met，CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖像授權"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קינה，哀歌（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7015.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，למד，學習（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3925.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קול，聲音（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6963.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מטה，杖、枝幹（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4294.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜王下 23:30–34，約哈斯往埃及",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王下 24:12–17，約雅斤往巴比倫",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王下 25:4–7，西底家往巴比倫",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創 49:8–11，猶大、獅子與杖",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.49.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜以西結書 17，5–10、22–24，葡萄樹和東風",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "19:1",
+          "question": "該為誰唱？",
+          "phrases": [
+            "以色列的**君王們**",
+            "以色列的**領袖們**",
+            "以色列的**眾領袖**"
+          ],
+          "explanation": "中標照着下文權杖的線索，把領袖的身分說得更明確。三譯都用了複數。[1][2][3][4]"
+        },
+        {
+          "ref": "19:3",
+          "question": "幼獅學會了甚麼？",
+          "phrases": [
+            "學會**撕咬獵物**",
+            "學會**抓食**",
+            "學會了**撕碎獵物**"
+          ],
+          "explanation": "和修前半句聽來很平常，讀到下一句「吃人」才吃一驚。另兩譯先讓人看見撕咬的動作。[1][2][3]"
+        },
+        {
+          "ref": "19:9",
+          "question": "再也聽不見誰？",
+          "phrases": [
+            "不再聽見**他的聲音**",
+            "不再聽見**牠的聲音**",
+            "使**牠的聲音**在以色列眾山上不再聽見"
+          ],
+          "explanation": "中標在這裏已用「他」稱呼那頭獅子。中文可以用不同的代詞讓君王現身，希伯來文的詞尾並沒有這個人獸之別。[1][2][3][4]"
+        },
+        {
+          "ref": "19:14",
+          "question": "哪裏先着火？",
+          "phrases": [
+            "從它的**一條枝幹**發出",
+            "從**枝幹**中發出",
+            "從樹枝中的**一根**發出"
+          ],
+          "explanation": "中標和新譯使人想到一根枝子牽連整樹。和修讓人先看見起火之處竟在樹身之內。[1][2][3][13]"
+        }
+      ],
+      "passage": "以西結書 19",
+      "focus": [
+        "19:1",
+        "19:3",
+        "19:9",
+        "19:14"
+      ],
+      "images": [
+        [
+          "ezekiel-lion-bricks.jpg",
+          "藍綠色釉磚上，一頭獅子張口向右跨步，前爪探出。",
+          "大步前行的獅子浮雕｜新巴比倫，約主前 604–562 年",
+          "The Met · 31.13.2 · Fletcher Fund, 1931 · CC0",
+          "https://www.metmuseum.org/art/collection/search/322586",
+          "巴比倫的巡行大道兩旁曾排列着這樣的釉磚獅子。留意牠張開的口和伸出的爪。想像這副威風的樣子，再讀第 9 節，那隻被送往巴比倫王面前的獅子如今在哪裏？[7][8][9]"
+        ]
+      ],
+      "devotionalLength": 260,
+      "themes": [
+        "王室哀歌",
+        "兩獅",
+        "權杖"
+      ],
+      "history": [
+        "約哈斯被帶往埃及，兩王被帶往巴比倫。"
+      ],
+      "arguments": [
+        "成長的重複與學會吃人。",
+        "外來東風與枝幹起火。"
+      ],
+      "connections": [
+        "創 49、王下 23–25、結 17。"
+      ],
+      "debates": [
+        "第二隻獅子身分，7、10 難句。"
+      ],
+      "applications": [
+        "紀念時不代人表態。"
+      ],
+      "studyFocus": "何以第 9 節交代囚獅的目的？",
+      "meditation": "母獅與荒城分別聽見甚麼。",
+      "faith": "不抹去領袖造成的傷害，也讓哀歌唱完。",
+      "range": "19"
     }
   },
   "canonical": {
