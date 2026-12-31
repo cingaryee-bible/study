@@ -254536,6 +254536,619 @@
       "meditation": "孩子與父親分別怎樣說，寫下甚麼。",
       "faith": "以基督為中保，保留與以色列及猶大立約和不棄後裔。",
       "range": "31"
+    },
+    "10869": {
+      "id": 10869,
+      "book": "耶利米書",
+      "day": 882,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מִשְׁפַּט הַגְּאֻלָּה",
+          "mišpaṭ haggəʾullâ",
+          "贖回的權利",
+          "耶 32:7",
+          "前一個名詞用連屬形，這裏的 מִשְׁפָּט 指一個人按規定享有的權利。第 8 節哈拿篾再用它說到承受產業。正因為有這層親屬關係，這件事先找上耶利米。[1][2][3][4][7][8][30]"
+        ],
+        [
+          "וָאֶשְׁקֲלָה … שְׁקָלִים",
+          "wāʾešqălâ … šəqālîm",
+          "我秤了……舍客勒",
+          "耶 32:9",
+          "第一個是「秤」的第一人稱單數動詞，後一個是同根的重量單位，複數。細讀第 10 節，支付的動作與天平連在一起。創世記也這樣說亞伯拉罕買地時秤出銀子。[1][2][3][4][10][11][12][32]"
+        ],
+        [
+          "יִפָּלֵא … כָּל־דָּבָר",
+          "yippālēʾ … kol-dāḇār",
+          "有甚麼事難成",
+          "耶 32:17、27",
+          "פלא 用 Niphal 式第三人稱單數。第 17 節前有否定詞，耶利米對神說「在你」。第 27 節換上疑問詞頭，神把「在我」提到動詞前面。神要先知再聽一次自己剛說過的話。[2][4][15][25]"
+        ],
+        [
+          "וְכָתוֹב … וְחָתוֹם וְהָעֵד עֵדִים",
+          "wəḵāṯôḇ … wəḥāṯôm wəhāʿēḏ ʿēḏîm",
+          "寫下……封緘，請人作證",
+          "耶 32:44",
+          "三個獨立不定詞接續在「他們要買」之後，連起寫契、封契和請人的動作。最後的動詞還跟着同根的名詞「見證人」。神向先知描畫的將來，連一筆交易要誰在場都包括了。[1][2][3][4][9][13][21][22][23][24]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜耶利米書 32，全章",
+          "https://www.bible.com/zh-TW/bible/312/JER.32.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 32，全章",
+          "https://www.bible.com/zh-TW/bible/2625/JER.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜耶利米書 32，全章",
+          "https://www.bible.com/zh-TW/bible/40/JER.32.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 32:5–17、25–27、39–44，原文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פָּקַד 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6485.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דּוֹד 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1730.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מִשְׁפָּט 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4941.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，גְּאֻלָּה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1353.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קָנָה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7069.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שָׁקַל 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8254.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שֶׁקֶל 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8255.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כֶּסֶף 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3701.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חָתַם 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2856.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，גָּלָה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1540.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פָּלָא 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6381.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יִרְאָה 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3374.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，סוּר 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5493.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，לֵב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3820.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נֶפֶשׁ 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5315.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נָטַע 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5193.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כָּתַב 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3789.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עוּד 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5749.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עֵד 條（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5707.htm",
+          "原文詞典"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Infinitive Absolute，接續主要動詞敘述行動",
+          "https://uhg.readthedocs.io/en/latest/infinitive_absolute.html",
+          "語法"
+        ],
+        [
+          "unfoldingWord Hebrew Grammar｜Stem Niphal，形式和動詞的意思",
+          "https://uhg.readthedocs.io/en/latest/stem_niphal.html",
+          "語法"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 32，5、7–14、17–25、39–44 節，親屬、雙聯契據及神的回答",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/32.htm",
+          "經文註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），32:1–44，圍城中的購地、禱告與應許",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "Lyndon Drake｜Economics and Writing in Jeremiah 32（牛津大學博士論文，2022），§5.4，頁 276–282，敞開、封緘與文物類比的限制",
+          "https://ora.ox.ac.uk/objects/uuid%3A34b44f1b-fc00-4262-acdd-4d6a18cbc73b/files/d6d56zx24w#page=298",
+          "專題研究"
+        ],
+        [
+          "和合本修訂版・神版｜列王紀下 25:1–7，從圍城到城破",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利未記 25:23–28，土地的贖回",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路得記 4:1–10，贖回產業及見證人",
+          "https://www.bible.com/zh-TW/bible/2625/RUT.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 23:15–18，秤銀和當眾買地",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創世記 18:9–15，何事難成",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 31，29–34、38–40 節，酸葡萄、新約和城界",
+          "https://www.bible.com/zh-TW/bible/2625/JER.31.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜出埃及記 20:4–6，追討與慈愛",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.20.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申命記 6:4–9，盡心愛神",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 33，1 節，護衛兵的院內",
+          "https://www.bible.com/zh-TW/bible/2625/JER.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Inscribed weight，74.51.4426，年代、出處、材質及照片",
+          "https://www.metmuseum.org/art/collection/search/321504",
+          "館藏資料"
+        ],
+        [
+          "The Met Collection API｜Object 321504，isPublicDomain 與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321504",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域影像採用 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "32:5",
+          "question": "西底家要等到甚麼時候？",
+          "phrases": [
+            "直到我**眷顧**他的時候",
+            "直到我**懲罰**他的時候",
+            "直到我**眷顧**他的時候"
+          ],
+          "explanation": "和修註另譯「眷顧」。פקד 可以指神過問一個人的事，帶來審判或眷顧。下句說作戰不能得勝，第 5 節本身卻沒說西底家最後會怎樣。[1][2][3][4][5][26]"
+        },
+        {
+          "ref": "32:7",
+          "question": "他是有權買，還是有責任買？",
+          "phrases": [
+            "有買它的**贖回權**",
+            "有代贖的**責任**",
+            "有近親的**權利和義務**"
+          ],
+          "explanation": "第 8 節把贖回和承受產業並列。標準譯本指出權利，和修指出責任，新譯本兩面兼顧。這裏的代贖是家族的土地安排。[1][2][3][4][7][8][30]"
+        },
+        {
+          "ref": "32:9",
+          "question": "耶利米付了多少？",
+          "phrases": [
+            "十七**謝克爾**銀子",
+            "十七**舍客勒**銀子",
+            "一百九十三**克**銀子"
+          ],
+          "explanation": "前兩譯都是同一重量單位的音譯。標準譯本註按每單位 11.4 克換算，新譯本直接提供約數。經文沒說田有多大，不能由這數字斷定地價高低。[1][2][3][10][11][26]"
+        },
+        {
+          "ref": "32:11",
+          "question": "文件上有甚麼？",
+          "phrases": [
+            "含有**細則和條款**的購買契約",
+            "按照**法定條例**所立的買契",
+            "上面都有各種**細則和條件**"
+          ],
+          "explanation": "和修着重立契依照的規定，標準譯本和新譯本着重契約記載的條款。三譯都分清封緘和敞開，下文要一併交給巴錄。[1][2][3][4][13][14][26]"
+        },
+        {
+          "ref": "32:12",
+          "question": "哈拿篾是他的甚麼人？",
+          "phrases": [
+            "我**叔叔的兒子**哈拿米列",
+            "我**叔父的兒子**哈拿篾",
+            "我**叔叔的兒子**哈拿篾"
+          ],
+          "explanation": "和修註指出，這一節的希伯來文作「我叔父」，正文依一些古卷和古譯本補足關係。第 8、9 節已兩次清楚交代，哈拿篾是叔父的兒子。[1][2][3][4][6][26]"
+        },
+        {
+          "ref": "32:39",
+          "question": "神要賜福的群體如何同行？",
+          "phrases": [
+            "**同心、同路**",
+            "**同心同道**",
+            "同一的**心志和同一的行為**"
+          ],
+          "explanation": "希伯來文是「一個心、一條路」。新譯本把走路的比喻解成行為。下文還有一個目的，讓他們一直敬畏神，自己和後代也得福。[1][2][3][4][16][18]"
+        },
+        {
+          "ref": "32:41",
+          "question": "這次是誰盡心？",
+          "phrases": [
+            "**全心、全靈**、信實地",
+            "**盡心盡意**、真誠地",
+            "**全心全意**、真誠地"
+          ],
+          "explanation": "「我的心」和「我的性命」都帶第一人稱單數詞尾。申命記呼喚以色列盡心盡性愛神，這裏說話的卻是神。祂要這樣投入，把百姓栽在這地上。[1][2][3][4][18][19][20][36]"
+        }
+      ],
+      "passage": "耶利米書 32",
+      "focus": [
+        "32:5",
+        "32:7",
+        "32:9",
+        "32:11",
+        "32:12",
+        "32:39",
+        "32:41"
+      ],
+      "images": [
+        [
+          "jeremiah-weighing-stone.jpg",
+          "一枚深綠色長形石砝碼，兩端漸收，中間的長方框內有幾行刻字。",
+          "刻銘長石砝碼｜巴比倫文化，約主前九至八世紀，塞浦路斯或美索不達米亞",
+          "The Metropolitan Museum of Art, New York · 74.51.4426 · The Cesnola Collection, Purchased by subscription, 1874–76 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/321504",
+          "想想天平一邊放上砝碼，另一邊還要放甚麼，才能讓在場的人看清付款的分量。這件長石製砝碼早於耶利米，館方也列出兩個可能地區。它只示範秤重所需的器具，並不代表十七舍客勒。[2][10][11][38][39][40]"
+        ]
+      ],
+      "devotionalLength": 260,
+      "themes": [
+        "圍城買田",
+        "保全契據",
+        "永遠的約"
+      ],
+      "history": [
+        "西底家十年，王下 25 圍城。The Met 74.51.4426 長石砝碼，出處未定。"
+      ],
+      "arguments": [
+        "一筆交易在院內完成。",
+        "戰事與買田一同進入禱告。",
+        "上帝盡心栽植，交易遍及猶大。"
+      ],
+      "connections": [
+        "881 酸葡萄和新約、利 25、得 4、創 23、18、出 20、申 6、883 同院。"
+      ],
+      "debates": [
+        "5 懲罰或眷顧，7 權利或責任，9 換算、11 契約格式、12 叔父之子、41 神盡心。"
+      ],
+      "applications": [
+        "安排家人照顧後仍能向上帝說憂慮。"
+      ],
+      "studyFocus": "32:8–15、24–27、42–44 兩件人人看得見的事，一樣的可靠。",
+      "meditation": "已知是神的話仍有難題，誰使他們不離開。",
+      "faith": "不能套用為個人投資承諾，神遵行審判和重建的話。",
+      "range": "32"
+    },
+    "10870": {
+      "id": 10870,
+      "book": "耶利米書",
+      "day": 883,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וּבְצֻרוֹת",
+          "ûḇəṣurôṯ",
+          "又難以到達的",
+          "耶 33:3",
+          "連詞接陰性複數形容詞。這個字可以形容堅固難攻的城牆，在這裏與「你所不知道」相連。敵軍快要攻破城防之時，仍有先知自己無法探明的事，須由神揭示。[17][6][4][5]"
+        ],
+        [
+          "מוֹנֶה … יִסָּפֵר",
+          "môneh … yissāp̄ēr",
+          "數點的人……被數算",
+          "耶 33:13、22",
+          "意思相近，原文卻換了動詞。前者是 מנה 的基本式主動分詞，陽性單數，指一個數點的人。後者是 ספר 的被動式（Niphal）未完成式，前面還有「不」。眼前可數的羊羣，對照天上不可數的萬象。[18][19][4][5]"
+        ],
+        [
+          "יִקְרָא לָהּ",
+          "yiqrāʾ lāh",
+          "人要稱她為",
+          "耶 33:16",
+          "基本式未完成式，第三人稱陽性單數，可泛指有人這樣稱呼。關鍵在介詞所接的陰性單數詞尾「她」，跟剛才說耶路撒冷安居的陰性動詞相應。[20][6][4][5]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本・繁體｜耶利米書 33，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/312/JER.33.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 33，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "新譯本・繁體｜耶利米書 33，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/40/JER.33.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 耶利米書 33，希伯來文底本及形態標記",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml",
+          "原文底本"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Morphology Codes，核對人稱、詞幹及語法",
+          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "原文語法"
+        ],
+        [
+          "NET Bible｜Jeremiah 33，2–5、13、16、22、24 節，代詞、堅城、拆屋及兩家",
+          "https://www.biblegateway.com/passage/?search=Jeremiah%2033&version=NET",
+          "譯本註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，Jeremiah 33，4–5、15–16、24 節，殘破的句子、城名與兩家",
+          "https://biblehub.com/commentaries/cambridge/jeremiah/33.htm",
+          "學術註釋"
+        ],
+        [
+          "C. F. Keil｜Keil and Delitzsch Biblical Commentary，Jeremiah 33，15–18 節，君王與耶路撒冷的名字",
+          "https://biblehub.com/commentaries/kad/jeremiah/33.htm",
+          "學術註釋"
+        ],
+        [
+          "Matthew H. Patton｜Jeremiah（The Gospel Coalition Bible Commentary），33:1–26，刑罰的逆轉、大衛和利未",
+          "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "研讀註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model Cattle stable from the tomb of Meketre，20.3.9，年代、來源及圖像",
+          "https://www.metmuseum.org/art/collection/search/544254",
+          "博物館藏"
+        ],
+        [
+          "The Met Collection API｜544254，媒材、署名、原圖與公有領域記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544254",
+          "館藏資料"
+        ],
+        [
+          "The Met｜20.3.9，館方原圖",
+          "https://images.metmuseum.org/CRDImages/eg/web-large/DT234927.jpg",
+          "館藏原圖"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像的 CC0 條款",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 32，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 16，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜耶利米書 23，正文及旁註",
+          "https://www.bible.com/zh-TW/bible/2625/JER.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "繁體經文"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H1219 בצר，人不能到達（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1219.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H4487 מנה，點算（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/4487.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H5608 ספר，數算（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5608.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，H7121 קרא，稱名（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7121.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜彼得前書 2:4–10，祭司與祭物",
+          "https://www.bible.com/zh-TW/bible/2625/1PE.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜希伯來書 10:10–18，基督一次獻上",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Mark Leuchter｜The Polemics of Exile in Jeremiah 26–45，附論二，頁 72–81，出版社摘要列出長短本的解釋",
+          "https://www.cambridge.org/core/books/abs/polemics-of-exile-in-jeremiah-2645/reengagement-of-the-royal-line-in-jeremiah-331426/5326713FEF4BA4EE7B6F5DE4D0D6BCB5",
+          "文本研究"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "33:2",
+          "question": "上主塑造的是甚麼？",
+          "phrases": [
+            "塑造堅立**一切**",
+            "塑造**它**",
+            "堅定**大地**"
+          ],
+          "explanation": "原文的代詞沒有明說所指。中標旁註說希臘古譯作大地。新譯本這樣讀，和末段天地定例相應。和修說「成事」，也能引我們等候下文神要做的事。[6][1][2][3]"
+        },
+        {
+          "ref": "33:3",
+          "question": "甚麼是先知不能自己知道的？",
+          "phrases": [
+            "大而**深奧**的事",
+            "又大又**隱密**的事",
+            "偉大**奧祕**的事"
+          ],
+          "explanation": "三譯都保留神要告訴「你」。這個單數的你，先是第 1 節仍被囚的那個人。[4][1][2][3]"
+        },
+        {
+          "ref": "33:11",
+          "question": "有誰加入新人的聲音？",
+          "phrases": [
+            "帶著**感謝祭**",
+            "奉**感謝祭**",
+            "帶著**感恩祭**"
+          ],
+          "explanation": "和修先讓人聽見他們說甚麼，才說他們帶來甚麼。另兩譯在開口前已介紹了這群人。[1][2][3]"
+        },
+        {
+          "ref": "33:13",
+          "question": "經過誰的手？",
+          "phrases": [
+            "從**數點的人**手下經過",
+            "從**數點的人**手下經過",
+            "必再有**牧人**數點"
+          ],
+          "explanation": "新譯本用上節的牧人說明數羊的人是誰。原文句子的主語卻是羊羣，讀時不妨隨牠們走一遍。[4][1][2][3]"
+        },
+        {
+          "ref": "33:16",
+          "question": "誰有了這個名字？",
+          "phrases": [
+            "**它**將被稱為",
+            "**他的名**必稱為",
+            "**這城**必被稱為"
+          ],
+          "explanation": "和修與二十三章 6 節沿用同一句中文。新譯本把「她」譯得更具體，這次受稱呼的是耶路撒冷。[16][7][9][1][2][3]"
+        },
+        {
+          "ref": "33:24",
+          "question": "誰在傳神已棄絕二族？",
+          "phrases": [
+            "**這子民**說什麼",
+            "**這百姓**所說的話",
+            "**列國的人民**說甚麼"
+          ],
+          "explanation": "原文只說這百姓。新譯本根據下文藐視「我的百姓」推斷說話者來自別國。即使不確定誰先說，也能看出這話怎樣貶低人。[6][1][2][3]"
+        }
+      ],
+      "passage": "耶利米書 33",
+      "focus": [
+        "33:2",
+        "33:3",
+        "33:11",
+        "33:13",
+        "33:16",
+        "33:24"
+      ],
+      "images": [
+        [
+          "jeremiah-883-544254.jpg",
+          "彩繪木製畜舍模型，右邊四頭牛挨着食槽，另一間有牛和餵牛的人。",
+          "牛舍模型｜埃及底比斯 Meketre 墓，約主前 1981–1975 年",
+          "The Metropolitan Museum of Art, New York · Rogers Fund and Edward S. Harkness Gift, 1920 · 20.3.9 · 公有領域（CC0）",
+          "https://www.metmuseum.org/art/collection/search/544254",
+          "先從上面數一數，左右兩間合共有幾頭牛？博物館分別指出食槽旁的四頭和有人餵飼的兩頭。第 12、13 節的畫面卻在草場，讓牧人數的是經過手下的羊。兩幅圖景都要有人照料牲畜，這件早得多的埃及隨葬品不作猶大牧場的復原。[2][10][11][12][13]"
+        ]
+      ],
+      "devotionalLength": 265,
+      "themes": [
+        "重建與赦免",
+        "大衛和利未",
+        "晝夜之約"
+      ],
+      "history": [
+        "圍城拆屋與牧場。The Met 20.3.9，牛舍彩繪木模型，埃及墓葬。"
+      ],
+      "arguments": [
+        "求告所指。",
+        "婚聲歸還，羊羣重過。",
+        "得名的城與二族的指控。"
+      ],
+      "connections": [
+        "859 止聲、865 苗裔、882 地契，彼前 2、來 10。"
+      ],
+      "debates": [
+        "2 代詞，5 主語，16 陰性，24 二族，古希臘譯本無 14–26。"
+      ],
+      "applications": [
+        "留意小店的聲音，為工作和居所祈求。"
+      ],
+      "studyFocus": "荒廢判斷與棄絕之間，數得完的羊、數不完的天象。",
+      "meditation": "10–13 聲音、24–26 說法和失落。",
+      "faith": "保留利未祭司所盼，基督一次獻上已成全贖罪。",
+      "range": "33"
     }
   },
   "canonical": {
