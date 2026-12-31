@@ -279831,6 +279831,201 @@
       "meditation": "大人還可受安慰",
       "faith": "母親喻不保證生育，不替人判定永恆",
       "range": "66"
+    },
+    "10987": {
+      "id": 10987,
+      "book": "以賽亞書",
+      "day": 996,
+      "kind": "整合",
+      "revision": 2,
+      "words": [
+        [
+          "וַהֲבִיאוֹתִים",
+          "wahăḇîʾôṯîm",
+          "我要帶他們來",
+          "賽 56:7",
+          "這個動詞的基本意思是「來」，在這裏用使役形式，讓別人來，就是把人帶來。第 58 章的接回家和第 66 章的帶回，也用這個動詞。把三句連起來看，負責帶路的人一路在換。[2][4][12][15][17]"
+        ],
+        [
+          "בֵיתִי … בָיִת … בַיִת",
+          "ḇêṯî … ḇāyiṯ … ḇayiṯ",
+          "我的家／家／房屋",
+          "賽 56:7、58:7、66:1",
+          "和修在兩端譯作「我的殿」和「殿宇」，中間譯作「家中」。希伯來文三處都用同一個名詞。前後說到敬拜的房屋，中間卻問禁食的人肯把誰領進自己的房屋。第一處多了一個表示「我的」的字尾。[2][4][12][15][18]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以賽亞書 56",
+          "https://www.bible.com/zh-TW/bible/312/ISA.56.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 56",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.56.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 56",
+          "https://www.bible.com/zh-TW/bible/40/ISA.56.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜Isaiah，馬所拉文本與逐詞形態",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "希伯來文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 56，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/56.htm",
+          "研經註釋"
+        ],
+        [
+          "NET Bible｜Isaiah 56，原文與翻譯註記",
+          "https://www.biblegateway.com/passage/?search=Isaiah+56&version=NET",
+          "翻譯研究"
+        ],
+        [
+          "Ray Ortlund｜The Gospel Coalition Bible Commentary，Isaiah 56、66",
+          "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "福音派註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Enceinte du Temple, Porte hérodienne，2005.100.373.7",
+          "https://www.metmuseum.org/art/collection/search/286907",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜2005.100.373.7，公有領域註記與影像",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/286907",
+          "圖像紀錄"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ],
+        [
+          "中文標準譯本｜以賽亞書 66",
+          "https://www.bible.com/zh-TW/bible/312/ISA.66.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以賽亞書 66",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.66.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以賽亞書 66",
+          "https://www.bible.com/zh-TW/bible/40/ISA.66.CNV",
+          "繁體經文"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 66，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/66.htm",
+          "研經註釋"
+        ],
+        [
+          "和合本修訂版・神版｜賽 58:1–12",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.58.RCUV",
+          "經文對讀"
+        ],
+        [
+          "John Skinner｜Cambridge Bible for Schools and Colleges，Isaiah 58，逐節釋義",
+          "https://biblehub.com/commentaries/cambridge/isaiah/58.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בוא，來、帶來（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/935.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בית，房屋、家、殿（頁內 BDB 條目）",
+          "https://biblehub.com/hebrew/1004.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 1:1–17",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 37:10–11、30–35",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.37.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 49:14–23",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.49.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 1:1–6",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.1.RCUV",
+          "經文對讀"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "56:8",
+          "question": "再招聚的人要到哪裏？",
+          "phrases": [
+            "另外招聚人**歸於我**",
+            "**歸併到這些被召集的人中**",
+            "招聚別的人**歸給他們**"
+          ],
+          "explanation": "末句代詞的承接並不簡單。標準譯本把人帶到那位招聚者面前，和修和新譯本着眼在先後兩批人會合。無論怎樣讀，神已召集以色列，還要繼續召集。[1][2][3][5][6]"
+        },
+        {
+          "ref": "66:20",
+          "question": "送回來的有多少人？",
+          "phrases": [
+            "你們**所有的兄弟**",
+            "你們的**弟兄**",
+            "你們**所有的兄弟**"
+          ],
+          "explanation": "和修讓人先聽見弟兄與列國，另外兩譯把原文弟兄前面的「所有」譯出。重讀第 5 節，想想若由當日趕人的弟兄決定，這一行的名單可能少了誰。[4][11][12][13]"
+        }
+      ],
+      "passage": "以賽亞書整合",
+      "focus": [
+        "56:8",
+        "66:20"
+      ],
+      "images": [
+        [
+          "isaiah-996-286907.jpg",
+          "耶路撒冷石牆上的門口，門內一片陰影",
+          "奧古斯特・薩爾茲曼攝，耶路撒冷聖殿區的門｜1854 年",
+          "The Met · 2005.100.373.7 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/286907",
+          "照片停在一道門前。我們能看清石頭如何排在一起，看不見誰曾獲准通過。這是十九世紀攝影，不能據此還原先知筆下的建築或進殿規例。[8][9][10]"
+        ]
+      ],
+      "devotionalLength": 266,
+      "themes": [
+        "在兩道門前認出弟兄"
+      ],
+      "history": [
+        "十九世紀聖殿區照片只用看門"
+      ],
+      "arguments": [
+        "帶人上山、帶回家、帶回山"
+      ],
+      "connections": [
+        "賽 1、37、49 回導論，拉 1 交接"
+      ],
+      "debates": [
+        "56:8 代詞，66:20 供物比喻"
+      ],
+      "applications": [
+        "選朋友方便抵達的地方"
+      ],
+      "studyFocus": "58:7 改變兩段上山的路線",
+      "meditation": "陪人走還未走完的一程",
+      "faith": "敬拜不能掩飾排擠，異象不等於歷史名單",
+      "range": "以賽亞書 56:1–8、以賽亞書 58:1–12、以賽亞書 66:1–6、18–24"
     }
   },
   "canonical": {
