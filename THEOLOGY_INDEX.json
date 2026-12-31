@@ -282131,6 +282131,366 @@
       "meditation": "河邊為孩子祈求。",
       "faith": "不以拒絕保護衡量信心。",
       "range": "8"
+    },
+    "10999": {
+      "id": 10999,
+      "book": "以斯拉記",
+      "day": 1009,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יָתֵד",
+          "yāṯēḏ",
+          "釘子",
+          "拉 9:8",
+          "這個單數名詞可以指用來固定東西的橛子。原句是神在祂的聖地賜給我們一枚釘子。剛才所說的那群倖存者，如今有了一個可以安身的位置。這就是為甚麼有人把整幅圖畫譯成「安身之處」。[1][2][3][4][7]"
+        ],
+        [
+          "לֹא עֲזָבָנוּ",
+          "lōʾ ʿăzāḇānû",
+          "他沒有丟棄我們",
+          "拉 9:9",
+          "否定詞後面的動詞以「他」為主語，接在字尾的 נוּ 表示動作落在「我們」身上。動詞後面才讀到主語是「我們的神」。第 10 節也用到這個動詞，留意字尾和前一個音節怎樣變化。[2][4][8]"
+        ],
+        [
+          "עָזַבְנוּ מִצְוֺתֶיךָ",
+          "ʿāzaḇnû miṣwōṯeḵā",
+          "我們離棄了你的誡命",
+          "拉 9:10",
+          "現在第一個字末尾的 נוּ 告訴我們誰做了這件事。前一句領受恩待的「我們」，成了這一句離棄誡命的「我們」。和修用「丟棄」和「離棄」，連讀兩個「棄」字，就能聽見以斯拉話中的痛。[2][3][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記 9",
+          "https://www.bible.com/zh-TW/bible/312/EZR.9.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 9",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.9.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯拉記 9",
+          "https://www.bible.com/zh-TW/bible/40/EZR.9.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 拉 9:1–15，尤其 6、8–10 節，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 9，1–2、5–12、15 節，聖潔的種子、釘、牆與誡命",
+          "https://biblehub.com/commentaries/cambridge/ezra/9.htm",
+          "研經註釋"
+        ],
+        [
+          "Russell Meek｜Ezra（The Gospel Coalition Bible Commentary），9:1–15，盟約忠誠、共同認罪與引用的經文",
+          "https://www.thegospelcoalition.org/commentary/ezra/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יתד，釘與安穩之處（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3489.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עזב，丟棄、離棄（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5800.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜申 7:1–6",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 23:3–8",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 18:24–30",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜得 1:16–22",
+          "https://www.bible.com/zh-TW/bible/2625/RUT.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Tour de David，2005.100.373.69，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/286968",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 286968，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/286968",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "9:8",
+          "question": "你看見物件，還是先讀到它的作用？",
+          "phrases": [
+            "一個**安身之處**",
+            "如**釘子**釘在他的聖所",
+            "像釘子釘在他的聖所那樣的**安穩**"
+          ],
+          "explanation": "標準譯本把作用說出來，和修把釘子留在眼前，新譯本保留兩方面。回到同一節開頭的片刻，這一點能安身的餘地有多難得？[1][2][3][4][7]"
+        },
+        {
+          "ref": "9:9",
+          "question": "人在哪種處境中蒙恩？",
+          "phrases": [
+            "雖然我們**成了奴僕**",
+            "我們**是奴僕**",
+            "雖然我們**是奴隸**"
+          ],
+          "explanation": "標準譯本的「成了」使人回望上一代的遭遇。和修和新譯本讓我們直接聽見此刻的身分。原句把「奴僕」放在「我們」之前，開頭便點明他們仍要面對的處境。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以斯拉記 9",
+      "focus": [
+        "9:8",
+        "9:9"
+      ],
+      "images": [
+        [
+          "ezra-1009-286968.jpg",
+          "近處有高低不一的石塊，背後的高牆上開了幾道窄窗。",
+          "耶路撒冷，大衛塔｜Auguste Salzmann，1854 年，鹽紙相片",
+          "The Met · 2005.100.373.69 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/286968",
+          "沿着牆身看看甚麼被圍在裏面。第 9 節的「牆」要怎樣圍護猶大和耶路撒冷兩處？相片距以斯拉的年代已兩千多年，所見建築不能用來確定他筆下的牆。[13][14][15]"
+        ]
+      ],
+      "devotionalLength": 269,
+      "themes": [
+        "領袖責任與餘民得恩"
+      ],
+      "history": [
+        "波斯諸王與轄制、聖地安身"
+      ],
+      "arguments": [
+        "由「我」到「我們」",
+        "丟棄與離棄"
+      ],
+      "connections": [
+        "利 18",
+        "申 7、23",
+        "得 1"
+      ],
+      "debates": [
+        "族群與敬拜不可簡化",
+        "牆的讀法"
+      ],
+      "applications": [
+        "承擔自己的責任"
+      ],
+      "studyFocus": "9:10–14 禱告中不同誡命的對象。",
+      "meditation": "認罪不強加受害者。",
+      "faith": "不以族裔作信仰判決。",
+      "range": "9"
+    },
+    "11000": {
+      "id": 11000,
+      "book": "以斯拉記",
+      "day": 1010,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יֵשׁ מִקְוֶה",
+          "yēš miqweh",
+          "有指望",
+          "拉 10:2",
+          "前一字表示「有」，後面是名詞「指望」。留意緊接着說為誰有指望，是「為以色列」。這是示迦尼在會眾面前說的話。再往下讀，試想他所說的指望，會給哪些人帶來代價。[1][2][4][7]"
+        ],
+        [
+          "לְהוֹצִיא",
+          "ləhôṣîʾ",
+          "要送走",
+          "拉 10:3、19",
+          "「出去」的使役形，前面有 לְ，這裏說明立約或承諾要做的事。第 3 節說到妻子和她們所生的，第 19 節這個詞後面只寫了他們的妻子。不要把兩處的受詞悄悄補成一樣。[1][2][3][4][8]"
+        ],
+        [
+          "וַיִּתְּנוּ יָדָם",
+          "wayyittənû yāḏām",
+          "他們就交出自己的手",
+          "拉 10:19",
+          "動詞用複數，「手」卻是單數，帶着「他們的」字尾。「給手」是作出承諾的說法。標準譯本和新譯本用舉手來表達，和修直接說「承諾」。從這個說法不能復原當時確切的手勢。[1][2][3][4][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記 10",
+          "https://www.bible.com/zh-TW/bible/312/EZR.10.CSBT",
+          "繁體正文及 10:44 旁註"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記 10",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.10.RCUV",
+          "繁體正文及 10:44 旁註"
+        ],
+        [
+          "新譯本｜以斯拉記 10",
+          "https://www.bible.com/zh-TW/bible/40/EZR.10.CNV",
+          "繁體正文及 10:44 旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 拉 10:1–19、44，代詞、動詞與末句難讀處，經文及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，Ezra 10，3、9、15、19、44 節，我主、異議、給手及古譯",
+          "https://biblehub.com/commentaries/cambridge/ezra/10.htm",
+          "研經註釋"
+        ],
+        [
+          "Russell Meek｜Ezra（The Gospel Coalition Bible Commentary），10:1–44，誰提議、群體的選擇與今日婚姻",
+          "https://www.thegospelcoalition.org/commentary/ezra/",
+          "福音派註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מקוה，指望（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4723.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יצא，使役形，送走妻兒（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3318.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יד，給手為承諾（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3027.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜拉 9:1–6、14–15",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Un Sung Kwak｜Rhetoric in 1 Esdras 3:1–5:6，牛津大學博士論文，表 5.4 及註 468，三種文本對照",
+          "https://ora.ox.ac.uk/objects/uuid%3A090e3de6-1e33-4599-b574-b061ab688765/files/d2227mq343#page=196",
+          "文本研究"
+        ],
+        [
+          "NET Bible｜Ezra 10:44，註 25，保留或校訂希伯來文",
+          "https://www.biblegateway.com/passage/?search=Ezra+10&version=NET",
+          "文本註釋"
+        ],
+        [
+          "NRSVUE｜1 Esdras 9:36，平行記載，供文本比較",
+          "https://www.biblegateway.com/passage/?search=1+Esdras+9&version=NRSVUE",
+          "古代平行敘事"
+        ],
+        [
+          "和合本修訂版・神版｜林前 7:12–16",
+          "https://www.bible.com/zh-TW/bible/2625/1CO.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Wooden Writing Tablets，14.2.4a–d，年代、材質及圖像",
+          "https://www.metmuseum.org/art/collection/search/473393",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 473393，公有領域記錄及照片網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/473393",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "10:3",
+          "question": "這裏聽誰的意見？",
+          "phrases": [
+            "按著**我主**與那些",
+            "照着**主**和那些",
+            "按著**我主**和那些"
+          ],
+          "explanation": "現存希伯來文的讀音是 אֲדֹנָי，通常用來稱呼神。若把末尾元音另讀作 אֲדֹנִי，就可以是向以斯拉說「我主」。和修與另兩譯的差別，讓人看見兩種可能。無論如何，這一整段都是示迦尼向以斯拉提出的話。[1][2][3][4][5]"
+        },
+        {
+          "ref": "10:15",
+          "question": "反對所指的範圍有多清楚？",
+          "phrases": [
+            "反對**這事**",
+            "反對**這事**",
+            "起來反對**這提議**"
+          ],
+          "explanation": "前兩譯保留較寬的指法。新譯本的「提議」容易讓人想到剛才提出的辦事安排。原文只用一個指示詞，沒有重述反對的內容。可以記下有異議，不能代他們寫出理由。[1][2][3][4][5]"
+        },
+        {
+          "ref": "10:44",
+          "question": "最後讀到的是孩子出生，還是離去？",
+          "phrases": [
+            "其中有些人的妻子還**生了兒女**",
+            "其中也有**生了兒女**的",
+            "但他們都把妻子和兒女**送走了**"
+          ],
+          "explanation": "標準譯本和和修把送走妻兒放在旁註。新譯本剛好調轉，還提醒讀者原文難明。這裏的分別關乎一句話能否按現存文字讀通。看見兩種讀法時，先別用譯本的數目來決定答案。[1][2][3][4][11][12]"
+        }
+      ],
+      "passage": "以斯拉記 10",
+      "focus": [
+        "10:3",
+        "10:15",
+        "10:44"
+      ],
+      "images": [
+        [
+          "ezra-1010-473393.jpg",
+          "打開的木製書寫板，兩頁內側是深色蠟面，一邊仍見幾行細小字跡。",
+          "木製書寫板｜拜占庭時期的埃及，公元 500–700 年，木和蠟",
+          "The Met · 14.2.4a–d · Rogers Fund, 1914 · CC0",
+          "https://www.metmuseum.org/art/collection/search/473393",
+          "看看板上的幾行字。倘若要靠一份名單認識一場聚會，會漏掉誰？這是後世的書寫用品，與本章的名單相隔約千年，也不能證明當時用甚麼材料記錄。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 261,
+      "themes": [
+        "群體認罪與家庭代價"
+      ],
+      "history": [
+        "三天期限、雨季、查辦與家系"
+      ],
+      "arguments": [
+        "提議、誓言、查辦、承諾與末句"
+      ],
+      "connections": [
+        "拉 9",
+        "林前 7"
+      ],
+      "debates": [
+        "10:3 元音、15 異議、44 平行文本"
+      ],
+      "applications": [
+        "決議後的跟進"
+      ],
+      "studyFocus": "10:19 能否補 44，分兩種希臘文敘事。",
+      "meditation": "名單外妻兒的處境。",
+      "faith": "不以歸回事件迫人離婚或留下受害。",
+      "range": "10"
     }
   },
   "canonical": {
