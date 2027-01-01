@@ -31,7 +31,7 @@
     ],
     [
       731,
-      773
+      781
     ]
   ],
   "revised": [
@@ -214,24 +214,56 @@
     [
       773,
       773
+    ],
+    [
+      774,
+      774
+    ],
+    [
+      775,
+      775
+    ],
+    [
+      776,
+      776
+    ],
+    [
+      777,
+      777
+    ],
+    [
+      778,
+      778
+    ],
+    [
+      779,
+      779
+    ],
+    [
+      780,
+      780
+    ],
+    [
+      781,
+      781
     ]
   ],
   "pendingFullText": [
     [
-      774,
+      782,
       1095
     ]
   ],
   "next": {
-    "day": 774,
-    "id": 10759,
-    "book": "列王紀下",
+    "day": 782,
+    "id": 30766,
+    "book": "彌迦書",
     "kind": "經文",
-    "name": "列王紀下 23:21–37"
+    "name": "彌迦書 2–3"
   },
   "queue": [
     [
-      774,
+      782,
       1095
     ]
   ],
@@ -25933,6 +25965,473 @@
             ]
           ]
         }
+      ],
+      "commit": "e65cc5bf885b349d9fc929038ba3fb14382d5687"
+    },
+    {
+      "range": [
+        774,
+        781
+      ],
+      "date": "2027-01-01",
+      "theme": "從守節到失地，再聽彌迦的哀聲",
+      "base": "e65cc5bf885b349d9fc929038ba3fb14382d5687",
+      "build": "7a3862116a70b116",
+      "entries": [
+        {
+          "edited": true,
+          "day": 774,
+          "id": 10759,
+          "book": "列王紀下",
+          "range": "23:21–37",
+          "passage": "列王紀下 23:21–37",
+          "revision": 3,
+          "fingerprint": "d1ee90efb9880d8e5047db7d2c6c4bd4fdf383b87eb6388c4e4d6a0552f17f62",
+          "minutes": 29,
+          "focus": "守節後仍要付貢",
+          "reading": "盡心與沒有轉回同用一根。米吉多與平安歸墓之間保留張力。從膏立約哈斯到百姓付貢。",
+          "observation": "25–27 節王與上主如何轉向？",
+          "meditation": "仍要承擔的後果不抹去轉回的價值。",
+          "religion": "求問鬼魂與律法。陶燈照見家計，不能給某戶斷代。",
+          "comparison": [
+            "23:22",
+            "23:26",
+            "23:29"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 254,
+          "example": "改正以後的代價",
+          "response": "記錄本週仍須承擔的部分。",
+          "open": [
+            "部分來源原頁連線保留見 directRetry。"
+          ],
+          "acceptedBuild": "7a3862116a70b116",
+          "screenChars": [
+            3070,
+            3521
+          ]
+        },
+        {
+          "edited": true,
+          "day": 775,
+          "id": 10760,
+          "book": "列王紀下",
+          "range": "24",
+          "passage": "列王紀下 24",
+          "revision": 3,
+          "fingerprint": "22502dd80363188afb1dbf8285ea4c61f5844985d5d6609792e3b3ae6788e99c",
+          "minutes": 29,
+          "focus": "王的母親與工匠的去向",
+          "reading": "哈慕她串起約哈斯與西底家。約雅敬、約雅斤兩代。流無辜人血兩次，王室重列，勿疊加人數。",
+          "observation": "殿器、工匠和王的去向，留下的是誰？",
+          "meditation": "被擄名單沒有按個人德行排次序。",
+          "religion": "重看 756 王的建築銘文，不把猶大工匠配給這項工程。",
+          "comparison": [
+            "24:4",
+            "24:14",
+            "24:16"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 259,
+          "example": "家裏的修繕",
+          "response": "為一門使舊物可用的手藝感恩。",
+          "open": [
+            "部分來源原頁連線保留見 directRetry。"
+          ],
+          "acceptedBuild": "7a3862116a70b116",
+          "screenChars": [
+            3262,
+            3723
+          ]
+        },
+        {
+          "edited": true,
+          "day": 776,
+          "id": 10761,
+          "book": "列王紀下",
+          "range": "25",
+          "passage": "列王紀下 25",
+          "revision": 3,
+          "fingerprint": "a3cfdd360e78466e44608b438c56bbedc2ed7cffea2bdcaf00e85a56db7606e5",
+          "minutes": 34,
+          "focus": "缺糧的城與王的飯桌",
+          "reading": "計時由西底家到巴比倫王再到被擄第三十七年。銅無法秤量仍有形狀，基大利被殺，囚王抬頭。",
+          "observation": "3、29–30 節誰有糧？",
+          "meditation": "一王有飯與一城無糧都要聽。",
+          "religion": "重看 738 玻璃石榴，勿作銅飾實物。",
+          "comparison": [
+            "25:3",
+            "25:27",
+            "25:30"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 260,
+          "example": "食物援助的報告",
+          "response": "核對不能排隊者的領取安排。",
+          "open": [
+            "部分來源原頁連線保留見 directRetry。"
+          ],
+          "acceptedBuild": "7a3862116a70b116",
+          "screenChars": [
+            3299,
+            3872
+          ]
+        },
+        {
+          "edited": true,
+          "day": 777,
+          "id": 10762,
+          "book": "列王紀下",
+          "range": "以賽亞書 36:1–10、列王紀下 18:13–25",
+          "passage": "以賽亞書 36:1–10、列王紀下 18:13–25",
+          "revision": 3,
+          "fingerprint": "9d61783011e4501536f0d929ddc44c620bdebf1fb5abef3c2364ad66e1b403f9",
+          "minutes": 30,
+          "focus": "水溝旁的兩篇報道",
+          "reading": "列王紀先付貢，派遣往返。以賽亞書從失城直入質問。將軍說奉命，敘事者沒有為他作證。",
+          "observation": "哪些話之前有刮金和求退兵？",
+          "meditation": "聽過前情再衡量決定。",
+          "religion": "重看 729 泥筒，戰功文告和對城講話各有聽眾。",
+          "comparison": [
+            "王下 18:17",
+            "賽 36:2",
+            "王下 18:20",
+            "賽 36:5",
+            "賽 36:10"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 261,
+          "example": "店舖搬遷",
+          "response": "列傳話人和各卷獨有細節。",
+          "open": [
+            "部分來源原頁連線保留見 directRetry。"
+          ],
+          "acceptedBuild": "7a3862116a70b116",
+          "screenChars": [
+            3771,
+            4066
+          ]
+        },
+        {
+          "edited": true,
+          "day": 778,
+          "id": 10763,
+          "book": "列王紀下",
+          "range": "列王紀下 25:8–22",
+          "passage": "列王紀下 25:8–22",
+          "revision": 3,
+          "fingerprint": "568b1b15e464ead385c26cc2bea0eafb3d34e1f23c9578e6a7cbf06787a31f14",
+          "minutes": 26,
+          "focus": "城裏剩下與田裏留下",
+          "reading": "城中餘民也遷走。利比拉被殺、巴比倫被擄、猶大留耕及省長受命，主語從護衛長到王。",
+          "observation": "11、12、21–22 節的剩下有何分別？",
+          "meditation": "留守的人也經歷失落，不把移民等同被迫流徙。",
+          "religion": "733 節期收割，這次看以東鐮刀與工作，非猶大地契。",
+          "comparison": [
+            "25:11",
+            "25:12",
+            "25:22"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 268,
+          "example": "家中人手改變",
+          "response": "分擔一次長期家務。",
+          "open": [
+            "部分來源原頁連線保留見 directRetry。"
+          ],
+          "acceptedBuild": "7a3862116a70b116",
+          "screenChars": [
+            3047,
+            3384
+          ]
+        },
+        {
+          "edited": true,
+          "day": 779,
+          "id": 10764,
+          "book": "列王紀下",
+          "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30",
+          "passage": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30",
+          "revision": 3,
+          "fingerprint": "386988d970e22d8f1697192b0b5c3a8585038d66a8104648d03fefea1c26a4a0",
+          "minutes": 32,
+          "focus": "兩次宣告和一座城",
+          "reading": "保城對亞述，撇棄提瑪拿西。兩次葡萄園，末段王所受恩惠無先知宣告。",
+          "observation": "重聽上帝的兩句話，另在 19、25 章追問誰吃。",
+          "meditation": "感謝可知的供給，也牽掛沒有下文的人。",
+          "religion": "埃及工場眾人做工，非巴比倫宮廷。",
+          "comparison": [
+            "19:31",
+            "23:27",
+            "25:9",
+            "25:29"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 279,
+          "example": "手帳裏有收成卻未有親友消息",
+          "response": "感恩旁加上仍牽掛的人。",
+          "open": [
+            "部分來源原頁連線保留見 directRetry。"
+          ],
+          "acceptedBuild": "7a3862116a70b116",
+          "screenChars": [
+            3866,
+            4215
+          ]
+        },
+        {
+          "edited": true,
+          "day": 780,
+          "id": 20765,
+          "book": "彌迦書",
+          "range": "全卷",
+          "passage": "彌迦書 1–7 章，試讀 2:1–2",
+          "revision": 3,
+          "fingerprint": "8f75b385c22bdf30d9a73000ce2915d70beb59ac998228014e62be7ac66441ca",
+          "minutes": 18,
+          "focus": "天亮以前的打算",
+          "reading": "從被擄返回八世紀。先看床、田、手，再看三位王、兩都、誰發聲。先知年代與結集分開。",
+          "observation": "試讀以外不要求預讀。",
+          "meditation": "手有力量時還有哪些人受到影響？",
+          "religion": "交易泥版不能指證欺壓。",
+          "comparison": [
+            "2:1"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 271,
+          "example": "共用工作室無梯級出入口",
+          "response": "畫手與問題，留給 786。",
+          "open": [
+            "部分來源原頁連線保留見 directRetry。"
+          ],
+          "acceptedBuild": "7a3862116a70b116",
+          "screenChars": [
+            3096,
+            5380
+          ]
+        },
+        {
+          "edited": true,
+          "day": 781,
+          "id": 10765,
+          "book": "彌迦書",
+          "range": "1",
+          "passage": "彌迦書 1",
+          "revision": 3,
+          "fingerprint": "5c74710ef9918a6cb2cdba3b321df4fd8cff1e8dafb7b0919d34bd533d73db37",
+          "minutes": 22,
+          "focus": "災禍到了誰的城門",
+          "reading": "水與倒石、兩次降下、三次到。罪與罪過在 5、13 節逆序換數。猶大問責與喪子哀情同存。",
+          "observation": "4 和 6 節、兩處城門及末節誰離去？",
+          "meditation": "合照缺席的人，失去不能推定個別罪責。",
+          "religion": "偶像賞金不可重構儀式。拉吉搖鈴無主，浮雕不定全詩路線。",
+          "comparison": [
+            "1:5",
+            "1:9",
+            "1:10",
+            "1:16"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 279,
+          "example": "重看班相",
+          "response": "慢讀喜愛與離開，為分隔家人代禱。",
+          "open": [
+            "部分來源原頁連線保留見 directRetry。"
+          ],
+          "acceptedBuild": "7a3862116a70b116",
+          "screenChars": [
+            7473,
+            8029
+          ]
+        }
+      ],
+      "translationGroups": 26,
+      "phraseChecks": 78,
+      "sourceCount": 171,
+      "checks": "核 78 個中譯片語、15 組原文，另查 OSHB、NET、Swete 王下 18–19、代下 36、賽 36 及彌 1。135 個不同網址直取 119 個，其餘 16 個依 directRetry 留查。Grohmann §3.1 另由檢索取得，館藏八件另核開放資料和實圖。四個手機模擬視窗逐日核收合、連結、看圖返回及收藏。Chromium 下載後斷網另開頁，八篇連圖和原手帳讀回。46 組測試通過。",
+      "mobile": {
+        "chromium320": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 78,
+          "references": 171
+        },
+        "chromium390": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 78,
+          "references": 171
+        },
+        "webkit320": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 78,
+          "references": 171
+        },
+        "webkit390": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 78,
+          "references": 171
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://bibliographie.uni-tuebingen.de/xmlui/bitstream/handle/10900/148261/Grohmann_045.pdf?sequence=1#page=4",
+          "uses": [
+            [
+              778,
+              8
+            ]
+          ]
+        },
+        {
+          "url": "https://enterthebible.org/courses/micah/lessons/background-of-micah/",
+          "uses": [
+            [
+              780,
+              5
+            ]
+          ]
+        },
+        {
+          "url": "https://enterthebible.org/courses/micah/lessons/introductory-issues-in-micah/",
+          "uses": [
+            [
+              780,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/0309089208094459",
+          "uses": [
+            [
+              776,
+              7
+            ],
+            [
+              779,
+              14
+            ]
+          ]
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/abs/10.1177/03090892231185163",
+          "uses": [
+            [
+              777,
+              14
+            ]
+          ]
+        },
+        {
+          "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27",
+          "uses": [
+            [
+              781,
+              29
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321676",
+          "uses": [
+            [
+              775,
+              6
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321775",
+          "uses": [
+            [
+              777,
+              6
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/322058",
+          "uses": [
+            [
+              780,
+              17
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/323164",
+          "uses": [
+            [
+              781,
+              18
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/323173",
+          "uses": [
+            [
+              774,
+              6
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/326254",
+          "uses": [
+            [
+              778,
+              6
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544258",
+          "uses": [
+            [
+              779,
+              6
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/546259",
+          "uses": [
+            [
+              776,
+              6
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "uses": [
+            [
+              781,
+              19
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/micah/",
+          "uses": [
+            [
+              780,
+              6
+            ],
+            [
+              780,
+              13
+            ],
+            [
+              781,
+              7
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -34130,16 +34629,16 @@
     "fullTextRead": [
       [
         731,
-        773
+        781
       ]
     ],
     "pending": [
       [
-        774,
+        782,
         1095
       ]
     ],
-    "batches": 5,
+    "batches": 6,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -34332,12 +34831,22 @@
       {
         "day": 774,
         "id": 10759,
-        "task": "平安歸墓與米吉多"
+        "task": "平安歸墓與米吉多",
+        "resolvedIn": [
+          774,
+          781
+        ],
+        "result": "不見國難與死亡方式分開。"
       },
       {
         "day": 777,
         "id": 10762,
-        "task": "上池的聽眾與受差者"
+        "task": "上池的聽眾與受差者",
+        "resolvedIn": [
+          774,
+          781
+        ],
+        "result": "同一水溝與兩次差遣、發言者。"
       },
       {
         "day": 804,
@@ -34358,9 +34867,54 @@
         "day": 1215,
         "id": 11217,
         "task": "舉蛇與信的人"
+      },
+      {
+        "day": 786,
+        "id": 10772,
+        "task": "導論手掌問題"
+      },
+      {
+        "day": 844,
+        "id": 10831,
+        "task": "守節與死亡記述"
+      },
+      {
+        "day": 845,
+        "id": 10832,
+        "task": "八與十八，末段釋放與歸回"
+      },
+      {
+        "day": 866,
+        "id": 10852,
+        "task": "兩筐與被擄名單"
+      },
+      {
+        "day": 877,
+        "id": 10864,
+        "task": "長老所引彌 3:12"
+      },
+      {
+        "day": 887,
+        "id": 10874,
+        "task": "留地或分派工作"
+      },
+      {
+        "day": 888,
+        "id": 10875,
+        "task": "收成與基大利"
+      },
+      {
+        "day": 897,
+        "id": 10884,
+        "task": "銅頂、陷城與約雅斤"
+      },
+      {
+        "day": 1114,
+        "id": 11114,
+        "task": "西羅亞樓與罪責"
       }
     ],
-    "days": 43,
+    "days": 51,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
@@ -35128,6 +35682,16 @@
         "book": "列王紀下",
         "actualOfflineImages": 8,
         "remainingExternal": 20
+      },
+      {
+        "build": "7a3862116a70b116",
+        "days": [
+          774,
+          781
+        ],
+        "book": "列王紀下、彌迦書",
+        "actualOfflineImages": 8,
+        "remainingExternal": 14
       }
     ]
   }

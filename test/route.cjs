@@ -84,7 +84,11 @@ for(const [i,l] of all.entries()){
   const code=({'創世記':'GEN','馬可福音':'MRK','雅各書':'JAS','詩篇':'PSA'})[l.book]||volume(l).code
   const refs=full.compareRefs||[full.words[0][3].match(/[0-9]+:[0-9]+/)[0]]
   // Expectations come from the verse label, independently of the renderer and group.path.
-  const expectedChapter=ref=>ref.startsWith('拉 ')?'EZR/'+ref.slice(2).split(':')[0]:ref.startsWith('徒 ')?'ACT/'+ref.slice(2).split(':')[0]:ref.startsWith('約 ')?'JHN/'+ref.slice(2).split(':')[0]:ref.startsWith('太 ')?'MAT/'+ref.slice(2).split(':')[0]:ref.startsWith('路 ')?'LUK/'+ref.slice(2).split(':')[0]:ref.startsWith('哀 ')?'LAM/'+ref.slice(2).split(':')[0]:ref.startsWith('賽 ')?'ISA/'+ref.slice(2).split(':')[0]:ref.startsWith('出 ')?'EXO/'+ref.slice(2).split(':')[0]:ref.startsWith('彌 ')?'MIC/'+ref.slice(2).split(':')[0]:ref.startsWith('鴻 ')?'NAM/'+ref.slice(2).split(':')[0]:ref.startsWith('代上 ')?'1CH/'+ref.slice(3).split(':')[0]:ref.startsWith('代下 ')?'2CH/'+ref.slice(3).split(':')[0]:ref.startsWith('番 ')?'ZEP/'+ref.slice(2).split(':')[0]:ref.startsWith('哈 ')?'HAB/'+ref.slice(2).split(':')[0]:code+'/'+ref.split(':')[0]
+  const expectedChapter=ref=>ref.startsWith('王下 ')?'2KI/'+ref.slice(3).split(':')[0]:ref.startsWith('拉 ')?'EZR/'+ref.slice(2).split(':')[0]:ref.startsWith('徒 ')?'ACT/'+ref.slice(2).split(':')[0]:ref.startsWith('約 ')?'JHN/'+ref.slice(2).split(':')[0]:ref.startsWith('太 ')?'MAT/'+ref.slice(2).split(':')[0]:ref.startsWith('路 ')?'LUK/'+ref.slice(2).split(':')[0]:ref.startsWith('哀 ')?'LAM/'+ref.slice(2).split(':')[0]:ref.startsWith('賽 ')?'ISA/'+ref.slice(2).split(':')[0]:ref.startsWith('出 ')?'EXO/'+ref.slice(2).split(':')[0]:ref.startsWith('彌 ')?'MIC/'+ref.slice(2).split(':')[0]:ref.startsWith('鴻 ')?'NAM/'+ref.slice(2).split(':')[0]:ref.startsWith('代上 ')?'1CH/'+ref.slice(3).split(':')[0]:ref.startsWith('代下 ')?'2CH/'+ref.slice(3).split(':')[0]:ref.startsWith('番 ')?'ZEP/'+ref.slice(2).split(':')[0]:ref.startsWith('哈 ')?'HAB/'+ref.slice(2).split(':')[0]:code+'/'+ref.split(':')[0]
+  if(l.day===777){
+   for(const ref of ['王下 18:17','王下 18:20'])assert(full.compareGroups.some(g=>g.ref===ref&&g.path==='2KI/18'))
+   assert(!comp.includes('/ISA.18.'))
+  }
   if(l.day===155){
    assert(full.compareGroups.some(g=>g.ref==='出 13:19'&&g.path==='EXO/13'))
    assert(!comp.includes('/GEN.13.19.'))

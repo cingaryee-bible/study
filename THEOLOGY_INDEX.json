@@ -203969,7 +203969,7 @@
       "day": 774,
       "book": "列王紀下",
       "kind": "經文",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "שָׁב",
@@ -203987,71 +203987,90 @@
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》｜王下 23，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/2KI.23.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜王下 23，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》｜王下 23，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/2KI.23.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
-          "希伯來文"
-        ],
-        [
-          "NET Bible｜2 Kings 23，譯註及研讀註",
-          "https://www.biblegateway.com/passage/?search=2+Kings+23&version=NET",
-          "經文及註釋"
-        ],
-        [
-          "The Met｜Lamp，34.126.63",
-          "https://www.metmuseum.org/art/collection/search/323173",
-          "館藏及圖像"
-        ],
-        [
-          "Livius｜巴比倫編年史 ABC 3，埃及渡河援軍",
-          "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle",
-          "研究資料"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 22:18–20",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 18:5–6",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜申命記 6:4–9",
-          "https://www.bible.com/zh-TW/bible/2625/DEU.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜出埃及記 12:24–27",
-          "https://www.bible.com/zh-TW/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜歷代志下 35:20–24",
-          "https://www.bible.com/zh-TW/bible/2625/2CH.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 24:17–18",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》｜王下 23，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/2KI.23.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》｜王下 23，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》｜王下 23，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/2KI.23.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "category": "希伯來文"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜2 Kings 23，譯註及研讀註",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+23&version=NET",
+          "category": "經文及註釋"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Lamp，34.126.63",
+          "url": "https://www.metmuseum.org/art/collection/search/323173",
+          "category": "館藏及圖像"
+        },
+        {
+          "number": 7,
+          "label": "Livius｜巴比倫編年史 ABC 3，埃及渡河援軍",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle",
+          "category": "研究資料"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版・神版》｜列王紀下 22:18–20",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版・神版》｜列王紀下 18:5–6",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版・神版》｜申命記 6:4–9",
+          "url": "https://www.bible.com/zh-TW/bible/2625/DEU.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版・神版》｜出埃及記 12:24–27",
+          "url": "https://www.bible.com/zh-TW/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版・神版》｜歷代志下 35:17–24",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2CH.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 13,
+          "label": "《和合本修訂版・神版》｜列王紀下 24:17–18",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 14,
+          "label": "The Met｜34.126.63，館藏原圖，CC0",
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/323173/690772/main-image",
+          "category": "館藏圖像"
+        }
       ],
       "compareGroups": [
         {
@@ -204087,12 +204106,12 @@
       ],
       "images": [
         [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/323173/690772/main-image",
+          "zephaniah-lamp.jpg",
           "淺身陶燈，左前方的口沿向內捏攏，形成一道窄槽",
           "拉吉的陶燈｜約公元前八世紀末至七世紀",
           "大都會藝術博物館 · 34.126.63 · Gift of Harris D. and H. Dunscombe Colt, 1934 · CC0",
           "https://www.metmuseum.org/art/collection/search/323173",
-          "拉吉出土的日用陶燈，燈口有一道安放燈芯的槽。它沒有標記是哪一戶人家所用。當經文從全地的貢額寫到「各人」，試想一項國家的支出如何走進普通人家的日常用度。[6]"
+          "拉吉出土的日用陶燈，燈口有一道安放燈芯的槽。它沒有標記是哪一戶人家所用。當經文從全地的貢額寫到「各人」，試想一項國家的支出如何走進普通人家的日常用度。[6][14]"
         ]
       ],
       "range": "23:21–37",
@@ -204118,7 +204137,8 @@
       ],
       "connections": [
         "18 倚靠、22 平安下葬",
-        "米吉多及送王回城兩種次序、兄弟和母親"
+        "米吉多及送王回城兩種次序、兄弟和母親",
+        "倚靠和遵行律法各有焦點。守這樣的節期自士師或撒母耳說起，王下運回遺體，代下送回後才記死。"
       ],
       "debates": [
         "23:29 三譯與 ABC 3"
@@ -204126,14 +204146,21 @@
       "applications": [
         "舊債與已發生的改變"
       ],
-      "bookReview": "補編年史所能判斷的方向、歷代志死亡次序與母系辨名。"
+      "bookReview": "補編年史所能判斷的方向、歷代志死亡次序與母系辨名。",
+      "annual3": {
+        "focus": "守節後仍要付貢",
+        "study": "盡心與沒有轉回同用一根。米吉多與平安歸墓之間保留張力。從膏立約哈斯到百姓付貢。",
+        "meditation": "仍要承擔的後果不抹去轉回的價值。",
+        "relationship": "倚靠和遵行律法各有焦點。守這樣的節期自士師或撒母耳說起，王下運回遺體，代下送回後才記死。",
+        "action": "記錄本週仍須承擔的部分。"
+      }
     },
     "10760": {
       "id": 10760,
       "day": 775,
       "book": "列王紀下",
       "kind": "經文",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "וְלֹא אָבָה יְהוָה לִסְלֹחַ",
@@ -204144,83 +204171,127 @@
         ],
         [
           "וְהִגְלָה",
-          "wǝhiḡlâ",
+          "wəhiḡlâ",
           "他使人離鄉",
           "王下 24:14",
           "使役形指明有人迫使別人離開。中文常把事件稱為「被擄」，回到這句話，先追問主語是誰，便看見下令遷移的人。[4]"
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》｜王下 24，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/2KI.24.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜王下 24，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》｜王下 24，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/2KI.24.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
-          "希伯來文"
-        ],
-        [
-          "NET Bible｜2 Kings 24，譯註及研讀註",
-          "https://www.biblegateway.com/passage/?search=2+Kings+24&version=NET",
-          "經文及註釋"
-        ],
-        [
-          "The Met｜Cuneiform cylinder: inscription of Nebuchadnezzar II describing the construction of the outer city wall of Babylon，86.11.60",
-          "https://www.metmuseum.org/art/collection/search/321676",
-          "館藏及圖像"
-        ],
-        [
-          "Livius｜巴比倫編年史 ABC 5，背面 11–13 行",
-          "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle?level=2",
-          "研究資料"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 21:10–16",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 20:12–18",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜耶利米書 24:1–7",
-          "https://www.bible.com/zh-TW/bible/2625/JER.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "Tero Alstola，Judeans in Babylonia（Brill，2020），第 1 章｜被擄次數及人數比較",
-          "https://helda.helsinki.fi/server/api/core/bitstreams/7aa4f149-8dce-4d26-a666-78617a3b4aae/content#page=26",
-          "研究資料"
-        ],
-        [
-          "《和合本修訂版・神版》｜耶利米書 52:28–30",
-          "https://www.bible.com/zh-TW/bible/2625/JER.52.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 15:29",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 17:5–6",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》｜王下 24，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/2KI.24.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》｜王下 24，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》｜王下 24，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/2KI.24.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "category": "希伯來文"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜2 Kings 24，譯註及研讀註",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+24&version=NET",
+          "category": "經文及註釋"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Cuneiform cylinder: inscription of Nebuchadnezzar II describing the construction of the outer city wall of Babylon，86.11.60",
+          "url": "https://www.metmuseum.org/art/collection/search/321676",
+          "category": "館藏及圖像"
+        },
+        {
+          "number": 7,
+          "label": "Livius｜巴比倫編年史 ABC 5，背面 11–13 行",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle?level=2",
+          "category": "研究資料"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版・神版》｜列王紀下 21:10–16",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版・神版》｜列王紀下 20:12–18",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版・神版》｜耶利米書 24:1–7",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JER.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 11,
+          "label": "Tero Alstola，Judeans in Babylonia（Brill，2020），第 1 章｜被擄次數及人數比較",
+          "url": "https://helda.helsinki.fi/server/api/core/bitstreams/7aa4f149-8dce-4d26-a666-78617a3b4aae/content#page=26",
+          "category": "研究資料"
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版・神版》｜耶利米書 52:28–30",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JER.52.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 13,
+          "label": "《和合本修訂版・神版》｜列王紀下 15:29",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版・神版》｜列王紀下 17:5–6",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 15,
+          "label": "《和合本修訂版・神版》｜王下 23:30–36，兩位王的母親",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.23.RCUV",
+          "category": "經文對讀"
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版・神版》｜代下 36:9–10，約雅斤的年齡和在位日數",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2CH.36.RCUV",
+          "category": "經文對讀"
+        },
+        {
+          "number": 17,
+          "label": "NET Bible｜2 Chronicles 36:9，文本註 j，八與十八",
+          "url": "https://www.biblegateway.com/passage/?search=2%20Chronicles%2036&version=NET",
+          "category": "譯註"
+        },
+        {
+          "number": 18,
+          "label": "H. B. Swete 編｜七十士譯本，代下 36:9 的數字",
+          "url": "https://biblehub.com/sepd/2_chronicles/36.htm",
+          "category": "七十士譯本"
+        },
+        {
+          "number": 19,
+          "label": "The Met｜86.11.60，館藏原圖，CC0",
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321676/1575267/main-image",
+          "category": "館藏圖像"
+        }
       ],
       "compareGroups": [
         {
@@ -204256,12 +204327,12 @@
       ],
       "images": [
         [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/321676/1575267/main-image",
+          "isaiah-babylon.jpg",
           "楔形文字泥圓柱，記載巴比倫王尼布甲尼撒的城牆工程",
           "巴比倫外城牆銘文｜尼布甲尼撒二世時期，約公元前 604–562 年，陶泥",
           "大都會藝術博物館 · 86.11.60 · Purchase, 1886 · CC0",
           "https://www.metmuseum.org/art/collection/search/321676",
-          "尼布甲尼撒二世以泥圓柱銘文記述巴比倫外城牆的建造。這是君王為自己的工程留下的記錄。與第 14 節並看，誰能動員人手，誰失去了工匠？銘文不能證明這批猶大人參與過這項工程。[6]"
+          "第 756 日見過這件泥圓柱，記載巴比倫外城牆的建造。這是君王為自己的工程留下的記錄。與第 14 節並看，誰能動員人手，誰失去了工匠？銘文不能證明這批猶大人參與過這項工程。[6][19]"
         ]
       ],
       "range": "24",
@@ -204286,7 +204357,8 @@
         "重報王與母親顯示兩份名單可能重疊"
       ],
       "connections": [
-        "21 血債與 25 再圍"
+        "21 血債與 25 再圍",
+        "約雅斤年十八與八有古本差異。三個月和三個月十天是另一問題。第七及第八年、三千零二十三與一萬分列。"
       ],
       "debates": [
         "數目和年數不強合",
@@ -204295,14 +204367,21 @@
       "applications": [
         "社區技藝及工價"
       ],
-      "bookReview": "加入耶 52 不同人數及兩國分批遷徙，不另拼總數。"
+      "bookReview": "加入耶 52 不同人數及兩國分批遷徙，不另拼總數。",
+      "annual3": {
+        "focus": "王的母親與工匠的去向",
+        "study": "哈慕她串起約哈斯與西底家。約雅敬、約雅斤兩代。流無辜人血兩次，王室重列，勿疊加人數。",
+        "meditation": "被擄名單沒有按個人德行排次序。",
+        "relationship": "約雅斤年十八與八有古本差異。三個月和三個月十天是另一問題。第七及第八年、三千零二十三與一萬分列。",
+        "action": "為一門使舊物可用的手藝感恩。"
+      }
     },
     "10761": {
       "id": 10761,
       "day": 776,
       "book": "列王紀下",
       "kind": "經文",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "לֶחֶם",
@@ -204320,71 +204399,96 @@
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》｜王下 25，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/2KI.25.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜王下 25，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》｜王下 25，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/2KI.25.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
-          "希伯來文"
-        ],
-        [
-          "NET Bible｜2 Kings 25，譯註及研讀註",
-          "https://www.biblegateway.com/passage/?search=2+Kings+25&version=NET",
-          "經文及註釋"
-        ],
-        [
-          "The Met｜Bottle in the Shape of a Pomegranate，44.4.52",
-          "https://www.metmuseum.org/art/collection/search/546259",
-          "館藏及圖像"
-        ],
-        [
-          "An Ambiguous Ending｜大衛後裔的結局，論文摘要",
-          "https://journals.sagepub.com/doi/10.1177/0309089208094459",
-          "研究資料"
-        ],
-        [
-          "《和合本修訂版・神版》｜耶利米書 52:6–13、31–34",
-          "https://www.bible.com/zh-TW/bible/2625/JER.52.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀上 7:15–22",
-          "https://www.bible.com/zh-TW/bible/2625/1KI.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜詩篇 137:1–6",
-          "https://www.bible.com/zh-TW/bible/2625/PSA.137.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 19:32–34",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "Tero Alstola，Judeans in Babylonia，第二章，尤見 §2.5｜口糧名單與獲釋記載的證據界線",
-          "https://helda.helsinki.fi/server/api/core/bitstreams/7aa4f149-8dce-4d26-a666-78617a3b4aae/content#page=57",
-          "研究資料"
-        ],
-        [
-          "Tero Alstola，Judeans in Babylonia，第一章｜西底家時期的第二次被擄",
-          "https://helda.helsinki.fi/server/api/core/bitstreams/7aa4f149-8dce-4d26-a666-78617a3b4aae/content#page=25",
-          "研究資料"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》｜王下 25，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/2KI.25.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》｜王下 25，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》｜王下 25，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/2KI.25.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "category": "希伯來文"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜2 Kings 25，譯註及研讀註",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+25&version=NET",
+          "category": "經文及註釋"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Bottle in the Shape of a Pomegranate，44.4.52",
+          "url": "https://www.metmuseum.org/art/collection/search/546259",
+          "category": "館藏及圖像"
+        },
+        {
+          "number": 7,
+          "label": "An Ambiguous Ending｜大衛後裔的結局，論文摘要",
+          "url": "https://journals.sagepub.com/doi/10.1177/0309089208094459",
+          "category": "研究資料"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版・神版》｜耶利米書 52:6–13、21–22、31–34",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JER.52.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版・神版》｜列王紀上 7:15–22",
+          "url": "https://www.bible.com/zh-TW/bible/2625/1KI.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版・神版》｜詩篇 137:1–6",
+          "url": "https://www.bible.com/zh-TW/bible/2625/PSA.137.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版・神版》｜列王紀下 19:32–34",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 12,
+          "label": "Tero Alstola，Judeans in Babylonia，第二章，尤見 §2.5｜口糧名單與獲釋記載的證據界線",
+          "url": "https://helda.helsinki.fi/server/api/core/bitstreams/7aa4f149-8dce-4d26-a666-78617a3b4aae/content#page=57",
+          "category": "研究資料"
+        },
+        {
+          "number": 13,
+          "label": "Tero Alstola，Judeans in Babylonia，第一章｜西底家時期的第二次被擄",
+          "url": "https://helda.helsinki.fi/server/api/core/bitstreams/7aa4f149-8dce-4d26-a666-78617a3b4aae/content#page=25",
+          "category": "研究資料"
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版・神版》｜創 40:13、19–22，酒政與膳長",
+          "url": "https://www.bible.com/zh-TW/bible/2625/GEN.40.RCUV",
+          "category": "經文對讀"
+        },
+        {
+          "number": 15,
+          "label": "The Met｜44.4.52，館藏原圖，CC0",
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/546259/1084235/main-image",
+          "category": "館藏圖像"
+        }
       ],
       "compareGroups": [
         {
@@ -204420,12 +204524,12 @@
       ],
       "images": [
         [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/546259/1084235/main-image",
+          "kings2-776-546259.jpg",
           "深綠色圓瓶，瓶口像石榴頂端的花萼，邊緣帶黃色",
           "石榴形玻璃瓶｜埃及新王國，約公元前 1300–1080 年",
           "大都會藝術博物館 · 44.4.52 · Rogers Fund, 1944 · CC0",
           "https://www.metmuseum.org/art/collection/search/546259",
-          "這件埃及玻璃瓶把石榴的花萼做成瓶口。耶路撒冷柱頂的是銅飾，並非玻璃器。試想同一種果實的輪廓如何讓人記住一件器物。失去銅柱之後，作者還能說出甚麼？[6]"
+          "第 738 日見過的埃及玻璃瓶把石榴的花萼做成瓶口。耶路撒冷柱頂的是銅飾，並非玻璃器。試想同一種果實的輪廓如何讓人記住一件器物。失去銅柱之後，作者還能說出甚麼？[6][15]"
         ]
       ],
       "range": "25",
@@ -204450,7 +204554,8 @@
         "糧食首尾、紀年換主、無繼位公式"
       ],
       "connections": [
-        "王上 7 與詩 137"
+        "王上 7 與詩 137",
+        "抬頭可有不同結局。柱身同為十八肘，頂三或五肘。五月初七或初十、十二月廿七或廿五，勿補行程。"
       ],
       "debates": [
         "盼望及王權仍受制",
@@ -204459,14 +204564,21 @@
       "applications": [
         "派飯以外的人"
       ],
-      "bookReview": "兩次圍城有別，加入 587／586 紀年及 Alstola 所論不同時期口糧記錄。"
+      "bookReview": "兩次圍城有別，加入 587／586 紀年及 Alstola 所論不同時期口糧記錄。",
+      "annual3": {
+        "focus": "缺糧的城與王的飯桌",
+        "study": "計時由西底家到巴比倫王再到被擄第三十七年。銅無法秤量仍有形狀，基大利被殺，囚王抬頭。",
+        "meditation": "一王有飯與一城無糧都要聽。",
+        "relationship": "抬頭可有不同結局。柱身同為十八肘，頂三或五肘。五月初七或初十、十二月廿七或廿五，勿補行程。",
+        "action": "核對不能排隊者的領取安排。"
+      }
     },
     "10762": {
       "id": 10762,
       "day": 777,
       "book": "列王紀下",
       "kind": "歷史文化專題",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "וַיִּשְׁלַח",
@@ -204484,97 +204596,132 @@
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》｜王下 18，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/2KI.18.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜王下 18，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》｜王下 18，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/2KI.18.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
-          "希伯來文"
-        ],
-        [
-          "NET Bible｜2 Kings 18，譯註及研讀註",
-          "https://www.biblegateway.com/passage/?search=2+Kings+18&version=NET",
-          "經文及註釋"
-        ],
-        [
-          "The Met｜Cuneiform cylinder: inscription of Sennacherib describing his third campaign，86.11.197",
-          "https://www.metmuseum.org/art/collection/search/321775",
-          "館藏及圖像"
-        ],
-        [
-          "《中文標準譯本》｜賽 36，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/ISA.36.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜賽 36，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》｜賽 36，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/ISA.36.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Isa，列寧格勒抄本與詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
-          "希伯來文"
-        ],
-        [
-          "NET Bible｜Isaiah 36，譯註及研讀註",
-          "https://www.biblegateway.com/passage/?search=Isaiah+36&version=NET",
-          "經文及註釋"
-        ],
-        [
-          "Fordham University｜西拿基立戰役記錄，701 BCE",
-          "https://sourcebooks.web.fordham.edu/ancient/701sennach.asp",
-          "研究資料"
-        ],
-        [
-          "Sennacherib’s Campaign against Judah｜第十章，兩卷的先後問題",
-          "https://www.cambridge.org/core/books/abs/sennacheribs-campaign-against-judah/question-of-the-priority-of-isaiah-3637-vs-2-kings-18131937/D5186DBE13F05CB2BE7D924BBB73606A",
-          "研究資料"
-        ],
-        [
-          "Editorial fatigue and the relationship between 2 Kings 18–20 and Isaiah 36–39｜摘要",
-          "https://journals.sagepub.com/doi/abs/10.1177/03090892231185163",
-          "研究資料"
-        ],
-        [
-          "《和合本修訂版・神版》｜以賽亞書 7:1–9",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 19:20–28",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》｜王下 18，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/2KI.18.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》｜王下 18，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》｜王下 18，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/2KI.18.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "category": "希伯來文"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜2 Kings 18，譯註及研讀註",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+18&version=NET",
+          "category": "經文及註釋"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Cuneiform cylinder: inscription of Sennacherib describing his third campaign，86.11.197",
+          "url": "https://www.metmuseum.org/art/collection/search/321775",
+          "category": "館藏及圖像"
+        },
+        {
+          "number": 7,
+          "label": "《中文標準譯本》｜賽 36，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/ISA.36.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版・神版》｜賽 36，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 9,
+          "label": "《新譯本》｜賽 36，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/ISA.36.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 10,
+          "label": "Open Scriptures Hebrew Bible｜Isa，列寧格勒抄本與詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "category": "希伯來文"
+        },
+        {
+          "number": 11,
+          "label": "NET Bible｜Isaiah 36，譯註及研讀註",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+36&version=NET",
+          "category": "經文及註釋"
+        },
+        {
+          "number": 12,
+          "label": "Fordham University｜西拿基立戰役記錄，701 BCE",
+          "url": "https://sourcebooks.web.fordham.edu/ancient/701sennach.asp",
+          "category": "研究資料"
+        },
+        {
+          "number": 13,
+          "label": "Sennacherib’s Campaign against Judah｜第十章，兩卷的先後問題",
+          "url": "https://www.cambridge.org/core/books/abs/sennacheribs-campaign-against-judah/question-of-the-priority-of-isaiah-3637-vs-2-kings-18131937/D5186DBE13F05CB2BE7D924BBB73606A",
+          "category": "研究資料"
+        },
+        {
+          "number": 14,
+          "label": "Editorial fatigue and the relationship between 2 Kings 18–20 and Isaiah 36–39｜摘要",
+          "url": "https://journals.sagepub.com/doi/abs/10.1177/03090892231185163",
+          "category": "研究資料"
+        },
+        {
+          "number": 15,
+          "label": "《和合本修訂版・神版》｜以賽亞書 7:1–9",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版・神版》｜列王紀下 19:20–28",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 17,
+          "label": "H. B. Swete 編｜七十士譯本，王下 18:20，將軍的話",
+          "url": "https://biblehub.com/sepd/2_kings/18.htm",
+          "category": "七十士譯本"
+        },
+        {
+          "number": 18,
+          "label": "H. B. Swete 編｜七十士譯本，賽 36:5，開頭的反問",
+          "url": "https://biblehub.com/sepd/isaiah/36.htm",
+          "category": "七十士譯本"
+        },
+        {
+          "number": 19,
+          "label": "The Met｜86.11.197，館藏原圖，CC0",
+          "url": "https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_197.jpg",
+          "category": "館藏圖像"
+        }
       ],
       "compareGroups": [
         {
-          "ref": "18:17",
+          "ref": "王下 18:17",
           "question": "金銀送出後，怎樣接下一句？",
           "phrases": [
             "**但**亞述王**還是**派遣",
             "亞述王從拉吉**差遣**",
             "亞述王從拉吉**派**"
           ],
-          "explanation": "《中文標準譯本》用「但」「還是」說明讀者的意外。《和合本修訂版》《新譯本》讓兩趟差遣的結果自行對照。希伯來文在這裏用接續敘事的動詞。[1][2][3]"
+          "explanation": "《中文標準譯本》用「但」「還是」說明讀者的意外。《和合本修訂版》《新譯本》讓兩趟差遣的結果自行對照。希伯來文在這裏用接續敘事的動詞。[1][2][3]",
+          "path": "2KI/18"
         },
         {
           "ref": "賽 36:2",
@@ -204588,14 +204735,15 @@
           "path": "ISA/36"
         },
         {
-          "ref": "18:20",
+          "ref": "王下 18:20",
           "question": "將軍把這句話放在誰口中？",
           "phrases": [
             "**你說**你有作戰的謀略和實力",
             "**你說**，你有打仗的計謀和能力",
             "**你說**有作戰的智謀和能力"
           ],
-          "explanation": "王下的希伯來文 אָמַרְתָּ（ʾāmartā）以第二人稱起句。三譯都用「你說」。將軍先把一個自信有軍力的聲音安在希西家身上，再加以嘲笑。這不是一段獨立記錄的王室發言。[1][2][3][4][5]"
+          "explanation": "王下的希伯來文 אָמַרְתָּ（ʾāmartā）以第二人稱起句。三譯都用「你說」。將軍先把一個自信有軍力的聲音安在希西家身上，再加以嘲笑。這不是一段獨立記錄的王室發言。[1][2][3][4][5]",
+          "path": "2KI/18"
         },
         {
           "ref": "賽 36:5",
@@ -204622,12 +204770,12 @@
       ],
       "images": [
         [
-          "https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_197.jpg",
+          "kings2-777-321775.jpg",
           "泥上刻有多行楔形文字，照片只見部分銘文",
           "西拿基立的戰役銘文泥筒｜亞述，約公元前 704–681 年",
           "大都會藝術博物館 · 86.11.197 · Purchase, 1886 · CC0",
           "https://www.metmuseum.org/art/collection/search/321775",
-          "西拿基立第三次戰役銘文的局部。亞述王也記錄了希西家進貢。他的戰功記述有自己的聽眾，不能替耶路撒冷城外的對話作逐字記錄。[12][6]"
+          "第 729 日見過這件泥筒。這次看看西拿基立的戰役銘文如何留下王要人記住的事。另讀他的戰役記錄，便會看到希西家的貢物。王的記功文字和城外將軍的講話，各自想說服甚麼人？[6][12][19]"
         ]
       ],
       "range": "以賽亞書 36:1–10、列王紀下 18:13–25",
@@ -204653,7 +204801,8 @@
         "兩趟差遣對一次，問題獲不同分量"
       ],
       "connections": [
-        "賽 7 與王下 19"
+        "賽 7 與王下 19",
+        "列三職或只點名將軍不能決定人數。王下你說、賽我說及異讀，希臘賽直接反問，不單憑篇幅斷定依存。"
       ],
       "debates": [
         "依存方向不由缺文定案",
@@ -204662,14 +204811,21 @@
       "applications": [
         "清拆通告與小店未被記下的遷址需要"
       ],
-      "bookReview": "加王下 18:20 與賽 36:5 人稱、修訂版旁註及兩卷五組對讀，應用改清拆與小店。"
+      "bookReview": "加王下 18:20 與賽 36:5 人稱、修訂版旁註及兩卷五組對讀，應用改清拆與小店。",
+      "annual3": {
+        "focus": "水溝旁的兩篇報道",
+        "study": "列王紀先付貢，派遣往返。以賽亞書從失城直入質問。將軍說奉命，敘事者沒有為他作證。",
+        "meditation": "聽過前情再衡量決定。",
+        "relationship": "列三職或只點名將軍不能決定人數。王下你說、賽我說及異讀，希臘賽直接反問，不單憑篇幅斷定依存。",
+        "action": "列傳話人和各卷獨有細節。"
+      }
     },
     "10763": {
       "id": 10763,
       "day": 778,
       "book": "列王紀下",
       "kind": "歷史文化專題",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "הַנִּשְׁאָרִים",
@@ -204687,66 +204843,84 @@
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》｜王下 25，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/2KI.25.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜王下 25，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》｜王下 25，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/2KI.25.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
-          "希伯來文"
-        ],
-        [
-          "NET Bible｜2 Kings 25，譯註及研讀註",
-          "https://www.biblegateway.com/passage/?search=2+Kings+25&version=NET",
-          "經文及註釋"
-        ],
-        [
-          "The Met｜Sickle，1977.234.23",
-          "https://www.metmuseum.org/art/collection/search/326254",
-          "館藏及圖像"
-        ],
-        [
-          "Oded Lipschits｜巴比倫時期的猶大與耶路撒冷",
-          "https://www.tau.ac.il/sites/personal.tau.ac.il/files/media_server/1304/untitled%20folder/Lipschits_O._2001._Judah_Jerusalem_and_t.pdf#page=5",
-          "研究資料"
-        ],
-        [
-          "Marianne Grohmann｜公元前六世紀猶大聚落與農村生活，第 4 頁",
-          "https://bibliographie.uni-tuebingen.de/xmlui/bitstream/handle/10900/148261/Grohmann_045.pdf?sequence=1#page=4",
-          "研究資料"
-        ],
-        [
-          "《和合本修訂版・神版》｜耶利米書 39:9–10",
-          "https://www.bible.com/zh-TW/bible/2625/JER.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜耶利米書 40:7–12",
-          "https://www.bible.com/zh-TW/bible/2625/JER.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 23:33–34",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 8:3–6",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》｜王下 25，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/2KI.25.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》｜王下 25，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》｜王下 25，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/2KI.25.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "category": "希伯來文"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜2 Kings 25，譯註及研讀註",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+25&version=NET",
+          "category": "經文及註釋"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Sickle，1977.234.23",
+          "url": "https://www.metmuseum.org/art/collection/search/326254",
+          "category": "館藏及圖像"
+        },
+        {
+          "number": 7,
+          "label": "Oded Lipschits｜巴比倫時期的猶大與耶路撒冷",
+          "url": "https://www.tau.ac.il/sites/personal.tau.ac.il/files/media_server/1304/untitled%20folder/Lipschits_O._2001._Judah_Jerusalem_and_t.pdf#page=5",
+          "category": "研究資料"
+        },
+        {
+          "number": 8,
+          "label": "Marianne Grohmann｜公元前六世紀猶大聚落與農村生活，§3.1，印刷頁 14",
+          "url": "https://bibliographie.uni-tuebingen.de/xmlui/bitstream/handle/10900/148261/Grohmann_045.pdf?sequence=1#page=4",
+          "category": "研究資料"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版・神版》｜耶利米書 39:9–10",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JER.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版・神版》｜耶利米書 40:7–12",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JER.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版・神版》｜列王紀下 23:33–34",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版・神版》｜列王紀下 8:3–6",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 13,
+          "label": "The Met｜1977.234.23，館藏原圖，CC0",
+          "url": "https://images.metmuseum.org/CRDImages/an/web-large/ME1977_234_23.jpg",
+          "category": "館藏圖像"
+        }
       ],
       "compareGroups": [
         {
@@ -204782,12 +204956,12 @@
       ],
       "images": [
         [
-          "https://images.metmuseum.org/CRDImages/an/web-large/ME1977_234_23.jpg",
+          "joel-1056-326254.jpg",
           "彎曲的金屬刀身，末端收窄",
           "鐮刀｜館方歸入以東文化，公元前第一千紀",
           "大都會藝術博物館 · 1977.234.23 · Purchase, H. Dunscombe Colt Gift, 1977 · CC0",
           "https://www.metmuseum.org/art/collection/search/326254",
-          "這把鐵鐮刀，館方歸入以東文化。它能幫助我們想像割取作物時手裏拿着甚麼，不能辨認猶大農夫的工具。第 12 節寫得很清楚的是工作，沒有說明工具、田契和收成歸誰。[6]"
+          "第 733 日讀到收割的日子，今天再看同一把鐵鐮刀。館方將它歸入以東文化。它能幫助我們想像割取作物時手裏拿着甚麼，不能辨認猶大農夫的工具。第 12 節寫得很清楚的是工作，沒有說明工具、田契和收成歸誰。[6][13]"
         ]
       ],
       "range": "列王紀下 25:8–22",
@@ -204812,7 +204986,8 @@
         "同根的剩下先指被擄者，再指耕種者"
       ],
       "connections": [
-        "耶 39、40 對讀"
+        "耶 39、40 對讀",
+        "工作、獲分土地和世代繼承分開。耶 39 和修正文與旁註並讀。便雅憫聚落的延續不能重建一戶意願。"
       ],
       "debates": [
         "去留不等同地權或獎懲",
@@ -204821,18 +204996,25 @@
       "applications": [
         "留下的照顧者"
       ],
-      "bookReview": "重寫路線限制、利比拉重現、土地與園丁兩種讀法，補回 703 的出產。"
+      "bookReview": "重寫路線限制、利比拉重現、土地與園丁兩種讀法，補回 703 的出產。",
+      "annual3": {
+        "focus": "城裏剩下與田裏留下",
+        "study": "城中餘民也遷走。利比拉被殺、巴比倫被擄、猶大留耕及省長受命，主語從護衛長到王。",
+        "meditation": "留守的人也經歷失落，不把移民等同被迫流徙。",
+        "relationship": "工作、獲分土地和世代繼承分開。耶 39 和修正文與旁註並讀。便雅憫聚落的延續不能重建一戶意願。",
+        "action": "分擔一次長期家務。"
+      }
     },
     "10764": {
       "id": 10764,
       "day": 779,
       "book": "列王紀下",
       "kind": "整合",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "וְגַנּוֹתִי",
-          "wǝḡannôṯî",
+          "wəḡannôṯî",
           "我要保護",
           "王下 19:34",
           "第一人稱的承諾，緊接一個表達目的的動詞「拯救她」。受保護的是剛才逐一說明不許亞述王攻擊的那座城。[5][4]"
@@ -204846,111 +205028,144 @@
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》｜王下 19，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/2KI.19.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜王下 19，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》｜王下 19，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/2KI.19.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
-          "希伯來文"
-        ],
-        [
-          "NET Bible｜2 Kings 19，譯註及研讀註",
-          "https://www.biblegateway.com/passage/?search=2+Kings+19&version=NET",
-          "經文及註釋"
-        ],
-        [
-          "The Met｜Model Bakery and Brewery from the Tomb of Meketre，20.3.12",
-          "https://www.metmuseum.org/art/collection/search/544258",
-          "館藏及圖像"
-        ],
-        [
-          "《中文標準譯本》｜王下 23，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/2KI.23.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜王下 23，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》｜王下 23，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/2KI.23.CNV",
-          "繁體經文"
-        ],
-        [
-          "《中文標準譯本》｜王下 25，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/2KI.25.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜王下 25，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》｜王下 25，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/2KI.25.CNV",
-          "繁體經文"
-        ],
-        [
-          "NET Bible｜2 Kings 25，譯註及研讀註",
-          "https://www.biblegateway.com/passage/?search=2+Kings+25&version=NET",
-          "經文及註釋"
-        ],
-        [
-          "An Ambiguous Ending｜大衛後裔的結局，論文摘要",
-          "https://journals.sagepub.com/doi/10.1177/0309089208094459",
-          "研究資料"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 1:1–6",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 4:1–7",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 17:13–19",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 19:14–20",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜彌迦書 2:1–2",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 13:22–23",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》｜列王紀下 9:17–20",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》｜王下 19，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/2KI.19.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》｜王下 19，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》｜王下 19，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/2KI.19.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜2Kgs，列寧格勒抄本與詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Kgs.xml",
+          "category": "希伯來文"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜2 Kings 19，譯註及研讀註",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+19&version=NET",
+          "category": "經文及註釋"
+        },
+        {
+          "number": 6,
+          "label": "The Met｜Model Bakery and Brewery from the Tomb of Meketre，20.3.12",
+          "url": "https://www.metmuseum.org/art/collection/search/544258",
+          "category": "館藏及圖像"
+        },
+        {
+          "number": 7,
+          "label": "《中文標準譯本》｜王下 23，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/2KI.23.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版・神版》｜王下 23，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 9,
+          "label": "《新譯本》｜王下 23，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/2KI.23.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 10,
+          "label": "《中文標準譯本》｜王下 25，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/2KI.25.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版・神版》｜王下 25，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 12,
+          "label": "《新譯本》｜王下 25，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/2KI.25.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 13,
+          "label": "NET Bible｜2 Kings 25，譯註及研讀註",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+25&version=NET",
+          "category": "經文及註釋"
+        },
+        {
+          "number": 14,
+          "label": "An Ambiguous Ending｜大衛後裔的結局，論文摘要",
+          "url": "https://journals.sagepub.com/doi/10.1177/0309089208094459",
+          "category": "研究資料"
+        },
+        {
+          "number": 15,
+          "label": "《和合本修訂版・神版》｜列王紀下 1:1–6",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 16,
+          "label": "《和合本修訂版・神版》｜列王紀下 4:1–7",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 17,
+          "label": "《和合本修訂版・神版》｜列王紀下 17:13–19",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 18,
+          "label": "《和合本修訂版・神版》｜列王紀下 19:14–20",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 19,
+          "label": "《和合本修訂版・神版》｜彌迦書 2:1–2",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 20,
+          "label": "《和合本修訂版・神版》｜列王紀下 13:22–23",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 21,
+          "label": "《和合本修訂版・神版》｜列王紀下 9:17–20",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 22,
+          "label": "H. B. Swete 編｜七十士譯本，王下 19:31，餘民和上主的熱心",
+          "url": "https://biblehub.com/sepd/2_kings/19.htm",
+          "category": "七十士譯本"
+        },
+        {
+          "number": 23,
+          "label": "The Met｜20.3.12，館藏原圖，CC0",
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544258/1178720/main-image",
+          "category": "館藏圖像"
+        }
       ],
       "compareGroups": [
         {
@@ -204961,7 +205176,7 @@
             "**萬軍之耶和華**的熱心",
             "**耶和華**的熱心"
           ],
-          "explanation": "《中文標準譯本》《和合本修訂版》讀出「萬軍」，《新譯本》用較短的稱呼。原文傳統在此有書寫和誦讀的差異。無論長短，三譯都把餘民的將來繫於主的熱心。[5][1][2][3]"
+          "explanation": "《中文標準譯本》和和修都讀出「萬軍」，《新譯本》用較短的稱呼。馬所拉傳統在這裏把兩種讀法都留了下來，寫下的正文較短，誦讀時加上「萬軍」。斯威特編的希臘古譯也有這個稱呼。三譯都把餘民的將來繫於主的熱心。[1][2][3][4][5][22]"
         },
         {
           "ref": "23:27",
@@ -204996,12 +205211,12 @@
       ],
       "images": [
         [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544258/1178720/main-image",
+          "psalms-979-544258.jpg",
           "木製工場模型，數個人偶在容器和烤爐之間工作",
           "梅克特拉墓的麵包房與釀造工場模型｜埃及底比斯，約公元前 1981–1975 年",
           "大都會藝術博物館 · 20.3.12 · Rogers Fund and Edward S. Harkness Gift, 1920 · CC0",
           "https://www.metmuseum.org/art/collection/search/544258",
-          "埃及墓葬的麵包房與釀造工場模型讓人同時看見多個工序。這與巴比倫宮廷相隔很遠。從模型數一數，有多少雙手要為一份日常的食物工作，再讀卷末只寫領受者和供給者的一句。[6]"
+          "埃及墓葬的麵包房與釀造工場模型讓人同時看見多個工序。這與巴比倫宮廷相隔很遠。從模型數一數，有多少雙手要為一份日常的食物工作，再讀卷末只寫領受者和供給者的一句。[6][23]"
         ]
       ],
       "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30",
@@ -205012,7 +205227,7 @@
         "25:9",
         "25:29"
       ],
-      "devotionalLength": 255,
+      "devotionalLength": 279,
       "faith": "信實包括審判，區分敘事與神諭",
       "studyFocus": "殿已焚毀，還能從哪裏認出上帝的信實？",
       "meditation": "四個選段內找理由及飯桌",
@@ -205029,15 +205244,23 @@
         "13、17、23 三處趕出和南北國相應；695、704 與 768 收回使者筆記。"
       ],
       "connections": [
-        "導論三問與彌迦田地"
+        "導論三問與彌迦田地",
+        "亞哈謝問能否痊癒。君王恩待約雅斤未等於宣告復國。耕種者能否享用引向有權奪地的人。"
       ],
       "debates": [
         "飯桌是恩待而非明言復國"
       ],
       "applications": [
-        "用膳時間與勞動"
+        "手帳上把感恩和仍然掛心的人並列。"
       ],
-      "bookReview": "從「直到現在」「也」追 13、17、23 章趕出，收回導論手帳和 704 的騎兵。"
+      "bookReview": "從「直到現在」「也」追 13、17、23 章趕出，收回導論手帳和 704 的騎兵。",
+      "annual3": {
+        "focus": "兩次宣告和一座城",
+        "study": "保城對亞述，撇棄提瑪拿西。兩次葡萄園，末段王所受恩惠無先知宣告。",
+        "meditation": "感謝可知的供給，也牽掛沒有下文的人。",
+        "relationship": "亞哈謝問能否痊癒。君王恩待約雅斤未等於宣告復國。耕種者能否享用引向有權奪地的人。",
+        "action": "感恩旁加上仍牽掛的人。"
+      }
     },
     "10700": {
       "id": 10700,
@@ -218225,7 +218448,7 @@
       "book": "彌迦書",
       "day": 780,
       "kind": "書卷導論",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "יֶשׁ לְאֵל יָדָם",
@@ -218236,161 +218459,198 @@
         ]
       ],
       "sources": [
-        [
-          "和合本修訂版・神版｜王下 25:8–12，護衛長留下耕種的人",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "中文標準譯本｜彌迦書第 2 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/312/MIC.2.CSBT",
-          "繁體經文"
-        ],
-        [
-          "和合本修訂版・神版｜彌迦書第 2 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "新譯本｜彌迦書第 2 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/MIC.2.CNV",
-          "繁體經文"
-        ],
-        [
-          "Daniel Simundson，Cory Driver 修訂｜Background of Micah，摩利沙、兩國、亞述與主前 701 年",
-          "https://enterthebible.org/courses/micah/lessons/background-of-micah/",
-          "學術導論"
-        ],
-        [
-          "Bruce K. Waltke｜Micah，Woe to the Venal and Powerful，2:1–5，計劃與手中的權力",
-          "https://www.thegospelcoalition.org/commentary/micah/",
-          "福音派註釋"
-        ],
-        [
-          "和合本修訂版・神版｜彌 1:1–16，題記、萬民、哀歌和城門",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Mic.xml，1:1–2，2:1–2，3:1，6:1，7:7、18，人名、手與聽的詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mic.xml",
-          "希伯來文底本"
-        ],
-        [
-          "Brown–Driver–Briggs｜מִיכָה，第 2 項，彌 1:1 的摩利沙人，Bible Hub H4318",
-          "https://biblehub.com/hebrew/4318.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "和合本修訂版・神版｜彌 3:1–12，領袖、祭司、先知和聖殿的山",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜彌 6:1–16，山嶺與百姓、家裏的量器",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "Daniel Simundson，Cory Driver 修訂｜Introductory Issues in Micah，先知、文體與成書爭議",
-          "https://enterthebible.org/courses/micah/lessons/introductory-issues-in-micah/",
-          "學術導論"
-        ],
-        [
-          "Bruce K. Waltke｜Micah，Invitation、Who Is Micah，書名、時代、三段編排和先知親自收集的看法",
-          "https://www.thegospelcoalition.org/commentary/micah/",
-          "福音派註釋"
-        ],
-        [
-          "和合本修訂版・神版｜賽 1:1，卷首猶大王的名字",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜耶 26:8–19，長老引述彌迦",
-          "https://www.bible.com/zh-TW/bible/2625/JER.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜王下 18:9–17，兩座城與亞述",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "The Met｜Cuneiform tablet: sale of real estate，86.11.443，年代、出處和材質",
-          "https://www.metmuseum.org/art/collection/search/322058",
-          "館藏原頁"
-        ],
-        [
-          "The Met｜ME86_11_443.jpg",
-          "https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_443.jpg",
-          "館方圖檔"
-        ],
-        [
-          "NET Bible｜Micah 2，1–2 節，床、晨光與第二行省略的動詞",
-          "https://www.biblegateway.com/passage/?search=Micah+2&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "和合本修訂版・神版｜彌 4:1–11，殿的山、樹下與巴比倫",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜彌 7:1–20，等候、城牆及結束的禱告",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜彌 5:1–5，圍城與伯利恆",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜賽 2:2–4，刀、犁頭和學習",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜拿 4:11，尼尼微",
-          "https://www.bible.com/zh-TW/bible/2625/JON.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜鴻 1:1，論尼尼微",
-          "https://www.bible.com/zh-TW/bible/2625/NAM.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜賽 46:9–11，從起初指明末後的事",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.46.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜提後 3:14–17，默示與教導",
-          "https://www.bible.com/zh-TW/bible/2625/2TI.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "Brown–Driver–Briggs｜אֵל，表示能力的慣用語，同列箴 3:27、彌 2:1，Bible Hub H410",
-          "https://biblehub.com/hebrew/410.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Bible Hub｜Micah 2:1，句末原因與手的後綴",
-          "https://biblehub.com/interlinear/micah/2-1.htm",
-          "逐詞語法"
-        ],
-        [
-          "和合本修訂版・神版｜箴 3:27–29，手的力量、鄰舍和明天",
-          "https://www.bible.com/zh-TW/bible/2625/PRO.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Prov.xml，3:27–29，手和能做的善",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Prov.xml",
-          "希伯來文底本"
-        ]
+        {
+          "number": 1,
+          "label": "和合本修訂版・神版｜王下 25:8–12，護衛長留下耕種的人",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.25.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 2,
+          "label": "中文標準譯本｜彌迦書第 2 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MIC.2.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "和合本修訂版・神版｜彌迦書第 2 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "新譯本｜彌迦書第 2 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MIC.2.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 5,
+          "label": "Daniel Simundson，Cory Driver 修訂｜Background of Micah，摩利沙、兩國、亞述與主前 701 年",
+          "url": "https://enterthebible.org/courses/micah/lessons/background-of-micah/",
+          "category": "學術導論"
+        },
+        {
+          "number": 6,
+          "label": "Bruce K. Waltke｜Micah，Woe to the Venal and Powerful，2:1–5，計劃與手中的權力",
+          "url": "https://www.thegospelcoalition.org/commentary/micah/",
+          "category": "福音派註釋"
+        },
+        {
+          "number": 7,
+          "label": "和合本修訂版・神版｜彌 1:1–16，題記、萬民、哀歌和城門",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 8,
+          "label": "Open Scriptures Hebrew Bible｜Mic.xml，1:1–2，2:1–2，3:1，6:1，7:7、18，人名、手與聽的詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mic.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 9,
+          "label": "Brown–Driver–Briggs｜מִיכָה，第 2 項，彌 1:1 的摩利沙人，Bible Hub H4318",
+          "url": "https://biblehub.com/hebrew/4318.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 10,
+          "label": "和合本修訂版・神版｜彌 3:1–12，領袖、祭司、先知和聖殿的山",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 11,
+          "label": "和合本修訂版・神版｜彌 6:1–16，山嶺與百姓、家裏的量器",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 12,
+          "label": "Daniel Simundson，Cory Driver 修訂｜Introductory Issues in Micah，先知、文體與成書爭議",
+          "url": "https://enterthebible.org/courses/micah/lessons/introductory-issues-in-micah/",
+          "category": "學術導論"
+        },
+        {
+          "number": 13,
+          "label": "Bruce K. Waltke｜Micah，Invitation、Who Is Micah，書名、時代、三段編排和先知親自收集的看法",
+          "url": "https://www.thegospelcoalition.org/commentary/micah/",
+          "category": "福音派註釋"
+        },
+        {
+          "number": 14,
+          "label": "和合本修訂版・神版｜賽 1:1，卷首猶大王的名字",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 15,
+          "label": "和合本修訂版・神版｜耶 26:8–19，長老引述彌迦",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JER.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 16,
+          "label": "和合本修訂版・神版｜王下 18:9–17，兩座城與亞述",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 17,
+          "label": "The Met｜Cuneiform tablet: sale of real estate，86.11.443，年代、出處和材質",
+          "url": "https://www.metmuseum.org/art/collection/search/322058",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 18,
+          "label": "The Met｜ME86_11_443.jpg",
+          "url": "https://images.metmuseum.org/CRDImages/an/web-large/ME86_11_443.jpg",
+          "category": "館方圖檔"
+        },
+        {
+          "number": 19,
+          "label": "NET Bible｜Micah 2，1–2 節，床、晨光與第二行省略的動詞",
+          "url": "https://www.biblegateway.com/passage/?search=Micah+2&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 20,
+          "label": "和合本修訂版・神版｜彌 4:1–11，殿的山、樹下與巴比倫",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 21,
+          "label": "和合本修訂版・神版｜彌 7:1–20，等候、城牆及結束的禱告",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 22,
+          "label": "和合本修訂版・神版｜彌 5:1–5，圍城與伯利恆",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 23,
+          "label": "和合本修訂版・神版｜賽 2:2–4，刀、犁頭和學習",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 24,
+          "label": "和合本修訂版・神版｜拿 4:11，尼尼微",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 25,
+          "label": "和合本修訂版・神版｜鴻 1:1，論尼尼微",
+          "url": "https://www.bible.com/zh-TW/bible/2625/NAM.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 26,
+          "label": "和合本修訂版・神版｜賽 46:9–11，從起初指明末後的事",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.46.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 27,
+          "label": "和合本修訂版・神版｜提後 3:14–17，默示與教導",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2TI.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 28,
+          "label": "Brown–Driver–Briggs｜אֵל，表示能力的慣用語，同列箴 3:27、彌 2:1，Bible Hub H410",
+          "url": "https://biblehub.com/hebrew/410.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 29,
+          "label": "Bible Hub｜Micah 2:1，句末原因與手的後綴",
+          "url": "https://biblehub.com/interlinear/micah/2-1.htm",
+          "category": "逐詞語法"
+        },
+        {
+          "number": 30,
+          "label": "和合本修訂版・神版｜箴 3:27–29，手的力量、鄰舍和明天",
+          "url": "https://www.bible.com/zh-TW/bible/2625/PRO.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 31,
+          "label": "Open Scriptures Hebrew Bible｜Prov.xml，3:27–29，手和能做的善",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Prov.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 32,
+          "label": "和合本修訂版・神版｜王下 19:14–19，希西家在殿裏的禱告",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.19.RCUV",
+          "category": "經文對讀"
+        }
       ],
       "compareGroups": [
         {
@@ -218418,7 +218678,7 @@
           "館方把這件藏品歸入買賣記錄。它讓我們看見交易可以怎樣留下文字。它來自另一個地方，不能據此推斷彌迦書裏的人如何辦理交易，更無法證明這宗買賣曾經發生欺壓。[17][18]"
         ]
       ],
-      "devotionalLength": 274,
+      "devotionalLength": 271,
       "themes": [
         "彌迦與摩利沙",
         "誰在奪去田地",
@@ -218434,25 +218694,33 @@
         "1、3、6 章起首三聲聽，按七日分配，不把三個文學段落當三次事件。"
       ],
       "connections": [
-        "779 留下耕種者，783 樹下安坐對讀 747、767，786 產業和禱告，787 尼尼微，791 賽 24。箴 3:27–29 手中有能力與鄰舍的明天。"
+        "779 留下耕種者，783 樹下安坐對讀 747、767，786 產業和禱告，787 尼尼微，791 賽 24。箴 3:27–29 手中有能力與鄰舍的明天。",
+        "有力可助亦可奪。長老引用後以希西家回應勸阻處死耶利米，沒有等同於攤信的禱告。"
       ],
       "debates": [
         "Waltke 從 3:1 推想先知編排，Simundson 及 Driver 討論 4–5、7:7–20 和後代聽眾。耶 26:17–19 證流傳，未證最後編者。"
       ],
       "applications": [
-        "睡前挪動會議時間與他人的安排，記下手中的力量帶來的問題。"
+        "共用工作室要留意無梯級入口，畫一隻手並留一個問題。"
       ],
       "studyFocus": "導論從一塊田和一張床入門，自選 2:1–2 及成書補充收起後仍有全卷路線、試讀背景與問題。",
       "meditation": "只讀主文可選追問哪一戶人、哪一段。行動畫手記下問題，無須預讀。",
       "faith": "彌 3:8、提後 3:14–17 和賽 46:9–11，不以成書推測排除預告，保留傳寫過程的開放處。",
-      "range": "全卷"
+      "range": "全卷",
+      "annual3": {
+        "focus": "天亮以前的打算",
+        "study": "從被擄返回八世紀。先看床、田、手，再看三位王、兩都、誰發聲。先知年代與結集分開。",
+        "meditation": "手有力量時還有哪些人受到影響？",
+        "relationship": "有力可助亦可奪。長老引用後以希西家回應勸阻處死耶利米，沒有等同於攤信的禱告。",
+        "action": "畫手與問題，留給 786。"
+      }
     },
     "10765": {
       "id": 10765,
       "book": "彌迦書",
       "day": 781,
       "kind": "經文",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "מֻגָּרִים",
@@ -218466,190 +218734,226 @@
           "yāraḏ",
           "降下來",
           "彌 1:3、12",
-          "兩節都是基本式（Qal）第三人稱陽性單數完成式，第 3 節前面多了一個連接詞，寫成 וְיָרַד（wəyāraḏ）。第一次，降臨的是耶和華，祂走在地的高處。第二次，降下來的是災禍，句子交代了起點和終點，從耶和華那裏，一直到耶路撒冷的城門。第 3 節的腳步，現在離聽眾有多近？[2][3][4][26][31]"
+          "兩節都用基本式（Qal），主語是第三人稱陽性單數。第 3 節的 וְיָרַד（wəyāraḏ）是帶連接詞的完成式，接着「出來」繼續描寫上主的行動。第 12 節的完成式 יָרַד 前沒有這個連接詞。第一次，降臨的是耶和華，祂走在地的高處。第二次，降下來的是災禍，句子交代了起點和終點，從耶和華那裏，一直到耶路撒冷的城門。第 3 節的腳步，現在離聽眾有多近？[2][3][4][26][31]"
         ]
       ],
       "sources": [
-        [
-          "中文標準譯本｜彌迦書第 1 章，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/MIC.1.CSBT",
-          "繁體經文"
-        ],
-        [
-          "和合本修訂版・神版｜彌迦書第 1 章，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "新譯本｜彌迦書第 1 章，正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/MIC.1.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Mic.xml，Mic.1.1–16，詞形、代詞及 1:3、8、10 的經文異讀",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mic.xml",
-          "希伯來文底本"
-        ],
-        [
-          "NET Bible｜Micah 1，1:2–9、10–16，聖殿、丘壇、賞金、說話者、城門及地名",
-          "https://www.biblegateway.com/passage/?search=Micah+1&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "NABRE｜Micah 1，註 1:2、5–8、10–16，兩國都城、偶像、戰事、諧音和哀悼",
-          "https://bible.usccb.org/bible/micah/1",
-          "研讀註"
-        ],
-        [
-          "Bruce K. Waltke｜Micah，A Punitive Epiphany against Samaria 及 A Lament over Judah，1:1–16，水和石頭、城門及大衛的哀歌",
-          "https://www.thegospelcoalition.org/commentary/micah/",
-          "福音派註釋"
-        ],
-        [
-          "Brown–Driver–Briggs｜נָגַר，Hiphil 彌 1:6 倒下石頭，Hophal 彌 1:4 水的比喻，Bible Hub H5064",
-          "https://biblehub.com/hebrew/5064.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "和合本修訂版・神版｜王上 16:23–24，暗利在山上建城",
-          "https://www.bible.com/zh-TW/bible/2625/1KI.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "David J. Clark 等｜A Handbook on Micah，1:8，第一人稱的轉換、赤身赤腳與哀悼",
-          "https://tips.translation.bible/tip_verse/mic-18/",
-          "聯合聖經公會翻譯手冊"
-        ],
-        [
-          "Maggie Low｜The God Who Weeps，收於 Becoming a People of Light，頁 110–111 及註 13–14，另一種辨認哀哭者的讀法",
-          "https://www.ttc.edu.sg/english/wp-content/uploads/2023/10/Becoming-a-People-of-Light.pdf#page=128",
-          "舊約研究"
-        ],
-        [
-          "David J. Clark 等｜A Handbook on Micah，1:10，迦特、失敗的消息和塵土",
-          "https://tips.translation.bible/tip_verse/mic-110/",
-          "聯合聖經公會翻譯手冊"
-        ],
-        [
-          "SIL Translator’s Notes on Micah｜1:13a–c，套車目的、錫安與拉吉的罪",
-          "https://tips.translation.bible/tip_verse/mic-113/",
-          "翻譯及研讀註"
-        ],
-        [
-          "Brown–Driver–Briggs｜רֶכֶשׁ，彌 1:13，套車的馬，Bible Hub H7409",
-          "https://biblehub.com/hebrew/7409.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "和合本修訂版・神版｜王下 18:13–17，西拿基立與拉吉",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜王下 19:32–36，耶路撒冷沒有落入亞述王手中",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "David J. Clark 等｜A Handbook on Micah，1:16，受話者、城鎮和兒女、剪髮哀悼及末句的時間",
-          "https://tips.translation.bible/tip_verse/mic-116/",
-          "聯合聖經公會翻譯手冊"
-        ],
-        [
-          "The Metropolitan Museum of Art｜Openwork rattle，34.126.54，拉吉、年代、尺寸與公有領域標記",
-          "https://www.metmuseum.org/art/collection/search/323164",
-          "館藏原頁"
-        ],
-        [
-          "The Metropolitan Museum of Art｜Image and Data Resources，Open Access policy，公有領域圖像採 CC0",
-          "https://www.metmuseum.org/policies/image-resources",
-          "圖像使用條款"
-        ],
-        [
-          "H. B. Swete 編｜The Old Testament in Greek，第 3 冊，彌 1:5 的罪與 1:8 的第三人稱",
-          "https://biblehub.com/sepd/micah/1.htm",
-          "七十士譯本"
-        ],
-        [
-          "Brown–Driver–Briggs｜גָּלָה，Qal 第 3 義，彌 1:16 被擄，Piel 第 2 義，彌 1:6 掀開地基，Bible Hub H1540",
-          "https://biblehub.com/hebrew/1540.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜קָרַח，彌 1:16，剃頭與哀傷，陰性單數命令，Bible Hub H7139",
-          "https://biblehub.com/hebrew/7139.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜2Sam.xml，2Sam.1.20，迦特與宣告的語序",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Sam.xml",
-          "希伯來文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜撒下 1:17–27，大衛為掃羅和約拿單的哀歌",
-          "https://www.bible.com/zh-TW/bible/2625/2SA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜路 13:1–5，耶穌反問聽眾如何看受難的人",
-          "https://www.bible.com/zh-TW/bible/2625/LUK.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，Verb stems、Verb conjugation types、Person、Gender、Number",
-          "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
-          "希伯來文詞形"
-        ],
-        [
-          "和合本修訂版・神版｜王下 17:5–6，撒瑪利亞被圍、百姓被擄",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "David J. Clark 等及 SIL Translator’s Notes on Micah｜1:9，「她」所指、城門和首都兩種理解",
-          "https://tips.translation.bible/tip_verse/mic-19/",
-          "翻譯註釋"
-        ],
-        [
-          "British Museum｜Discover the Arab World，展品 12，Stone relief of the siege of Lachish，西拿基立在尼尼微的宮殿、拉吉之役及離城的人",
-          "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27",
-          "亞述史料解說"
-        ],
-        [
-          "Brown–Driver–Briggs｜בָּמָה，彌 1:3 地之高處，另見祭祀場所一義，Bible Hub H1116",
-          "https://biblehub.com/hebrew/1116.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜יָרַד，Qal 向下，彌 1:12 災禍降下，Bible Hub H3381",
-          "https://biblehub.com/hebrew/3381.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜פֶּשַׁע，彌 1:5、13，與罪並用的過犯，Bible Hub H6588",
-          "https://biblehub.com/hebrew/6588.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜חַטָּאת，彌 1:5、13，罪惡，Bible Hub H2403",
-          "https://biblehub.com/hebrew/2403.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Cameron B. R. Howard｜Commentary on Micah，Working Preacher，2022 年 11 月 13 日，1:3–5 的詩喻與耶路撒冷",
-          "https://www.workingpreacher.org/commentaries/narrative-lectionary/micah-2/commentary-on-micah-13-5-52-5a-66-8-2",
-          "先知書研究"
-        ],
-        [
-          "和合本修訂版・神版｜彌 2:1–2、8–9、13，田地、家庭、孩子和城門",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "The Met｜Openwork rattle，34.126.54 館方圖檔",
-          "https://images.metmuseum.org/CRDImages/an/web-large/me34_126_54.jpg",
-          "館方原圖"
-        ]
+        {
+          "number": 1,
+          "label": "中文標準譯本｜彌迦書第 1 章，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/MIC.1.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "和合本修訂版・神版｜彌迦書第 1 章，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "新譯本｜彌迦書第 1 章，正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/MIC.1.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜Mic.xml，Mic.1.1–16，詞形、代詞及 1:3、8、10 的經文異讀",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mic.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜Micah 1，1:2–9、10–16，聖殿、丘壇、賞金、說話者、城門及地名",
+          "url": "https://www.biblegateway.com/passage/?search=Micah+1&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 6,
+          "label": "NABRE｜Micah 1，註 1:2、5–8、10–16，兩國都城、偶像、戰事、諧音和哀悼",
+          "url": "https://bible.usccb.org/bible/micah/1",
+          "category": "研讀註"
+        },
+        {
+          "number": 7,
+          "label": "Bruce K. Waltke｜Micah，A Punitive Epiphany against Samaria 及 A Lament over Judah，1:1–16，水和石頭、城門及大衛的哀歌",
+          "url": "https://www.thegospelcoalition.org/commentary/micah/",
+          "category": "福音派註釋"
+        },
+        {
+          "number": 8,
+          "label": "Brown–Driver–Briggs｜נָגַר，Hiphil 彌 1:6 倒下石頭，Hophal 彌 1:4 水的比喻，Bible Hub H5064",
+          "url": "https://biblehub.com/hebrew/5064.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 9,
+          "label": "和合本修訂版・神版｜王上 16:23–24，暗利在山上建城",
+          "url": "https://www.bible.com/zh-TW/bible/2625/1KI.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 10,
+          "label": "David J. Clark 等｜A Handbook on Micah，1:8，第一人稱的轉換、赤身赤腳與哀悼",
+          "url": "https://tips.translation.bible/tip_verse/mic-18/",
+          "category": "聯合聖經公會翻譯手冊"
+        },
+        {
+          "number": 11,
+          "label": "Maggie Low｜The God Who Weeps，收於 Becoming a People of Light，頁 110–111 及註 13–14，另一種辨認哀哭者的讀法",
+          "url": "https://www.ttc.edu.sg/english/wp-content/uploads/2023/10/Becoming-a-People-of-Light.pdf#page=128",
+          "category": "舊約研究"
+        },
+        {
+          "number": 12,
+          "label": "David J. Clark 等｜A Handbook on Micah，1:10，迦特、失敗的消息和塵土",
+          "url": "https://tips.translation.bible/tip_verse/mic-110/",
+          "category": "聯合聖經公會翻譯手冊"
+        },
+        {
+          "number": 13,
+          "label": "SIL Translator’s Notes on Micah｜1:13a–c，套車目的、錫安與拉吉的罪",
+          "url": "https://tips.translation.bible/tip_verse/mic-113/",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 14,
+          "label": "Brown–Driver–Briggs｜רֶכֶשׁ，彌 1:13，套車的馬，Bible Hub H7409",
+          "url": "https://biblehub.com/hebrew/7409.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 15,
+          "label": "和合本修訂版・神版｜王下 18:13–17，西拿基立與拉吉",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 16,
+          "label": "和合本修訂版・神版｜王下 19:32–36，耶路撒冷沒有落入亞述王手中",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 17,
+          "label": "David J. Clark 等｜A Handbook on Micah，1:16，受話者、城鎮和兒女、剪髮哀悼及末句的時間",
+          "url": "https://tips.translation.bible/tip_verse/mic-116/",
+          "category": "聯合聖經公會翻譯手冊"
+        },
+        {
+          "number": 18,
+          "label": "The Metropolitan Museum of Art｜Openwork rattle，34.126.54，拉吉、年代、尺寸與公有領域標記",
+          "url": "https://www.metmuseum.org/art/collection/search/323164",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 19,
+          "label": "The Metropolitan Museum of Art｜Image and Data Resources，Open Access policy，公有領域圖像採 CC0",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "category": "圖像使用條款"
+        },
+        {
+          "number": 20,
+          "label": "H. B. Swete 編｜The Old Testament in Greek，第 3 冊，彌 1:5 的罪與 1:8 的第三人稱",
+          "url": "https://biblehub.com/sepd/micah/1.htm",
+          "category": "七十士譯本"
+        },
+        {
+          "number": 21,
+          "label": "Brown–Driver–Briggs｜גָּלָה，Qal 第 3 義，彌 1:16 被擄，Piel 第 2 義，彌 1:6 掀開地基，Bible Hub H1540",
+          "url": "https://biblehub.com/hebrew/1540.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 22,
+          "label": "Brown–Driver–Briggs｜קָרַח，彌 1:16，剃頭與哀傷，陰性單數命令，Bible Hub H7139",
+          "url": "https://biblehub.com/hebrew/7139.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 23,
+          "label": "Open Scriptures Hebrew Bible｜2Sam.xml，2Sam.1.20，迦特與宣告的語序",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Sam.xml",
+          "category": "希伯來文對讀"
+        },
+        {
+          "number": 24,
+          "label": "和合本修訂版・神版｜撒下 1:17–27，大衛為掃羅和約拿單的哀歌",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2SA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 25,
+          "label": "和合本修訂版・神版｜路 13:1–5，耶穌反問聽眾如何看受難的人",
+          "url": "https://www.bible.com/zh-TW/bible/2625/LUK.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 26,
+          "label": "Open Scriptures Hebrew Bible｜Hebrew Morphology Codes，Verb stems、Verb conjugation types、Person、Gender、Number",
+          "url": "https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html",
+          "category": "希伯來文詞形"
+        },
+        {
+          "number": 27,
+          "label": "和合本修訂版・神版｜王下 17:5–6，撒瑪利亞被圍、百姓被擄",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 28,
+          "label": "David J. Clark 等及 SIL Translator’s Notes on Micah｜1:9，「她」所指、城門和首都兩種理解",
+          "url": "https://tips.translation.bible/tip_verse/mic-19/",
+          "category": "翻譯註釋"
+        },
+        {
+          "number": 29,
+          "label": "British Museum｜Discover the Arab World，展品 12，Stone relief of the siege of Lachish，西拿基立在尼尼微的宮殿、拉吉之役及離城的人",
+          "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27",
+          "category": "亞述史料解說"
+        },
+        {
+          "number": 30,
+          "label": "Brown–Driver–Briggs｜בָּמָה，彌 1:3 地之高處，另見祭祀場所一義，Bible Hub H1116",
+          "url": "https://biblehub.com/hebrew/1116.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 31,
+          "label": "Brown–Driver–Briggs｜יָרַד，Qal 向下，彌 1:12 災禍降下，Bible Hub H3381",
+          "url": "https://biblehub.com/hebrew/3381.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 32,
+          "label": "Brown–Driver–Briggs｜פֶּשַׁע，彌 1:5、13，與罪並用的過犯，Bible Hub H6588",
+          "url": "https://biblehub.com/hebrew/6588.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 33,
+          "label": "Brown–Driver–Briggs｜חַטָּאת，彌 1:5、13，罪惡，Bible Hub H2403",
+          "url": "https://biblehub.com/hebrew/2403.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 34,
+          "label": "Cameron B. R. Howard｜Commentary on Micah，Working Preacher，2022 年 11 月 13 日，1:3–5 的詩喻與耶路撒冷",
+          "url": "https://www.workingpreacher.org/commentaries/narrative-lectionary/micah-2/commentary-on-micah-13-5-52-5a-66-8-2",
+          "category": "先知書研究"
+        },
+        {
+          "number": 35,
+          "label": "和合本修訂版・神版｜彌 2:1–2、8–9、13，田地、家庭、孩子和城門",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 36,
+          "label": "The Met｜Openwork rattle，34.126.54 館方圖檔",
+          "url": "https://images.metmuseum.org/CRDImages/an/web-large/me34_126_54.jpg",
+          "category": "館方原圖"
+        }
       ],
       "compareGroups": [
         {
@@ -218726,7 +219030,8 @@
         "1:5、13 罪過和罪惡次序對倒，北方的過犯竟在南方找到。從指責拉吉到召猶大為兒女舉哀。"
       ],
       "connections": [
-        "780 田回看城石。撒下 1:20 迦特移到句首，路 13:1–5 耶穌反問誰有罪。782 彌 2:8–9 誰在逐人離家。"
+        "780 田回看城石。撒下 1:20 迦特移到句首，路 13:1–5 耶穌反問誰有罪。782 彌 2:8–9 誰在逐人離家。",
+        "迦特移到句首。希臘古譯第 5 節罪、第 8 節陰性第三人稱。希伯來文我以先知為先，也列上主說。路加另有悔改呼籲。"
       ],
       "debates": [
         "1:5 丘壇與古希臘譯本罪惡，8 節先知與上主哀哭兩讀，10 節巴歌與強調禁令，16 節被擄時態及母城的孩子。"
@@ -218737,7 +219042,14 @@
       "studyFocus": "門出現兩次後何以返回拉吉？收起 Low 的讀法及經文對讀，仍從 5、9、12、13、16 節回答責任和哀傷。",
       "meditation": "兩次城門稱呼、剪去末句其他字的損失和安靜記念，都能只用第 1 章。",
       "faith": "正視 1:12 災禍從上主而來，不用來裁斷每位離鄉者的個人罪責。祭祀與不忠意象不作制度重建。",
-      "range": "1"
+      "range": "1",
+      "annual3": {
+        "focus": "災禍到了誰的城門",
+        "study": "水與倒石、兩次降下、三次到。罪與罪過在 5、13 節逆序換數。猶大問責與喪子哀情同存。",
+        "meditation": "合照缺席的人，失去不能推定個別罪責。",
+        "relationship": "迦特移到句首。希臘古譯第 5 節罪、第 8 節陰性第三人稱。希伯來文我以先知為先，也列上主說。路加另有悔改呼籲。",
+        "action": "慢讀喜愛與離開，為分隔家人代禱。"
+      }
     },
     "30766": {
       "id": 30766,
@@ -298751,7 +299063,7 @@
       1,
       1095
     ],
-    "readThrough": 773,
+    "readThrough": 781,
     "key": "read 是本輪實讀的文章。revisit 只按日程定位，未作結論。空白論點表示未讀至相關段落。",
     "themes": [
       {
@@ -304222,6 +304534,30 @@
             "id": 10731,
             "book": "以賽亞書",
             "range": "1"
+          },
+          {
+            "day": 774,
+            "id": 10759,
+            "book": "列王紀下",
+            "range": "23:21–37"
+          },
+          {
+            "day": 775,
+            "id": 10760,
+            "book": "列王紀下",
+            "range": "24"
+          },
+          {
+            "day": 779,
+            "id": 10764,
+            "book": "列王紀下",
+            "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
+          },
+          {
+            "day": 781,
+            "id": 10765,
+            "book": "彌迦書",
+            "range": "1"
           }
         ],
         "claim": "導論提出土地受傷，創 7 的水反照分水。蛇扭轉許可。創 3 直接咒詛蛇和地，創 4 直接指該隱。穿衣與逐出、追究與保護並讀。6:8–9 的先後不足以證明因果。死亡名單和罪責判斷分開。8:21 依然提到惡。9:25 是挪亞發言。語言多樣不等同受咒。從權柄到赦罪，再讀 3:30 的指控與賽 6 的審判，未把聽不懂直接定作褻瀆。悔改也向掌權者發出。人心發出惡，門徒仍可能心硬。法老全家受災和撒萊的虐待各追問責任，受祝福沒有豁免傷害鄰舍的後果。本來為城求情的人被基拉耳王反問。羅得被拉出不解消女兒面對的傷害，憐恤、記念、審判分辨。詩 1 的審判使人追問道路的盡頭，詩 19 的僕人求赦免自己尚未察覺的過犯。詩末罪人之願仍留難題。絆倒、捨財、無花果、收租各有受眾。從樹和園戶不可推出對整個民族的定罪。侵吞與長禱告、同杯與失信、兩次雞叫後的淚、空墓特別點名彼得。失敗沒有被刪去。報信、受責與同工，受召後仍有自保、偏愛與欺騙。受騙者也可能欺騙別人，不能把苦難當作報應證明。偷取、隱瞞與欺詐重現。以掃未收禮先擁抱，示劍一役後沒有人追趕也不等於行為獲肯定。慾望生出罪，神用真道生了我們。雅 4:6 的恩典與 5 章的審判都面向具體關係。雅各說「若」犯了罪，沒有據病診罪。猶大承認具體失責，兄弟們自己把眼下的困境與過去相連。猶大說上帝查出罪孽，銀杯卻是管家放的。相認時約瑟點出被賣，未交代各人怎樣認罪。創 49 所咒的是怒氣，分散的卻是人。約瑟讓害他的人家中有飯吃，仍說明人的惡意。拒絕報復與補償責任分述。王的心、王、耶和華輪流作主語。災前的警告也向埃及人發出。羅 9 先引出 33 的憐憫，再引出 9 的法老。出 14 與詩 78、106 都留下海中死亡。試探、貪慾與上帝記念人的短暫並存，不能以疾病倒推罪責。記得軍隊死亡的答唱與顧及眾生的飯桌並存。跨代追討和法庭不可代罪須分辨說話對象，敬畏的指向在不犯罪。約書中神聽見受欺者，群體的生育應許不能倒推個人的罪。來 1 首提罪即講潔淨。受試探有別於犯罪。受警告的人仍被稱為親愛的，不能由害怕回推棄絕。聖物也有干犯的危險。滅絕全體之災撤回後，殺戮、代求、降災、同行和重新立約仍有待分讀。看見金牛犢後再看按命而作的工。利 4 把尚未知曉與罪責分開，第一案無赦免句不等於定罪。比較未察覺的接觸、起假誓、沒有吩咐的火與失子的祭司沒有吃羊。產後或房屋得潔淨，不等於宣告有人犯錯。利 15 把身體狀態和過犯分開處理。活羊帶走所承認的罪。來 10 把上帝不再記罪的應許與蓄意棄絕的警告一同讀。管教中有兒女身分，警告也臨到領受國度的「我們」。利 18 說行禁事的人玷污土地，受害者不承擔加害者的罪。利 20 追究對交出兒女閉眼的群體，利 24 限定見證與裁決。利 26 把刑罰和不毀約並讀，沒有許可從災禍倒推個人罪責。已有過犯要賠償，沒有證據的猜疑不可當成認罪。意外沾染、另定守節日期和執意不守各有處理。哀求、厭棄、不慎、故意和接觸死者須分辨。水流出仍有領袖問責，赦免仍留下下一代要走的路。望蛇得活、毗珥瘟疫和摩押平原的數點各有界限。兩次人數之差不是死者合計。摩西不入地，米甸的戰俘，失約的罪和失地的警告各有對象。民 35 有罪責與保護並列。上去與不上去都曾成為悖逆。失地後仍可尋求，摩西從出埃及求情。重新鑿版後仍要更新內心。申 13 不可憐憫與蒙憐憫的對象不同，受苦的禱告者仍能求伸冤。背約、妄言、偽證、滅城、未破命案、性侵與死刑分列。受害者沉默絕非同意。各人為己罪受刑，隱行的惡卻由全體答阿們。圍城和流散後仍有回轉與被招聚的盼望。勿由個人災禍倒推犯罪。耶利哥的禁令轉及自己的營。艾城可取財物也有明示界線。不可據兒女同行替他們認罪。領袖未求問，仍須守存命的誓。另讀書 11:20 的剛硬，勿消解居民在戰爭中的死亡。 追究背約和因哀聲動憐憫出現在同一段歷史裏。 敘事指出合謀的責任，也記下參孫求水得生。 從求告、戰敗到饑荒與喪親，不由結果替敘事補上上主的判詞。 太 1 先說救百姓離罪，太 3 叫人結出果子，愛子受試探不等於犯罪。 向父求免債的人也要饒恕。救百姓的主親自向作惡的人宣判。 哈拿的不育不等於受罰。以利家則有具體判詞。求王者仍蒙眷顧。 雅比之戰後攔阻報復，撒母耳照實指出過錯仍代禱，馬太記人子有赦罪權。 看過異能的城、指控者和聽見道的人在判決前如何回應，各段有不同見證。 一城的不信、命令殺人、王被棄與追捕受阻，不能從受苦和成敗推算誰有罪。 人的命令、阻止流血和先知的審判分清責任，不拿判語解釋一切病痛及死亡。 病人可哀哭，受屈者可申辯，保羅以人人都在罪下引向白白稱義。 王的判決、詛咒與神的審判要分清，慈愛和管教在王家同現。 上主使王得勝也追究王所作的惡，赦免不抹去傷害。 按行為報應、免債後的警告和枯樹的記號須辨文體。 能夠評理也可能拒絕回轉。王家的審判與人的施害責任分清。 血債所指、王的承認和受苦者的遭遇不可互換。 罪可承認，誣告仍可申訴。不由身體衰弱倒推出人犯罪。 按所做與未做審判。受審的人子說流血使罪得赦，群眾不能代上帝宣告咒詛。 受害不能判定是否蒙愛。失信的亞迦牽連以色列。 失信連到被擄和掃羅，迎櫃的災禍又由王重述群體的責任。 止災先於獻祭，王下命處決和敘事者宣告應驗須分開。 世人皆有罪不抹去具體責任，王也須回應已聽見的話。 奪財者反喪自己，惡人被己罪所纏，仍可在受勸時轉身。 在地上受報、受苦中的拯救和審判各人所行，需要分別讀智慧、福音和兩封書信。 過犯可承認離棄，失公道的審判仍在上帝的審判之下。 沒有無罪的義人，遲延的審判與青年人的喜樂並讀，孩子的美善與患病不成因果。 王朝更替不消責任。延後與應驗都要查明誰承擔後果。 王的判語不能直接推到僕人、兒女和受苦者身上。 受苦和安逸都不能直接判定善惡。窮人的冤屈仍需查明。 咒願、悔罪和羨慕欺壓者都有自己的說話位置。 由受苦推罪、要求承擔誓罰和本人認罪須分清。 判斷言論與推定罪行不同。撤回妄言仍可以說出冤情。 王的死、孩子的傷害、摩押的獻祭與軍官之死需要逐次分辨敘述者的解釋。 王室的血債、耶戶的作為和先知的警告分開判讀。 對暴力的追討、沒有回轉與代求後止息各有聽眾。 有罪國度與雅各家、耶戶家與以色列家各有判語。尋求醫治的人還要面對自己的罪責。",
@@ -305852,6 +306188,44 @@
             ],
             "claim": "宣告、離惡、止災與先知的抗議形成一個問題。賽 1 再分辨悖逆者和歸正者。",
             "recheck": "回查耶 18 窯匠比喻中的國族、建造與拆毀。"
+          },
+          {
+            "batch": [
+              774,
+              781
+            ],
+            "evidence": [
+              {
+                "day": 774,
+                "id": 10759,
+                "book": "列王紀下",
+                "range": "23:21–37",
+                "passage": "列王紀下 23:21–37"
+              },
+              {
+                "day": 775,
+                "id": 10760,
+                "book": "列王紀下",
+                "range": "24",
+                "passage": "列王紀下 24"
+              },
+              {
+                "day": 779,
+                "id": 10764,
+                "book": "列王紀下",
+                "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30",
+                "passage": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
+              },
+              {
+                "day": 781,
+                "id": 10765,
+                "book": "彌迦書",
+                "range": "1",
+                "passage": "彌迦書 1"
+              }
+            ],
+            "claim": "瑪拿西的血債、兩都受指控和亡國先後相連。名冊本身不能裁斷個人有罪。",
+            "recheck": "路 13 再分聽眾與死者。"
           }
         ]
       },
@@ -307231,6 +307605,24 @@
             "id": 10758,
             "book": "列王紀下",
             "range": "23:1–20"
+          },
+          {
+            "day": 774,
+            "id": 10759,
+            "book": "列王紀下",
+            "range": "23:21–37"
+          },
+          {
+            "day": 776,
+            "id": 10761,
+            "book": "列王紀下",
+            "range": "25"
+          },
+          {
+            "day": 779,
+            "id": 10764,
+            "book": "列王紀下",
+            "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
           }
         ],
         "claim": "由立約對象發問。出 31 的安息日記號有特定群體。父親對挪亞的期盼和巴比倫神話結尾都須與上帝後來親口立約分開。創 6:18 初提約，8:21 內心決定，9:8–17 向一家說話，及於眾生。先聽向後裔的賜地應許，再辨本人如何取得墓地。地、後裔與上帝親自作他們的上帝。立約記號、承約人和賜福範圍需分辨。三次提年歲、日期，記下兩人各自發笑。將軍非各與王所求的誓、上帝指着自己所起的誓、僕人可免責的誓各有不同對象。應許之地只買下一塊墓地。家人祝願後裔得城門，祖先誓言與祝詞的聲音有別。詩 2 與大衛之約的父子稱呼並看。詩 33 的盾牌與亞伯蘭所聽的話互照。利 2 的鹽與供物要分辨。出 2–3 記念與先祖的約，馬可用荊棘篇回答撒都該人，保留關係和信守應許兩種論證。馬可在立約的血中加上「我的」，較短讀法沒有「新」。耶 31、路 22 和林前 11 的說法各讀。加利利的約定在失散以前。席間立約之血、別是巴互不加害、承接先祖應許與個人許願，說話者、約的雙方與所承諾之事各不同。石堆立約限制加害，數點家產與後裔，再次起名連着土地與君王。創 17 的割禮記號可被濫用。同讀雅 1:12、2:5 給愛神者的應許。雅 2:23 回讀亞伯拉罕，記下與羅 4 不同的論證步驟。海沙形容存糧，與創 22、32 的後裔應許相似，所數的對象已變。同在的應許伴以撒留下，也伴雅各下去。家族將來與個人歸葬要分辨。雅各在埃及接納兩個孫兒、論支派、吩咐歸葬。約瑟盼望上帝必眷顧。出 2:24 記念與三位先祖的約，3:16 向長老轉述時改為第一人稱「我已眷顧」。割禮先出現在西坡拉一家的險境，後見於逾越節的條例。出 6 記念先祖的約，加 3 則以約和律法的先後論應許。約瑟的誓詞被實踐。詩 77 追問慈愛，105 寫記念先祖，106 把這約帶到已被擄、尚待聚集的人中間。鷹翅背負在「若」之前，立約的話要求一同回應。葉特羅勸摩西與百姓在山下的請求，分別顯出誰在聽。宣讀約書、灑血、上山吃喝各有次序。希伯來書信末稱永約之血，後段才詳讀對照。赫人條約用來辨聽眾與效忠。安息的應許留下。創 22 的誓言顯明神的旨意，櫃中的見證與櫃蓋上的聲音各有位置。安息日是立約雙方的記號。摩西求記念先祖之誓，地仍要給，同去卻要再求。新版的書寫主語要核前後文。重新立約後安置法版。記念先祖之約、素祭加鹽及分給祭司的鹽約各問對象。利 12:3 的第八天連着創 17 的約，路 2:21 再連到耶穌得名，與潔淨期滿分日。從起誓立祭司到耶利米向兩家許下新約，再到立約的血。來 10 摘引的重點在赦免。人在地上寄居，既領受具體應許也未同得終局。來 12 的灑血與 13 章祝福中永約的血相照。供餅的永約、敵地仍蒙記念的約各有對象。兩次數點把讀者引向哪一代人得以承受土地。上帝把自己的名放在百姓身上。摩西求何巴同行，以耶和華應許給以色列的好處邀請他，未記下最後答覆。金牛犢之後的代求在民 14 和詩 90 各有取捨。鹽約另有供養祭司家屬的處境。摩押王求撤福、掃羅失位與上帝遺憾有不同所指。平安的約具體指向非尼哈一家。裁決與應許的履行跨越領袖任期。給女兒與留地在支派兩件事同時成立。名冊不能限定今日聽約的人。誓言、守約和領受得財能力不使人有功可誇。約版重寫、兒女受教。預告應驗仍要辨方向，詩人向上帝求記念祂的話。何烈代聽、擴地承諾及持守約者的歸屬，各有不同聽眾。初熟果子使後人同述祖先經歷，摩押之約及於缺席者。心受割禮、見證之歌、摩西未渡與給列祖之誓並存。列祖所受應許與違約者不得見地之誓並置。喇合替家求誓，兩探子後來受命踐諾。基遍之誓帶來救援責任。給迦勒的承諾和五姊妹的裁決各在分地時落實。 賜地的好話全都應驗，眾人仍要聽從。士 2:1、20 區別雙方的作為。 回顧出埃及的先知與示劍樹下的選擇，讓百姓重聽事奉誰的問題。 奉上主名、群體重誓、本人立誓和附條件的承諾各有說話者。 婦女盼望拿娥米有人奉養。馬太從大衛家被遷之後仍能說基督。 馬利亞記念對亞伯拉罕的應許。出埃及記明說記念約，敵城的哀聲仍待回應。 耶和華為自己的名不撇棄百姓。王朝、詩歌和使徒所說的應許有不同歷史位置。 約拿單的愛、贈物、冒險與後裔的安危在三天的故事裏逐步展開。 朋友立約、向王起誓、亞比該提及堅固的家，須區分各人所能應允的事。 詩 16 在徒 2 與王位誓言相連，詩 18 王的感恩尚未唱完。 約拿單的情誼、眾長老的約與上主為大衛立家，締約者與所承擔的責任各異。 對故人後代的恩慈有立約和報答兩種緣由。拿單宣告立家也向王追責。 上帝對三位先祖的承諾在拯救和復活論證中有不同位置。 誓言保護誰，王家領約後又為誰求情？ 記念慈愛和約、算為義與上主的信實。 出 24 的血與約中間多了我的。耶 31 的赦罪與林前 11 的新約各自交代。 主說到約與同喝。大衛的後裔延續，家譜沒有重建王位。 長子名分、立王之約和上帝為王建立家室各有受惠者。 星辰是先祖應許，立王與守約涉及大衛的子孫。王對示每的誓言另有異讀。 海沙呼應應許，殿內石版指回何烈，大衛家和耶羅波安家分別受話。 背棄盟約有關係的代價，智慧的宴飲與賽 55 所宣告的永約要分辨。 建立耶羅波安的家與聽從相連，分國與王家被剪除不可併為同一判語。 給大衛的延續，十二支派和先知申訴的背約。 百姓屬於上主，王求能判斷。 出 2 記念約，申 28 向以色列說，不拿盟約福禍給個別受苦者定性。 盟約警告作為並讀，王室的燈在代下有立約明文。 王民的約、先祖的約和出埃及以來的命令，對象和應許各有側重。 弟兄的盟約和上主認識的一家各有責任。 我的子民、你的神和兩個否定詞，沿着稱呼讀約的破裂與恢復。",
@@ -308278,6 +308670,37 @@
             ],
             "claim": "為大衛保護這城、在殿立名的應許、律法書及公開立約。不可用曾被保護來免除今日的責任。",
             "recheck": "774 解決平安歸墓與米吉多。"
+          },
+          {
+            "batch": [
+              774,
+              781
+            ],
+            "evidence": [
+              {
+                "day": 774,
+                "id": 10759,
+                "book": "列王紀下",
+                "range": "23:21–37",
+                "passage": "列王紀下 23:21–37"
+              },
+              {
+                "day": 776,
+                "id": 10761,
+                "book": "列王紀下",
+                "range": "25",
+                "passage": "列王紀下 25"
+              },
+              {
+                "day": 779,
+                "id": 10764,
+                "book": "列王紀下",
+                "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30",
+                "passage": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
+              }
+            ],
+            "claim": "曾救城和後來棄城都說明對象與處境。忠誠真實，並不保證免受長久積存的後果。",
+            "recheck": "等代下 35–36 及耶 52 重核結語。"
           }
         ]
       },
@@ -314233,6 +314656,42 @@
             "id": 10756,
             "book": "列王紀下",
             "range": "21"
+          },
+          {
+            "day": 775,
+            "id": 10760,
+            "book": "列王紀下",
+            "range": "24"
+          },
+          {
+            "day": 776,
+            "id": 10761,
+            "book": "列王紀下",
+            "range": "25"
+          },
+          {
+            "day": 778,
+            "id": 10763,
+            "book": "列王紀下",
+            "range": "列王紀下 25:8–22"
+          },
+          {
+            "day": 779,
+            "id": 10764,
+            "book": "列王紀下",
+            "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
+          },
+          {
+            "day": 780,
+            "id": 20765,
+            "book": "彌迦書",
+            "range": "全卷"
+          },
+          {
+            "day": 781,
+            "id": 10765,
+            "book": "彌迦書",
+            "range": "1"
           }
         ],
         "claim": "受造的地、寄居的先祖與被擄後可能的讀者分層。從土而出、歸土、離園、地接血、不能安身、雙手求安慰，先讀清不同原因。土地再有出產，已有居民的迦南要在第 49–50 日再讀。賽 40 安慰經歷被擄的人，結 17 由被帶去到親自栽種。結 12 的行裝屬被擄預告。創 23 的外人需協商墓地，來 11 延至天上的家鄉。抵達時地上早有居民。寄居、分地和得地進度各異，不能把後來讀法或買地手續移到初到之日。寄居者在城門受排擠，在水井爭執中立約，在墓地交接中取得產業。勿把希伯崙和示劍兩次買地混作一宗。送別、驅離和回來安葬有不同主動權。十四次詩篇選讀要分清王朝、被擄和歸回的聲音。為福音撇下田地和家，得來的群體也有迫害。殿門口受欺壓的寄居者與在殿中喜樂的外族人分讀。田產留給誰，逃離猶太的對象，四方召聚所指。迫害中的忍耐不排除離開危險。寄居與作客、井水和結盟、肥土與甘露的兩種譯法、夢見腳下之地、父家與異鄉。回鄉路上的兩座父家、不可過界加害的石堆、購買田地、墓地、本地居民的更替和過境付費。雅 1:1 的散居沒有交代某次遷徙的年份，不把受信者劃入單一流徙事件。寄居迦南、被帶下埃及、外地買糧。對照約瑟所說受苦的地方與他握有的權力。帶家眷和牲畜寄居要有牧地。雅各也用寄居談三代年歲，來 11 由此類身分重新思考家鄉。雅各歸葬，全家仍回埃及。示劍的購地、刀弓與後來安葬各有說法。摩西成家仍稱寄居者。所應許的美地已有六族居住。先祖在應許之地寄居。出 12:40 的抄本有埃及一地或兩地之別，不能把居住年期一概當作服苦役的日子。骸骨由埃及起行。詩 105 的寄居者蒙保護，後來收別人耕種的田。詩 106 流血污地，被擄者仍求歸回。跨越約旦的回顧、得地與食物來源轉換相連。申 1 以寄居者的訴訟考驗聽訟者，守安息與擁有別族奴僕的張力保留。兩次提寄居的經歷，同一章也說驅逐居民。受命者、受影響的人與今日讀者分列。百姓想回埃及、書 21 全境安寧和先祖等候天鄉，要分辨領受與完全實現。誰能歇工也牽涉寄居者。以色列人得地，當地六族卻被驅離。朝聖時土地獲看顧的應許有其對象。人在西奈，已聽見栽樹後的等待和失地以後的記念。分敘事時地與編訂假說。營外有察看、獨居和放灰之處。迦南房屋的石頭運到城外，淨與不淨也要按地點分。先知在家園破裂中宣告與兩家立約。聽眾曾被奪去家產，講員重提他們知道自己有更長存的產業。來 11 與 13 的寄居者等候上帝預備的城。利 17–19 的寄居者與本地人同受約束，也可拾取遺穗。土地的警告同樣臨到以色列。土地可吐出居民，也可重享安息。禧年有買回和交還的規則，買來再獻的地與祖業有別。離鄉者卻不能憑禧年算歸期。同守一例的寄居者與獲邀同行的何巴有不同身分。以色列人也需要熟悉曠野的人。記憶中的埃及、探子報告、子女承受與將來在地上獻祭，並置以東拒絕借道。避開以東、佔領西宏的地和日後分業分層。園子是祝詞，按人數及抽籤則是命令。起點、界線、定居、分配、回家和婚後承業分讀。民 33 沒有抹去被驅逐的人。回憶河東定居要讀到兩群孩子。交地、供水、失去家園、流散回歸各有主語。寄居者有衣食、節期與城中的一份，詩人用同一身分求指引。地業的遠近影響宰牲。土地牽涉逃城距離、被逐的居民、未決血債與避難者自選住處。田地、地界與寄居者的生計相連。從被拔出到流散中回轉，摩西則只得看見應許之地。腳掌之地有具體界線。河東勇士和河西居民所見不同。營外到民中有敘事空白。勝過君王、抽籤、求地、測界與定居各有時間。地界記錄、居民、約與生計不能互代。士 18 還要回看失去家園的城。 基色是利未城，也有人居住和服役。領地、居住、勢力和勞役需分開。 領土辯詞與渡口攔截，土地爭議可以發生在群體內外。 分業、安居和回鄉有不同條件，糧食與親屬權利進入同一個家庭。 贖回產業、王被擄、避難往埃及及北地受侵不可混成一場流徙。 詩 37 面對惡人得勢，謙卑人承受土地。馬太保留這個應許。 約櫃被擄、輾轉各城和收回地界有各自的節奏。 王宮、家中、田野和外族城門都不能讓逃亡者安頓，留心逃難者怎樣影響收留者。 離開產業、寄居受城和敗軍之後的棄城，逐次問土地易主牽涉哪些人。 從出逃、盼歸到作客和量地，用能否安居辨認人的需要。 寄居者的兒子、逃離的比錄人、受栽植的百姓和後來焚毀的王宮，不屬同一時期。 祖業歸還與戰俘被帶走各有權力背景。 出逃、流亡、不得見面和渡河不等同國家被擄。 土地牽涉個人權益、基遍人的安居和全地災害。 歸回以後的讀者、鄰國的城和西緬牧地各有其歷史位置。 河東失地、利未得城、建城與被遷同在一份跨代記憶中。 大衛召集寄居者，自己也稱客旅。異鄉讀者與受王限制居所的示每不是同一處境。 被擄者未能起行已能求憐憫，過路者會問這地和殿何以成為如此。 安居既是盼望，也是鄰舍不應受到侵害的信任。 窮人的收成和孤兒的田界，分別受不公和侵佔威脅。 分國後仍是弟兄。離開耕地與分散到大河以外有不同脈絡。 買山與奪園、返城及歸葬各有地名。 外地、被擄及殿毀以後的祈求。 家中陌生與家宅被奪，和得 4 的土地贖回分讀。 承受土地、在神面前寄居、名字留在土地，與可贖產業的規定分讀。 地界、田間餘穗和田地的控訴把產業連到弱者的生活。 荒地受雨、野獸有居所，女兒在兄弟中有產業。 小女孩的去向沒有交代，婦人卻得回土地及收成。 拿伯田地、以拉他和加利利的居民，撒瑪利亞的雙向遷徙，在王朝更替中重新定位。 從吉珥、大馬士革到亞拉巴，要辨認遷徙和疆界的不同說法。 地可以量給別人，栽種的人需要留下，國界的挪動也要用一家人的產業來衡量。",
@@ -315478,6 +315937,58 @@
             ],
             "claim": "一頓自己的飯後將被帶走，與留在本地再次下種對讀。王室、餘民與土地相繼成為被擄預告的對象。",
             "recheck": "775–779 誰留下？誰有飯吃？"
+          },
+          {
+            "batch": [
+              774,
+              781
+            ],
+            "evidence": [
+              {
+                "day": 775,
+                "id": 10760,
+                "book": "列王紀下",
+                "range": "24",
+                "passage": "列王紀下 24"
+              },
+              {
+                "day": 776,
+                "id": 10761,
+                "book": "列王紀下",
+                "range": "25",
+                "passage": "列王紀下 25"
+              },
+              {
+                "day": 778,
+                "id": 10763,
+                "book": "列王紀下",
+                "range": "列王紀下 25:8–22",
+                "passage": "列王紀下 25:8–22"
+              },
+              {
+                "day": 779,
+                "id": 10764,
+                "book": "列王紀下",
+                "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30",
+                "passage": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
+              },
+              {
+                "day": 780,
+                "id": 20765,
+                "book": "彌迦書",
+                "range": "全卷",
+                "passage": "彌迦書 1–7 章，試讀 2:1–2"
+              },
+              {
+                "day": 781,
+                "id": 10765,
+                "book": "彌迦書",
+                "range": "1",
+                "passage": "彌迦書 1"
+              }
+            ],
+            "claim": "被擄分多次，田裏的工人與被擄的人、君王和孩子不可互相代替。留在土地上與擁有產業有別。",
+            "recheck": "耶 24、39–41 核兩筐、留地、回來與再走。"
           }
         ]
       },
@@ -317571,6 +318082,18 @@
             "id": 10758,
             "book": "列王紀下",
             "range": "23:1–20"
+          },
+          {
+            "day": 774,
+            "id": 10759,
+            "book": "列王紀下",
+            "range": "23:21–37"
+          },
+          {
+            "day": 780,
+            "id": 20765,
+            "book": "彌迦書",
+            "range": "全卷"
           }
         ],
         "claim": "創 2:3 是上帝使日子成聖。出、申才向人頒下守日要求。創 3:16 的第三人稱和 4:7 的第二人稱不可互換。出 22 受託照管的律例不能替該隱開脫。追討血、護衛人命與人類行刑權須分清。父輩的過錯不能充作孩子的證據。利 14 分辨復原與進營。摘麥、聖餅及安息日行善涉及不同規定。利 15 的禮儀狀態、利 18 與申 25 的家庭處境、古人傳統與誡命各別。分開食物類別和飯前潔淨。不替同行者捐出報酬。家中的權力和割禮日期分別查核。回去的吩咐沒有給旁觀者處置受傷者的權力。款待不得以犧牲家人為代價。知道責任後須行動，誓約有責任人和範圍，敬畏不能作傷害的許可。創 18 的道路與詩 1 的兩條路交接。書 1 給領袖、申 6 給家戶、申 17 給君王的要求分別閱讀。鹽與祭物、休書與一體、誡命與窮人、抵押的衣裳和婚姻留名各有對象。區分條件、吩咐、爭論和當代應用。申 6 的三項和可 12 的四項，利 19 的鄰舍和寄居者。申 15 的窮人與申 19 的證據責任。父親分產、列祖與西奈、獻柱與禁令、娶姊妹、當日付薪均按各文本所處時間與受眾讀。受託人舉證、供養父母、飲食記憶、婚聘和暴力、潔淨及鄰邦地界。保羅引兩處經文規勸教會。雅 2 連同利 19:15、18 讀愛鄰與審判。4:11 的論斷與 5:4 的追討工價不能互相抵銷。親屬稱謂與販賣同胞、亡兄留名、拒絕得罪上帝，與後列律法對讀時分辨家族敘事和城門程序。作保的人成為自願受罰者。與申 19 的查證程序對照。路 3 對各人的吩咐另有對象。出 1 與利 25:43 共用嚴厲管轄的用語，須連讀後者容許買外族人的條文。徒 7 講摩西搭救同胞，未把殺人寫成神命。君王不許停工，逾越節的吩咐規定何時停工，仍准備膳。不能以同一條例掩蓋奴役關係。先有可喝的水，聽命的吩咐才臨到。得地指向守律法，下一首卻由公義過渡到同認己罪。嗎哪有不得保存和應當保存的時間。十誡的單數聽者進入個案，從打鬥傷人、審判到門徒面對仇敵，應先認清處境。還衣期限、司法公正與田間歇工都問誰受保障。加 3 問律法與應許的關係，來 2 問聽者怎可忽略救恩。成聖有施受之別。成熟須練習分辨。天使傳律法和甘心奉獻各有說話對象。聖物有進出、洗濯和配製的規例。守安息日與刑罰先按盟約語境讀。利未人殺戮不可挪用。聖俗、潔淨和罪責分問。聖物能否吃、壇前能否供職、營外能否潔淨各循條例。祭司的分辨有時涉及吃的地點，有時涉及等候、物件與歸還。可 7、太 15 爭論洗手，彼前 1 引成聖要求，須另辨脈絡。身體、接觸、祭司資格、寫在心上的律法各有所指，來 7:18 的廢去有特定論證。從血的用途到親屬責任、工錢和法碼。保羅在論稱義和論相待時引用利未記的不同誡命，雅各用愛鄰檢視偏待。問責、能否近壇、誰吃、食用日期、如何作證與怎樣用秤都在聖潔教導中。單有共同詞彙，不能令古代刑罰變成私人授權。由誰先遮蓋、誰暫居營外、誰賠償和誰可重守節期辨認聖潔的責任。注意拿細耳人自願離俗與被人懷疑的女子之別。看見繸子與遵行相連。全體聖潔、聖所職責、接觸死者和領袖公開尊主為聖並非同一個問題。法律會否製造禍患？群體忠誠不授權宗教暴力。休工包括寄居者。許願與批准涉及不對稱的權力。受審、保護與人身安全不可混用。聽訟、付費、保護逃命的人、安息和代代講述，是聽命的不同面向。從石版到各城設官。字母詩以願望、向主求救、夜間稱謝回應律例。渴慕教導的僕人也求被找回。律法規限官長、君王、先知、證人、擄人者和屋主，比較各方可決定何事。從債主在門外到袋中法碼，公開誦讀、抄寫和傳唱都要求人遵行。保羅引用到口與心，轉講所傳的福音。從領袖日夜誦習到群眾聽全篇。對照申 20、21、24 及 27，不以戰報撤去個人刑責的界線。誓約與禁令有張力。女兒所得田地、父家贈泉和民 27 的繼承條件有別。讀到地界仍要記着鄰城的誓。 安置與審理有先後。聖潔要求專一敬拜，戰爭記述不能當私人報復許可。 許願受敬拜禁令約束，飲酒和獅屍又須細核敘事究竟記了甚麼。 律法要求查明、留下糧食和贖回土地。不可讓習俗凌駕被牽涉者的意願。 地與親屬責任、河邊的悔改及曠野的敬拜，各有具體行動。 成全律法與先知，從壇前、誓言和仇敵到主動待人。加 6 另有基督的律法。 聖物的界線、禁占卜與審判不可收賄，均要分辨誰受了哪一項託付。 申命記的王、不可食血、聽命和潔淨禮都要辨明原本吩咐誰做甚麼。 摘穗、行善、言語和拔草涉及不同判斷，不能用末日等候推卸現責。 王的誓言和婚姻安排涉及別人的性命，祭司的潔淨判斷也受限於所知。 拒絕惡令、伸冤、招魂禁令和分配規例，要查明誰有權吩咐誰。 怒氣、義、誓言、借貸與手潔由誰承擔代價，要先看詩裏的說話者。 示眾與埋葬、多立后妃和搬運聖物各有不同的律法背景。 王法、潔淨、賠償與奉養父母不可抽離當事人。 半舍客勒、見證、休書、田角與工錢各有實際受保護者和歷史場景。 留名、愛鄰、禁例和審判各有本來處境。比喻、假設和差遣須分開。 追究個人、保護寄居者、聖所前信守誓言，分屬故事、律法與詩。 洗手、佩戴繸子和獻十分之一各有律法處境。申訴和真正遵行有關。 錢的比喻、申 15 窮人、申 19 見證人及申 21 洗手各有其倫理處境。 教導人遵守與對奴僕婚姻的法律解釋，分辨誡命與後人推論。 雙分、血與生命及搬運聖物分屬不同處境。 王先受誡命約束，再有權處置臣僕。出 21 談詭詐殺人，申 1 要同聽大小者。 王的日常受誡命衡量，馬匹金銀與妃嬪循序出場，公平放進智慧教育。 手能給而延誤、口能說而傷人、腳走向何處，都使敬畏有具體形狀。 勸誡與戀人的歌互相補足。守衛施暴與付錢換愛，都不能因對方的渴望而合理化。 查問保護求助人，教導須顧及兒童安全，供應仇敵不能為報復服務。 聽教誨、為困苦者開口、許願後付諸實行。起誓和許願分讀。 敬畏與不從惡，判別誓言、君命和藉天使之名的假話。 委託、兩名證人與辨認先知，須辨誰濫用權力。 判決、申辯、空缺的仲裁。 手中不義、名字存留及霸佔房屋，要辨勸告、家族規定和實際證據。 追求和平包括停止欺詐、仔細審理證詞、借給人和探望時守密。 抵押品、誓言、權力和爭訟顯明說話與承擔的關係。 按行為審判也質問正在論斷的人。 好樹和果樹之別影響申 20 的應用，圍城令人想起申 28。 王同受約束，申 24:16 直接限制處刑，王下 17 將誡命交回兩國。 押衣、城門、量器使律法中對人日常的照顧可見。 認識上主牽涉能否安睡、教導律法和路上是否安全。",
@@ -319214,6 +319737,30 @@
             ],
             "claim": "敬重摩西的誡命和打碎銅蛇可以並存。律法書從被發現、被聽見到立約，歷代志有較早的改革時序。",
             "recheck": "843 再核兩次立約與百姓的位置。"
+          },
+          {
+            "batch": [
+              774,
+              781
+            ],
+            "evidence": [
+              {
+                "day": 774,
+                "id": 10759,
+                "book": "列王紀下",
+                "range": "23:21–37",
+                "passage": "列王紀下 23:21–37"
+              },
+              {
+                "day": 780,
+                "id": 20765,
+                "book": "彌迦書",
+                "range": "全卷",
+                "passage": "彌迦書 1–7 章，試讀 2:1–2"
+              }
+            ],
+            "claim": "王依約書守節。手中的能力在箴言連着行善，在彌迦連着奪田。",
+            "recheck": "回到彌 6 的秤和家財。"
           }
         ]
       },
@@ -323140,6 +323687,36 @@
             "id": 10747,
             "book": "以賽亞書",
             "range": "22"
+          },
+          {
+            "day": 774,
+            "id": 10759,
+            "book": "列王紀下",
+            "range": "23:21–37"
+          },
+          {
+            "day": 776,
+            "id": 10761,
+            "book": "列王紀下",
+            "range": "25"
+          },
+          {
+            "day": 777,
+            "id": 10762,
+            "book": "列王紀下",
+            "range": "以賽亞書 36:1–10、列王紀下 18:13–25"
+          },
+          {
+            "day": 779,
+            "id": 10764,
+            "book": "列王紀下",
+            "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
+          },
+          {
+            "day": 781,
+            "id": 10765,
+            "book": "彌迦書",
+            "range": "1"
           }
         ],
         "claim": "創 1:31–2:3 與出 39:32、43 和 40:33 共享語序，但祝福的時點和受者不同。守通往樹的路與在施恩座兩端展翅各有場景。亞述王宮守衛像不能還原基路伯。創 9:27 帳棚主語有爭議。瑪 3 主入殿，可 1 組合引文並未引入全段場景。諸天與幔子裂開屬同卷呼應。挪伯餅的規定另讀利 24。海面上的經過可與約伯的話並讀。單憑「是我」不能斷定直接引用神名。示劍的顯現和築壇、回到舊壇、帳棚門口的顯現各按場景讀。上帝與在曠野長大的兒子同在，外族君王也見證上帝與父親同在。代下 3:1 另述建殿地點。詩集的應答形式未能證實特定儀式。太 21 問殿中孩子的讚美，詩 29 有天上宮殿與地上敬拜兩種讀法。雲彩中的聲音、進殿察看、行動與先知引語，詩 118 殿中的祝福與房角石。馬可和約翰的次序分讀。從銀庫對面到聖殿對面。拆殿的見證，幔裂的審判與通路兩讀。分辨百夫長與讀者可見的範圍。坐在右邊仍同工，天與幔裂開，王稱見同在，雅各醒來知道而仍上路。約 1 的人子與梯子意象。上帝鑒察，兩營、兩次見面和伯特利再顯現。雅各說看見哥哥的面像見上帝的面，是蒙接納之比。耶和華與他同在，在被買和入獄之後各有敘述。重讀羅 8 保留哀歌的呼求。創 26 與 46 的同行應許和命令分讀。重看徒 7 上帝與被賣者同在。出 3 的同在先給受差的摩西，山上的事奉卻屬「你們」。導論以 29:45 和 40:34 預留同住與帳幕的問題。出 3 與摩西同在的應許在出 4 落到摩西和亞倫的口，兄弟倆都需要指教。海歌唱到聖所，詩 77 的結尾卻停在羊群。約櫃被擄、錫安蒙愛與歷代志安櫃時的歌互讀。猶大為聖所，利非訂問主是否在中間。山下百姓遠站，神說祂要來。希臘古譯的金罐、來 9 櫃中物及兩段聖殿記錄分列。柱像和代表支派的石柱由對象分辨。山上雲中有榮耀，造聖所是為住在人中間。來 9 說帳幕，不宜據此給聖殿斷代。神的家指會眾。錨越過幔子指向先鋒，重返山上聽見神要住在人中間，跟摩西相會。內幔和門簾各有位置。出 29 再述居住，希臘本說呼求。出 33 營外相會和出 40 立帳幕並讀。造好櫃未聽見說話。雲遮蓋、榮光充滿、從會幕發言各有時刻。對幔子彈血與進幔內分辨。由會幕門口、進出與祝福到火的兩種結局。王上 8 與代下 5、7 有不同選材。從營中的帳幕、幔內的限制，經過山上樣式和天上聖所，到帶着同伴親近上帝。器物位置和香的功用須分辨。錫安的聚集、入至聖所與出到營外各有方向，重返利未記先認清會幕門口的安排。燈和供餅各有節律。帳幕與行走在利 26 相連，希臘文第 11 節卻讀作約。林後 6 由居住來往談殿和偶像。會幕在民 1 也是起程前聽命的地方。安營時居中，移動時分隊。先遮蓋才抬，營外規定關乎上帝住在其中。末份禮物之後摩西聽見聲音。雲彩、約櫃、號聲與人指路要逐項讀。營中也能受靈，土地尚待進入。聖所的邊界與外出代求同讀。民 19:14 一般住處和會幕有別，詩 91 未指定建築。院宇植樹是比喻，迎約櫃有歷代志的敘事場合，會幕門口勿與二人進入處混同。帳幕事奉者也須有住處。耶和華住在土地中，流血使地污穢。火、聲音和未見形貌要並讀。瑪撒問同在，何烈山上有寫下的約版。版在櫃內，卷在櫃旁。申 12 未點名城，約西亞兩種改革記序需分開。所選之地與軍營中的行走分兩個場景，賽 56 殿中留名另讀。築壇山名有異讀，會幕前接任、櫃內石版與旁置書卷不可混合，不撇下與掩面同讀。同在的承諾伴隨守法的吩咐。隨櫃過河，脫鞋，立約集會，沒有以約櫃操縱結果。示羅會幕前完成分配，詩 78 回望帳幕遭棄。敬拜中心的設立不保證免於審判。 帳幕前獻祭與河東人有份互相牽連。士 1、2 提到同在，仍有阻力和背約。 同在的應許、以弗得的危險、祭物蒙悅納各有不同證據。 但的雕像、示羅上帝的家、伯特利約櫃和示羅節期各有位置。 同在由名字與行動展現，不能拿殿頂的危險考驗上帝。 壇前關係與關門禱告都把面前的人帶進敬拜。 示羅燈火和約櫃都連到上帝的臨在，軍營的期待卻不能支配祂。 希伯來文約櫃與希臘文以弗得，觸及祭司在場和求問的方式。 使者與主臨到殿，殿中供職和更大的一位，逐一辨識比的是甚麼。 聖山回應出走的人，聖殿也是鑒察者的寶座，帳幕的客人要面對鄰舍。 約櫃的幔子、進城、同行與為主名建殿，不能由王的安穩決定。 約櫃在棚與王進耶和華的家敬拜都在所羅門建殿之前。 聖殿的款項、敬拜、醫治與禱告回到兒子與父的關係。 聖殿的權柄爭辯與約櫃回城，處境不同，均須辨誰在授權。 禾場在代下才明指建殿，王向聖所求援，行路人求住主殿。 殿中尋求、向至聖所舉手、獻殿題署、修牆、聖所和荒涼的家。 危機、證言與銀庫都關乎殿，不能將證人指控倒寫成原話。 幔裂和以馬內利不等於抹去歸回群體事奉的空間。禾場接到殿址。 約櫃停在一家、由人肩抬、安放帳幕，並有基遍的祭壇。建殿前先見銅器的來源。 從禾場到殿址，抬帳幕的工作停止仍須預備供餅守門，基遍與約櫃所在分開。 居在民中，殿內安放約櫃，向殿禱告而從天垂聽，奉名的殿也可能遭棄。 天與地的距離不妨礙人走近聽。 節期、王心和祭所。聖殿金盾的損失在代下有責備、謙卑、服事的敘述。 殿庫、建廟、修壇和何烈山火後的聲音。 王向天伸手，殿不能容納上主。 記起節期與進入聖所各有作用，不補造某場禮儀。 泥土、敬拜對象和王要扶持的手，各有不同的問題。 從殿中藏身、立約和修理到兩壇易位，王也有責任。 失去壇角和王的聖所驅趕先知，是兩種危機。 祭壇旁的異象未點地名，祭司在伯特利稱王的聖所，何西阿寫一段沒有祭祀的日子。",
@@ -324316,6 +324893,51 @@
             ],
             "claim": "在埃及境內的壇與在邊界的柱有見證作用。大衛家的鑰匙先連於宮廷職權。",
             "recheck": "不要和殿門鑰匙道具相混。"
+          },
+          {
+            "batch": [
+              774,
+              781
+            ],
+            "evidence": [
+              {
+                "day": 774,
+                "id": 10759,
+                "book": "列王紀下",
+                "range": "23:21–37",
+                "passage": "列王紀下 23:21–37"
+              },
+              {
+                "day": 776,
+                "id": 10761,
+                "book": "列王紀下",
+                "range": "25",
+                "passage": "列王紀下 25"
+              },
+              {
+                "day": 777,
+                "id": 10762,
+                "book": "列王紀下",
+                "range": "以賽亞書 36:1–10、列王紀下 18:13–25",
+                "passage": "以賽亞書 36:1–10、列王紀下 18:13–25"
+              },
+              {
+                "day": 779,
+                "id": 10764,
+                "book": "列王紀下",
+                "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30",
+                "passage": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
+              },
+              {
+                "day": 781,
+                "id": 10765,
+                "book": "彌迦書",
+                "range": "1",
+                "passage": "彌迦書 1"
+              }
+            ],
+            "claim": "殿為守節所在，殿門金子可作貢物，銅柱終被打碎。先知讓讀者聽到上主從居所出來指證。",
+            "recheck": "彌 3–4 同一座山的不同圖畫。"
           }
         ]
       },
@@ -326367,6 +326989,36 @@
             "id": 10758,
             "book": "列王紀下",
             "range": "23:1–20"
+          },
+          {
+            "day": 774,
+            "id": 10759,
+            "book": "列王紀下",
+            "range": "23:21–37"
+          },
+          {
+            "day": 775,
+            "id": 10760,
+            "book": "列王紀下",
+            "range": "24"
+          },
+          {
+            "day": 776,
+            "id": 10761,
+            "book": "列王紀下",
+            "range": "25"
+          },
+          {
+            "day": 777,
+            "id": 10762,
+            "book": "列王紀下",
+            "range": "以賽亞書 36:1–10、列王紀下 18:13–25"
+          },
+          {
+            "day": 778,
+            "id": 10763,
+            "book": "列王紀下",
+            "range": "列王紀下 25:8–22"
           }
         ],
         "claim": "光體與人受命管理，動詞、對象有別。古代君王作背景。向女人描述支配、拉麥自行誇說報復與任意娶妻，三者都未獲授權。創 6 的君王說仍為假說。寧錄、巴別工程和王國須分開。可 1 好消息由旁白轉到耶穌宣講。國近的宣告先於回應。神國的奧祕、撒種、收成和鳥蔭按語境辨別。希律黨人身分有待細辨。兩席的命令與交付各有後果。王權記憶和彼得實際所言分開。法老、撒冷王及所多瑪王的發言不同。創 17:16 君王出於撒拉或孩子，分列希伯來代詞和希臘中性代詞。先知的代求和外族君王的責問並存。要求起誓的人同樣要面對井被奪的爭議。上帝立王、把尊榮賜人、坐在眾水以上。戰馬無法保證得救。啟 2:27 的治理沿希臘本用詞。神國帶着能力來臨，孩子和富人，大衛之子與受苦的人子。求位者先受服事，凱撒所能要求的有限。誰坐在右邊，誰被授權。希律、彼拉多的責任及士兵嘲弄王號，王的救贖放回人子交命。右邊、抱孩童、爭先和兄弟的長幼，另看王對寄居者的權力。父親不能立兩人互作主人。長幼和主僕稱呼翻轉，應許的君王與以東諸王先後，名單沒有明言繼承方式。亞述儀式劍只作對照。雅 2:5 的承受國度與聚會中的窮人有關。第 8 節「君王的律法」所指須看愛鄰的引文。少年夢中沒有王位一詞，哥哥先談統治。王的印戒、糧倉、拘禁權在危機中的用途尚要細察。主人控制席次、銀杯和奴僕身分，王調車又託付牲畜。王是否決定賣糧條件尚要看 47:13–26。糧政使田集中到法老手上。猶大的杖表達統治，埃及新王則從假想戰事推到徵役和殺嬰。王能分派勞役、限定誰可敬拜，最終卻請求祝福。太 12、路 11 談趕鬼和上帝國的來臨，有別於埃及術士的認輸。耶和華作王。牧者大衛的巧手和心要受先知檢驗，約瑟有權捆綁與教導臣宰分屬兩種文本。萬主之主在詩篇、申命記與啟示錄各有受眾。選派審判官的敘事不等同王設官的記載。臣屬向王效忠、百姓聽命、神應許保護，三者主語不同。婚歌和登位詩在講員的引文裏由兒子承接。詩 2 的君王宣告及詩 110 的祭司身分並列。寶座成了求憐憫的地方。大衛數點的兩種起筆、耶羅波安鑄像的政治考量，要按各敘事追查，不能倒填進出埃及記。法老與摩西對做工者的回應不同。官長要獻的與百姓不同，血所抹的壇卻相同。王又是祭司的撒冷王與詩 110 的誓言分段進入論述。來 10 取坐下等候這一面。拒絕王命、盼望上帝建的城與領受不能震動的國各有情境。古代王室的奠基銘文只供比較。猶大在東面領頭，以法蓮另領一隊。大衞數點的記載中，撒母耳記與歷代志的開場不同。不可單憑總數或漏算利未人判斷君王的責任。借道受阻之後重讀摩西的禱告，保留詩卷由大衛之約受挫轉到世代居所的編排。永立的寶座和用法作惡的座位相照。巴勒聽見王的歡呼，摩押在杖下受擊。領袖在祭司和會眾面前受委任，為別人分地。審判官、接任的約書亞與王各有職責。耶穌面對以敬拜換取萬國的試探。君王繼位誓約用作比較。從掌權者議論到列王前宣講，無具體歷史案情。王終身受教，戰前是祭司和官長向眾人發言。王上和代下的所羅門結局分讀。亞瑪謝不殺仇人兒子，兩部史書各有評價。全民宣讀不限定君王主持。耶書崙之王的名字在譯文才明說。領袖在命令與回應中也是聽者。艾城王死後以色列自己也得聽警告。諸王求援和王名統計轉到實際居住的人。基色一城還牽涉後來王室的婚姻與工程。 全卷以沒有王發問，士師已有治理職分，為人出戰與役使別人並列。 口頭推讓、出資立王和外族轄制，使治理一詞有不同分量。 全卷收在無王的評語，家譜轉向大衛。讀可 10 另見捨己服事的尺度。 大衛、希律和來到湖畔的耶穌各怎樣對待百姓？ 天國現今的福分與將來的審判並陳。兩主與先求牽涉日用所需。 王要聽誰？百姓盼望有人為他們出戰。以色列的歷史與人子服事的教導把權力的代價放在不同人身上。 由君王典章到公開責問。離開掃羅一段時間，讀百夫長所信和人子所顯的權柄。 天國從宣講和醫治，經歷反對，在聽道和成長中顯明，末日由人子發令收割。 天國寶貝、希律下令、耶穌分餅和掃羅尋找樂師，使人再問一個人的權柄如何顯明。 受膏者可以被質問，作王者的評價也受所知限制。大衛的克制與他對被襲者的暴力都留下。 詩集由逃亡的王唱到救離掃羅的王，途中受屈者稱上主為自己的王。 從王手中裝備到向眾支派立約，王為百姓受託。手下人的決定一再考驗他的權柄。 名聲、田產、使節、軍令、戰利品要連同受王權影響的人閱讀。 鑰匙、誰最大、領薪、求座和進城問權柄如何運用。 上帝的國、凱撒的權限、父王的審判及謀士的聲望各有界線。 從王回城到榮耀之王進門，受膏君王仍要倚靠上主。 受膏者也需要牧養。想教人的王與拒動指頭的教師不能把權柄當作應得。 王承認最小的弟兄，受審的主稱人子掌權，總督仍有裁決權。 總督府的王號、獲賜的權柄、以東列王、被擄後的王室後人分辨體裁。 掃羅家譜仍有下文。三人為王冒死，王也須自己承認失誤，兒子在上帝的國裏受託。 從大會倒敘內室，由誰能接近王到王怎樣聽別人的話。王權穩固不等於每次決策都得認可。 從王膳、徵調、工匠、聽訟走到王位交接，用箴言的公義聽回百姓的訴求。 螞蟻沒有官長，王子卻須藉智慧定公平。示巴女王的話可回聽。 題頭的王、婚禮的王、得撒與耶路撒冷的王權聯想、葡萄園的業主分層讀。 君王的裁決須經得起公義檢驗，慈愛托住王位，耶和華使王心轉向。 母親教王審判，王盤點園林，年老的王不肯再聽。不能只憑王的稱謂替人物定名。 王的話和窮人的話，長者的恩待與作僕人，兩國先後面對誰有權的問題。 王可以徵用百姓、立約、囚先知，權柄仍須向上主交代。 米該雅公開召聽，約伯沒聽到對話，城門的兒女無人搭救。 掌權者會失去辨別，知曉密議和聽人訴說也有分別。 詩題亞比米勒與撒上亞吉分列，土地應許轉為耶穌的福語。 城門聽訟、爭取民心、像君王般領路有不同見證。 判斷王權與制伏一切驕傲的權能不同，海獸之王仍屬受造。 交代傳話者與權力關係，留意俘虜和寄居者如何被對待。 王室給出的消息、政變者自述、戰果及神學評語分層。 收地的功績與不為約瑟哀痛並存，祭司把對王家的話改作對王的話。 王的聖所、大衛的帳幕、兩家一頭和尋求王大衛各自處理誰治理、誰歸誰。",
@@ -328368,6 +329020,51 @@
             ],
             "claim": "既不替沉默的人虛構同意，也不替王找施暴許可。從受威脅者轉到王施行改革時失去性命的人。",
             "recheck": "842 重讀亞們像父親和不像之處。"
+          },
+          {
+            "batch": [
+              774,
+              781
+            ],
+            "evidence": [
+              {
+                "day": 774,
+                "id": 10759,
+                "book": "列王紀下",
+                "range": "23:21–37",
+                "passage": "列王紀下 23:21–37"
+              },
+              {
+                "day": 775,
+                "id": 10760,
+                "book": "列王紀下",
+                "range": "24",
+                "passage": "列王紀下 24"
+              },
+              {
+                "day": 776,
+                "id": 10761,
+                "book": "列王紀下",
+                "range": "25",
+                "passage": "列王紀下 25"
+              },
+              {
+                "day": 777,
+                "id": 10762,
+                "book": "列王紀下",
+                "range": "以賽亞書 36:1–10、列王紀下 18:13–25",
+                "passage": "以賽亞書 36:1–10、列王紀下 18:13–25"
+              },
+              {
+                "day": 778,
+                "id": 10763,
+                "book": "列王紀下",
+                "range": "列王紀下 25:8–22",
+                "passage": "列王紀下 25:8–22"
+              }
+            ],
+            "claim": "百姓膏王到帝國任命。強者可決定誰換名和誰留下，將軍也會聲稱奉主差遣。",
+            "recheck": "重讀 802、841 時追聽受眾。"
           }
         ]
       },
@@ -330227,6 +330924,24 @@
             "id": 10748,
             "book": "以賽亞書",
             "range": "23"
+          },
+          {
+            "day": 779,
+            "id": 10764,
+            "book": "列王紀下",
+            "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
+          },
+          {
+            "day": 780,
+            "id": 20765,
+            "book": "彌迦書",
+            "range": "全卷"
+          },
+          {
+            "day": 781,
+            "id": 10765,
+            "book": "彌迦書",
+            "range": "1"
           }
         ],
         "claim": "上帝聽見血的呼聲，也觀看敗壞的地。約壹從捨命談到財物。此時還未研讀先知書。賽 54 安慰錫安，結 18 問父子罪責，瑪 3 潔淨審判，賽 40 安慰耶路撒冷。賽 42 先看僕人，賽 58 禁食和工人，賽 6 命令與希臘譯本不同，珥 3 是列國受審。約翰責備希律。民 27 是領袖交接，賽 29 有直接引文，賽 35、耶 5、結 12 分辨語詞與處境。牧人爭執、盟友份額和夏甲苦楚顯出不同人能作決定的餘地。留待 18:19 讀公義。耶 29、結 16 和詩 105 以不同處境談全城、窮人和寄居者。不能以代禱取代追究責任。創 18:19 和詩 33:5 同序並列公義和公正，一處託付家人實行，一處說耶和華所喜愛。彌 6:8 在追述拯救後強調行義。聽祂呼應摩西，蟲火回到賽 66，亞 9 論和平，賽 56、耶 7 同置。葡萄園之歌問公義，園戶比喻問拒絕。寡婦、窮人、逃難者和偽證的對象。制度和個別行為分辨，不能把責任轉到猶太民族。瑪拉基對兩族的話，失權者的聲音，正直作證、剋扣與工錢呼喊各有語境。何 12 從角力、哭泣轉向慈愛、公平和天平。伸冤和濟敵並列，保留不由受害者決定的事。從探望、座位、吃穿到欠薪。申 24 工人可以呼求，雅 5 連工價也在呼叫。忍耐的勸告須辨收信人。先知的宣告與禱告處境不同。等候、受威脅和買糧者各有需要，須追問制度與個人責任。雅各求憐憫，約瑟的手足之情在內室流露。查問證詞、歸回與悔改的可見行動分開。從救命後的地權、養活孩子到接生婆違令。法老的女兒認得希伯來孩子仍憐憫他。井旁女子重述時也記下有人替她們打水。亞倫代言，先知的角色可從傳話關係理解。工頭被打、埃及人掘水、奴僕要靠別人接回，三段中決策者不同。女先知帶唱，工頭請上帝看，拿單借羊控訴王。詩 106 以公義起首，唱到群體流無辜人的血。恨惡不義之財與誰能公平聽訟相連。放人後再強迫回來，是耶 34 攻城之際先知控訴的具體背約。聽受屈者呼求與法庭不可偏袒兩面並存。來 1 說古時眾先知確實傳神的話。先知與兒女在危機中成為記號。摩西受託作證。賽 5 的冤聲和來 6 的服事只作比讀。雅各書座位與貧富、摩西代求和先知質問。以西結辨父子責任，約拿熟知神憐憫卻發怒。負擔能力可改變供物的種類或數量。另一類條例明定補償原物主人，分清向人歸還與向神獻祭。耶利米的兩家、哈巴谷等待異象的時限，分別進入新約和忍耐的勸勉。哈該鼓勵重建，來 12 談震動與長存。以西結將家戶禁令帶回城中，雅各讓收割者被扣的工錢喊冤。瑪拉基責備許願後行騙。以賽亞書在重建荒城的處境談釋放。耶利米所說的年期在歷代志與土地安息並讀。承認過犯與賠償的規定緊接着沒有證人的疑案。儀式不能消除男女權力不等的難題，不拿猜疑要求人證清白。摩西盼眾民作先知，又為米利暗求醫治。權責受質疑的人仍出面代求。從寡婦、寄居者和孤兒的遭遇讀法令。責問打驢的先是驢，再是使者。先聆聽控訴雙方。會眾和領袖有責任聽取申訴及保護求助者。戰士的平安沒有概括所有人的遭遇。人能找到審判者、逃城，同時還有被趕出家園的人。保留兩方面的聲音。伸冤、公平審案與供應。預言與忠誠兩重辨別，耶 34 重述釋放律例控訴反悔。從求作保的人到裁決者。抗命和擅傳都受警告，聽者可查問，查明偽證與受害者求助不可混淆。不屈枉公正、公平的衡量、誰伸冤和像摩西的先知各有對象。保羅勸不報復，希伯來書仍向聽眾警告。何 2 重用亞割谷討論重新開始，不能替書 7 的家人補寫下場。撒下 21 要追問背誓代價落在誰身上。耶 7 援引示羅，向倚仗聖殿的人追問行為。 保全受審者、看見受壓者的哀聲和先知底波拉的裁決各有場景。 先知提醒百姓沒有聽從。約坦追討出資者的責任，不能單據災禍斷罪。 上主憐憫哀聲，人卻能只憐憫自己認作弟兄的人。田主需約束僕人。 先知有當時的聽眾。馬太從地名、哭聲、兒子和曠野指出耶穌的身分。 哀慟者被安慰，飢餓者需要食物，先知仍要接受果子的查驗。 替人辨認呼喚的以利正是受責備的人。先知代求，也讓掌權者聽到百姓的申訴。 先知能受查問，繼續代求，也面對判詞帶來的悲傷。馬太引何西阿叫問話者學習憐憫。 牧人、家中仇敵、開路、僕人與聽不明白的語句，兼有意象、引文和應驗公式。 約翰糾正分封王，撒母耳的眼光需要上帝糾正，拿約的追捕者也受感說話。 迦得催促出發，亞比該勸止流血，撒母耳重申判語。各有不同身分與權威。 困苦人不只有歎息，也有被羞辱的籌算。申訴、庇護、查驗各有對象。 先知當夜再領命。追討人命與牧養百姓也是衡量王權的問題。 拿單點名王所害的人。以賽亞與馬太從嘴唇追到心。 尋羊、見證、工錢和賊窩各有先知或律法背景，須聽見被擠到外面的人。 賽 5 中有流血與冤聲。拿單的責斥和約押安排的故事受不同差遣。 有權聽訟的人也要聽先知。上主叫停與迦得吩咐築壇有先後。 求赦不抹去所受所施暴力，修墓不能取代接待仍在發聲的人。 分清先知受褻瀆的聖所、牧人、銀錢和埋葬地的原景。 賽 53 財主可能呼應安葬，西緬取地的代價不能借祈禱正當化。 拿單當夜改傳建殿的話，歷代志另省略撒下 12 的責備，秉公行義仍須同讀戰報。 迦得傳令，拿單向王發問，革去亞比亞他職分由敘事者標為應驗。三處說話功能不同。 彌迦的樹下平安、耶利米的殿門責問和亞希雅的衣片各有歷史對象。 從流血的腳、被拖延的好處讀到被奪的收成和王的判斷。 工作者的時間、守衛的責任與誰會被言語護住相連。 詭詐的天平、田裏的出產、城門的裁判與神為弱者辯護，在格言和先知書有不同的控訴力度。 貧寒人的案子、受壓者的眼淚與層層高官，權力影響誰能作證。 拿單、示瑪雅、伯特利老先知、亞希雅，權力與說話真偽不能按講者地位判斷。 先知受供養、質問、受威脅又追究王。異象讓王聽見誤導的機制。 天上議事、夜間低語和觀察，辨明哪些話有確認。 重見王上 21 葡萄園、雅 5 工錢與耶 12 惡人順遂。詩體設問不等於個案證詞。 申冤、見飢餓和看見惡人安逸，都不能以順境代替公義。 誰能讓陌生人、被嘲者、工人和僕婢的申訴得到聆聽。 痛苦可以幫助聆聽，受壓者仍有權求脫困。 書念婦人能親自質問和求告，有些大事卻叫先知落淚。 先知膏立、傳話與勸戒須逐次辨認是誰奉差遣。 多次向別人發言的聲音轉向聽眾，也曾為小小的雅各代求。 代求的先知也警告王家，祭司的吃食和路上流血照出慈愛的缺乏。",
@@ -332128,6 +332843,37 @@
             ],
             "claim": "保護逃民、容許先知哀哭、收益使人有衣食，把公平落在具體的人身上。",
             "recheck": "結 27 談貨物和落水的人。"
+          },
+          {
+            "batch": [
+              774,
+              781
+            ],
+            "evidence": [
+              {
+                "day": 779,
+                "id": 10764,
+                "book": "列王紀下",
+                "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30",
+                "passage": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
+              },
+              {
+                "day": 780,
+                "id": 20765,
+                "book": "彌迦書",
+                "range": "全卷",
+                "passage": "彌迦書 1–7 章，試讀 2:1–2"
+              },
+              {
+                "day": 781,
+                "id": 10765,
+                "book": "彌迦書",
+                "range": "1",
+                "passage": "彌迦書 1"
+              }
+            ],
+            "claim": "由耕種者轉到有權奪地的人。先知也哀哭，後代長老引用先知保護發言者。",
+            "recheck": "第 782–783 日分辨奪產、講好話與不敢施行公義。"
           }
         ]
       },
@@ -337847,6 +338593,24 @@
             "id": 10757,
             "book": "列王紀下",
             "range": "22"
+          },
+          {
+            "day": 774,
+            "id": 10759,
+            "book": "列王紀下",
+            "range": "23:21–37"
+          },
+          {
+            "day": 780,
+            "id": 20765,
+            "book": "彌迦書",
+            "range": "全卷"
+          },
+          {
+            "day": 781,
+            "id": 10765,
+            "book": "彌迦書",
+            "range": "1"
           }
         ],
         "claim": "詩 148 的天上與地上同聲讚美。第 3 日等候禱告屬應用。給孩子起名後轉向求告。詩 11 和創 6 都有所看見的暴力，基於此為戰亂代禱是今日應用。感恩不排除哀悼。挪亞獻祭後，敘述者寫上帝心裏的話。馬可未寫清早禱告內容。詩 107、拿 1 與門徒的不同反應，詩 66 親自述說。禱告與安靜，嘴唇和心，詩 107 的稱謝與門徒疑問並讀。初次築壇、回到舊壇、詢問、夏甲稱呼和父親代求寫出不同回應。為城求情、為受牽連者代求、寄居地求告與井旁的請求分開。稱謝上帝和請求家人決定都要讀完。家人祝詞、代求、詩集以教導開啟、群體禱告、受造世界的聲音、七次雷聲與新歌。保留未獲安慰的哀求。詩 104 的首尾自勉，父親求助，兩次呼喊，和散那與萬國禱告的殿。把移山放回客西馬尼的祈求旁。長禱告需要察看家產去向，冬天遇險可求，阿爸父的呼喊和詩 22 開頭不可代為消解。祈求、冒稱蒙助、失聲哀哭、立石和許願、稱謝後仍有所求。兩隊是部署也是感恩的見證。求救、與上帝面對面、立柱和哀哭前後相連，晚期飲食條例另辨。求智慧、勒住舌頭、頌讚和妄求同屬一封信。結尾留意禱告的主語。長老來代求，全體彼此代求。詩 44:22 下一節仍在呼求，保羅引此詩論與基督的愛不能隔絕。祈求、流淚、撕衣、獻祭各有主語，沒有把一個動作當成情緒或認罪的證明。床頭、杖頭與來 11:21 的敬拜連祝福。支派詩忽然轉入第一人稱等候。工人的哀聲達到上帝，敘事未保存其禱文。低頭敬拜、抱怨、代求、守夜與轉述彼此相連。以色列的呼求和埃及的哀號同用 צעקה，詩 136 則從蒙救者的角度稱謝。希伯來文「我」與「你們」、希臘古譯「我們」分讀。詩 77 疑問、78 教孩子、105 記念、106 認罪各有對象。海被呼問，聚眾答唱，福音書沒有指明唱了哪首。手勢未記禱詞。主禱文今日和天天與嗎哪可以並讀。山上吃喝、講員請代禱、哀歌裏的呼求，說話者與對象要分辨。詩 22 的呼喊和會中讚美。詩 95 從羊轉到聆聽。兒子哀哭蒙垂聽，講員也需要代禱。燈與香、兩次代求、尋面和求同去。哀傷可以在應許尚在時出現。看見誰蒙祝福、為同行代求、三次馨香和詩 50 的感謝求告。祭牲並不供給上主所缺。日常收灰、感謝祭的期限、全體歡呼及全家哀哭讀在一起。詩 116 還記得求救的人。聖衣轉手和長久代求形成對照。敬拜者的良心、同伴的處境也進入事奉。敬畏中的感恩接上宣認、分享與互相代禱。講員也需要別人的禱告。節期和日常照管並行。記念那地也能引出哀禱。暫離旅程時將讀數算日子的祈禱。從祭司祝福和每日供物，讀到另日守節及約櫃起行、停歇的禱告。詩 68 起首呼應，保留兩處呼求的場合。摩西為他人求情，詩 90 全體求告，再聽詩 91 個人信靠與上帝應許。安息日稱謝、哀求伸冤、聽命和全地歡唱相鄰。曠野井歌與希實本歌另有聲音。公祭與還願、感謝與求助可以並存。行程表留下喪事。未蒙允准的懇求、獨一宣認、飽後稱頌、為百姓代求，各有說話對象。代求、節期、字母詩的歌與哀問。詩 119 兩次黏附、三次記念，再求上帝為受苦者行動。從亞倫祝福到個人求光照。留給圍城孩子、死者與哀哭者的位置，分辨祈求與許願。宣認、阿們和詩歌分別讓百姓說出自己的來歷、隱惡的責任及忘恩。約書亞敗後俯伏，得勝後聽咒詛。按耶穌教導為迫害者禱告，容許哀痛。先有沒有求問，後有上帝聽人。戰歌、輓歌和先知禱詞不能僅憑共同語詞歸為同類。 兩岸關切子孫能否敬拜。士 2 並置哭泣、獻祭和受苦呻吟。 稱頌與詛咒同在一首歌裏，女兒的哀哭、瑪挪亞和參孫的祈求各有受詞。 求力、求問、哀哭和祝福裏要分開人所說與神所說。 城門祝福、向孩子俯伏及拒拜試探者，須逐處辨認說話者和對象。 從求父的名受尊崇到為仇敵禱告，祈求的盼望在父的良善。 無聲的禱告、讚歌、命名、哀聲與共同認罪，有不同聽眾。 代求和呼救在不同處境響起，沒有回答的時候也不能自行決定誰當受罰。 為工人懇求，從囚禁處發問，耶穌為父的美意感恩。 船上的敬拜、詩人眼中的牧者和被守房屋時的呼求，把人帶回敘事沒有寫出的感受。 詩題提供並讀線索，禁食和聽不見回答也在禱告的故事裏。 由床上的話到白日的申訴，從個人轉向百姓，也從無言的哭聲到獲救後的歌。 謝歌、教眾人學的哀歌、城中出殯、王的跳舞與獨自祈求，聲音各異。 認罪、禁食和代求不能用來要求受傷害者表現出特定反應。 禱告、聚集、孩子的讚美與無花果樹之間須分辨對象。 詩 118 拯救、詩 3 題署和山上的祈求、門樓的哀哭分辨。 代求由王轉到百姓，應允和未得回答的聲音相鄰。 從認罪到申辯，從個人向主求助到群體彼此勉勵，詩 51 收回為王代求的線索。 逃難與喝杯都可以禱告。重複求告與倚賴話多不同。 先聽見譏笑者再聽詩人哀告。雅比斯的祈禱有自己的語境。 歌者的家與工作、銅鈸、詩歌的命令及王的祈求互相照應。 築壇、每日歌唱、師徒受教、會眾下拜、父子祈求和王的稱頌各有對象。 禱告的方向與垂聽之處有別，七次求聽之後各有請求。 尋求也是禱告，喜樂與等候在創造和人間相遇。 城牆附近的暴力，一首詩留下當事人的話，另一首向主呼求。 上主聽禱告也審察獻祭者的行動，不可按回應速度推論信仰。 求自己的一分與求我們的餅，哭有時，殿前聽，敬畏約束承諾。 失去孩子的哀歎、喪禮和喜樂的時候，黑暗中不強求人立刻歡喜。 先知呼求、等雨及申訴各有對象。 敬拜中可哀痛，咒詛自己生日與背棄上帝分清。 要求答覆、求作證和未蒙聽見仍可出自敬畏者。 詩 34 的搭救、38 的距離、39 的喘息和 42–43 的副歌容許多種禱告。 頌讚可留下問號，受辱者也能向上帝直呼「你」。 夜歌、雷聲、鳥的哀求、頌讚與代禱各有發聲者。羅 11:35 來源存歧。 求情、關門禱告和為敵軍求開眼各有不同對象。 熱心的自述、病榻的呼求與王家遷壇，辨認究竟聽誰。 歌、哀歌和代求顯出不同的人願意為誰的痛苦停下來。 重開聚會、牽牛羊尋求和獻祭都不能代替認識上主。",
@@ -339717,6 +340481,37 @@
             ],
             "claim": "耳朵聽見、眼睛看見，從信到眼淚再到王所聽的書。上帝垂聽也沒有應許一切結果相同。",
             "recheck": "對讀賽 38 的病後之詩。"
+          },
+          {
+            "batch": [
+              774,
+              781
+            ],
+            "evidence": [
+              {
+                "day": 774,
+                "id": 10759,
+                "book": "列王紀下",
+                "range": "23:21–37",
+                "passage": "列王紀下 23:21–37"
+              },
+              {
+                "day": 780,
+                "id": 20765,
+                "book": "彌迦書",
+                "range": "全卷",
+                "passage": "彌迦書 1–7 章，試讀 2:1–2"
+              },
+              {
+                "day": 781,
+                "id": 10765,
+                "book": "彌迦書",
+                "range": "1",
+                "passage": "彌迦書 1"
+              }
+            ],
+            "claim": "出埃及的節期、君王懇求、先知的哀聲與大衛的迦特，場合和說話者各異。",
+            "recheck": "核 844 的哀悼和 877 的引語。"
           }
         ]
       },
@@ -340406,6 +341201,18 @@
             "id": 10740,
             "book": "以賽亞書",
             "range": "11、12"
+          },
+          {
+            "day": 776,
+            "id": 10761,
+            "book": "列王紀下",
+            "range": "25"
+          },
+          {
+            "day": 779,
+            "id": 10764,
+            "book": "列王紀下",
+            "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
           }
         ],
         "claim": "先有蛇與女人雙方後裔的敵意。啟 12 的古蛇、男孩子與群體及羅 16 的腳下得勝是後來重讀，猶太譯述是接收史。卷題、福音起頭、天上聲音與彼得稱認有不同聽眾。天上、污靈和門徒的聲音不同，認出身分未必跟隨。牧人供應、海上臨在和耳朵開通可與以色列經書對讀。認信須聽受苦預告。按希伯來書的祭司論和路 1 的應許呼應分讀。三位來客不作逐一對號。詩 2 的王與聖僕耶穌，詩 8 的世人與來 2 受苦者。考察使徒和書信怎樣引用，沒有從「人之子」直接推作稱號。山上聽見愛子，大衛之子與國度，愛子被殺。誰在稱呼、哪裏由敘事者解明要分辨。詩 110 兩個主、但 7 雲中來的那一位及祭司所問，對照彼拉多問王號。受審時的宣告與長結語的右邊。彼得宣認以後，路途及十架仍要充實稱號的內容。馬太在家譜中記她瑪和兩個兒子，原故事重點在猶大承認失責。創 49:10 細羅的譯讀、昆蘭彌賽亞理解和啟 5 的猶大獅子須分開。後者呼應 49:9，沒有替第 10 節判定讀音。「受膏者」在詩 105:15 是複數，王受警告。詩 78 結尾呈現牧養以色列的大衛。不可由稱謂直接倒推彌賽亞預言。詩 2 受膏者和詩 110 右邊座位，在來 1 為兒子的尊名作證。仇敵在腳下與萬物在腳下各有出處。麥基洗德之名框住兒子的禱告，錨的盼望依靠已進入的先鋒。從幔子外重讀盼望如錨，方向一致並未使每一件帳幕用具都成為預表。祭司的誓言、等候顯現、那要來的各有上下文。來 11 用基督所受的凌辱詮釋摩西的選擇，來 12 稱耶穌為新約的中保。這是講員的回讀。詩 89 的大衛之約疑問帶到摩西題署，暫留王朝與群體盼望問題。星與杖先在摩押和以東的政治語境，後有彌賽亞讀法。馬太明引伯利恆預言。無牧人的羊先說接任需要。可 6 與太 9 的呼應不使約書亞成為一項直接預言。像摩西的先知先問代言人的接續，再問使徒如何認出耶穌。彼得宣講耶穌引申 18。卷末回顧摩西，沒有給繼任者列名作預言。 對治理的盼望和大衛家譜構成後讀問題，沒有把無王單句當成預言。 路得記數到大衛。馬太從大衛家開始，聯繫伯利恆的牧者。 哈拿唱王與受膏者。古希臘本兩行單複數有別。掃羅受命前的稱呼仍要按本章理解。 徒 13 在詩 89 與撒上 13 的語言中介紹大衛，隨後指向救主。盲人以大衛之子求憐憫。 基督所行、蒙揀選的僕人、大衛之子，辨認依據來自不同場景。 從船上認出上帝的兒子到伯利恆認出受膏者，只以閱讀問題相連，保留大衛自身的故事。 受膏者稱號首先指在位的掃羅，未來的大衛家不可先代入每一處。 詩題定位大衛的苦境。徒 2 的大衛後裔論證另有王位誓言與復活見證。 大衛後裔與永遠王位先讀繼承和王位落空，再辨認路加的宣告。 大衛、外族母親呼喊的大衛之子，以及約拿記號各有敘事脈絡。 基督、人子、大衛之子由受苦預告走到殿中讚美。 兒子與棄石、大衛後裔和我主，銜接大衛家仍要面對的暴力。 受膏者先指王，國族禱詞不能逐一變作救主預言。 奉主名來的祝頌在入城後再指向將來。 耀眼閃電和駕雲人子指向公開的盼望。 被嘲笑的王走近十一人，重讀大衛子孫家譜中的三代省略。 盼望建殿的兒子先落在所羅門，路加以大衛寶座宣告耶穌掌權。 王求後人專心，王位延續仍由失去王朝的讀者追問。 無故被恨、同席反目有明言應驗，客西馬尼的憂傷則屬呼應。 王家在敗局中仍得留燈。 燈的應許與險被剪除的王家，帶到賽 7 的大衛家。 希臘本的受膏者與希伯來文的心意須分開講。 北國尋求大衛連起合一與王權的盼望。讀徒 15 仍保留摩 9 復地的受眾。",
@@ -341231,6 +342038,30 @@
             ],
             "claim": "先聽各孩子的名字與期限，再看肩負政權和耶西的家。預兆、王者與新約明引各有文本依據。",
             "recheck": "復看賽 36、羅 15。不同的孩子不可只憑相近時限認為同一人。"
+          },
+          {
+            "batch": [
+              774,
+              781
+            ],
+            "evidence": [
+              {
+                "day": 776,
+                "id": 10761,
+                "book": "列王紀下",
+                "range": "25",
+                "passage": "列王紀下 25"
+              },
+              {
+                "day": 779,
+                "id": 10764,
+                "book": "列王紀下",
+                "range": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30",
+                "passage": "列王紀下 19:29–34、列王紀下 23:25–27、列王紀下 25:8–12、列王紀下 25:27–30"
+              }
+            ],
+            "claim": "大衛後裔仍活着，卷末卻沒有神諭保證復國。",
+            "recheck": "在 783 分辨伯利恆、亞述與後來引用。"
           }
         ]
       },
@@ -359659,6 +360490,54 @@
         "passages": "申 12:2–7，王上 13:1–3、29–32，王下 11:14–17、23:1–20，代下 34:29–32",
         "relation": "明言應驗，版本長短和聽眾",
         "scope": "23:16 和修隨較長敘述，開頭仍寫山上，Swete 寫城中。祭司之後列先知或利未人，不能據缺名定缺席。"
+      },
+      {
+        "id": 10759,
+        "passages": "申 6:4–9，王下 18:5、22:18–20、23:21–37，代下 35:17–24",
+        "relation": "兩段無可比擬的評語及兩種死亡敘述",
+        "scope": "倚靠和遵行律法各有焦點。守這樣的節期自士師或撒母耳說起，王下運回遺體，代下送回後才記死。"
+      },
+      {
+        "id": 10760,
+        "passages": "王下 21:16、23:31–36、24:1–20，代下 36:9，耶 24:1–7、52:28",
+        "relation": "年數、古本與名單",
+        "scope": "約雅斤年十八與八有古本差異。三個月和三個月十天是另一問題。第七及第八年、三千零二十三與一萬分列。"
+      },
+      {
+        "id": 10761,
+        "passages": "創 40:13、19–22，王上 7:15–22，王下 25，耶 52:6–13、21–22、31–34",
+        "relation": "慣用語與平行器物清單",
+        "scope": "抬頭可有不同結局。柱身同為十八肘，頂三或五肘。五月初七或初十、十二月廿七或廿五，勿補行程。"
+      },
+      {
+        "id": 10762,
+        "passages": "王下 18:13–25，賽 7:3、36:1–10",
+        "relation": "同一地點與敘事取捨",
+        "scope": "列三職或只點名將軍不能決定人數。王下你說、賽我說及異讀，希臘賽直接反問，不單憑篇幅斷定依存。"
+      },
+      {
+        "id": 10763,
+        "passages": "王下 8:3–6、23:33、25:8–22，耶 39:9–10、40:7–12",
+        "relation": "同一地點與兩種土地讀法",
+        "scope": "工作、獲分土地和世代繼承分開。耶 39 和修正文與旁註並讀。便雅憫聚落的延續不能重建一戶意願。"
+      },
+      {
+        "id": 10764,
+        "passages": "王下 1:1–6、4:1–7、9:17–20、13:23、17:18–19、19:29–34、23:25–27、25:8–12、27–30，彌 2:1–2",
+        "relation": "回扣導論及下一卷設問",
+        "scope": "亞哈謝問能否痊癒。君王恩待約雅斤未等於宣告復國。耕種者能否享用引向有權奪地的人。"
+      },
+      {
+        "id": 20765,
+        "passages": "箴 3:27–29，賽 1:1，彌 1:1、2:1–2、3:12，耶 26:17–19，王下 19:14–19",
+        "relation": "同一慣用語、長老明引及應用",
+        "scope": "有力可助亦可奪。長老引用後以希西家回應勸阻處死耶利米，沒有等同於攤信的禱告。"
+      },
+      {
+        "id": 10765,
+        "passages": "撒下 1:20，王下 18:13–17、19:32–36，彌 1:5–16，路 13:1–5",
+        "relation": "哀歌回聲、古譯與倫理對照",
+        "scope": "迦特移到句首。希臘古譯第 5 節罪、第 8 節陰性第三人稱。希伯來文我以先知為先，也列上主說。路加另有悔改呼籲。"
       }
     ],
     "year2Note": "第 366–375 日沒有據逃城、大祭司歸期或地得安寧建立直接基督論預表。創造、彌賽亞、基督身分、十架復活沿用前段證據，後續待實讀。 第 376–385 日林前 1:31 另有耶 9 引文，士 7 僅屬主題對讀。士 11:25 與書 24:9–10 已雙向核對。 第 386–395 日把來 11、可 10 放在延伸。接回第 371 日兩欄，第 392 日預告第 397–399 日家譜。 396–405 接回大衛、出埃及、牧養與先知引文。 406–415 連第 122、124、129、325 日。415 以聆聽與權柄留待 416、417、432。 416–425 從示羅到城門，接第 364、383、386、413、415 日。再訪 431、449、465、560、633。 426–435 從米斯巴到吉甲，從山上到船上與飯桌。回看 381、388–390、415、424。 436–445 對讀馬可、路加、先知書與詩。承接第 420、434 日，等候第 455、730、740 日。 446–455 讀完太 13–14，隔十七日回撒上。接回 416、431、433、441，預留 487、493、518、554、565。 456–465 撒上結尾回接 416 三問，保留 466–476 詩歌轉場。 466–475 回接 75、76、175、413、459、465。十篇首次分組，重寫靈修，475 停在 24 節。 476–485 回查 354、465、475 和兩卷王位交接，477 留一行，484 填回。 486–495 銜接 448、479、480、481、484。492 三段整合，493 回到革尼撒勒，留 510 接卷。 496–505 回看 407、482、495，三次受難預告至耶路撒冷，接 506 的權柄問題。 506–515 接 503、505，跨 509–510 重返 492，照應 466、479、487–489、500，留 516、517、522、534、554。 516–525 接 451、475–477、484、492、504、510、513–515，重返 77、472。留 531、533、546–547、554、561、565–566、633。 526–535 回看 54、78–79、124、488–492、509、523–525，接 536、545、666。 536–545 回到 509、527、535。太 24–25 的警醒、萬民、受託，接 26–27 的警醒、審訊、流血。 546–555 接 356、398–399、449–450、514、521、524、542–545，後接 560、564、566、570–571。 556–565 接 425、430、451、462、465、477、484–485、518、520、552–555。跟進 566、568、570。 566–575 回接 457、480、486、516、521、552、560–565。續接 580–585、633、646。 576–585 回接 443、505、569、571、574–575。第 595、619 日回看開卷問題，633 回到王上 12。 586–595 回接 493、575、577、583–585。596–604 聽情歌，605 返父母，619 回學生。 596–605 回接箴 5、9，歌 3、5 同路不同結局，經歌 8 返回箴 10。619 再回留白。 606–615 回 396、458、496、508、585、605。再追 617 的遮掩和相遇、摩 8。 616–625 回 395、419、532、579、585、595、600、604、610、613。接傳 6–12、王上 12、伯 1。 626–635 回 490、517、577、583–584、613、619–620、623–625。650、655 查約伯，王下 23 在後年。 636–645 回 355、431、490、633、635，對讀王朝、旱災與先知敘事。約伯記另核避諱。 646–655 核 448、571、588、610、626、627、643–645。664、670、674、690、694、695 重接。 656–665 接 396、593、643–644、646、648–649、654–655，留 666、675、676、693。 666–675 回 73–74、406、455、473、525–526、528、543、570、653、662、664–665。676 重接，868 待寫。 676–685 接 394、396、434、512、593、648、655、662、664、667、673、675。 686–694 回 536、635、647–650、655–656、662–664、676–677、681–685。以受傷和求問接王下。 695–703 回 448、497、615、638、641、644–646、694，將兩王留到 704。 704–712 回 399、484、523、555、579、620、633、637、643、645、695–697、703，轉向城陷以前。 713–721 回 396、449、535、567、573–574、612、698、709–712。徒 7 的先知書和兩個帳幕。 722–730 回 366、434、441、457、482、484、575、633、635、683、704–705、709–713、716–718、720–721，跨年讀何 6:11–7:1。",
