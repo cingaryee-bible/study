@@ -638,6 +638,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ feastcat:{name:"從王的宴席到各家分送食物",ids:[11016,11017,11018,11019,11020,11021,31022,11024,11025,11026]},
  cordcat:{name:"從夜間異象到廣場上的孩子",ids:[21002,11002,11003,31004,31006,11008,11009]},
  basincat:{name:"從詔令到獻殿",ids:[10988,10989,10990,10991,10992,10993,10994]},
  clapcat:{name:"從節期的呼聲到普世的歡呼",ids:[10967,10968,30969,10971,10972,10973,10974,10975]},
@@ -2006,7 +2007,17 @@ registerStudyExtras([
   "金色取自經文。插畫放大杖頭，用花瓣和藍綠色的環標出觸碰的位置，裝飾屬於想像。",
   [["中文標準譯本 · 斯 5","https://www.bible.com/zh-TW/bible/312/EST.5.CSBT"],["和合本修訂版．神版 · 斯 5","https://www.bible.com/zh-TW/bible/2625/EST.5.RCUV"],["新譯本 · 斯 5","https://www.bible.com/zh-TW/bible/40/EST.5.CNV"],["OSHB · 斯 5:1–2","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml"],["A. W. Streane · 斯 5:2，伸杖和觸杖","https://biblehub.com/commentaries/cambridge/esther/5.htm"],["The Met · 69.281","https://www.metmuseum.org/art/collection/search/436453"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.feastcat="深棕橘斑的長毛玳瑁貓穿珊瑚紅滾邊的米白短袍，雙爪捧出一籃食物。"
+exhibits.estServe=["esther-feast.jpg","送上食物和飲料的兩名侍從｜波斯波利斯，約主前 358–338 年，石灰岩浮雕。留意兩人前後排列的身影。出自較晚的波斯宮廷環境，只供想像宴席中的侍應，沒有描繪以斯帖或普珥節。","The Met · 34.158 · Harris Brisbane Dick Fund, 1934 · CC0","https://www.metmuseum.org/art/collection/search/323178"]
+registerStudyExtras([
+ ["feastcat","分送旅伴",[11017,11025],"estServe","以斯帖記 1:3–8","EST/1","一桌飯可以送到多遠？",
+  "看浮雕裏送食物的人，一起往哪裏走？再看第九章，這次送東西的人要走向誰？",
+  "開卷和第九章都用 מִשְׁתֶּה（mišteh），「筵席」。頭一章王擺宴席，把人召到自己面前。第九章過節的人把一份份食物從家中送出去。第 19 節說一個人送給同伴。第 22 節再說一次，後面還加了一群收禮的人。",
+  "找出多寫的那群人。若只在能夠互相回禮的朋友之間分送，會讀漏末了哪一句？",
+  "以斯帖記沒有說要用哪種容器送禮。食籃的蓋子和短袍上的小花都是想像，讓我們記得送禮的人也可以出現在王宮以外。",
+  [["中文標準譯本 · 斯 1","https://www.bible.com/zh-TW/bible/312/EST.1.CSBT"],["和合本修訂版．神版 · 斯 1","https://www.bible.com/zh-TW/bible/2625/EST.1.RCUV"],["新譯本 · 斯 1","https://www.bible.com/zh-TW/bible/40/EST.1.CNV"],["中文標準譯本 · 斯 9","https://www.bible.com/zh-TW/bible/312/EST.9.CSBT"],["和合本修訂版．神版 · 斯 9","https://www.bible.com/zh-TW/bible/2625/EST.9.RCUV"],["新譯本 · 斯 9","https://www.bible.com/zh-TW/bible/40/EST.9.CNV"],["OSHB · 斯 1:3–8、9:19、22","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml"],["A. W. Streane · 斯 1:3–8，筵席和賓客","https://biblehub.com/commentaries/cambridge/esther/1.htm"],["A. W. Streane · 斯 9:19、22，分送食物","https://biblehub.com/commentaries/cambridge/esther/9.htm"],["The Met · 34.158","https://www.metmuseum.org/art/collection/search/323178"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2083,6 +2094,7 @@ function knowledge(i,j=0,present=modal){
   basincat:["以斯拉記 6:3–5","EZR/6"],
   bronzepair:["以斯拉記 8:33–34","EZR/8"],
   cordcat:["撒迦利亞書 8:4–5","ZEC/8"],
+  feastcat:["以斯帖記 9:19、22","EST/9"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2169,6 +2181,7 @@ function trailCompanion(l){
  if(l.book==='詩篇'&&l.segment===64&&got(companionIds.clapcat))return companionIds.clapcat
  if(l.book==='以斯拉記'&&l.segment===66&&got(companionIds.basincat))return companionIds.basincat
  if(companionUnits.cordcat.ids.includes(l.id)&&got(companionIds.cordcat))return companionIds.cordcat
+ if(companionUnits.feastcat.ids.includes(l.id)&&got(companionIds.feastcat))return companionIds.feastcat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat

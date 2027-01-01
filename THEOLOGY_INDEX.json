@@ -285898,6 +285898,323 @@
       "meditation": "自己獲得通融以後。",
       "faith": "不粉飾對平民的威脅。",
       "range": "8"
+    },
+    "11025": {
+      "id": 11025,
+      "book": "以斯帖記",
+      "day": 1031,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְנַהֲפוֹךְ הוּא",
+          "wənahăp̄ôḵ hûʾ",
+          "事情卻倒轉了",
+          "斯 9:1",
+          "動詞表示翻轉。讀句子兩邊，先是仇敵盼望制伏猶太人，後是猶太人制伏恨他們的。到第 22 節同一字根再出現，這次轉變的是他們經歷這一個月的心情。[1][2][4][6]"
+        ],
+        [
+          "נָחוּ",
+          "nāḥû",
+          "他們歇下來",
+          "斯 9:22",
+          "這個複數動詞後面接「脫離他們的仇敵」。和修譯作「擺脫仇敵得享平安」。回看第 17、18 節兩地在不同日子「休息」，年年紀念的兩天正是人可以歇下來的日子。[2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯帖記 9",
+          "https://www.bible.com/zh-TW/bible/312/EST.9.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯帖記 9",
+          "https://www.bible.com/zh-TW/bible/2625/EST.9.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯帖記 9",
+          "https://www.bible.com/zh-TW/bible/40/EST.9.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以斯帖記 9，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml",
+          "原文底本"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，斯 9:1–32，日期、數字及 25 節陰性指涉",
+          "https://biblehub.com/commentaries/cambridge/esther/9.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，הפך，翻轉（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2015.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נוח，安歇（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5117.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜斯 8:9–14",
+          "https://www.bible.com/zh-TW/bible/2625/EST.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 7:7–10",
+          "https://www.bible.com/zh-TW/bible/2625/EST.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Esther Scroll and Case，2025.335a, b，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/926689",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 926689，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/926689",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "9:22",
+          "question": "歡樂怎樣走到另一家？",
+          "phrases": [
+            "彼此**送食物**，也送禮物給窮人",
+            "彼此**餽送禮物**，賙濟窮人",
+            "大家**互贈禮物**，也賙濟窮人"
+          ],
+          "explanation": "標準譯本把分送的份兒讀作食物。讀三譯都可以留意，給窮人的一份放在「彼此」之後另說，沒有附上對方也要回送的條件。[1][2][3][4]"
+        },
+        {
+          "ref": "9:25",
+          "question": "到王面前的是甚麼？",
+          "phrases": [
+            "**這事**呈到了王的面前",
+            "**這陰謀**到了王面前",
+            "**這事**呈到王面前以後"
+          ],
+          "explanation": "原文說「當她來到」或「當它來到」，用陰性字尾。三譯都指事情，和修把這件事說得更具體，旁註也列出「以斯帖」的可能。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以斯帖記 9",
+      "focus": [
+        "9:22",
+        "9:25"
+      ],
+      "images": [
+        [
+          "esther-1031-926689.jpg",
+          "金色長筒旁伸出一段羊皮紙，有兩欄細密的字。",
+          "《以斯帖記》卷與卷盒｜十八世紀",
+          "The Met · 2025.335a, b · Gift of Jane and Stuart Weitzman, in honor of Oscar L. Tang and Agnes Hsu-Tang, 2025 · CC0",
+          "https://www.metmuseum.org/art/collection/search/926689",
+          "由收起來的一端望向展開的兩欄文字。第 28 節說到家家戶戶記念，後人有了這樣的卷軸，可以傳讀這段故事。這是後世抄卷，並非末底改所寄的信。[10][11][12]"
+        ]
+      ],
+      "devotionalLength": 253,
+      "themes": [
+        "蒙拯救者怎樣保存記憶"
+      ],
+      "history": [
+        "各省休息日期"
+      ],
+      "arguments": [
+        "不掠與給出"
+      ],
+      "connections": [
+        "斯 8",
+        "斯 7"
+      ],
+      "debates": [
+        "9:25 陰性及事件先後"
+      ],
+      "applications": [
+        "送給不能回禮的人"
+      ],
+      "studyFocus": "短述與長述。",
+      "meditation": "額外多預備一份。",
+      "faith": "為失去親人的人哀哭。",
+      "range": "9"
+    },
+    "11026": {
+      "id": 11026,
+      "book": "以斯帖記",
+      "day": 1032,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "דֹּרֵשׁ טוֹב",
+          "dōrēš ṭôḇ",
+          "尋求福祉",
+          "斯 10:3",
+          "「尋求」是分詞，後面是對人有益的事。接下去的「為他的人民」才告訴我們，他身居高位，所追求的好處歸給誰。[2][4][6]"
+        ],
+        [
+          "וְדֹבֵר שָׁלוֹם",
+          "wəḏōḇēr šālôm",
+          "並且說平安的話",
+          "斯 10:3",
+          "「說」也是分詞，與前面的「尋求」並列。作者用這兩個動作形容末底改這個人，讓我們看見他的作為，也聽見他的聲音。至於他怎樣說，經文沒有引錄原話。[3][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯帖記 10",
+          "https://www.bible.com/zh-TW/bible/312/EST.10.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯帖記 10",
+          "https://www.bible.com/zh-TW/bible/2625/EST.10.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯帖記 10",
+          "https://www.bible.com/zh-TW/bible/40/EST.10.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以斯帖記 10，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml",
+          "原文底本"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，斯 10:1–3，徭役讀法及史籍",
+          "https://biblehub.com/commentaries/cambridge/esther/10.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דרש，尋求（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/1875.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דבר，說（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/1696.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מס，徭役或貢賦（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/4522.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，זרע，族裔、民族（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2233.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜斯 1:1–4",
+          "https://www.bible.com/zh-TW/bible/2625/EST.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 6:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/EST.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 3:6",
+          "https://www.bible.com/zh-TW/bible/2625/EST.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創 41:39–44",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.41.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 120:5–7",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.120.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Lobed bowl with a royal inscription，47.100.84，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/324026",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 324026，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/324026",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "10:1",
+          "question": "王向人徵收甚麼？",
+          "phrases": [
+            "徵收**賦稅**",
+            "向國中和海島的人**徵稅**",
+            "都向他**進貢**"
+          ],
+          "explanation": "這個名詞也可指徭役，有解經者主張此處指徵用人力。三譯採賦稅或貢物的理解。原句只說王把這項負擔加在陸地和海島上，沒有列出名目。[1][2][3][5][8]"
+        },
+        {
+          "ref": "10:3",
+          "question": "末底改向誰說平安？",
+          "phrases": [
+            "為自己的**族裔**呼求平安",
+            "為他所有的**後代**謀求幸福",
+            "向**他們**說平安的話"
+          ],
+          "explanation": "末一個名詞可以指後裔，也可因上句說「本族的人」，指同一血脈的族人。和修讓人想到下一代，新譯本把兩句的對象連得最緊。標準譯本保留「族裔」，也保留說話的動作。[1][2][3][4][9]"
+        }
+      ],
+      "passage": "以斯帖記 10",
+      "focus": [
+        "10:1",
+        "10:3"
+      ],
+      "images": [
+        [
+          "esther-1032-324026.jpg",
+          "從碗口向下看，銀碗內一圈細長水滴形紋飾圍繞着中央凸起處。",
+          "帶有王室銘文的銀碗｜阿契美尼德時期，約主前 465 至 424 年",
+          "The Met · 47.100.84 · Rogers Fund, 1947 · CC0",
+          "https://www.metmuseum.org/art/collection/search/324026",
+          "這個角度最顯眼的是器形。館方另記碗上的銘文提到亞達薛西、薛西斯和大流士。將王名刻在器物上，跟把王的事記在史籍裏，可以怎樣對讀？這是另一位王的器物。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 258,
+      "themes": [
+        "為民求福"
+      ],
+      "history": [
+        "徵稅、史籍、王銘"
+      ],
+      "arguments": [
+        "從王提升到民中為大"
+      ],
+      "connections": [
+        "創 41",
+        "詩 120"
+      ],
+      "debates": [
+        "徭役與族裔"
+      ],
+      "applications": [
+        "讓未在場者發言"
+      ],
+      "studyFocus": "兩種大。",
+      "meditation": "位置與說話。",
+      "faith": "帝國仍在。",
+      "range": "10"
     }
   },
   "canonical": {
