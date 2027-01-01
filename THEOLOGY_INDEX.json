@@ -289588,6 +289588,329 @@
       "meditation": "記得的一小包米",
       "faith": "不用天災定人罪",
       "range": "全卷"
+    },
+    "11052": {
+      "id": 11052,
+      "book": "約珥書",
+      "day": 1053,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יֶתֶר",
+          "yeṯer",
+          "剩下的",
+          "珥 1:4",
+          "這個名詞接着不同的蟲名，三次站在「吃」的動詞前面。讀到每次的「剩下」，要等到句尾才知道是誰來吃。[2][4][7]"
+        ],
+        [
+          "הֹבִישׁ שָׂשׂוֹן",
+          "hōḇîš śāśôn",
+          "喜樂枯乾了",
+          "珥 1:12",
+          "按這裏採用的原文詞形分析，喜樂跟葡萄樹一樣枯乾了。另有學者把動詞連到第 11 節農夫的「慚愧」，讀作喜樂也蒙羞。兩種讀法都有詩味，把人心裏的事寫得像田裏一樣看得見。[2][4][5][8][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜約珥書 1",
+          "https://www.bible.com/zh-TW/bible/312/JOL.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜約珥書 1",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜約珥書 1",
+          "https://www.bible.com/zh-TW/bible/40/JOL.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 珥 1，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml",
+          "原文底本"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Joel 1，2–6、10–12、16–20 節，蟲名、枯乾與哀求",
+          "https://biblehub.com/commentaries/cambridge/joel/1.htm",
+          "研經註釋"
+        ],
+        [
+          "Irv Busenitz｜Joel，The Gospel Coalition Bible Commentary，1:1–20，田地、祭壇和走獸",
+          "https://www.thegospelcoalition.org/commentary/joel/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יתר，餘下的（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3499.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יבשׁ，枯乾及本節異解（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3001.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בושׁ，羞愧及近似詞形（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/954.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜民 28:3–8，日常素祭與澆酒祭",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.28.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 42:1–4，鹿、溪水與朝見神",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.42.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 10:1–6、13–15，蝗災與傳述",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Ripe barley，1985.328.24，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/544065",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544065，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544065",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:6",
+          "question": "上來的是誰？",
+          "phrases": [
+            "有**一族**上來攻擊我的土地",
+            "有**一隊蝗蟲**",
+            "有**一民族**上來侵犯我的國土"
+          ],
+          "explanation": "標準譯本和新譯本留下原句的族群稱呼。和修從第 4 節認出是蝗蟲。再看牠們有獅子的牙，一隊侵略者的形象就逐漸清晰了。[1][2][3][4][5]"
+        },
+        {
+          "ref": "1:20",
+          "question": "走獸在向神做甚麼？",
+          "phrases": [
+            "田野的走獸也**切慕你**",
+            "田野的走獸**切慕你**",
+            "田野的走獸也**向你發喘**"
+          ],
+          "explanation": "「發喘」使人聽到口渴的動物喘氣。「切慕」讓人想到牠們渴望有水。三譯都把那個「你」留下來，承接先知剛才的禱告。[1][2][3][5]"
+        }
+      ],
+      "passage": "約珥書 1",
+      "focus": [
+        "1:6",
+        "1:20"
+      ],
+      "images": [
+        [
+          "joel-1053-544065.jpg",
+          "石灰岩上刻着一排莖稈和穀穗，細長的芒交錯相連。",
+          "成熟的大麥｜埃及石灰岩浮雕，約主前 1347–1330 年",
+          "The Met · 1985.328.24 · Gift of Norbert Schimmel, 1985 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544065",
+          "第 11 節點名大麥和小麥。想像農夫等到穗子這樣飽滿，卻無法收割的心情。這件埃及浮雕只供辨認麥穗，沒有描繪蝗災。[13][14][15]"
+        ]
+      ],
+      "devotionalLength": 263,
+      "themes": [
+        "農田與哀禱"
+      ],
+      "history": [
+        "早晚素祭及澆酒祭"
+      ],
+      "arguments": [
+        "傳言和蝗羣接續"
+      ],
+      "connections": [
+        "出 10",
+        "民 28",
+        "詩 42"
+      ],
+      "debates": [
+        "四個蟲名及喜樂枯乾"
+      ],
+      "applications": [
+        "惦念生計"
+      ],
+      "studyFocus": "禱告與野獸的喘息",
+      "meditation": "少了一家小店",
+      "faith": "顧及非人受造物",
+      "range": "1"
+    },
+    "11053": {
+      "id": 11053,
+      "book": "約珥書",
+      "day": 1054,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שֻׁבוּ עָדַי",
+          "šuḇû ʿāḏay",
+          "你們要歸向我",
+          "珥 2:12",
+          "這句命令用複數，方向是「向我」。下一節再用同一動詞，先知這次說要歸向「你們的神」。到了第 14 節，可能回轉的那一位卻是神。[2][4][7]"
+        ],
+        [
+          "וְקִרְעוּ לְבַבְכֶם",
+          "wəqirʿû ləḇaḇḵem",
+          "你們要撕裂自己的心",
+          "珥 2:13",
+          "動詞指把東西撕開，常用於撕裂衣服表示哀痛。這裏先說要撕裂心，到下半句才提到衣服。那個出人意表的次序，使人先問自己的心怎樣了。[1][2][4][5][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/312/JOL.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.2.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/40/JOL.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 珥 2，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml",
+          "原文底本"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Joel 2，1–17 節，隊伍、轉向及禱告",
+          "https://biblehub.com/commentaries/cambridge/joel/2.htm",
+          "研經註釋"
+        ],
+        [
+          "Irv Busenitz｜Joel，The Gospel Coalition Bible Commentary，2:1–17，蝗災與耶和華的日子",
+          "https://www.thegospelcoalition.org/commentary/joel/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁוב，回轉（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קרע，撕裂（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7167.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜珥 1:4–7、9、13–15，蟲災及祭物",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 34:5–9，耶和華宣告自己的名",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.34.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拿 3:5–10，尼尼微王的呼籲",
+          "https://www.bible.com/zh-TW/bible/2625/JON.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拿 4:1–3，先知陳明離開的緣故",
+          "https://www.bible.com/zh-TW/bible/2625/JON.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Relief with trumpeter，1991.240.14，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/545020",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 545020，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/545020",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:2",
+          "question": "越過山嶺的是誰？",
+          "phrases": [
+            "一個**強盛的民族**",
+            "有**一隊蝗蟲**",
+            "一隊眾多強盛的**民**"
+          ],
+          "explanation": "原句用「民」這個稱呼。和修把上下文所指的蝗蟲寫進正文。另兩譯留下軍隊和蟲羣互相映照的空間。[1][2][3][4][5]"
+        },
+        {
+          "ref": "2:14",
+          "question": "「誰知道」以後，說得有多肯定？",
+          "phrases": [
+            "**誰知道他不會**回轉",
+            "**誰知道他也許會**回心轉意",
+            "**有誰知道或許他會**轉意"
+          ],
+          "explanation": "標準譯本用反問表達盼望，另兩譯用「也許」或「或許」。先知相信神有憐憫，仍把祂如何回應留在祂手中。[1][2][3][5]"
+        }
+      ],
+      "passage": "約珥書 2:1–17",
+      "focus": [
+        "2:2",
+        "2:14"
+      ],
+      "images": [
+        [
+          "joel-1054-545020.jpg",
+          "石塊上刻着一個站立的人，雙手把長直的號舉到嘴邊。",
+          "吹號者浮雕｜埃及，約主前 1347–1330 年",
+          "The Met · 1991.240.14 · Purchase, Lila Acheson Wallace Gift and Louis V. Bell Fund, 1991 · CC0",
+          "https://www.metmuseum.org/art/collection/search/545020",
+          "注意吹號者面向哪一邊，想像聽的人在做甚麼。這是埃及的長直號，與錫安吹的角形制不同，只借吹奏動作，幫助想像兩聲呼召。[13][14][15]"
+        ]
+      ],
+      "devotionalLength": 250,
+      "themes": [
+        "神仍呼人回轉"
+      ],
+      "history": [
+        "禁食及撕衣"
+      ],
+      "arguments": [
+        "兩聲角之間"
+      ],
+      "connections": [
+        "出 34",
+        "拿 3–4"
+      ],
+      "debates": [
+        "蟲羣或軍隊"
+      ],
+      "applications": [
+        "代無言者求"
+      ],
+      "studyFocus": "祭物與餘福",
+      "meditation": "說清楚實情",
+      "faith": "禁食不保證結果",
+      "range": "2:1–17"
     }
   },
   "canonical": {
