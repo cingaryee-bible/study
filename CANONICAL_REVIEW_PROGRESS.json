@@ -31,7 +31,7 @@
     ],
     [
       731,
-      845
+      855
     ]
   ],
   "revised": [
@@ -502,24 +502,64 @@
     [
       845,
       845
+    ],
+    [
+      846,
+      846
+    ],
+    [
+      847,
+      847
+    ],
+    [
+      848,
+      848
+    ],
+    [
+      849,
+      849
+    ],
+    [
+      850,
+      850
+    ],
+    [
+      851,
+      851
+    ],
+    [
+      852,
+      852
+    ],
+    [
+      853,
+      853
+    ],
+    [
+      854,
+      854
+    ],
+    [
+      855,
+      855
     ]
   ],
   "pendingFullText": [
     [
-      846,
+      856,
       1095
     ]
   ],
   "next": {
-    "day": 846,
-    "id": 20833,
+    "day": 856,
+    "id": 10842,
     "book": "耶利米書",
-    "kind": "書卷導論",
-    "name": "耶利米書導論"
+    "kind": "經文",
+    "name": "耶利米書 11–12"
   },
   "queue": [
     [
-      846,
+      856,
       1095
     ]
   ],
@@ -31037,6 +31077,595 @@
             ]
           ]
         }
+      ],
+      "commit": "62f4e637521fbe3235a7a126762744466d63d716"
+    },
+    {
+      "range": [
+        846,
+        855
+      ],
+      "date": "2027-01-01",
+      "theme": "誰在說話，誰肯聽見",
+      "base": "62f4e637521fbe3235a7a126762744466d63d716",
+      "build": "2eccfede5ee0475a",
+      "entries": [
+        {
+          "edited": true,
+          "day": 846,
+          "id": 20833,
+          "book": "耶利米書",
+          "range": "全卷",
+          "passage": "耶利米書導論，試讀 1:1–4，參 36:8–11、17–18、32",
+          "revision": 3,
+          "fingerprint": "daa3df32c24ec4465d269f6e6158973c7071d1b4d6ba912a00eb1fab936dd4c5",
+          "minutes": 18,
+          "focus": "耶利米的話與耶和華的話",
+          "reading": "從居魯士回約西亞十三年。三王、聽眾和位置作記號。巴錄再寫、古本長短與編排分開。",
+          "observation": "試讀四節時誰換了稱呼？",
+          "meditation": "記起宣讀者，重聽不願聽的。",
+          "religion": "埃及調色板和筆只說書寫。",
+          "comparison": [
+            "1:4"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 254,
+          "example": "人的讀經聲",
+          "response": "選一王記下一事。",
+          "open": [
+            "受限網址見批次。耶 8–9 哀哭者、耶 10 轉語原因保留。第四年只有對讀。"
+          ],
+          "acceptedBuild": "2eccfede5ee0475a",
+          "screenChars": [
+            3482,
+            6041
+          ]
+        },
+        {
+          "edited": true,
+          "day": 847,
+          "id": 10833,
+          "book": "耶利米書",
+          "range": "1",
+          "passage": "耶利米書 1",
+          "revision": 3,
+          "fingerprint": "d67100b8776e6f47eea4c1e8998b04a37a4773e5efe980cd4a68e8c9737359f3",
+          "minutes": 29,
+          "focus": "話、手與兩幅圖像",
+          "reading": "十三年蒙召，從知道到不知道。杏枝雙關，先知已說北方。六動作、兩堵牆、城破與焚殿分月。",
+          "observation": "知道的主語，兩次同在的對象。",
+          "meditation": "同在容許人仍然害怕。",
+          "religion": "拉吉陶鍋，手作之物有提醒。",
+          "comparison": [
+            "1:6",
+            "1:9",
+            "1:12",
+            "1:13",
+            "1:17",
+            "1:19"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 265,
+          "example": "作品署名",
+          "response": "分三行看敵對、限度、應許。",
+          "open": [
+            "受限網址見批次。耶 8–9 哀哭者、耶 10 轉語原因保留。第四年只有對讀。"
+          ],
+          "acceptedBuild": "2eccfede5ee0475a",
+          "screenChars": [
+            6101,
+            6774
+          ]
+        },
+        {
+          "edited": true,
+          "day": 848,
+          "id": 10834,
+          "book": "耶利米書",
+          "range": "2",
+          "passage": "耶利米書 2",
+          "revision": 3,
+          "fingerprint": "6f132a8dae59d4e5f56e9cde67d60c407b1a1339a2d53480bed8a20f1472f7e2",
+          "minutes": 32,
+          "focus": "誰關心泉源在哪裏",
+          "reading": "無人問變為反問，清泉和水池，兩國河水，無辜由窮人轉到自辯者。",
+          "observation": "哪一個在哪裏真的有人問？",
+          "meditation": "不讓漂亮衣服遮去欠薪。",
+          "religion": "琥珀金鏈並非特定新娘遺物，宗教提示在。",
+          "comparison": [
+            "2:2",
+            "2:5",
+            "2:13",
+            "2:18",
+            "2:20",
+            "2:34"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 272,
+          "example": "換季翻衣領",
+          "response": "另記艱難日子，容許未有答案。",
+          "open": [
+            "受限網址見批次。耶 8–9 哀哭者、耶 10 轉語原因保留。第四年只有對讀。"
+          ],
+          "acceptedBuild": "2eccfede5ee0475a",
+          "screenChars": [
+            6687,
+            7294
+          ]
+        },
+        {
+          "edited": true,
+          "day": 849,
+          "id": 10835,
+          "book": "耶利米書",
+          "range": "3",
+          "passage": "耶利米書 3",
+          "revision": 3,
+          "fingerprint": "10e6da2fe9be6cf4f64c1cf8024aa3403a80508f84b77da0e3879a3bd3df4800",
+          "minutes": 31,
+          "focus": "誰收到休書，誰先被召回",
+          "reading": "北國與猶大、假意、父稱、約櫃與寶座。比較前夫、土地和古譯主語。",
+          "observation": "妹妹看見後如何？兩家同往何處？",
+          "meditation": "父稱以後可以有真正的認罪。",
+          "religion": "埃及婚約非休書。高處習俗有提示。",
+          "comparison": [
+            "3:1",
+            "3:10",
+            "3:12",
+            "3:14",
+            "3:16",
+            "3:22"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 252,
+          "example": "禱告熟悉的稱呼",
+          "response": "只承擔個人願承認的事。",
+          "open": [
+            "受限網址見批次。耶 8–9 哀哭者、耶 10 轉語原因保留。第四年只有對讀。"
+          ],
+          "acceptedBuild": "2eccfede5ee0475a",
+          "screenChars": [
+            6321,
+            6903
+          ]
+        },
+        {
+          "edited": true,
+          "day": 850,
+          "id": 10836,
+          "book": "耶利米書",
+          "range": "4",
+          "passage": "耶利米書 4",
+          "revision": 3,
+          "fingerprint": "90b470facf35f96f7cee7340b4e03394d7277cdc090d1e0730da02b41e40ff02",
+          "minutes": 31,
+          "focus": "角聲還在，人往哪裏去",
+          "reading": "耶 4 開荒和起誓，回應何 10。角旗、喉嚨與心、四看與生產者呼聲，保留不滅盡。",
+          "observation": "號令變哀問，逃入城與離城。",
+          "meditation": "從數字聽到一個人。",
+          "religion": "後期角號不作鐵器時代標本，已提示。",
+          "comparison": [
+            "4:1",
+            "4:4",
+            "4:9",
+            "4:19",
+            "4:23",
+            "4:27",
+            "4:31"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 268,
+          "example": "收音機戰事",
+          "response": "兩個幾時分認罪與代禱。",
+          "open": [
+            "受限網址見批次。耶 8–9 哀哭者、耶 10 轉語原因保留。第四年只有對讀。"
+          ],
+          "acceptedBuild": "2eccfede5ee0475a",
+          "screenChars": [
+            7101,
+            7774
+          ]
+        },
+        {
+          "edited": true,
+          "day": 851,
+          "id": 10837,
+          "book": "耶利米書",
+          "range": "5",
+          "passage": "耶利米書 5",
+          "revision": 3,
+          "fingerprint": "9eede4eb2638d8aa57c36af8a066fc8b0f5bd0302189e1f1b700bb700749f235",
+          "minutes": 31,
+          "focus": "尋找一人，卻找到惡人",
+          "reading": "誓言、廣場、軛、海界、網羅與案件。兩次追討，勿以同詞定同義。",
+          "observation": "誰被找到，誰受害？",
+          "meditation": "肯處理難辦的一份。",
+          "religion": "埃及捕鳥仿繪輔讀，宗教提示在。",
+          "comparison": [
+            "5:1",
+            "5:3",
+            "5:7",
+            "5:12",
+            "5:14",
+            "5:17",
+            "5:26",
+            "5:28"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 286,
+          "example": "學費津助",
+          "response": "留時間公平處理。",
+          "open": [
+            "受限網址見批次。耶 8–9 哀哭者、耶 10 轉語原因保留。第四年只有對讀。"
+          ],
+          "acceptedBuild": "2eccfede5ee0475a",
+          "screenChars": [
+            7231,
+            7994
+          ]
+        },
+        {
+          "edited": true,
+          "day": 852,
+          "id": 10838,
+          "book": "耶利米書",
+          "range": "6",
+          "passage": "耶利米書 6",
+          "revision": 3,
+          "fingerprint": "8b4717dc1720e6d31d0825d3f81dcef8b9661eff217665d549c36683bcbea910",
+          "minutes": 30,
+          "focus": "誰肯聽角聲",
+          "reading": "離城、兩答、祭物和試煉的銀，試驗者稱呼有爭議，審視道路。",
+          "observation": "拒聽後聽見甚麼？",
+          "meditation": "讓痛者有哭的餘地。",
+          "religion": "銀碗 69.24.13 與 746 銀錠不同。",
+          "comparison": [
+            "6:1",
+            "6:10",
+            "6:14",
+            "6:16",
+            "6:20",
+            "6:24",
+            "6:27",
+            "6:30"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 277,
+          "example": "喪禮後翻照片",
+          "response": "準確說痛，讓當事人作主。",
+          "open": [
+            "受限網址見批次。耶 8–9 哀哭者、耶 10 轉語原因保留。第四年只有對讀。"
+          ],
+          "acceptedBuild": "2eccfede5ee0475a",
+          "screenChars": [
+            7269,
+            7968
+          ]
+        },
+        {
+          "edited": true,
+          "day": 853,
+          "id": 10839,
+          "book": "耶利米書",
+          "range": "7",
+          "passage": "耶利米書 7",
+          "revision": 3,
+          "fingerprint": "1ee6ee9cba41748aab8aa6fe5586469104fb7c5d524cfe710e82d9e26441581b",
+          "minutes": 33,
+          "focus": "兩種站在殿門的人",
+          "reading": "警戒、欺壓、示羅、天后、出埃及聽命、焚子與止息的喜聲。保留第 22 節否定。",
+          "observation": "進門前與離開後。",
+          "meditation": "回家延續所求憐憫。",
+          "religion": "製餅圖非天后祭儀，提示在。",
+          "comparison": [
+            "7:4",
+            "7:7",
+            "7:10",
+            "7:12",
+            "7:21",
+            "7:24",
+            "7:26"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 266,
+          "example": "教會和家兩道門",
+          "response": "容許私隱、異議及權益。",
+          "open": [
+            "受限網址見批次。耶 8–9 哀哭者、耶 10 轉語原因保留。第四年只有對讀。"
+          ],
+          "acceptedBuild": "2eccfede5ee0475a",
+          "screenChars": [
+            8077,
+            9044
+          ]
+        },
+        {
+          "edited": true,
+          "day": 854,
+          "id": 10840,
+          "book": "耶利米書",
+          "range": "8、9",
+          "passage": "耶利米書 8–9",
+          "revision": 3,
+          "fingerprint": "72cd2a8bec7b7870eb58758b7075da896d499bff70304c373d276d66de0451d7",
+          "minutes": 39,
+          "focus": "智慧人與教人哀哭的人",
+          "reading": "飛鳥、虛假筆、乳香、盼哭與盼走、舌頭、哀歌和誇口，中文九章首節接希伯來八章末。",
+          "observation": "誰能教人？",
+          "meditation": "話語也可以練習。",
+          "religion": "印度畫館名與鳥種標示分列，提示在。",
+          "comparison": [
+            "8:7",
+            "8:8",
+            "8:18",
+            "8:20",
+            "9:1",
+            "9:8",
+            "9:17",
+            "9:24",
+            "9:25"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 275,
+          "example": "學手藝與傳評語",
+          "response": "兩欄分誰教與所學。",
+          "open": [
+            "受限網址見批次。耶 8–9 哀哭者、耶 10 轉語原因保留。第四年只有對讀。"
+          ],
+          "acceptedBuild": "2eccfede5ee0475a",
+          "screenChars": [
+            9224,
+            10073
+          ]
+        },
+        {
+          "edited": true,
+          "day": 855,
+          "id": 10841,
+          "book": "耶利米書",
+          "range": "10",
+          "passage": "耶利米書 10",
+          "revision": 3,
+          "fingerprint": "e738b30e59cd6b3163f0e698b2c959addc6ca8e4676e2c7d64752be9f4344474",
+          "minutes": 32,
+          "focus": "展天者與失去帳棚的人",
+          "reading": "匠人的手、亞蘭文、創造、傷痛和求管教。4Q71 殘字、行寬和復原各別。",
+          "observation": "誰鋪張，誰無人再支搭？",
+          "meditation": "安排未必如願。",
+          "religion": "木匠作坊斧模型，不判斧與鑿，宗教提示在。",
+          "comparison": [
+            "10:3",
+            "10:5",
+            "10:9",
+            "10:11",
+            "10:16",
+            "10:18",
+            "10:23",
+            "10:24"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 270,
+          "example": "搬屋量尺寸",
+          "response": "列能做、不能控制與願受糾正。",
+          "open": [
+            "受限網址見批次。耶 8–9 哀哭者、耶 10 轉語原因保留。第四年只有對讀。"
+          ],
+          "acceptedBuild": "2eccfede5ee0475a",
+          "screenChars": [
+            8269,
+            9175
+          ]
+        }
+      ],
+      "translationGroups": 66,
+      "phraseChecks": 198,
+      "sourceCount": 410,
+      "checks": "198 處三譯短引、30 組原文核對，中文耶 9:24 按馬所拉本 9:23 查。十件圖對照實圖與館藏 API。344 個不同網址直取 330 個，另 14 個見 directRetry。另讀 Fischer 作者稿、Patton 釋 7:22。候時旅伴與水池 37 項連結直取 34，兩張 Commons 來源及馬薩達公園頁受限，展圖可開。Chromium、WebKit 320 最大字及 390 預設字逐篇開合、前後日、註目及收藏，Chromium 離線另頁含圖。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 198,
+          "references": 410
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 198,
+          "references": 410
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 198,
+          "references": 410
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 198,
+          "references": 410
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/126866/FischerG_231_Manuskript.pdf?isAllowed=y&sequence=1",
+          "uses": [
+            [
+              846,
+              24
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/248779",
+          "uses": [
+            [
+              848,
+              19
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/323153",
+          "uses": [
+            [
+              847,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/325968",
+          "uses": [
+            [
+              852,
+              37
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/325970",
+          "uses": [
+            [
+              852,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/454011",
+          "uses": [
+            [
+              854,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/503949",
+          "uses": [
+            [
+              850,
+              25
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544297",
+          "uses": [
+            [
+              855,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544302",
+          "uses": [
+            [
+              846,
+              21
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544550",
+          "uses": [
+            [
+              851,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544624",
+          "uses": [
+            [
+              853,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544736",
+          "uses": [
+            [
+              849,
+              20
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              846,
+              23
+            ],
+            [
+              847,
+              17
+            ],
+            [
+              848,
+              21
+            ],
+            [
+              849,
+              22
+            ],
+            [
+              850,
+              27
+            ],
+            [
+              851,
+              12
+            ],
+            [
+              852,
+              12
+            ],
+            [
+              853,
+              12
+            ],
+            [
+              854,
+              12
+            ],
+            [
+              855,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "uses": [
+            [
+              847,
+              14
+            ],
+            [
+              848,
+              18
+            ],
+            [
+              849,
+              13
+            ],
+            [
+              850,
+              17
+            ],
+            [
+              853,
+              45
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -39234,16 +39863,16 @@
     "fullTextRead": [
       [
         731,
-        845
+        855
       ]
     ],
     "pending": [
       [
-        846,
+        856,
         1095
       ]
     ],
-    "batches": 13,
+    "batches": 14,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -39296,7 +39925,12 @@
       {
         "day": 850,
         "id": 10836,
-        "task": "耶 4 開荒的語境"
+        "task": "耶 4 開荒的語境",
+        "resolvedIn": [
+          846,
+          855
+        ],
+        "result": "耶 4 開荒和起誓，回應何 10。角旗、喉嚨與心、四看與生產者呼聲，保留不滅盡。"
       },
       {
         "day": 1147,
@@ -40006,17 +40640,32 @@
       {
         "day": 846,
         "id": 20833,
-        "task": "接回約西亞年代"
+        "task": "接回約西亞年代",
+        "resolvedIn": [
+          846,
+          855
+        ],
+        "result": "從居魯士回約西亞十三年。三王、聽眾和位置作記號。巴錄再寫、古本長短與編排分開。"
       },
       {
         "day": 847,
         "id": 10833,
-        "task": "蒙召與王年"
+        "task": "蒙召與王年",
+        "resolvedIn": [
+          846,
+          855
+        ],
+        "result": "十三年蒙召，從知道到不知道。杏枝雙關，先知已說北方。六動作、兩堵牆、城破與焚殿分月。"
       },
       {
         "day": 853,
         "id": 10839,
-        "task": "聖殿與警戒"
+        "task": "聖殿與警戒",
+        "resolvedIn": [
+          846,
+          855
+        ],
+        "result": "警戒、欺壓、示羅、天后、出埃及聽命、焚子與止息的喜聲。保留第 22 節否定。"
       },
       {
         "day": 858,
@@ -40072,9 +40721,84 @@
         "day": 1238,
         "id": 11240,
         "task": "共同吃飯"
+      },
+      {
+        "day": 860,
+        "id": 10846,
+        "task": "泉源和安息日"
+      },
+      {
+        "day": 865,
+        "id": 10851,
+        "task": "真假先知"
+      },
+      {
+        "day": 868,
+        "id": 10854,
+        "task": "受苦的申辯"
+      },
+      {
+        "day": 873,
+        "id": 10859,
+        "task": "焚殿"
+      },
+      {
+        "day": 875,
+        "id": 30861,
+        "task": "吞吃與認罪"
+      },
+      {
+        "day": 877,
+        "id": 10864,
+        "task": "示羅重現"
+      },
+      {
+        "day": 881,
+        "id": 10868,
+        "task": "看守和栽植"
+      },
+      {
+        "day": 895,
+        "id": 10882,
+        "task": "重複的創造詩"
+      },
+      {
+        "day": 972,
+        "id": 10959,
+        "task": "母腹與萬邦"
+      },
+      {
+        "day": 1125,
+        "id": 11125,
+        "task": "進殿"
+      },
+      {
+        "day": 1172,
+        "id": 11172,
+        "task": "蒙召"
+      },
+      {
+        "day": 1214,
+        "id": 11216,
+        "task": "我父的殿"
+      },
+      {
+        "day": 1226,
+        "id": 11228,
+        "task": "誇耀主"
+      },
+      {
+        "day": 1256,
+        "id": 11257,
+        "task": "主稱許"
+      },
+      {
+        "day": 1448,
+        "id": 11448,
+        "task": "萬國或萬世"
       }
     ],
-    "days": 115,
+    "days": 125,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
