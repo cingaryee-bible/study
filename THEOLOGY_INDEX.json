@@ -284823,6 +284823,315 @@
       "meditation": "讀前辨場景及期待。",
       "faith": "不由神名缺席推論神不在場。",
       "range": "全卷"
+    },
+    "11017": {
+      "id": 11017,
+      "book": "以斯帖記",
+      "day": 1024,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "בְּהַרְאֹתוֹ … לְהַרְאוֹת",
+          "bəhārʾōṯô … ləharʾôṯ",
+          "當他展示時／為了展示",
+          "斯 1:4、11",
+          "兩處都是「看見」的使役形，讓人看到。第一處「他」指王，第二處說明傳召王后的目的。和修寫王把國度的豐富「給他們看」，又讓人「觀看」王后的美貌。把兩句接起來，就會發現王眼中可以展示的東西，竟然包括一個人的容貌。[2][4][6]"
+        ],
+        [
+          "וַתְּמָאֵן",
+          "wattəmāʾēn",
+          "她卻不肯",
+          "斯 1:12",
+          "動詞是陰性單數，下一個稱呼就是王后。她不肯的是「前來」。這個動詞清楚記下她的決定，卻沒有替她的態度加上一個形容詞。[2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯帖記 1",
+          "https://www.bible.com/zh-TW/bible/312/EST.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯帖記 1",
+          "https://www.bible.com/zh-TW/bible/2625/EST.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯帖記 1",
+          "https://www.bible.com/zh-TW/bible/40/EST.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以斯帖記 1，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml",
+          "原文底本"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，斯 1:3–22，時間、飲酒、王后拒絕和諭旨",
+          "https://biblehub.com/commentaries/cambridge/esther/1.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ראה，Hiphil 顯示（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7200.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מאן，拒絕（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3985.htm",
+          "原文詞典"
+        ],
+        [
+          "USCCB｜The Book of Esther，宴席、成書及希臘文增補",
+          "https://bible.usccb.org/bible/esther/0",
+          "研究資料"
+        ],
+        [
+          "和合本修訂版・神版｜創 40:20–23",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.40.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 146:3–9",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.146.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Fluted bowl，54.3.1，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/324289",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 324289，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/324289",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:4",
+          "question": "王怎樣讓客人知道自己的財富？",
+          "phrases": [
+            "**展示**了許多日子",
+            "**給他們看**了許多日子",
+            "向他們**展現**很多日子"
+          ],
+          "explanation": "讀和修和新譯本，會特別留意在場觀看的人。到第 11 節，這些人的眼光要移到誰身上？[1][2][3][4]"
+        },
+        {
+          "ref": "1:8",
+          "question": "酒席上有甚麼規定？",
+          "phrases": [
+            "飲酒**沒有限制**",
+            "**不准勉強人**",
+            "**不准勉強**"
+          ],
+          "explanation": "標準譯本的旁註也有「不可強制」，和修另列用大酒壺而沒有限制的讀法。三譯下半節都把焦點放回每個人的意願。王親自吩咐人尊重這一點，才讓稍後的怒氣更令人意外。[1][2][3][5]"
+        }
+      ],
+      "passage": "以斯帖記 1",
+      "focus": [
+        "1:4",
+        "1:8"
+      ],
+      "images": [
+        [
+          "esther-1024-324289.jpg",
+          "金碗外壁有一圈細長的凸紋，向較小的碗底收攏。",
+          "有凹槽紋的金碗｜阿契美尼德時期，約主前六至五世紀",
+          "The Met · 54.3.1 · Harris Brisbane Dick Fund, 1954 · CC0",
+          "https://www.metmuseum.org/art/collection/search/324289",
+          "從碗口沿着一道紋看到底，再看看隔鄰一道。第 7 節說金器皿各有不同。這件實物讓我們看見工匠可以如何裝飾金器，沒有證據顯示它曾用於書珊的宴席。[11][12][13]"
+        ]
+      ],
+      "devotionalLength": 254,
+      "themes": [
+        "權力與選擇"
+      ],
+      "history": [
+        "書珊王宴及不同金器"
+      ],
+      "arguments": [
+        "兩次給人看",
+        "兩種席間意願"
+      ],
+      "connections": [
+        "創 40",
+        "詩 146"
+      ],
+      "debates": [
+        "1:8 強制或限制",
+        "拒絕原因未明"
+      ],
+      "applications": [
+        "分享照片的同意"
+      ],
+      "studyFocus": "15–22 誰替眾婦人預言。",
+      "meditation": "9 節主人及 17–20 預測。",
+      "faith": "不把王令當神的命令。",
+      "range": "1"
+    },
+    "11018": {
+      "id": 11018,
+      "book": "以斯帖記",
+      "day": 1025,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַתִּלָּקַח",
+          "wattillāqaḥ",
+          "她就被帶去",
+          "斯 2:8、16",
+          "第 7 節說末底改「收」她為女兒，用的是同一個動詞的主動式。到了第 8、16 節，句子以她為主語，動詞兩次都用被動式。一次進王宮，一次到王面前。她心裏願不願意，不能從這個字讀出來。[2][4][6]"
+        ],
+        [
+          "לֹא הִגִּידָה אֶסְתֵּר",
+          "lōʾ higgîḏâ ʾestēr",
+          "以斯帖沒有告訴人",
+          "斯 2:10",
+          "動詞前的「沒有」否定了告知這個行動。留心她沒有說甚麼。按標準譯本，第 10 節先說民族，再說宗族。第 20 節把兩項倒轉過來。和修兩處都用「籍貫宗族」，仍可看出她守着同一個秘密。[1][2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯帖記 2",
+          "https://www.bible.com/zh-TW/bible/312/EST.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯帖記 2",
+          "https://www.bible.com/zh-TW/bible/2625/EST.2.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯帖記 2",
+          "https://www.bible.com/zh-TW/bible/40/EST.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以斯帖記 2，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml",
+          "原文底本"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，斯 2:5–23，被擄者所指、女院和史籍",
+          "https://biblehub.com/commentaries/cambridge/esther/2.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，לקח，帶去、收養與 Niphal（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3947.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נגד，Hiphil 告知（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5046.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜王下 24:10–16",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創 40:12–15、20–23",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.40.RCUV",
+          "經文對讀"
+        ],
+        [
+          "ESV Global Study Bible｜Introduction to Esther，Author and Date、Key Themes",
+          "https://www.esv.org/resources/esv-global-study-bible/introduction-to-esther/",
+          "研究資料"
+        ],
+        [
+          "和合本修訂版・神版｜斯 6:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/EST.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Ointment Jar，16.10.423，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/543971",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 543971，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/543971",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:6",
+          "question": "誰曾經被擄？",
+          "phrases": [
+            "**這家族**也從耶路撒冷一起被擄走",
+            "**末底改**也在被擄的人當中",
+            "**末底改**在巴比倫王"
+          ],
+          "explanation": "原文接着上節的家譜說「那被擄去的」，沒有重寫人名。按全句主角讀成末底改很自然。難處是按亞哈隨魯為薛西斯一世來算，兩件事相隔已逾百年。也有人上接祖先基士。標準譯本讓家族承接這段歷史，沒有確定是哪一代。[1][2][3][4][5][10]"
+        },
+        {
+          "ref": "2:8",
+          "question": "以斯帖怎樣來到王宮？",
+          "phrases": [
+            "也**被帶到王宮**",
+            "也**被送入王宮**",
+            "也**被帶到王宮**裡去"
+          ],
+          "explanation": "帶到或送入，三譯都把「被」保留下來。第 13 節說女子可以自己挑選帶甚麼進去見王。可以挑選的事有多大範圍？[1][2][3][4]"
+        }
+      ],
+      "passage": "以斯帖記 2",
+      "focus": [
+        "2:6",
+        "2:8"
+      ],
+      "images": [
+        [
+          "esther-1025-543971.jpg",
+          "淺色石製小罐有寬闊外翻的口沿，瓶身往下收窄。",
+          "盛膏罐｜埃及新王國時期，約主前 1550 至 1458 年",
+          "The Met · 16.10.423 · Rogers Fund, 1916 · CC0",
+          "https://www.metmuseum.org/art/collection/search/543971",
+          "這件較早的埃及器物，讓我們想像人怎樣盛放少量膏脂。第 12 節卻請我們以月來計算女子預備的時間。罐子不能用來辨認她們所用的油，也沒有出自書珊的證據。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 258,
+      "themes": [
+        "散居的家"
+      ],
+      "history": [
+        "耶哥尼雅被擄與王第七年"
+      ],
+      "arguments": [
+        "兩次不告與一次報名"
+      ],
+      "connections": [
+        "王下 24",
+        "創 40"
+      ],
+      "debates": [
+        "斯 2:6 被擄者的先行詞"
+      ],
+      "applications": [
+        "問候離家朋友"
+      ],
+      "studyFocus": "歸名與記功的距離。",
+      "meditation": "等候問安。",
+      "faith": "不替進宮女子假設意願。",
+      "range": "2"
     }
   },
   "canonical": {
