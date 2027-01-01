@@ -31,7 +31,7 @@
     ],
     [
       731,
-      1075
+      1085
     ]
   ],
   "revised": [
@@ -1422,24 +1422,64 @@
     [
       1075,
       1075
+    ],
+    [
+      1076,
+      1076
+    ],
+    [
+      1077,
+      1077
+    ],
+    [
+      1078,
+      1078
+    ],
+    [
+      1079,
+      1079
+    ],
+    [
+      1080,
+      1080
+    ],
+    [
+      1081,
+      1081
+    ],
+    [
+      1082,
+      1082
+    ],
+    [
+      1083,
+      1083
+    ],
+    [
+      1084,
+      1084
+    ],
+    [
+      1085,
+      1085
     ]
   ],
   "pendingFullText": [
     [
-      1076,
+      1086,
       1095
     ]
   ],
   "next": {
-    "day": 1076,
-    "id": 11076,
-    "book": "兩約之間",
-    "kind": "歷史文化專題",
-    "name": "歷史文化專題"
+    "day": 1086,
+    "id": 11086,
+    "book": "路加福音",
+    "kind": "經文",
+    "name": "路加福音 5:1–16"
   },
   "queue": [
     [
-      1076,
+      1086,
       1095
     ]
   ],
@@ -45059,6 +45099,564 @@
             ]
           ]
         }
+      ],
+      "commit": "fe9e67b2fb6b09070c924e5dfeba8c9e624328fb"
+    },
+    {
+      "range": [
+        1076,
+        1085
+      ],
+      "date": "2027-01-01",
+      "theme": "從聖殿的等待到別城的福音",
+      "base": "fe9e67b2fb6b09070c924e5dfeba8c9e624328fb",
+      "build": "f67f44e945842d47",
+      "entries": [
+        {
+          "edited": true,
+          "day": 1076,
+          "id": 11076,
+          "book": "兩約之間",
+          "range": "路加福音 2:22–27、路加福音 4:16–22",
+          "passage": "歷史文化專題",
+          "revision": 3,
+          "fingerprint": "224482f407a16da07dcb1cf4ffaf958abb59d21f376ebd0146263a2c0ad629ff",
+          "minutes": 23,
+          "focus": "兩個場所",
+          "reading": "先讀路 2、4，分開出 13、利 12 和西面。耶路撒冷銘文不證拿撒勒的設備。",
+          "observation": "律法與習慣。",
+          "meditation": "捲起書後。",
+          "religion": "十九世紀照片。",
+          "comparison": [
+            "路 2:22",
+            "路 4:20"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 261,
+          "example": "合上聖經",
+          "response": "為聽眾代求。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f67f44e945842d47",
+          "screenChars": [
+            3588,
+            3871
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1077,
+          "id": 11077,
+          "book": "路加福音",
+          "range": "全卷",
+          "passage": "路加福音導論",
+          "revision": 3,
+          "fingerprint": "acb7652fd40f524dbe10f0aafd24041e77e8845aa92b47bba9048857b1831a35",
+          "minutes": 18,
+          "focus": "寫給誰",
+          "reading": "核三次讀路加的位置、兩次轉詩。提阿非羅身分、作者及年代保留判斷。",
+          "observation": "誰傳給誰。",
+          "meditation": "重聞舊事。",
+          "religion": "拜占庭圖像。",
+          "comparison": [
+            "1:3"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 253,
+          "example": "重聽家事",
+          "response": "書籤。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f67f44e945842d47",
+          "screenChars": [
+            2722,
+            4134
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1078,
+          "id": 11078,
+          "book": "路加福音",
+          "range": "1:1–25",
+          "passage": "路加福音 1:1–25",
+          "revision": 3,
+          "fingerprint": "61817cd7633ed18f3097d02f5d7ce51c834f0dc63f65aca41f89e201c5ad37a3",
+          "minutes": 28,
+          "focus": "話與沉默",
+          "reading": "敘述者、傳話者及接受者。亞比雅班與先知同名分辨。",
+          "observation": "殿內外。",
+          "meditation": "神前與人前。",
+          "religion": "畫中冠飾不證官職。",
+          "comparison": [
+            "1:2–3",
+            "1:18"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 254,
+          "example": "家族飯桌",
+          "response": "尊重私隱。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f67f44e945842d47",
+          "screenChars": [
+            3772,
+            3772
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1079,
+          "id": 11079,
+          "book": "路加福音",
+          "range": "1:26–56",
+          "passage": "路加福音 1:26–56",
+          "revision": 3,
+          "fingerprint": "66749ebb7bf4eee3d7eebc8106b7c5bc0c9a5a4d2cc4a06c6aa61b814f89943b",
+          "minutes": 28,
+          "focus": "問安與歌聲",
+          "reading": "從王位與卑微到亞伯拉罕。希臘創 18 問句轉肯定，不混年老和童女。",
+          "observation": "兩次問安。",
+          "meditation": "思想與信靠。",
+          "religion": "水晶原貌未定。",
+          "comparison": [
+            "1:37",
+            "1:45"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 252,
+          "example": "未明朗的消息",
+          "response": "代謝。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f67f44e945842d47",
+          "screenChars": [
+            3745,
+            3939
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1080,
+          "id": 11080,
+          "book": "路加福音",
+          "range": "1:57–80",
+          "passage": "路加福音 1:57–80",
+          "revision": 3,
+          "fingerprint": "2e7b6576e85cadd7b9113689a2e56290d9f8e60dd597cb9119f4f736ceea2bd8",
+          "minutes": 25,
+          "focus": "何時對孩子說",
+          "reading": "約翰命名與斷句，角與燈、應許、誓言、赦罪與和平。",
+          "observation": "第八天及第 76 節。",
+          "meditation": "成長。",
+          "religion": "兩幕同圖。",
+          "comparison": [
+            "1:68",
+            "1:76"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 255,
+          "example": "長輩期望",
+          "response": "祝福。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f67f44e945842d47",
+          "screenChars": [
+            3516,
+            3516
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1081,
+          "id": 11081,
+          "book": "路加福音",
+          "range": "2:1–20",
+          "passage": "路加福音 2:1–20",
+          "revision": 3,
+          "fingerprint": "d5c5b213d50247fd5ff11852256da5d8ade1eb091680913b76b67dec15577740",
+          "minutes": 27,
+          "focus": "報給你們",
+          "reading": "三次馬槽、三次與格和話與事。希律及居里扭相隔約九年。",
+          "observation": "消息與親見。",
+          "meditation": "救主為守夜的人而來。",
+          "religion": "版畫不混兩幕。",
+          "comparison": [
+            "2:7",
+            "2:12"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 264,
+          "example": "交更",
+          "response": "記念當值者。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f67f44e945842d47",
+          "screenChars": [
+            3749,
+            4144
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1082,
+          "id": 11082,
+          "book": "路加福音",
+          "range": "2:21–52",
+          "passage": "路加福音 2:21–52",
+          "revision": 3,
+          "fingerprint": "e985dd298f85dfddac4922cfdd82a5396fba9d579780d71999c0923295d6d4ad",
+          "minutes": 31,
+          "focus": "誰看見救恩",
+          "reading": "兩次入殿，敬虔與不明並存。單數全體百姓到複數各民，救贖與光。",
+          "observation": "父的稱呼。",
+          "meditation": "聽問與增長。",
+          "religion": "高坐非教師講台。",
+          "comparison": [
+            "2:34",
+            "2:49"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 265,
+          "example": "讀經問號",
+          "response": "重讀。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f67f44e945842d47",
+          "screenChars": [
+            3958,
+            4248
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1083,
+          "id": 11083,
+          "book": "路加福音",
+          "range": "3",
+          "passage": "路加福音 3",
+          "revision": 3,
+          "fingerprint": "07f5353a8e29f5c443a24f41511aa31d2e12915daf30c56de5c4766338cc9b15",
+          "minutes": 34,
+          "focus": "兩份名單",
+          "reading": "安提帕與總督分權。路加引至救恩。六個做，禱告與受洗。",
+          "observation": "亞伯拉罕及果子。",
+          "meditation": "第二件衣。",
+          "religion": "較晚長衣。",
+          "comparison": [
+            "3:22",
+            "3:23"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 253,
+          "example": "衣櫃",
+          "response": "核實收款。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f67f44e945842d47",
+          "screenChars": [
+            3475,
+            4064
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1084,
+          "id": 11084,
+          "book": "路加福音",
+          "range": "4:1–30",
+          "passage": "路加福音 4:1–30",
+          "revision": 3,
+          "fingerprint": "c2bac6f0a3c3a7b94d74fbba9cfd7e08dfb533217f5f6aa87924b26a64e3ea53",
+          "minutes": 37,
+          "focus": "悅納與接納",
+          "reading": "三試探次序，殿頂和山崖分開。賽 61 古譯復明，58 禁食與釋放。",
+          "observation": "誰在用經文。",
+          "meditation": "施恩不由家鄉獨佔。",
+          "religion": "後期玻璃殘片。",
+          "comparison": [
+            "4:21",
+            "4:24"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 254,
+          "example": "家鄉期待",
+          "response": "為遠人感謝。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f67f44e945842d47",
+          "screenChars": [
+            3535,
+            3961
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1085,
+          "id": 11085,
+          "book": "路加福音",
+          "range": "4:31–44",
+          "passage": "路加福音 4:31–44",
+          "revision": 3,
+          "fingerprint": "623fde1518181cccd2ba7cf7fc97824fc5521b6cd1f84cf58e2a2fb34bcaa4a4",
+          "minutes": 26,
+          "focus": "要去別城",
+          "reading": "同動詞分三處，逐一按手與奉差遣。",
+          "observation": "誰想留住。",
+          "meditation": "相伴有時。",
+          "religion": "油燈僅示意。",
+          "comparison": [
+            "4:36",
+            "4:44"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 258,
+          "example": "探病",
+          "response": "相約。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f67f44e945842d47",
+          "screenChars": [
+            3077,
+            3077
+          ]
+        }
+      ],
+      "translationGroups": 19,
+      "phraseChecks": 57,
+      "sourceCount": 202,
+      "checks": "三譯短引 57 處、原文 25 組，十圖及館藏 API。124 個不同網址直取 110 個，限制列 directRetry。核 MorphGNT、Swete、和修合節，另讀 Bolt、USCCB 導論及 Armitage 插敘提案。Chromium、WebKit 各 320 最大字及 390 常規字，逐篇兩入口、收展、目錄、前後日、三譯經節、註目、圖片及返回、收藏，Chromium 新頁離線重開十篇。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 202
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 202
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 202
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 202
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://bible.usccb.org/bible/luke/0",
+          "uses": [
+            [
+              1077,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/286907",
+          "uses": [
+            [
+              1076,
+              19
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/423658",
+          "uses": [
+            [
+              1081,
+              18
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/435671",
+          "uses": [
+            [
+              1078,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/444377",
+          "uses": [
+            [
+              1083,
+              14
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/458984",
+          "uses": [
+            [
+              1080,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/463821",
+          "uses": [
+            [
+              1082,
+              16
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/464596",
+          "uses": [
+            [
+              1079,
+              14
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/465832",
+          "uses": [
+            [
+              1085,
+              13
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/465921",
+          "uses": [
+            [
+              1084,
+              18
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/473633",
+          "uses": [
+            [
+              1077,
+              21
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              1076,
+              20
+            ],
+            [
+              1077,
+              23
+            ],
+            [
+              1078,
+              17
+            ],
+            [
+              1079,
+              16
+            ],
+            [
+              1080,
+              17
+            ],
+            [
+              1081,
+              20
+            ],
+            [
+              1082,
+              18
+            ],
+            [
+              1083,
+              16
+            ],
+            [
+              1084,
+              20
+            ],
+            [
+              1085,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/luke/",
+          "uses": [
+            [
+              1077,
+              5
+            ],
+            [
+              1078,
+              5
+            ],
+            [
+              1079,
+              5
+            ],
+            [
+              1080,
+              5
+            ],
+            [
+              1081,
+              5
+            ],
+            [
+              1082,
+              5
+            ],
+            [
+              1083,
+              5
+            ],
+            [
+              1084,
+              5
+            ],
+            [
+              1085,
+              5
+            ]
+          ]
+        },
+        {
+          "url": "https://www.tyndalebulletin.org/article/27652-detaching-the-census-an-alternative-reading-of-luke-2-1-7",
+          "uses": [
+            [
+              1081,
+              14
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -53256,16 +53854,16 @@
     "fullTextRead": [
       [
         731,
-        1075
+        1085
       ]
     ],
     "pending": [
       [
-        1076,
+        1086,
         1095
       ]
     ],
-    "batches": 36,
+    "batches": 37,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -53708,12 +54306,22 @@
       {
         "day": 1079,
         "id": 11079,
-        "task": "憐憫與亞伯拉罕"
+        "task": "憐憫與亞伯拉罕",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "從王位與卑微到亞伯拉罕。希臘創 18 問句轉肯定，不混年老和童女。"
       },
       {
         "day": 1080,
         "id": 11080,
-        "task": "誓言與拯救"
+        "task": "誓言與拯救",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "約翰命名與斷句，角與燈、應許、誓言、赦罪與和平。"
       },
       {
         "day": 1113,
@@ -54083,7 +54691,12 @@
       {
         "day": 1079,
         "id": 11079,
-        "task": "問安與王位"
+        "task": "問安與王位",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "從王位與卑微到亞伯拉罕。希臘創 18 問句轉肯定，不混年老和童女。"
       },
       {
         "day": 1156,
@@ -54548,7 +55161,12 @@
       {
         "day": 1079,
         "id": 11079,
-        "task": "大衛王位"
+        "task": "大衛王位",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "從王位與卑微到亞伯拉罕。希臘創 18 問句轉肯定，不混年老和童女。"
       },
       {
         "day": 1086,
@@ -54728,7 +55346,12 @@
       {
         "day": 1079,
         "id": 11079,
-        "task": "馬利亞的歌"
+        "task": "馬利亞的歌",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "從王位與卑微到亞伯拉罕。希臘創 18 問句轉肯定，不混年老和童女。"
       },
       {
         "day": 1135,
@@ -55488,7 +56111,12 @@
       {
         "day": 1083,
         "id": 11083,
-        "task": "引至救恩"
+        "task": "引至救恩",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "安提帕與總督分權。路加引至救恩。六個做，禱告與受洗。"
       },
       {
         "day": 1211,
@@ -55568,7 +56196,12 @@
       {
         "day": 1082,
         "id": 11082,
-        "task": "西面和萬邦的光"
+        "task": "西面和萬邦的光",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "兩次入殿，敬虔與不明並存。單數全體百姓到複數各民，救贖與光。"
       },
       {
         "day": 1182,
@@ -55658,7 +56291,12 @@
       {
         "day": 1079,
         "id": 11079,
-        "task": "王位與長存"
+        "task": "王位與長存",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "從王位與卑微到亞伯拉罕。希臘創 18 問句轉肯定，不混年老和童女。"
       },
       {
         "day": 1143,
@@ -55743,7 +56381,12 @@
       {
         "day": 1084,
         "id": 11084,
-        "task": "兩次釋放"
+        "task": "兩次釋放",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "三試探次序，殿頂和山崖分開。賽 61 古譯復明，58 禁食與釋放。"
       },
       {
         "day": 1125,
@@ -55963,7 +56606,12 @@
       {
         "day": 1083,
         "id": 11083,
-        "task": "所羅巴伯與撒拉鐵"
+        "task": "所羅巴伯與撒拉鐵",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "安提帕與總督分權。路加引至救恩。六個做，禱告與受洗。"
       },
       {
         "day": 1232,
@@ -56118,7 +56766,12 @@
       {
         "day": 1080,
         "id": 11080,
-        "task": "大衛家的角"
+        "task": "大衛家的角",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "約翰命名與斷句，角與燈、應許、誓言、赦罪與和平。"
       },
       {
         "day": 1089,
@@ -56213,7 +56866,12 @@
       {
         "day": 1078,
         "id": 11078,
-        "task": "父子、悖逆者與以利亞"
+        "task": "父子、悖逆者與以利亞",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "敘述者、傳話者及接受者。亞比雅班與先知同名分辨。"
       },
       {
         "day": 1089,
@@ -56233,17 +56891,32 @@
       {
         "day": 1076,
         "id": 11076,
-        "task": "聖殿空間"
+        "task": "聖殿空間",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "先讀路 2、4，分開出 13、利 12 和西面。耶路撒冷銘文不證拿撒勒的設備。"
       },
       {
         "day": 1079,
         "id": 11079,
-        "task": "失位、升高與窮人"
+        "task": "失位、升高與窮人",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "從王位與卑微到亞伯拉罕。希臘創 18 問句轉肯定，不混年老和童女。"
       },
       {
         "day": 1083,
         "id": 11083,
-        "task": "分封及猶太轄區"
+        "task": "分封及猶太轄區",
+        "resolvedIn": [
+          1076,
+          1085
+        ],
+        "result": "安提帕與總督分權。路加引至救恩。六個做，禱告與受洗。"
       },
       {
         "day": 1138,
@@ -56264,9 +56937,44 @@
         "day": 1298,
         "id": 11300,
         "task": "邀請與接納"
+      },
+      {
+        "day": 1090,
+        "id": 11090,
+        "task": "約翰及使人看見"
+      },
+      {
+        "day": 1091,
+        "id": 11091,
+        "task": "導論席間問題"
+      },
+      {
+        "day": 1094,
+        "id": 11094,
+        "task": "愛子、出離與聆聽"
+      },
+      {
+        "day": 1095,
+        "id": 11095,
+        "task": "三問和面向耶路撒冷"
+      },
+      {
+        "day": 1108,
+        "id": 11108,
+        "task": "重返路加與差遣"
+      },
+      {
+        "day": 1138,
+        "id": 11138,
+        "task": "第二次重返"
+      },
+      {
+        "day": 1151,
+        "id": 11151,
+        "task": "見證及開啟心竅"
       }
     ],
-    "days": 345,
+    "days": 355,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
