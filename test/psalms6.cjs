@@ -11,6 +11,7 @@ vm.runInContext(`
 data=packs.flat();loaded=true
 const c=zionPsalms,rows=packs[37],ids=[10854,10855,10856,10857,10858,10859,10860,30861,10863,10967,10968,30969,10971,10972,10973,10974,10975,31027,11029,31030,11032,31033,31035,11062,11063,11064,11065,11066,11067,11068,11069,11070,11071]
 assert.equal(c.pack,37)
+assert.deepEqual([...new Set(c.items.map(l=>l.segment))],[57,64,69,72])
 assert.equal(c.name,'詩篇')
 assert.equal(bookFiles[c.pack][0],'study/psalms6.json')
 assert.deepEqual(c.schedule.map(l=>l.id),ids)
@@ -31,7 +32,7 @@ const shelf=psalmLibrary()
 location.hash='#intro-73';routing(true);assert.equal(selected,20073)
 act('psalms');assert.equal(lib,5)
 offline()
-assert(dialog.innerHTML.includes('data-a="pin:37"')&&dialog.innerHTML.includes('下載詩篇選讀（八）'))
+assert(dialog.innerHTML.includes('data-a="pin:37"')&&dialog.innerHTML.includes('下載詩篇選讀（八至十一）'))
 for(const [i,d] of c.schedule.entries()){
  assert(shelf.includes('read:'+d.id+'"'))
  if(d.parts)for(const id of d.parts){
@@ -50,6 +51,7 @@ for(const [i,d] of c.schedule.entries()){
  if(!deep(d)){assert(!d.studyFile);continue}
  const l=lesson(d.id)
  assert.equal(l.studyFile,c.slug)
+ assert(html.includes('詩篇選讀 · 分組目錄'))
  for(const k of ['name','no','day','segment','revision','title','minutes','kind','book','tags'])assert.equal(l[k],d[k],d.day+' '+k)
  assert.equal(JSON.stringify(l.refs),JSON.stringify(d.refs))
  assert.equal(d.localImage,l.image[0])

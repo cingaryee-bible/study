@@ -31,7 +31,7 @@
     ],
     [
       731,
-      865
+      875
     ]
   ],
   "revised": [
@@ -582,24 +582,64 @@
     [
       865,
       865
+    ],
+    [
+      866,
+      866
+    ],
+    [
+      867,
+      867
+    ],
+    [
+      868,
+      868
+    ],
+    [
+      869,
+      869
+    ],
+    [
+      870,
+      870
+    ],
+    [
+      871,
+      871
+    ],
+    [
+      872,
+      872
+    ],
+    [
+      873,
+      873
+    ],
+    [
+      874,
+      874
+    ],
+    [
+      875,
+      875
     ]
   ],
   "pendingFullText": [
     [
-      866,
+      876,
       1095
     ]
   ],
   "next": {
-    "day": 866,
-    "id": 10852,
-    "book": "耶利米書",
-    "kind": "經文",
-    "name": "耶利米書 24"
+    "day": 876,
+    "id": 10863,
+    "book": "詩篇",
+    "kind": "整合",
+    "name": "詩篇整合"
   },
   "queue": [
     [
-      866,
+      876,
       1095
     ]
   ],
@@ -32301,6 +32341,552 @@
             ]
           ]
         }
+      ],
+      "commit": "6fec14f1dbb5acea19655eb1ae544628d489054b"
+    },
+    {
+      "range": [
+        866,
+        875
+      ],
+      "date": "2027-01-01",
+      "theme": "從被擄的名單到聖所裏的呼求",
+      "base": "6fec14f1dbb5acea19655eb1ae544628d489054b",
+      "build": "b25ec705cf061bdb",
+      "entries": [
+        {
+          "edited": true,
+          "day": 866,
+          "id": 10852,
+          "book": "耶利米書",
+          "range": "24",
+          "passage": "耶利米書 24",
+          "revision": 3,
+          "fingerprint": "6cff1bc191e846295164309c63baef2b0e1b380f7b98d6dcc119c07d2764bda0",
+          "minutes": 21,
+          "focus": "殿前的果子與遠方的人",
+          "reading": "工匠已被擄才立西底家，不是因聽從其後圍城出降而被判好。耶哥尼雅是約雅斤，賜心與交出。",
+          "observation": "誰看見，誰解釋，誰歸向？",
+          "meditation": "留名給不在場的人。",
+          "religion": "第 622 日草筐由編邊轉辨內容，未說是供物。",
+          "comparison": [
+            "24:2",
+            "24:5",
+            "24:6",
+            "24:7",
+            "24:7"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 261,
+          "example": "當值表",
+          "response": "為已搬走的人代求。",
+          "open": [
+            "直接連線受限見本批。詩 44、74、76、80 不強定事件及年份。第四年待實稿。"
+          ],
+          "acceptedBuild": "b25ec705cf061bdb",
+          "screenChars": [
+            5525,
+            5826
+          ]
+        },
+        {
+          "edited": true,
+          "day": 867,
+          "id": 10853,
+          "book": "耶利米書",
+          "range": "25",
+          "passage": "耶利米書 25",
+          "revision": 3,
+          "fingerprint": "7bd3f940e21a693c6caf81628d1e6e2e275e265893fe77956c111189a515290d",
+          "minutes": 35,
+          "focus": "被稱為僕人的也要受審",
+          "reading": "約雅敬第四年回跳。列國服事，王受罰。代下論土地，亞論憐憫禁食，但論荒涼。希臘本另排。",
+          "observation": "三個手的說話者，名單首尾。",
+          "meditation": "強國也要為所行交賬。",
+          "religion": "東希臘杯不證行程，別神提示。",
+          "comparison": [
+            "25:3",
+            "25:9",
+            "25:11",
+            "25:14",
+            "25:26",
+            "25:31",
+            "25:34",
+            "25:38"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 271,
+          "example": "家裏的燈",
+          "response": "由第 10 節為戰火中的家庭代禱。",
+          "open": [
+            "直接連線受限見本批。詩 44、74、76、80 不強定事件及年份。第四年待實稿。"
+          ],
+          "acceptedBuild": "b25ec705cf061bdb",
+          "screenChars": [
+            7052,
+            7970
+          ]
+        },
+        {
+          "edited": true,
+          "day": 868,
+          "id": 10854,
+          "book": "詩篇",
+          "range": "44",
+          "passage": "詩篇 44",
+          "revision": 3,
+          "fingerprint": "fa78006aef035f90023e61b1c469d839c047d764efe7e3f6897098efa3e66cc2",
+          "minutes": 29,
+          "focus": "誰往後退了",
+          "reading": "軍隊敗退與心不退。戰敗可見，心求鑒察。回接 675，拒以耶 25 抹去申訴。",
+          "observation": "誰忘誰，刀能否拯救？",
+          "meditation": "紀念冊也容得下尚未蒙應允的祈求。",
+          "religion": "第 119 日彎刀重看限制，外族信仰提示。",
+          "comparison": [
+            "44:3",
+            "44:8",
+            "44:10",
+            "44:18",
+            "44:24"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 280,
+          "example": "團體紀念冊",
+          "response": "寫下結果與懇求。",
+          "open": [
+            "直接連線受限見本批。詩 44、74、76、80 不強定事件及年份。第四年待實稿。"
+          ],
+          "acceptedBuild": "b25ec705cf061bdb",
+          "screenChars": [
+            5166,
+            5705
+          ]
+        },
+        {
+          "edited": true,
+          "day": 869,
+          "id": 10855,
+          "book": "詩篇",
+          "range": "45",
+          "passage": "詩篇 45",
+          "revision": 3,
+          "fingerprint": "37b7ac6c19d292e920613abeffb4212e4aaadf5a8722664ccf3e56cd45eaa312",
+          "minutes": 28,
+          "focus": "婚宴、寶座和權杖",
+          "reading": "區分頌王呼語和神膏王，辨希伯來文與和修的權杖次序，女子放下父家與王名延續。",
+          "observation": "誰說，誰受命，誰的後代？",
+          "meditation": "權力與公平。",
+          "religion": "第 812 日獅頭改看斷口，不能定宮址。",
+          "comparison": [
+            "45:2",
+            "45:6",
+            "45:10",
+            "45:12",
+            "45:16"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 253,
+          "example": "分配場地時段",
+          "response": "找一個可更正的決定。",
+          "open": [
+            "直接連線受限見本批。詩 44、74、76、80 不強定事件及年份。第四年待實稿。"
+          ],
+          "acceptedBuild": "b25ec705cf061bdb",
+          "screenChars": [
+            4752,
+            5219
+          ]
+        },
+        {
+          "edited": true,
+          "day": 870,
+          "id": 10856,
+          "book": "詩篇",
+          "range": "46、47",
+          "passage": "詩篇 46–47",
+          "revision": 3,
+          "fingerprint": "614443e8dc3a8d97329308b676e4d5fc2a7d2105efdf30e1dd6e3244e3199ec2",
+          "minutes": 30,
+          "focus": "從住手到拍手",
+          "reading": "全地受尊崇，雅各和萬民，領袖與亞伯拉罕的神。讀希臘本與重構假說分開。",
+          "observation": "哪裏搖動，誰止息爭戰？",
+          "meditation": "可說明是非也可不譏笑人。",
+          "religion": "第 831 日改由斜坡向上看盾牌。",
+          "comparison": [
+            "46:5",
+            "46:8",
+            "46:10",
+            "47:5",
+            "47:9"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 261,
+          "example": "修改訊息",
+          "response": "讀兩句命令，刪去嘲弄。",
+          "open": [
+            "直接連線受限見本批。詩 44、74、76、80 不強定事件及年份。第四年待實稿。"
+          ],
+          "acceptedBuild": "b25ec705cf061bdb",
+          "screenChars": [
+            5187,
+            5561
+          ]
+        },
+        {
+          "edited": true,
+          "day": 871,
+          "id": 10857,
+          "book": "詩篇",
+          "range": "48",
+          "passage": "詩篇 48",
+          "revision": 3,
+          "fingerprint": "0babfb56d993918963160e51d8abdd401364443668742b66cb811e8a01a94bf3",
+          "minutes": 25,
+          "focus": "數點和述說",
+          "reading": "城樓不留數目，詩 48 的見證與耶 7、詩 74 的抗議都要聽。末行引領的時間存異。",
+          "observation": "諸王、我們和後代。",
+          "meditation": "在舊址記念恩情。",
+          "religion": "1854 年大馬士革門，烏加列山岳提示。",
+          "comparison": [
+            "48:2",
+            "48:3",
+            "48:11",
+            "48:14"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 260,
+          "example": "清拆告示",
+          "response": "為熟悉地方記一件恩情。",
+          "open": [
+            "直接連線受限見本批。詩 44、74、76、80 不強定事件及年份。第四年待實稿。"
+          ],
+          "acceptedBuild": "b25ec705cf061bdb",
+          "screenChars": [
+            4521,
+            5026
+          ]
+        },
+        {
+          "edited": true,
+          "day": 872,
+          "id": 10858,
+          "book": "詩篇",
+          "range": "50",
+          "passage": "詩篇 50",
+          "revision": 3,
+          "fingerprint": "9cefcce40ef833b6fc03dd48b46a9b75ab26a9b05b04928261444baa7f7638b3",
+          "minutes": 27,
+          "focus": "作見證的口如何說弟兄",
+          "reading": "已讀 49，從錫安進入審判。神看見燔祭，把言行放回人眼前。",
+          "observation": "誰受審，誰默然？",
+          "meditation": "感謝、還願與責任。",
+          "religion": "重看 644 牛群改看文字，埃及祭祀另註。",
+          "comparison": [
+            "50:5",
+            "50:12",
+            "50:16",
+            "50:21",
+            "50:23"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 259,
+          "example": "交接評語",
+          "response": "保護私隱並向原收件人更正。",
+          "open": [
+            "直接連線受限見本批。詩 44、74、76、80 不強定事件及年份。第四年待實稿。"
+          ],
+          "acceptedBuild": "b25ec705cf061bdb",
+          "screenChars": [
+            4746,
+            5125
+          ]
+        },
+        {
+          "edited": true,
+          "day": 873,
+          "id": 10859,
+          "book": "詩篇",
+          "range": "74",
+          "passage": "詩篇 74",
+          "revision": 3,
+          "fingerprint": "1ba92bfb076056f1bdf96553c0a23303120c6e46f93e1981435aadcc3eded5b2",
+          "minutes": 30,
+          "focus": "誰走進聖所",
+          "reading": "詩 73 人走進去，詩 74 求神走到廢墟。七次獨立的祢和無人知道。",
+          "observation": "標幟、時日、誰在發聲？",
+          "meditation": "讓神記念和自己記住並行。",
+          "religion": "第 855 日工具看刃，烏加列另註。",
+          "comparison": [
+            "74:4",
+            "74:9",
+            "74:14",
+            "74:16",
+            "74:22"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 265,
+          "example": "等候安頓",
+          "response": "訂日分擔。",
+          "open": [
+            "直接連線受限見本批。詩 44、74、76、80 不強定事件及年份。第四年待實稿。"
+          ],
+          "acceptedBuild": "b25ec705cf061bdb",
+          "screenChars": [
+            4875,
+            5231
+          ]
+        },
+        {
+          "edited": true,
+          "day": 874,
+          "id": 10860,
+          "book": "詩篇",
+          "range": "75、76",
+          "passage": "詩篇 75–76",
+          "revision": 3,
+          "fingerprint": "375d7da05fdd564492f227df0e6a4d239db9048d1699205160f3cc4baa3f8f08",
+          "minutes": 29,
+          "focus": "誰能在審判前站立",
+          "reading": "角、日期和杯，怒氣誰屬存兩說。和修 76:8–9 合讀，地上困苦者與君王分讀。",
+          "observation": "誰舉角，誰能舉手？",
+          "meditation": "安靜不等於取得共識。",
+          "religion": "第 806 日車馬改看停止的動作。",
+          "comparison": [
+            "75:2",
+            "75:6",
+            "75:10",
+            "76:5",
+            "76:6",
+            "76:10"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 252,
+          "example": "會議決議",
+          "response": "留不用公開表態的途徑。",
+          "open": [
+            "直接連線受限見本批。詩 44、74、76、80 不強定事件及年份。第四年待實稿。"
+          ],
+          "acceptedBuild": "b25ec705cf061bdb",
+          "screenChars": [
+            4989,
+            5467
+          ]
+        },
+        {
+          "edited": true,
+          "day": 875,
+          "id": 30861,
+          "book": "詩篇",
+          "range": "79、80",
+          "passage": "詩篇 79–80",
+          "revision": 3,
+          "fingerprint": "05ef6c0247ece8d3f075f7b9294551ce468f16552cb7d3c1c8c43bb05384a9a2",
+          "minutes": 34,
+          "focus": "求我們回轉，也求祢轉回",
+          "reading": "申冤與認罪並存，耶兩次吞吃詩一次。接 175–177 牧者和羊，葡萄樹與右邊的人。",
+          "observation": "禱告中哪次更改主語？",
+          "meditation": "無力說話仍能嘆息。",
+          "religion": "第 722 日葡萄藤轉看葉影，非出埃及實景。",
+          "comparison": [
+            "79:8",
+            "79:10",
+            "80:3",
+            "80:14",
+            "80:15"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 253,
+          "example": "求助的表格",
+          "response": "讀一句替人或自己祈禱。",
+          "open": [
+            "直接連線受限見本批。詩 44、74、76、80 不強定事件及年份。第四年待實稿。"
+          ],
+          "acceptedBuild": "b25ec705cf061bdb",
+          "screenChars": [
+            5424,
+            6045
+          ]
+        }
+      ],
+      "translationGroups": 53,
+      "phraseChecks": 159,
+      "sourceCount": 259,
+      "checks": "核三譯短引 159 處及原文 28 組，圖像十件、城樓一件對館藏 API。216 個不同網址直取 204 個，其餘列 directRetry。Patton 24:1–10 及七十年專段另讀。Chromium 與 WebKit 320 最大字、390 常規字，逐篇收展、三譯節點、註目、前後日、導論、目錄、圖像返回及收藏，Chromium 離線另頁重開兩包本批十篇。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 159,
+          "references": 259
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 159,
+          "references": 259
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 159,
+          "references": 259
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 159,
+          "references": 259
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/240950",
+          "uses": [
+            [
+              867,
+              28
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/287037",
+          "uses": [
+            [
+              871,
+              16
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/322443",
+          "uses": [
+            [
+              868,
+              16
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/324434",
+          "uses": [
+            [
+              870,
+              20
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/325562",
+          "uses": [
+            [
+              869,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/543890",
+          "uses": [
+            [
+              872,
+              16
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544064",
+          "uses": [
+            [
+              875,
+              21
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544297",
+          "uses": [
+            [
+              873,
+              17
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544697",
+          "uses": [
+            [
+              874,
+              19
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/545131",
+          "uses": [
+            [
+              866,
+              25
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              866,
+              27
+            ],
+            [
+              867,
+              30
+            ],
+            [
+              868,
+              19
+            ],
+            [
+              869,
+              18
+            ],
+            [
+              870,
+              23
+            ],
+            [
+              871,
+              19
+            ],
+            [
+              872,
+              19
+            ],
+            [
+              873,
+              20
+            ],
+            [
+              874,
+              22
+            ],
+            [
+              875,
+              24
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "uses": [
+            [
+              866,
+              19
+            ],
+            [
+              867,
+              17
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -40498,16 +41084,16 @@
     "fullTextRead": [
       [
         731,
-        865
+        875
       ]
     ],
     "pending": [
       [
-        866,
+        876,
         1095
       ]
     ],
-    "batches": 15,
+    "batches": 16,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -40825,7 +41411,12 @@
       {
         "day": 866,
         "id": 10852,
-        "task": "兩筐與被擄名單"
+        "task": "兩筐與被擄名單",
+        "resolvedIn": [
+          866,
+          875
+        ],
+        "result": "工匠已被擄才立西底家，不是因聽從其後圍城出降而被判好。耶哥尼雅是約雅斤，賜心與交出。"
       },
       {
         "day": 877,
@@ -41315,7 +41906,12 @@
       {
         "day": 867,
         "id": 10853,
-        "task": "服事七十年"
+        "task": "服事七十年",
+        "resolvedIn": [
+          866,
+          875
+        ],
+        "result": "約雅敬第四年回跳。列國服事，王受罰。代下論土地，亞論憐憫禁食，但論荒涼。希臘本另排。"
       },
       {
         "day": 879,
@@ -41385,17 +41981,32 @@
       {
         "day": 868,
         "id": 10854,
-        "task": "受苦的申辯"
+        "task": "受苦的申辯",
+        "resolvedIn": [
+          866,
+          875
+        ],
+        "result": "軍隊敗退與心不退。戰敗可見，心求鑒察。回接 675，拒以耶 25 抹去申訴。"
       },
       {
         "day": 873,
         "id": 10859,
-        "task": "焚殿"
+        "task": "焚殿",
+        "resolvedIn": [
+          866,
+          875
+        ],
+        "result": "詩 73 人走進去，詩 74 求神走到廢墟。七次獨立的祢和無人知道。"
       },
       {
         "day": 875,
         "id": 30861,
-        "task": "吞吃與認罪"
+        "task": "吞吃與認罪",
+        "resolvedIn": [
+          866,
+          875
+        ],
+        "result": "申冤與認罪並存，耶兩次吞吃詩一次。接 175–177 牧者和羊，葡萄樹與右邊的人。"
       },
       {
         "day": 877,
@@ -41551,9 +42162,104 @@
         "day": 1423,
         "id": 11422,
         "task": "察驗人心"
+      },
+      {
+        "day": 876,
+        "id": 10863,
+        "task": "誰還能述說"
+      },
+      {
+        "day": 877,
+        "id": 10864,
+        "task": "信靠聖殿"
+      },
+      {
+        "day": 879,
+        "id": 10866,
+        "task": "工匠與兩個城"
+      },
+      {
+        "day": 883,
+        "id": 10870,
+        "task": "婚禮聲"
+      },
+      {
+        "day": 891,
+        "id": 10878,
+        "task": "約雅敬第四年"
+      },
+      {
+        "day": 896,
+        "id": 10883,
+        "task": "示沙克"
+      },
+      {
+        "day": 917,
+        "id": 10903,
+        "task": "列邦中的聖所"
+      },
+      {
+        "day": 939,
+        "id": 10925,
+        "task": "耶路撒冷荒涼"
+      },
+      {
+        "day": 974,
+        "id": 10961,
+        "task": "大海與拯救"
+      },
+      {
+        "day": 983,
+        "id": 10972,
+        "task": "時間與苦難"
+      },
+      {
+        "day": 984,
+        "id": 10973,
+        "task": "受膏者、海和約"
+      },
+      {
+        "day": 1013,
+        "id": 11002,
+        "task": "七十年和憐憫"
+      },
+      {
+        "day": 1017,
+        "id": 11008,
+        "task": "為誰禁食"
+      },
+      {
+        "day": 1033,
+        "id": 31027,
+        "task": "保護者不睡"
+      },
+      {
+        "day": 1079,
+        "id": 11079,
+        "task": "馬利亞的歌"
+      },
+      {
+        "day": 1135,
+        "id": 11135,
+        "task": "向神申訴"
+      },
+      {
+        "day": 1290,
+        "id": 11292,
+        "task": "被殺的羊與復活者代求"
+      },
+      {
+        "day": 1334,
+        "id": 11336,
+        "task": "真葡萄樹與枝子"
+      },
+      {
+        "day": 1451,
+        "id": 11451,
+        "task": "磨聲、燈光與巴比倫"
       }
     ],
-    "days": 135,
+    "days": 145,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",

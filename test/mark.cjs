@@ -135,7 +135,7 @@ for(const [i,d] of psalmItems.slice(1,8).entries()){
    assert(html.includes(paras([g.explanation])),d.day+' '+g.ref+' 細讀譯文')
   }
  }
- for(const k of [grouped?'三譯本對讀 · 詩篇</summary>':'三譯本對讀 · 詩 '+n+':','lang="he" dir="rtl"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','詩篇選讀 · 八組目錄','整合靈修',l.image[0],'2625/PSA.'+n+'.','40/PSA.'+n+'.','312/PSA.'+n+'.',grouped?'關鍵用詞（節錄）':l.compareNote])assert(html.includes(k),d.day+' '+k)
+ for(const k of [grouped?'三譯本對讀 · 詩篇</summary>':'三譯本對讀 · 詩 '+n+':','lang="he" dir="rtl"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','詩篇選讀 · 分組目錄','整合靈修',l.image[0],'2625/PSA.'+n+'.','40/PSA.'+n+'.','312/PSA.'+n+'.',grouped?'關鍵用詞（節錄）':l.compareNote])assert(html.includes(k),d.day+' '+k)
  assert(!urls.has(l.image[0]))
  urls.add(l.image[0])
  for(let j=1;j<=l.sources.length;j++)assert(html.includes('data-a="ref:'+j+'"'))
