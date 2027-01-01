@@ -287537,6 +287537,474 @@
       "meditation": "開卷關心。",
       "faith": "保留作者與編者的區分。",
       "range": "全卷"
+    },
+    "31038": {
+      "id": 31038,
+      "book": "尼希米記",
+      "day": 1040,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "זְכָר נָא",
+          "zəḵār nāʾ",
+          "求祢記念",
+          "尼 1:8",
+          "向一位說話的命令式加上懇求的語氣，後面接「那話」。尼希米一面承認自己沒有遵守，一面求神記得祂所說的。人尚在遠方，正需要神照祂的話召集他們。[2][7][10][12]"
+        ],
+        [
+          "וַיְחַזְּקוּ יְדֵיהֶם",
+          "wayḥazzəqû yəḏêhem",
+          "他們便使雙手堅強",
+          "尼 2:18",
+          "加強的動作由「他們」做，所堅固的是自己的手。就在同一節，尼希米剛剛說到另一隻手。聽見神怎樣幫助向他們說話的人，大家的手也有事要做了。[5][7][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 1",
+          "https://www.bible.com/zh-TW/bible/312/NEH.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 1",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 1",
+          "https://www.bible.com/zh-TW/bible/40/NEH.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜尼希米記 2",
+          "https://www.bible.com/zh-TW/bible/312/NEH.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 2",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.2.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 2",
+          "https://www.bible.com/zh-TW/bible/40/NEH.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 1–2，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 1:1–11，月份和禱告",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/1.htm",
+          "研經註釋"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 2:1–20，王年、覲見、夜察",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/2.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，זכר，記念（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2142.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חזק，堅固手（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2388.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜申 30:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.30.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 8:21–23、31",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Lobed bowl with rays，55.122.1，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/324437",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 324437，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/324437",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:11",
+          "question": "他打算去見誰？",
+          "phrases": [
+            "在**王**面前蒙憐憫",
+            "在**這人**面前蒙恩",
+            "在**這人**面前蒙憐憫"
+          ],
+          "explanation": "標準譯本把身分直接說明。原文先說「這人」，要到下一句才知道祈禱的人是替王司酒的。放在天上的神面前，連波斯王也是一個人。[1][2][3][7]"
+        },
+        {
+          "ref": "2:18",
+          "question": "聽完的人有甚麼反應？",
+          "phrases": [
+            "他們**堅強起來**",
+            "他們使自己的**手堅強**",
+            "他們**奮勇著手**作這善工"
+          ],
+          "explanation": "第一譯突出得力，和修保留身體的動作，新譯本寫到動工的勇氣。再讀同節前半，哪一譯讓你最容易看見這兩處「手」的關係？[4][5][6][7]"
+        }
+      ],
+      "passage": "尼希米記 1–2",
+      "focus": [
+        "1:11",
+        "2:18"
+      ],
+      "images": [
+        [
+          "nehemiah-1040-324437.jpg",
+          "從上方看銀碗，中央有一圈放射紋，外面環繞着凸瓣。",
+          "放射紋銀碗｜阿契美尼德時期，約主前五至四世紀",
+          "The Met · 55.122.1 · Gift of The Kevorkian Foundation, 1955 · CC0",
+          "https://www.metmuseum.org/art/collection/search/324437",
+          "這是波斯時期的飲器。試從碗口抬起視線，想想尼希米把酒奉上時，王留意到甚麼。經文沒有說酒政用甚麼材質、甚麼形狀的器皿。[14][15][16]"
+        ]
+      ],
+      "devotionalLength": 260,
+      "themes": [
+        "守約與歸回"
+      ],
+      "history": [
+        "王年、酒政與詔書"
+      ],
+      "arguments": [
+        "從他們到我們"
+      ],
+      "connections": [
+        "申 30",
+        "拉 8"
+      ],
+      "debates": [
+        "二十年與軍隊護送"
+      ],
+      "applications": [
+        "親自陪伴照顧者"
+      ],
+      "studyFocus": "城門消息的四次傳述。",
+      "meditation": "自己走一段。",
+      "faith": "不規定祈禱與行程的唯一方式。",
+      "range": "1、2"
+    },
+    "11040": {
+      "id": 11040,
+      "book": "尼希米記",
+      "day": 1041,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְעַל יָדָם",
+          "wəʿal yāḏām",
+          "在他們旁邊",
+          "尼 3:4",
+          "「手」加上「他們的」，與前面的介詞連在一起，指在他們手邊。第 4 節三次這樣接下去，聽來彷彿有人邊走邊介紹相鄰的工段。這是位置相接，未必是在說施工的先後。[2][4][6]"
+        ],
+        [
+          "הֶחֱזִיק",
+          "heḥĕzîq",
+          "他修固",
+          "尼 3:4",
+          "這個使役形動詞可以指使一件東西堅固，這裏就是修牆。上一章末眾人使自己的手堅強，用的也是這個字根。讀到這一長串的修造，可以看見那些手用在甚麼地方。[2][4][7][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 3",
+          "https://www.bible.com/zh-TW/bible/312/NEH.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 3",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.3.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 3",
+          "https://www.bible.com/zh-TW/bible/40/NEH.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 3，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 3:1–32，地點、主的所指和沙龍的女兒",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/3.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יד，手邊、鄰近（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3027.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חזק，修固（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2388.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜尼 1:1",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 2:12–18",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צואר，頸項（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/6677.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜林前 12:14–22",
+          "https://www.bible.com/zh-TW/bible/2625/1CO.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Door Bolt，28.3.134，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/553794",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 553794，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/553794",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:4",
+          "question": "下一個人在哪裏？",
+          "phrases": [
+            "在他們**旁邊**的一段",
+            "在他們**旁邊**修造的",
+            "**接著的一段**由"
+          ],
+          "explanation": "標準譯本和和修先讓人看見前面的人，新譯本帶我們沿着他們負責的一段走過去。三個名字都可以用這樣的方式接起來。[1][2][3][4]"
+        },
+        {
+          "ref": "3:5",
+          "question": "提哥亞的貴族怎樣了？",
+          "phrases": [
+            "沒有**承擔**他們主的工作",
+            "不用**肩扛**他們主人的工作",
+            "不願**肩負**他們的主的工作"
+          ],
+          "explanation": "原文寫他們沒有把頸項放到服役的工作上。和修和新譯本改用中文慣說的肩膀。「主」有人理解為神，也有人解作主持工程的尼希米，這節沒有指名。[1][2][3][4][5][10]"
+        }
+      ],
+      "passage": "尼希米記 3",
+      "focus": [
+        "3:4",
+        "3:5"
+      ],
+      "images": [
+        [
+          "nehemiah-1041-553794.jpg",
+          "一段長方木料，一端有凸起，另一端近邊緣有長方形孔洞。",
+          "木製門閂｜埃及，約主前 721 至 664 年或更晚",
+          "The Met · 28.3.134 · Rogers Fund, 1928 · CC0",
+          "https://www.metmuseum.org/art/collection/search/553794",
+          "沿着木紋找出工匠開出的孔。讀魚門、古門和谷門時，留心蓋好門框之後還有甚麼工序。這件埃及門閂只供觀察木工，不能用來推算耶路撒冷城門的尺寸。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 250,
+      "themes": [
+        "被看見的工作"
+      ],
+      "history": [
+        "鄰段和門閂"
+      ],
+      "arguments": [
+        "羊門首尾與重現的地名"
+      ],
+      "connections": [
+        "尼 2",
+        "林前 12"
+      ],
+      "debates": [
+        "主的所指與同名人物"
+      ],
+      "applications": [
+        "介紹被忘記的人"
+      ],
+      "studyFocus": "提哥亞兩段。",
+      "meditation": "群體印象。",
+      "faith": "不按貴族表現評斷全體。",
+      "range": "3"
+    },
+    "11041": {
+      "id": 11041,
+      "book": "尼希米記",
+      "day": 1042,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַיְהִי לֵב לָעָם",
+          "wayhî lēḇ lāʿām",
+          "百姓有心",
+          "尼 4:6（希伯來文 3:38）",
+          "句子說百姓有「心」，後面接要做的事，表示他們願意動工。第 10 節說力氣不繼，跟這句話可以同時成立。有心做事的人也會累。[2][4][6]"
+        ],
+        [
+          "וְהִלָּחֲמוּ … יִלָּחֶם",
+          "wəhillāḥămû … yillāḥem",
+          "你們要爭戰／祂必爭戰",
+          "尼 4:14、20（希伯來文 4:8、14）",
+          "前一句用複數命令式，後一句動詞轉為單數，主語是我們的神。尼希米要眾人負起保護家人的責任，也告訴他們，爭戰時他們自己有誰幫助。[2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 4",
+          "https://www.bible.com/zh-TW/bible/312/NEH.4.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 4",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.4.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 4",
+          "https://www.bible.com/zh-TW/bible/40/NEH.4.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 4，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 4:1–23，嘲諷、警報及守衛安排",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/4.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，לב，心志（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3820.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，לחם，Niphal 爭戰（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3898.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 127:1–2",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.127.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜民 10:1–9",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Plate 24: The Israelites Rebuilding the Walls of Jerusalem, from \"The Battles of the Old Testament\"，51.501.3390，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/401351",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 401351，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/401351",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "4:6",
+          "question": "怎樣形容他們工作的心？",
+          "phrases": [
+            "民眾都**用心**做工",
+            "百姓**一心**做工",
+            "眾人都**全心**作工"
+          ],
+          "explanation": "「用心」和「全心」讓人想到投入的程度，「一心」也能讀出眾人的共同意願。上一句，牆已經連接起來了。[1][2][3][4]"
+        },
+        {
+          "ref": "4:10",
+          "question": "誰不能再做下去？",
+          "phrases": [
+            "**我們**不能繼續建造城牆了",
+            "**我們自己**不可能建造城牆",
+            "**我們**不能再建城牆了"
+          ],
+          "explanation": "說起搬運的人，起初還像在談別人。到了結尾，說話的人把「我們」也算進去。搬運的人力氣用盡，整個工程都要停下來。[1][2][3][4]"
+        }
+      ],
+      "passage": "尼希米記 4",
+      "focus": [
+        "4:6",
+        "4:10"
+      ],
+      "images": [
+        [
+          "nehemiah-1042-401351.jpg",
+          "版畫近處有人搬石和砌牆，右方立着高架，遠處還有成排人物和建築。",
+          "安東尼奧・坦佩斯塔《以色列人重修耶路撒冷的城牆》｜約 1590 至 1610 年",
+          "The Met · 51.501.3390 · The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1951 · CC0",
+          "https://www.metmuseum.org/art/collection/search/401351",
+          "找一個畫面前方的人，再找一個遠處的人。他們能不能看見彼此正在做甚麼？這是後世畫家對工地的想像。讀第 17、18 節，哪些工作是經文有說的？[10][11][12]"
+        ]
+      ],
+      "devotionalLength": 266,
+      "themes": [
+        "禱告與彼此守衛"
+      ],
+      "history": [
+        "城牆工段及角聲"
+      ],
+      "arguments": [
+        "連起的牆與分散的人"
+      ],
+      "connections": [
+        "詩 127",
+        "民 10"
+      ],
+      "debates": [
+        "4:12 多解與章節差異"
+      ],
+      "applications": [
+        "接替長期當值者"
+      ],
+      "studyFocus": "聲音與聚集。",
+      "meditation": "給肯做工者休息。",
+      "faith": "不把咒願當神的命令。",
+      "range": "4"
     }
   },
   "canonical": {
