@@ -31,7 +31,7 @@
     ],
     [
       731,
-      808
+      816
     ]
   ],
   "revised": [
@@ -354,24 +354,56 @@
     [
       808,
       808
+    ],
+    [
+      809,
+      809
+    ],
+    [
+      810,
+      810
+    ],
+    [
+      811,
+      811
+    ],
+    [
+      812,
+      812
+    ],
+    [
+      813,
+      813
+    ],
+    [
+      814,
+      814
+    ],
+    [
+      815,
+      815
+    ],
+    [
+      816,
+      816
     ]
   ],
   "pendingFullText": [
     [
-      809,
+      817,
       1095
     ]
   ],
   "next": {
-    "day": 809,
-    "id": 10796,
+    "day": 817,
+    "id": 10804,
     "book": "歷代志下",
     "kind": "經文",
-    "name": "歷代志下 5"
+    "name": "歷代志下 15"
   },
   "queue": [
     [
-      809,
+      817,
       1095
     ]
   ],
@@ -28586,6 +28618,510 @@
         }
       ],
       "commit": "6bebc3098d53147e2b5066d14966132d785da1b8"
+    },
+    {
+      "range": [
+        809,
+        816
+      ],
+      "date": "2027-01-01",
+      "theme": "從同聲稱謝到各回帳棚，再聽兩軍的呼求",
+      "base": "16ab75f1fe897902386fb615bf0574c4228cbf2b",
+      "build": "d77c6d9a58ac17e2",
+      "entries": [
+        {
+          "edited": true,
+          "day": 809,
+          "id": 10796,
+          "book": "歷代志下",
+          "range": "5",
+          "passage": "歷代志下 5",
+          "revision": 3,
+          "fingerprint": "4eecd79f066a1ad31f26c72fb04e9fd82ef93bd795286f415873fdc220c29292",
+          "minutes": 22,
+          "focus": "誰把約櫃帶進去",
+          "reading": "兩塊版、槓頭可見範圍、合一齊聲與雲彩。",
+          "observation": "利未人抬起、祭司請進，誰不能供職？",
+          "meditation": "不同的聲音也能稱謝同一位主。",
+          "religion": "青銅鈸一對中的一面，非所羅門用物。",
+          "comparison": [
+            "5:5",
+            "5:9",
+            "5:11",
+            "5:13",
+            "5:13",
+            "5:14",
+            "5:14"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 277,
+          "example": "幾代人用不同鄉音讀經",
+          "response": "在兩行讚美旁作記號，容人慢讀。",
+          "open": [
+            "直接讀取受限的註目與學術原頁另列，未作全數外連通過結論。"
+          ],
+          "acceptedBuild": "d77c6d9a58ac17e2",
+          "screenChars": [
+            8112,
+            8881
+          ]
+        },
+        {
+          "edited": true,
+          "day": 810,
+          "id": 10797,
+          "book": "歷代志下",
+          "range": "6",
+          "passage": "歷代志下 6",
+          "revision": 3,
+          "fingerprint": "064b95996b70de8e02ac969b05736851fab99dfb017990a1df529a8d2b7c4aef",
+          "minutes": 32,
+          "focus": "朝殿禱告，從天垂聽",
+          "reading": "七個處境裏的個人、全體和外邦人。賽 37–38 回接圍城和疾病。",
+          "observation": "誰知道自己的苦，誰知道人心？",
+          "meditation": "代禱不用知道所有私事。",
+          "religion": "埃及舉手浮雕有研究說明，對象不可指定。",
+          "comparison": [
+            "6:18",
+            "6:21",
+            "6:29",
+            "6:32",
+            "6:35",
+            "6:39",
+            "6:42"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 272,
+          "example": "周刊代禱名單",
+          "response": "按所知的事禱告，把未知交託。",
+          "open": [
+            "直接讀取受限的註目與學術原頁另列，未作全數外連通過結論。"
+          ],
+          "acceptedBuild": "d77c6d9a58ac17e2",
+          "screenChars": [
+            9096,
+            10446
+          ]
+        },
+        {
+          "edited": true,
+          "day": 811,
+          "id": 10798,
+          "book": "歷代志下",
+          "range": "7",
+          "passage": "歷代志下 7",
+          "revision": 3,
+          "fingerprint": "c941dbea188f529698980bc02d03e8c2591f497b5db983b710607a751e14091c",
+          "minutes": 27,
+          "focus": "哪一片地得到醫治",
+          "reading": "獻祭、火及眾人俯伏，王夜間聽見的條件、警告與路人的驚訝。",
+          "observation": "轉離、轉去、拔起分指甚麼？",
+          "meditation": "不以災禍猜受害者的過錯。",
+          "religion": "1915 蝗害雙幅，非前後對比。",
+          "comparison": [
+            "7:10",
+            "7:13",
+            "7:14",
+            "7:15",
+            "7:19",
+            "7:20",
+            "7:21"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 292,
+          "example": "試卷派回後與人比較",
+          "response": "從四個動作選出要改的習慣。",
+          "open": [
+            "直接讀取受限的註目與學術原頁另列，未作全數外連通過結論。"
+          ],
+          "acceptedBuild": "d77c6d9a58ac17e2",
+          "screenChars": [
+            9328,
+            10957
+          ]
+        },
+        {
+          "edited": true,
+          "day": 812,
+          "id": 10799,
+          "book": "歷代志下",
+          "range": "8、9",
+          "passage": "歷代志下 8–9",
+          "revision": 3,
+          "fingerprint": "a9232e62adcaf6125c1ffc1323aac0a515ca004918e196009efcc110abcd6e7b",
+          "minutes": 34,
+          "focus": "遠方來聽與日常侍立",
+          "reading": "服役和奴役、監督人數與金重。女王稱頌立王秉公行義的主。",
+          "observation": "王如何分派兩群人？誰有福？",
+          "meditation": "懂得讀的人能幫助家人自行找到資料。",
+          "religion": "尼姆魯德象牙獅首，非所羅門寶座。",
+          "comparison": [
+            "8:2",
+            "8:8",
+            "8:15",
+            "8:18",
+            "9:4",
+            "9:7",
+            "9:8",
+            "9:23"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 265,
+          "example": "在信中認出期限",
+          "response": "留下一步清楚指引。",
+          "open": [
+            "直接讀取受限的註目與學術原頁另列，未作全數外連通過結論。"
+          ],
+          "acceptedBuild": "d77c6d9a58ac17e2",
+          "screenChars": [
+            10349,
+            11237
+          ]
+        },
+        {
+          "edited": true,
+          "day": 813,
+          "id": 10800,
+          "book": "歷代志下",
+          "range": "10",
+          "passage": "歷代志下 10",
+          "revision": 3,
+          "fingerprint": "e4a5605bce62490cee47352ba88375c9dddca161fee6857ffe75fdfd8b9565f0",
+          "minutes": 22,
+          "focus": "工作和承諾怎樣傳到王耳中",
+          "reading": "父的勞役與兒子的答話都嚴苛。亞希雅的話和王自己的選擇同在。",
+          "observation": "請求後的應許和誇口中哪句沒再說？",
+          "meditation": "休息無損群體歸屬。",
+          "religion": "農車模型兩件軛，不指定圖中是哪件。",
+          "comparison": [
+            "10:7",
+            "10:9",
+            "10:10",
+            "10:14",
+            "10:14",
+            "10:16"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 287,
+          "example": "兒童班可繼續的一次當值",
+          "response": "標出求你和我們就，減輕一件事。",
+          "open": [
+            "直接讀取受限的註目與學術原頁另列，未作全數外連通過結論。"
+          ],
+          "acceptedBuild": "d77c6d9a58ac17e2",
+          "screenChars": [
+            8811,
+            9436
+          ]
+        },
+        {
+          "edited": true,
+          "day": 814,
+          "id": 10801,
+          "book": "歷代志下",
+          "range": "11、12",
+          "passage": "歷代志下 11–12",
+          "revision": 3,
+          "fingerprint": "c53e7a7316756f221f22fe1642b6cef7cbc64fa31b3716c2c5da982d692be1f2",
+          "minutes": 31,
+          "focus": "國穩與心未立定",
+          "reading": "城防、遷來的利未人、王子、示撒與銅盾，王的謙卑和總評同讀。",
+          "observation": "示瑪雅兩度說話後各有甚麼反應？",
+          "meditation": "安穩時仍可尋求。",
+          "religion": "山羊鬼魔有提示，卡納克石牆地名與相片舊題分開。",
+          "comparison": [
+            "11:4",
+            "11:17",
+            "11:18",
+            "12:7",
+            "12:8",
+            "12:9",
+            "12:12"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 270,
+          "example": "試用期後報告上的署名",
+          "response": "為熟悉的工作感謝及求指引。",
+          "open": [
+            "直接讀取受限的註目與學術原頁另列，未作全數外連通過結論。"
+          ],
+          "acceptedBuild": "d77c6d9a58ac17e2",
+          "screenChars": [
+            10982,
+            11814
+          ]
+        },
+        {
+          "edited": true,
+          "day": 815,
+          "id": 10802,
+          "book": "歷代志下",
+          "range": "13",
+          "passage": "歷代志下 13",
+          "revision": 3,
+          "fingerprint": "473c251237075097708be46e8206d276ff8065fbc6d5b81ef6dc867ade1d2927",
+          "minutes": 23,
+          "focus": "誰在看，誰在呼求",
+          "reading": "兩個亞比雅，四十一歲和兒子口中的年輕。伏兵、傷亡、城邑和結局。",
+          "observation": "王說看哪與眾人轉身，呼求、號和吶喊。",
+          "meditation": "只說得出主啊，也可禱告。",
+          "religion": "金牛犢與虛無神明有說明。伯特利發掘不斷代到該役。",
+          "comparison": [
+            "13:5",
+            "13:7",
+            "13:9",
+            "13:11",
+            "13:12",
+            "13:14",
+            "13:17"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 278,
+          "example": "租單與面試",
+          "response": "在兩件牽掛之間寫呼求。",
+          "open": [
+            "直接讀取受限的註目與學術原頁另列，未作全數外連通過結論。"
+          ],
+          "acceptedBuild": "d77c6d9a58ac17e2",
+          "screenChars": [
+            9773,
+            10404
+          ]
+        },
+        {
+          "edited": true,
+          "day": 816,
+          "id": 10803,
+          "book": "歷代志下",
+          "range": "14",
+          "passage": "歷代志下 14",
+          "revision": 3,
+          "fingerprint": "f16e7e480c22ff2e8ca66f15e6a3fe3510b48418f9971e467d5c8422c3c1361b",
+          "minutes": 25,
+          "focus": "有勇士為何求助",
+          "reading": "平安先於建城，兩次尋求和四次面前，區分擊退和劫掠。",
+          "observation": "建城和迎戰的我們，誰動手、誰受擊？",
+          "meditation": "有能力的人也要蒙看顧。",
+          "religion": "亞舍拉有說明，埃及模型只示盾和矛配用。",
+          "comparison": [
+            "14:6",
+            "14:7",
+            "14:8",
+            "14:11",
+            "14:12",
+            "14:13",
+            "14:15"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 272,
+          "example": "風季前檢查窗扣",
+          "response": "把有本領幫忙的人放在我們之內。",
+          "open": [
+            "直接讀取受限的註目與學術原頁另列，未作全數外連通過結論。"
+          ],
+          "acceptedBuild": "d77c6d9a58ac17e2",
+          "screenChars": [
+            8220,
+            9395
+          ]
+        }
+      ],
+      "translationGroups": 56,
+      "phraseChecks": 168,
+      "sourceCount": 471,
+      "checks": "核 56 組三譯短引共 168 處、36 組原文。400 個不同註目網址直接取得 384 個，保留 16 個見 directRetry。另核八幅照片及舉手旅伴雙日條件、插圖、說明與十個出處。Chromium 和 WebKit 在 320 最大字及 390 預設字逐篇覆測，Chromium 下載再離線另開含圖片。",
+      "mobile": {
+        "chromium320": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 168,
+          "references": 471
+        },
+        "chromium390": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 168,
+          "references": 471
+        },
+        "webkit320": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 168,
+          "references": 471
+        },
+        "webkit390": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 168,
+          "references": 471
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File%3AThe_terrible_plague_of_locusts_in_Palestine%2C_March-June_1915._Close-up_of_same_tree%2C_showing_the_locusts_feasting._LOC_matpc.01903.jpg",
+          "uses": [
+            [
+              811,
+              11
+            ]
+          ]
+        },
+        {
+          "url": "https://repository.nwu.ac.za/server/api/core/bitstreams/0bf33041-4283-4497-92ed-8bb9dc55ebea/content#page=103",
+          "uses": [
+            [
+              809,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3532/SeanCookPhDThesis.pdf",
+          "uses": [
+            [
+              812,
+              13
+            ]
+          ]
+        },
+        {
+          "url": "https://www.exorientelux.nl/download/JEOL/JEOL_47_01_Atwood.pdf",
+          "uses": [
+            [
+              814,
+              69
+            ]
+          ]
+        },
+        {
+          "url": "https://www.loc.gov/pictures/item/2019637006/",
+          "uses": [
+            [
+              814,
+              70
+            ]
+          ]
+        },
+        {
+          "url": "https://www.loc.gov/pictures/item/2019704379/",
+          "uses": [
+            [
+              815,
+              62
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/248157",
+          "uses": [
+            [
+              813,
+              47
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/248755",
+          "uses": [
+            [
+              809,
+              53
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/325562",
+          "uses": [
+            [
+              812,
+              57
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/546270",
+          "uses": [
+            [
+              816,
+              23
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/546271",
+          "uses": [
+            [
+              816,
+              24
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/548441",
+          "uses": [
+            [
+              810,
+              18
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              809,
+              55
+            ],
+            [
+              812,
+              58
+            ],
+            [
+              813,
+              49
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "uses": [
+            [
+              810,
+              33
+            ],
+            [
+              816,
+              27
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/article/god-promise-bless-america/",
+          "uses": [
+            [
+              811,
+              51
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/course/knowing-the-bible-1-2-chronicles/",
+          "uses": [
+            [
+              809,
+              11
+            ],
+            [
+              813,
+              8
+            ],
+            [
+              815,
+              11
+            ]
+          ]
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -36782,16 +37318,16 @@
     "fullTextRead": [
       [
         731,
-        808
+        816
       ]
     ],
     "pending": [
       [
-        809,
+        817,
         1095
       ]
     ],
-    "batches": 9,
+    "batches": 10,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -37219,17 +37755,32 @@
       {
         "day": 809,
         "id": 10796,
-        "task": "翅膀下安放何物"
+        "task": "翅膀下安放何物",
+        "resolvedIn": [
+          809,
+          816
+        ],
+        "result": "翅膀下的約櫃和槓，櫃中兩塊版。"
       },
       {
         "day": 810,
         "id": 10797,
-        "task": "垂聽與圍城和疾病"
+        "task": "垂聽與圍城和疾病",
+        "resolvedIn": [
+          809,
+          816
+        ],
+        "result": "圍城疾病與各人所知的痛苦。"
       },
       {
         "day": 812,
         "id": 10799,
-        "task": "徭役與奴僕"
+        "task": "徭役與奴僕",
+        "resolvedIn": [
+          809,
+          816
+        ],
+        "result": "勞役、奴役及監工數字，813 百姓說話。"
       },
       {
         "day": 821,
@@ -37270,9 +37821,59 @@
         "day": 1428,
         "id": 11427,
         "task": "落果與書卷"
+      },
+      {
+        "day": 817,
+        "id": 10804,
+        "task": "兩次尋求、被尋見及丘壇"
+      },
+      {
+        "day": 818,
+        "id": 10805,
+        "task": "亞撒的建城與倚靠"
+      },
+      {
+        "day": 839,
+        "id": 10826,
+        "task": "逾越節醫治百姓"
+      },
+      {
+        "day": 845,
+        "id": 10832,
+        "task": "地與被擄"
+      },
+      {
+        "day": 995,
+        "id": 10986,
+        "task": "殿與造物主的手"
+      },
+      {
+        "day": 1000,
+        "id": 10991,
+        "task": "奠基與哭聲"
+      },
+      {
+        "day": 1038,
+        "id": 31035,
+        "task": "受膏者、安歇及大衛"
+      },
+      {
+        "day": 1040,
+        "id": 31038,
+        "task": "異地禱告"
+      },
+      {
+        "day": 1111,
+        "id": 11111,
+        "task": "南方女王與尼尼微人"
+      },
+      {
+        "day": 1163,
+        "id": 11163,
+        "task": "司提反引賽 66"
       }
     ],
-    "days": 78,
+    "days": 86,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
