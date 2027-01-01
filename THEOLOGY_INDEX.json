@@ -296151,6 +296151,329 @@
       "meditation": "多添一塊粟米",
       "faith": "愛仇敵不授權施暴",
       "range": "6:20–49"
+    },
+    "11090": {
+      "id": 11090,
+      "book": "路加福音",
+      "day": 1090,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "ἐσπλαγχνίσθη",
+          "esplanchnisthē",
+          "他動了憐憫的心",
+          "路 7:13",
+          "動詞的主語是主，所憐憫的是那位母親。這一句裏，先有看見她，才有憐憫她，跟着是對她說。敘事沒有等她先開口求甚麼，便已經連着三次把目光放在她身上。[1][2][4][7]"
+        ],
+        [
+          "Ἐπεσκέψατο",
+          "epeskepsato",
+          "祂眷顧了",
+          "路 7:16",
+          "這個動詞可指前來探望、看顧人。說話的是眾人，句中主語是神。撒迦利亞稱頌神時，已用這個字說神眷顧祂的百姓。如今在拿因城門口，另一群人也這樣說。[2][4][8][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜路加福音 7",
+          "https://www.bible.com/zh-TW/bible/312/LUK.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 7",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.7.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜路加福音 7",
+          "https://www.bible.com/zh-TW/bible/40/LUK.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "MorphGNT｜SBL Greek New Testament，路加福音 7:1–23，全段詞形與分節",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+          "希臘文底本"
+        ],
+        [
+          "F. W. Farrar｜Cambridge Bible for Schools and Colleges，路加福音 7:1–23，全段詞形與分節",
+          "https://biblehub.com/commentaries/cambridge/luke/7.htm",
+          "研經註釋"
+        ],
+        [
+          "Peter G. Bolt｜The Gospel Coalition Bible Commentary，Luke 7:1–23，信心、城門與先知的盼望",
+          "https://www.thegospelcoalition.org/commentary/luke/",
+          "福音派註釋"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，σπλαγχνίζομαι，動憐憫（見 Thayer’s Greek Lexicon 條）",
+          "https://biblehub.com/greek/4697.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ἐπισκέπτομαι，眷顧（見 Thayer’s Greek Lexicon 條）",
+          "https://biblehub.com/greek/1980.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜路 1:67–79",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路 6:46–49",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王上 17:17–24",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.17.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 35:4–6",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.35.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 61:1–2",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.61.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Fragmentary marble head of a helmeted soldier，25.78.62，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/251842",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 251842，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/251842",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:13",
+          "question": "主先留意到誰？",
+          "phrases": [
+            "主**看見那寡婦**",
+            "主**看見那寡婦**",
+            "主**看見了**，就憐憫她"
+          ],
+          "explanation": "希臘文說「看見她」。標準譯本和和修補出剛才介紹的身分，新譯本要到下一個動作才把「她」寫出來。三譯都讓我們先聽見主對母親說的話。[1][2][3][4]"
+        },
+        {
+          "ref": "7:16",
+          "question": "眾人怎樣說到神？",
+          "phrases": [
+            "神**臨到**他的子民了",
+            "神**眷顧了**他的百姓",
+            "神**眷顧**他的子民了"
+          ],
+          "explanation": "「臨到」讓人想到神來到他們中間，「眷顧」讓人想到祂來做甚麼。回到上一節，看看眾人剛剛見證誰被交回到誰的手中。[1][2][3][4][8]"
+        }
+      ],
+      "passage": "路加福音 7:1–23",
+      "focus": [
+        "7:13",
+        "7:16"
+      ],
+      "images": [
+        [
+          "luke-1090-251842.jpg",
+          "大理石殘片保留士兵的側面，耳朵上方和臉側仍看得見頭盔的邊緣。",
+          "戴盔士兵的頭像殘片｜羅馬，約主後 69 至 79 年",
+          "The Met · 25.78.62 · Fletcher Fund, 1925 · CC0",
+          "https://www.metmuseum.org/art/collection/search/251842",
+          "看看軍人的裝備，再聽第 8 節的百夫長說起在誰的權下、誰又在他以下。這件稍晚的羅馬雕刻只保留一名士兵的部分頭像，無法用來辨認百夫長的軍籍。[14][15][16]"
+        ]
+      ],
+      "devotionalLength": 262,
+      "themes": [
+        "主眷顧受苦的人"
+      ],
+      "history": [
+        "百夫長與兩隊人"
+      ],
+      "arguments": [
+        "使者聽見和看見"
+      ],
+      "connections": [
+        "路 1",
+        "王上 17",
+        "賽 35、61"
+      ],
+      "debates": [
+        "使者見聞與約翰心意"
+      ],
+      "applications": [
+        "為哀傷者提出可選陪伴"
+      ],
+      "studyFocus": "所見以外的死人復活。",
+      "meditation": "沒有說話的母親。",
+      "faith": "不許諾每名患者同樣結果。",
+      "range": "7:1–23"
+    },
+    "11091": {
+      "id": 11091,
+      "book": "路加福音",
+      "day": 1091,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "ἐδικαίωσαν … ἐδικαιώθη",
+          "edikaiōsan … edikaiōthē",
+          "他們承認為義／被證明為義",
+          "路 7:29、35",
+          "前面是主動式，百姓和稅吏承認神是對的。後面是被動式，智慧由自己的兒女證明是對的。和修先譯「以神為義」，後譯「證實」，容易漏聽這個回聲。若要找智慧的兒女，可以回頭看看誰已經用行動承認了神的道路。[1][2][4][7]"
+        ],
+        [
+          "ἀφέωνται",
+          "apheōntai",
+          "已蒙赦免",
+          "路 7:47、48",
+          "這個完成式動詞是複數，配合前後兩句的「罪」，說的是如今已蒙赦免的處境。耶穌先對西門說「她」的罪，再向女子本人說「你的」罪。最後聽見赦免的人，正是她自己。[2][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜路加福音 7",
+          "https://www.bible.com/zh-TW/bible/312/LUK.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 7",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.7.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜路加福音 7",
+          "https://www.bible.com/zh-TW/bible/40/LUK.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "MorphGNT｜SBL Greek New Testament，路加福音 7:24–50，全段詞形與分節",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+          "希臘文底本"
+        ],
+        [
+          "F. W. Farrar｜Cambridge Bible for Schools and Colleges，路加福音 7:24–50，全段詞形與分節",
+          "https://biblehub.com/commentaries/cambridge/luke/7.htm",
+          "研經註釋"
+        ],
+        [
+          "Peter G. Bolt｜The Gospel Coalition Bible Commentary，Luke 7:24–50，預備道路、智慧和赦免的次序",
+          "https://www.thegospelcoalition.org/commentary/luke/",
+          "福音派註釋"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，δικαιόω，承認公義與被證實（見 Thayer’s Greek Lexicon 條）",
+          "https://biblehub.com/greek/1344.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ἀφίημι，赦免（見 Thayer’s Greek Lexicon 條）",
+          "https://biblehub.com/greek/863.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ὅτι，理由或判斷的根據（見 Thayer’s Greek Lexicon 條）",
+          "https://biblehub.com/greek/3754.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜瑪 3:1",
+          "https://www.bible.com/zh-TW/bible/2625/MAL.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路 5:17–26",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Penitent Woman Anointing the Feet of Christ at the Table of Simon the Pharisee，67.95.11，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/340422",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 340422，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/340422",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:35",
+          "question": "智慧由誰證實？",
+          "phrases": [
+            "智慧的**眾兒女**",
+            "所有**智慧的人**",
+            "藉著他的**兒女**"
+          ],
+          "explanation": "原文把智慧當作母親，說她所有的兒女。和修把這一重親屬關係解作有智慧的人。回想街市上那些互相責怪的孩子，另一群孩子怎樣使人認得他們的母親？[1][2][3][4]"
+        },
+        {
+          "ref": "7:47",
+          "question": "赦免和愛，哪一樣在先？",
+          "phrases": [
+            "罪孽被赦免得多，**所以**她愛得多",
+            "罪都赦免了，**因為**她愛的多",
+            "罪都蒙赦免了，**因為**她的愛多"
+          ],
+          "explanation": "和修和新譯本保留連詞常有的「因為」，標準譯本按比喻的先後譯出「所以」。這裏要問，愛是獲赦的原因，還是西門可以由此看出她已蒙赦免？[1][2][3][5][9]"
+        }
+      ],
+      "passage": "路加福音 7:24–50",
+      "focus": [
+        "7:35",
+        "7:47"
+      ],
+      "images": [
+        [
+          "luke-1091-340422.jpg",
+          "褐色線描勾出長桌和圍坐的人，左下方一名女子俯身靠近席上一人的腳。",
+          "小帕爾馬《在法利賽人西門席上為基督抹腳的悔罪女子》｜十六至十七世紀初",
+          "The Met · 67.95.11 · Rogers Fund, 1967 · CC0",
+          "https://www.metmuseum.org/art/collection/search/340422",
+          "從席上人物的目光找出腳前的女子，再讀第 44 節。耶穌向誰轉身，又向誰說話？「悔罪」是作品題名所用的解釋，經文沒有提供女子的姓名。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "蒙赦免與愛"
+      ],
+      "history": [
+        "西門筵席的接待"
+      ],
+      "arguments": [
+        "誰看見、誰承認神是義的"
+      ],
+      "connections": [
+        "瑪 3",
+        "路 5"
+      ],
+      "debates": [
+        "7:47 所以或因為"
+      ],
+      "applications": [
+        "重新看一個人"
+      ],
+      "studyFocus": "西門答對與末句所指。",
+      "meditation": "看見今日的行動。",
+      "faith": "不以愛換取赦免。",
+      "range": "7:24–50"
     }
   },
   "canonical": {
