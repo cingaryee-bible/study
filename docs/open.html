@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="2b59ce6901f45567">
+<meta name="journal-build" content="198f8e77a833d9a9">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -1252,7 +1252,7 @@ function translationComparison(l,vbook){
     '<h4>細讀譯文</h4>'+paras([explanation])+'</div>'
   })
   return '<details class="compare grouped" open><summary>三譯本對讀 · '+esc(l.compareHeading||l.book)+'</summary>'+
-   txt('按譯本名稱可閱讀所列經節。')+groups.join('')+(l.compareCitations?paras([l.compareCitations]):'')+'</details>'
+   txt(l.day>=731&&l.day<=1095?'按譯本名稱可閱讀所列經節。預計時間包括讀經、研讀和簡短回應。逐項對讀和延伸研究可以另留時間。':'按譯本名稱可閱讀所列經節。')+groups.join('')+(l.compareCitations?paras([l.compareCitations]):'')+'</details>'
  }
  const refs=l.compareRefs||[l.words[0][3].match(/\d+:\d+/)[0]]
  const links=refs.map(ref=>{
@@ -1310,7 +1310,7 @@ function article(){
   out+=section('延伸研究 · 成書與三譯本對讀','<h3>'+esc(heading)+'</h3>'+paras(notes)+translationComparison(l,vbook),'research','books',false)
   if(l.readings.length>1)out+=section('日後重溫的經文',l.readings.map((r,i)=>i?passage(r,i):'').join(''),'','',false)
  }
- out+=section('延伸閱讀',scripture(l.further)+paras([l.further[2]]),'','',!guided)+section('註釋與參考資料','<ol class="ref">'+l.sources.map(s=>'<li>'+source(s)+'</li>').join('')+'</ol>','','',!guided)
+ out+=section('延伸閱讀',scripture(l.further)+paras([l.further[2]]),'','',!guided)+section('註釋與參考資料','<ol class="ref">'+l.sources.map(s=>'<li>'+source(s)+'</li>').join('')+'</ol>','','',!guided&&!(l.day>=731&&l.day<=1095))
  if(!intro)out+=introLink(l,'重溫'+l.book+'導論')
  if(isPs){
   if(l.day===80&&l.recap)out+=section('回到詩篇第一篇，接着讀馬可福音',entry(psalmItems[1])+entry(all[l.day]))
@@ -2300,11 +2300,11 @@ Object.assign(exhibits,{
  guide664:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/444332/853687/main-image","長衣殘片｜可能來自埃及，公元五至六世紀","The Met · 90.5.854 · Gift of George F. Baker, 1890 · CC0","https://www.metmuseum.org/art/collection/search/444332"],
  guide706:["https://images.metmuseum.org/CRDImages/an/web-large/DP110618.jpg","象牙透雕家具飾板｜新亞述時期，約公元前九至八世紀，可能出自敘利亞","The Met · 57.80.20 · Fletcher Fund, 1957 · CC0","https://www.metmuseum.org/art/collection/search/324701"],
  guide708:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/552485/1229286/main-image","有蓋小籃｜埃及底比斯，約公元前 721–525 年","The Met · 22.3.65a, b · Rogers Fund and Edward S. Harkness Gift, 1922 · CC0","https://www.metmuseum.org/art/collection/search/552485"],
- guide717:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image","釀酒、製餅和屠宰木模型｜埃及梅爾（Meir）出土，約公元前 2030–1640 年，11.150.12","The Met · 11.150.12 · Rogers Fund, 1911 · 公有領域","https://www.metmuseum.org/art/collection/search/555953"],
- guide720:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/544255/1227574/main-image","耕田的人｜埃及中王國，約公元前 1981–1885 年，彩繪木模型","The Met · 36.5 · Gift of Valdemar Hammer Jr., in memory of his father, 1936 · 公有領域","https://www.metmuseum.org/art/collection/search/544255"],
- guide334941:["https://images.metmuseum.org/CRDImages/dp/web-large/DP805174.jpg","兩朵白百合習作｜法國畫家 Antoine Berjon，水粉與粉筆，年代未詳","The Met · 28.40.11 · Harris Brisbane Dick Fund, 1928 · 公有領域","https://www.metmuseum.org/art/collection/search/334941"],
- guide726:["https://images.metmuseum.org/CRDImages/dp/web-large/DP833238.jpg","風暴中的船｜Stefano della Bella，約 1645–50 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/410876"],
- guide730:["https://images.metmuseum.org/CRDImages/es/web-large/DP-47194-004.jpg","約拿故事圖飾盒｜十八世紀","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/201981"]
+ guide717:["hosea-731-555953.jpg","釀酒、製餅和屠宰木模型｜埃及梅爾（Meir）出土，約公元前 2030–1640 年，11.150.12","The Met · 11.150.12 · Rogers Fund, 1911 · 公有領域","https://www.metmuseum.org/art/collection/search/555953"],
+ guide720:["jeremiah-oxen-pair.jpg","耕田的人｜埃及中王國，約公元前 1981–1885 年，彩繪木模型","The Met · 36.5 · Gift of Valdemar Hammer Jr., in memory of his father, 1936 · 公有領域","https://www.metmuseum.org/art/collection/search/544255"],
+ guide334941:["hosea-lilies-334941.jpg","兩朵白百合習作｜法國畫家 Antoine Berjon，水粉與粉筆，年代未詳","The Met · 28.40.11 · Harris Brisbane Dick Fund, 1928 · 公有領域","https://www.metmuseum.org/art/collection/search/334941"],
+ guide726:["jonah-740-410876.jpg","〈水〉，風暴中的船｜Stefano della Bella，約 1645–1650 年，蝕刻版畫","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/410876"],
+ guide730:["jonah-744-201981.jpg","約拿故事煙草盒｜荷蘭，十八世紀","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/201981"]
 })
 registerStudyExtras([
  ["shard","灰中的瓦片",[10637],"guide674","約伯記 2:7–13","JOB/2","灰中的一雙手",

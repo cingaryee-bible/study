@@ -142,6 +142,67 @@ if(audit.year3){
    assert(t.read.some(x=>x.id===e.id)&&b.entries.some(x=>x.id===e.id&&x.passage===e.passage))
   }
  }
+ if(y.acceptance.editorialComplete){
+  const overview=canonical.year3Overview,lessons=entries.map(e=>drafts.get(e.id))
+  assert(y.acceptance.fullTextComplete&&!y.pending.length)
+  assert.deepEqual(reviewed,span(y.scope))
+  assert.equal(y.version,y.offline.build)
+  assert.equal(y.sourceCommit,overview.at)
+  const commits=[...batches,...y.proofs]
+  let cursor=y.baseline
+  for(let i=0;i<commits.length;i++){
+   const next=commits.filter(b=>b.base===cursor)
+   assert.equal(next.length,1,'third-year commit chain')
+   assert.match(next[0].commit,/^[0-9a-f]{40}$/)
+   cursor=next[0].commit
+  }
+  assert.equal(cursor,y.sourceCommit)
+  assert.equal(new Set(commits.map(b=>b.commit)).size,commits.length)
+  assert.deepEqual(overview.connections,y.transitions)
+  assert.deepEqual(y.transitions.map(x=>x.to.day),reviewed.slice(1).filter(n=>days[n-2].book!==days[n-1].book))
+  for(const {from,to,reason} of y.transitions){
+   assert(reason&&from.day+1===to.day)
+   for(const x of [from,to]){
+    const r=entries[x.day-first]
+    assert(r.id===x.id&&r.book===x.book&&r.passage===x.passage)
+   }
+  }
+  assert.deepEqual(overview.topics,canonical.themes.map(t=>({
+   theme:t.theme,days:new Set(t.year3.flatMap(s=>s.evidence.map(e=>e.day))).size,batches:t.year3.length
+  })))
+  for(const t of y.deferred){
+   assert.equal(days[t.day-1].id,t.id)
+   if(t.day<=last)assert(t.result&&t.resolvedIn[0]<=t.day&&t.day<=t.resolvedIn[1])
+   else assert(overview.revisit.some(x=>x.id===t.id&&x.day===t.day&&x.check.includes(t.task)))
+  }
+  const refs=lessons.flatMap(x=>x.sources.map(s=>s[1]))
+  assert.equal(y.sources.references,refs.length)
+  assert.equal(y.sources.distinctTargets,new Set(refs).size)
+  assert.equal(y.sources.directCopies+y.sources.retry,y.sources.distinctTargets)
+  assert.equal(y.sources.retry,new Set(y.sources.externalUnavailable.map(x=>x.url)).size)
+  for(const {url,dayAndNote} of y.sources.externalUnavailable){
+   assert(dayAndNote.length)
+   for(const [day,pos] of dayAndNote)assert.equal(lessons[day-first].sources[pos-1][1],url)
+  }
+  assert.equal(y.translationGroups,batches.reduce((n,b)=>n+b.translationGroups,0))
+  assert.equal(y.phraseChecks,y.translationGroups*3)
+  assert.equal(y.wordGroups,lessons.reduce((n,l)=>n+l.words.length,0))
+  assert.equal(y.questions,lessons.reduce((n,l)=>n+l.questions.length,0))
+  for(const name of ['chromium320','chromium390','webkit320','webkit390']){
+   const v=y.mobile[name]
+   assert.deepEqual([v.days,v.overflow,v.threeVersionLinks,v.references,v.closedBibliography],[365,0,y.phraseChecks,refs.length,365])
+   assert.equal(v.screenChars.length,365)
+   assert(v.screenChars.every(([a,b])=>a>0&&b>=a))
+  }
+  assert.equal(lessons.at(-1).recap[0],y.yearEnd.recap)
+  assert.deepEqual(y.yearEnd.links,y.offline.reopenedRecapLinks)
+  assert.equal(y.offline.rewardCases.length,Object.values(y.offline.groups).reduce((n,x)=>n+x,0))
+  assert.equal(y.offline.guidePhotos.length,y.offline.groups.companion+y.offline.groups.item)
+  for(const file of [...lessons.map(l=>'study/'+l.image[0]),...y.offline.guidePhotos.map(a=>a[2])]){
+   assert(file.startsWith('study/')&&fs.statSync('docs/'+file).size>0,file)
+  }
+  console.log('第三年轉卷',y.transitions.length,'對讀入口',y.phraseChecks,'外站直取待驗',y.sources.retry)
+ }
  console.log('第三年全文登記',reviewed.length,'尚餘',y.pending.flatMap(span).length)
 }
 // Keep the year-two publication and its acceptance checks independent.
