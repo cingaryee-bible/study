@@ -645,6 +645,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ waxcat:{name:"路加的序言與兩個孩子",ids:[11077,11078,11079,11080,11081,11082]},
  unrollcat:{name:"五篇兩約之間歷史專題",ids:[11072,11073,11074,11075,11076]},
  cupcat:{name:"從呼求到大會中感謝",ids:[11062,11063,11064,11065,11066,11067,11068,11069,11070,11071]},
  heedcat:{name:"從你們卻說到彼此談論",ids:[21057,31057,31059,11061]},
@@ -2150,7 +2151,17 @@ registerStudyExtras([
   "暹羅貓的斗篷和卷上的花紋是插畫設計。圖中只有一卷，實際讀的兩段相隔很久，文字、場合和文書用途都不同。",
   [["中文標準譯本 · 拉 6","https://www.bible.com/zh-TW/bible/312/EZR.6.CSBT"],["和合本修訂版．神版 · 拉 6","https://www.bible.com/zh-TW/bible/2625/EZR.6.RCUV"],["新譯本 · 拉 6","https://www.bible.com/zh-TW/bible/40/EZR.6.CNV"],["中文標準譯本 · 路 4","https://www.bible.com/zh-TW/bible/312/LUK.4.CSBT"],["和合本修訂版．神版 · 路 4","https://www.bible.com/zh-TW/bible/2625/LUK.4.RCUV"],["新譯本 · 路 4","https://www.bible.com/zh-TW/bible/40/LUK.4.CNV"],["OSHB · 拉 6:1–3","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml"],["SBLGNT · MorphGNT · 路 4:16–21","https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"],["Thayer · πτύσσω","https://biblehub.com/greek/4428.htm"],["H. E. Ryle · 拉 6:2，尋獲卷軸","https://biblehub.com/commentaries/cambridge/ezra/6.htm"],["F. W. Farrar · 路 4:17–21，讀、交還和坐下","https://biblehub.com/commentaries/cambridge/luke/4.htm"],["The Met · 30.8.34","https://www.metmuseum.org/art/collection/search/544836"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.waxcat="肉桂色短毛貓穿淺藍束腰外袍，一爪托着木框小寫字板，另一爪拿起筆。"
+exhibits.lkWax=["luke-tablet.jpg","成對的木製寫字板｜科普特文化，約主後 500–700 年。看木框內凹下的深色部分。這件板在凹處填蠟，能用尖筆書寫。年代比路加所記的事晚數百年，不能當作撒迦利亞手上那塊。","The Met · 14.2.4a–d · Rogers Fund, 1914 · CC0","https://www.metmuseum.org/art/collection/search/473393"]
+registerStudyExtras([
+ ["waxcat","寫字板旅伴",[11080,11082],"lkWax","路加福音 1:59–64","LUK/1","早在第八天之前，誰聽過這兩個名字？",
+  "用手遮住寫字板那一句。大家原先打算給孩子起甚麼名字？母親怎樣說？揭開手，再讀父親寫的話。",
+  "撒迦利亞拿來一塊 πινακίδιον（pinakidion），「小寫字板」。親友想知道他要怎樣給孩子起名。他寫的卻是「他的名字是約翰」。翻到下一章，也是到第八天，眾人給孩子起名叫耶穌。這一次，路加特別回頭告訴大家，名字是何時起的。",
+  "重讀 1:13 和 1:31。兩個關於名字的吩咐，各是誰先聽見的？故事來到第八天，以前聽見的話如何在家中實現？",
+  "旅伴拿着一塊深色板面的小板。這種書寫方法有古物可參考，經文沒有注明板的材質，也沒有說撒迦利亞當時寫哪一種文字。",
+  [["中文標準譯本 · 路 1","https://www.bible.com/zh-TW/bible/312/LUK.1.CSBT"],["和合本修訂版．神版 · 路 1","https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV"],["新譯本 · 路 1","https://www.bible.com/zh-TW/bible/40/LUK.1.CNV"],["中文標準譯本 · 路 2","https://www.bible.com/zh-TW/bible/312/LUK.2.CSBT"],["和合本修訂版．神版 · 路 2","https://www.bible.com/zh-TW/bible/2625/LUK.2.RCUV"],["新譯本 · 路 2","https://www.bible.com/zh-TW/bible/40/LUK.2.CNV"],["SBLGNT · MorphGNT · 路 1:59–64、2:21","https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"],["Thayer · πινακίδιον","https://biblehub.com/greek/4093.htm"],["F. W. Farrar · 路 1:63，板上的名字","https://biblehub.com/commentaries/cambridge/luke/1.htm"],["F. W. Farrar · 路 2:21，命名","https://biblehub.com/commentaries/cambridge/luke/2.htm"],["The Met · 14.2.4a–d","https://www.metmuseum.org/art/collection/search/473393"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2234,6 +2245,7 @@ function knowledge(i,j=0,present=modal){
   heedcat:["瑪拉基書 3:16–17","MAL/3"],
   cupcat:["詩篇 116:13–18","PSA/116"],
   unrollcat:["路加福音 4:16–21","LUK/4"],
+  waxcat:["路加福音 2:21","LUK/2"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2327,6 +2339,7 @@ function trailCompanion(l){
  if(companionUnits.heedcat.ids.includes(l.id)&&got(companionIds.heedcat))return companionIds.heedcat
  if(companionUnits.cupcat.ids.includes(l.id)&&got(companionIds.cupcat))return companionIds.cupcat
  if(companionUnits.unrollcat.ids.includes(l.id)&&got(companionIds.unrollcat))return companionIds.unrollcat
+ if(companionUnits.waxcat.ids.includes(l.id)&&got(companionIds.waxcat))return companionIds.waxcat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
