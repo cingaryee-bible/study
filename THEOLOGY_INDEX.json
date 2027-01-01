@@ -288907,6 +288907,486 @@
       "meditation": "水壺旁的輪值。",
       "faith": "不把定額直接移植。",
       "range": "10"
+    },
+    "11048": {
+      "id": 11048,
+      "book": "尼希米記",
+      "day": 1049,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "לָשֶׁבֶת",
+          "lāšeḇeṯ",
+          "居住",
+          "尼 11:1、2",
+          "這個動詞也可以指坐下。在這兩句裏，它後面都接耶路撒冷，說的是安家。第一句說抽籤的目的，第二句說甘心的人願意做甚麼。兩次都是要住下來。[2][4][6]"
+        ],
+        [
+          "הַמִּתְנַדְּבִים",
+          "hammiṯnaddəḇîm",
+          "自願的人",
+          "尼 11:2",
+          "複數分詞指自己願意出來的人。百姓為他們祝福，讀到這裏才知道第 1 節那個「住」字可以是一份甘心給出的禮物。[1][2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 11",
+          "https://www.bible.com/zh-TW/bible/312/NEH.11.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 11",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.11.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 11",
+          "https://www.bible.com/zh-TW/bible/40/NEH.11.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 11，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 11:1–24，抽籤、甘心及殿外事務",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/11.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ישׁב，居住（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3427.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נדב，甘心自願（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5068.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜尼 7:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 10:37–39",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Village de Siloam, Vue générale，2005.100.373.37，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/286937",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 286937，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/286937",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "11:1",
+          "question": "留下多少人？",
+          "phrases": [
+            "餘下的**九人**",
+            "另外**九人**",
+            "餘下的**十分之九**"
+          ],
+          "explanation": "原文先從十人中取一，接着說其餘九份。新譯本把兩邊都換成分數，另外兩譯讓人想像十個人當中有一個要離開原來的地方。[1][2][3][4]"
+        },
+        {
+          "ref": "11:2",
+          "question": "甚麼人得到祝福？",
+          "phrases": [
+            "**甘願奉獻自己**住在耶路撒冷的人",
+            "**甘心樂意**住在耶路撒冷的",
+            "**自願**住在耶路撒冷的人"
+          ],
+          "explanation": "標準譯本寫出「自己」，凸顯這一次人所獻上的，正是親身搬過去住。和修和新譯本都強調出於本人意願。[1][2][3][4][7]"
+        }
+      ],
+      "passage": "尼希米記 11",
+      "focus": [
+        "11:1",
+        "11:2"
+      ],
+      "images": [
+        [
+          "nehemiah-1049-286937.jpg",
+          "山坡上有高低錯落的石屋，房子上方橫過一層層田埂，坡頂有樹。",
+          "奧古斯特・薩爾茲曼攝《耶路撒冷，西羅亞村全景》｜1854 年",
+          "The Met · 2005.100.373.37 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/286937",
+          "先找房屋，再找房屋旁邊的田地。讀第 25 節的「村莊和所屬的田地」，可以想像住處和生計的關係。照片攝於十九世紀，不能用來判定尼希米時代各村的位置。[10][11][12]"
+        ]
+      ],
+      "devotionalLength": 271,
+      "themes": [
+        "安居與供應"
+      ],
+      "history": [
+        "各城地業"
+      ],
+      "arguments": [
+        "十分之一和留下的九人"
+      ],
+      "connections": [
+        "尼 7",
+        "尼 10"
+      ],
+      "debates": [
+        "志願與抽籤關係"
+      ],
+      "applications": [
+        "問候搬家者"
+      ],
+      "studyFocus": "殿外服事。",
+      "meditation": "住下後的需要。",
+      "faith": "不以移居為唯一付出。",
+      "range": "11"
+    },
+    "11049": {
+      "id": 11049,
+      "book": "尼希米記",
+      "day": 1050,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שְׁתֵּי תוֹדֹת גְּדוֹלֹת",
+          "šətê ṯôḏōṯ gəḏōlōṯ",
+          "兩大隊稱謝的人",
+          "尼 12:31",
+          "中間的名詞常指稱謝，在這裏以複數出現，還可數作兩隊。接下去他們可以沿着城牆走，也能站在殿裏，於是知道這裏指獻上感謝的人。[2][4][6]"
+        ],
+        [
+          "שִׂמְּחָם",
+          "śimməḥām",
+          "祂使他們歡喜",
+          "尼 12:43",
+          "動詞字尾指「他們」，主語是神。這一節以同一字根寫歡樂，先說眾人歡樂，再說神使他們大大歡樂。接下來婦女和孩子也一起歡樂，最後這份歡樂成了遠處也聽得見的聲音。[1][2][4][7][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 12",
+          "https://www.bible.com/zh-TW/bible/312/NEH.12.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 12",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.12.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 12",
+          "https://www.bible.com/zh-TW/bible/40/NEH.12.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 12，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 12:1–47，祭司世次、兩隊路線與奉獻",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/12.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תודה，稱謝的隊伍（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/8426.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׂמח，歡喜、使人歡喜（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/8055.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׂמחה，喜樂（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/8057.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜尼 10:37–39",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 147:12–14",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.147.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 4:3",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Pair of bronze cymbals，13.225.5a, b，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/248755",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 248755，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/248755",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "12:31",
+          "question": "跟着第一隊，先向哪裏走？",
+          "phrases": [
+            "向**右邊**，往糞場門行進",
+            "往**右邊**的糞廠門行進",
+            "在城牆**右邊**，向著糞門前進"
+          ],
+          "explanation": "城門的中文名字稍有不同，方向都是右方。讀到下一隊出發的時候，還會不會用同樣明確的方向詞？[1][2][3][4]"
+        },
+        {
+          "ref": "12:38",
+          "question": "第二隊怎樣走？",
+          "phrases": [
+            "往**相反的方向**走",
+            "往**反方向**而行",
+            "往**左邊**行"
+          ],
+          "explanation": "對着第 31 節的右邊，很容易想到左邊。希伯來文這裏的用字罕見，有學者提出補一個子音就可讀成「向左」。保留「反方向」仍可以順着兩路的城門，追到他們一同站在殿裏。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "尼希米記 12",
+      "focus": [
+        "12:31",
+        "12:38"
+      ],
+      "images": [
+        [
+          "nehemiah-1050-248755.jpg",
+          "一面青綠色圓鈸，有略為突起的中心和寬邊，表面可見銅鏽。",
+          "一對青銅鈸中的一面｜希臘伯羅奔尼撒，約主前五至四世紀",
+          "The Met · 13.225.5a, b · Rogers Fund, 1913 · CC0",
+          "https://www.metmuseum.org/art/collection/search/248755",
+          "看鈸的形狀，想想兩面互相碰擊時，怎樣在許多人的歌聲中聽得見。這是同一時期另一地區的樂器，只供比較，並非猶大人奉獻城牆所用的鈸。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 269,
+      "themes": [
+        "神使眾人歡樂"
+      ],
+      "history": [
+        "城牆行列和班次"
+      ],
+      "arguments": [
+        "由當日到每日"
+      ],
+      "connections": [
+        "尼 4",
+        "尼 10",
+        "詩 147"
+      ],
+      "debates": [
+        "第二隊方向異讀"
+      ],
+      "applications": [
+        "了解經常支援"
+      ],
+      "studyFocus": "城外歌者的生活。",
+      "meditation": "聚會後的明天。",
+      "faith": "不定位隊伍精確起點。",
+      "range": "12"
+    },
+    "11050": {
+      "id": 11050,
+      "book": "尼希米記",
+      "day": 1051,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "נֶעֱזַב",
+          "neʿĕzaḇ",
+          "被撇下了",
+          "尼 13:11",
+          "這是被動式，主語是神的殿。第 10 章最後一句的動詞是「我們不撇下」。當初用印的人如今站在官長面前，問那件大家承諾不會發生的事，怎樣發生了。[1][2][4][6][8]"
+        ],
+        [
+          "זָכְרָה לִּי",
+          "zāḵərâ lî",
+          "求祢記念我",
+          "尼 13:31",
+          "加長的命令式，向神懇求，後面是「為我」。第 29 節換成「為他們」，求神記得那些人怎樣玷污祭司的職分。最後一節又轉回自己，還加上「施恩」的方向。[2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 13",
+          "https://www.bible.com/zh-TW/bible/312/NEH.13.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 13",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.13.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 13",
+          "https://www.bible.com/zh-TW/bible/40/NEH.13.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 13，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 13:1–31，時間、庫房、守門及拔去毛髮",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/13.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עזב，撇下（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5800.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，זכר，記念（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2142.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜尼 10:1、28–39",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 23:3–6",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王上 11:1–8",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.11.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Eve Levavi Feinstein｜The Making of the Biblical Prohibition of Intermarriage，TheTorah，尼希米引用和應用律法",
+          "https://www.thetorah.com/article/the-making-of-the-biblical-prohibition-of-intermarriage",
+          "研究資料"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מרט，拔去毛髮（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/4803.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜拉 9:1–4",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 1:5–11",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜珥 1:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jar handle with seal impression，34.126.65，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/323175",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 323175，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/323175",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "13:11",
+          "question": "官長聽見怎樣的責問？",
+          "phrases": [
+            "神的殿**被撇棄**",
+            "**你們**為何不顧",
+            "為甚麼**疏忽供應**"
+          ],
+          "explanation": "標準譯本保留被動句，和修把受責問的官長放進句中，新譯本指出具體的失職。把各譯本的話跟第 10 章末句對讀，哪一對字最使你難忘？[1][2][3][8]"
+        },
+        {
+          "ref": "13:25",
+          "question": "拔掉甚麼？",
+          "phrases": [
+            "拔掉他們的**鬍鬚**",
+            "拔下他們的**鬍鬚**",
+            "拔下他們的**頭髮**"
+          ],
+          "explanation": "這個動詞有拔去毛髮的意思，字尾只指「他們」，沒有點明身體部位。《以斯拉記》則把頭髮和鬍鬚都列了出來。更大的分別是，兩次被拔的是誰的毛髮？[1][2][3][4][12][13]"
+        }
+      ],
+      "passage": "尼希米記 13",
+      "focus": [
+        "13:11",
+        "13:25"
+      ],
+      "images": [
+        [
+          "nehemiah-1051-323175.jpg",
+          "一段紅褐色陶罐把手，近罐身的位置有矩形印記，外邊已經斷裂。",
+          "帶印痕的陶罐把手｜鐵器時代，約主前八世紀末至七世紀",
+          "The Met · 34.126.65 · Gift of Harris D. and H. Dunscombe Colt, 1934 · CC0",
+          "https://www.metmuseum.org/art/collection/search/323175",
+          "從一小段把手，想想收存和分派物資需要多少人經手。這片較早的陶器不能告訴我們罐內裝過甚麼，也非尼希米管理庫房的證物。[16][17][18]"
+        ]
+      ],
+      "devotionalLength": 263,
+      "themes": [
+        "記念與施恩"
+      ],
+      "history": [
+        "庫房、城門和外族婚姻"
+      ],
+      "arguments": [
+        "逆讀三項承諾"
+      ],
+      "connections": [
+        "拉 9",
+        "王上 11",
+        "珥 1"
+      ],
+      "debates": [
+        "供應中斷及 25 節的暴力"
+      ],
+      "applications": [
+        "向受傷者道歉"
+      ],
+      "studyFocus": "集體承諾和個人責問。",
+      "meditation": "事後再禱告。",
+      "faith": "神的命令和省長的作法有別。",
+      "range": "13"
     }
   },
   "canonical": {
