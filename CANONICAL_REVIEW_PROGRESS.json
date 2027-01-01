@@ -3,10 +3,10 @@
   "branch": "editorial-review",
   "scope": [
     1,
-    730
+    1095
   ],
-  "source": "52b055a551a5775ef8292ae32e0def5c2432b7d0",
-  "readerBaseline": "eacd4373f522e27c515dd742ba9652c952f9eb90",
+  "source": "9fc1de3b1b66ee269ec12e50e3becf0c88308c70",
+  "readerBaseline": "841d627421fd4e5e6b2cd75a238d91774e14f85e",
   "sourceLogs": [
     "AGENTS.md",
     "EDITORIAL_STANDARD.md",
@@ -14,9 +14,12 @@
     "REVIEW_LOG.md",
     "BOOK_REVIEW_PROGRESS.json",
     "BOOK_REVIEW_LOG.md",
-    "THEOLOGY_INDEX.json"
+    "THEOLOGY_INDEX.json",
+    "STYLE_GUIDE.md",
+    "NEW_WRITING.md",
+    "review/Original-Reading-1-962.md"
   ],
-  "status": "year_2_published_verified_external_checks_open",
+  "status": "year_3_in_progress",
   "fullTextRead": [
     [
       1,
@@ -25,6 +28,10 @@
     [
       366,
       730
+    ],
+    [
+      731,
+      738
     ]
   ],
   "revised": [
@@ -35,11 +42,31 @@
     [
       366,
       730
+    ],
+    [
+      731,
+      738
     ]
   ],
-  "pendingFullText": [],
-  "next": null,
-  "queue": [],
+  "pendingFullText": [
+    [
+      739,
+      1095
+    ]
+  ],
+  "next": {
+    "day": 739,
+    "id": 10725,
+    "book": "約拿書",
+    "kind": "書卷導論",
+    "name": "約拿書導論"
+  },
+  "queue": [
+    [
+      739,
+      1095
+    ]
+  ],
   "batches": [
     {
       "range": [
@@ -23387,35 +23414,331 @@
         ]
       },
       "commit": "22eea588a3f919b8c07f84e3663dd142e2f0e826"
+    },
+    {
+      "range": [
+        731,
+        738
+      ],
+      "date": "2027-01-01",
+      "theme": "從求告埃及到帶着言語歸回",
+      "base": "9fc1de3b1b66ee269ec12e50e3becf0c88308c70",
+      "build": "e33d696d7f7a36a7",
+      "entries": [
+        {
+          "edited": true,
+          "day": 731,
+          "id": 10717,
+          "book": "何西阿書",
+          "range": "7",
+          "passage": "何西阿書 7",
+          "revision": 6,
+          "fingerprint": "95004b3cb63aa72c97e28454c00902c29d64ba3a6f87a9a077ed00b0bed48d87",
+          "minutes": 27,
+          "focus": "呼求與歸向",
+          "reading": "由吞人到力量被吞；7、11、14 節否定、換對象與心的方向。",
+          "observation": "爐、心、餅的主語有別。",
+          "meditation": "7、9、11 節的損失和求助；不用回讀何 6。",
+          "religion": "巴力屬異讀，餅焦是想像，埃及模型不指認爐型。",
+          "comparison": [
+            "7:7",
+            "7:9",
+            "7:14"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 262,
+          "example": "社區資助附帶的決定權",
+          "response": "列出得益與代價，保留求援空間。",
+          "open": [
+            "館藏目錄原頁直連待複驗，已核館方物件資料及原圖。學術來源逐項覆驗仍有保留，見第三年首批。"
+          ],
+          "acceptedBuild": "e33d696d7f7a36a7",
+          "screenChars": [
+            3643,
+            3643
+          ]
+        },
+        {
+          "edited": true,
+          "day": 732,
+          "id": 10718,
+          "book": "何西阿書",
+          "range": "8",
+          "passage": "何西阿書 8",
+          "revision": 5,
+          "fingerprint": "f1f3901f04ab8cba9799d0124c8092b214bfc71b59e3e4f78e9cc55454201a48",
+          "minutes": 26,
+          "focus": "增添的祭壇，陌生的教導",
+          "reading": "11、12 節的 לוֹ 都指以法蓮，誰在吃祭肉使兩種祭壇讀法均可驗。",
+          "observation": "認識與不知道、造像與造人的主。",
+          "meditation": "6、14 及 11–13 節問忘記和陌生，兩題可獨答。",
+          "religion": "以色列人所拜的牛犢和埃及公牛分開。",
+          "comparison": [
+            "8:4",
+            "8:11",
+            "8:12"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 272,
+          "example": "聚餐後還有誰未吃飯",
+          "response": "代做一件收拾工作。",
+          "open": [
+            "館藏目錄原頁直連待複驗，已核館方物件資料及原圖。學術來源逐項覆驗仍有保留，見第三年首批。"
+          ],
+          "acceptedBuild": "e33d696d7f7a36a7",
+          "screenChars": [
+            3448,
+            3448
+          ]
+        },
+        {
+          "edited": true,
+          "day": 733,
+          "id": 10719,
+          "book": "何西阿書",
+          "range": "9",
+          "passage": "何西阿書 9",
+          "revision": 7,
+          "fingerprint": "938cd6ef41bd7b24af0d9e7014a2f0a7f70f230cd4b44c05233b2ae7be4ce01c",
+          "minutes": 27,
+          "focus": "問到一半的禱告",
+          "reading": "9:14 在失子和逐出之間；反證為免孩子遭殺的解釋，未代先知補心理。",
+          "observation": "兩個問句分向百姓與上主，和修末句換動詞。",
+          "meditation": "4–5、13–16 可就當日困難回應或安靜。",
+          "religion": "巴力‧毗珥有信仰歸屬；不重建禾場儀式。",
+          "comparison": [
+            "9:8",
+            "9:13",
+            "9:14"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 264,
+          "example": "失落與哀傷",
+          "response": "留安靜空間，不據遭遇定罪。",
+          "open": [
+            "館藏目錄原頁直連待複驗，已核館方物件資料及原圖。學術來源逐項覆驗仍有保留，見第三年首批。"
+          ],
+          "acceptedBuild": "e33d696d7f7a36a7",
+          "screenChars": [
+            3550,
+            3550
+          ]
+        },
+        {
+          "edited": true,
+          "day": 734,
+          "id": 10720,
+          "book": "何西阿書",
+          "range": "10",
+          "passage": "何西阿書 10",
+          "revision": 6,
+          "fingerprint": "ae32a57ba2c3cfcdeff205dc988231db87b24da4836d751c678c10585c6d1acf",
+          "minutes": 27,
+          "focus": "假誓也有收成",
+          "reading": "10:12 吩咐與 13 節既成事實對讀；等雨與即刻守信。",
+          "observation": "葡萄、苦菜、荊棘和逆序耕作。",
+          "meditation": "1、8、12–13 從結果看承諾，無須另讀摩 6。",
+          "religion": "以法蓮敬拜的場所與埃及鉤犁用途分開。",
+          "comparison": [
+            "10:4",
+            "10:7",
+            "10:12",
+            "10:13"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 259,
+          "example": "歸還工具",
+          "response": "給履約留下時間。",
+          "open": [
+            "館藏目錄原頁直連待複驗，已核館方物件資料及原圖。學術來源逐項覆驗仍有保留，見第三年首批。"
+          ],
+          "acceptedBuild": "e33d696d7f7a36a7",
+          "screenChars": [
+            3603,
+            3603
+          ]
+        },
+        {
+          "edited": true,
+          "day": 735,
+          "id": 10721,
+          "book": "何西阿書",
+          "range": "11",
+          "passage": "何西阿書 11",
+          "revision": 8,
+          "fingerprint": "95035ed08372c2d14d12ad24db227b17df6b3ecce738b019b90ad79339174ec9",
+          "minutes": 26,
+          "focus": "兒子走遠，聖者呼喚",
+          "reading": "11:8–9 聖者不捨和 6 節城遭刀劍並存，馬太另收合。",
+          "observation": "回望照顧和兩次呼喚的方向。",
+          "meditation": "1–4、8–10 的醫治與獅吼足以回答；尊重複雜回憶。",
+          "religion": "向諸巴力獻祭者有明確歸屬；拿娥米版畫只比姿勢。",
+          "comparison": [
+            "11:2",
+            "11:4",
+            "11:5",
+            "11:8",
+            "11:12"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 275,
+          "example": "學會繫鞋帶、捧湯",
+          "response": "以日常動作感恩，也可只讀一問。",
+          "open": [
+            "館藏目錄原頁直連待複驗，已核館方物件資料及原圖。學術來源逐項覆驗仍有保留，見第三年首批。"
+          ],
+          "acceptedBuild": "e33d696d7f7a36a7",
+          "screenChars": [
+            3949,
+            4292
+          ]
+        },
+        {
+          "edited": true,
+          "day": 736,
+          "id": 10722,
+          "book": "何西阿書",
+          "range": "12",
+          "passage": "何西阿書 12",
+          "revision": 5,
+          "fingerprint": "99f416382e9cebd8e67dffc3c013fbea24e76f8e5370f104c70810c017af667a",
+          "minutes": 26,
+          "focus": "誰守住誰",
+          "reading": "12:6、12、13 的守由交易延至蒙看顧；伯特利重讀與譯本歧異分層。",
+          "observation": "以色列一名從祖先到群體，主動轉被動。",
+          "meditation": "天平與勞碌、看守與蒙看顧；創 32 可跳過。",
+          "religion": "獻牛及向牛獻祭分辨；德本不換算。",
+          "comparison": [
+            "12:4",
+            "12:7",
+            "12:11",
+            "12:13"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 273,
+          "example": "署名和新增工序",
+          "response": "按實際工夫核對酬勞。",
+          "open": [
+            "館藏目錄原頁直連待複驗，已核館方物件資料及原圖。學術來源逐項覆驗仍有保留，見第三年首批。"
+          ],
+          "acceptedBuild": "e33d696d7f7a36a7",
+          "screenChars": [
+            3988,
+            4222
+          ]
+        },
+        {
+          "edited": true,
+          "day": 737,
+          "id": 10723,
+          "book": "何西阿書",
+          "range": "13",
+          "passage": "何西阿書 13",
+          "revision": 6,
+          "fingerprint": "0d043b198f413a6123311921db42ec55e63a734cf48b36df00e067e0e6f2293c",
+          "minutes": 27,
+          "focus": "召來死亡或向死亡挑戰",
+          "reading": "13:10、14 兩問依末行及 15–16 權衡。保留宣告讀法；保羅另讀。",
+          "observation": "從飽足、遺忘到王和死亡的位置。",
+          "meditation": "第 4–6、10、14–16 節可由城內家庭發出哀求。",
+          "religion": "巴力及人祭異解；亞述浮雕不是被問的以色列王。",
+          "comparison": [
+            "13:5",
+            "13:9",
+            "13:14"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 266,
+          "example": "飽足後的一杯水",
+          "response": "為戰火中的家庭代求。",
+          "open": [
+            "館藏目錄原頁直連待複驗，已核館方物件資料及原圖。學術來源逐項覆驗仍有保留，見第三年首批。"
+          ],
+          "acceptedBuild": "e33d696d7f7a36a7",
+          "screenChars": [
+            3902,
+            4306
+          ]
+        },
+        {
+          "edited": true,
+          "day": 738,
+          "id": 10724,
+          "book": "何西阿書",
+          "range": "14",
+          "passage": "何西阿書 14",
+          "revision": 6,
+          "fingerprint": "e77e5eaf08e693d08555c90407ae72700ffe0597012c0674eb00eeec4f5271d3",
+          "minutes": 24,
+          "focus": "跌倒後帶甚麼回來",
+          "reading": "14:1、9 同一動詞夾住人帶來的話和上主甘心的愛，並接尼尼微。",
+          "observation": "分出請求、承諾、神的回答。",
+          "meditation": "第 2–4 節孤兒及 5–9 節的生長與行走。",
+          "religion": "明指人手造像；玻璃瓶不證明本章有石榴。",
+          "comparison": [
+            "14:2",
+            "14:2",
+            "14:4",
+            "14:8",
+            "14:9"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 276,
+          "example": "盆栽未發新葉",
+          "response": "把一句歸回的話化為今日一步。",
+          "open": [
+            "館藏目錄原頁直連待複驗，已核館方物件資料及原圖。學術來源逐項覆驗仍有保留，見第三年首批。"
+          ],
+          "acceptedBuild": "e33d696d7f7a36a7",
+          "screenChars": [
+            4199,
+            4509
+          ]
+        }
+      ],
+      "translationGroups": 30,
+      "phraseChecks": 90,
+      "sourceCount": 114,
+      "checks": "八篇均通讀，對照何 7–14 三譯 90 段、OSHB 16 詞條及所涉希臘文本。外連直取 Tully 回應 403，另開正文核對。八個 The Met 目錄頁回應 429，館方物件資料及圖片可取，目錄直連仍待覆驗。未把取得頁面當作每條註釋均已證實。Chromium 和 WebKit 320 最大字與 390 預設字，收展、註號、原圖快取放大返回、前後日、目錄與導論通過。Chromium 390 下載何西阿後斷網重讀，測試筆記、禱告、書籤和跨年補領保留。46 個程式測試通過。",
+      "mobile": {
+        "chromium320": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 90,
+          "references": 114
+        },
+        "chromium390": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 90,
+          "references": 114
+        },
+        "webkit320": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 90,
+          "references": 114
+        },
+        "webkit390": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 90,
+          "references": 114
+        }
+      }
     }
   ],
   "acceptance": {
     "annualComplete": false,
-    "editorialComplete": true,
-    "fullTextComplete": true,
-    "published": true,
-    "liveChecked": true,
+    "editorialComplete": false,
+    "fullTextComplete": false,
+    "published": false,
+    "liveChecked": false,
     "open": [
-      "詩篇 466–476、523–533、666–675。32 圖原址另取可解碼，瀏覽器原生連線仍有空回應或 TLS 問題，保留第一輪 website partial。",
-      "外部來源直連覆驗清單見 year2.sources。未視為全部失效。",
-      "實機閱讀計時未執行。",
-      "第三年自 731 重讀，四年全部完成後另作 1460 日最終總審。"
-    ],
-    "readWidth": [
-      320,
-      390
-    ],
-    "releaseCandidate": "4683e047f21e0667",
-    "tests": "release、review、canonical 及 16 個測試檔。兩個引擎逐批驗收後，候選版再驗 365 日兩個視窗的收展、字體、前後日、註號及 4224 個對讀入口。",
-    "offline": "隔離 Chromium，從 91c3c67700ac430f 建立手帳並下載全部 30 組。實際更新到 4683e047f21e0667，再停用本機伺服器重開，核 758 篇載入、第二年 365 個修訂號、30 組下載、完成記錄、收藏及原有禱告。另逐頁開 366、429、466、523、668、699、730、731。站外經文與圖源需連線。",
-    "publication": {
-      "date": "2026-12-30",
-      "main": "c94b9a2220b38babd9c20212f3183df58aa5fe9f",
-      "editorial": "314b98531401e2b3840ab3e90e5da04d85f18518",
-      "build": "4683e047f21e0667",
-      "site": "https://study.cingaryee.com/",
-      "check": "GitHub Pages 部署成功。正式站版號相符，24 個變動檔案逐位元組比對通過。17 個書卷檔中第 366–730 日共 365 篇，核對第 730 日年度回顧。"
-    }
+      "未逐批讀畢前不作年度結論。各批來源保留項分列。",
+      "模擬視窗及估讀時長，未實機試讀或真人計時。",
+      "第四年實稿及 1,460 日最終總審另立。"
+    ]
   },
   "finalReview": {
     "requiredAfterDay": 1460,
@@ -29354,5 +29677,2316 @@
         "check": "GitHub Pages 部署成功。正式站版號相符，24 個變動檔案逐位元組比對通過。17 個書卷檔中第 366–730 日共 365 篇，核對第 730 日年度回顧。"
       }
     }
+  },
+  "afterYear2": {
+    "annualBase": "314b98531401e2b3840ab3e90e5da04d85f18518",
+    "comparedAt": "9fc1de3b1b66ee269ec12e50e3becf0c88308c70",
+    "reason": "年度原紀錄及指紋照存。逐 ID 比對兩個版本後，另鎖定原文細讀專項所改欄位及現稿指紋。這是版本核對，沒有重發前兩年審稿結論。",
+    "log": "review/Original-Reading-1-962.md",
+    "changes": [
+      {
+        "day": 5,
+        "id": 5,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "e5a66b3af0470c3a5355f719d350a01796345e4fffd55ef2749f2c7765e3b2de"
+      },
+      {
+        "day": 6,
+        "id": 6,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "713c2cab4e2c4291090a92b311f708c12ebd567ef6af3ab51390e0968d850e3f"
+      },
+      {
+        "day": 7,
+        "id": 7,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "f59c2a8339b1b48fc24a798ab24bc90fb84407e92651b94db9636b7381aded43"
+      },
+      {
+        "day": 9,
+        "id": 9,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "f4ff7041e388e36c9a28a77bd0d5ba7ffcd0982785a7b9fedd60534dde8cc214"
+      },
+      {
+        "day": 10,
+        "id": 10,
+        "fields": [
+          "sources",
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "b0b69a938e885efbc2f5e9e1cc01cff1c8866b8baafb3b2de42c782387d15242"
+      },
+      {
+        "day": 11,
+        "id": 11,
+        "fields": [
+          "compareGroups",
+          "sources",
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "9195ee1b97c9018353d18561c86113e5cc87991ff4fdd011063aef8223f7078f"
+      },
+      {
+        "day": 12,
+        "id": 12,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5ccc13906ef6e8403522c5d66c04e4d42ade70bf02dd86c91004f7617851a643"
+      },
+      {
+        "day": 14,
+        "id": 14,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d8948589d59b734b66a2ff8765b328c0067855dc087c8ff64648aa28c5eda53a"
+      },
+      {
+        "day": 16,
+        "id": 16,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "2f9a15df332a14e9db6db43f93a8f5877f15be359e3bd63b3c30d29328991f72"
+      },
+      {
+        "day": 17,
+        "id": 17,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "49234e5fefa81d47c4cd6524abe8cdf37bef4923a75532accba47b690265d778"
+      },
+      {
+        "day": 19,
+        "id": 19,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "64c16d9f187363598f8412dfcee65389680e4471b88385d5b44c96dd01fc8d73"
+      },
+      {
+        "day": 20,
+        "id": 20,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "41a81267b0323647dc2c6319372f618a17d7e02703461afcc7a2a3e878029d18"
+      },
+      {
+        "day": 21,
+        "id": 21,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7aefb69c779e4d6467749db7a92f9bbb3075d55d1635831c067b592c6a3bc221"
+      },
+      {
+        "day": 22,
+        "id": 22,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "c3ee293020bf236a1f45d65bbdfea5409891d33cd5cf62ccf49512eb68edc0c9"
+      },
+      {
+        "day": 25,
+        "id": 25,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "0f7bc612ea9cb71b4e56edff3a7bbc0ab75387aeaec4e75404ae599e24ae62ee"
+      },
+      {
+        "day": 29,
+        "id": 10029,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "e61a559fc50b5dd5bdcb1351f691cb9ee77daa600127becd6dbd1c256ce57181"
+      },
+      {
+        "day": 30,
+        "id": 10030,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "b63c5a2d6a662c3cb32ac018aae6adda3be8eb0ecf4ca11085c36b74572b2220"
+      },
+      {
+        "day": 35,
+        "id": 10035,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "f3e7fbf62550a40d238a2852477c648d27e1fada62db9cb810f664b1ba5f7dbf"
+      },
+      {
+        "day": 36,
+        "id": 10036,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "fd345c7a360acd6549c92df575c3cf85e0dd4b69c8b05fa890325efbe8de2cc1"
+      },
+      {
+        "day": 39,
+        "id": 10039,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "4876d2dce338ef63c583a43735766c82041a8d4697347e65ce8883daacf99994"
+      },
+      {
+        "day": 40,
+        "id": 10040,
+        "fields": [
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "363df6b56e7fb7b742443e5d746ab6721bdf6c454279a05456b8de3382476c57"
+      },
+      {
+        "day": 41,
+        "id": 10041,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "c60cd0f7813ad0a69a7ae1beeba9b16b52c3543c88a97cc4fc3a88255ee446dc"
+      },
+      {
+        "day": 46,
+        "id": 10046,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a963a490977f8648de8ded8d0c009d23955972eac41b7129271d56c0f03b0a98"
+      },
+      {
+        "day": 47,
+        "id": 10047,
+        "fields": [
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "9f6062910c7c76fa4d3b4ce3309df0c4092dbfa802a03f7623d14ca03c8cf852"
+      },
+      {
+        "day": 52,
+        "id": 32,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "2fb7a60bd822b01d7dfa63d8348174e43faa1926b197e380a1c4477097021eca"
+      },
+      {
+        "day": 53,
+        "id": 33,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "50a34d092995175a5a7e0208a1119df8b994ff1ee4c8c7264f7d0dfad3d63a4e"
+      },
+      {
+        "day": 57,
+        "id": 37,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "4a4053c7bc6d7246e34c284828392857b0d759c0f62737f91ca42a1352ce9233"
+      },
+      {
+        "day": 58,
+        "id": 38,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5452f19a849dc4e35d1f28183827f3a3e4881f3ebfde70889e19faf72af635c9"
+      },
+      {
+        "day": 59,
+        "id": 39,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "e6ebeea3984c7997891e376cb30c1a162609926dddd3f3fb7c139a3475e68f9e"
+      },
+      {
+        "day": 60,
+        "id": 40,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7af5062e6f3667f1808d394caba1de2f41cfad48b0c0ba3e73e254acf3fb6181"
+      },
+      {
+        "day": 61,
+        "id": 41,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "f4b7f369018b5e953755d63f3a2d2d8efe680a24f662c4e1a03c3f8bb24b15e4"
+      },
+      {
+        "day": 63,
+        "id": 43,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "6f700ee57b406ab33e7dbaecbfeb0410d73706be9952fc0ed62b65bff2bdad9b"
+      },
+      {
+        "day": 64,
+        "id": 44,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "42ea271404d58920385d4f59ddc42ca7002a41ff83450c785253db0da04edbd9"
+      },
+      {
+        "day": 69,
+        "id": 49,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "38f812b6603a6e0ae79bc764515ed89edde9e2fd67329e70069ca363d053e6ef"
+      },
+      {
+        "day": 70,
+        "id": 50,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "1fa321da0234bcd1c921914061c4d6c23a42c7c730db0edee74401cef48680c4"
+      },
+      {
+        "day": 74,
+        "id": 10073,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "c77364e0e281f3bff95ff35575dbf17caa10ca95b08933b8d4b2ffc3df7464c2"
+      },
+      {
+        "day": 75,
+        "id": 10074,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "b371994f52e9634ca31697bb9b430193c238f5eb6abe459108704abe6b3c1858"
+      },
+      {
+        "day": 78,
+        "id": 10077,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "6885c4c33afc97aee0b155a5ec5e1495e881b5d49a9f55242249dd0917afb103"
+      },
+      {
+        "day": 83,
+        "id": 10082,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7075cf268402a5cf79b5a6cb00febcfd01f416d6c33501548f1e32906e0dcff0"
+      },
+      {
+        "day": 85,
+        "id": 10084,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "bf5244a358bf10c1eea3c2271cc51958a453065e60a5fc57053c80abc115658e"
+      },
+      {
+        "day": 86,
+        "id": 10085,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "c42aa89132f60ba39a8cec4c04b9bbae12674568ce2c7c4046193c0af893404b"
+      },
+      {
+        "day": 89,
+        "id": 10088,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "8834c4b3d8f7e20ccf047ba91f9814759093a8cd6da1478fa6568c8d0886b616"
+      },
+      {
+        "day": 92,
+        "id": 10091,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "15988c2f8f26ac0fd6a5d03723e9c472865c3c1f7288999ed99dd760e22ff2ed"
+      },
+      {
+        "day": 98,
+        "id": 10097,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "e0011fccb31479d78e769dafac41536574b3a974baf24a53d55c57537122b9a6"
+      },
+      {
+        "day": 107,
+        "id": 58,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5caa39c71cbc409eefa29b77da0336da742f026c5415eb214b87bbfe168882f7"
+      },
+      {
+        "day": 108,
+        "id": 59,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "12d5a0d7109bc9017a957e3e8d70154bb6784c0e1cabde4d0c97cb95af3fe6d6"
+      },
+      {
+        "day": 109,
+        "id": 60,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5e51611684b566d464181c4574d2ea5519ef5b7232c2fadd4b83e71807e38bde"
+      },
+      {
+        "day": 113,
+        "id": 64,
+        "fields": [
+          "sources",
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "5ca38bdd0ca354afeb5e09e3d9ab8c6e8ae226420c6f80ad561ffc3f78a93f2d"
+      },
+      {
+        "day": 114,
+        "id": 65,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "50989e4a10a019664e0d74e48b227da0ef94d132b792823080cbd7577df3a2ae"
+      },
+      {
+        "day": 118,
+        "id": 69,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5c164c3bf3175a024b285fc6155188e37a7fb2417ff68697664ccae2ca51d711"
+      },
+      {
+        "day": 121,
+        "id": 10120,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5499b08460aa87af80c0baf7bf6c12ac4d72b5fe475a2a7965fac1961ad985ee"
+      },
+      {
+        "day": 123,
+        "id": 10122,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "f8eb6b356737f5d88f5ba3faf29a34b6dc9dafda4cb1b5cf3424bb048523d832"
+      },
+      {
+        "day": 125,
+        "id": 10124,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a5e40bcbcc241e1da38b8a6023b0bb27dcd38286eb56fd59ea9260ec4eb371e0"
+      },
+      {
+        "day": 128,
+        "id": 10127,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7e668af85b5fad46689e7194589cd7183d6d3d8bf36119dc91409f8c624cec3f"
+      },
+      {
+        "day": 131,
+        "id": 71,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a790a93de1ff442ce6e4f0762aada51bccefa947f014beed58ada2d91dc23655"
+      },
+      {
+        "day": 134,
+        "id": 74,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3f3c30485ea9c96d39bd2ecef1109122482bc3ec6504ec64f5030c120fae8184"
+      },
+      {
+        "day": 135,
+        "id": 75,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "39f1b1191e13c635a45886c119bb4ee393789177188d7f9b6a39a0df1479871a"
+      },
+      {
+        "day": 137,
+        "id": 77,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "36a2580f4d6a2e883541e53f6e6ddd6657912036ab3aa09555bfa84826d79d43"
+      },
+      {
+        "day": 138,
+        "id": 78,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3834910962a6f011d4abf34c380bb8c7e04ea8c368c47b1940640614b96b27be"
+      },
+      {
+        "day": 139,
+        "id": 79,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "8dc0bf218b04c05b31eee38fdb567d5f0dd3c689790ea384bb52d07dce31f102"
+      },
+      {
+        "day": 141,
+        "id": 81,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "6972445bc104a315dbbddf6818e8bca06b02e84ffc07fe1e75ef7269ebea99ee"
+      },
+      {
+        "day": 142,
+        "id": 82,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "1404a6b353e7fb3599863d29752ea545b220b728c6bbbdd2286c54df21b4c6d9"
+      },
+      {
+        "day": 143,
+        "id": 83,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d3995d68ce1b18188160f9d02477dc64fb94963a3bd73d1e540f7ec7476649fc"
+      },
+      {
+        "day": 145,
+        "id": 85,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "ac9741d12952c501e4805cee9e727ea21a58233cc3a2f150dc50495d3d120f84"
+      },
+      {
+        "day": 146,
+        "id": 86,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "ac6fe00f33a8ab898b1549bec4691a713f4b2f57394ea74d32b35767d57b7f78"
+      },
+      {
+        "day": 147,
+        "id": 87,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "6771ed8c3eab16dd1965e3c7a11b74d75088eaa83b7fe96e4878dcd796edae26"
+      },
+      {
+        "day": 148,
+        "id": 88,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "10240fc0abeb4ffeb0c3207d903e195209e31f2d57b03a47edabf3a5fa6f44fa"
+      },
+      {
+        "day": 154,
+        "id": 94,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3dc755614e36a1f6c65d577c41a465448f0de3c8e8ad3746f52700cab76c8b0b"
+      },
+      {
+        "day": 155,
+        "id": 95,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "085c21af015eb0c44919e487fbc03005ef5345ea4e8ef766ef457ec9a6e3325d"
+      },
+      {
+        "day": 157,
+        "id": 10156,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "cce678b0619247eb3a6a0959e78d07b450113ca27de17e6dbec7811676bc4f8a"
+      },
+      {
+        "day": 159,
+        "id": 10158,
+        "fields": [
+          "sources",
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "fedc844ad591e8e6b0fc5438b77f0d02a83257c11ffc8748ceba691a30862837"
+      },
+      {
+        "day": 161,
+        "id": 10160,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "61106d9b336ef8a6e0fd10df0bedea0e3cfa46a3d42ca1902229d134663edf3a"
+      },
+      {
+        "day": 162,
+        "id": 10161,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "012a42598449ade7a904896fc04e933c301434e0de3db0e9e960d3a75be7a58f"
+      },
+      {
+        "day": 164,
+        "id": 10163,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "8b9d10afb2d69cb7f41626460554e432cb82482c5bd05c0634f3faaf398370c5"
+      },
+      {
+        "day": 165,
+        "id": 10164,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "e2d855643dbb15469c0fb41a56357c0c704ef1798aebff11ba4c77b7ddae6931"
+      },
+      {
+        "day": 166,
+        "id": 10165,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "812d287cfc6a943356d29537c57f781136bcdc3314ea1cd31f4772d733fbf958"
+      },
+      {
+        "day": 167,
+        "id": 10166,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7cd5a45858f3b2f5022a322b3be239ec7774b3e83356945dcd5945a7a847323b"
+      },
+      {
+        "day": 170,
+        "id": 10169,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "f97ae94ad29b7f1c9f57249e6a0c529045234c7cf593d9740fe7c176480c5525"
+      },
+      {
+        "day": 173,
+        "id": 10172,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5ff943a2c48dbcb5310f4ca3b7baf8f179c9979004bea8f1f4ec60ae53a5ae5a"
+      },
+      {
+        "day": 176,
+        "id": 10175,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "45a5f672ac49a133b389ccd66120b8680ab8df9af2e9ad5398beace186c3104c"
+      },
+      {
+        "day": 178,
+        "id": 10177,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "81e8ff4ff8a4c37716c3dbb7e66aa299e6299a385ef610e7559bbcab0f4b7e6d"
+      },
+      {
+        "day": 188,
+        "id": 10187,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "8777c8dba0e8747c39c6dcbfeb04ee9790f31149a0af94f0a7b8ba8cd4b492dd"
+      },
+      {
+        "day": 191,
+        "id": 10190,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "ed48c7582b0ea387272bfd76e1e13f527d0cbf819786648be9f6278b35c7b331"
+      },
+      {
+        "day": 199,
+        "id": 10198,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "dcb8f29f4fb846386da69a4b9ce81e7eef689cd5f0b41b95e93cce392d9c80a0"
+      },
+      {
+        "day": 206,
+        "id": 10205,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "cea051ec87496b6fc40da6e171c4be3871ab94b5e0177b636f7ffda57f3862eb"
+      },
+      {
+        "day": 208,
+        "id": 10207,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "091c7fc778c5625f5c1b661200fd61e234e3d17aee9ab62541ff76c95ab4eadd"
+      },
+      {
+        "day": 209,
+        "id": 10208,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "c6f3d1ffd38688a926b75ad634563337b1c25bd0f1fd90277bccb0cb0064bd52"
+      },
+      {
+        "day": 210,
+        "id": 10209,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "287d8a4f8c74aaabf27beb8bc8c1f63364ef6da53f3bde3faf2232c62e741d6c"
+      },
+      {
+        "day": 212,
+        "id": 10211,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5bff692b26289668d6133da70b06519b4bc08bf35332f622748145e87ab2ad81"
+      },
+      {
+        "day": 213,
+        "id": 10212,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "4c5230ee4fa36021d51a3a71eb704269b9a7dfaaf6924747518766d631468e12"
+      },
+      {
+        "day": 216,
+        "id": 10215,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "33416159ff2209eed0f772731b0a89b592977a0def35a692d1fec3015d4e4dcc"
+      },
+      {
+        "day": 217,
+        "id": 10216,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "2a98a62c4e6ed78bde9070829196f090914cf0b08eda5f4cb9c0a89e67db8816"
+      },
+      {
+        "day": 220,
+        "id": 10219,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "2f4fe67e77167cc706a0db940525e42126fda141bb2e88bc6a0b2dc655f17865"
+      },
+      {
+        "day": 224,
+        "id": 10223,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "1b7de699264e9c0513c68557654973b712523e2e12c5b6bb837b48a85c3b7ec7"
+      },
+      {
+        "day": 227,
+        "id": 10225,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "e491766023ebbf2a336adccc25e919114ae81d2e675319bc5ba353229d3a9cc5"
+      },
+      {
+        "day": 233,
+        "id": 10231,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d51c1329cc9494b06f37aa89bce6b0d6ff96a0a29f94403fe77ab9e08979e7ef"
+      },
+      {
+        "day": 238,
+        "id": 10236,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "959d7c07c7d17ed4dd0a2c48854c99e4fb5e64399be39fd9221dd19e80ff7529"
+      },
+      {
+        "day": 245,
+        "id": 10243,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "ec2da5d64ae959046340c58a8e8f0cad2036ef38a8df5e7826a9b7bc362f550d"
+      },
+      {
+        "day": 246,
+        "id": 10244,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "80e185b9b1bcabb122a082eca503a34908dddad5b11e12c815045658b7d57359"
+      },
+      {
+        "day": 247,
+        "id": 10245,
+        "fields": [
+          "sources",
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "a62468bacfa6d5977de59b2541ad2edd2baaa967990b1d964972fed1565fd47a"
+      },
+      {
+        "day": 250,
+        "id": 10248,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "1d14b5a84dca226fcd479ee0a365fe819e384393cb8000159603f3dacac209bb"
+      },
+      {
+        "day": 254,
+        "id": 10252,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "b2d605dd775fe339959e5d7d7e0a631ddd6635ba6fb5c1a81a86de878b10d712"
+      },
+      {
+        "day": 255,
+        "id": 10253,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "36f6a674a0d624cac999a89249316befb5e901669f2fef3aab4189a8c652318f"
+      },
+      {
+        "day": 258,
+        "id": 10256,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "b3c1c184d91df2e363814c2c2cfb2364b5c946fc37618259ac0235ed19473622"
+      },
+      {
+        "day": 259,
+        "id": 10257,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "6d9842a6c8c75eeb21e612a521b8b93300186e4bbaf63340b7181ecd31acc3ca"
+      },
+      {
+        "day": 262,
+        "id": 10260,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "877016c48a18961bc82f0477d3c8ae50979a2896258ff9f1f0e3da18848a9760"
+      },
+      {
+        "day": 269,
+        "id": 20267,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7eea6df8d5e0e467e3a1ec78f471c0e08438cd4959572853108c60747beece64"
+      },
+      {
+        "day": 270,
+        "id": 10267,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "8ed90013e88db1d516f27d0135f02f00d63fdc5bb15832b1b5909df220dd4687"
+      },
+      {
+        "day": 271,
+        "id": 10268,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "10c72e28203de7ded79ae666e962d32e0a9eb57e50a0613fd52496112dc2e7d3"
+      },
+      {
+        "day": 272,
+        "id": 10269,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "379aa61ad0bfda578ea0a90be1e41583b8450e25fb11e3f2b8891fdab5697aba"
+      },
+      {
+        "day": 278,
+        "id": 10275,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "24f3a7df021242cc1eabc07cb422325a10cc2d72e8acea1b4289996e19403b21"
+      },
+      {
+        "day": 283,
+        "id": 10280,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "93e558c2d55da5dce1826b5941180d633e773c4d44442983cc9c0acb07f76f31"
+      },
+      {
+        "day": 284,
+        "id": 10281,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "2421c60c21bb4b27d6b951af0b7886222a0aef1dd20bccbe56dd93ddc236184a"
+      },
+      {
+        "day": 285,
+        "id": 10282,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d0d0e19fbd36166b7da396179ca0aed221f7836f2c620684b9df2821be29c3b8"
+      },
+      {
+        "day": 286,
+        "id": 10283,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "64f4c588cb56281838d799324b10929a8c42356f9d013b440f8ae9d0f1915a8f"
+      },
+      {
+        "day": 292,
+        "id": 10289,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7b444db254b82b34449e17f4731bb622771387edc0b802ff157016acd6adf881"
+      },
+      {
+        "day": 294,
+        "id": 10291,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "8b8a56603524f39345a48312a617639c3b29b36cf5db6a223a8e11f1e2a1d3a4"
+      },
+      {
+        "day": 295,
+        "id": 10292,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "c12b6e98c692848881483803c1302158af441cd4b7950a62df1844184233d74c"
+      },
+      {
+        "day": 296,
+        "id": 10293,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "75afd2e2c76682a73707685c8b316a885e330bf26d0d4a136cb5996202468e34"
+      },
+      {
+        "day": 297,
+        "id": 10294,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "f972be975eda6180f9d658e1832163788e4b6e818e6e028e52218617e44f5ea3"
+      },
+      {
+        "day": 298,
+        "id": 10295,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "985f499d04dddf1daa7bdc195a44bea1ec898a9400a7e91566d36e3345595d00"
+      },
+      {
+        "day": 300,
+        "id": 10297,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "00bd3109ffa87a64ccb04f5b7523f0be61efa3c08a2f022d950719bfdb331f3f"
+      },
+      {
+        "day": 303,
+        "id": 10300,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "1c3db5548276aaa9b93d4fe85b0e9b879472db56dbe03291b37af383c5a625d5"
+      },
+      {
+        "day": 304,
+        "id": 10301,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "569a87af32b113e2ead3499f3293478f3c850f9735c22b569703125c6c8b605a"
+      },
+      {
+        "day": 305,
+        "id": 10302,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "8478365a7df76f7712bdd413f10db3003964766f5c5b27aeca26cdeff83f9641"
+      },
+      {
+        "day": 309,
+        "id": 10306,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7c38dbc947130e0da3e54ff6f0dfa104e0f11b0f2fe648119019c9c034db6445"
+      },
+      {
+        "day": 312,
+        "id": 10308,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "8c116e4a809339309e6735227bd0724120f64f2e902cdfa636752caf6c4a3cd9"
+      },
+      {
+        "day": 315,
+        "id": 10311,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "93fa4c2e502c4f1e28abad626b5ed9b6f69d6225bd9f39c4793b1474ca1ec686"
+      },
+      {
+        "day": 325,
+        "id": 10321,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "6dc799aa771699a2149b905eb714b9ee7efddc00d4acfbe125c6d7c7e7d7de88"
+      },
+      {
+        "day": 333,
+        "id": 10329,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "2b2f59c3b605e34114594036bfd96d8432e4b952b54ed62cc26b4fb5c971e7e6"
+      },
+      {
+        "day": 339,
+        "id": 10335,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "21625cb5a1c3957ad8617d102a397591cf1800b1130d1e3eb1ecff1e8dee9628"
+      },
+      {
+        "day": 346,
+        "id": 10342,
+        "fields": [
+          "sources",
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "dd5f437d999bc2dbc61af217405aeb39426eecc8400c563d25554ae772e91c1f"
+      },
+      {
+        "day": 351,
+        "id": 10346,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "e3b8193aefa04fcb23afc9ad39f2b0af1858cfe105311a472ee144a9652039e5"
+      },
+      {
+        "day": 355,
+        "id": 10350,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a82bef929bb51f632e43084adbac13df53e4d86d5695a7adddb54e16dc1b4333"
+      },
+      {
+        "day": 358,
+        "id": 10353,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "712fe745672a75d8c104f9cc5287493c752c54c5886f688758b9584aad753605"
+      },
+      {
+        "day": 369,
+        "id": 10364,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "26eca668cfe43b0592c73a4d775af0861e30f7032e44c4deb066c2f1611d3635"
+      },
+      {
+        "day": 373,
+        "id": 10367,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "845f6a413e92e17a60296c581ea4470e24258a2e4a07191b235a340d1b32f982"
+      },
+      {
+        "day": 378,
+        "id": 10372,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "4b461056ae3f91bfda2e00036a85190d67b2cd5d2ae81509cc0dc9f516523e1e"
+      },
+      {
+        "day": 379,
+        "id": 10373,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "16bbd6a5feb51661c3d811f568455135818373f80accb7f8be480fc111d65c4c"
+      },
+      {
+        "day": 388,
+        "id": 10382,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "1ec346fecfe379b6222e3b3d3b3c15c3cccfd98cf56fb59b8ac44dc0351233d7"
+      },
+      {
+        "day": 390,
+        "id": 10384,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "c0f2ffb044598b7c0638d5e5922620781e611369fb7205636589229cc3ab9ee8"
+      },
+      {
+        "day": 391,
+        "id": 10385,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "efd4d0ca8e5d1ef3568e7dca34713df74c893a448eaab76b435b5446bad2a8cc"
+      },
+      {
+        "day": 393,
+        "id": 10387,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "f7d354ac29e56b01b49a5e3b3db826d11e7c8f9c94dffa621513a50430463495"
+      },
+      {
+        "day": 394,
+        "id": 10388,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a81d39ce4010e5d104fc88246a04a732307babbe8577d94a61b75bc36b7c4347"
+      },
+      {
+        "day": 399,
+        "id": 10393,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7c44eb0aafdf8e13cfe49bc46f2c34cc1fcda9efb3ba884f4919056106736d67"
+      },
+      {
+        "day": 401,
+        "id": 10395,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a9e9052fb5901c2f9613b5f7d23be60c11d3d04670ddcd1b2b2de572ac6747ab"
+      },
+      {
+        "day": 404,
+        "id": 10398,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "fcdc0b2ddd6489e246f3dbdfca45d84c22699c07a537f48634eb83d49eed8e91"
+      },
+      {
+        "day": 408,
+        "id": 10402,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d84726e0bd8a7c0102ce0edcc18a46627af26950b54db3eae21263877eabf41d"
+      },
+      {
+        "day": 419,
+        "id": 10413,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a60d4d282d3e588a73dbec8db45ff218a2e857676c1a786a8318c4faf58d4d29"
+      },
+      {
+        "day": 423,
+        "id": 10417,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "af0b8059b2a9323343409ff60d956d402a5a8622ffece0bc441bac2eee6326b3"
+      },
+      {
+        "day": 425,
+        "id": 10419,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "9c08b283a7fb1dc213d420b0c0357ae280f3f1ea5e491fa1d666c4b92e0800b2"
+      },
+      {
+        "day": 428,
+        "id": 10422,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "87a958b18bb3de71b6cf69b789d7e46a90612b124425677b4e7a5cfa6bac87dc"
+      },
+      {
+        "day": 431,
+        "id": 10425,
+        "fields": [
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "2edde919e0e0348721af2cc566360f21824da84b191a0748ea9f29db5c4ba5fe"
+      },
+      {
+        "day": 432,
+        "id": 10426,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3465e1d9a59065db34533347d77fcf1a0da5cf597cbaa83c523198874f6fd6de"
+      },
+      {
+        "day": 435,
+        "id": 10429,
+        "fields": [
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "fb232ad80cc77ed414e5bc77b9ad849cd0aa6890e264fdc3c09f9510f31eb0b2"
+      },
+      {
+        "day": 440,
+        "id": 10434,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "596f13dadcc4f14db3a9e28bdca1cde7ac52623dad912efa63a8e0f506cda336"
+      },
+      {
+        "day": 441,
+        "id": 10435,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "4ea51ad29b43b3fd6be79b4b8c18939930bd64b3a835aeb92706164471890ec9"
+      },
+      {
+        "day": 442,
+        "id": 10436,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d494492d59d29a0788c3455b2879690585c642f81adfe698ec6b3c05f446d329"
+      },
+      {
+        "day": 444,
+        "id": 10438,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5b4bfb2f2cca631c43f313075ed8d796b90aa52bb244bb97bd42c9bb22bf18c3"
+      },
+      {
+        "day": 445,
+        "id": 10439,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "012b45b5c7503c97ff7d969c6e1f3df634367fb74e406f9da67c959db83fb701"
+      },
+      {
+        "day": 448,
+        "id": 10442,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "516e53eec1a4cc5ae2b2d124455c6e504fcf6a61bbcd59e5a183baa0641da19e"
+      },
+      {
+        "day": 449,
+        "id": 10443,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "0686dcd57ac5e676cd46328668d470289f4841837f779b9502fb88a864cb411f"
+      },
+      {
+        "day": 450,
+        "id": 10444,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "dfc8735431fbd4a4a0ac86e0129714355b20fe726e1b61ddf8c037c29cf63803"
+      },
+      {
+        "day": 454,
+        "id": 10448,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "f602ab63b307ef9d573fb79b3a2e6b12fb61def5e415a1fd0b56796e31c0bd7a"
+      },
+      {
+        "day": 455,
+        "id": 10449,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "e11196a964595807f50e284f68e3cabd2031e72a3a9891de4ee35d9388928cfe"
+      },
+      {
+        "day": 457,
+        "id": 10451,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "da595bb584213850fd436eeb2d3aa244421da3e8bb1fb59d09a2a7b305a372c5"
+      },
+      {
+        "day": 459,
+        "id": 10453,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "74997dd16ed985d1142501fa09ec0bbbdf2056f80e6597b766718b2b07eb7fb7"
+      },
+      {
+        "day": 460,
+        "id": 10454,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "88359d0e2bdb6ae4f4f0593f394083f408a3e13bf5c573e49e36ce650983f295"
+      },
+      {
+        "day": 462,
+        "id": 10456,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d50f4d08bbe38941961145e6105152126ff3df557def06718932e4afbc949441"
+      },
+      {
+        "day": 463,
+        "id": 10457,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "c276b5eb236c5dea5aeadda7eed18abf31922fc7584e5ff890b9333b7c5f56f7"
+      },
+      {
+        "day": 471,
+        "id": 10465,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "375202cbde73d0a1f739e58112be3617070ec0379759209990da2c71170b6863"
+      },
+      {
+        "day": 472,
+        "id": 10466,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "b4aa23a3150d57284aeea5b658eeaf2b073634deff4743d524f9d026c17c65ae"
+      },
+      {
+        "day": 477,
+        "id": 20471,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "766467c99202482e08ceaaeb604402c2f870965a800e63e56d559df26dee57ca"
+      },
+      {
+        "day": 478,
+        "id": 10471,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "09a4e63289623c58c4af841da2479a0e33bd5f960aa1a3da0875aad23760a927"
+      },
+      {
+        "day": 482,
+        "id": 10475,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "f3666fcd540727cc0480a83b8e02f94106bdf00f0a0ece8ed3c0792a0c86c958"
+      },
+      {
+        "day": 484,
+        "id": 10477,
+        "fields": [
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "6f7435107d09c334927bb80b31fe5a527dfb640a09ab28c4c65105305157ff56"
+      },
+      {
+        "day": 485,
+        "id": 10478,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "09e680daae82ed5ce914d10b88b109d6efb70f1bbf12ee05b5cadcf60445ff2c"
+      },
+      {
+        "day": 487,
+        "id": 10480,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "be851fe5cc86b936a0171172823998dd6ad4f1d2dede4756f6d1ef94e2cc1735"
+      },
+      {
+        "day": 489,
+        "id": 10482,
+        "fields": [
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "bbf53e91a4d9d6172e07168d5848c5a2c7f7bf99c6454d775cab1f061aa0daf8"
+      },
+      {
+        "day": 490,
+        "id": 10483,
+        "fields": [
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "cb7ee726b31bee885c7e583f83150e2fa442bce714705be1e514916922e8bc2e"
+      },
+      {
+        "day": 494,
+        "id": 10487,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "92b2e3f29b92d53b80f19b4ae0c717c3b4d1ca6a19ac04cbf8afa0eecefefe8b"
+      },
+      {
+        "day": 495,
+        "id": 10488,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "cf358d3ab2f969976505ef9405960a5dfafb1e5464cc809616695165318c6915"
+      },
+      {
+        "day": 497,
+        "id": 10490,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5367ce66eb3794c22e7a5be87afbf7f37f826bed374fad224141ee6958369c0b"
+      },
+      {
+        "day": 498,
+        "id": 10491,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3a073049e2d3b7458065bb188676221f0a8abbe0208330c6125ba01d625ee60f"
+      },
+      {
+        "day": 499,
+        "id": 10492,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "745c1c99597f7bbe3ac6702b489059afa9ae58f73d50d53175512ba6603d021b"
+      },
+      {
+        "day": 501,
+        "id": 10494,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d39ed107a55236cbe81f2f4233d8a019b6db63ada6980c22a5be64239c253935"
+      },
+      {
+        "day": 503,
+        "id": 10496,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7741780b2b82506735e4cff47ac4fbd1c26502dbae7c2b90afddfa359118c7c1"
+      },
+      {
+        "day": 504,
+        "id": 10497,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "70006348ab3993a8a2d2803a34d6f3f0c4b6bcbd8c873199217e185fa3d863af"
+      },
+      {
+        "day": 506,
+        "id": 10499,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "dab545fd090ee81e84df103d60fec678f7e1b604038031f6ff74843c9a7b0538"
+      },
+      {
+        "day": 507,
+        "id": 10500,
+        "fields": [
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "6112fdcafbad7113cf7d75650d624ecb877062ebc46b3b501e41cf3d263c83b6"
+      },
+      {
+        "day": 513,
+        "id": 10506,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "93bc77874b5c01deeb4494d6aa8859ad9fdf72628337bdf8122c24abf619a488"
+      },
+      {
+        "day": 517,
+        "id": 10510,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "9b57ed13dddb74abaee114a016cad2ec69cd74df4a4479684308b46bdd6583ab"
+      },
+      {
+        "day": 518,
+        "id": 10511,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3dbb2d4d5ad61046a31f9ed6b4fe1642158f2ed90e173a466d6d130af32c741f"
+      },
+      {
+        "day": 520,
+        "id": 10513,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "14c4d6a754d439b0659bdcdb9369dc2c117f3f78c499456131439ff8fbaab07d"
+      },
+      {
+        "day": 522,
+        "id": 10515,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "4c33261a9ab5d691fff7957f4afd5aba61c8cf8c528a856bbd58f12f4064ecf0"
+      },
+      {
+        "day": 524,
+        "id": 10517,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5208b4ed0571cf6cb09ae63795bd318b10b06930a5ec9f7b4b6b814488bebc77"
+      },
+      {
+        "day": 526,
+        "id": 10519,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "83c0ee2065cede5d74512ddd37352c289f8aca6360e3436cb7b678cf2b4b89ad"
+      },
+      {
+        "day": 529,
+        "id": 10522,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "6c45a9131f254250285b277baba32308839e23720a32958a89417d8fb698c36b"
+      },
+      {
+        "day": 532,
+        "id": 10525,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "ef6fdb0b8207128ce7b5fb11e9ff13bbd5f728219b45da61f83d2bccba9e3910"
+      },
+      {
+        "day": 534,
+        "id": 10527,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "73eaafb233bbfb0e3e699c9922da9f3e0d113c0971fac1943d8c6fa45df16c3b"
+      },
+      {
+        "day": 536,
+        "id": 10529,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "6e839ef114d4c05c6c98643960d858bc6f4c94887f6988413c929badcd3f3970"
+      },
+      {
+        "day": 538,
+        "id": 10531,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "8839dce44f8b6f858db304e9797bcbd39d16d3f21637d7d632626ae4f44a9ef8"
+      },
+      {
+        "day": 540,
+        "id": 10533,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3254dde6699d70fbe859317aa773794c6b0cac6e502db9e03b77caf3557a11ab"
+      },
+      {
+        "day": 541,
+        "id": 10534,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "818f271fc04052468b75fc60ebc4108281e5904d274eb39b94468d2674852f36"
+      },
+      {
+        "day": 543,
+        "id": 10536,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "54095a2769f686c35e4b6e8583beea0f0be7383d6f95cfe9ebc96c0f00c04bc0"
+      },
+      {
+        "day": 544,
+        "id": 10537,
+        "fields": [
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "879db6b8cafc88bea4f7e932e8b178a8e352d2655abb65922ee37442522004ef"
+      },
+      {
+        "day": 545,
+        "id": 10538,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "66ced34763809a3dd1a7d8cdcce1ce5c73132a8ac07d3f9b5bc44be76e5cf78f"
+      },
+      {
+        "day": 546,
+        "id": 10539,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7632dc86943560fbabb88c803d25fc61a018f1d268898210067466247516cfe8"
+      },
+      {
+        "day": 548,
+        "id": 10541,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a1e8ffa632519db0ae5b60787e236d09fcad9a3793cf48d925cddd57aa620047"
+      },
+      {
+        "day": 549,
+        "id": 10542,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "e154bf302d41f2a88a38cc4be78802ef048070b200cb4e0960aba0b5dfdbcfd9"
+      },
+      {
+        "day": 550,
+        "id": 10543,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "0add9e3f64b5d2b67d8a93c56fb362589e9324a47d954e0606bb2d9ba0633b66"
+      },
+      {
+        "day": 553,
+        "id": 10545,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "70217559445c2a03800bae0900f27e90b2db2ab36bbe8e94752db9a8ef5ca26b"
+      },
+      {
+        "day": 554,
+        "id": 10546,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a00e023ac4ff946479f723945a8cb46e580f05b2acf3d53400d82484e9fe6e9f"
+      },
+      {
+        "day": 555,
+        "id": 10547,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "4bf7fbedf91d294d77549875c86415b528aa45b221c06222ecfca1476a0377db"
+      },
+      {
+        "day": 556,
+        "id": 10548,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "fa2adf0717aa4d8521a5a0fcdc5a1c820d6720ab628eae5398ef99c87b33ed49"
+      },
+      {
+        "day": 557,
+        "id": 10549,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "37209017d817818269fd072a867de83980414f26516597e6ba72d6e8c439bf81"
+      },
+      {
+        "day": 559,
+        "id": 10551,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a7a03846d7871b7120330b0fd5ba56757c18413d74589bdb11a2600c0d450d8b"
+      },
+      {
+        "day": 560,
+        "id": 10552,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "ce0235f98a235ed0c2809ebaabf4dfcfda555ae01e1779599d5cafe71ab3e911"
+      },
+      {
+        "day": 561,
+        "id": 10553,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "93da1e126ee829f1108e92a318ce538614b3191dc4f79eb9654ae1d56d1b99b8"
+      },
+      {
+        "day": 562,
+        "id": 10554,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "5f8811b62dd253843f3a2c97a4ea0f4688b944ded6c66a783c8cc53086a5589a"
+      },
+      {
+        "day": 567,
+        "id": 10559,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "af80388aec6f0af5ac15888915ca7b60b613c213de1f1e5ad87b0493f653fb9f"
+      },
+      {
+        "day": 572,
+        "id": 10563,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "153e2bf7a94a60300f67e6515c7b1985c3532906b1f865f8072b49ce59c24643"
+      },
+      {
+        "day": 573,
+        "id": 10564,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "2d8372c34c8f379b4fcd957b7a49c43d1ff0ef2c266fd757f17ad1228a4fa21c"
+      },
+      {
+        "day": 577,
+        "id": 10568,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d6e1e73d28f9acc6a0b04b772c23e90bc2f6e524f44461130e7edb70e6a4b33a"
+      },
+      {
+        "day": 579,
+        "id": 10570,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3c164f1ce3752277be44ca64c83400f3b0370eaa1e68a09d55a8e98daff81693"
+      },
+      {
+        "day": 584,
+        "id": 10575,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "8ba9cc094deace1a8a4762f7af26fc70afa474ecfab16a11bd4a418642ffab11"
+      },
+      {
+        "day": 585,
+        "id": 10576,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "849eb3e6ccfb651bfd196fb276bda8e3579fc5d3319ac7e398dbe596d5c3a6b9"
+      },
+      {
+        "day": 586,
+        "id": 10577,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "9fa2c5d1c3539f4d04ed613d1202e968dc7b0b416d6822f3b577f4b17cad7360"
+      },
+      {
+        "day": 589,
+        "id": 10580,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d6958a7df741bd3cbee3c0e96f15a2c6d20026bbe72652410ca8874b5c9fb2df"
+      },
+      {
+        "day": 591,
+        "id": 10582,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3c7e20990f677f07c1851867547287d4fe77f3f0df5c12a345fff0d2960f8d84"
+      },
+      {
+        "day": 592,
+        "id": 10583,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3fa126c518c2e296fa6fae85d733a62a694ea33f0d15d840fcae854c57e7dff7"
+      },
+      {
+        "day": 593,
+        "id": 10584,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "e4f742bac8bb89e6ad159ed2487b4b12fe46056271789a072b52d232e069d25c"
+      },
+      {
+        "day": 595,
+        "id": 10586,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "9e28c4d9da492d5b2a241e8719f0858b53fdbc72df1b547546de1472e0df7bd4"
+      },
+      {
+        "day": 597,
+        "id": 10587,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "6117b0a2df0b0a7720d34d4db38d60c07c410ce9b2be949fac0c567e446e2392"
+      },
+      {
+        "day": 600,
+        "id": 10590,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d681b39d9a9e48854c21c2726e1e6d42918a7d272fe704ee08da32f07b299d16"
+      },
+      {
+        "day": 601,
+        "id": 10591,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d33f8ee92354abfe4de2fccaf7f5329609938beb8fea26647590e070728b48f8"
+      },
+      {
+        "day": 603,
+        "id": 10593,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "cd0b406b66dd2c752ad634ed1a124c6447c2d1ecda8a5a7f14d1aa2072986b39"
+      },
+      {
+        "day": 614,
+        "id": 10604,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "4722666034d476cbb7adc6b92b866e05d8f4f799e8ba0b47e35c7ae1c7784934"
+      },
+      {
+        "day": 616,
+        "id": 10606,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a940b6f9ae8ff51959910a44c36c84f10130679b3b9bdf4e99381523e6647651"
+      },
+      {
+        "day": 619,
+        "id": 10609,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "27d88aab88bd3add29b1f72bd22286bd88974d637da87187f7b159ed086a1f30"
+      },
+      {
+        "day": 620,
+        "id": 20610,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "b95fc00b553f9e660f0cf8138ad3c936ced72036d05047394b78ab5dff49a2a4"
+      },
+      {
+        "day": 621,
+        "id": 10610,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3061533f13c058d1eaaf49315e7780aff71832ea540af2978f2e6638c66017ce"
+      },
+      {
+        "day": 622,
+        "id": 10611,
+        "fields": [
+          "sources",
+          "wordExamples",
+          "words"
+        ],
+        "fingerprint": "411322e1733d3b41ef933e509785a504d7bf887a54e4002f8cf80e77223968f5"
+      },
+      {
+        "day": 625,
+        "id": 10614,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "04359d602e5d334dec32650f41ff75add2772049c253eefb8eb14413a93a1a19"
+      },
+      {
+        "day": 628,
+        "id": 10617,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "7802f384f4733d89aa3ce7589fb4cb9eb16430268537fa36b78df55fb457518d"
+      },
+      {
+        "day": 630,
+        "id": 10619,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "c757d83489e67cff165137315d9cdd942d47c7a4c51bc230ac5ca6437a9c4bba"
+      },
+      {
+        "day": 631,
+        "id": 10620,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d31c76d672b97dbfaef1bfcef1711d72b8ed9a6c2f7f8b19cd57c173fdc0e00e"
+      },
+      {
+        "day": 636,
+        "id": 10625,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "befa009c6e2e362270129cad7dd9759d41524cadc58eefc97252a1010c43d91a"
+      },
+      {
+        "day": 637,
+        "id": 10626,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "b62d78b21850cb4b5939680c05dbb3a83ad1bd38526e3f6b2b8eb647c728a2e3"
+      },
+      {
+        "day": 643,
+        "id": 10632,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "9457aa4a6ef4d24f8171157c07b23a7ee419625bf625c90228c6685d73ffc34f"
+      },
+      {
+        "day": 647,
+        "id": 20636,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "a7e3011048058a98184a14a07ed5ff76a2e473ba087efeab5a4724e761f9ddad"
+      },
+      {
+        "day": 651,
+        "id": 10639,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "21f1415a53b7d93df8f4544aa19fb951cfc1ee5aa43eba980e0ee3e26b3cb6fd"
+      },
+      {
+        "day": 652,
+        "id": 10640,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "c98453e4a766039bb4710d6090f3c1cb873bdd0d64e1250598797080306c3199"
+      },
+      {
+        "day": 656,
+        "id": 10644,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "f222d1525855a4579c31fc28bdb1a77c22a765f05fc9dca051e584c4aec10e0c"
+      },
+      {
+        "day": 658,
+        "id": 10646,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "3827b174c9a192560d175cccb1d0158d0c9b7bad472214f94934c69cb7a6d2bb"
+      },
+      {
+        "day": 663,
+        "id": 10651,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "30395c44df6984ed63e50dcf0b1a15221b1aef4074c579f3791e29c327eb05b4"
+      },
+      {
+        "day": 665,
+        "id": 10653,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "b04645934f48ca423b09928d843bdba03d8cc3e5196f40baebdc08a9e5e499c7"
+      },
+      {
+        "day": 668,
+        "id": 10656,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "8910740193f146d6d78edea216b66bf989a9d4b73e02f15d54658aaffc35ecdc"
+      },
+      {
+        "day": 673,
+        "id": 10661,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "0ea13bb0858e983d0c697d6ba94d42d9cbf002b6bc42f43eb5d651092b28a111"
+      },
+      {
+        "day": 676,
+        "id": 10664,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "e38211552335d98df8b0c5ede71635367b88be0e9c358badbba8bbe774b1da20"
+      },
+      {
+        "day": 677,
+        "id": 10665,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d7ffe43e309edacededd5f8bc53075f978e42361f3a3ab59f188d792395c2953"
+      },
+      {
+        "day": 678,
+        "id": 10666,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "71d5460fc63c0435360ce1c237c77c26a4d254f350e132a22d406d754a8fe743"
+      },
+      {
+        "day": 684,
+        "id": 10672,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "ee6f1e76c0d28ba8f769fb1599c520fc3b1785448d4d2d42d4d603cecf29a279"
+      },
+      {
+        "day": 687,
+        "id": 10675,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "d6c287440559028966af01affcc2f4b36fe30cc5d864253d6e6b37f271dbd620"
+      },
+      {
+        "day": 692,
+        "id": 10680,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "bb578f6568b4ec0b7922bcb00d97f12d4b9fac75552660304dea32d9d2358e0f"
+      },
+      {
+        "day": 693,
+        "id": 10681,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "c2694e836006acc51e14793ee7daa59e24549f74d9366f7c12e6c52a5b5ae639"
+      },
+      {
+        "day": 695,
+        "id": 20683,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "b1d39688a6fe24035616a27046b15a9465e62b3c4a5dcfdb2583b5fcf4a82755"
+      },
+      {
+        "day": 701,
+        "id": 10688,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "90ffa366d771d4d93d09cb369d7798144202ae15e33439bf269f9542a9cca7da"
+      },
+      {
+        "day": 703,
+        "id": 10690,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "54d0b2538156d0f76cf36a006b94ac209145d37723786f7985f4cb26aeb42f97"
+      },
+      {
+        "day": 704,
+        "id": 10691,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "9d81fa5e62c192d7f64c9637f5a25d24a2933b33ac3833e3ed69aa343574e2d9"
+      },
+      {
+        "day": 708,
+        "id": 10695,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "2f96c6ee37ea1889f8925ff0775d5efbdbf2cba8dd751561077563b92ad3e325"
+      },
+      {
+        "day": 709,
+        "id": 10696,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "556bae99ea7151802bf7e0f8356eda541426e7a7fd3043886a4b84ca1dad48e5"
+      },
+      {
+        "day": 716,
+        "id": 10703,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "438880850fb12f5c3a4e0a652d23a1a1c5e7d5d997663bec5499be7f66539b62"
+      },
+      {
+        "day": 717,
+        "id": 10704,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "eef8b528cf4033c1cfa0545cb14806b077b42002702bad8564e6b16c06bcc3a8"
+      },
+      {
+        "day": 720,
+        "id": 10707,
+        "fields": [
+          "words"
+        ],
+        "fingerprint": "59bd4a3a74be543e6d9b25d84a99beeb0babe4b57c0afae913f8d299b2e054e5"
+      }
+    ],
+    "sourceDelta": "第 622 日原有 11 項未改，另加第 12 項 OSHB Eccl.xml，第二年當年驗收數不含後加一項。"
+  },
+  "year3": {
+    "scope": [
+      731,
+      1095
+    ],
+    "baseline": "9fc1de3b1b66ee269ec12e50e3becf0c88308c70",
+    "main": "841d627421fd4e5e6b2cd75a238d91774e14f85e",
+    "date": "2027-01-01",
+    "fullTextRead": [
+      [
+        731,
+        738
+      ]
+    ],
+    "pending": [
+      [
+        739,
+        1095
+      ]
+    ],
+    "batches": 1,
+    "acceptance": {
+      "annualComplete": false,
+      "editorialComplete": false,
+      "fullTextComplete": false,
+      "published": false,
+      "liveChecked": false,
+      "open": [
+        "未逐批讀畢前不作年度結論。各批來源保留項分列。",
+        "模擬視窗及估讀時長，未實機試讀或真人計時。",
+        "第四年實稿及 1,460 日最終總審另立。"
+      ]
+    },
+    "schedule": {
+      "years": [
+        365,
+        365,
+        365,
+        365
+      ],
+      "ids": 1460,
+      "books": 66,
+      "introductions": 66,
+      "chapters": 1189,
+      "verseSlots": 31102,
+      "drafts": 1095,
+      "plannedOnly": 365
+    },
+    "boundary": "從何 6 讀進何 7。年尾重核路 9:51–62，詩 9–10（1096）與路 10:1–24（1108）只作接續位置。",
+    "deferred": [
+      {
+        "day": 739,
+        "id": 10725,
+        "task": "何 14 與尼尼微"
+      },
+      {
+        "day": 792,
+        "id": 10778,
+        "task": "賽 25:8 吞滅死亡"
+      },
+      {
+        "day": 850,
+        "id": 10836,
+        "task": "耶 4 開荒的語境"
+      },
+      {
+        "day": 1147,
+        "id": 11147,
+        "task": "路 23:30 取用何 10:8"
+      },
+      {
+        "day": 1244,
+        "id": 11246,
+        "task": "林前 15 兩句引文"
+      }
+    ],
+    "days": 8
   }
 }

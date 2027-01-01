@@ -47,10 +47,21 @@ for(const t of canonical.themes){
  for(const x of t.read){identify(x);assert(numbers.includes(x.day))}
  t.revisit.forEach(identify)
 }
+// The original annual fingerprints are historical evidence. Changes from the
+// later word study have separate, immutable per-day fingerprints.
+const later=new Map()
+for(const delta of audit.afterYear2?.changes||[]){
+ assert(!later.has(delta.id)&&delta.day<=730&&days[delta.day-1].id===delta.id)
+ assert(delta.fields.includes('words')&&delta.fields.every(k=>['words','wordExamples','sources','compareGroups'].includes(k)))
+ later.set(delta.id,delta.fingerprint)
+}
 for(const row of rows){
  identify(row)
  const a=drafts.get(row.id),idx=articles[row.id],label='Day '+row.day
- assert.equal(row.fingerprint,crypto.createHash('sha256').update(JSON.stringify(a)).digest('hex'),label)
+ const expected=later.get(row.id)??row.fingerprint
+ if(later.has(row.id))assert.notEqual(expected,row.fingerprint)
+ assert.equal(expected,prior[row.id].fingerprint,label)
+ assert.equal(expected,crypto.createHash('sha256').update(JSON.stringify(a)).digest('hex'),label)
  assert.equal(row.revision,a.revision,label);assert.equal(idx.revision,a.revision,label)
  assert.equal(row.chars,Array.from(a.devotion.slice(1).join('').replace(/\s/g,'')).length)
  assert(row.focus&&row.example&&row.response&&row.observation&&row.religion&&row.voice,label)
@@ -70,7 +81,7 @@ const yearRows=rows.filter(x=>x.day>=start&&x.day<=end)
 if(audit.year2){
  const active=audit.year2
  assert.deepEqual(yearRows.map(x=>x.day),active.fullTextRead.flatMap(span))
- assert.deepEqual(active.pending.flatMap(span),audit.queue.flatMap(span))
+ assert.deepEqual(active.pending.flatMap(span),audit.queue.flatMap(span).filter(n=>n>=start&&n<=end))
  for(const r of yearRows){
   assert.equal(articles[r.id].devotionalLength,r.chars,'Devotion length Day '+r.day)
   assert(r.meditation&&r.reading&&r.response,'review Day '+r.day)
@@ -86,6 +97,46 @@ if(audit.year2){
  }
  assert.equal(new Set(canonical.relations.map(x=>x.id)).size,canonical.relations.length)
 }
+if(audit.year3){
+ const y=audit.year3,[first,last]=y.scope
+ assert.deepEqual([first,last],[731,1095])
+ const batches=audit.batches.filter(b=>b.range[0]>=first)
+ const entries=batches.flatMap(b=>b.entries),reviewed=entries.map(x=>x.day)
+ assert.deepEqual(reviewed,y.fullTextRead.flatMap(span))
+ assert.deepEqual(y.pending,audit.queue)
+ assert.deepEqual([...reviewed,...y.pending.flatMap(span)],span(y.scope))
+ assert.equal(y.batches,batches.length)
+ assert.equal(y.days,reviewed.length)
+ if(y.pending.length)assert(!y.acceptance.fullTextComplete&&!y.acceptance.editorialComplete)
+ for(const b of batches){
+  const src=b.entries.map(r=>drafts.get(r.id))
+  assert.equal(b.translationGroups,src.reduce((n,x)=>n+x.compareGroups.length,0))
+  assert.equal(b.phraseChecks,3*b.translationGroups)
+  assert.equal(b.sourceCount,src.reduce((n,x)=>n+x.sources.length,0))
+  for(const name of ['chromium320','chromium390','webkit320','webkit390']){
+   const v=b.mobile[name]
+   assert.deepEqual([v.days,v.overflow,v.threeVersionLinks,v.references],[src.length,0,b.phraseChecks,b.sourceCount])
+  }
+  for(const r of b.entries){
+   assert(r.meditation&&r.reading&&r.response&&r.passage)
+   assert.equal(r.chars,articles[r.id].devotionalLength)
+   assert((r.chars>=250&&r.chars<=350)||r.lengthNote)
+   assert.equal(r.minutes,days[r.day-1].minutes)
+   assert(r.screenChars[0]>0&&r.screenChars[0]<=r.screenChars[1])
+   assert(canonical.relations.some(x=>x.id===r.id&&x.scope&&x.relation))
+  }
+ }
+ for(const t of canonical.themes)for(const step of t.year3||[]){
+  assert(step.claim&&step.recheck&&step.evidence.length)
+  const b=batches.find(b=>b.range[0]===step.batch[0]&&b.range[1]===step.batch[1])
+  for(const e of step.evidence){
+   identify(e)
+   assert(t.read.some(x=>x.id===e.id)&&b.entries.some(x=>x.id===e.id&&x.passage===e.passage))
+  }
+ }
+ console.log('第三年全文登記',reviewed.length,'尚餘',y.pending.flatMap(span).length)
+}
+// Keep the year-two publication and its acceptance checks independent.
 const group=(by)=>{const m=new Map();for(const a of year){const k=by(a);if(!k)continue;if(!m.has(k))m.set(k,[]);m.get(k).push(a.day)}return [...m.values()].filter(v=>v.length>1)}
 const crossImage=group(x=>x.image[0]).filter(ns=>new Set(ns.map(n=>days[n-1].book)).size>1)
 const turns=days.slice(start,end).filter(d=>days[d.day-2].book!==d.book).map(d=>d.day)
@@ -120,8 +171,15 @@ if(audit.year2?.acceptance?.editorialComplete){
  assert.equal(y.translationGroups,year.reduce((n,x)=>n+x.compareGroups.length,0))
  assert.equal(y.phraseChecks,3*y.translationGroups)
  assert.equal(y.questions,year.reduce((n,x)=>n+x.questions.length,0))
- assert.equal(y.sources.references,year.reduce((n,x)=>n+x.sources.length,0))
- assert.equal(y.sources.distinctTargets,new Set(year.flatMap(x=>x.sources.map(s=>s[1]))).size)
+ // Ecclesiastes gained one extra OSHB citation after year two was released.
+ const annualSources=year.map(x=>{
+  if(x.day!==622||!later.has(x.id))return x.sources
+  assert.equal(x.sources.length,12)
+  assert.equal(x.sources[11][1],'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Eccl.xml')
+  return x.sources.slice(0,11)
+ })
+ assert.equal(y.sources.references,annualSources.flat().length)
+ assert.equal(y.sources.distinctTargets,new Set(annualSources.flat().map(s=>s[1])).size)
  for(const x of y.sources.externalUnavailable){
   assert(x.dayAndNote.length)
   for(const [day,note] of x.dayAndNote)assert.equal(year[day-start].sources[note-1][1],x.url)
@@ -138,7 +196,7 @@ if(audit.year2?.acceptance?.editorialComplete){
   assert.deepEqual([v.days,v.overflow,v.threeVersionLinks,v.references],[y.days,0,y.phraseChecks,y.sources.references])
  }
 }
-console.log({chapters:chapters.size,verses,fullDrafts:drafts.size,cumulativeRead:rows.length,year:[start,end],yearRead:yearRows.length,remaining:audit.queue.flatMap(span).length,turns,crossImageGroups:crossImage.length,identicalPrayers:group(x=>x.prayer).length,identicalActions:group(x=>x.action).length})
+console.log({chapters:chapters.size,verses,fullDrafts:drafts.size,cumulativeRead:rows.length,year:[start,end],yearRead:yearRows.length,remaining:audit.queue.flatMap(span).filter(n=>n>=start&&n<=end).length,turns,crossImageGroups:crossImage.length,identicalPrayers:group(x=>x.prayer).length,identicalActions:group(x=>x.action).length})
 if(process.argv.includes('--flags')){
  console.log('篩查線索，不能據此判斷質素',JSON.stringify({crossImage,oldOutlines:year.filter(a=>a.trail?.length).map(a=>a.day),ungrouped:year.filter(a=>!a.compareGroups?.length).map(a=>a.day),lengthReview:year.filter(a=>{const n=a.devotion.slice(1).join('').replace(/\s/g,'').length;return n<250||n>350}).map(a=>a.day)}))
 }
