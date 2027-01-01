@@ -642,6 +642,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ heedcat:{name:"從你們卻說到彼此談論",ids:[21057,31057,31059,11061]},
  tellcat:{name:"從述說災情到世代安居",ids:[11051,11052,11053,11054,11055,11056]},
  masoncat:{name:"從查看廢墟到城門交託",ids:[11037,31038,11040,11041,11042,11043,11044]},
  stepscat:{name:"上行之詩十五首",ids:[31027,11029,31030,11032,31033,31035]},
@@ -2094,7 +2095,17 @@ registerStudyExtras([
   "坩堝是為了表現金屬加工而加的圖像。先知沒有指定爐具和工序，也沒有描寫工匠從銀面看見自己的樣子。",
   [["中文標準譯本 · 瑪 3","https://www.bible.com/zh-TW/bible/312/MAL.3.CSBT"],["和合本修訂版．神版 · 瑪 3","https://www.bible.com/zh-TW/bible/2625/MAL.3.RCUV"],["新譯本 · 瑪 3","https://www.bible.com/zh-TW/bible/40/MAL.3.CNV"],["OSHB · 瑪 3:2–4","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mal.xml"],["T. T. Perowne · 瑪 3:2–4，煉淨和獻供物","https://biblehub.com/commentaries/cambridge/malachi/3.htm"],["The Met · 25.3.96a","https://www.metmuseum.org/art/collection/search/575526"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.heedcat="銀白長毛貓有一隻深色耳朵，穿紫袍繫金腰帶，一爪抱卷，一爪放在耳旁。"
+exhibits.mlListen=["malachi-record.jpg","書吏的調色板和筆｜埃及，主前 664–332 年。看長木板上的凹處和一旁細長的筆。只是筆具的對照，書卷沒有說紀念冊是用甚麼寫成的。","The Met · 14.1.393a–d · Rogers Fund, 1914 · CC0","https://www.metmuseum.org/art/collection/search/544302"]
+registerStudyExtras([
+ ["heedcat","聆聽旅伴",[31057,31059],"mlListen","瑪拉基書 1:6","MAL/1","說話的方向變了嗎？",
+  "讀第一章，祭司的問題朝着誰？再翻第三章，這次有人在彼此說話，誰在聽？",
+  "兩段都提到 שֵׁם（šēm），「名」。開頭祭司問自己怎樣藐視了神的名。到了 3:16，先知把耳朵轉向另一群人。經文沒有抄下他們說過的話，卻說耶和華側耳而聽，寫在冊上的人是敬畏祂、思念祂名的人。",
+  "第 17 節再提一個兒子。第一章父親所等候的是甚麼？第三章父親要怎樣待這個兒子？",
+  "卷子代表紀念冊。紫袍和腰帶都是插畫設計，貓咪的手勢提醒我們留意究竟是誰側耳在聽。",
+  [["中文標準譯本 · 瑪 1","https://www.bible.com/zh-TW/bible/312/MAL.1.CSBT"],["和合本修訂版．神版 · 瑪 1","https://www.bible.com/zh-TW/bible/2625/MAL.1.RCUV"],["新譯本 · 瑪 1","https://www.bible.com/zh-TW/bible/40/MAL.1.CNV"],["中文標準譯本 · 瑪 3","https://www.bible.com/zh-TW/bible/312/MAL.3.CSBT"],["和合本修訂版．神版 · 瑪 3","https://www.bible.com/zh-TW/bible/2625/MAL.3.RCUV"],["新譯本 · 瑪 3","https://www.bible.com/zh-TW/bible/40/MAL.3.CNV"],["OSHB · 瑪 1:6、3:16–17","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mal.xml"],["T. T. Perowne · 瑪 1:6，父與主","https://biblehub.com/commentaries/cambridge/malachi/1.htm"],["T. T. Perowne · 瑪 3:16，彼此談論與記念","https://biblehub.com/commentaries/cambridge/malachi/3.htm"],["The Met · 14.1.393a–d","https://www.metmuseum.org/art/collection/search/544302"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2175,6 +2186,7 @@ function knowledge(i,j=0,present=modal){
   stepscat:["詩篇 134:1–3","PSA/134"],
   masoncat:["尼希米記 7:1–3","NEH/7"],
   tellcat:["約珥書 3:20","JOL/3"],
+  heedcat:["瑪拉基書 3:16–17","MAL/3"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2265,6 +2277,7 @@ function trailCompanion(l){
  if(companionUnits.stepscat.ids.includes(l.id)&&got(companionIds.stepscat))return companionIds.stepscat
  if(companionUnits.masoncat.ids.includes(l.id)&&got(companionIds.masoncat))return companionIds.masoncat
  if(companionUnits.tellcat.ids.includes(l.id)&&got(companionIds.tellcat))return companionIds.tellcat
+ if(companionUnits.heedcat.ids.includes(l.id)&&got(companionIds.heedcat))return companionIds.heedcat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
