@@ -290636,6 +290636,388 @@
       "meditation": "問完再聽",
       "faith": "保留真實的疑問",
       "range": "全卷"
+    },
+    "31057": {
+      "id": 31057,
+      "book": "瑪拉基書",
+      "day": 1059,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְאֶת־עֵשָׂו שָׂנֵאתִי",
+          "wəʾeṯ-ʿēśāw śānēʾṯî",
+          "以掃，我卻恨惡",
+          "瑪 1:3",
+          "以掃的名字放在動詞前，與上一句的雅各相對。接下來談地業、重建和拆毀。這裏不能把「惡」讀成一點偏好上的差別，也不能用它許可自己仇恨一個民族。[1][2][7][8][11]"
+        ],
+        [
+          "בָּגַדְתָּה בָּהּ",
+          "bāḡaḏtâ bāh",
+          "你向她失信了",
+          "瑪 2:14",
+          "這裏的「你」是單數，直接指出丈夫的責任。從 2:10 到 16，同一動詞出現五次。和修從「行詭詐」轉到「背棄」又轉回去，容易漏聽一個關鍵，先知用同一個字把對弟兄、對神和對妻子的失信連起來。[5][7][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜瑪拉基書 1",
+          "https://www.bible.com/zh-TW/bible/312/MAL.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜瑪拉基書 1",
+          "https://www.bible.com/zh-TW/bible/2625/MAL.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜瑪拉基書 1",
+          "https://www.bible.com/zh-TW/bible/40/MAL.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜瑪拉基書 2",
+          "https://www.bible.com/zh-TW/bible/312/MAL.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜瑪拉基書 2",
+          "https://www.bible.com/zh-TW/bible/2625/MAL.2.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜瑪拉基書 2",
+          "https://www.bible.com/zh-TW/bible/40/MAL.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 瑪 1、2，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mal.xml",
+          "原文底本"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Malachi 1，2–14 節，以東、祭司與供物",
+          "https://biblehub.com/commentaries/cambridge/malachi/1.htm",
+          "研經註釋"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Malachi 2，4–17 節，利未、婚約與休妻難句",
+          "https://biblehub.com/commentaries/cambridge/malachi/2.htm",
+          "研經註釋"
+        ],
+        [
+          "Matthew P. Harmon｜Malachi，The Gospel Coalition Bible Commentary，第一至第三場對話及 2:17，揀選、偏私和婚約",
+          "https://www.thegospelcoalition.org/commentary/malachi/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׂנא，恨惡（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8130.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בגד，失信與背叛（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/898.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜創 25:21–26，兄弟和兩國",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜俄 10–14，以東對兄弟的暴行",
+          "https://www.bible.com/zh-TW/bible/2625/OBA.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 22:17–25，許願的祭牲",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.22.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅 9:10–16，保羅的引文及論證",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "New International Version｜Malachi 2:16，正文與註 a，主語的另一種讀法",
+          "https://www.biblegateway.com/passage/?search=mal+2%3A16&version=NIV",
+          "譯本旁證"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Relief fragment with king Khufu's cattle，22.1.3a, b，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/543890",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 543890，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/543890",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:15",
+          "question": "第一個「一」指甚麼？",
+          "phrases": [
+            "神難道不是把你們**造成一體**",
+            "**一個人**如果還剩下一點靈性",
+            "神所作的不是**一個**嗎"
+          ],
+          "explanation": "原句很簡短，未明說「一」後面省了甚麼。前後兩譯想到神造的一，和修讀成一個人。不管怎樣理解開頭，末句都清楚吩咐不可背棄妻子。[4][5][6][7][9]"
+        },
+        {
+          "ref": "2:16",
+          "question": "除休妻以外，還提到甚麼？",
+          "phrases": [
+            "用**殘暴**遮蓋自己衣袍的人",
+            "衣服外面披上**暴力**的人",
+            "以**強暴**待妻子"
+          ],
+          "explanation": "前兩譯保留衣服的畫面，像把暴力披在身上。新譯本說明這暴力落在誰身上，讓人聽見第 14 節那位妻子的處境。[4][5][6][7]"
+        }
+      ],
+      "passage": "瑪拉基書 1–2",
+      "focus": [
+        "2:15",
+        "2:16"
+      ],
+      "images": [
+        [
+          "malachi-1059-543890.jpg",
+          "淺色石塊上的幾頭牛並排走着，牛角和腿部的輪廓互相交疊。",
+          "胡夫王的牛羣｜埃及石灰岩浮雕殘件，約主前 2551–2528 年",
+          "The Met · 22.1.3a, b · Rogers Fund and Edward S. Harkness Gift, 1922 · CC0",
+          "https://www.metmuseum.org/art/collection/search/543890",
+          "從一羣牲畜中選一隻，會先看甚麼？再讀第一章，留意人給誰挑禮物時會格外仔細。這件較早的埃及浮雕沒有記載以色列人的獻祭。[18][19][20]"
+        ]
+      ],
+      "devotionalLength": 253,
+      "themes": [
+        "神作婚約的見證"
+      ],
+      "history": [
+        "祭牲與省長"
+      ],
+      "arguments": [
+        "祭司的手與口"
+      ],
+      "connections": [
+        "創 25",
+        "俄",
+        "利 22",
+        "羅 9"
+      ],
+      "debates": [
+        "2:15–16 主語"
+      ],
+      "applications": [
+        "履行家中承諾"
+      ],
+      "studyFocus": "五次失信和休妻的語法",
+      "meditation": "家人的一個晚上",
+      "faith": "保護受暴者",
+      "range": "1、2"
+    },
+    "31059": {
+      "id": 31059,
+      "book": "瑪拉基書",
+      "day": 1060,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מְצָרֵף וּמְטַהֵר כֶּסֶף",
+          "məṣārēp̄ ûməṭahēr kesep̄",
+          "熬煉和潔淨銀子的人",
+          "瑪 3:3",
+          "兩個分詞說明工匠做的事。接下來，「潔淨」這動作有了新的對象，就是利未的子孫。問題從銀子純不純，轉到獻祭的人能否憑公義獻上。[2][7][8][11]"
+        ],
+        [
+          "וּמַרְפֵּא בִּכְנָפֶיהָ",
+          "ûmarpēʾ biḵnāp̄eihā",
+          "醫治在它的翅膀上",
+          "瑪 4:2",
+          "「它的」接回前面的太陽。三譯都把展開的翅膀理解為向外伸展的光線。留意下一個動作，感到醫治的那群人，現在也動起來了。希伯來聖經在 3:20。[4][5][6][7][9][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜瑪拉基書 3",
+          "https://www.bible.com/zh-TW/bible/312/MAL.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜瑪拉基書 3",
+          "https://www.bible.com/zh-TW/bible/2625/MAL.3.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜瑪拉基書 3",
+          "https://www.bible.com/zh-TW/bible/40/MAL.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜瑪拉基書 4",
+          "https://www.bible.com/zh-TW/bible/312/MAL.4.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜瑪拉基書 4",
+          "https://www.bible.com/zh-TW/bible/2625/MAL.4.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜瑪拉基書 4",
+          "https://www.bible.com/zh-TW/bible/40/MAL.4.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 瑪 3、4，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mal.xml",
+          "原文底本"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Malachi 3，1–5、7–18 節，潔淨利未人與敬畏者",
+          "https://biblehub.com/commentaries/cambridge/malachi/3.htm",
+          "研經註釋"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Malachi 4，1–6 節，日光、摩西與以利亞",
+          "https://biblehub.com/commentaries/cambridge/malachi/4.htm",
+          "研經註釋"
+        ],
+        [
+          "Matthew P. Harmon｜Malachi，The Gospel Coalition Bible Commentary，第四至第六場對話與結語，什一、轉向和約翰",
+          "https://www.thegospelcoalition.org/commentary/malachi/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צרף，冶煉（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6884.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כנף，翅膀（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3671.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜瑪 2:4–9、17，祭司與公平的問題",
+          "https://www.bible.com/zh-TW/bible/2625/MAL.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 14:27–29，第三年的十分之一",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.14.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 13:10–13，利未人與庫房",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.13.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜林後 9:5–9，樂意的捐獻",
+          "https://www.bible.com/zh-TW/bible/2625/2CO.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路 1:13–17，約翰的職事",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜太 11:7–15，耶穌談約翰",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.11.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Weight equal to five deben，35.9.5，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/543881",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 543881，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/543881",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:10",
+          "question": "倉庫裏的糧食有甚麼用途？",
+          "phrases": [
+            "好使**我的家中**有糧食",
+            "使**我家**有糧",
+            "使**我家中**有糧"
+          ],
+          "explanation": "三譯都先說神的家，再提天上的窗戶。人若從自己可以得多少讀起，便會漏去這個吩咐排在前面的目的。[1][2][3][8]"
+        },
+        {
+          "ref": "4:2",
+          "question": "公義的太陽帶來甚麼？",
+          "phrases": [
+            "它的光線**帶來痊癒**",
+            "其光線有**醫治的能力**",
+            "它的光線有**醫治的功能**"
+          ],
+          "explanation": "標準譯本先讓人看到復元的結果，和修和新譯本形容日光能做的事。三譯接着都讓我們看見牛犢跳躍，醫治帶來的活力也就看得見了。[4][5][6][9]"
+        }
+      ],
+      "passage": "瑪拉基書 3–4",
+      "focus": [
+        "3:10",
+        "4:2"
+      ],
+      "images": [
+        [
+          "malachi-1060-543881.jpg",
+          "一塊淺黃色的長方形砝碼，四角圓滑，一面刻有記號。",
+          "重五德本的砝碼｜埃及，約主前 2649–2100 年",
+          "The Met · 35.9.5 · Gift of  Edward S. Harkness, 1935 · CC0",
+          "https://www.metmuseum.org/art/collection/search/543881",
+          "這件古埃及砝碼讓人想到實際交收。第 5 節提到哪些人無法自行決定能得到多少？經文沒有說當時用這種單位發工錢。[19][20][21]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "公平與潔淨"
+      ],
+      "history": [
+        "十分一的不同供應"
+      ],
+      "arguments": [
+        "稱誰有福"
+      ],
+      "connections": [
+        "申 14",
+        "尼 13",
+        "林後 9",
+        "路 1",
+        "太 11"
+      ],
+      "debates": [
+        "不把農地應許折算個人回報"
+      ],
+      "applications": [
+        "及時付款"
+      ],
+      "studyFocus": "誰能吃到糧食",
+      "meditation": "桌上未辦的單據",
+      "faith": "先讓神察驗自己的手",
+      "range": "3、4"
     }
   },
   "canonical": {
