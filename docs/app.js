@@ -17,7 +17,7 @@ const isPsalmStudy=l=>l?.book==='詩篇'&&(l.kind==='詩歌研讀'||l.kind==='�
 const psalmItems=all.filter(isPsalmStudy)
 // Keep the seven earlier groups in their original packs, including saved downloads.
 const zionPsalms={slug:'psalms6',name:'詩篇',pack:37,staged:true,
- schedule:all.filter(l=>l.book==='詩篇'&&[57,64].includes(l.segment)),items:psalmItems.slice(59)}
+ schedule:all.filter(l=>l.book==='詩篇'&&[57,64,69].includes(l.segment)),items:psalmItems.slice(59)}
 const vols=[
  ['exodus','出埃及記','EXO','出',[8,10,12]],
  ['hebrews','希伯來書','HEB','來',[11,14]],
@@ -353,7 +353,7 @@ function studyLibrary(list,groups,abbr,chapters,pinned){
 function psalmLibrary(){
  const current=isPsalmStudy(focus())?focus():psalmItems.find(l=>!done(l.id))||psalmItems[0]
  const later=route.segments.map((s,i)=>[s,all.filter(l=>l.book==='詩篇'&&l.segment===i&&!isPsalmStudy(l))]).filter(([,ls])=>ls.length)
- return `<div class="soft stack"><div class="spread"><div><h2>詩篇選讀</h2><p class="muted">Day 73–80、175–181、288–293、327–332、466–476、523–533、666–675、868–${Math.min(876,psalmItems.at(-1).day)}${psalmItems.length>68?'、979–'+psalmItems.at(-1).day:''} · 已完成 ${psalmDone()} / ${psalmItems.length} 篇</p></div>${btn('offline',psalmPinned||newPins[0]||newPins[8]||newPins[14]||newPins[25]||newPins[33]?'離線管理':'下載選讀','btn')}</div>
+ return `<div class="soft stack"><div class="spread"><div><h2>詩篇選讀</h2><p class="muted">Day 73–80、175–181、288–293、327–332、466–476、523–533、666–675、868–${Math.min(876,psalmItems.at(-1).day)}${psalmItems.length>68?'、979–'+Math.min(986,psalmItems.at(-1).day):''}${psalmItems.length>76?'、1033–'+psalmItems.at(-1).day:''} · 已完成 ${psalmDone()} / ${psalmItems.length} 篇</p></div>${btn('offline',psalmPinned||newPins[0]||newPins[8]||newPins[14]||newPins[25]||newPins[33]?'離線管理':'下載選讀','btn')}</div>
  <div class="bar"><div style="width:${100*psalmDone()/psalmItems.length}%"></div></div>
  ${btn('read:'+current.id,current.name+'　'+current.title+'　›','mark-start')}</div>
  <h3 class="mark-part">從有福的人到受造世界的讚美</h3>
@@ -364,7 +364,8 @@ function psalmLibrary(){
  <h3 class="mark-part">受膏、悔罪與尋求庇護 · 詩篇 20–28、30–32、51</h3><div class="paper unit psalm-list">${psalmItems.slice(38,49).map(entry).join('')}</div>
  <h3 class="mark-part">義人受苦的禱告 · 詩篇 34–43、49、73</h3><div class="paper unit psalm-list">${psalmItems.slice(49,59).map(entry).join('')}</div>
  <h3 class="mark-part">聖城危急時的群體祈禱 · 詩篇 44–48、50、74–76、79–80</h3><div class="paper unit psalm-list">${psalmItems.slice(59,68).map(entry).join('')}</div>
- ${psalmItems.length>68?`<h3 class="mark-part">從節期的呼聲到普世的歡呼 · 詩篇 81–89、97–100</h3><div class="paper unit psalm-list">${psalmItems.slice(68).map(entry).join('')}</div>`:''}
+ ${psalmItems.length>68?`<h3 class="mark-part">從節期的呼聲到普世的歡呼 · 詩篇 81–89、97–100</h3><div class="paper unit psalm-list">${psalmItems.slice(68,76).map(entry).join('')}</div>`:''}
+ ${psalmItems.length>76?`<h3 class="mark-part">從遠方到殿中 · 詩篇 120–134</h3><div class="paper unit psalm-list">${psalmItems.slice(76).map(entry).join('')}</div>`:''}
  <h3 class="mark-part">四年計劃中的其他詩篇</h3>
  <p class="muted">以下日子提供經文分段、閱讀提示和手帳。</p>`+
  later.map(([s,ls])=>'<details class="paper unit segment"><summary><span class="stretch"><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small>'+s.title+'</span><small>'+ls.filter(l=>done(l.id)).length+' / '+ls.length+'</small></summary>'+ls.map(entry).join('')+'</details>').join('')

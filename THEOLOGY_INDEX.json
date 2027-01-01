@@ -286215,6 +286215,384 @@
       "meditation": "位置與說話。",
       "faith": "帝國仍在。",
       "range": "10"
+    },
+    "31027": {
+      "id": 31027,
+      "book": "詩篇",
+      "day": 1033,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אֲנִי שָׁלוֹם",
+          "ʾănî šālôm",
+          "我就是和平",
+          "詩 120:7",
+          "原句只有代詞和名詞，緊接第 6 節末尾那個「和平」。這人恨不得全身都表明心意。讀到下半句的「他們」，才聽見這麼用力說話的原因。到了 122:8，同一個名詞譯成「平安」，成了向城所說的祝願。[2][4][6][9][12]"
+        ],
+        [
+          "שֹׁמְרֶךָ",
+          "šōmreḵā",
+          "保護你的那一位",
+          "詩 121:3、5",
+          "分詞接上單數的「你」。第 4 節，同一個動詞帶出的是全以色列。第 7、8 節改用動詞說祂會保護誰、保護甚麼。把第 3–8 節的「保護」逐一點算，共有六處。那雙會打滑的腳一直沒有離開祂的視線。[4][7][10][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 120",
+          "https://www.bible.com/zh-TW/bible/312/PSA.120.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 120",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.120.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 120",
+          "https://www.bible.com/zh-TW/bible/40/PSA.120.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 120–122，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 120–122，朝聖和三首詩的聲音",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 120，3–7 節，舌頭、兩處遠地和和平",
+          "https://biblehub.com/commentaries/cambridge/psalms/120.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 121，1–8 節，問答、祝願和肯定",
+          "https://biblehub.com/commentaries/cambridge/psalms/121.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 122，1–5、6–9 節，城門及為城求福",
+          "https://biblehub.com/commentaries/cambridge/psalms/122.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שלום，和平與安好（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7965.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שמר，看守、保護（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8104.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 121",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.121.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 122",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.122.RCUV",
+          "經文對讀"
+        ],
+        [
+          "中文標準譯本｜詩篇 121",
+          "https://www.bible.com/zh-TW/bible/312/PSA.121.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 121",
+          "https://www.bible.com/zh-TW/bible/40/PSA.121.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜詩篇 122",
+          "https://www.bible.com/zh-TW/bible/312/PSA.122.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 122",
+          "https://www.bible.com/zh-TW/bible/40/PSA.122.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩 100:4–5",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.100.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 10:3",
+          "https://www.bible.com/zh-TW/bible/2625/EST.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Porte de David, Intérieur，2005.100.373.141，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/287032",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 287032，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/287032",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "120:7",
+          "question": "怎樣聽懂「我」和「和平」的關係？",
+          "phrases": [
+            "我**要**和平",
+            "我**願**和平",
+            "我**希望有**和平"
+          ],
+          "explanation": "三譯都把心願說明，讓我們明白這人想跟人怎樣相處。再讀下一句，他付諸行動的方法就是開口，回應他的卻是戰爭。[1][2][3][6]"
+        },
+        {
+          "ref": "121:3",
+          "question": "腳下出了甚麼問題？",
+          "phrases": [
+            "你的腳**動搖**",
+            "你的腳**搖動**",
+            "你的腳**滑倒**"
+          ],
+          "explanation": "新譯本令人看見失足的情形。原文兩次用 אַל，通常用於表達願望，可讀成「願祂不讓你的腳動搖」。三譯都讀出把握，與第 4 節明確的否定互相呼應。[4][7][11][13][14]"
+        },
+        {
+          "ref": "122:8",
+          "question": "祝福送到哪裏？",
+          "phrases": [
+            "願你**裡面**有平安",
+            "願**你**平安",
+            "願你**中間**有平安"
+          ],
+          "explanation": "和修直接祝福整座城。把標準譯本的「裡面」和新譯本的「中間」讀回第 2 節，就會想起那一雙雙已經站在城門以內的腳。[4][8][12][15][16]"
+        }
+      ],
+      "passage": "詩篇 120–122",
+      "focus": [
+        "120:7",
+        "121:3",
+        "122:8"
+      ],
+      "images": [
+        [
+          "psalms-1033-287032.jpg",
+          "一道石砌城門，路面斜斜伸向門洞，旁邊有較矮的建築。",
+          "耶路撒冷，大衛門內側｜Auguste Salzmann 攝，1854 年，紙底片鹽印相片",
+          "The Met · 2005.100.373.141 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/287032",
+          "試站在攝影者的位置，從城裏回望來路。詩 122:2 的人已站在哪一邊？這張十九世紀的照片只幫助想像站在門內的視角，門名不能用來判定大衛時代的城門位置。[19][20][21]"
+        ]
+      ],
+      "devotionalLength": 267,
+      "themes": [
+        "和平",
+        "守護",
+        "共同敬拜"
+      ],
+      "history": [
+        "兩處遠地",
+        "耶路撒冷城門"
+      ],
+      "arguments": [
+        "發言受阻、同行、向城求平安"
+      ],
+      "connections": [
+        "詩 100",
+        "斯 10"
+      ],
+      "debates": [
+        "上行背景",
+        "121:3 語氣"
+      ],
+      "applications": [
+        "走廊與街市祝福"
+      ],
+      "studyFocus": "腳的單複數和說話對象。",
+      "meditation": "腳與祝福的理由。",
+      "faith": "不把保護讀成免災或要求冒險。",
+      "range": "120、121、122"
+    },
+    "11029": {
+      "id": 11029,
+      "book": "詩篇",
+      "day": 1034,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "חָנֵּנוּ",
+          "ḥānnēnû",
+          "求祢憐憫我們",
+          "詩 123:3",
+          "向一位發出的懇求，字尾表示「我們」。上一節說到「他」會憐憫，這一節連說兩次同一個請求，中間呼喚耶和華的名。等候的人立即向祂說話。[2][4][5][8]"
+        ],
+        [
+          "נִמְלָטָה … נִמְלָטְנוּ",
+          "nimləṭâ … nimlāṭnû",
+          "它逃脫了／我們逃脫了",
+          "詩 124:7",
+          "第一個動詞是陰性單數，跟前面「我們的性命」這個陰性名詞呼應。末句單獨寫出「我們」，動詞的字尾也有「我們」。一隻鳥的動作，成了整群人能說出的經歷。[4][7][9][10]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 123",
+          "https://www.bible.com/zh-TW/bible/312/PSA.123.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 123",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.123.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 123",
+          "https://www.bible.com/zh-TW/bible/40/PSA.123.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 123–124，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 123–124，領唱與眾人的聲音",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 123，2–4 節，家戶與仰望",
+          "https://biblehub.com/commentaries/cambridge/psalms/123.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 124，1–7 節，假設及羅網",
+          "https://biblehub.com/commentaries/cambridge/psalms/124.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חנן，施恩（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2603.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מלט，逃脫，詩 124:7（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4422.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 124",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.124.RCUV",
+          "經文對讀"
+        ],
+        [
+          "中文標準譯本｜詩篇 124",
+          "https://www.bible.com/zh-TW/bible/312/PSA.124.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 124",
+          "https://www.bible.com/zh-TW/bible/40/PSA.124.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩 121:1–2",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.121.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 2:19–20",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Netting Birds, Tomb of Khnumhotep，33.8.18，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/544550",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544550，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544550",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "123:2",
+          "question": "他們望到甚麼時候？",
+          "phrases": [
+            "直到他**恩待**我們",
+            "直到他**憐憫**我們",
+            "直到他向我們**施恩**"
+          ],
+          "explanation": "三譯都把「直到」留了下來。和修的「憐憫」讓人聽見苦情。標準譯本和新譯本的「恩」提醒我們，能改變眼前遭遇的幫助仍要從主而來。[1][2][3][8]"
+        },
+        {
+          "ref": "124:1",
+          "question": "誰在這一邊？",
+          "phrases": [
+            "耶和華**在我們這邊**",
+            "耶和華**幫助我們**",
+            "耶和華**幫助我們**"
+          ],
+          "explanation": "原句用一個短語說祂為着我們。標準譯本讓我們看見祂站在哪一邊，和修與新譯本讓我們聽見第 8 節才明說的幫助。回頭看第 2 節，站起來對付他們的是誰？[4][7][10][11][12]"
+        }
+      ],
+      "passage": "詩篇 123–124",
+      "focus": [
+        "123:2",
+        "124:1"
+      ],
+      "images": [
+        [
+          "psalms-1034-544550.jpg",
+          "左方人物拉住繩索，右方成群的鳥擠在網裏。",
+          "《捕鳥》｜Nina de Garis Davies 紙本彩繪摹本，原畫在埃及貝尼哈桑墓室，約主前 1897–1878 年",
+          "The Met · 33.8.18 · Rogers Fund, 1933 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544550",
+          "順着繩子看，誰的動作能令鳥群失去出路？把目光留在網線上，想一想詩 124:7 那一道裂口。圖示埃及的捕鳥方法，詩沒有交代用的是哪一種網。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "仰望",
+        "拯救"
+      ],
+      "history": [
+        "家戶供應與捕鳥圖"
+      ],
+      "arguments": [
+        "三雙眼睛兩隻手，未竟假設和真實逃脫"
+      ],
+      "connections": [
+        "詩 121",
+        "尼 2"
+      ],
+      "debates": [
+        "手勢或供應，受苦時期"
+      ],
+      "applications": [
+        "制止轉傳嘲弄"
+      ],
+      "studyFocus": "兩次求告與兩次假設。",
+      "meditation": "受盡藐視及三種危險。",
+      "faith": "不把受辱者趕到感恩的下一步。",
+      "range": "123、124"
     }
   },
   "canonical": {
