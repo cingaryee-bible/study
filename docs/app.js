@@ -641,6 +641,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ tellcat:{name:"從述說災情到世代安居",ids:[11051,11052,11053,11054,11055,11056]},
  masoncat:{name:"從查看廢墟到城門交託",ids:[11037,31038,11040,11041,11042,11043,11044]},
  stepscat:{name:"上行之詩十五首",ids:[31027,11029,31030,11032,31033,31035]},
  feastcat:{name:"從王的宴席到各家分送食物",ids:[11016,11017,11018,11019,11020,11021,31022,11024,11025,11026]},
@@ -2072,7 +2073,17 @@ registerStudyExtras([
   "插畫的彎度和刻紋取意於較晚的角製號角。約珥書沒有交代兩次是誰吹的，或有沒有換一支角。",
   [["中文標準譯本 · 珥 2","https://www.bible.com/zh-TW/bible/312/JOL.2.CSBT"],["和合本修訂版．神版 · 珥 2","https://www.bible.com/zh-TW/bible/2625/JOL.2.RCUV"],["新譯本 · 珥 2","https://www.bible.com/zh-TW/bible/40/JOL.2.CNV"],["OSHB · 珥 2:1、15–17","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml"],["S. R. Driver · 珥 2:1、15，號角的兩次用途","https://biblehub.com/commentaries/cambridge/joel/2.htm"],["The Met · 89.4.2899","https://www.metmuseum.org/art/collection/search/503949"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.tellcat="奶油色重點虎斑貓披綠斗篷，低頭跟繫着珊瑚紅領巾的小虎斑貓說話。"
+exhibits.jlTell=["joel-story.jpg","兩名女子和一個孩子｜埃及，約主前 1981–1500 年。試從側面辨認三個不同高度的身影。這件作品可以幫我們留意同一畫面裏的大人和孩子，無法斷定他們的親屬關係或對話。","The Met · 22.2.35 · Rogers Fund, 1922 · CC0","https://www.metmuseum.org/art/collection/search/544225"]
+registerStudyExtras([
+ ["tellcat","傳述旅伴",[11052,11055],"jlTell","約珥書 1:2–3","JOL/1","小孩長大了，下一句由誰說？",
+  "請一個人先讀「你們」，另一個人讀「子」。接着，剛才讀「子」的人要接過哪一個角色？",
+  "聽見故事的孩子，接着要把故事傳給自己的孩子。第一章第 3 節末了那個接棒的人稱為 דּוֹר אַחֵר（dôr ʾaḥēr），「另一代」。到 3:20，「代」又出現，而且一連兩次。和修譯成「萬代」。原來書末也有目光投向那一代還沒有出生的人。",
+  "再讀 1:3 和 3:20。前一句向聽眾託付哪一段記憶？後一句說到哪一座城仍會有人住下來？",
+  "斗篷和紅領巾把兩代聽眾分開。貓的大小、衣物和相處的姿勢都是想像。",
+  [["中文標準譯本 · 珥 1","https://www.bible.com/zh-TW/bible/312/JOL.1.CSBT"],["和合本修訂版．神版 · 珥 1","https://www.bible.com/zh-TW/bible/2625/JOL.1.RCUV"],["新譯本 · 珥 1","https://www.bible.com/zh-TW/bible/40/JOL.1.CNV"],["中文標準譯本 · 珥 3","https://www.bible.com/zh-TW/bible/312/JOL.3.CSBT"],["和合本修訂版．神版 · 珥 3","https://www.bible.com/zh-TW/bible/2625/JOL.3.RCUV"],["新譯本 · 珥 3","https://www.bible.com/zh-TW/bible/40/JOL.3.CNV"],["OSHB · 珥 1:3、4:20，希伯來文分章","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml"],["S. R. Driver · 珥 1:2–3，親歷與轉述","https://biblehub.com/commentaries/cambridge/joel/1.htm"],["The Met · 22.2.35","https://www.metmuseum.org/art/collection/search/544225"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2152,6 +2163,7 @@ function knowledge(i,j=0,present=modal){
   feastcat:["以斯帖記 9:19、22","EST/9"],
   stepscat:["詩篇 134:1–3","PSA/134"],
   masoncat:["尼希米記 7:1–3","NEH/7"],
+  tellcat:["約珥書 3:20","JOL/3"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2241,6 +2253,7 @@ function trailCompanion(l){
  if(companionUnits.feastcat.ids.includes(l.id)&&got(companionIds.feastcat))return companionIds.feastcat
  if(companionUnits.stepscat.ids.includes(l.id)&&got(companionIds.stepscat))return companionIds.stepscat
  if(companionUnits.masoncat.ids.includes(l.id)&&got(companionIds.masoncat))return companionIds.masoncat
+ if(companionUnits.tellcat.ids.includes(l.id)&&got(companionIds.tellcat))return companionIds.tellcat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat

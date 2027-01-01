@@ -290223,6 +290223,208 @@
       "meditation": "一名孩子的需要",
       "faith": "不以報應作販賣人口的許可",
       "range": "3"
+    },
+    "11056": {
+      "id": 11056,
+      "book": "約珥書",
+      "day": 1057,
+      "kind": "整合",
+      "revision": 2,
+      "words": [
+        [
+          "יִקְרָא בְּשֵׁם יְהוָה",
+          "yiqrāʾ ḇəšēm YHWH",
+          "求告耶和華的名",
+          "珥 2:32",
+          "開頭「凡」字後面這個動詞是單數，說到每一個呼求的人。到了句末，原來的動詞換了形式和主語，現在是耶和華在呼召人。[5][10][12][15]"
+        ],
+        [
+          "שֹׁכֵן בְּצִיּוֹן",
+          "šōḵēn bəṣiyyôn",
+          "住在錫安",
+          "珥 3:17、21",
+          "分詞描寫居住的狀態。第 17 節神自己說住在錫安，第 21 節換成第三人稱，再一次宣告耶和華住在那裏。這句話為全書收筆。[8][10][13][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜約珥書 1",
+          "https://www.bible.com/zh-TW/bible/312/JOL.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜約珥書 1",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜約珥書 1",
+          "https://www.bible.com/zh-TW/bible/40/JOL.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/312/JOL.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.2.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/40/JOL.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜約珥書 3",
+          "https://www.bible.com/zh-TW/bible/312/JOL.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜約珥書 3",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.3.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜約珥書 3",
+          "https://www.bible.com/zh-TW/bible/40/JOL.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 珥 1、2、3，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml",
+          "原文底本"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Joel 1，2–4、9–10、19–20 節，傳講及祭物",
+          "https://biblehub.com/commentaries/cambridge/joel/1.htm",
+          "研經註釋"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Joel 2，11–17、26–32 節，召集和求告",
+          "https://biblehub.com/commentaries/cambridge/joel/2.htm",
+          "研經註釋"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Joel 3，16–21 節，居所及水源",
+          "https://biblehub.com/commentaries/cambridge/joel/3.htm",
+          "研經註釋"
+        ],
+        [
+          "Irv Busenitz｜Joel，The Gospel Coalition Bible Commentary，全卷結構與耶和華的日子",
+          "https://www.thegospelcoalition.org/commentary/joel/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קרא，呼求、呼召（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7121.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁכן，居住（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7931.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 78:1–8，向另一代講述",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.78.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜瑪 1:6–8，祭壇上的禮物",
+          "https://www.bible.com/zh-TW/bible/2625/MAL.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Reaping Grain, Tomb of Tjay，30.4.126，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/544555",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544555，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544555",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:9",
+          "question": "斷了哪兩樣祭物？",
+          "phrases": [
+            "**素祭和酒祭**",
+            "**素祭和澆酒祭**",
+            "**素祭和奠祭**"
+          ],
+          "explanation": "三譯都把兩樣並排。和修用一個「澆」字讓人想到酒怎樣獻上，第一章的葡萄園就和祭壇連起來了。[1][2][3][11]"
+        },
+        {
+          "ref": "2:32",
+          "question": "在倖存的人中還聽見甚麼？",
+          "phrases": [
+            "在倖存者中，必有**耶和華所召喚的**",
+            "凡**耶和華所召的**，都在餘民之列",
+            "在劫後餘生的人中，必有**耶和華所呼召的**"
+          ],
+          "explanation": "和修先指出神所召的人。另兩譯從劫後留下的人說起。三譯都讓我們聽見在人的呼求之外，還有神的呼聲。[4][5][6][10]"
+        },
+        {
+          "ref": "3:18",
+          "question": "水從哪裏來？",
+          "phrases": [
+            "泉源從**耶和華的殿中**流出",
+            "泉源從**耶和華的殿中**流出",
+            "泉源從**耶和華的殿裡**流出來"
+          ],
+          "explanation": "三譯都把水源帶到殿中。想起卷首溪水乾涸，才知道連谷裏也有水流到，是多大的改變。[2][7][8][9]"
+        }
+      ],
+      "passage": "約珥書整合",
+      "focus": [
+        "1:9",
+        "2:32",
+        "3:18"
+      ],
+      "images": [
+        [
+          "joel-1057-544555.jpg",
+          "畫面中的人伸手收割穀物，成排的穀莖在腰間展開。",
+          "《收割穀物》｜戴維斯據埃及 Tjay 墓壁畫摹繪，紙本蛋彩",
+          "The Met · 30.4.126 · Rogers Fund, 1930 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544555",
+          "這是後世摹本。畫中人把穀物從田裏帶走以前，必須先有成熟的穗子。回頭想想，若有一天不能收割，祭壇上還會少了甚麼？[19][20][21]"
+        ]
+      ],
+      "devotionalLength": 261,
+      "themes": [
+        "神住在哪裏"
+      ],
+      "history": [
+        "農事和獻祭"
+      ],
+      "arguments": [
+        "誰聽、何物可獻、誰能當得起"
+      ],
+      "connections": [
+        "詩 78",
+        "瑪 1"
+      ],
+      "debates": [
+        "保留未寫的復祭場景"
+      ],
+      "applications": [
+        "三句講述"
+      ],
+      "studyFocus": "殿門前的兩個方向",
+      "meditation": "講述等待",
+      "faith": "受苦中也可呼求",
+      "range": "約珥書 1:2–4、9–10、16–20、約珥書 2:11–19、24–32、約珥書 3:14–18、21"
     }
   },
   "canonical": {
