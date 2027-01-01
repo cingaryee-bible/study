@@ -210167,7 +210167,7 @@
       "day": 739,
       "book": "約拿書",
       "kind": "書卷導論",
-      "revision": 7,
+      "revision": 8,
       "words": [
         [
           "קוּם",
@@ -210185,81 +210185,96 @@
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》約拿書第 1 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/JON.1.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》約拿書第 1 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》約拿書第 1 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/JON.1.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
-          "希伯來文底本"
-        ],
-        [
-          "NET Bible｜Jonah 1，1:2 的連續命令與宣告對象",
-          "https://www.biblegateway.com/passage/?search=Jonah+1&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "ESV Global Study Bible｜Introduction to Jonah，先知時代、兩組平行場景及結尾",
-          "https://www.esv.org/resources/esv-global-study-bible/introduction-to-jonah/",
-          "書卷導論"
-        ],
-        [
-          "Christopher B. Hays｜Jonah and God’s Mercy，諷刺、方位與先知的角色",
-          "https://www.workingpreacher.org/?print-all=56575",
-          "Working Preacher"
-        ],
-        [
-          "NABRE｜The Book of Jonah，名字、成書、敘事與新約的重讀",
-          "https://bible.usccb.org/bible/jonah/0",
-          "書卷導論"
-        ],
-        [
-          "Luther Seminary｜Introductory Issues in Jonah，文體、詩歌、編成與讀者",
-          "https://enterthebible.org/courses/jonah/lessons/introductory-issues-in-jonah/",
-          "Enter the Bible"
-        ],
-        [
-          "《和合本修訂版・神版》王下 14:23–27，耶羅波安與先知約拿",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版・神版》何 14:3、9，亞述與上主的道",
-          "https://www.bible.com/zh-TW/bible/2625/HOS.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "大英博物館｜Discover the Arab World，第 27 頁，Stone relief of the siege of Lachish",
-          "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27",
-          "歷史背景"
-        ],
-        [
-          "The Met｜Francesco Rosselli，The Prophet Jonah，29.16.24",
-          "https://www.metmuseum.org/art/collection/search/625983",
-          "館藏原頁"
-        ],
-        [
-          "《和合本修訂版・神版》提後 3:14–17，聖經的默示與教導",
-          "https://www.bible.com/zh-TW/bible/2625/2TI.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版・神版》拿 3:1–4，第二次差遣",
-          "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》約拿書第 1 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/JON.1.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》約拿書第 1 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》約拿書第 1 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/JON.1.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜Jonah 1，1:2 的連續命令與宣告對象",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah+1&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 6,
+          "label": "ESV Global Study Bible｜Introduction to Jonah，先知時代、兩組平行場景及結尾",
+          "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-jonah/",
+          "category": "書卷導論"
+        },
+        {
+          "number": 7,
+          "label": "Christopher B. Hays｜Jonah and God’s Mercy，諷刺、方位與先知的角色",
+          "url": "https://www.workingpreacher.org/?print-all=56575",
+          "category": "Working Preacher"
+        },
+        {
+          "number": 8,
+          "label": "NABRE｜The Book of Jonah，名字、成書、敘事與新約的重讀",
+          "url": "https://bible.usccb.org/bible/jonah/0",
+          "category": "書卷導論"
+        },
+        {
+          "number": 9,
+          "label": "Luther Seminary｜Introductory Issues in Jonah，文體、詩歌、編成與讀者",
+          "url": "https://enterthebible.org/courses/jonah/lessons/introductory-issues-in-jonah/",
+          "category": "Enter the Bible"
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版・神版》王下 14:23–27，耶羅波安與先知約拿",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版・神版》何 14:3、9，亞述與上主的道",
+          "url": "https://www.bible.com/zh-TW/bible/2625/HOS.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 12,
+          "label": "大英博物館｜Discover the Arab World，第 27 頁，Stone relief of the siege of Lachish",
+          "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27",
+          "category": "歷史背景"
+        },
+        {
+          "number": 13,
+          "label": "The Met｜Francesco Rosselli，The Prophet Jonah，29.16.24",
+          "url": "https://www.metmuseum.org/art/collection/search/625983",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 14,
+          "label": "《和合本修訂版・神版》提後 3:14–17，聖經的默示與教導",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2TI.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 15,
+          "label": "《和合本修訂版・神版》拿 3:1–4，第二次差遣",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        }
       ],
       "compareGroups": [
         {
@@ -210314,7 +210329,8 @@
         "誰看見、誰呼求、誰聽，至 744 留一行。"
       ],
       "connections": [
-        "中文正典俄巴底亞、約拿、彌迦；手帳 709 王下 14、738 何 14、745 賽導論。"
+        "中文正典俄巴底亞、約拿、彌迦；手帳 709 王下 14、738 何 14、745 賽導論。",
+        "從何西阿的外交依附轉入先知的差遣，父子同名可定位，無從據此斷成書日期或內心動機。"
       ],
       "debates": [
         "人物年代、歸回後說與聽眾推想；先知故事或比喻，詩歌成層。"
@@ -210325,14 +210341,21 @@
       "studyFocus": "聽見「起來」，怎知道先知是否照着做？",
       "meditation": "1:2–3 兩地與上主所見已在題內交代，從首段猜想與盼望回應，不必開啟試讀或對讀。",
       "faith": "文體不能用排除神蹟作前設，提後 3 與默示。",
-      "range": "全卷"
+      "range": "全卷",
+      "annual3": {
+        "focus": "何 14 的禱詞與拿 1 的差遣",
+        "study": "亞述救不了我們的禱告，接上奉差往亞述大城的敘事。王下只點出先知的話應驗，沒有敘述這次差遣。",
+        "meditation": "上主留意一城之惡，給受過傷的人留下顧慮的位置。",
+        "relationship": "從何西阿的外交依附轉入先知的差遣，父子同名可定位，無從據此斷成書日期或內心動機。",
+        "action": "寫一句給尼尼微的話，744 回看。"
+      }
     },
     "10726": {
       "id": 10726,
       "day": 740,
       "book": "約拿書",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "words": [
         [
           "וַיֵּרֶד",
@@ -210351,61 +210374,72 @@
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》約拿書第 1 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/JON.1.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》約拿書第 1 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》約拿書第 1 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/JON.1.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
-          "希伯來文底本"
-        ],
-        [
-          "NET Bible｜Jonah 1，抽籤、拋擲、划槳、敬畏與獻祭",
-          "https://www.biblegateway.com/passage/?search=Jonah+1&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "Jay Sklar｜Jonah，1:1–16，約拿的宣認與水手的行動",
-          "https://www.thegospelcoalition.org/commentary/jonah/",
-          "The Gospel Coalition 釋經"
-        ],
-        [
-          "Christopher B. Hays｜Jonah and God’s Mercy，諷刺、方位與先知的角色",
-          "https://www.workingpreacher.org/?print-all=56575",
-          "Working Preacher"
-        ],
-        [
-          "The Met｜Stefano della Bella，Water，2012.136.430.2",
-          "https://www.metmuseum.org/art/collection/search/410876",
-          "館藏原頁"
-        ],
-        [
-          "《和合本修訂版・神版》詩 107:23–32，商旅、海浪與稱謝",
-          "https://www.bible.com/zh-TW/bible/2625/PSA.107.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版・神版》拿 3:6–9，王的諭令與盼望",
-          "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "Bible Hub｜拿 1:13，划槳、回到陸地與「不能」",
-          "https://biblehub.com/text/jonah/1-13.htm",
-          "逐詞對照"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》約拿書第 1 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/JON.1.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》約拿書第 1 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》約拿書第 1 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/JON.1.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜Jonah 1，抽籤、拋擲、划槳、敬畏與獻祭",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah+1&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 6,
+          "label": "Jay Sklar｜Jonah，1:1–16，約拿的宣認與水手的行動",
+          "url": "https://www.thegospelcoalition.org/commentary/jonah/",
+          "category": "The Gospel Coalition 釋經"
+        },
+        {
+          "number": 7,
+          "label": "Christopher B. Hays｜Jonah and God’s Mercy，諷刺、方位與先知的角色",
+          "url": "https://www.workingpreacher.org/?print-all=56575",
+          "category": "Working Preacher"
+        },
+        {
+          "number": 8,
+          "label": "The Met｜Stefano della Bella，Water，2012.136.430.2",
+          "url": "https://www.metmuseum.org/art/collection/search/410876",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版・神版》詩 107:23–32，商旅、海浪與稱謝",
+          "url": "https://www.bible.com/zh-TW/bible/2625/PSA.107.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版・神版》拿 3:6–9，王的諭令與盼望",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 11,
+          "label": "Bible Hub｜拿 1:13，划槳、回到陸地與「不能」",
+          "url": "https://biblehub.com/text/jonah/1-13.htm",
+          "category": "逐詞對照"
+        }
       ],
       "compareGroups": [
         {
@@ -210493,7 +210527,8 @@
         "三次做改換人稱，祈求不負血債；風止後第三次怕指向耶和華。"
       ],
       "connections": [
-        "詩 107，呼應第 38 日風浪，拿 3:9 與 744。"
+        "詩 107，呼應第 38 日風浪，拿 3:9 與 744。",
+        "詩人引導蒙救者稱謝。敘事另有自稱敬畏的逃跑者，水手的祭與願也不交代地點。"
       ],
       "debates": [
         "認責與動機不可等同；獻祭地點未明，NET 與 Sklar 分讀。"
@@ -210504,14 +210539,21 @@
       "studyFocus": "海止後敬畏誰？水手把上主的旨意與自己的責任怎樣放進同一句禱告？",
       "meditation": "5、12–14 可辨人與貨物，責任題與實踐不要求另讀。",
       "faith": "抽籤與投海不成規條，不按災難判罪。",
-      "range": "1"
+      "range": "1",
+      "annual3": {
+        "focus": "風暴中從拋貨到抬人",
+        "study": "海與旱地的創造主在自白裏出現，水手卻先用槳試着回到乾地。怕風浪、怕惹事、敬畏耶和華逐次聽。",
+        "meditation": "人命與血債的顧慮，誰付了未算進船費的代價？",
+        "relationship": "詩人引導蒙救者稱謝。敘事另有自稱敬畏的逃跑者，水手的祭與願也不交代地點。",
+        "action": "補回所欠或接手善後。"
+      }
     },
     "10727": {
       "id": 10727,
       "day": 741,
       "book": "約拿書",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "words": [
         [
           "וַתַּעַל",
@@ -210529,61 +210571,72 @@
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》約拿書第 2 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/JON.2.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》約拿書第 2 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/JON.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》約拿書第 2 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/JON.2.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
-          "希伯來文底本"
-        ],
-        [
-          "NET Bible｜Jonah 2，2:2–9 的詩形、聖殿異讀、地的門閂和慈愛",
-          "https://www.biblegateway.com/passage/?search=Jonah+2&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "Luther Seminary｜Introductory Issues in Jonah，文體、詩歌、編成與讀者",
-          "https://enterthebible.org/courses/jonah/lessons/introductory-issues-in-jonah/",
-          "Enter the Bible"
-        ],
-        [
-          "《和合本修訂版・神版》拿 1:3、14–17，躲避、投海、許願與魚腹",
-          "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《新譯本》拿 1:17 旁註｜馬索拉文本 2:1",
-          "https://www.bible.com/zh-TW/bible/40/JON.1.CNV",
-          "節號對照"
-        ],
-        [
-          "The Met｜Jonah Cast on Shore by the Fish，51.501.1746(3)",
-          "https://www.metmuseum.org/art/collection/search/645221",
-          "館藏原頁"
-        ],
-        [
-          "《和合本修訂版・神版》詩 42:5–8，波浪與洪濤",
-          "https://www.bible.com/zh-TW/bible/2625/PSA.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版・神版》詩 116:1–14，呼求與還願",
-          "https://www.bible.com/zh-TW/bible/2625/PSA.116.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》約拿書第 2 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/JON.2.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》約拿書第 2 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》約拿書第 2 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/JON.2.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜Jonah 2，2:2–9 的詩形、聖殿異讀、地的門閂和慈愛",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah+2&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 6,
+          "label": "Luther Seminary｜Introductory Issues in Jonah，文體、詩歌、編成與讀者",
+          "url": "https://enterthebible.org/courses/jonah/lessons/introductory-issues-in-jonah/",
+          "category": "Enter the Bible"
+        },
+        {
+          "number": 7,
+          "label": "《和合本修訂版・神版》拿 1:3、14–17，躲避、投海、許願與魚腹",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 8,
+          "label": "《新譯本》拿 1:17 旁註｜馬索拉文本 2:1",
+          "url": "https://www.bible.com/zh-TW/bible/40/JON.1.CNV",
+          "category": "節號對照"
+        },
+        {
+          "number": 9,
+          "label": "The Met｜Jonah Cast on Shore by the Fish，51.501.1746(3)",
+          "url": "https://www.metmuseum.org/art/collection/search/645221",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版・神版》詩 42:5–8，波浪與洪濤",
+          "url": "https://www.bible.com/zh-TW/bible/2625/PSA.42.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版・神版》詩 116:1–14，呼求與還願",
+          "url": "https://www.bible.com/zh-TW/bible/2625/PSA.116.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        }
       ],
       "compareGroups": [
         {
@@ -210644,7 +210697,7 @@
           "這幅雕版畫選了第 10 節。先用手遮住岸邊，再讀第 9 節。此時詩裏已經有了甚麼，畫裏的哪一幕卻還未發生？魚的外貌出自畫家的想像。[9]"
         ]
       ],
-      "devotionalLength": 256,
+      "devotionalLength": 273,
       "themes": [
         "魚腹與陰間",
         "感恩詩",
@@ -210661,7 +210714,8 @@
         "獻祭許願呼應 1:16。2:9 從我到上主，未交代願的內容，不能預支第三章。"
       ],
       "connections": [
-        "承接 1:14–17，詩 42（672）、116 對讀，留下第三章的起行。"
+        "承接 1:14–17，詩 42（672）、116 對讀，留下第三章的起行。",
+        "約拿說還願，水手也曾許願。篇中未具體交代願的內容，更沒有說他此時已同意救尼尼微。"
       ],
       "debates": [
         "馬所拉 2:2–11。2:4 古譯分量與詩內平行的判斷有別，2:8 忠誠或所蒙慈愛，編成未定。"
@@ -210672,14 +210726,21 @@
       "studyFocus": "禱告已經到達，人還未上岸，這怎樣解釋感恩？何事仍待下文？",
       "meditation": "1、4、7 辨地點和主語。5–6 可從困境或已得幫助起禱。",
       "faith": "不把近死意象定為已死，不把上岸或脫困變成讀者的保證。",
-      "range": "2"
+      "range": "2",
+      "annual3": {
+        "focus": "感謝從魚腹發出",
+        "study": "魚腹、陰間深處與聖殿分開。向下去與上主提起生命同讀，詩的時間不能硬排。",
+        "meditation": "把仍然受困與已經得到的幫助一同帶進禱告。",
+        "relationship": "約拿說還願，水手也曾許願。篇中未具體交代願的內容，更沒有說他此時已同意救尼尼微。",
+        "action": "拿 2:2–9 選一句自己能說的話。"
+      }
     },
     "10728": {
       "id": 10728,
       "day": 742,
       "book": "約拿書",
       "kind": "逐段研讀",
-      "revision": 4,
+      "revision": 5,
       "words": [
         [
           "נֶהְפָּכֶת",
@@ -210697,71 +210758,90 @@
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》約拿書第 3 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/JON.3.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》約拿書第 3 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》約拿書第 3 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/JON.3.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
-          "希伯來文底本"
-        ],
-        [
-          "NET Bible｜Jonah 3，3:2–10 路程、傾覆、敘事次序、回轉與轉意",
-          "https://www.biblegateway.com/passage/?search=Jonah+3&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "NABRE｜Jonah 3，7–8 節人畜披麻與禁食",
-          "https://bible.usccb.org/bible/jonah/3",
-          "經文及註釋"
-        ],
-        [
-          "The Met｜Austen Henry Layard，The Monuments of Nineveh，2023.719",
-          "https://www.metmuseum.org/art/collection/search/891695",
-          "館藏原頁"
-        ],
-        [
-          "《和合本修訂版・神版》拿 1:1–3、6，第一次差遣與船長的話",
-          "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版・神版》耶 18:7–10，關於列國的警告與應許",
-          "https://www.bible.com/zh-TW/bible/2625/JER.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版・神版》珥 2:12–14，回轉與「誰知道」",
-          "https://www.bible.com/zh-TW/bible/2625/JOL.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "Christopher B. Hays｜Jonah and God’s Mercy，諷刺、方位與先知的角色",
-          "https://www.workingpreacher.org/?print-all=56575",
-          "Working Preacher"
-        ],
-        [
-          "Ehud Ben Zvi｜Jonah 4:11 and the Metaprophetic Character of the Book of Jonah，4:10–11 的平行、重讀與 3:4",
-          "https://epe.lac-bac.gc.ca/100/201/300/journal_hebrew/pdf/2009/article_107.pdf?nodisclaimer=1",
-          "Journal of Hebrew Scriptures"
-        ],
-        [
-          "David J. Clark 等｜A Handbook on the Book of Jonah，3:8，呼求的主語、停頓與手中的殘暴",
-          "https://tips.translation.bible/tip_verse/jonah-38/",
-          "聯合聖經公會翻譯手冊"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》約拿書第 3 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/JON.3.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》約拿書第 3 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》約拿書第 3 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/JON.3.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜Jonah 3，3:2–10 路程、傾覆、敘事次序、回轉與轉意",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah+3&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 6,
+          "label": "NABRE｜Jonah 3，7–8 節人畜披麻與禁食",
+          "url": "https://bible.usccb.org/bible/jonah/3",
+          "category": "經文及註釋"
+        },
+        {
+          "number": 7,
+          "label": "The Met｜Austen Henry Layard，The Monuments of Nineveh，2023.719",
+          "url": "https://www.metmuseum.org/art/collection/search/891695",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版・神版》拿 1:1–3、6，第一次差遣與船長的話",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版・神版》耶 18:7–10，關於列國的警告與應許",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JER.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版・神版》珥 2:12–14，回轉與「誰知道」",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JOL.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 11,
+          "label": "Christopher B. Hays｜Jonah and God’s Mercy，諷刺、方位與先知的角色",
+          "url": "https://www.workingpreacher.org/?print-all=56575",
+          "category": "Working Preacher"
+        },
+        {
+          "number": 12,
+          "label": "Ehud Ben Zvi｜Jonah 4:11 and the Metaprophetic Character of the Book of Jonah，4:10–11 的平行、重讀與 3:4",
+          "url": "https://epe.lac-bac.gc.ca/100/201/300/journal_hebrew/pdf/2009/article_107.pdf?nodisclaimer=1",
+          "category": "Journal of Hebrew Scriptures"
+        },
+        {
+          "number": 13,
+          "label": "David J. Clark 等｜A Handbook on the Book of Jonah，3:8，呼求的主語、停頓與手中的殘暴",
+          "url": "https://tips.translation.bible/tip_verse/jonah-38/",
+          "category": "聯合聖經公會翻譯手冊"
+        },
+        {
+          "number": 14,
+          "label": "H. B. Swete 編｜希臘文七十士譯本，拿 3:3–5，城的路程與宣告的期限",
+          "url": "https://biblehub.com/sepd/jonah/3.htm",
+          "category": "七十士譯本"
+        }
       ],
       "compareGroups": [
         {
@@ -210859,7 +210939,8 @@
         "3:8 複數呼求，回轉才有各人。第 10 節三次做，沒有說受害者的後續處境。"
       ],
       "connections": [
-        "拿 1:1–3，耶 18 雙向條件，珥 2 接拿 4。"
+        "拿 1:1–3，耶 18 雙向條件，珥 2 接拿 4。",
+        "希伯來文四十天與 Swete 三天均指宣告期限。誰知道表達盼望，不能拿王令當成取得赦免的保證。"
       ],
       "debates": [
         "3:3 程度或在上帝眼中，3:5 概述或先後，3:8 呼求主語，3:10 轉意與警告。"
@@ -210870,14 +210951,21 @@
       "studyFocus": "從坐在灰中的王，讀者怎樣走到上帝所看見的行為？",
       "meditation": "6、8、10 節辨公開表態和停手，實踐不要求被傷害的人回應。",
       "faith": "上帝轉意並非道德悔改，不由禁食推導功德或把警告讀成必然免災。",
-      "range": "3"
+      "range": "3",
+      "annual3": {
+        "focus": "城中的人放下甚麼",
+        "study": "城大、進城的路程、宣告期限各有用處。分清人轉離惡與上帝止住災，不用文字遊戲令毀城已經發生。",
+        "meditation": "掌握流程的人可以停止使人受辱的安排。",
+        "relationship": "希伯來文四十天與 Swete 三天均指宣告期限。誰知道表達盼望，不能拿王令當成取得赦免的保證。",
+        "action": "剔除羞辱環節或提出改法。"
+      }
     },
     "10729": {
       "id": 10729,
       "day": 743,
       "book": "約拿書",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "words": [
         [
           "רָעָה",
@@ -210895,86 +210983,108 @@
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》約拿書第 4 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/JON.4.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》約拿書第 4 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/JON.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》約拿書第 4 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/JON.4.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
-          "希伯來文底本"
-        ],
-        [
-          "NET Bible｜Jonah 4，4:1、4、6、9–11 的反覆用詞、怒氣、分辨與愛惜",
-          "https://www.biblegateway.com/passage/?search=Jonah+4&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "NABRE｜Jonah 4，6、10–11 節植物、愛惜與受造物",
-          "https://bible.usccb.org/bible/jonah/4",
-          "經文及註釋"
-        ],
-        [
-          "Michael J. Chan｜Commentary on Jonah 3:10–4:11，亞述戰事的記憶與先知的禱告",
-          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25/commentary-on-jonah-310-411-3",
-          "Working Preacher"
-        ],
-        [
-          "The Met｜Wallerant Vaillant，The Prophet Jonas，56.605.10",
-          "https://www.metmuseum.org/art/collection/search/388096",
-          "館藏原頁"
-        ],
-        [
-          "《和合本修訂版・神版》拿 3:7–10，牲畜、惡道與上帝沒有降下的災",
-          "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版・神版》珥 2:12–14，恩惠、憐憫與呼籲回轉",
-          "https://www.bible.com/zh-TW/bible/2625/JOL.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版・神版》出 34:4–9，上主宣告與摩西代求",
-          "https://www.bible.com/zh-TW/bible/2625/EXO.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版・神版》鴻 3:1–7，流人血的城",
-          "https://www.bible.com/zh-TW/bible/2625/NAM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "Ehud Ben Zvi｜Jonah 4:11 and the Metaprophetic Character of the Book of Jonah，4:10–11 的平行、重讀與 3:4",
-          "https://epe.lac-bac.gc.ca/100/201/300/journal_hebrew/pdf/2009/article_107.pdf?nodisclaimer=1",
-          "Journal of Hebrew Scriptures"
-        ],
-        [
-          "Philippe Guillaume｜Rhetorical Reading Redundant，頁 2–3，植物枯死與陳述句讀法",
-          "https://epe.lac-bac.gc.ca/100/201/300/journal_hebrew/pdf/2009/article_108.pdf?nodisclaimer=1#page=2",
-          "Journal of Hebrew Scriptures"
-        ],
-        [
-          "《和合本修訂版・神版》拿 1:2–3、17，往他施與上主安排的魚",
-          "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "Bible Hub｜拿 4:5，城東、搭棚、蔭下與觀看",
-          "https://biblehub.com/text/jonah/4-5.htm",
-          "希伯來文逐詞"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》約拿書第 4 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/JON.4.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》約拿書第 4 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》約拿書第 4 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/JON.4.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜Jonah 4，4:1、4、6、9–11 的反覆用詞、怒氣、分辨與愛惜",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah+4&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 6,
+          "label": "NABRE｜Jonah 4，6、10–11 節植物、愛惜與受造物",
+          "url": "https://bible.usccb.org/bible/jonah/4",
+          "category": "經文及註釋"
+        },
+        {
+          "number": 7,
+          "label": "Michael J. Chan｜Commentary on Jonah 3:10–4:11，亞述戰事的記憶與先知的禱告",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25/commentary-on-jonah-310-411-3",
+          "category": "Working Preacher"
+        },
+        {
+          "number": 8,
+          "label": "The Met｜Wallerant Vaillant，The Prophet Jonas，56.605.10",
+          "url": "https://www.metmuseum.org/art/collection/search/388096",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 9,
+          "label": "《和合本修訂版・神版》拿 3:7–10，牲畜、惡道與上帝沒有降下的災",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 10,
+          "label": "《和合本修訂版・神版》珥 2:12–14，恩惠、憐憫與呼籲回轉",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JOL.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版・神版》出 34:4–9，上主宣告與摩西代求",
+          "url": "https://www.bible.com/zh-TW/bible/2625/EXO.34.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 12,
+          "label": "《和合本修訂版・神版》鴻 3:1–7，流人血的城",
+          "url": "https://www.bible.com/zh-TW/bible/2625/NAM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 13,
+          "label": "Ehud Ben Zvi｜Jonah 4:11 and the Metaprophetic Character of the Book of Jonah，4:10–11 的平行、重讀與 3:4",
+          "url": "https://epe.lac-bac.gc.ca/100/201/300/journal_hebrew/pdf/2009/article_107.pdf?nodisclaimer=1",
+          "category": "Journal of Hebrew Scriptures"
+        },
+        {
+          "number": 14,
+          "label": "Philippe Guillaume｜Rhetorical Reading Redundant，頁 2–3，植物枯死與陳述句讀法",
+          "url": "https://epe.lac-bac.gc.ca/100/201/300/journal_hebrew/pdf/2009/article_108.pdf?nodisclaimer=1#page=2",
+          "category": "Journal of Hebrew Scriptures"
+        },
+        {
+          "number": 15,
+          "label": "《和合本修訂版・神版》拿 1:2–3、17，往他施與上主安排的魚",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 16,
+          "label": "Bible Hub｜拿 4:5，城東、搭棚、蔭下與觀看",
+          "url": "https://biblehub.com/text/jonah/4-5.htm",
+          "category": "希伯來文逐詞"
+        },
+        {
+          "number": 17,
+          "label": "大英博物館｜Discover the Arab World，第 27 頁，Stone relief of the siege of Lachish",
+          "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27",
+          "category": "歷史背景"
+        }
       ],
       "compareGroups": [
         {
@@ -211061,7 +211171,8 @@
         "兩次發怒之問走到愛惜。首尾同一座城，惡、人的有限和牲畜同在。"
       ],
       "connections": [
-        "珥 2 近句、出 34 摩西代求、鴻 3 流血的城；1:17 大魚、3:7–10 禁令與未降之災。"
+        "珥 2 近句、出 34 摩西代求、鴻 3 流血的城；1:17 大魚、3:7–10 禁令與未降之災。",
+        "約拿把憐憫說成逃走的理由。後讀那鴻須聽見受侵略者的聲音，不臆造約拿身世。"
       ],
       "debates": [
         "怒氣對錯或程度，是否全為幼兒，4:11 無疑問詞，Ben Zvi 和 Guillaume 異讀及本文取捨。"
@@ -211072,14 +211183,21 @@
       "studyFocus": "為何第二次問題多了蓖麻，上主又用愛惜形容怒氣？",
       "meditation": "4、9–11 節即可回應，不假定讀者等同先知或須面對施害者。",
       "faith": "憐憫不撤銷止暴責任，不把約拿求死當效法榜樣。",
-      "range": "4"
+      "range": "4",
+      "annual3": {
+        "focus": "從發怒到顧惜",
+        "study": "先因城免災，後因失蔭，兩次談死的處境有別。敘事保留棚與植物，也留下沒有回答的末句。",
+        "meditation": "看見動物與城中人，也容受屈者追問。",
+        "relationship": "約拿把憐憫說成逃走的理由。後讀那鴻須聽見受侵略者的聲音，不臆造約拿身世。",
+        "action": "說明誰需要保留公眾蔭涼。"
+      }
     },
     "10730": {
       "id": 10730,
       "day": 744,
       "book": "約拿書",
       "kind": "整合研讀",
-      "revision": 4,
+      "revision": 5,
       "words": [
         [
           "וְלֹא נֹאבֵד",
@@ -211097,121 +211215,162 @@
         ]
       ],
       "sources": [
-        [
-          "《中文標準譯本》約拿書第 1 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/JON.1.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》約拿書第 1 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》約拿書第 1 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/JON.1.CNV",
-          "繁體經文"
-        ],
-        [
-          "《中文標準譯本》約拿書第 2 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/JON.2.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》約拿書第 2 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/JON.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》約拿書第 2 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/JON.2.CNV",
-          "繁體經文"
-        ],
-        [
-          "《中文標準譯本》約拿書第 3 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/JON.3.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》約拿書第 3 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》約拿書第 3 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/JON.3.CNV",
-          "繁體經文"
-        ],
-        [
-          "《中文標準譯本》約拿書第 4 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/312/JON.4.CSBT",
-          "繁體經文"
-        ],
-        [
-          "《和合本修訂版・神版》約拿書第 4 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/2625/JON.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "《新譯本》約拿書第 4 章｜正文與旁註",
-          "https://www.bible.com/zh-TW/bible/40/JON.4.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
-          "希伯來文底本"
-        ],
-        [
-          "NET Bible｜Jonah 3，3:5、9，船員與城民，船長與王",
-          "https://www.biblegateway.com/passage/?search=Jonah+3&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "Gary Edward Schnittjer｜Who Knows? The Gospel according to the King of Nineveh in Joel，頁 15–17，王與先知的「知道」",
-          "https://www.ibr-bbr.org/wp-content/uploads/2021/11/Schnittjer_Who_Knows_on_Joel.pdf#page=15",
-          "聖經研究"
-        ],
-        [
-          "NET Bible｜Jonah 4，4:10–11，人的分辨與上主的愛惜",
-          "https://www.biblegateway.com/passage/?search=Jonah+4&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "The Met｜Tobacco box with scenes from life of Jonah，57.108.17",
-          "https://www.metmuseum.org/art/collection/search/201981",
-          "館藏原頁"
-        ],
-        [
-          "《和合本修訂版・神版》太 12:38–42，人子與尼尼微人",
-          "https://www.bible.com/zh-TW/bible/2625/MAT.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版・神版》太 16:21，耶穌預告受死和復活",
-          "https://www.bible.com/zh-TW/bible/2625/MAT.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "《和合本修訂版・神版》賽 1:10–17，舉手、止惡與公平",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "NABRE｜The Book of Jonah，名字、成書、敘事與新約的重讀",
-          "https://bible.usccb.org/bible/jonah/0",
-          "書卷導論"
-        ],
-        [
-          "NET Bible｜Jonah 2，2:6–9，性命、許願與救恩",
-          "https://www.biblegateway.com/passage/?search=Jonah+2&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "NET Bible｜Jonah 1，1:6、12–16，呼求與流血之責",
-          "https://www.biblegateway.com/passage/?search=Jonah+1&version=NET",
-          "翻譯及研讀註"
-        ]
+        {
+          "number": 1,
+          "label": "《中文標準譯本》約拿書第 1 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/JON.1.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "《和合本修訂版・神版》約拿書第 1 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "《新譯本》約拿書第 1 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/JON.1.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "《中文標準譯本》約拿書第 2 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/JON.2.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 5,
+          "label": "《和合本修訂版・神版》約拿書第 2 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 6,
+          "label": "《新譯本》約拿書第 2 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/JON.2.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 7,
+          "label": "《中文標準譯本》約拿書第 3 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/JON.3.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 8,
+          "label": "《和合本修訂版・神版》約拿書第 3 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 9,
+          "label": "《新譯本》約拿書第 3 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/JON.3.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 10,
+          "label": "《中文標準譯本》約拿書第 4 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/JON.4.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 11,
+          "label": "《和合本修訂版・神版》約拿書第 4 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 12,
+          "label": "《新譯本》約拿書第 4 章｜正文與旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/JON.4.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 13,
+          "label": "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 14,
+          "label": "NET Bible｜Jonah 3，3:5、9，船員與城民，船長與王",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah+3&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 15,
+          "label": "Gary Edward Schnittjer｜Who Knows? The Gospel according to the King of Nineveh in Joel，頁 15–17，王與先知的「知道」",
+          "url": "https://www.ibr-bbr.org/wp-content/uploads/2021/11/Schnittjer_Who_Knows_on_Joel.pdf#page=15",
+          "category": "聖經研究"
+        },
+        {
+          "number": 16,
+          "label": "NET Bible｜Jonah 4，4:10–11，人的分辨與上主的愛惜",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah+4&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 17,
+          "label": "The Met｜Tobacco box with scenes from life of Jonah，57.108.17",
+          "url": "https://www.metmuseum.org/art/collection/search/201981",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 18,
+          "label": "《和合本修訂版・神版》太 12:38–42，人子與尼尼微人",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MAT.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 19,
+          "label": "《和合本修訂版・神版》太 16:21，耶穌預告受死和復活",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MAT.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 20,
+          "label": "《和合本修訂版・神版》賽 1:10–17，舉手、止惡與公平",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 21,
+          "label": "NABRE｜The Book of Jonah，名字、成書、敘事與新約的重讀",
+          "url": "https://bible.usccb.org/bible/jonah/0",
+          "category": "書卷導論"
+        },
+        {
+          "number": 22,
+          "label": "NET Bible｜Jonah 2，2:6–9，性命、許願與救恩",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah+2&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 23,
+          "label": "NET Bible｜Jonah 1，1:6、12–16，呼求與流血之責",
+          "url": "https://www.biblegateway.com/passage/?search=Jonah+1&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 24,
+          "label": "《和合本修訂版・神版》路 11:29–32，約拿與這世代",
+          "url": "https://www.bible.com/zh-TW/bible/2625/LUK.11.RCUV",
+          "category": "經文對讀"
+        },
+        {
+          "number": 25,
+          "label": "SBL 希臘文新約｜太 12:38–42，魚腹與地裏",
+          "url": "https://biblehub.com/sbl/matthew/12.htm",
+          "category": "希臘文底本"
+        },
+        {
+          "number": 26,
+          "label": "SBL 希臘文新約｜路 11:29–32，誰成了神蹟",
+          "url": "https://biblehub.com/sbl/luke/11.htm",
+          "category": "希臘文底本"
+        }
       ],
       "compareGroups": [
         {
@@ -211272,7 +211431,7 @@
             "一夜**枯死**",
             "一夜**死去**"
           ],
-          "explanation": "和修的「枯死」接着第 7 節蓖麻枯乾的情景。《新譯本》說「死去」，讓人記起約拿接連說起自己的死。《中文標準譯本》的「消亡」，則讓「亡」字在船長、王和上主的話裏響了三次。"
+          "explanation": "和修的「枯死」接着第 7 節蓖麻枯乾的情景。《新譯本》說「死去」，讓人記起約拿接連說到自己的死。《中文標準譯本》用「消亡」。回去聽船長、水手和王怎樣說「滅亡」（1:6、14，3:9）。上主現在把同一個希伯來動詞用在哪一樣東西身上？[1][7][10][11][12][13]"
         },
         {
           "ref": "4:11",
@@ -211321,7 +211480,8 @@
         "2:6 生命在 4:3 句末重現，2:7 心靈和 4:3 性命同詞。救恩、受傷與求死，未替先知回答。"
       ],
       "connections": [
-        "回應 739 三問與留行；太 12、16 回 443 收合，745 為導論，746 才讀賽 1。"
+        "回應 739 三問與留行；太 12、16 回 443 收合，745 為導論，746 才讀賽 1。",
+        "太 12 明寫魚腹與地裏的時間。路 11 以約拿和人子為神蹟。二者皆論聽見後悔改，不能從太 12 反推約拿真的死而復活。"
       ],
       "debates": [
         "王對結果的保留和先知對性情的認識；不定誰引誰；兩種性命名詞並非同字。"
@@ -211332,14 +211492,21 @@
       "studyFocus": "三處求免滅亡的話到了城東為何用在蓖麻身上？知道主性情的人如何面對不分左右的人？",
       "meditation": "1:6、14，2:6，3:9，4:3、11 皆在當日四段；不必翻舊筆記，不要求 1:17 或 3:4。",
       "faith": "太 12 的類比按太 16:21 受死復活理解；不把約拿詩歌當復活記事，追究責任也珍惜生命。",
-      "range": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11"
+      "range": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11",
+      "annual3": {
+        "focus": "誰被包括在我們之內",
+        "study": "船長、水手、王盼望不滅亡。上主也把這個動詞用在植物身上。從 2:6 到 4:3 再聽先知怎樣談自己的生命。",
+        "meditation": "把得救與求死的兩句話並讀，回應 739 留下的空行。",
+        "relationship": "太 12 明寫魚腹與地裏的時間。路 11 以約拿和人子為神蹟。二者皆論聽見後悔改，不能從太 12 反推約拿真的死而復活。",
+        "action": "重寫給城的一句話，記下牽掛的人。"
+      }
     },
     "20731": {
       "id": 20731,
       "book": "以賽亞書",
       "day": 745,
       "kind": "書卷導論",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "יָדַע שׁוֹר … יִשְׂרָאֵל לֹא יָדַע",
@@ -211350,171 +211517,204 @@
         ]
       ],
       "sources": [
-        [
-          "中文標準譯本｜以賽亞書第 1 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/312/ISA.1.CSBT",
-          "繁體經文"
-        ],
-        [
-          "和合本修訂版・神版｜以賽亞書第 1 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "新譯本｜以賽亞書第 1 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/ISA.1.CNV",
-          "繁體經文"
-        ],
-        [
-          "和合本修訂版・神版｜拿 4:11，牲畜和最後的問題",
-          "https://www.bible.com/zh-TW/bible/2625/JON.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜拿 3:8，掌中的殘暴",
-          "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Isa.xml，按 Isa.1.1–3 查詞形與語序",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
-          "希伯來文底本"
-        ],
-        [
-          "Brown–Driver–Briggs｜יְשַׁעְיָהוּ，先知的名字及賽 1:1，Bible Hub H3470",
-          "https://biblehub.com/hebrew/3470.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Ray Ortlund｜Isaiah，The Author、The Book，傳統歸屬與後世聽眾",
-          "https://www.thegospelcoalition.org/commentary/isaiah/",
-          "福音派註釋"
-        ],
-        [
-          "NABRE｜The Book of Isaiah，亞述危機、成書與分段",
-          "https://bible.usccb.org/bible/isaiah/0",
-          "書卷導論"
-        ],
-        [
-          "ESV Global Study Bible｜Introduction to Isaiah，Author and Date、Simplified Overview",
-          "https://www.esv.org/resources/esv-global-study-bible/introduction-to-isaiah/",
-          "福音派導論"
-        ],
-        [
-          "和合本修訂版・神版｜賽 40:1–11，向耶路撒冷說話",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜賽 56:1–8，外邦人的顧慮",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.56.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜王下 18:13–17，拉吉與使者",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜賽 36:1–13，城牆上的聽眾",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "The Met｜Relief fragment: siege of a city by Assyrian troops，32.143.15，出處、殘缺位置及推定戰役",
-          "https://www.metmuseum.org/art/collection/search/322622",
-          "館藏原頁"
-        ],
-        [
-          "和合本修訂版・神版｜賽 2:3，錫安和耶路撒冷",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜賽 49:14，錫安發言",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.49.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜賽 41:14，以色列的聖者",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "NET Bible｜Isaiah 1，1:3 兩則 tn，共用的動詞及省略的受詞",
-          "https://www.biblegateway.com/passage/?search=Isaiah+1&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "和合本修訂版・神版｜賽 7:1–17，亞哈斯與預兆",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜太 1:18–25，應驗與以馬內利",
-          "https://www.bible.com/zh-TW/bible/2625/MAT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜賽 8:16，門徒",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜賽 30:8，留給後世",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜賽 44:28，牧人",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜賽 45:1，向居魯士說話",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.45.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜賽 46:9–11，指明未成的事",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.46.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜提後 3:14–17，默示與學義",
-          "https://www.bible.com/zh-TW/bible/2625/2TI.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜賽 39:5–8，有生之年",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "Brown–Driver–Briggs｜יָדַע，Qal，認識主人，賽 1:3，Bible Hub H3045",
-          "https://biblehub.com/hebrew/3045.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "和合本修訂版・神版｜詩 122:1–6，城門、殿與審判的寶座",
-          "https://www.bible.com/zh-TW/bible/2625/PSA.122.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜賽 5:1，葡萄園之歌",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜賽 38:9，希西家的詩",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜王下 16:5–9，向亞述求援",
-          "https://www.bible.com/zh-TW/bible/2625/2KI.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ]
+        {
+          "number": 1,
+          "label": "中文標準譯本｜以賽亞書第 1 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/ISA.1.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "和合本修訂版・神版｜以賽亞書第 1 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "新譯本｜以賽亞書第 1 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/ISA.1.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "和合本修訂版・神版｜拿 4:11，牲畜和最後的問題",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 5,
+          "label": "和合本修訂版・神版｜拿 3:8，掌中的殘暴",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 6,
+          "label": "Open Scriptures Hebrew Bible｜Isa.xml，按 Isa.1.1–3 查詞形與語序",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 7,
+          "label": "Brown–Driver–Briggs｜יְשַׁעְיָהוּ，先知的名字及賽 1:1，Bible Hub H3470",
+          "url": "https://biblehub.com/hebrew/3470.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 8,
+          "label": "Ray Ortlund｜Isaiah，The Author、The Book，傳統歸屬與後世聽眾",
+          "url": "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "category": "福音派註釋"
+        },
+        {
+          "number": 9,
+          "label": "NABRE｜The Book of Isaiah，亞述危機、成書與分段",
+          "url": "https://bible.usccb.org/bible/isaiah/0",
+          "category": "書卷導論"
+        },
+        {
+          "number": 10,
+          "label": "ESV Global Study Bible｜Introduction to Isaiah，Author and Date、Simplified Overview",
+          "url": "https://www.esv.org/resources/esv-global-study-bible/introduction-to-isaiah/",
+          "category": "福音派導論"
+        },
+        {
+          "number": 11,
+          "label": "和合本修訂版・神版｜賽 40:1–11，向耶路撒冷說話",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 12,
+          "label": "和合本修訂版・神版｜賽 56:1–8，外邦人的顧慮",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.56.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 13,
+          "label": "和合本修訂版・神版｜王下 18:13–27，拉吉與使者",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 14,
+          "label": "和合本修訂版・神版｜賽 36:1–13，城牆上的聽眾",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 15,
+          "label": "The Met｜Relief fragment: siege of a city by Assyrian troops，32.143.15，出處、殘缺位置及推定戰役",
+          "url": "https://www.metmuseum.org/art/collection/search/322622",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 16,
+          "label": "和合本修訂版・神版｜賽 2:3，錫安和耶路撒冷",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 17,
+          "label": "和合本修訂版・神版｜賽 49:14，錫安發言",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.49.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 18,
+          "label": "和合本修訂版・神版｜賽 41:14，以色列的聖者",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.41.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 19,
+          "label": "NET Bible｜Isaiah 1，1:3 兩則 tn，共用的動詞及省略的受詞",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+1&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 20,
+          "label": "和合本修訂版・神版｜賽 7:1–17，亞哈斯與預兆",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 21,
+          "label": "和合本修訂版・神版｜太 1:18–25，應驗與以馬內利",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MAT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 22,
+          "label": "和合本修訂版・神版｜賽 8:16，門徒",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 23,
+          "label": "和合本修訂版・神版｜賽 30:8，留給後世",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 24,
+          "label": "和合本修訂版・神版｜賽 44:28，牧人",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.44.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 25,
+          "label": "和合本修訂版・神版｜賽 45:1，向居魯士說話",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.45.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 26,
+          "label": "和合本修訂版・神版｜賽 46:9–11，指明未成的事",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.46.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 27,
+          "label": "和合本修訂版・神版｜提後 3:14–17，默示與學義",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2TI.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 28,
+          "label": "和合本修訂版・神版｜賽 39:5–8，有生之年",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.39.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 29,
+          "label": "Brown–Driver–Briggs｜יָדַע，Qal，認識主人，賽 1:3，Bible Hub H3045",
+          "url": "https://biblehub.com/hebrew/3045.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 30,
+          "label": "和合本修訂版・神版｜詩 122:1–6，城門、殿與審判的寶座",
+          "url": "https://www.bible.com/zh-TW/bible/2625/PSA.122.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 31,
+          "label": "和合本修訂版・神版｜賽 5:1，葡萄園之歌",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 32,
+          "label": "和合本修訂版・神版｜賽 38:9，希西家的詩",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.38.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 33,
+          "label": "和合本修訂版・神版｜王下 16:5–9，向亞述求援",
+          "url": "https://www.bible.com/zh-TW/bible/2625/2KI.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        }
       ],
       "compareGroups": [
         {
@@ -211558,7 +211758,8 @@
       ],
       "connections": [
         "744 牲畜、掌中殘暴 → 746 禱告的手。400 太 1 及 711 王下 16 留待 751。765 回應導論及 766 入王下。",
-        "791、964、987 三次重返，996 回應，997 拉 1。"
+        "791、964、987 三次重返，996 回應，997 拉 1。",
+        "從差遣往外邦到責問自己的百姓。分別記下 766 繳付、767 派軍及 802 重訪的入口。"
       ],
       "debates": [
         "按卷首歸於以賽亞的預告說及以聽眾處境重構的傳承說。居魯士未能單獨裁定執筆人數。"
@@ -211569,14 +211770,21 @@
       "studyFocus": "卷首如何用牲畜和一座城引出認識耶和華的問題？",
       "meditation": "毋須打開三節試讀，據開首飼料槽與地圖即可回答。",
       "faith": "提後 3:14–17 的默示與傳寫工序分述，賽 46:9–11 不排除預告。",
-      "range": "全卷"
+      "range": "全卷",
+      "annual3": {
+        "focus": "牲畜、養育和一座城",
+        "study": "從尼尼微的牲畜到牛驢所認識的對象。四次讀程共六十日，前兩個大綱段落連讀。宮牆的戰事與宣告的聽眾分開。",
+        "meditation": "從隨時能認出的地方想到多年所受照顧。",
+        "relationship": "從差遣往外邦到責問自己的百姓。分別記下 766 繳付、767 派軍及 802 重訪的入口。",
+        "action": "記一個待追問的問題，765 再讀。"
+      }
     },
     "10731": {
       "id": 10731,
       "book": "以賽亞書",
       "day": 746,
       "kind": "經文",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "רִיבוּ אַלְמָנָה",
@@ -211594,86 +211802,108 @@
         ]
       ],
       "sources": [
-        [
-          "中文標準譯本｜以賽亞書第 1 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/312/ISA.1.CSBT",
-          "繁體經文"
-        ],
-        [
-          "和合本修訂版・神版｜以賽亞書第 1 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "新譯本｜以賽亞書第 1 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/ISA.1.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Isa.xml，按 Isa.1.2–31 查詞形與語序",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
-          "希伯來文底本"
-        ],
-        [
-          "NET Bible｜Isaiah 1，1:15、17–20、23、25、27，手上的血、標音、吃與被吃、煉淨及公平的歸屬",
-          "https://www.biblegateway.com/passage/?search=Isaiah+1&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "Callie Plunket-Brewton｜Commentary on Isaiah 1:10–18，Working Preacher，2022，圍城假說及第 15 節首尾的手",
-          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-31-3/commentary-on-isaiah-110-18-5",
-          "經文研究"
-        ],
-        [
-          "NABRE｜Isaiah 1，註 1:26、27–28、29–31，審判官、公平和園子",
-          "https://bible.usccb.org/bible/isaiah/1",
-          "研讀註"
-        ],
-        [
-          "Brown–Driver–Briggs｜רִיב，Qal，賽 1:17 為某人爭辯，Bible Hub H7378",
-          "https://biblehub.com/hebrew/7378.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜שָׁפַט，賽 1:17、26，伸冤與審判官，Bible Hub H8199",
-          "https://biblehub.com/hebrew/8199.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜רִיב，名詞，爭訟與案件，賽 1:23，Bible Hub H7379",
-          "https://biblehub.com/hebrew/7379.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "The Met｜Ingot，69.24.11，出土地、同出器物與稱量交易",
-          "https://www.metmuseum.org/art/collection/search/325968",
-          "館藏原頁"
-        ],
-        [
-          "Brown–Driver–Briggs｜שׁוּב，Hiphil，賽 1:25–26，轉手及恢復，Bible Hub H7725",
-          "https://biblehub.com/hebrew/7725.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜אָכַל，吃與被吞滅，賽 1:7、19–20，Bible Hub H398",
-          "https://biblehub.com/hebrew/398.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "和合本修訂版・神版｜申 24:17–22，審案、抵押和收成",
-          "https://www.bible.com/zh-TW/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜雅 1:22–27，聽道與照顧孤兒寡婦",
-          "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "Ray Ortlund｜Isaiah，1:10–20、21–26，潔淨的邀請與恢復公義",
-          "https://www.thegospelcoalition.org/commentary/isaiah/",
-          "福音派註釋"
-        ]
+        {
+          "number": 1,
+          "label": "中文標準譯本｜以賽亞書第 1 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/ISA.1.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "和合本修訂版・神版｜以賽亞書第 1 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "新譯本｜以賽亞書第 1 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/ISA.1.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜Isa.xml，按 Isa.1.2–31 查詞形與語序",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜Isaiah 1，1:15、17–20、23、25、27，手上的血、標音、吃與被吃、煉淨及公平的歸屬",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+1&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 6,
+          "label": "Callie Plunket-Brewton｜Commentary on Isaiah 1:10–18，Working Preacher，2022，圍城假說及第 15 節首尾的手",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-31-3/commentary-on-isaiah-110-18-5",
+          "category": "經文研究"
+        },
+        {
+          "number": 7,
+          "label": "NABRE｜Isaiah 1，註 1:26、27–28、29–31，審判官、公平和園子",
+          "url": "https://bible.usccb.org/bible/isaiah/1",
+          "category": "研讀註"
+        },
+        {
+          "number": 8,
+          "label": "Brown–Driver–Briggs｜רִיב，Qal，賽 1:17 為某人爭辯，Bible Hub H7378",
+          "url": "https://biblehub.com/hebrew/7378.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 9,
+          "label": "Brown–Driver–Briggs｜שָׁפַט，賽 1:17、26，伸冤與審判官，Bible Hub H8199",
+          "url": "https://biblehub.com/hebrew/8199.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 10,
+          "label": "Brown–Driver–Briggs｜רִיב，名詞，爭訟與案件，賽 1:23，Bible Hub H7379",
+          "url": "https://biblehub.com/hebrew/7379.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 11,
+          "label": "The Met｜Ingot，69.24.11，出土地、同出器物與稱量交易",
+          "url": "https://www.metmuseum.org/art/collection/search/325968",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 12,
+          "label": "Brown–Driver–Briggs｜שׁוּב，Hiphil，賽 1:25–26，轉手及恢復，Bible Hub H7725",
+          "url": "https://biblehub.com/hebrew/7725.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 13,
+          "label": "Brown–Driver–Briggs｜אָכַל，吃與被吞滅，賽 1:7、19–20，Bible Hub H398",
+          "url": "https://biblehub.com/hebrew/398.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 14,
+          "label": "和合本修訂版・神版｜申 24:17–22，審案、抵押和收成",
+          "url": "https://www.bible.com/zh-TW/bible/2625/DEU.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 15,
+          "label": "和合本修訂版・神版｜雅 1:22–27，聽道與照顧孤兒寡婦",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JAS.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 16,
+          "label": "Ray Ortlund｜Isaiah，1:10–20、21–26，潔淨的邀請與恢復公義",
+          "url": "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "category": "福音派註釋"
+        },
+        {
+          "number": 17,
+          "label": "H. B. Swete 編｜希臘文七十士譯本，賽 1:17，呼籲援救受屈者",
+          "url": "https://biblehub.com/sepd/isaiah/1.htm",
+          "category": "七十士譯本"
+        }
       ],
       "compareGroups": [
         {
@@ -211684,7 +211914,7 @@
             "**幫助受欺壓的**",
             "**指責殘暴的人**"
           ],
-          "explanation": "和修旁註另有「導正欺壓者」。《中文標準譯本》旁註則把解救受欺壓者的譯法追溯到希臘文七十士譯本。希伯來文的讀音和前面動詞的意思都有爭議。後兩句都在幫助弱者，支持和修正文。若保留傳統標音，這裏也可能先要求人制止施壓者，然後轉向受害者。第 23 節恰好讓雙方都出現在我們眼前。[1][2][3][4][5]"
+          "explanation": "和修旁註另有「導正欺壓者」。希臘文七十士譯本這裏可直譯為「救出那受不公對待的人」，跟和修正文一樣，目光落在受害者身上。希伯來文這個稱呼的讀音和前面動詞的意思都有爭議。按傳統標音，可以讀成要人制止施壓者。若順着後兩句為孤兒和寡婦出力的方向讀，便容易明白另一種譯法。第 23 節讓雙方都出現在我們眼前。[1][2][3][4][5][17]"
         },
         {
           "ref": "1:23",
@@ -211740,7 +211970,8 @@
       ],
       "connections": [
         "744 掌中殘暴與 745 認識養育者，接 747 上主為列國判斷。申 24 審案及留穗，雅 1 看顧孤兒寡婦。",
-        "待 753–754、989–990 重讀。"
+        "待 753–754、989–990 重讀。",
+        "申命記喚起奴役記憶，先知質問掌權者，雅各說看顧。錫安得贖不等於以行為換取個人赦免。"
       ],
       "debates": [
         "1:17 幫助受欺壓者或導正施壓者。27 節公平的歸屬，發動者與城中人的實踐。"
@@ -211751,14 +211982,21 @@
       "studyFocus": "何以上主恢復審判官之後，城才再稱忠信？以 12、17、21–27 節回答。",
       "meditation": "手掌與血，審判官和案件，都在當日經文。",
       "faith": "不能由受苦推斷禱告者有罪，亦不能從錫安得贖推出可賺取赦免。",
-      "range": "1"
+      "range": "1",
+      "annual3": {
+        "focus": "城中的兩條路",
+        "study": "人來到院宇，案件卻呈不到官長面前。銀與酒指向領袖變質，煉淨和恢復審判官同屬上主的作為。",
+        "meditation": "高舉而沾血的手與不能受理的案。不可由受苦倒推有罪。",
+        "relationship": "申命記喚起奴役記憶，先知質問掌權者，雅各說看顧。錫安得贖不等於以行為換取個人赦免。",
+        "action": "預備聯絡途徑或寫下受阻的一步。"
+      }
     },
     "10732": {
       "id": 10732,
       "book": "以賽亞書",
       "day": 747,
       "kind": "經文",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "וְנָהֲרוּ",
@@ -211776,91 +212014,108 @@
         ]
       ],
       "sources": [
-        [
-          "中文標準譯本｜以賽亞書第 2 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/312/ISA.2.CSBT",
-          "繁體經文"
-        ],
-        [
-          "和合本修訂版・神版｜以賽亞書第 2 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "新譯本｜以賽亞書第 2 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/ISA.2.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Isa.xml，按 Isa.2.1–22 查詞形與語序",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
-          "希伯來文底本"
-        ],
-        [
-          "NET Bible｜Isaiah 2，2:2–6、9–11、17，山的地位、農具、東方、下拜與降卑",
-          "https://www.biblegateway.com/passage/?search=Isaiah+2&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "Anathea Portier-Young｜Commentary on Isaiah 2:1–5，Working Preacher，2010，水流、裁決與雅各家的邀請",
-          "https://www.workingpreacher.org/commentaries/revised-common-lectionary/first-sunday-of-advent/commentary-on-isaiah-21-5",
-          "經文研究"
-        ],
-        [
-          "和合本修訂版・神版｜賽 1:8、23–26，錫安與審案",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "The Met｜Spearhead，34.126.1，拉吉、青銅與長度",
-          "https://www.metmuseum.org/art/collection/search/323111",
-          "館藏原頁"
-        ],
-        [
-          "Brown–Driver–Briggs｜כָּתַת，Piel，賽 2:4，打製，Bible Hub H3807",
-          "https://biblehub.com/hebrew/3807.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜מַזְמֵרָה，賽 2:4、18:5，修枝刀，Bible Hub H4211",
-          "https://biblehub.com/hebrew/4211.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜הָלַךְ，賽 2:3、5，行走，Bible Hub H1980",
-          "https://biblehub.com/hebrew/1980.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "和合本修訂版・神版｜賽 3:1，倚靠的糧與水",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "Brown–Driver–Briggs｜נָהַר，Qal，賽 2:2，流向聖山，Bible Hub H5102",
-          "https://biblehub.com/hebrew/5102.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "和合本修訂版・神版｜賽 18:5，削去嫩枝",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜彌 4:1–5，葡萄樹和無花果樹下",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜詩 122:1–9，眾支派、審判與求平安",
-          "https://www.bible.com/zh-TW/bible/2625/PSA.122.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "Ray Ortlund｜Isaiah，2:2–5，應許與群體今天的行動",
-          "https://www.thegospelcoalition.org/commentary/isaiah/",
-          "福音派註釋"
-        ]
+        {
+          "number": 1,
+          "label": "中文標準譯本｜以賽亞書第 2 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/ISA.2.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "和合本修訂版・神版｜以賽亞書第 2 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "新譯本｜以賽亞書第 2 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/ISA.2.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜Isa.xml，按 Isa.2.1–22 查詞形與語序",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜Isaiah 2，2:2–6、9–11、17，山的地位、農具、東方、下拜與降卑",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+2&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 6,
+          "label": "Anathea Portier-Young｜Commentary on Isaiah 2:1–5，Working Preacher，2010，水流、裁決與雅各家的邀請",
+          "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/first-sunday-of-advent/commentary-on-isaiah-21-5",
+          "category": "經文研究"
+        },
+        {
+          "number": 7,
+          "label": "和合本修訂版・神版｜賽 1:8、23–26，錫安與審案",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 8,
+          "label": "The Met｜Spearhead，34.126.1，拉吉、青銅與長度",
+          "url": "https://www.metmuseum.org/art/collection/search/323111",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 9,
+          "label": "Brown–Driver–Briggs｜כָּתַת，Piel，賽 2:4，打製，Bible Hub H3807",
+          "url": "https://biblehub.com/hebrew/3807.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 10,
+          "label": "Brown–Driver–Briggs｜מַזְמֵרָה，賽 2:4、18:5，修枝刀，Bible Hub H4211",
+          "url": "https://biblehub.com/hebrew/4211.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 11,
+          "label": "Brown–Driver–Briggs｜הָלַךְ，賽 2:3、5，行走，Bible Hub H1980",
+          "url": "https://biblehub.com/hebrew/1980.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 12,
+          "label": "和合本修訂版・神版｜賽 3:1，倚靠的糧與水",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 13,
+          "label": "Brown–Driver–Briggs｜נָהַר，Qal，賽 2:2，流向聖山，Bible Hub H5102",
+          "url": "https://biblehub.com/hebrew/5102.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 14,
+          "label": "和合本修訂版・神版｜賽 18:5，削去嫩枝",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 15,
+          "label": "和合本修訂版・神版｜彌 4:1–5，葡萄樹和無花果樹下",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 16,
+          "label": "和合本修訂版・神版｜詩 122:1–9，眾支派、審判與求平安",
+          "url": "https://www.bible.com/zh-TW/bible/2625/PSA.122.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 17,
+          "label": "Ray Ortlund｜Isaiah，2:2–5，應許與群體今天的行動",
+          "url": "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "category": "福音派註釋"
+        }
       ],
       "compareGroups": [
         {
@@ -211927,7 +212182,8 @@
       ],
       "connections": [
         "746 進不到官長面前的案件，748 糧水，759 賽 18:5 修枝。",
-        "待彌 4 重看安坐與行走，詩 122 支派與審判寶座。"
+        "待彌 4 重看安坐與行走，詩 122 支派與審判寶座。",
+        "賽緊接着招呼雅各家行走，彌寫樹下安坐的安全；平行本身不能決定誰引用誰。"
       ],
       "debates": [
         "9 節是眼前下拜或預告降卑，末句是向上主的請求。2 節的山與 14 節的山。"
@@ -211938,14 +212194,21 @@
       "studyFocus": "萬山受審之時，何以殿山被抬高？看誰教導、誰裁決、誰也要受教。",
       "meditation": "兩次來吧，裁決和動手的主語，上山、藏身，均可據本章回答。",
       "faith": "尊崇只屬耶和華，不能把第 9 節讀成上主命令人拒絕饒恕。",
-      "range": "2"
+      "range": "2",
+      "annual3": {
+        "focus": "山上的裁決與列國的手",
+        "study": "萬國求教，言語從城出去。首章官長不受理，這裏上主裁決，列國自己改造兵器。",
+        "meditation": "分辨伸張公道和只求自己佔上風。",
+        "relationship": "賽緊接着招呼雅各家行走，彌寫樹下安坐的安全；平行本身不能決定誰引用誰。",
+        "action": "把擅長的事用於修補，毋須再挑起爭執。"
+      }
     },
     "10733": {
       "id": 10733,
       "book": "以賽亞書",
       "day": 748,
       "kind": "經文",
-      "revision": 2,
+      "revision": 3,
       "words": [
         [
           "חֹבֵשׁ",
@@ -211966,155 +212229,202 @@
           "sukkâ",
           "棚子",
           "賽 4:6",
-          "這個陰性單數名詞在一章 8 節和四章 6 節各有一次。第一次有個「像」字，錫安像一座留在田間的棚。這次用一串說明用途的短語，遮蔭、藏身、避難。試從棚外走到棚裏，同一個物件給人的感覺有何不同？[4][10][16][28]"
+          "這個陰性單數名詞在一章 8 節和四章 6 節各有一次。第一次有個「像」字，錫安像一座留在田間的棚。這次用一串說明用途的短語，遮蔭、藏身、避難。試從棚外走到棚裏，同一個物件給人的感覺有何不同？[4][10][16][28]第 743 日也見過這個字。約拿在城外為自己搭棚，等着看城裏會發生甚麼事。這一回，誰讓一群人有地方躲避風雨？兩段都讓人感受到蔭涼，搭棚的人和受蔭的人卻各有不同。[31][32][28]"
         ]
       ],
       "sources": [
-        [
-          "中文標準譯本｜以賽亞書第 3 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/312/ISA.3.CSBT",
-          "繁體經文"
-        ],
-        [
-          "和合本修訂版・神版｜以賽亞書第 3 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "新譯本｜以賽亞書第 3 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/ISA.3.CNV",
-          "繁體經文"
-        ],
-        [
-          "Open Scriptures Hebrew Bible｜Isa.xml，按 Isa.3.1–26、4.1–6 查詞形與語序",
-          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
-          "希伯來文底本"
-        ],
-        [
-          "NET Bible｜Isaiah 3，3:6–7、12、16–18、25，包紮、校勘、罕詞和城的擬人",
-          "https://www.biblegateway.com/passage/?search=Isaiah+3&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "NET Bible｜Isaiah 4，4:1–6，婚配、出產、城市名冊與華蓋",
-          "https://www.biblegateway.com/passage/?search=Isaiah+4&version=NET",
-          "翻譯及研讀註"
-        ],
-        [
-          "NABRE｜Isaiah 3，註 3:13–15、16–4:1、18–23，長老責任與衣飾罕詞",
-          "https://bible.usccb.org/bible/isaiah/3",
-          "研讀註"
-        ],
-        [
-          "NABRE｜Isaiah 4，註 4:1–3，婚配、苗和記名",
-          "https://bible.usccb.org/bible/isaiah/4",
-          "研讀註"
-        ],
-        [
-          "Moisés Silva 譯｜Esaias，NETS，頁 828，3:12 的徵收者和債主",
-          "https://ccat.sas.upenn.edu/nets/edition/33-esaias-nets.pdf",
-          "七十士譯本英譯"
-        ],
-        [
-          "和合本修訂版・神版｜賽 1:6、8、10，未包紮的傷口、棚、城的稱呼",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "Ray Ortlund｜Isaiah，3:1–15 至 4:2–6，兩張清單、兩次拉住與彌賽亞解讀",
-          "https://www.thegospelcoalition.org/commentary/isaiah/",
-          "福音派註釋"
-        ],
-        [
-          "The Met｜Mirror，12.182.47a, b，年代、材質及出處",
-          "https://www.metmuseum.org/art/collection/search/553620",
-          "館藏原頁"
-        ],
-        [
-          "Brown–Driver–Briggs｜גִּלָּיוֹן，賽 3:23，鏡或薄紗，Bible Hub H1549",
-          "https://biblehub.com/hebrew/1549.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜חָבַשׁ，賽 1:6 和 3:7，包紮，Bible Hub H2280",
-          "https://biblehub.com/hebrew/2280.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜שִׂמְלָה，賽 3:6–7，衣服，Bible Hub H8071",
-          "https://biblehub.com/hebrew/8071.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜סֻכָּה，棚，賽 4:6，Bible Hub H5521",
-          "https://biblehub.com/hebrew/5521.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜צֶמַח，賽 4:2、耶 23:5，植物與後裔，Bible Hub H6780",
-          "https://biblehub.com/hebrew/6780.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜תָּפַשׂ，賽 3:6，抓住，Bible Hub H8610",
-          "https://biblehub.com/hebrew/8610.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "Brown–Driver–Briggs｜חָזַק，Hiphil，賽 4:1，抓住，Bible Hub H2388",
-          "https://biblehub.com/hebrew/2388.htm",
-          "希伯來文詞典"
-        ],
-        [
-          "和合本修訂版・神版｜耶 23:5，公義的苗裔",
-          "https://www.bible.com/zh-TW/bible/2625/JER.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜賽 11:1–5，耶西與審判",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜太 1:1，大衛的子孫",
-          "https://www.bible.com/zh-TW/bible/2625/MAT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜出 13:20–22，雲柱和火柱",
-          "https://www.bible.com/zh-TW/bible/2625/EXO.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜彌 3:1–4，責問領袖",
-          "https://www.bible.com/zh-TW/bible/2625/MIC.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "經文對讀"
-        ],
-        [
-          "和合本修訂版・神版｜賽 5:1–7，葡萄園之歌",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "和合本修訂版・神版｜賽 2:22，世人的氣息",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "同卷經文"
-        ],
-        [
-          "中文標準譯本｜以賽亞書第 4 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/312/ISA.4.CSBT",
-          "繁體經文"
-        ],
-        [
-          "和合本修訂版・神版｜以賽亞書第 4 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/2625/ISA.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
-          "繁體經文"
-        ],
-        [
-          "新譯本｜以賽亞書第 4 章，正文及旁註",
-          "https://www.bible.com/zh-TW/bible/40/ISA.4.CNV",
-          "繁體經文"
-        ]
+        {
+          "number": 1,
+          "label": "中文標準譯本｜以賽亞書第 3 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/ISA.3.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 2,
+          "label": "和合本修訂版・神版｜以賽亞書第 3 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 3,
+          "label": "新譯本｜以賽亞書第 3 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/ISA.3.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 4,
+          "label": "Open Scriptures Hebrew Bible｜Isa.xml，按 Isa.3.1–26、4.1–6 查詞形與語序",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml",
+          "category": "希伯來文底本"
+        },
+        {
+          "number": 5,
+          "label": "NET Bible｜Isaiah 3，3:6–7、12、16–18、25，包紮、校勘、罕詞和城的擬人",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+3&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 6,
+          "label": "NET Bible｜Isaiah 4，4:1–6，婚配、出產、城市名冊與華蓋",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+4&version=NET",
+          "category": "翻譯及研讀註"
+        },
+        {
+          "number": 7,
+          "label": "NABRE｜Isaiah 3，註 3:13–15、16–4:1、18–23，長老責任與衣飾罕詞",
+          "url": "https://bible.usccb.org/bible/isaiah/3",
+          "category": "研讀註"
+        },
+        {
+          "number": 8,
+          "label": "NABRE｜Isaiah 4，註 4:1–3，婚配、苗和記名",
+          "url": "https://bible.usccb.org/bible/isaiah/4",
+          "category": "研讀註"
+        },
+        {
+          "number": 9,
+          "label": "Moisés Silva 譯｜Esaias，NETS，頁 828，3:12 的徵收者和債主",
+          "url": "https://ccat.sas.upenn.edu/nets/edition/33-esaias-nets.pdf",
+          "category": "七十士譯本英譯"
+        },
+        {
+          "number": 10,
+          "label": "和合本修訂版・神版｜賽 1:6、8、10，未包紮的傷口、棚、城的稱呼",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 11,
+          "label": "Ray Ortlund｜Isaiah，3:1–15 至 4:2–6，兩張清單、兩次拉住與彌賽亞解讀",
+          "url": "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "category": "福音派註釋"
+        },
+        {
+          "number": 12,
+          "label": "The Met｜Mirror，12.182.47a, b，年代、材質及出處",
+          "url": "https://www.metmuseum.org/art/collection/search/553620",
+          "category": "館藏原頁"
+        },
+        {
+          "number": 13,
+          "label": "Brown–Driver–Briggs｜גִּלָּיוֹן，賽 3:23，鏡或薄紗，Bible Hub H1549",
+          "url": "https://biblehub.com/hebrew/1549.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 14,
+          "label": "Brown–Driver–Briggs｜חָבַשׁ，賽 1:6 和 3:7，包紮，Bible Hub H2280",
+          "url": "https://biblehub.com/hebrew/2280.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 15,
+          "label": "Brown–Driver–Briggs｜שִׂמְלָה，賽 3:6–7，衣服，Bible Hub H8071",
+          "url": "https://biblehub.com/hebrew/8071.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 16,
+          "label": "Brown–Driver–Briggs｜סֻכָּה，棚，賽 4:6，Bible Hub H5521",
+          "url": "https://biblehub.com/hebrew/5521.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 17,
+          "label": "Brown–Driver–Briggs｜צֶמַח，賽 4:2、耶 23:5，植物與後裔，Bible Hub H6780",
+          "url": "https://biblehub.com/hebrew/6780.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 18,
+          "label": "Brown–Driver–Briggs｜תָּפַשׂ，賽 3:6，抓住，Bible Hub H8610",
+          "url": "https://biblehub.com/hebrew/8610.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 19,
+          "label": "Brown–Driver–Briggs｜חָזַק，Hiphil，賽 4:1，抓住，Bible Hub H2388",
+          "url": "https://biblehub.com/hebrew/2388.htm",
+          "category": "希伯來文詞典"
+        },
+        {
+          "number": 20,
+          "label": "和合本修訂版・神版｜耶 23:5，公義的苗裔",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JER.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 21,
+          "label": "和合本修訂版・神版｜賽 11:1–5，耶西與審判",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 22,
+          "label": "和合本修訂版・神版｜太 1:1，大衛的子孫",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MAT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 23,
+          "label": "和合本修訂版・神版｜出 13:20–22，雲柱和火柱",
+          "url": "https://www.bible.com/zh-TW/bible/2625/EXO.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 24,
+          "label": "和合本修訂版・神版｜彌 3:1–4，責問領袖",
+          "url": "https://www.bible.com/zh-TW/bible/2625/MIC.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 25,
+          "label": "和合本修訂版・神版｜賽 5:1–7，葡萄園之歌",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 26,
+          "label": "和合本修訂版・神版｜賽 2:22，世人的氣息",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "同卷經文"
+        },
+        {
+          "number": 27,
+          "label": "中文標準譯本｜以賽亞書第 4 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/312/ISA.4.CSBT",
+          "category": "繁體經文"
+        },
+        {
+          "number": 28,
+          "label": "和合本修訂版・神版｜以賽亞書第 4 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/2625/ISA.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "繁體經文"
+        },
+        {
+          "number": 29,
+          "label": "新譯本｜以賽亞書第 4 章，正文及旁註",
+          "url": "https://www.bible.com/zh-TW/bible/40/ISA.4.CNV",
+          "category": "繁體經文"
+        },
+        {
+          "number": 30,
+          "label": "H. B. Swete 編｜希臘文七十士譯本，賽 3:12，向人徵收和追討的人",
+          "url": "https://biblehub.com/sepd/isaiah/3.htm",
+          "category": "七十士譯本"
+        },
+        {
+          "number": 31,
+          "label": "和合本修訂版・神版｜拿 4:5–6，棚與蔭",
+          "url": "https://www.bible.com/zh-TW/bible/2625/JON.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+          "category": "經文對讀"
+        },
+        {
+          "number": 32,
+          "label": "Open Scriptures Hebrew Bible｜Jonah.xml，列寧格勒抄本，按 Jonah.章.節 查詞形",
+          "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml",
+          "category": "希伯來文底本"
+        }
       ],
       "compareGroups": [
         {
@@ -212191,7 +212501,8 @@
       ],
       "connections": [
         "2:22 倚靠人接 3:1 糧與水，1:8 棚與 4:6 棚，3:14 預備 749 葡萄園。",
-        "出 13 行路及彌 3 領袖。755 待查耶西的嫩枝。"
+        "出 13 行路及彌 3 領袖。755 待查耶西的嫩枝。",
+        "城外自搭的棚、孤立的草棚、庇護會眾的棚作用有別。出埃及引路，錫安遮蔭。地的出產與耶利米明指大衛後裔分述。"
       ],
       "debates": [
         "3:12 婦女與債主，單複數與標音。3:17 前額或身體暴露。4:2 與耶 23:5、賽 11:1–5 分辨農作和王者。"
@@ -212202,7 +212513,14 @@
       "studyFocus": "三章 6–7 和四章 1 節的兩次求助，如何在 3:14 看見不同的家境，又在 4:5–6 看見整座城受照料？",
       "meditation": "不用讀選段，兩戶家裏的衣食財物和棚下的位置足以供默想。",
       "faith": "不以 3:12 限制婦女領導，不責怪受害者或視單身為恥。認信耶穌是大衛子孫（太 1:1），區別於 4:2 逐句釋義。",
-      "range": "3、4"
+      "range": "3、4",
+      "annual3": {
+        "focus": "誰為會眾遮蓋",
+        "study": "兄弟與七個女人都拉住人，原文動詞不同。衣食和名分相扣，兩場對話間有領袖家中的贓物。",
+        "meditation": "承認能力有限，也讓別人有位置安身。",
+        "relationship": "城外自搭的棚、孤立的草棚、庇護會眾的棚作用有別。出埃及引路，錫安遮蔭。地的出產與耶利米明指大衛後裔分述。",
+        "action": "為共用空間清理阻礙。"
+      }
     },
     "10734": {
       "id": 10734,
@@ -297369,7 +297687,7 @@
       1,
       1095
     ],
-    "readThrough": 738,
+    "readThrough": 748,
     "key": "read 是本輪實讀的文章。revisit 只按日程定位，未作結論。空白論點表示未讀至相關段落。",
     "themes": [
       {
@@ -302753,6 +303071,30 @@
             "id": 10724,
             "book": "何西阿書",
             "range": "14"
+          },
+          {
+            "day": 742,
+            "id": 10728,
+            "book": "約拿書",
+            "range": "3"
+          },
+          {
+            "day": 743,
+            "id": 10729,
+            "book": "約拿書",
+            "range": "4"
+          },
+          {
+            "day": 744,
+            "id": 10730,
+            "book": "約拿書",
+            "range": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11"
+          },
+          {
+            "day": 746,
+            "id": 10731,
+            "book": "以賽亞書",
+            "range": "1"
           }
         ],
         "claim": "導論提出土地受傷，創 7 的水反照分水。蛇扭轉許可。創 3 直接咒詛蛇和地，創 4 直接指該隱。穿衣與逐出、追究與保護並讀。6:8–9 的先後不足以證明因果。死亡名單和罪責判斷分開。8:21 依然提到惡。9:25 是挪亞發言。語言多樣不等同受咒。從權柄到赦罪，再讀 3:30 的指控與賽 6 的審判，未把聽不懂直接定作褻瀆。悔改也向掌權者發出。人心發出惡，門徒仍可能心硬。法老全家受災和撒萊的虐待各追問責任，受祝福沒有豁免傷害鄰舍的後果。本來為城求情的人被基拉耳王反問。羅得被拉出不解消女兒面對的傷害，憐恤、記念、審判分辨。詩 1 的審判使人追問道路的盡頭，詩 19 的僕人求赦免自己尚未察覺的過犯。詩末罪人之願仍留難題。絆倒、捨財、無花果、收租各有受眾。從樹和園戶不可推出對整個民族的定罪。侵吞與長禱告、同杯與失信、兩次雞叫後的淚、空墓特別點名彼得。失敗沒有被刪去。報信、受責與同工，受召後仍有自保、偏愛與欺騙。受騙者也可能欺騙別人，不能把苦難當作報應證明。偷取、隱瞞與欺詐重現。以掃未收禮先擁抱，示劍一役後沒有人追趕也不等於行為獲肯定。慾望生出罪，神用真道生了我們。雅 4:6 的恩典與 5 章的審判都面向具體關係。雅各說「若」犯了罪，沒有據病診罪。猶大承認具體失責，兄弟們自己把眼下的困境與過去相連。猶大說上帝查出罪孽，銀杯卻是管家放的。相認時約瑟點出被賣，未交代各人怎樣認罪。創 49 所咒的是怒氣，分散的卻是人。約瑟讓害他的人家中有飯吃，仍說明人的惡意。拒絕報復與補償責任分述。王的心、王、耶和華輪流作主語。災前的警告也向埃及人發出。羅 9 先引出 33 的憐憫，再引出 9 的法老。出 14 與詩 78、106 都留下海中死亡。試探、貪慾與上帝記念人的短暫並存，不能以疾病倒推罪責。記得軍隊死亡的答唱與顧及眾生的飯桌並存。跨代追討和法庭不可代罪須分辨說話對象，敬畏的指向在不犯罪。約書中神聽見受欺者，群體的生育應許不能倒推個人的罪。來 1 首提罪即講潔淨。受試探有別於犯罪。受警告的人仍被稱為親愛的，不能由害怕回推棄絕。聖物也有干犯的危險。滅絕全體之災撤回後，殺戮、代求、降災、同行和重新立約仍有待分讀。看見金牛犢後再看按命而作的工。利 4 把尚未知曉與罪責分開，第一案無赦免句不等於定罪。比較未察覺的接觸、起假誓、沒有吩咐的火與失子的祭司沒有吃羊。產後或房屋得潔淨，不等於宣告有人犯錯。利 15 把身體狀態和過犯分開處理。活羊帶走所承認的罪。來 10 把上帝不再記罪的應許與蓄意棄絕的警告一同讀。管教中有兒女身分，警告也臨到領受國度的「我們」。利 18 說行禁事的人玷污土地，受害者不承擔加害者的罪。利 20 追究對交出兒女閉眼的群體，利 24 限定見證與裁決。利 26 把刑罰和不毀約並讀，沒有許可從災禍倒推個人罪責。已有過犯要賠償，沒有證據的猜疑不可當成認罪。意外沾染、另定守節日期和執意不守各有處理。哀求、厭棄、不慎、故意和接觸死者須分辨。水流出仍有領袖問責，赦免仍留下下一代要走的路。望蛇得活、毗珥瘟疫和摩押平原的數點各有界限。兩次人數之差不是死者合計。摩西不入地，米甸的戰俘，失約的罪和失地的警告各有對象。民 35 有罪責與保護並列。上去與不上去都曾成為悖逆。失地後仍可尋求，摩西從出埃及求情。重新鑿版後仍要更新內心。申 13 不可憐憫與蒙憐憫的對象不同，受苦的禱告者仍能求伸冤。背約、妄言、偽證、滅城、未破命案、性侵與死刑分列。受害者沉默絕非同意。各人為己罪受刑，隱行的惡卻由全體答阿們。圍城和流散後仍有回轉與被招聚的盼望。勿由個人災禍倒推犯罪。耶利哥的禁令轉及自己的營。艾城可取財物也有明示界線。不可據兒女同行替他們認罪。領袖未求問，仍須守存命的誓。另讀書 11:20 的剛硬，勿消解居民在戰爭中的死亡。 追究背約和因哀聲動憐憫出現在同一段歷史裏。 敘事指出合謀的責任，也記下參孫求水得生。 從求告、戰敗到饑荒與喪親，不由結果替敘事補上上主的判詞。 太 1 先說救百姓離罪，太 3 叫人結出果子，愛子受試探不等於犯罪。 向父求免債的人也要饒恕。救百姓的主親自向作惡的人宣判。 哈拿的不育不等於受罰。以利家則有具體判詞。求王者仍蒙眷顧。 雅比之戰後攔阻報復，撒母耳照實指出過錯仍代禱，馬太記人子有赦罪權。 看過異能的城、指控者和聽見道的人在判決前如何回應，各段有不同見證。 一城的不信、命令殺人、王被棄與追捕受阻，不能從受苦和成敗推算誰有罪。 人的命令、阻止流血和先知的審判分清責任，不拿判語解釋一切病痛及死亡。 病人可哀哭，受屈者可申辯，保羅以人人都在罪下引向白白稱義。 王的判決、詛咒與神的審判要分清，慈愛和管教在王家同現。 上主使王得勝也追究王所作的惡，赦免不抹去傷害。 按行為報應、免債後的警告和枯樹的記號須辨文體。 能夠評理也可能拒絕回轉。王家的審判與人的施害責任分清。 血債所指、王的承認和受苦者的遭遇不可互換。 罪可承認，誣告仍可申訴。不由身體衰弱倒推出人犯罪。 按所做與未做審判。受審的人子說流血使罪得赦，群眾不能代上帝宣告咒詛。 受害不能判定是否蒙愛。失信的亞迦牽連以色列。 失信連到被擄和掃羅，迎櫃的災禍又由王重述群體的責任。 止災先於獻祭，王下命處決和敘事者宣告應驗須分開。 世人皆有罪不抹去具體責任，王也須回應已聽見的話。 奪財者反喪自己，惡人被己罪所纏，仍可在受勸時轉身。 在地上受報、受苦中的拯救和審判各人所行，需要分別讀智慧、福音和兩封書信。 過犯可承認離棄，失公道的審判仍在上帝的審判之下。 沒有無罪的義人，遲延的審判與青年人的喜樂並讀，孩子的美善與患病不成因果。 王朝更替不消責任。延後與應驗都要查明誰承擔後果。 王的判語不能直接推到僕人、兒女和受苦者身上。 受苦和安逸都不能直接判定善惡。窮人的冤屈仍需查明。 咒願、悔罪和羨慕欺壓者都有自己的說話位置。 由受苦推罪、要求承擔誓罰和本人認罪須分清。 判斷言論與推定罪行不同。撤回妄言仍可以說出冤情。 王的死、孩子的傷害、摩押的獻祭與軍官之死需要逐次分辨敘述者的解釋。 王室的血債、耶戶的作為和先知的警告分開判讀。 對暴力的追討、沒有回轉與代求後止息各有聽眾。 有罪國度與雅各家、耶戶家與以色列家各有判語。尋求醫治的人還要面對自己的罪責。",
@@ -304345,6 +304687,44 @@
             ],
             "claim": "不再愛、心裏翻轉、憐憫隱去、甘心愛，各有說話時刻。第十四章沒有交代每個死難家庭的結局。",
             "recheck": "重讀拿 3:10–4:11 的憐憫與先知的不悅。"
+          },
+          {
+            "batch": [
+              739,
+              748
+            ],
+            "evidence": [
+              {
+                "day": 742,
+                "id": 10728,
+                "book": "約拿書",
+                "range": "3",
+                "passage": "約拿書 3"
+              },
+              {
+                "day": 743,
+                "id": 10729,
+                "book": "約拿書",
+                "range": "4",
+                "passage": "約拿書 4"
+              },
+              {
+                "day": 744,
+                "id": 10730,
+                "book": "約拿書",
+                "range": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11",
+                "passage": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11"
+              },
+              {
+                "day": 746,
+                "id": 10731,
+                "book": "以賽亞書",
+                "range": "1",
+                "passage": "以賽亞書 1"
+              }
+            ],
+            "claim": "宣告、離惡、止災與先知的抗議形成一個問題。賽 1 再分辨悖逆者和歸正者。",
+            "recheck": "回查耶 18 窯匠比喻中的國族、建造與拆毀。"
           }
         ]
       },
@@ -307788,6 +308168,36 @@
             "id": 10724,
             "book": "何西阿書",
             "range": "14"
+          },
+          {
+            "day": 739,
+            "id": 10725,
+            "book": "約拿書",
+            "range": "全卷"
+          },
+          {
+            "day": 740,
+            "id": 10726,
+            "book": "約拿書",
+            "range": "1"
+          },
+          {
+            "day": 743,
+            "id": 10729,
+            "book": "約拿書",
+            "range": "4"
+          },
+          {
+            "day": 745,
+            "id": 20731,
+            "book": "以賽亞書",
+            "range": "全卷"
+          },
+          {
+            "day": 747,
+            "id": 10732,
+            "book": "以賽亞書",
+            "range": "2"
           }
         ],
         "claim": "創造敘事的受福者包括水族、飛鳥、人和第七日。揀選一家是後續問題。名單限定塞特家系，賜名和賜福卻包括男女。分清列國和單支家譜。創 11:26 暫停後，以旁白和人物所知的差距銜接可 1，保留萬族問題。以西結的飛鳥與芥菜樹蔭可對讀。低加坡里的傳揚未明引列國表。推羅婦人從先後次序說到同桌的碎屑。轉回創 12，分辨一家蒙召與萬族得福。誰受災、誰祝福、誰有家譜。加 3:8「因你」與創 12:3 貼近，「萬國」另比創 18:18、22:18。第 17 章分開賜福以實瑪利與指名以撒。蒙揀選與家中公義，兩個兒子同為後裔和賜給以撒的應許。萬國蒙福與萬國彼此祝福保留不同語態。以撒受祝福，接着以實瑪利十二位族長逐一具名。詩 2 列國可被賜作基業，詩 33 蒙揀選的民屬於上帝。亞 9 的王向列國講和平，賽 56 殿中萬國包括親自前來敬拜的外族人。向萬民作見證、四方召集選民和福音所到之處記念一位女人，三者不可混成一份時間表。福音所向、兩族、揀選先於善惡、祝詞裏的主從關係、萬族得福及拉班獲益分開。羅 9 合讀創 25 和瑪 1。從以掃失去祝福到拒收又收下禮物，以東的後代與王表仍佔整章。不可從隊伍或名字次序單獨推定揀選。信首十二支派的涵義有不同看法。雅 2:5 反問神揀選誰，讓人重新看被羞辱的窮人。法勒斯一家在得 4 成為祝福的語言。波提乏因約瑟蒙福，受託儲糧能否餵飽飢餓的人仍要追問。家中有人扶養，也有向王祝福的老人。留心創 12 的萬族與下一段換糧的農戶。從兩孫的先後讀到猶大與約瑟各自所得，代上 5:1–2 再解釋長子名分和君王分屬兩支。埃及農戶的處境檢驗我們怎樣談萬族得福。耶和華的名要傳遍全地。有埃及臣僕因警告採取行動，出走隊伍中另有許多族羣，不能確定兩者重合。王與聖所在猶大蒙揀選，耶 7 卻以示羅警告倚殿的人。啟 15 寫萬國來敬拜。特屬的產業與全地皆屬主相連，彼前 2 同時借用出 19 與賽 43 的用語，寫給蒙召宣揚的人。亞伯拉罕的後裔與蒙扶助者，來 6 兩個「你」停在增多，創 22 續及萬國。為全族代求時提起列祖。保羅重讀恩待憐憫，約拿因別國得憐憫發怒。每段都有自己的受眾。以色列人蒙摩西祝福，這一節沒有祝詞，不據創 12 補寫。利 9 的兩次祝福沒有記祝詞。利 20 先分別子民，徒 10–11 進入外邦人的家另有聖靈作證。承受應許的先祖也接受祝福。新約應許仍稱以色列家、猶大家，不能把「舊」用作族群的判詞。喇合因接待探子列在信心見證中。加 3 引利 18:5，結論走向外族得福和藉信領受聖靈。耶和華分別以色列，百姓學習分辨。律法同時說愛寄居者和容許外族奴僕被繼承，不能用單一結論抹去差異。以法蓮與瑪拿西各自點算，祝福卻向全以色列說「你」。逾越節提及寄居者。何巴受邀分享好處，詩 67 再把賜福和萬國連起來。迦勒與約書亞的見證須分辨時段。民 15 把寄居者列入同例與全體赦免。列國也受邀歌唱。受聘者反祝福，從塵土、獅子到星與杖追蹤雅各一家，也記下摩押人的代價。約瑟後裔的支派得地仍須顧念其餘支派及支派內的承繼者。外族也有產業。多少人口都不能說明為何蒙愛，別國的惡也不等於以色列的義。揀選列祖與愛寄居者相連。屬神子民的自稱與彼前 2 的宣揚各有處境。六族與七族、摩押的排除與路得的接納留下張力。加 3 的列國蒙福經過十架。作子民包含寄居者同樂。歌中萬族的疆界、雅各作分、列國歡呼，各有抄本和引文問題，保羅用來勸彼此接納。留意河西喇合的宣認、家人出城與寄居者聽律法。城內死者的名沒有同樣留下。基遍等四城分在兩支派的記錄中。包括外人的誓言未消除勞役與界線。迦勒的稱謂須按各段確認。 寄居者可進逃城，河西喇合聽見救贖，伯特利一戶另建路斯。 三百人的選取阻斷群體自誇，並沒有比較各人品格。 摩押女子親口說出歸屬，田裏仍要面對她作為外來者的風險。 摩押女子的選擇、家譜的母親和朝拜的遠客各有其位置。 掃羅受膏的任務指向非利士人手下受苦的百姓。 合心意的王與從東西而來同席的人，不能單從身分推定個人作為或終局。 以色列迷羊的限定、外邦仰望僕人的名、外邦證人起來定罪，並非單向替換。 以色列的盼望和保羅對猶太人與希臘人的提問分處不同場合。 王在列國中稱謝，保羅再用其他經文邀萬民同歡，王的禱告另述以色列得贖。 以色列使命限制與外族人的呼求，並讀大衛之子、百夫長和萬民。 結果子的民和被邀者須各按比喻讀，不給族群貼上被棄標籤。 在列國中歌唱，萬族歸向與外邦人因憐憫榮耀神各有主語。 萬民憎恨、聽見、被召聚到王前的不同角色，勿把選民與列國逕行等同。 差遣面向萬民，從亞當開始的史書也在以色列以外為鄰邦留名。 猶大出領袖，約瑟得長子名分，寄居的先祖蒙保護。 從眾支派到大衛之子，受揀選的王面對的也是上帝揀選的百姓。 遠方有聽者、禱告者和評王的人，外族女子身分不能取代王的責任。 陌生女子的用語不能成為對外族的判決。 受差到西頓的先知，恩典所留的以色列人。 外邦人禱告、烏斯人的正直。 以色列以外的人也得到水與潔淨。 未名拯救者及指名拯救者，不能只據同根補名。 外邦既受追討，又被請來見證蒙認識之民的欺壓。 徒 15 用眾先知的話討論外邦人。羅 9 明引何西阿，彼前 2 有兩組今昔對照。",
@@ -308638,6 +309048,51 @@
             ],
             "claim": "出埃及的兒子是群體，卷末對這個群體的呼喚轉為眾人的禱告。",
             "recheck": "拿 4 中城內的人與牲畜如何進入上主的問題？"
+          },
+          {
+            "batch": [
+              739,
+              748
+            ],
+            "evidence": [
+              {
+                "day": 739,
+                "id": 10725,
+                "book": "約拿書",
+                "range": "全卷",
+                "passage": "約拿書 1–4"
+              },
+              {
+                "day": 740,
+                "id": 10726,
+                "book": "約拿書",
+                "range": "1",
+                "passage": "約拿書 1"
+              },
+              {
+                "day": 743,
+                "id": 10729,
+                "book": "約拿書",
+                "range": "4",
+                "passage": "約拿書 4"
+              },
+              {
+                "day": 745,
+                "id": 20731,
+                "book": "以賽亞書",
+                "range": "全卷",
+                "passage": "以賽亞書 1–66 章，試讀 1:1–3"
+              },
+              {
+                "day": 747,
+                "id": 10732,
+                "book": "以賽亞書",
+                "range": "2",
+                "passage": "以賽亞書 2"
+              }
+            ],
+            "claim": "以色列求亞述拯救的問題，接到向尼尼微傳話、列國上錫安。外邦人既聽見警告，也能先發出受教的邀請。",
+            "recheck": "第 783、789 日再從受暴者的位置讀城和列國。"
           }
         ]
       },
@@ -321039,6 +321494,36 @@
             "id": 10722,
             "book": "何西阿書",
             "range": "12"
+          },
+          {
+            "day": 741,
+            "id": 10727,
+            "book": "約拿書",
+            "range": "2"
+          },
+          {
+            "day": 745,
+            "id": 20731,
+            "book": "以賽亞書",
+            "range": "全卷"
+          },
+          {
+            "day": 746,
+            "id": 10731,
+            "book": "以賽亞書",
+            "range": "1"
+          },
+          {
+            "day": 747,
+            "id": 10732,
+            "book": "以賽亞書",
+            "range": "2"
+          },
+          {
+            "day": 748,
+            "id": 10733,
+            "book": "以賽亞書",
+            "range": "3、4"
           }
         ],
         "claim": "創 1:31–2:3 與出 39:32、43 和 40:33 共享語序，但祝福的時點和受者不同。守通往樹的路與在施恩座兩端展翅各有場景。亞述王宮守衛像不能還原基路伯。創 9:27 帳棚主語有爭議。瑪 3 主入殿，可 1 組合引文並未引入全段場景。諸天與幔子裂開屬同卷呼應。挪伯餅的規定另讀利 24。海面上的經過可與約伯的話並讀。單憑「是我」不能斷定直接引用神名。示劍的顯現和築壇、回到舊壇、帳棚門口的顯現各按場景讀。上帝與在曠野長大的兒子同在，外族君王也見證上帝與父親同在。代下 3:1 另述建殿地點。詩集的應答形式未能證實特定儀式。太 21 問殿中孩子的讚美，詩 29 有天上宮殿與地上敬拜兩種讀法。雲彩中的聲音、進殿察看、行動與先知引語，詩 118 殿中的祝福與房角石。馬可和約翰的次序分讀。從銀庫對面到聖殿對面。拆殿的見證，幔裂的審判與通路兩讀。分辨百夫長與讀者可見的範圍。坐在右邊仍同工，天與幔裂開，王稱見同在，雅各醒來知道而仍上路。約 1 的人子與梯子意象。上帝鑒察，兩營、兩次見面和伯特利再顯現。雅各說看見哥哥的面像見上帝的面，是蒙接納之比。耶和華與他同在，在被買和入獄之後各有敘述。重讀羅 8 保留哀歌的呼求。創 26 與 46 的同行應許和命令分讀。重看徒 7 上帝與被賣者同在。出 3 的同在先給受差的摩西，山上的事奉卻屬「你們」。導論以 29:45 和 40:34 預留同住與帳幕的問題。出 3 與摩西同在的應許在出 4 落到摩西和亞倫的口，兄弟倆都需要指教。海歌唱到聖所，詩 77 的結尾卻停在羊群。約櫃被擄、錫安蒙愛與歷代志安櫃時的歌互讀。猶大為聖所，利非訂問主是否在中間。山下百姓遠站，神說祂要來。希臘古譯的金罐、來 9 櫃中物及兩段聖殿記錄分列。柱像和代表支派的石柱由對象分辨。山上雲中有榮耀，造聖所是為住在人中間。來 9 說帳幕，不宜據此給聖殿斷代。神的家指會眾。錨越過幔子指向先鋒，重返山上聽見神要住在人中間，跟摩西相會。內幔和門簾各有位置。出 29 再述居住，希臘本說呼求。出 33 營外相會和出 40 立帳幕並讀。造好櫃未聽見說話。雲遮蓋、榮光充滿、從會幕發言各有時刻。對幔子彈血與進幔內分辨。由會幕門口、進出與祝福到火的兩種結局。王上 8 與代下 5、7 有不同選材。從營中的帳幕、幔內的限制，經過山上樣式和天上聖所，到帶着同伴親近上帝。器物位置和香的功用須分辨。錫安的聚集、入至聖所與出到營外各有方向，重返利未記先認清會幕門口的安排。燈和供餅各有節律。帳幕與行走在利 26 相連，希臘文第 11 節卻讀作約。林後 6 由居住來往談殿和偶像。會幕在民 1 也是起程前聽命的地方。安營時居中，移動時分隊。先遮蓋才抬，營外規定關乎上帝住在其中。末份禮物之後摩西聽見聲音。雲彩、約櫃、號聲與人指路要逐項讀。營中也能受靈，土地尚待進入。聖所的邊界與外出代求同讀。民 19:14 一般住處和會幕有別，詩 91 未指定建築。院宇植樹是比喻，迎約櫃有歷代志的敘事場合，會幕門口勿與二人進入處混同。帳幕事奉者也須有住處。耶和華住在土地中，流血使地污穢。火、聲音和未見形貌要並讀。瑪撒問同在，何烈山上有寫下的約版。版在櫃內，卷在櫃旁。申 12 未點名城，約西亞兩種改革記序需分開。所選之地與軍營中的行走分兩個場景，賽 56 殿中留名另讀。築壇山名有異讀，會幕前接任、櫃內石版與旁置書卷不可混合，不撇下與掩面同讀。同在的承諾伴隨守法的吩咐。隨櫃過河，脫鞋，立約集會，沒有以約櫃操縱結果。示羅會幕前完成分配，詩 78 回望帳幕遭棄。敬拜中心的設立不保證免於審判。 帳幕前獻祭與河東人有份互相牽連。士 1、2 提到同在，仍有阻力和背約。 同在的應許、以弗得的危險、祭物蒙悅納各有不同證據。 但的雕像、示羅上帝的家、伯特利約櫃和示羅節期各有位置。 同在由名字與行動展現，不能拿殿頂的危險考驗上帝。 壇前關係與關門禱告都把面前的人帶進敬拜。 示羅燈火和約櫃都連到上帝的臨在，軍營的期待卻不能支配祂。 希伯來文約櫃與希臘文以弗得，觸及祭司在場和求問的方式。 使者與主臨到殿，殿中供職和更大的一位，逐一辨識比的是甚麼。 聖山回應出走的人，聖殿也是鑒察者的寶座，帳幕的客人要面對鄰舍。 約櫃的幔子、進城、同行與為主名建殿，不能由王的安穩決定。 約櫃在棚與王進耶和華的家敬拜都在所羅門建殿之前。 聖殿的款項、敬拜、醫治與禱告回到兒子與父的關係。 聖殿的權柄爭辯與約櫃回城，處境不同，均須辨誰在授權。 禾場在代下才明指建殿，王向聖所求援，行路人求住主殿。 殿中尋求、向至聖所舉手、獻殿題署、修牆、聖所和荒涼的家。 危機、證言與銀庫都關乎殿，不能將證人指控倒寫成原話。 幔裂和以馬內利不等於抹去歸回群體事奉的空間。禾場接到殿址。 約櫃停在一家、由人肩抬、安放帳幕，並有基遍的祭壇。建殿前先見銅器的來源。 從禾場到殿址，抬帳幕的工作停止仍須預備供餅守門，基遍與約櫃所在分開。 居在民中，殿內安放約櫃，向殿禱告而從天垂聽，奉名的殿也可能遭棄。 天與地的距離不妨礙人走近聽。 節期、王心和祭所。聖殿金盾的損失在代下有責備、謙卑、服事的敘述。 殿庫、建廟、修壇和何烈山火後的聲音。 王向天伸手，殿不能容納上主。 記起節期與進入聖所各有作用，不補造某場禮儀。 泥土、敬拜對象和王要扶持的手，各有不同的問題。 從殿中藏身、立約和修理到兩壇易位，王也有責任。 失去壇角和王的聖所驅趕先知，是兩種危機。 祭壇旁的異象未點地名，祭司在伯特利稱王的聖所，何西阿寫一段沒有祭祀的日子。",
@@ -322146,6 +322631,51 @@
             ],
             "claim": "殿前吃肉、食物進不了殿、吉甲祭壇成為石堆。敬拜場所的作用不能混作一事。",
             "recheck": "重讀以賽亞書聖殿及代下建殿。"
+          },
+          {
+            "batch": [
+              739,
+              748
+            ],
+            "evidence": [
+              {
+                "day": 741,
+                "id": 10727,
+                "book": "約拿書",
+                "range": "2",
+                "passage": "約拿書 2"
+              },
+              {
+                "day": 745,
+                "id": 20731,
+                "book": "以賽亞書",
+                "range": "全卷",
+                "passage": "以賽亞書 1–66 章，試讀 1:1–3"
+              },
+              {
+                "day": 746,
+                "id": 10731,
+                "book": "以賽亞書",
+                "range": "1",
+                "passage": "以賽亞書 1"
+              },
+              {
+                "day": 747,
+                "id": 10732,
+                "book": "以賽亞書",
+                "range": "2",
+                "passage": "以賽亞書 2"
+              },
+              {
+                "day": 748,
+                "id": 10733,
+                "book": "以賽亞書",
+                "range": "3、4",
+                "passage": "以賽亞書 3–4"
+              }
+            ],
+            "claim": "從禱告到殿、朝見、列國來求教，讀到雲與火在會眾之上。",
+            "recheck": "重讀賽 56 時追問殿門為誰而開。"
           }
         ]
       },
@@ -327816,6 +328346,30 @@
             "id": 10724,
             "book": "何西阿書",
             "range": "14"
+          },
+          {
+            "day": 742,
+            "id": 10728,
+            "book": "約拿書",
+            "range": "3"
+          },
+          {
+            "day": 743,
+            "id": 10729,
+            "book": "約拿書",
+            "range": "4"
+          },
+          {
+            "day": 746,
+            "id": 10731,
+            "book": "以賽亞書",
+            "range": "1"
+          },
+          {
+            "day": 748,
+            "id": 10733,
+            "book": "以賽亞書",
+            "range": "3、4"
           }
         ],
         "claim": "上帝聽見血的呼聲，也觀看敗壞的地。約壹從捨命談到財物。此時還未研讀先知書。賽 54 安慰錫安，結 18 問父子罪責，瑪 3 潔淨審判，賽 40 安慰耶路撒冷。賽 42 先看僕人，賽 58 禁食和工人，賽 6 命令與希臘譯本不同，珥 3 是列國受審。約翰責備希律。民 27 是領袖交接，賽 29 有直接引文，賽 35、耶 5、結 12 分辨語詞與處境。牧人爭執、盟友份額和夏甲苦楚顯出不同人能作決定的餘地。留待 18:19 讀公義。耶 29、結 16 和詩 105 以不同處境談全城、窮人和寄居者。不能以代禱取代追究責任。創 18:19 和詩 33:5 同序並列公義和公正，一處託付家人實行，一處說耶和華所喜愛。彌 6:8 在追述拯救後強調行義。聽祂呼應摩西，蟲火回到賽 66，亞 9 論和平，賽 56、耶 7 同置。葡萄園之歌問公義，園戶比喻問拒絕。寡婦、窮人、逃難者和偽證的對象。制度和個別行為分辨，不能把責任轉到猶太民族。瑪拉基對兩族的話，失權者的聲音，正直作證、剋扣與工錢呼喊各有語境。何 12 從角力、哭泣轉向慈愛、公平和天平。伸冤和濟敵並列，保留不由受害者決定的事。從探望、座位、吃穿到欠薪。申 24 工人可以呼求，雅 5 連工價也在呼叫。忍耐的勸告須辨收信人。先知的宣告與禱告處境不同。等候、受威脅和買糧者各有需要，須追問制度與個人責任。雅各求憐憫，約瑟的手足之情在內室流露。查問證詞、歸回與悔改的可見行動分開。從救命後的地權、養活孩子到接生婆違令。法老的女兒認得希伯來孩子仍憐憫他。井旁女子重述時也記下有人替她們打水。亞倫代言，先知的角色可從傳話關係理解。工頭被打、埃及人掘水、奴僕要靠別人接回，三段中決策者不同。女先知帶唱，工頭請上帝看，拿單借羊控訴王。詩 106 以公義起首，唱到群體流無辜人的血。恨惡不義之財與誰能公平聽訟相連。放人後再強迫回來，是耶 34 攻城之際先知控訴的具體背約。聽受屈者呼求與法庭不可偏袒兩面並存。來 1 說古時眾先知確實傳神的話。先知與兒女在危機中成為記號。摩西受託作證。賽 5 的冤聲和來 6 的服事只作比讀。雅各書座位與貧富、摩西代求和先知質問。以西結辨父子責任，約拿熟知神憐憫卻發怒。負擔能力可改變供物的種類或數量。另一類條例明定補償原物主人，分清向人歸還與向神獻祭。耶利米的兩家、哈巴谷等待異象的時限，分別進入新約和忍耐的勸勉。哈該鼓勵重建，來 12 談震動與長存。以西結將家戶禁令帶回城中，雅各讓收割者被扣的工錢喊冤。瑪拉基責備許願後行騙。以賽亞書在重建荒城的處境談釋放。耶利米所說的年期在歷代志與土地安息並讀。承認過犯與賠償的規定緊接着沒有證人的疑案。儀式不能消除男女權力不等的難題，不拿猜疑要求人證清白。摩西盼眾民作先知，又為米利暗求醫治。權責受質疑的人仍出面代求。從寡婦、寄居者和孤兒的遭遇讀法令。責問打驢的先是驢，再是使者。先聆聽控訴雙方。會眾和領袖有責任聽取申訴及保護求助者。戰士的平安沒有概括所有人的遭遇。人能找到審判者、逃城，同時還有被趕出家園的人。保留兩方面的聲音。伸冤、公平審案與供應。預言與忠誠兩重辨別，耶 34 重述釋放律例控訴反悔。從求作保的人到裁決者。抗命和擅傳都受警告，聽者可查問，查明偽證與受害者求助不可混淆。不屈枉公正、公平的衡量、誰伸冤和像摩西的先知各有對象。保羅勸不報復，希伯來書仍向聽眾警告。何 2 重用亞割谷討論重新開始，不能替書 7 的家人補寫下場。撒下 21 要追問背誓代價落在誰身上。耶 7 援引示羅，向倚仗聖殿的人追問行為。 保全受審者、看見受壓者的哀聲和先知底波拉的裁決各有場景。 先知提醒百姓沒有聽從。約坦追討出資者的責任，不能單據災禍斷罪。 上主憐憫哀聲，人卻能只憐憫自己認作弟兄的人。田主需約束僕人。 先知有當時的聽眾。馬太從地名、哭聲、兒子和曠野指出耶穌的身分。 哀慟者被安慰，飢餓者需要食物，先知仍要接受果子的查驗。 替人辨認呼喚的以利正是受責備的人。先知代求，也讓掌權者聽到百姓的申訴。 先知能受查問，繼續代求，也面對判詞帶來的悲傷。馬太引何西阿叫問話者學習憐憫。 牧人、家中仇敵、開路、僕人與聽不明白的語句，兼有意象、引文和應驗公式。 約翰糾正分封王，撒母耳的眼光需要上帝糾正，拿約的追捕者也受感說話。 迦得催促出發，亞比該勸止流血，撒母耳重申判語。各有不同身分與權威。 困苦人不只有歎息，也有被羞辱的籌算。申訴、庇護、查驗各有對象。 先知當夜再領命。追討人命與牧養百姓也是衡量王權的問題。 拿單點名王所害的人。以賽亞與馬太從嘴唇追到心。 尋羊、見證、工錢和賊窩各有先知或律法背景，須聽見被擠到外面的人。 賽 5 中有流血與冤聲。拿單的責斥和約押安排的故事受不同差遣。 有權聽訟的人也要聽先知。上主叫停與迦得吩咐築壇有先後。 求赦不抹去所受所施暴力，修墓不能取代接待仍在發聲的人。 分清先知受褻瀆的聖所、牧人、銀錢和埋葬地的原景。 賽 53 財主可能呼應安葬，西緬取地的代價不能借祈禱正當化。 拿單當夜改傳建殿的話，歷代志另省略撒下 12 的責備，秉公行義仍須同讀戰報。 迦得傳令，拿單向王發問，革去亞比亞他職分由敘事者標為應驗。三處說話功能不同。 彌迦的樹下平安、耶利米的殿門責問和亞希雅的衣片各有歷史對象。 從流血的腳、被拖延的好處讀到被奪的收成和王的判斷。 工作者的時間、守衛的責任與誰會被言語護住相連。 詭詐的天平、田裏的出產、城門的裁判與神為弱者辯護，在格言和先知書有不同的控訴力度。 貧寒人的案子、受壓者的眼淚與層層高官，權力影響誰能作證。 拿單、示瑪雅、伯特利老先知、亞希雅，權力與說話真偽不能按講者地位判斷。 先知受供養、質問、受威脅又追究王。異象讓王聽見誤導的機制。 天上議事、夜間低語和觀察，辨明哪些話有確認。 重見王上 21 葡萄園、雅 5 工錢與耶 12 惡人順遂。詩體設問不等於個案證詞。 申冤、見飢餓和看見惡人安逸，都不能以順境代替公義。 誰能讓陌生人、被嘲者、工人和僕婢的申訴得到聆聽。 痛苦可以幫助聆聽，受壓者仍有權求脫困。 書念婦人能親自質問和求告，有些大事卻叫先知落淚。 先知膏立、傳話與勸戒須逐次辨認是誰奉差遣。 多次向別人發言的聲音轉向聽眾，也曾為小小的雅各代求。 代求的先知也警告王家，祭司的吃食和路上流血照出慈愛的缺乏。",
@@ -329648,6 +330202,44 @@
             ],
             "claim": "人要為自己開荒，公義卻要候主賜下。聖者的憐憫與交易中的公平各有落點。",
             "recheck": "摩 6:12 已比較。彌 6:8、10–12 待查。"
+          },
+          {
+            "batch": [
+              739,
+              748
+            ],
+            "evidence": [
+              {
+                "day": 742,
+                "id": 10728,
+                "book": "約拿書",
+                "range": "3",
+                "passage": "約拿書 3"
+              },
+              {
+                "day": 743,
+                "id": 10729,
+                "book": "約拿書",
+                "range": "4",
+                "passage": "約拿書 4"
+              },
+              {
+                "day": 746,
+                "id": 10731,
+                "book": "以賽亞書",
+                "range": "1",
+                "passage": "以賽亞書 1"
+              },
+              {
+                "day": 748,
+                "id": 10733,
+                "book": "以賽亞書",
+                "range": "3、4",
+                "passage": "以賽亞書 3–4"
+              }
+            ],
+            "claim": "被制止的殘暴、得不到申訴的案和被放在領袖家中的財物，使先知對整城的話落到具體的人。",
+            "recheck": "彌 3 的領袖與先知各有責任，按該卷再核。"
           }
         ]
       },
@@ -335240,6 +335832,36 @@
             "id": 10724,
             "book": "何西阿書",
             "range": "14"
+          },
+          {
+            "day": 740,
+            "id": 10726,
+            "book": "約拿書",
+            "range": "1"
+          },
+          {
+            "day": 741,
+            "id": 10727,
+            "book": "約拿書",
+            "range": "2"
+          },
+          {
+            "day": 743,
+            "id": 10729,
+            "book": "約拿書",
+            "range": "4"
+          },
+          {
+            "day": 744,
+            "id": 10730,
+            "book": "約拿書",
+            "range": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11"
+          },
+          {
+            "day": 746,
+            "id": 10731,
+            "book": "以賽亞書",
+            "range": "1"
           }
         ],
         "claim": "詩 148 的天上與地上同聲讚美。第 3 日等候禱告屬應用。給孩子起名後轉向求告。詩 11 和創 6 都有所看見的暴力，基於此為戰亂代禱是今日應用。感恩不排除哀悼。挪亞獻祭後，敘述者寫上帝心裏的話。馬可未寫清早禱告內容。詩 107、拿 1 與門徒的不同反應，詩 66 親自述說。禱告與安靜，嘴唇和心，詩 107 的稱謝與門徒疑問並讀。初次築壇、回到舊壇、詢問、夏甲稱呼和父親代求寫出不同回應。為城求情、為受牽連者代求、寄居地求告與井旁的請求分開。稱謝上帝和請求家人決定都要讀完。家人祝詞、代求、詩集以教導開啟、群體禱告、受造世界的聲音、七次雷聲與新歌。保留未獲安慰的哀求。詩 104 的首尾自勉，父親求助，兩次呼喊，和散那與萬國禱告的殿。把移山放回客西馬尼的祈求旁。長禱告需要察看家產去向，冬天遇險可求，阿爸父的呼喊和詩 22 開頭不可代為消解。祈求、冒稱蒙助、失聲哀哭、立石和許願、稱謝後仍有所求。兩隊是部署也是感恩的見證。求救、與上帝面對面、立柱和哀哭前後相連，晚期飲食條例另辨。求智慧、勒住舌頭、頌讚和妄求同屬一封信。結尾留意禱告的主語。長老來代求，全體彼此代求。詩 44:22 下一節仍在呼求，保羅引此詩論與基督的愛不能隔絕。祈求、流淚、撕衣、獻祭各有主語，沒有把一個動作當成情緒或認罪的證明。床頭、杖頭與來 11:21 的敬拜連祝福。支派詩忽然轉入第一人稱等候。工人的哀聲達到上帝，敘事未保存其禱文。低頭敬拜、抱怨、代求、守夜與轉述彼此相連。以色列的呼求和埃及的哀號同用 צעקה，詩 136 則從蒙救者的角度稱謝。希伯來文「我」與「你們」、希臘古譯「我們」分讀。詩 77 疑問、78 教孩子、105 記念、106 認罪各有對象。海被呼問，聚眾答唱，福音書沒有指明唱了哪首。手勢未記禱詞。主禱文今日和天天與嗎哪可以並讀。山上吃喝、講員請代禱、哀歌裏的呼求，說話者與對象要分辨。詩 22 的呼喊和會中讚美。詩 95 從羊轉到聆聽。兒子哀哭蒙垂聽，講員也需要代禱。燈與香、兩次代求、尋面和求同去。哀傷可以在應許尚在時出現。看見誰蒙祝福、為同行代求、三次馨香和詩 50 的感謝求告。祭牲並不供給上主所缺。日常收灰、感謝祭的期限、全體歡呼及全家哀哭讀在一起。詩 116 還記得求救的人。聖衣轉手和長久代求形成對照。敬拜者的良心、同伴的處境也進入事奉。敬畏中的感恩接上宣認、分享與互相代禱。講員也需要別人的禱告。節期和日常照管並行。記念那地也能引出哀禱。暫離旅程時將讀數算日子的祈禱。從祭司祝福和每日供物，讀到另日守節及約櫃起行、停歇的禱告。詩 68 起首呼應，保留兩處呼求的場合。摩西為他人求情，詩 90 全體求告，再聽詩 91 個人信靠與上帝應許。安息日稱謝、哀求伸冤、聽命和全地歡唱相鄰。曠野井歌與希實本歌另有聲音。公祭與還願、感謝與求助可以並存。行程表留下喪事。未蒙允准的懇求、獨一宣認、飽後稱頌、為百姓代求，各有說話對象。代求、節期、字母詩的歌與哀問。詩 119 兩次黏附、三次記念，再求上帝為受苦者行動。從亞倫祝福到個人求光照。留給圍城孩子、死者與哀哭者的位置，分辨祈求與許願。宣認、阿們和詩歌分別讓百姓說出自己的來歷、隱惡的責任及忘恩。約書亞敗後俯伏，得勝後聽咒詛。按耶穌教導為迫害者禱告，容許哀痛。先有沒有求問，後有上帝聽人。戰歌、輓歌和先知禱詞不能僅憑共同語詞歸為同類。 兩岸關切子孫能否敬拜。士 2 並置哭泣、獻祭和受苦呻吟。 稱頌與詛咒同在一首歌裏，女兒的哀哭、瑪挪亞和參孫的祈求各有受詞。 求力、求問、哀哭和祝福裏要分開人所說與神所說。 城門祝福、向孩子俯伏及拒拜試探者，須逐處辨認說話者和對象。 從求父的名受尊崇到為仇敵禱告，祈求的盼望在父的良善。 無聲的禱告、讚歌、命名、哀聲與共同認罪，有不同聽眾。 代求和呼救在不同處境響起，沒有回答的時候也不能自行決定誰當受罰。 為工人懇求，從囚禁處發問，耶穌為父的美意感恩。 船上的敬拜、詩人眼中的牧者和被守房屋時的呼求，把人帶回敘事沒有寫出的感受。 詩題提供並讀線索，禁食和聽不見回答也在禱告的故事裏。 由床上的話到白日的申訴，從個人轉向百姓，也從無言的哭聲到獲救後的歌。 謝歌、教眾人學的哀歌、城中出殯、王的跳舞與獨自祈求，聲音各異。 認罪、禁食和代求不能用來要求受傷害者表現出特定反應。 禱告、聚集、孩子的讚美與無花果樹之間須分辨對象。 詩 118 拯救、詩 3 題署和山上的祈求、門樓的哀哭分辨。 代求由王轉到百姓，應允和未得回答的聲音相鄰。 從認罪到申辯，從個人向主求助到群體彼此勉勵，詩 51 收回為王代求的線索。 逃難與喝杯都可以禱告。重複求告與倚賴話多不同。 先聽見譏笑者再聽詩人哀告。雅比斯的祈禱有自己的語境。 歌者的家與工作、銅鈸、詩歌的命令及王的祈求互相照應。 築壇、每日歌唱、師徒受教、會眾下拜、父子祈求和王的稱頌各有對象。 禱告的方向與垂聽之處有別，七次求聽之後各有請求。 尋求也是禱告，喜樂與等候在創造和人間相遇。 城牆附近的暴力，一首詩留下當事人的話，另一首向主呼求。 上主聽禱告也審察獻祭者的行動，不可按回應速度推論信仰。 求自己的一分與求我們的餅，哭有時，殿前聽，敬畏約束承諾。 失去孩子的哀歎、喪禮和喜樂的時候，黑暗中不強求人立刻歡喜。 先知呼求、等雨及申訴各有對象。 敬拜中可哀痛，咒詛自己生日與背棄上帝分清。 要求答覆、求作證和未蒙聽見仍可出自敬畏者。 詩 34 的搭救、38 的距離、39 的喘息和 42–43 的副歌容許多種禱告。 頌讚可留下問號，受辱者也能向上帝直呼「你」。 夜歌、雷聲、鳥的哀求、頌讚與代禱各有發聲者。羅 11:35 來源存歧。 求情、關門禱告和為敵軍求開眼各有不同對象。 熱心的自述、病榻的呼求與王家遷壇，辨認究竟聽誰。 歌、哀歌和代求顯出不同的人願意為誰的痛苦停下來。 重開聚會、牽牛羊尋求和獻祭都不能代替認識上主。",
@@ -336989,6 +337611,51 @@
             ],
             "claim": "無人求告、先知艱難的祈求、悔改者帶回的話，各有不同的聲音。",
             "recheck": "約拿書第二章稱謝與第四章禱告待並讀。"
+          },
+          {
+            "batch": [
+              739,
+              748
+            ],
+            "evidence": [
+              {
+                "day": 740,
+                "id": 10726,
+                "book": "約拿書",
+                "range": "1",
+                "passage": "約拿書 1"
+              },
+              {
+                "day": 741,
+                "id": 10727,
+                "book": "約拿書",
+                "range": "2",
+                "passage": "約拿書 2"
+              },
+              {
+                "day": 743,
+                "id": 10729,
+                "book": "約拿書",
+                "range": "4",
+                "passage": "約拿書 4"
+              },
+              {
+                "day": 744,
+                "id": 10730,
+                "book": "約拿書",
+                "range": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11",
+                "passage": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11"
+              },
+              {
+                "day": 746,
+                "id": 10731,
+                "book": "以賽亞書",
+                "range": "1",
+                "passage": "以賽亞書 1"
+              }
+            ],
+            "claim": "水手呼求，先知在魚腹稱謝又在城外抗議。錫安的敬拜要面對禱告者手上有血的控訴。",
+            "recheck": "回看耶路撒冷哀歌，切勿把未蒙應允全歸咎於個人。"
           }
         ]
       },
@@ -337648,6 +338315,12 @@
             "id": 10713,
             "book": "何西阿書",
             "range": "3"
+          },
+          {
+            "day": 748,
+            "id": 10733,
+            "book": "以賽亞書",
+            "range": "3、4"
           }
         ],
         "claim": "先有蛇與女人雙方後裔的敵意。啟 12 的古蛇、男孩子與群體及羅 16 的腳下得勝是後來重讀，猶太譯述是接收史。卷題、福音起頭、天上聲音與彼得稱認有不同聽眾。天上、污靈和門徒的聲音不同，認出身分未必跟隨。牧人供應、海上臨在和耳朵開通可與以色列經書對讀。認信須聽受苦預告。按希伯來書的祭司論和路 1 的應許呼應分讀。三位來客不作逐一對號。詩 2 的王與聖僕耶穌，詩 8 的世人與來 2 受苦者。考察使徒和書信怎樣引用，沒有從「人之子」直接推作稱號。山上聽見愛子，大衛之子與國度，愛子被殺。誰在稱呼、哪裏由敘事者解明要分辨。詩 110 兩個主、但 7 雲中來的那一位及祭司所問，對照彼拉多問王號。受審時的宣告與長結語的右邊。彼得宣認以後，路途及十架仍要充實稱號的內容。馬太在家譜中記她瑪和兩個兒子，原故事重點在猶大承認失責。創 49:10 細羅的譯讀、昆蘭彌賽亞理解和啟 5 的猶大獅子須分開。後者呼應 49:9，沒有替第 10 節判定讀音。「受膏者」在詩 105:15 是複數，王受警告。詩 78 結尾呈現牧養以色列的大衛。不可由稱謂直接倒推彌賽亞預言。詩 2 受膏者和詩 110 右邊座位，在來 1 為兒子的尊名作證。仇敵在腳下與萬物在腳下各有出處。麥基洗德之名框住兒子的禱告，錨的盼望依靠已進入的先鋒。從幔子外重讀盼望如錨，方向一致並未使每一件帳幕用具都成為預表。祭司的誓言、等候顯現、那要來的各有上下文。來 11 用基督所受的凌辱詮釋摩西的選擇，來 12 稱耶穌為新約的中保。這是講員的回讀。詩 89 的大衛之約疑問帶到摩西題署，暫留王朝與群體盼望問題。星與杖先在摩押和以東的政治語境，後有彌賽亞讀法。馬太明引伯利恆預言。無牧人的羊先說接任需要。可 6 與太 9 的呼應不使約書亞成為一項直接預言。像摩西的先知先問代言人的接續，再問使徒如何認出耶穌。彼得宣講耶穌引申 18。卷末回顧摩西，沒有給繼任者列名作預言。 對治理的盼望和大衛家譜構成後讀問題，沒有把無王單句當成預言。 路得記數到大衛。馬太從大衛家開始，聯繫伯利恆的牧者。 哈拿唱王與受膏者。古希臘本兩行單複數有別。掃羅受命前的稱呼仍要按本章理解。 徒 13 在詩 89 與撒上 13 的語言中介紹大衛，隨後指向救主。盲人以大衛之子求憐憫。 基督所行、蒙揀選的僕人、大衛之子，辨認依據來自不同場景。 從船上認出上帝的兒子到伯利恆認出受膏者，只以閱讀問題相連，保留大衛自身的故事。 受膏者稱號首先指在位的掃羅，未來的大衛家不可先代入每一處。 詩題定位大衛的苦境。徒 2 的大衛後裔論證另有王位誓言與復活見證。 大衛後裔與永遠王位先讀繼承和王位落空，再辨認路加的宣告。 大衛、外族母親呼喊的大衛之子，以及約拿記號各有敘事脈絡。 基督、人子、大衛之子由受苦預告走到殿中讚美。 兒子與棄石、大衛後裔和我主，銜接大衛家仍要面對的暴力。 受膏者先指王，國族禱詞不能逐一變作救主預言。 奉主名來的祝頌在入城後再指向將來。 耀眼閃電和駕雲人子指向公開的盼望。 被嘲笑的王走近十一人，重讀大衛子孫家譜中的三代省略。 盼望建殿的兒子先落在所羅門，路加以大衛寶座宣告耶穌掌權。 王求後人專心，王位延續仍由失去王朝的讀者追問。 無故被恨、同席反目有明言應驗，客西馬尼的憂傷則屬呼應。 王家在敗局中仍得留燈。 燈的應許與險被剪除的王家，帶到賽 7 的大衛家。 希臘本的受膏者與希伯來文的心意須分開講。 北國尋求大衛連起合一與王權的盼望。讀徒 15 仍保留摩 9 復地的受眾。",
@@ -338416,6 +339089,25 @@
             ],
             "claim": "北國尋求大衛連起合一與王權的盼望。讀徒 15 仍保留摩 9 復地的受眾。",
             "recheck": "路 1 和徒 15 的大衛家。"
+          }
+        ],
+        "year3": [
+          {
+            "batch": [
+              739,
+              748
+            ],
+            "evidence": [
+              {
+                "day": 748,
+                "id": 10733,
+                "book": "以賽亞書",
+                "range": "3、4",
+                "passage": "以賽亞書 3–4"
+              }
+            ],
+            "claim": "賽 4 的苗與地的出產並列，保留王者讀法。耶 23:5 才在該句明說大衛、作王和公平。",
+            "recheck": "第 755 日讀耶西與公義，勿假定中文相似就用同一原詞。"
           }
         ]
       },
@@ -339831,6 +340523,12 @@
             "id": 10721,
             "book": "何西阿書",
             "range": "11"
+          },
+          {
+            "day": 744,
+            "id": 10730,
+            "book": "約拿書",
+            "range": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11"
           }
         ],
         "claim": "約 1:1–5、14 呼應創造開首，道已存在並成肉身。羔羊的血、新約的中保、為我們捨命各有語境。腓 2 賜名是主題比較，彼前 3 明說相應，可 1 則合用引文。愛子受洗與試探，人子赦罪且作安息日的主。門徒問風海聽誰，低加坡里的人親口傳揚。兩聲女兒、兩次分餅與渡海、誰在潔淨食物、外邦婦人和彼得的話，按敘事各有分量。來 7 王兼祭司的比較、加 3 基督與外邦人得福、路 1 天使對馬利亞的話各有對象。沒有顧惜自己的兒子是保羅的措辭。井旁求水在約 4 轉到生命的恩賜，不能由婚事推演。徒 4 引詩 2:1–2，太 21 引詩 8:2。可 4 止風與詩 29 有權柄的主題關係，未認定引用。來 1 引詩 104 對照使者與兒子。可 9 到 12 從聽祂到拒絕兒子，相鄰兩個請求照見跟隨。權柄與不知道那時辰、安葬前受膏、遞餅、交出自己，從我是到這人，復活的是被釘的那一位。同工、捨命與復活。約 1:51 談使者在人子身上來往，保留創 28 離鄉者的應許。各耳板爭論中耶穌論及供養父母，勿把兩個女兒當作違背誡命的例子。從僕人的上款、榮耀的主，到等候主來，注意不同位置的聽者。路 4 談撒勒法的寡婦，路 23 回應受刑者求記念。羅 8 在患難中談基督的愛。可 10:45 人子捨命回應爭大。與創 44:33 僅以介詞和代價對讀，非引句。啟 5 將長老宣告的獅子和約翰所見的羔羊連讀。馬可、馬太、路加記耶穌用荊棘篇回應撒都該人，引用出 3:6。摩西回埃及與耶穌離開埃及措辭相近，方向相反。保羅說基督已被殺獻祭，約翰以士兵沒有打斷耶穌的腿談應驗。路加分列獻上與獻祭。馬太把以比喻開口讀為應驗。約 6 引天糧的是群眾，耶穌回應給糧的是誰。約 6 指向父現在賜糧，林前 10 明指磐石為基督。希伯來書的中保和馬太引述同態法各有不同受眾。福音書杯語各有重點。來 1 以兒子和天使比較，來 2 第一次稱名，在看不見歸服時指向受死得榮耀的耶穌。從領人進榮耀、在家之上到受試探、在苦難中學習順從。約書亞同名，不是每次都指耶穌。先行的耶穌與亞倫需要受洗濯、獻祭的職分分別回讀來 5、6。路 2 成對的鳥須核產後條例，來 13 的城門外從祭牲營外焚燒說到耶穌使人成聖。耶穌受割禮、起名和進殿有別。醫治後叫一人見祭司與十人行路時得潔淨是兩件事。從與上帝兒子相似的祭司，到耶穌作保、居間、自獻和代求。詩 40 由進入世界者說出。忍受十架的耶穌長久代求，作新約中保，群體往營外要找的是祂。彼得以無瑕疵羔羊談贖價。福音書中的大衛供餅和耶穌宣讀先知，一處在安息日爭辯，一處宣告今天應驗。約 19:36 描述耶穌的骨頭未折斷。逾越節的條例與詩 34 的措辭都值得對讀，不能據此指定唯一出處。希伯來書由盡忠與獻己論聖子。保羅回望靈磐石，兩卷福音記耶穌以申 6 回應試探。約 3 明比舉蛇與人子，太 2 用星引人到孩子那裏。兩組經文關係強弱不同。可 6 教導並給餅，太 9 轉入莊稼。來 9:15 明說中保的死帶來救贖。馬可記耶穌連讀申 6 與利 19。兩卷曠野敘事引用申 6、8，次序和長短不同。耶穌論敬拜地點、責備要求降火的門徒、為膏祂的人辯護，三段目的分辨。尋羊的比喻、聽愛子、挽回弟兄、愛仇敵和安息日的爭論各按場景讀。耶穌對休書和復活的回應分讀。保羅解釋上天和下到深淵，來 1 以長子為使者敬拜的對象。 林前 1 的基督是被釘的主，保羅以他回應領袖結黨。這是選讀書信本身的說法。 可 10 的人子以服事回應門徒的爭位。 受膏者、救主、兒子與呼召人的主，在不同敘事中顯明身分。 因我受辱、我來成全、我的話、我從來不認識你們，講者的身分與權柄逐步顯出。 馬太記述聽眾對耶穌的權柄驚訝。路加寫孩子長大，馬可從人子捨命講服事。 馬太從醫治中的擔當寫到風浪、赦罪、同席和死亡中的權柄。 差遣者、向人啟示父的子、安息日的主和超越先知與君王的那一位逐段顯明。 木匠之子、希律的猜想、船上的敬拜與安息日的主，分清敘述者與人物的身分判斷。 馬太記耶穌宣判及哀歎，路加寫門外的呼喊，使徒行傳宣告祂是復活者。 太 21 接待的場景和來 1 明引父子應許要區別。 耶穌辨明誡命、回應外族母親、餵飽與引導門徒辨別。 父啟示愛子，捨命服事的主也接近害怕、被喝止的人。 權柄、被棄和受邀坐右邊，辨認兒子的身分與回應分開。 人子捨命、基督稱人為弟兄、好牧人捨命各按原論證。 耶穌稱父，司提反向耶穌呼求。馬太由一位教師談到差遣者。 子不知道日期，王受膏、立約並受審，宣告在權能者右邊。 看守的人承認神子，婦女抱住主的腳，主親口應許同在。 來 1 的父子引句可在撒下和代上讀到，路 1 有宣告王權的另一場合。 耶穌引先知責問殿的用途，提女王來聽比所羅門更大的那一位，兩者各循語境。 歌羅西書明說寶藏在基督裏，約翰說萬物藉道受造，不能把智慧詩的語法直接變成基督的身世。 弗 5 引創世記解說捨己與教會的關係。約 20 寫認出復活的主，不能以尋人母題替代見證。 人子照各人所行的報應各人。銀幣圈套可比較回答的方式，沒有明引格言。 好牧人捨命、尋找失喪者、從天降下的人子各有福音書脈絡。 基督的審判臺與人子捨命，並非兩卷舊約明引或預告。 路加以交還兒子的語句和跟從場景描寫耶穌，並記他責備求火的門徒。 教會讀中保、走在海面與受死的耶穌，分清明引和場景相似。 約 11 耶穌對馬大說話。來 12 的血對照亞伯。不能據此替天上見證人命名。 約翰引詩的省略、馬太馬可的警醒、來 10 中基督說話和可 10 的贖價各有聽眾。 提前 2 明言基督獻己，伯 33 未說使者交出自己。 耶穌勸人信靠及論人子，保羅以基督復活作盼望根據。 耶穌責備想求火的人，在家鄉提到乃縵，約翰記大麥餅，三種關係各異。 回 399 和 555，家譜跳過三代，不用馬太逐年計算。 兩次引用何 6:6，耶穌呼召罪人，又保護無罪的人。",
@@ -341122,6 +341820,23 @@
             ],
             "claim": "馬太以兒子重走歷史敘述應驗，何 11 回望過去；第 402 日的追問有承接。",
             "recheck": "路 3–4 讀兒子和曠野時分清敘事與引文。"
+          },
+          {
+            "batch": [
+              739,
+              748
+            ],
+            "evidence": [
+              {
+                "day": 744,
+                "id": 10730,
+                "book": "約拿書",
+                "range": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11",
+                "passage": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11"
+              }
+            ],
+            "claim": "比約拿更大的在這裏。馬太和路加各讓求神蹟的人面對所聽見的宣講。",
+            "recheck": "第 1111 日回到路加的聽眾和南方女王。"
           }
         ]
       },
@@ -341805,6 +342520,18 @@
             "id": 10723,
             "book": "何西阿書",
             "range": "13"
+          },
+          {
+            "day": 741,
+            "id": 10727,
+            "book": "約拿書",
+            "range": "2"
+          },
+          {
+            "day": 744,
+            "id": 10730,
+            "book": "約拿書",
+            "range": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11"
           }
         ],
         "claim": "來 12:24、約壹 3:16 從灑血和捨命談耶穌，創 3 的皮衣沒有明說是十字架預表。復活敘事仍待主讀。彼前 3 談洗禮以基督復活為據。可 8 先記下稱認後的爭議。裂開的幔子為後讀線索。新郎被帶走、商議除掉和出賣的預敘，未先定比喻每項意思。施洗約翰之死與彼拉多留待比較。人子受難與復活分辨三天後和第三天。羅 4 回述能使死人活過來的上帝。加 3 說基督承擔詛咒，各有進路。來 11 談上帝能使人復活，羅 8:32–34 卻指基督已死而復活，慎分事件和呼應。徒 13:33–34 的宣講、來 2:9 的受死得榮與林前 15:25–28 死亡作最後仇敵，論證分列。三次預告逐步具體，捨命和被交付各有主語。園戶的盤算與被棄的石頭相對，勿把比喻逐字搬成事件。頭上膏抹預備安葬，同席與約定，審問和罪牌，再看左右位置、分衣和哀問。被動復活形式與顯現名單各有功用。區分第 8 節止讀、短結語及長結語。馬利亞和兩位門徒的報信遇拒，與路 24、約 20 同讀。路 23 求記念與約瑟所求相近，理由、求助對象和回答不同。不能因此斷為直接引用。啟 5 看見像被殺的羔羊站着。耶穌引用先祖的上帝論死人復活，要按各段的論題讀。林前 11 宣告主的死直到他來。約 19:36 連讀逾越節和受苦義人的骨頭，留意主動禁令及被動應許。啟 1 的頌讚將得釋放、成為國度與耶穌的血連在一起。與出 19 列出稱謂的次序分讀。信末的祝禱稱神領大牧人從死人中出來。讀潔淨和就座，再從耶穌為人受死讀到祂得尊榮。子藉死解開轄制，來 13:20 可回照 5:7。重釘是棄絕的嚴重圖畫。可 15 裂幔和來 10 藉血進入各有焦點。多加再活的敘事有寡婦的哭聲和彼得的禱告，與紡線只作對照。來 13:11–13 寫受苦與同受凌辱，沒有把十架細節逐件投射到利 4。來 9:22 從立約、潔淨進到流血與赦免，保留利 5:13 的細麵與赦免。一次獻上和永遠活着相連。來 9 的第二次顯現與再次獻祭分開。來 11 講以撒彷彿從死中得回，又盼更美的復活。來 13 祝禱提上帝領群羊的大牧者出死，羅 10 用申 30 討論信復活。初熟的果子在林前 15 指向基督復活在先。來 13 將營外焚燒與城門外受苦並置。來 9:13–14 由牛灰和牲血推到基督獻上自己，無須把每樣材料解作受難細節。人子被舉的死法由約 12 交代，民 21 沒有直接說十架或復活。來 9:15 的死與永遠產業不等於民 35 所述大祭司的死，後者未論復活。受膏為安葬預備，行善的機會繼續。三卷保留常有窮人，馬可另記隨時行善。徒 3 受苦復活的宣講與加 3 基督承受詛咒，不能將申 21 倒讀成釘刑方式。加 3 把律法書與木頭的詛咒連到基督，羅 10 用近在口心的話講復活和宣認。 十架是保羅禁止自誇的論證背景，不能把基甸戰術變為十架預表。 人子捨命與受害者被迫付代價要明確分開。 來捨命的人子、被帶走的新郎與女孩起來，分辨後文、暗示和個別敘事。 先聽門徒背起十字架的代價，後有魚腹和地裏的明說對照。 希律誤以為約翰復活。兩次安葬與兩次擘餅分辨敘事呼應與明說。 彼得引詩 16:8–11，保羅取第 10 節下半，分別對照大衛之死與耶穌復活。 太 16 短提約拿，太 12 分別談三日與悔改，尚待首度受難預告。 三次預告分別有彼得攔阻、門徒憂愁、求座場景，並非三次都只談死亡。 園戶故事沒有敘述復活，馬太末章才敘述復活主相見。 分衣、受辱和呼喊各有引述方式。詩中的轉折未交代復活的過程。 路加保留信靠的禱文，臨終位置與求活命有別。 安葬、流血、重聚先由耶穌宣告，門徒不能替主揮刀。 捨命、安葬、復活與相遇按敘事位置來讀。分清看守人與讀者的視野。 保羅所說的智慧在被釘的主身上顯明。 主的捨己、復活與差遣出自書信和福音，情歌沒有預告空墓。 保羅從基督復活說到屬祂的人與在主裏的勞苦。 死亡是林前 15 所說的仇敵。人子以生命為贖價，超出長者的君王策略。 不回原居與復活盼望並存。基督捨己。 保羅按基督已復活論屬祂的人。伯 19 所說的站立、皮膚與眼見要逐本分讀。 骨頭不折、獻上身體、基督已復活，分辨詩的救拔與新約宣認。 希臘約伯記卷後增文提復起，林前 15 從基督已復活立論。 何 6:2 的群體說我們，林前 15:3–4 所傳為基督受死、埋葬及第三天復活。",
@@ -342516,6 +343243,30 @@
             ],
             "claim": "保羅明說藉基督得勝，將兩處先知文字並置於身體復活的論證。",
             "recheck": "第 792 日讀賽 25；第 1244 日待稿核對引文及上下文。"
+          },
+          {
+            "batch": [
+              739,
+              748
+            ],
+            "evidence": [
+              {
+                "day": 741,
+                "id": 10727,
+                "book": "約拿書",
+                "range": "2",
+                "passage": "約拿書 2"
+              },
+              {
+                "day": 744,
+                "id": 10730,
+                "book": "約拿書",
+                "range": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11",
+                "passage": "約拿書 1:4–16、約拿書 2:1–10、約拿書 3:5–10、約拿書 4:1–11"
+              }
+            ],
+            "claim": "感謝從深處提起生命的詩，在馬太有魚腹與地裏的類比，耶穌受死復活由馬太自己明言。",
+            "recheck": "路 11 不代太 12 補時間，也不據此推論路加否認復活。"
           }
         ]
       },
@@ -356259,6 +357010,66 @@
         "passages": "何 14:2–4／何 1:6、2:23、來 13:15–16、拿 1:2",
         "relation": "卷內回應、措辭呼應和手帳轉卷",
         "scope": "嘴唇的果子同詞，不據此倒定希伯來底本；往亞述求救和受差往尼尼微是兩個方向不同的行動。"
+      },
+      {
+        "id": 10725,
+        "passages": "何 14:3、9，王下 14:23–27，拿 1:1–3",
+        "relation": "日序及人物互證",
+        "scope": "從何西阿的外交依附轉入先知的差遣，父子同名可定位，無從據此斷成書日期或內心動機。"
+      },
+      {
+        "id": 10726,
+        "passages": "拿 1:4–16，詩 107:23–32",
+        "relation": "風浪中的兩種群像",
+        "scope": "詩人引導蒙救者稱謝。敘事另有自稱敬畏的逃跑者，水手的祭與願也不交代地點。"
+      },
+      {
+        "id": 10727,
+        "passages": "拿 1:16–2:10，詩 42、116",
+        "relation": "感恩詩與敘事框架",
+        "scope": "約拿說還願，水手也曾許願。篇中未具體交代願的內容，更沒有說他此時已同意救尼尼微。"
+      },
+      {
+        "id": 10728,
+        "passages": "拿 3:3–10，耶 18:7–10，珥 2:12–14",
+        "relation": "異讀與警告的作用",
+        "scope": "希伯來文四十天與 Swete 三天均指宣告期限。誰知道表達盼望，不能拿王令當成取得赦免的保證。"
+      },
+      {
+        "id": 10729,
+        "passages": "出 34:6–7，珥 2:13，拿 4:2、10–11，鴻 3",
+        "relation": "性情宣告的不同用法",
+        "scope": "約拿把憐憫說成逃走的理由。後讀那鴻須聽見受侵略者的聲音，不臆造約拿身世。"
+      },
+      {
+        "id": 10730,
+        "passages": "拿 1:17、2:6、3:5–10，太 12:38–42、16:21，路 11:29–32",
+        "relation": "耶穌明引故事作類比",
+        "scope": "太 12 明寫魚腹與地裏的時間。路 11 以約拿和人子為神蹟。二者皆論聽見後悔改，不能從太 12 反推約拿真的死而復活。"
+      },
+      {
+        "id": 20731,
+        "passages": "拿 4:11，賽 1:1–3，王下 18:13–27，賽 36:1–13",
+        "relation": "讀程銜接及歷史平行",
+        "scope": "從差遣往外邦到責問自己的百姓。分別記下 766 繳付、767 派軍及 802 重訪的入口。"
+      },
+      {
+        "id": 10731,
+        "passages": "賽 1:12–27，申 24:17–22，雅 1:22–27",
+        "relation": "律法、先知和書信倫理",
+        "scope": "申命記喚起奴役記憶，先知質問掌權者，雅各說看顧。錫安得贖不等於以行為換取個人赦免。"
+      },
+      {
+        "id": 10732,
+        "passages": "賽 2:2–5，彌 4:1–5，詩 122",
+        "relation": "近乎逐行的平行詩",
+        "scope": "賽緊接着招呼雅各家行走，彌寫樹下安坐的安全；平行本身不能決定誰引用誰。"
+      },
+      {
+        "id": 10733,
+        "passages": "拿 4:5，賽 1:8、3:12、4:2–6，出 13:20–22，耶 23:5",
+        "relation": "同詞、意象與不同王權語境",
+        "scope": "城外自搭的棚、孤立的草棚、庇護會眾的棚作用有別。出埃及引路，錫安遮蔭。地的出產與耶利米明指大衛後裔分述。"
       }
     ],
     "year2Note": "第 366–375 日沒有據逃城、大祭司歸期或地得安寧建立直接基督論預表。創造、彌賽亞、基督身分、十架復活沿用前段證據，後續待實讀。 第 376–385 日林前 1:31 另有耶 9 引文，士 7 僅屬主題對讀。士 11:25 與書 24:9–10 已雙向核對。 第 386–395 日把來 11、可 10 放在延伸。接回第 371 日兩欄，第 392 日預告第 397–399 日家譜。 396–405 接回大衛、出埃及、牧養與先知引文。 406–415 連第 122、124、129、325 日。415 以聆聽與權柄留待 416、417、432。 416–425 從示羅到城門，接第 364、383、386、413、415 日。再訪 431、449、465、560、633。 426–435 從米斯巴到吉甲，從山上到船上與飯桌。回看 381、388–390、415、424。 436–445 對讀馬可、路加、先知書與詩。承接第 420、434 日，等候第 455、730、740 日。 446–455 讀完太 13–14，隔十七日回撒上。接回 416、431、433、441，預留 487、493、518、554、565。 456–465 撒上結尾回接 416 三問，保留 466–476 詩歌轉場。 466–475 回接 75、76、175、413、459、465。十篇首次分組，重寫靈修，475 停在 24 節。 476–485 回查 354、465、475 和兩卷王位交接，477 留一行，484 填回。 486–495 銜接 448、479、480、481、484。492 三段整合，493 回到革尼撒勒，留 510 接卷。 496–505 回看 407、482、495，三次受難預告至耶路撒冷，接 506 的權柄問題。 506–515 接 503、505，跨 509–510 重返 492，照應 466、479、487–489、500，留 516、517、522、534、554。 516–525 接 451、475–477、484、492、504、510、513–515，重返 77、472。留 531、533、546–547、554、561、565–566、633。 526–535 回看 54、78–79、124、488–492、509、523–525，接 536、545、666。 536–545 回到 509、527、535。太 24–25 的警醒、萬民、受託，接 26–27 的警醒、審訊、流血。 546–555 接 356、398–399、449–450、514、521、524、542–545，後接 560、564、566、570–571。 556–565 接 425、430、451、462、465、477、484–485、518、520、552–555。跟進 566、568、570。 566–575 回接 457、480、486、516、521、552、560–565。續接 580–585、633、646。 576–585 回接 443、505、569、571、574–575。第 595、619 日回看開卷問題，633 回到王上 12。 586–595 回接 493、575、577、583–585。596–604 聽情歌，605 返父母，619 回學生。 596–605 回接箴 5、9，歌 3、5 同路不同結局，經歌 8 返回箴 10。619 再回留白。 606–615 回 396、458、496、508、585、605。再追 617 的遮掩和相遇、摩 8。 616–625 回 395、419、532、579、585、595、600、604、610、613。接傳 6–12、王上 12、伯 1。 626–635 回 490、517、577、583–584、613、619–620、623–625。650、655 查約伯，王下 23 在後年。 636–645 回 355、431、490、633、635，對讀王朝、旱災與先知敘事。約伯記另核避諱。 646–655 核 448、571、588、610、626、627、643–645。664、670、674、690、694、695 重接。 656–665 接 396、593、643–644、646、648–649、654–655，留 666、675、676、693。 666–675 回 73–74、406、455、473、525–526、528、543、570、653、662、664–665。676 重接，868 待寫。 676–685 接 394、396、434、512、593、648、655、662、664、667、673、675。 686–694 回 536、635、647–650、655–656、662–664、676–677、681–685。以受傷和求問接王下。 695–703 回 448、497、615、638、641、644–646、694，將兩王留到 704。 704–712 回 399、484、523、555、579、620、633、637、643、645、695–697、703，轉向城陷以前。 713–721 回 396、449、535、567、573–574、612、698、709–712。徒 7 的先知書和兩個帳幕。 722–730 回 366、434、441、457、482、484、575、633、635、683、704–705、709–713、716–718、720–721，跨年讀何 6:11–7:1。",
