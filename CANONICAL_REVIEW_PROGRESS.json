@@ -31,7 +31,7 @@
     ],
     [
       731,
-      790
+      800
     ]
   ],
   "revised": [
@@ -282,24 +282,64 @@
     [
       790,
       790
+    ],
+    [
+      791,
+      791
+    ],
+    [
+      792,
+      792
+    ],
+    [
+      793,
+      793
+    ],
+    [
+      794,
+      794
+    ],
+    [
+      795,
+      795
+    ],
+    [
+      796,
+      796
+    ],
+    [
+      797,
+      797
+    ],
+    [
+      798,
+      798
+    ],
+    [
+      799,
+      799
+    ],
+    [
+      800,
+      800
     ]
   ],
   "pendingFullText": [
     [
-      791,
+      801,
       1095
     ]
   ],
   "next": {
-    "day": 791,
-    "id": 10777,
+    "day": 801,
+    "id": 30787,
     "book": "以賽亞書",
     "kind": "經文",
-    "name": "以賽亞書 24"
+    "name": "以賽亞書 34–35"
   },
   "queue": [
     [
-      791,
+      801,
       1095
     ]
   ],
@@ -27059,6 +27099,713 @@
             ]
           ]
         }
+      ],
+      "commit": "25a1e60160baba0886acf5c8944f3bd4c5831db7"
+    },
+    {
+      "range": [
+        791,
+        800
+      ],
+      "date": "2027-01-01",
+      "theme": "從推羅回到無名之城，誰能安居在錫安",
+      "base": "25a1e60160baba0886acf5c8944f3bd4c5831db7",
+      "build": "a5fef1215951279a",
+      "entries": [
+        {
+          "edited": true,
+          "day": 791,
+          "id": 10777,
+          "book": "以賽亞書",
+          "range": "24",
+          "passage": "以賽亞書 24",
+          "revision": 3,
+          "fingerprint": "8b80b69f76f92d13d44b107d807b6be75d04eb1e2910396815687f3dcef8e4ec",
+          "minutes": 26,
+          "focus": "海那邊的歌與我們中間的哀聲",
+          "reading": "推羅、猶大與尼尼微之後轉到六對人和無名的城。重聽海、日出和地極，分辨三個榮耀和罪重。",
+          "observation": "第 8 節聲音消失後還聽到誰？",
+          "meditation": "街上的喊聲和長老面前的榮耀都可帶入禱告。",
+          "religion": "74.51.1674 男子持鼓，與 218 女子陶像分列。",
+          "comparison": [
+            "24:6",
+            "24:10",
+            "24:14",
+            "24:14",
+            "24:16",
+            "24:16",
+            "24:20"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 294,
+          "example": "追薪未完的名單",
+          "response": "為好消息感恩也為詭詐受害人求公道。",
+          "open": [
+            "原頁及論文取得限制見 directRetry。"
+          ],
+          "acceptedBuild": "a5fef1215951279a",
+          "screenChars": [
+            9299,
+            10515
+          ]
+        },
+        {
+          "edited": true,
+          "day": 792,
+          "id": 10778,
+          "book": "以賽亞書",
+          "range": "25",
+          "passage": "以賽亞書 25",
+          "revision": 3,
+          "fingerprint": "c40ea521ba6a683e63f760d00c6eb7b5e83c71233fbe78e1fba7063dc988de4e",
+          "minutes": 22,
+          "focus": "吞滅死亡的設宴者",
+          "reading": "庇護窮人、萬民與摩押。兩次吞滅和兩次從上面，分辨集體與各人。",
+          "observation": "誰設宴，誰伸手，誰的歌停止？",
+          "meditation": "等候主施恩與一位曬着太陽的人。",
+          "religion": "希臘式飲杯年代、文化不同。",
+          "comparison": [
+            "25:3",
+            "25:5",
+            "25:7",
+            "25:8",
+            "25:9",
+            "25:10",
+            "25:11"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 281,
+          "example": "運動會當值學生",
+          "response": "看看最久不能離崗的人能否避暑。",
+          "open": [
+            "原頁及論文取得限制見 directRetry。"
+          ],
+          "acceptedBuild": "a5fef1215951279a",
+          "screenChars": [
+            7996,
+            8703
+          ]
+        },
+        {
+          "edited": true,
+          "day": 793,
+          "id": 10779,
+          "book": "以賽亞書",
+          "range": "26",
+          "passage": "以賽亞書 26",
+          "revision": 3,
+          "fingerprint": "e19ddf93259451e9f70f24f76944c7e60342720657b18bbd5e21497a39fc7e97",
+          "minutes": 28,
+          "focus": "開門與關門",
+          "reading": "復活、興起抑或起來。追討與尋求，地露血與人暫避有別。",
+          "observation": "兩次進去，兩個否定到哪裏？",
+          "meditation": "親身有分的盼望，私隱與追究。",
+          "religion": "門軸座僅作結構示意，神廟為出土地址。",
+          "comparison": [
+            "26:3",
+            "26:8",
+            "26:16",
+            "26:18",
+            "26:19",
+            "26:19",
+            "26:20"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 284,
+          "example": "病床間的簾子",
+          "response": "關門時為盼查明真相的人代求。",
+          "open": [
+            "原頁及論文取得限制見 directRetry。"
+          ],
+          "acceptedBuild": "a5fef1215951279a",
+          "screenChars": [
+            9830,
+            11407
+          ]
+        },
+        {
+          "edited": true,
+          "day": 794,
+          "id": 10780,
+          "book": "以賽亞書",
+          "range": "27",
+          "passage": "以賽亞書 27",
+          "revision": 3,
+          "fingerprint": "06cf19810e72403a0100449e996d5b258be1d22f033a4d7bbe999653e8348ba5",
+          "minutes": 23,
+          "focus": "誰被一一拾起",
+          "reading": "園主的看守、敵對與和好、拆壇與除罪。末節來者親自敬拜。",
+          "observation": "枝子與枯枝、誰在收集與來敬拜？",
+          "meditation": "不替異鄉人指定敬拜語言。",
+          "religion": "分述烏加列蛇與亞舍拉，研究說明保留，葡萄嵌飾不判定收成。",
+          "comparison": [
+            "27:1",
+            "27:2",
+            "27:5",
+            "27:8",
+            "27:9",
+            "27:12"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 286,
+          "example": "家鄉話",
+          "response": "為身在遠方的人禱告。",
+          "open": [
+            "原頁及論文取得限制見 directRetry。"
+          ],
+          "acceptedBuild": "a5fef1215951279a",
+          "screenChars": [
+            8388,
+            9714
+          ]
+        },
+        {
+          "edited": true,
+          "day": 795,
+          "id": 10781,
+          "book": "以賽亞書",
+          "range": "28",
+          "passage": "以賽亞書 28",
+          "revision": 3,
+          "fingerprint": "6beee2c957804bcc6b1073a81945c67fa71235f6b9b5c2846819fd7a0b2789fa",
+          "minutes": 25,
+          "focus": "從一塊石頭到一塊田",
+          "reading": "以法蓮和耶路撒冷的踩踏互照，冰雹和大水揭穿謊言。三個放置，農夫也要受教。",
+          "observation": "聽不懂和不肯聽有何分別？",
+          "meditation": "重新看安歇和信靠。",
+          "religion": "燒過的穀物未標品種。",
+          "comparison": [
+            "28:9",
+            "28:10",
+            "28:16",
+            "28:16",
+            "28:19",
+            "28:28"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 281,
+          "example": "包糉與學教人",
+          "response": "替疲乏的人接手一件事。",
+          "open": [
+            "原頁及論文取得限制見 directRetry。"
+          ],
+          "acceptedBuild": "a5fef1215951279a",
+          "screenChars": [
+            8170,
+            9021
+          ]
+        },
+        {
+          "edited": true,
+          "day": 796,
+          "id": 10782,
+          "book": "以賽亞書",
+          "range": "29",
+          "passage": "以賽亞書 29",
+          "revision": 3,
+          "fingerprint": "1b9211148889e0e9b93e45a61ff15f8cc46ce7a15ef62eb7f954fe74c7eef5ac",
+          "minutes": 28,
+          "focus": "書卷與嘴唇",
+          "reading": "亞利伊勒之圍與王下 19 築壘有別。學習與聰明回到城門口的案件。",
+          "observation": "未能讀出與終於聽見，心口相距多遠？",
+          "meditation": "信心不以識字、視力或聽力衡量。",
+          "religion": "招魂是低聲比喻。泥封圖案只記館方可能讀法。",
+          "comparison": [
+            "29:2",
+            "29:4",
+            "29:6",
+            "29:9",
+            "29:11",
+            "29:13",
+            "29:23"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 267,
+          "example": "通告補上可朗讀的字",
+          "response": "有關別人的事先分事實和推想。",
+          "open": [
+            "原頁及論文取得限制見 directRetry。"
+          ],
+          "acceptedBuild": "a5fef1215951279a",
+          "screenChars": [
+            10294,
+            11862
+          ]
+        },
+        {
+          "edited": true,
+          "day": 797,
+          "id": 10783,
+          "book": "以賽亞書",
+          "range": "30",
+          "passage": "以賽亞書 30",
+          "revision": 3,
+          "fingerprint": "525a94deb1801571824000a39aea0da31ee4eca49b3bf25b5599780ee174b855",
+          "minutes": 28,
+          "focus": "不想再聽的名字",
+          "reading": "29 章沒有指定計劃，30 章才明說埃及。牲畜、教師和等候。倒塌、破碎、受傷同一名詞。",
+          "observation": "誰不肯聽，誰先等候，誰在驚惶？",
+          "meditation": "批判欺壓與詭詐，不把傷勢視作罪證。",
+          "religion": "拉哈伯及陀斐特研究說明。陶驢馱籃不代表使團。218 的兩個介詞與聲音、節奏分層。",
+          "comparison": [
+            "30:7",
+            "30:8",
+            "30:15",
+            "30:18",
+            "30:20",
+            "30:26",
+            "30:32"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 289,
+          "example": "出門鬆鞋帶",
+          "response": "把所需的幫助向主說出。",
+          "open": [
+            "原頁及論文取得限制見 directRetry。"
+          ],
+          "acceptedBuild": "a5fef1215951279a",
+          "screenChars": [
+            9858,
+            10808
+          ]
+        },
+        {
+          "edited": true,
+          "day": 798,
+          "id": 10784,
+          "book": "以賽亞書",
+          "range": "31",
+          "passage": "以賽亞書 31",
+          "revision": 3,
+          "fingerprint": "dbf8fb0c09a8ab94bf338b96480974e496978c829c75bcc335fbb3fb272f56a7",
+          "minutes": 19,
+          "focus": "哪一方會被嚇退",
+          "reading": "統計車馬和牧人聲勢的兩個因為與兩個不。雀鳥並未指明巢雛。古譯逃的原因有別。",
+          "observation": "誰下去，誰下來，誰要歸向主？",
+          "meditation": "不以所能提供的幫助取代求問。",
+          "religion": "伊朗頰片與埃及軍馬分列，金銀偶像附說明。",
+          "comparison": [
+            "31:1",
+            "31:3",
+            "31:5",
+            "31:6",
+            "31:8",
+            "31:9"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 283,
+          "example": "推薦信與面試",
+          "response": "求問上主，說清需要和限制。",
+          "open": [
+            "原頁及論文取得限制見 directRetry。"
+          ],
+          "acceptedBuild": "a5fef1215951279a",
+          "screenChars": [
+            7144,
+            7996
+          ]
+        },
+        {
+          "edited": true,
+          "day": 799,
+          "id": 10785,
+          "book": "以賽亞書",
+          "range": "32",
+          "passage": "以賽亞書 32",
+          "revision": 3,
+          "fingerprint": "69fe0170851d666905c309ebdf5df0dcf2b098e3d28d9655b3cae8380e25b7ce",
+          "minutes": 25,
+          "focus": "誰得安歇",
+          "reading": "王與領袖、口渴和得水。曠野先有公平，百姓才安穩。從安逸的婦女到寧靜的居所。",
+          "observation": "君子如何待人，公義住在哪裏？",
+          "meditation": "能否讓夜班的人歇息？",
+          "religion": "底比斯穀物收割圖屬摹畫，非猶大葡萄收成。",
+          "comparison": [
+            "32:2",
+            "32:5",
+            "32:8",
+            "32:10",
+            "32:15",
+            "32:18",
+            "32:19"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 294,
+          "example": "洗衣機與輪班",
+          "response": "讓常補位的人也可以休息。",
+          "open": [
+            "原頁及論文取得限制見 directRetry。"
+          ],
+          "acceptedBuild": "a5fef1215951279a",
+          "screenChars": [
+            8896,
+            10377
+          ]
+        },
+        {
+          "edited": true,
+          "day": 800,
+          "id": 10786,
+          "book": "以賽亞書",
+          "range": "33",
+          "passage": "以賽亞書 33",
+          "revision": 3,
+          "fingerprint": "6cd716afaf94ee0337d737771e34e1a6d68ee486940719e09b7d2fcffe92598c",
+          "minutes": 26,
+          "focus": "錫安的手、眼和耳",
+          "reading": "詭詐、敬畏、兩種繩索。居高者和得居高處的人。主拯救，手拒賄不買赦免。",
+          "observation": "分辨掩耳與注視，兩處繩索各能否支撐。",
+          "meditation": "搖手護住不在場的人。",
+          "religion": "埃及墓中模型，儀式為館方解說，帆已失。",
+          "comparison": [
+            "33:8",
+            "33:11",
+            "33:15",
+            "33:18",
+            "33:21",
+            "33:23",
+            "33:24"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 276,
+          "example": "付費插隊",
+          "response": "兩手拒賄與領受。",
+          "open": [
+            "原頁及論文取得限制見 directRetry。"
+          ],
+          "acceptedBuild": "a5fef1215951279a",
+          "screenChars": [
+            9618,
+            11158
+          ]
+        }
+      ],
+      "translationGroups": 67,
+      "phraseChecks": 201,
+      "sourceCount": 565,
+      "checks": "核 67 組三譯短引共 201 處，原文 43 組。468 個不同書目網址中 441 個直接取得，餘 27 個含 13 個館方限流網址，見 directRetry。另查 10 圖及 218 藏品元資料和實圖。Chromium、WebKit 分測 320 最大字和 390 預設字，Chromium 另開斷網十篇。登記後 46 組測試通過。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 201,
+          "references": 565
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 201,
+          "references": 565
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 201,
+          "references": 565
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 201,
+          "references": 565
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://bible.usccb.org/bible/isaiah/25",
+          "uses": [
+            [
+              792,
+              10
+            ]
+          ]
+        },
+        {
+          "url": "https://bible.usccb.org/bible/isaiah/28",
+          "uses": [
+            [
+              795,
+              8
+            ]
+          ]
+        },
+        {
+          "url": "https://bible.usccb.org/bible/isaiah/30",
+          "uses": [
+            [
+              797,
+              8
+            ]
+          ]
+        },
+        {
+          "url": "https://bible.usccb.org/bible/isaiah/31",
+          "uses": [
+            [
+              798,
+              8
+            ]
+          ]
+        },
+        {
+          "url": "https://bible.usccb.org/bible/isaiah/33",
+          "uses": [
+            [
+              800,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://biblehub.com/hebrew/2421.htm",
+          "uses": [
+            [
+              793,
+              46
+            ]
+          ]
+        },
+        {
+          "url": "https://etsjets.org/wp-content/uploads/JETS_65.4_753-71_Harriman.pdf#page=12",
+          "uses": [
+            [
+              793,
+              11
+            ]
+          ]
+        },
+        {
+          "url": "https://media.thegospelcoalition.org/wp-content/uploads/2024/01/08222329/ForTheLoveOfGodVol2.pdf",
+          "uses": [
+            [
+              792,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://repository.sbts.edu/bitstream/handle/10392/6770/Chan_sbts_0207D_10690.pdf?isAllowed=y&sequence=1#page=194",
+          "uses": [
+            [
+              799,
+              10
+            ]
+          ]
+        },
+        {
+          "url": "https://www.galaxie.com/article/bsac152-607-02",
+          "uses": [
+            [
+              800,
+              13
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+          "uses": [
+            [
+              791,
+              57
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/241229",
+          "uses": [
+            [
+              791,
+              55
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/241343",
+          "uses": [
+            [
+              797,
+              51
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/248195",
+          "uses": [
+            [
+              792,
+              41
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/324551",
+          "uses": [
+            [
+              798,
+              39
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/326387",
+          "uses": [
+            [
+              796,
+              64
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544555",
+          "uses": [
+            [
+              799,
+              62
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/547178",
+          "uses": [
+            [
+              795,
+              43
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/549481",
+          "uses": [
+            [
+              794,
+              45
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/571365",
+          "uses": [
+            [
+              793,
+              61
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/577298",
+          "uses": [
+            [
+              800,
+              50
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              792,
+              42
+            ],
+            [
+              793,
+              63
+            ],
+            [
+              795,
+              44
+            ],
+            [
+              796,
+              66
+            ],
+            [
+              797,
+              53
+            ],
+            [
+              798,
+              40
+            ],
+            [
+              799,
+              64
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "uses": [
+            [
+              794,
+              48
+            ],
+            [
+              800,
+              53
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "uses": [
+            [
+              791,
+              9
+            ],
+            [
+              793,
+              9
+            ],
+            [
+              794,
+              8
+            ],
+            [
+              796,
+              9
+            ],
+            [
+              797,
+              9
+            ],
+            [
+              799,
+              8
+            ],
+            [
+              800,
+              8
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/themelios/article/the-cryptic-saying-of-isaiah-28-and-pauls-controversy-over-tongues-in-1-corinthians-14/",
+          "uses": [
+            [
+              795,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.tyndalebulletin.org/article/30296.pdf",
+          "uses": [
+            [
+              793,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://www.tyndalebulletin.org/article/31656-the-siege-and-deliverance-of-the-city-of-david-in-isaiah-29-1-8.pdf",
+          "uses": [
+            [
+              796,
+              11
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -35256,16 +36003,16 @@
     "fullTextRead": [
       [
         731,
-        790
+        800
       ]
     ],
     "pending": [
       [
-        791,
+        801,
         1095
       ]
     ],
-    "batches": 7,
+    "batches": 8,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -35308,7 +36055,12 @@
       {
         "day": 792,
         "id": 10778,
-        "task": "賽 25:8 吞滅死亡"
+        "task": "賽 25:8 吞滅死亡",
+        "resolvedIn": [
+          791,
+          800
+        ],
+        "result": "追 737 至林前 15:54–55，吞滅和勝利。"
       },
       {
         "day": 850,
@@ -35443,7 +36195,12 @@
       {
         "day": 791,
         "id": 10777,
-        "task": "海那邊的聲音"
+        "task": "海那邊的聲音",
+        "resolvedIn": [
+          791,
+          800
+        ],
+        "result": "推羅、無名的城及海那邊，古譯海翻騰。"
       },
       {
         "day": 803,
@@ -35614,9 +36371,59 @@
         "day": 1360,
         "id": 11361,
         "task": "恩典和行善"
+      },
+      {
+        "day": 942,
+        "id": 10928,
+        "task": "塵土中醒來"
+      },
+      {
+        "day": 953,
+        "id": 10939,
+        "task": "全家歸地的解釋"
+      },
+      {
+        "day": 968,
+        "id": 10954,
+        "task": "我的靈與後裔"
+      },
+      {
+        "day": 990,
+        "id": 10979,
+        "task": "救贖主到錫安"
+      },
+      {
+        "day": 1226,
+        "id": 11228,
+        "task": "智慧與十架"
+      },
+      {
+        "day": 1241,
+        "id": 11243,
+        "task": "聚會中的方言和翻譯"
+      },
+      {
+        "day": 1269,
+        "id": 11271,
+        "task": "失明與罪"
+      },
+      {
+        "day": 1294,
+        "id": 11296,
+        "task": "羅 11 引賽 59 與 27"
+      },
+      {
+        "day": 1391,
+        "id": 11391,
+        "task": "房角石與群體"
+      },
+      {
+        "day": 1455,
+        "id": 11455,
+        "task": "眼淚與死亡"
       }
     ],
-    "days": 60,
+    "days": 70,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
