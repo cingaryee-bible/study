@@ -289387,6 +289387,207 @@
       "meditation": "事後再禱告。",
       "faith": "神的命令和省長的作法有別。",
       "range": "13"
+    },
+    "11051": {
+      "id": 11051,
+      "book": "約珥書",
+      "day": 1052,
+      "kind": "書卷導論",
+      "revision": 2,
+      "words": [
+        [
+          "הַזְּקֵנִים",
+          "hazzəqēnîm",
+          "那些年長的人",
+          "珥 1:2",
+          "這個複數名詞可以指年長的人，也用來稱呼長老。接着問到他們和祖先的日子，年歲和記憶在這裏格外重要。[1][2][10][15]"
+        ],
+        [
+          "סַפֵּרוּ",
+          "sappērû",
+          "你們要講述",
+          "珥 1:3",
+          "這個吩咐向多人發出。後半句沒有把同一個動詞寫上幾遍，卻把聽完的人放到下一句開頭，輪到他們講下去。[2][10][11][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜約珥書 1",
+          "https://www.bible.com/zh-TW/bible/312/JOL.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜約珥書 1",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜約珥書 1",
+          "https://www.bible.com/zh-TW/bible/40/JOL.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/312/JOL.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.2.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/40/JOL.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜約珥書 3",
+          "https://www.bible.com/zh-TW/bible/312/JOL.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜約珥書 3",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.3.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜約珥書 3",
+          "https://www.bible.com/zh-TW/bible/40/JOL.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 珥 1、2、3，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml",
+          "原文底本"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Joel 1，1–4、9–14 節，長者、傳述與祭物",
+          "https://biblehub.com/commentaries/cambridge/joel/1.htm",
+          "研經註釋"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Joel 2，1–17 節，吹角與聚集",
+          "https://biblehub.com/commentaries/cambridge/joel/2.htm",
+          "研經註釋"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Joel 3，希伯來文分章、列國和錫安",
+          "https://biblehub.com/commentaries/cambridge/joel/3.htm",
+          "研經註釋"
+        ],
+        [
+          "Irv Busenitz｜Joel，The Gospel Coalition Bible Commentary，卷首導讀，作者、早期說及結構",
+          "https://www.thegospelcoalition.org/commentary/joel/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，זקן，老年人、長老（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2205.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ספר，講述（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5608.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜尼 13:10–13，庫房與供應",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.13.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜徒 2:14–21，彼得引述約珥",
+          "https://www.bible.com/zh-TW/bible/2625/ACT.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Rolf A. Jacobson、Michael J. Chan｜Introducing the Old Testament，Baker Academic，Joel，成書年代與身分",
+          "https://bakeracademic.com/pages/jacobson-chan-introducing-the-old-testament-esources-pt-2",
+          "學術導論"
+        ],
+        [
+          "NET Bible｜Joel 1:1 註 1–2，年代各說及名字",
+          "https://www.biblegateway.com/passage/?search=Joel+1%3A1&version=NET",
+          "文本註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model of a Granary with Scribes，20.3.11，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/545281",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 545281，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/545281",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:2",
+          "question": "第一個聽見問題的是誰？",
+          "phrases": [
+            "**長老們**哪",
+            "**老年人**哪",
+            "**老年人**哪"
+          ],
+          "explanation": "標準譯本讀作群體中有身分的長者，另兩譯讓我們想到活得夠久、記得往事的人。兩者可以重疊。[1][2][3][15]"
+        },
+        {
+          "ref": "1:3",
+          "question": "哪一代接過講述的責任？",
+          "phrases": [
+            "讓你們的兒女向**他們的兒女講述**",
+            "子**傳與孫**",
+            "子**傳與孫**"
+          ],
+          "explanation": "和修和新譯本從長輩的眼光數到孫輩。標準譯本換一個位置，剛才還是兒女的人，現在也有了自己的兒女。[1][2][3][10]"
+        }
+      ],
+      "passage": "約珥書導論",
+      "focus": [
+        "1:2",
+        "1:3"
+      ],
+      "images": [
+        [
+          "joel-1052-545281.jpg",
+          "木製穀倉模型分成數間小室，有人負重，有人坐下記錄。",
+          "穀倉與書記模型｜埃及，約主前 1981–1975 年",
+          "The Met · 20.3.11 · Rogers Fund and Edward S. Harkness Gift, 1920 · CC0",
+          "https://www.metmuseum.org/art/collection/search/545281",
+          "試沿着糧食進倉的路線看，有多少人參與這件事？讀卷首時先記住他們，稍後再看看倉房若空掉，誰會最先知道。這件埃及模型與約珥的時代、地點不同。[21][22][23]"
+        ]
+      ],
+      "devotionalLength": 266,
+      "themes": [
+        "傳述與聆聽"
+      ],
+      "history": [
+        "年月無確證"
+      ],
+      "arguments": [
+        "長者、居民、下一代"
+      ],
+      "connections": [
+        "尼 13",
+        "徒 2"
+      ],
+      "debates": [
+        "早期或歸回後"
+      ],
+      "applications": [
+        "聽長者說往事"
+      ],
+      "studyFocus": "年代與分章",
+      "meditation": "記得的一小包米",
+      "faith": "不用天災定人罪",
+      "range": "全卷"
     }
   },
   "canonical": {
