@@ -294025,6 +294025,543 @@
       "meditation": "聽過的人再聽一回。",
       "faith": "見證和傳遞分清。",
       "range": "全卷"
+    },
+    "11078": {
+      "id": 11078,
+      "book": "路加福音",
+      "day": 1078,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "τὴν ἀσφάλειαν",
+          "tēn asphaleian",
+          "那確實性",
+          "路 1:4",
+          "名詞帶定冠詞，是「知道」的受詞，放在整段希臘文最後。作者寫給一個已經學過的人，盼望他從整理過的敘述中，更能把握所學的何以可靠。[4][7][10]"
+        ],
+        [
+          "εἰσηκούσθη",
+          "eisēkousthē",
+          "已蒙垂聽",
+          "路 1:13",
+          "這個動詞用了過去時的被動式，主語是「你的祈禱」。聽禱告的那位沒有明寫出來。到第 25 節，伊利莎白親口說，是主眷顧了她。[1][2][4][8]"
+        ],
+        [
+          "ἐπιστρέψει",
+          "epistrepsei",
+          "他要使人回轉",
+          "路 1:16",
+          "這個將來式的受詞是許多以色列人。下一節再用同一動詞的不定詞，說明走在主前面要做的事。這次要轉過來的，竟有父親的心。[2][4][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜路加福音 1",
+          "https://www.bible.com/zh-TW/bible/312/LUK.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 1",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜路加福音 1",
+          "https://www.bible.com/zh-TW/bible/40/LUK.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "MorphGNT｜SBL Greek New Testament，路加福音 1，原句和詞形",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+          "希臘文底本"
+        ],
+        [
+          "Peter G. Bolt｜The Gospel Coalition Bible Commentary，Luke，1:1–25，序言、祭司與以利亞的應許",
+          "https://www.thegospelcoalition.org/commentary/luke/",
+          "福音派註釋"
+        ],
+        [
+          "F. W. Farrar｜Cambridge Bible for Schools and Colleges，Luke 1:1–25，序言、祭司與以利亞的應許",
+          "https://biblehub.com/commentaries/cambridge/luke/1.htm",
+          "研經註釋"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ἀσφάλεια，確實性，頁內 Thayer’s Greek Lexicon 條目",
+          "https://biblehub.com/greek/803.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，εἰσακούω，垂聽，頁內 Thayer’s Greek Lexicon 條目",
+          "https://biblehub.com/greek/1522.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ἐπιστρέφω，使轉向，頁內 Thayer’s Greek Lexicon 條目",
+          "https://biblehub.com/greek/1994.htm",
+          "原文詞典"
+        ],
+        [
+          "Darrell L. Bock｜Understanding Luke’s Task: Carefully Building on Precedent (Luke 1:1–4)，Criswell Theological Review 5.2，1991，頁 183–201，特別是 195–199 頁",
+          "https://biblicalelearning.org/wp-content/uploads/2022/01/Bock-Luke1-CTR.pdf",
+          "福音派研究"
+        ],
+        [
+          "和合本修訂版・神版｜代上 24:7–19",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 30:6–8",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.30.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜瑪 4:5–6",
+          "https://www.bible.com/zh-TW/bible/2625/MAL.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜撒上 1:6–18",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜The Angel Appearing to Zacharias，51.30.1，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/435671",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 435671，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/435671",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:2–3",
+          "question": "這些人怎樣知道發生了甚麼事？",
+          "phrases": [
+            "從起初以來的**目擊者**",
+            "從起初**親眼看見**",
+            "起初**親眼看見**的傳道人"
+          ],
+          "explanation": "和修把第 1–3 節合在一起。標準譯本用名詞「目擊者」，和修和新譯本將它譯成動作。原文這些人把所見傳給「我們」，作者把自己放在接收的一方。[1][2][3][4][10]"
+        },
+        {
+          "ref": "1:18",
+          "question": "撒迦利亞想知道甚麼？",
+          "phrases": [
+            "我**憑著什麼**能知道這事呢",
+            "我**怎麼**能知道這事呢",
+            "我**怎麼**能知道這事呢"
+          ],
+          "explanation": "標準譯本保留「憑着甚麼」的問法。和修和新譯本的「怎麼」也可以這樣理解。他在找一個可以相信的根據。指出他不信的，是第 20 節加百列的回答，不能把每一個發問的人都看成不信。[1][2][3][4][6]"
+        }
+      ],
+      "passage": "路加福音 1:1–25",
+      "focus": [
+        "1:2–3",
+        "1:18"
+      ],
+      "images": [
+        [
+          "luke-1078-435671.jpg",
+          "畫面左邊一人戴高冠站在燈臺旁，香煙上升，右邊有帶翅膀的人舉起手。",
+          "天使向撒迦利亞顯現｜威廉・布萊克，1799–1800 年，布面墨筆與蛋彩等",
+          "The Met · 51.30.1 · Bequest of William Church Osborn, 1951 · CC0",
+          "https://www.metmuseum.org/art/collection/search/435671",
+          "從人物之間的煙霧看過去，想像殿外的人看不見的一幕。畫家為撒迦利亞戴上高冠，館方解說稱他為大祭司，路 1:5、8–9 只說他是輪值抽籤的祭司，要以經文為準。[2][11][15][16][17]"
+        ]
+      ],
+      "devotionalLength": 254,
+      "themes": [
+        "見證",
+        "垂聽",
+        "回轉"
+      ],
+      "history": [
+        "祭司班次和聖所"
+      ],
+      "arguments": [
+        "序言到第一個沉默的人"
+      ],
+      "connections": [
+        "瑪 4",
+        "撒上 1"
+      ],
+      "debates": [
+        "祈求內容、誰親見"
+      ],
+      "applications": [
+        "尊重私隱"
+      ],
+      "studyFocus": "轉向句的後半變化。",
+      "meditation": "手勢和在人前的羞恥。",
+      "faith": "不育與不義分開。",
+      "range": "1:1–25"
+    },
+    "11079": {
+      "id": 11079,
+      "book": "路加福音",
+      "day": 1079,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "ἄνδρα οὐ γινώσκω",
+          "andra ou ginōskō",
+          "我不認識男人",
+          "路 1:34",
+          "動詞是現在式第一人稱。「認識」在這裏是夫妻親密關係的委婉說法。三譯正文都由尚未出嫁來說明，標準譯本和新譯本的註又把原句的意思說出來。她是在問，既未與男人同房，怎樣會懷孕？[1][2][3][4][7]"
+        ],
+        [
+          "ῥῆμα",
+          "rhēma",
+          "話，事情",
+          "路 1:37",
+          "這個名詞可以指說出的話，也可以指所說的事。第 37 節是主語，第 38 節跟在「照着」後面。天使才說神的話，馬利亞就用同一個字回應他。[4][6][8]"
+        ],
+        [
+          "ταπείνωσιν",
+          "tapeinōsin",
+          "卑微的處境",
+          "路 1:48",
+          "名詞在介詞後，指出神垂顧的是甚麼。馬利亞說的是自己這個使女所處的低位。第 52 節一群卑微的人被舉高，用的正是同根的形容詞。[4][5][6][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜路加福音 1",
+          "https://www.bible.com/zh-TW/bible/312/LUK.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 1",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜路加福音 1",
+          "https://www.bible.com/zh-TW/bible/40/LUK.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "MorphGNT｜SBL Greek New Testament，路加福音 1，原句和詞形",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+          "希臘文底本"
+        ],
+        [
+          "Peter G. Bolt｜The Gospel Coalition Bible Commentary，Luke，1:26–56，兩次報信、問安與馬利亞的歌",
+          "https://www.thegospelcoalition.org/commentary/luke/",
+          "福音派註釋"
+        ],
+        [
+          "F. W. Farrar｜Cambridge Bible for Schools and Colleges，Luke 1:26–56，兩次報信、問安與馬利亞的歌",
+          "https://biblehub.com/commentaries/cambridge/luke/1.htm",
+          "研經註釋"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，γινώσκω，認識與夫妻的親密關係，頁內 Thayer’s Greek Lexicon 條目",
+          "https://biblehub.com/greek/1097.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ῥῆμα，話、事，頁內 Thayer’s Greek Lexicon 條目",
+          "https://biblehub.com/greek/4487.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ταπείνωσις，低微的處境，頁內 Thayer’s Greek Lexicon 條目",
+          "https://biblehub.com/greek/5014.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜撒下 7:12–16",
+          "https://www.bible.com/zh-TW/bible/2625/2SA.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創 18:9–15",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜撒上 2:1–10",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "美國天主教主教團｜Luke 1，1:20、32–35、45–55 註，馬利亞發問和相信",
+          "https://bible.usccb.org/bible/luke/1",
+          "經文註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜The Visitation，17.190.724，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/464596",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 464596，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/464596",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:37",
+          "question": "沒有甚麼是不可能的？",
+          "phrases": [
+            "在神沒有**什麼事**是不可能的",
+            "出於　神的話，沒有**一句**不帶能力的",
+            "在　神沒有**一件事**是不可能的"
+          ],
+          "explanation": "標準譯本和新譯本讓人想起撒拉聽說自己將要生子時，上主所問的「豈有難成的事嗎」。和修把「話」寫出來，就更容易看見馬利亞下一句怎樣承接。[1][2][3][4][6][11]"
+        },
+        {
+          "ref": "1:45",
+          "question": "是「因為」，還是所信的內容？",
+          "phrases": [
+            "這相信的女子是蒙福的，**因為**主對她說的話都會實現",
+            "這相信的女子是有福的！**因為**主對她所說的話都要應驗",
+            "這**相信主傳給她的話必要成就**的女子是有福的"
+          ],
+          "explanation": "希臘文的連詞兩種用法都可見。標準譯本和和修讀成有福的理由，新譯本把下半句接在「相信」後面，說明她相信甚麼。兩種讀法都指向主會信守所說的話。[1][2][3][4][6]"
+        }
+      ],
+      "passage": "路加福音 1:26–56",
+      "focus": [
+        "1:37",
+        "1:45"
+      ],
+      "images": [
+        [
+          "luke-1079-464596.jpg",
+          "兩名穿金色衣袍的女子面對面站立，手臂相接，兩人腹部各有一個圓形鑲嵌。",
+          "探訪｜傳為康斯坦茨的海因里希大師作，約 1310–1320 年，彩繪鎏金胡桃木與水晶",
+          "The Met · 17.190.724 · Gift of J. Pierpont Morgan, 1917 · CC0",
+          "https://www.metmuseum.org/art/collection/search/464596",
+          "經文把問安寫成聲音，雕刻家卻要人用眼睛看。他在兩人身上嵌入水晶。館方推測裏面可能曾有嬰兒像，尚不能確定。兩人的衣飾也是中世紀的想像。[14][15][16]"
+        ]
+      ],
+      "devotionalLength": 252,
+      "themes": [
+        "童女成孕",
+        "尊主",
+        "信靠"
+      ],
+      "history": [
+        "許配與山區家庭"
+      ],
+      "arguments": [
+        "兩次問安及兩個有福"
+      ],
+      "connections": [
+        "撒下 7",
+        "創 18",
+        "撒上 2"
+      ],
+      "debates": [
+        "話或事、因為或內容"
+      ],
+      "applications": [
+        "為別人的好消息謝恩"
+      ],
+      "studyFocus": "第一位聽眾和使女的身分。",
+      "meditation": "思考與相信。",
+      "faith": "確認童女感孕與聖靈的工作。",
+      "range": "1:26–56"
+    },
+    "11080": {
+      "id": 11080,
+      "book": "路加福音",
+      "day": 1080,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "λύτρωσιν",
+          "lytrōsin",
+          "救贖",
+          "路 1:68",
+          "這個名詞作「施行」的受詞。後面另一個名詞「百姓」用與格，說明救贖是為誰施行。祭司開口，先說到整個以色列。[2][4][7]"
+        ],
+        [
+          "κληθήσῃ",
+          "klēthēsē",
+          "你將被稱為",
+          "路 1:76",
+          "動詞是第二人稱單數，將來被動式。家人剛剛確認怎樣叫這個孩子，現在父親親自告訴他，將來還要有一個稱呼，至高者的先知。[1][4][8]"
+        ],
+        [
+          "ἐπισκέψεται",
+          "episkepsetai",
+          "將要臨到",
+          "路 1:78",
+          "按這裏所用的希臘文底本，這是將來式。第 68 節用同一動詞的過去式，說神來眷顧百姓。這裏的主語卻是從高天來的曙光。臨到人的這道光，把「眷顧」寫成眼睛可以看見的事。[4][5][6][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜路加福音 1",
+          "https://www.bible.com/zh-TW/bible/312/LUK.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 1",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜路加福音 1",
+          "https://www.bible.com/zh-TW/bible/40/LUK.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "MorphGNT｜SBL Greek New Testament，路加福音 1，原句和詞形",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+          "希臘文底本"
+        ],
+        [
+          "Peter G. Bolt｜The Gospel Coalition Bible Commentary，Luke，1:57–80，取名、兩個家和預備道路的先知",
+          "https://www.thegospelcoalition.org/commentary/luke/",
+          "福音派註釋"
+        ],
+        [
+          "F. W. Farrar｜Cambridge Bible for Schools and Colleges，Luke 1:57–80，取名、兩個家和預備道路的先知",
+          "https://biblehub.com/commentaries/cambridge/luke/1.htm",
+          "研經註釋"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，λύτρωσις，救贖，頁內 Thayer’s Greek Lexicon 條目",
+          "https://biblehub.com/greek/3085.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，καλέω，叫、稱為，頁內 Thayer’s Greek Lexicon 條目",
+          "https://biblehub.com/greek/2564.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ἐπισκέπτομαι，探訪、眷顧，頁內 Thayer’s Greek Lexicon 條目",
+          "https://biblehub.com/greek/1980.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜創 17:9–14",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.17.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜創 22:15–18",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.22.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 132:11、17",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.132.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 40:3–5",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.40.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 9:2",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜The Birth and Naming of Saint John the Baptist，1975.1.44，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/458984",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 458984，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/458984",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:68",
+          "question": "神怎樣來到百姓當中？",
+          "phrases": [
+            "他**臨到**了他的子民",
+            "他**眷顧**他的百姓",
+            "他**眷顧**自己的子民"
+          ],
+          "explanation": "標準譯本寫神親自來到，和修和新譯本把照顧的意思寫出來。到了第 78 節，三譯都用「臨到」。標準譯本兩處的註都列出「照顧」。[1][2][3][4][9]"
+        },
+        {
+          "ref": "1:76",
+          "question": "從哪裏聽出父親轉過來對孩子說話？",
+          "phrases": [
+            "**而你**——孩子啊！你將被稱為",
+            "**孩子啊**，你要稱為",
+            "**孩子啊**，你要稱為"
+          ],
+          "explanation": "希臘文在呼喚孩子以前已經先說了「你」。標準譯本讓這個「你」先出現，和修與新譯本直接呼喚孩子，在動詞前才把「你」說出來。[1][2][3][4]"
+        }
+      ],
+      "passage": "路加福音 1:57–80",
+      "focus": [
+        "1:68",
+        "1:76"
+      ],
+      "images": [
+        [
+          "luke-1080-458984.jpg",
+          "畫面中央的老人俯身書寫，柱子後面有床榻，右邊幾個人正照料嬰兒。",
+          "施洗約翰出生與命名｜薩諾・迪・彼得羅，約 1450–1455 年，木板蛋彩與金",
+          "The Met · 1975.1.44 · Robert Lehman Collection, 1975 · CC0",
+          "https://www.metmuseum.org/art/collection/search/458984",
+          "畫家把出生和命名放在同一間房裏。兩幕之間隔了多少天？畫面能把兩件事放在一起，時間的先後仍要按路加交代的日子讀。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "約",
+        "先知",
+        "憐憫"
+      ],
+      "history": [
+        "第八天和寫字板"
+      ],
+      "arguments": [
+        "由全體到孩子再到我們"
+      ],
+      "connections": [
+        "創 17、22",
+        "詩 132",
+        "賽 40、9"
+      ],
+      "debates": [
+        "眷顧兩時態、兩種稱號"
+      ],
+      "applications": [
+        "陪人長大"
+      ],
+      "studyFocus": "憐憫先臨家人又及列祖。",
+      "meditation": "命名和事奉。",
+      "faith": "孩子的職分不可移作每個家長的宣告。",
+      "range": "1:57–80"
     }
   },
   "canonical": {
