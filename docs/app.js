@@ -661,6 +661,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ earlystep:{name:"天一亮，再到殿裏聽祂",ids:[11125,11138,11139,11140,11141]},
  dawnshawl:{name:"從地極到海極",ids:[11126,11127,11128,11129,11130,11131,11132,11133,11134,11135,11136,11137]},
  findpaw:{name:"誰肯進這一家？",ids:[11116,11117,11118,11119,11120,11121,11122,11123,11124]},
  lampwatch:{name:"從進屋祝平安到門前的叩門聲",ids:[11108,11109,11110,11111,11112,11113,11114,11115]},
@@ -2223,7 +2224,10 @@ registerStudyExtras([["breathscale","向上升的秤盤",[11126],"psWeight","詩
 palDescriptions.dawnshawl="淡紫灰色摺耳貓伸起前掌，披肩上的羽紋隨着兩臂張開，像晨光裏的一雙翅膀。"
 exhibits.psFlight=["psalms-falcon.jpg","展翅的隼形嵌飾｜埃及，主前四世紀。留意兩邊羽端的顏色和翅膀張開的角度。館方辨認為埃及神祇荷魯斯的一種形象，古人會用這形象表達王受保護。這裏只比較展翅的造型，兩首詩沒有提到這位神祇，也不能據此認定借用了這件圖像。","The Met · 26.7.991 · Purchase, Edward S. Harkness Gift, 1926 · CC0","https://www.metmuseum.org/art/collection/search/548439"]
 registerStudyExtras([["dawnshawl","晨光旅伴",[11126,11137],"psFlight","詩篇 61:1–4","PSA/61","一雙翅膀讓人藏身，另一雙呢？","從地極呼求的人想躲在誰的翅膀下？到了詩 139:9，這一雙翅膀屬於誰，又能把人帶到哪裏？","詩 61:2 和詩 139:10 藏着一個連寫法也相同的詞 תַנְחֵנִי（ṯanḥênî，引導我）。第一位詩人心裏發昏，求「你」把他帶到比他高的磐石。另一首詩想像自己乘着晨光遠飛。這回，給「引導我」配上主語的，是前面的「你的手」。希伯來文裏，這兩種說法剛巧會用到一樣的詞形。隔了這麼遠，禱告中的請求，在另一首歌裏讀起來已像一句滿有把握的話。","讀到詩 139:10，再往下看一個動作。手除了引路，還可以怎樣對待那個飛到海極的人？","披肩張開時像一雙翅膀。貓咪、晨光的顏色和布上的羽紋出自插畫想像，沒有把嵌飾上的神祇畫成旅伴。",[["中文標準譯本 · 詩 61","https://www.bible.com/bible/312/PSA.61.CSBT"],["和合本修訂版・神版 · 詩 61","https://www.bible.com/bible/2625/PSA.61.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 詩 61","https://www.bible.com/zh-TW/bible/40/PSA.61.CNV"],["中文標準譯本 · 詩 139","https://www.bible.com/bible/312/PSA.139.CSBT"],["和合本修訂版・神版 · 詩 139","https://www.bible.com/bible/2625/PSA.139.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 詩 139","https://www.bible.com/zh-TW/bible/40/PSA.139.CNV"],["希伯來文詞形 · 詩 61:2","https://biblehub.com/interlinear/psalms/61-2.htm"],["希伯來文詞形 · 詩 61:4","https://biblehub.com/interlinear/psalms/61-4.htm"],["希伯來文詞形 · 詩 139:9","https://biblehub.com/interlinear/psalms/139-9.htm"],["希伯來文詞形 · 詩 139:10","https://biblehub.com/interlinear/psalms/139-10.htm"],["A. F. Kirkpatrick · 詩 139:9–10","https://biblehub.com/commentaries/cambridge/psalms/139.htm"],["The Met · 26.7.991","https://www.metmuseum.org/art/collection/search/548439"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]])
-const postReadingKinds=new Set(['dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.earlystep="藍眼睛暹羅貓圍着橙黃頸巾，踏着晨光跑過石階。"
+exhibits.lkStair=["lamentations-stone-stairs.jpg","耶路撒冷的石階｜奧古斯特・薩爾茲曼，1854 年。跟着石階走，目光在哪裏轉彎？試想早上出門，要經過多少級石階和多少個轉角。鏡頭下是十九世紀的街道，不能用來辨認當年百姓上聖殿的路。","The Met · 2005.100.373.148 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0","https://www.metmuseum.org/art/collection/search/287039"]
+registerStudyExtras([["earlystep","早行旅伴",[11125,11141],"lkStair","路加福音 19:45–48","LUK/19","從一雙耳朵讀到一雙腳","記述進城的那一章，最後一節提到百姓。翻到第二十一章最後一節，還是百姓。他們在做甚麼？","十九章末，路加用 ἀκούων（akouōn，正在聽）描寫百姓怎樣聽得入神。到了二十一章末，換成 ἀκούειν（akouein，為了聽）。這回還沒聽見一句話，就要先早起出門。若把兩章末了的兩節並排，左邊有耶穌天天教導，右邊有祂每夜離城，百姓又一早前來。讀到這裏，我們才看見「側耳聽」原來也有一段要用腳走的路。","路 21:37–38，誰往山上走，誰往聖殿去？每天走着不同路線的人，在哪裏相遇？","百姓清早到耶穌那裏，見路 21:38。晨光、跑步的姿勢和石階都是插畫想像。經文沒有規定聆聽要在清早。",[["中文標準譯本 · 路 19","https://www.bible.com/bible/312/LUK.19.CSBT"],["和合本修訂版・神版 · 路 19","https://www.bible.com/bible/2625/LUK.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 路 19","https://www.bible.com/zh-TW/bible/40/LUK.19.CNV"],["中文標準譯本 · 路 21","https://www.bible.com/bible/312/LUK.21.CSBT"],["和合本修訂版・神版 · 路 21","https://www.bible.com/bible/2625/LUK.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 路 21","https://www.bible.com/zh-TW/bible/40/LUK.21.CNV"],["希臘文詞形 · 路 19:48","https://biblehub.com/interlinear/luke/19-48.htm"],["希臘文詞形 · 路 21:37","https://biblehub.com/interlinear/luke/21-37.htm"],["希臘文詞形 · 路 21:38","https://biblehub.com/interlinear/luke/21-38.htm"],["Thayer · ὀρθρίζω，清早前來","https://biblehub.com/greek/3719.htm"],["F. W. Farrar · Cambridge Bible，路 21:37–38","https://biblehub.com/commentaries/cambridge/luke/21.htm"],["The Met · 2005.100.373.148","https://www.metmuseum.org/art/collection/search/287039"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]])
+const postReadingKinds=new Set(['earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2280,6 +2284,7 @@ function knowledge(i,j=0,present=modal){
  const left=missing(r)
  const museum=exhibits[key].length>2?figure([path,label,label,exhibits[key][2],exhibits[key][3],'']):figure([file,label,label,'The Met · 公有領域 · 查看館藏及出處',obj,''])
  const parallels={
+  earlystep:["路加福音 21:37–38","LUK/21"],
   dawnshawl:["詩篇 139:7–10","PSA/139"],
   findpaw:["路加福音 19:1–10","LUK/19"],
   roomcouch:["路加福音 14:12–24","LUK/14"],
@@ -2393,6 +2398,7 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
+ if(companionUnits.earlystep.ids.includes(l.id)&&got(companionIds.earlystep))return companionIds.earlystep
  if(companionUnits.dawnshawl.ids.includes(l.id)&&got(companionIds.dawnshawl))return companionIds.dawnshawl
  if(companionUnits.findpaw.ids.includes(l.id)&&got(companionIds.findpaw))return companionIds.findpaw
  if(companionUnits.lampwatch.ids.includes(l.id)&&got(companionIds.lampwatch))return companionIds.lampwatch
