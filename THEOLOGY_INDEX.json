@@ -285132,6 +285132,454 @@
       "meditation": "等候問安。",
       "faith": "不替進宮女子假設意願。",
       "range": "2"
+    },
+    "11019": {
+      "id": 11019,
+      "book": "以斯帖記",
+      "day": 1026,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "לִשְׁלֹח יָד",
+          "lišlōḥ yāḏ",
+          "伸手",
+          "斯 3:6",
+          "後面接「對末底改一人」，伸手在這裏是加害。上一章兩個看門的人想向王「下手」，也是這組字。上一次，一個猶太人制止了下手害王的事。這一次，王親手把戒指交給想要下手的人。[2][4][6][10]"
+        ],
+        [
+          "עַם אֶחָד",
+          "ʿam ʾeḥāḏ",
+          "一個民族",
+          "斯 3:8",
+          "「一」放在民族後面。看第 6 節，這個名詞兩次跟末底改的名字連在一起。到了第 8 節，聽的人只知道有這麼一族。直到第 13 節頒令時，讀者才聽到詔書怎樣指名。[1][2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯帖記 3",
+          "https://www.bible.com/zh-TW/bible/312/EST.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯帖記 3",
+          "https://www.bible.com/zh-TW/bible/2625/EST.3.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯帖記 3",
+          "https://www.bible.com/zh-TW/bible/40/EST.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以斯帖記 3，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml",
+          "原文底本"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，斯 3:1–15，亞甲人、行禮及敕令",
+          "https://biblehub.com/commentaries/cambridge/esther/3.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יד，伸手加害（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3027.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עם，族群（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5971.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜創 33:1–7",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.33.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜撒上 15:7–9、32–33",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.15.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 2:21–23",
+          "https://www.bible.com/zh-TW/bible/2625/EST.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Stamp seal，86.11.12，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/321636",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 321636，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321636",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:6",
+          "question": "為甚麼還要多害人？",
+          "phrases": [
+            "在他眼中看來，只對末迪凱一人下手**還不夠**",
+            "哈曼看下手只害末底改一人是**小事**",
+            "他以為只下手對付末底改一人還是**小事**"
+          ],
+          "explanation": "「小事」寫出他眼中一條人命的分量，「還不夠」點出他的下一步。三譯都把這個判斷歸給哈曼。[1][2][3][4]"
+        },
+        {
+          "ref": "3:15",
+          "question": "喝酒的兩個人身邊是誰？",
+          "phrases": [
+            "蘇薩城卻**陷入混亂**",
+            "書珊城堡卻**陷入慌亂**中",
+            "書珊城的居民卻**非常慌亂**"
+          ],
+          "explanation": "原文先寫敕令頒到城堡，末句用「城」與酒桌上的兩人相對。新譯本把城裏的人直接寫出來，沒有說他們都屬於哪一族。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以斯帖記 3",
+      "focus": [
+        "3:6",
+        "3:15"
+      ],
+      "images": [
+        [
+          "esther-1026-321636.jpg",
+          "橢圓印面圖樣有直立的人物，旁邊可以看見星狀紋。",
+          "瑪瑙印章的圖紋｜阿契美尼德時期，約主前六至四世紀",
+          "The Met · 86.11.12 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321636",
+          "留意這個小範圍內能辨認出多少細節。讀第 12 節，想想文書上只須留下一個印記，就可以代表誰。館藏是印章，不能由此推定王的戒指有同樣的圖案。[11][12][13]"
+        ]
+      ],
+      "devotionalLength": 262,
+      "themes": [
+        "群體受害與掌權者的責任"
+      ],
+      "history": [
+        "用印授權"
+      ],
+      "arguments": [
+        "一人到全族"
+      ],
+      "connections": [
+        "創 33",
+        "撒上 15"
+      ],
+      "debates": [
+        "拒拜動機、亞甲人身世"
+      ],
+      "applications": [
+        "校正群體評語"
+      ],
+      "studyFocus": "兩次案件的查證。",
+      "meditation": "握有准入權時。",
+      "faith": "不責怪受害者。",
+      "range": "3"
+    },
+    "11020": {
+      "id": 11020,
+      "book": "以斯帖記",
+      "day": 1027,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וּמִי יוֹדֵעַ",
+          "ûmî yôḏēaʿ",
+          "又有誰知道",
+          "斯 4:14",
+          "疑問詞後接「知道」的分詞。末底改前面說得肯定，到了王后為何得位，他用問句把一個可能交給她考慮。和修的「焉知」仍留着這個問號。[2][4][6]"
+        ],
+        [
+          "וְכַאֲשֶׁר אָבַדְתִּי אָבָדְתִּי",
+          "wəḵaʾăšer ʾāḇaḏtî ʾāḇāḏtî",
+          "我若滅亡就滅亡吧",
+          "斯 4:16",
+          "同一個第一人稱動詞連說兩次，句末音讀略有變化。第 14 節說「你和你父家」必滅亡，用的也是這個動詞。和修以「我若死就死吧」譯她的答覆，標準譯本兩處的「滅亡」讓人聽見她怎樣接過末底改的警告。[1][2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯帖記 4",
+          "https://www.bible.com/zh-TW/bible/312/EST.4.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯帖記 4",
+          "https://www.bible.com/zh-TW/bible/2625/EST.4.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯帖記 4",
+          "https://www.bible.com/zh-TW/bible/40/EST.4.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以斯帖記 4，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml",
+          "原文底本"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，斯 4:1–17，朝門、別處、禁食及末節動詞",
+          "https://biblehub.com/commentaries/cambridge/esther/4.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ידע，知道（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3045.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אבד，滅亡（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/6.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜斯 2:19–23",
+          "https://www.bible.com/zh-TW/bible/2625/EST.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜珥 2:12–17",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Fragment of a Tunic，90.5.858，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/444336",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 444336，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/444336",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "4:14",
+          "question": "末底改怎樣稱呼眼前的日子？",
+          "phrases": [
+            "為了**這樣一個時候**",
+            "為**現今的機會**",
+            "為了**挽救現今的危機**"
+          ],
+          "explanation": "原文說「為了像這樣的時候」。標準譯本保留「時候」，和修讀出她可以有所行動，新譯本把救人的迫切也說進去。試把這個問題和同節開頭的「此時」連起來讀。[1][2][3][4]"
+        },
+        {
+          "ref": "4:17",
+          "question": "末底改接到指示後做甚麼？",
+          "phrases": [
+            "末迪凱就**出去**",
+            "末底改**照**以斯帖一切所吩咐的去做",
+            "末底改**離開了**"
+          ],
+          "explanation": "原文先有離去的動作，再說他照着去做。和修直接交代他聽從了誰。回到第 8 節，這兩個人當時各在甚麼位置？[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以斯帖記 4",
+      "focus": [
+        "4:14",
+        "4:17"
+      ],
+      "images": [
+        [
+          "esther-1027-444336.jpg",
+          "淺色衣料中央有開口，兩旁織着深色長條裝飾，局部有紅色。",
+          "亞麻和羊毛上衣殘片｜埃及，主後七世紀",
+          "The Met · 90.5.858 · Gift of George F. Baker, 1890 · CC0",
+          "https://www.metmuseum.org/art/collection/search/444336",
+          "即使只餘殘片，還能找到衣服開口的位置。想想以斯帖最先送出去的是甚麼。這件衣服的年代遠晚於故事，既非末底改的麻衣，也不能說明進朝門要穿哪種衣服。[10][11][12]"
+        ]
+      ],
+      "devotionalLength": 258,
+      "themes": [
+        "共同承擔"
+      ],
+      "history": [
+        "朝門與內院兩道限制"
+      ],
+      "arguments": [
+        "先傳衣物後傳命令"
+      ],
+      "connections": [
+        "斯 2",
+        "珥 2"
+      ],
+      "debates": [
+        "別處與神眷顧"
+      ],
+      "applications": [
+        "聽當事人請求"
+      ],
+      "studyFocus": "兩次代求互為方向。",
+      "meditation": "體恤出面者。",
+      "faith": "不把有條件的警告變成命令。",
+      "range": "4"
+    },
+    "11021": {
+      "id": 11021,
+      "book": "以斯帖記",
+      "day": 1028,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מַלְכוּת",
+          "malḵûṯ",
+          "王者的服飾",
+          "斯 5:1",
+          "這個名詞常指王權或王位。接在「穿上」後面，省去衣服的名詞，便指王室的衣着。第 4 章末底改剛問她為何得到王后的位分，用的正是這個字。如今她穿着與這位分相稱的衣服走出來了。[2][4][6][9]"
+        ],
+        [
+          "שְׁאֵלָתִי וּבַקָּשָׁתִי",
+          "šəʾēlāṯî ûḇaqqāšāṯî",
+          "我的請求和我的所求",
+          "斯 5:7",
+          "兩個名詞的字尾都指「我的」。王在上一節問的是「你的」。以斯帖把人稱換過來，卻還未把兩個名詞所指的事說出來。第 8 節又聽見這一對詞。[2][4][7][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯帖記 5",
+          "https://www.bible.com/zh-TW/bible/312/EST.5.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯帖記 5",
+          "https://www.bible.com/zh-TW/bible/2625/EST.5.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯帖記 5",
+          "https://www.bible.com/zh-TW/bible/40/EST.5.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以斯帖記 5，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml",
+          "原文底本"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，斯 5:1–14，服飾、答話及木架",
+          "https://biblehub.com/commentaries/cambridge/esther/5.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מלכות，王權和王室衣着（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/4438.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שאלה，請求（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7596.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בקשה，所求（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/1246.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜斯 4:11–16",
+          "https://www.bible.com/zh-TW/bible/2625/EST.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜箴 16:18、32",
+          "https://www.bible.com/zh-TW/bible/2625/PRO.16.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Part of parapet，33.175.1，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/322923",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 322923，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/322923",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "5:1",
+          "question": "甚麼衣服？",
+          "phrases": [
+            "穿上**王后袍**",
+            "穿上**朝服**",
+            "穿上**朝服**"
+          ],
+          "explanation": "標準譯本把穿這件袍子的人的身分點出來，和修、新譯本讓人想到她要到甚麼場合去。原文不能告訴我們衣服的款式。[1][2][3][4][6]"
+        },
+        {
+          "ref": "5:7",
+          "question": "她真的說了「嗯」嗎？",
+          "phrases": [
+            "我所請求的和我所求的**是**",
+            "我所要的、我所求的，**嗯…**",
+            "我所要我所求的**就是**"
+          ],
+          "explanation": "原文兩個名詞後就分節，沒有語氣詞。和修用「嗯…」讓人聽到可能的停頓，另外兩譯把話接到下節去。她臨時改變了主意，還是早有打算？分節本身不能決定。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以斯帖記 5",
+      "focus": [
+        "5:1",
+        "5:7"
+      ],
+      "images": [
+        [
+          "esther-1028-322923.jpg",
+          "深色石灰岩欄板殘片上，多排葉形花紋整齊排列。",
+          "石欄板局部｜阿契美尼德時期，約主前六至五世紀",
+          "The Met · 33.175.1 · Rogers Fund, 1933 · CC0",
+          "https://www.metmuseum.org/art/collection/search/322923",
+          "看這塊建築殘片上重複的紋樣，再讀第 1 節寫到的兩個「對着」，想像一下站在內院能望見甚麼。這塊石頭不能用來復原書珊王宮的視線。[11][12][13]"
+        ]
+      ],
+      "devotionalLength": 264,
+      "themes": [
+        "朋友與憤怒"
+      ],
+      "history": [
+        "內院、宴席、木架"
+      ],
+      "arguments": [
+        "王后延期和哈曼搶先"
+      ],
+      "connections": [
+        "斯 4",
+        "箴 16"
+      ],
+      "debates": [
+        "停頓為譯筆"
+      ],
+      "applications": [
+        "陪友人處理委屈"
+      ],
+      "studyFocus": "出門時已有的歡喜。",
+      "meditation": "忠實的聆聽。",
+      "faith": "不把延期寫成神示策略。",
+      "range": "5"
     }
   },
   "canonical": {
