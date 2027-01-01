@@ -43,7 +43,7 @@ for(const v of vols.slice(11,16)){
  assert(got(bookId(v.name)))
  act(v.slug);assert.equal(lib,v.lib)
 }
-assert(deep(all[635])&&deep(all[744])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&deep(all[929])&&deep(all[962])&&deep(all[1012])&&!deep(all[1095]))
+assert(deep(all[635])&&deep(all[744])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&deep(all[929])&&deep(all[962])&&deep(all[1012])&&(deep(all[1095])&&!deep(all[finalPsalms.items.at(-1).day])))
 assert(validate(JSON.parse(JSON.stringify(state))).prizes.includes(166))
 assert(itinerary().includes('Day 552–646'))
 offline()

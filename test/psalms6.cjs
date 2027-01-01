@@ -67,7 +67,7 @@ for(const [i,d] of c.schedule.entries()){
  assert(dev.includes('我們')&&dev.length>=250&&dev.length<=350)
 }
 assert.deepEqual(bookLists[29].map(l=>l.day),[666,667,668,669,670,671,672,673,674,675])
-assert.equal(psalmItems.length,59+rows.length)
+assert.equal(psalmItems.length,59+rows.length+packs[51].length)
 for(const id of [10861,10862]){
  location.hash='#read-'+id;routing(true);assert.equal(selected,30861)
 }

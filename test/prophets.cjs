@@ -6,15 +6,15 @@ const ctx=vm.createContext({document:node,window:node,location,history:{pushStat
  localStorage:{getItem(){return '{"positions":{"1":550,"10029":2000}}'},setItem(k,v){this.raw=v}},
  innerHeight:800,scrollY:1000,scrollTo(x,y){ctx.scrollY=y},requestAnimationFrame:fn=>fn(),
  sessionStorage:{getItem(){return JSON.stringify({hash:location.hash,y:890,open:[2]})},removeItem(){}},
- console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum','chronicles2','zephaniah','habakkuk','jeremiah','psalms6','lamentations','obadiah','ezekiel','daniel','ezra','haggai','zechariah','esther','nehemiah','joel','malachi','between','luke'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
+ console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum','chronicles2','zephaniah','habakkuk','jeremiah','psalms6','lamentations','obadiah','ezekiel','daniel','ezra','haggai','zechariah','esther','nehemiah','joel','malachi','between','luke','psalms7'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
 const batch=all.slice(541,744)
 assert.equal(batch.length,203)
 const tail=src.filter(l=>l.day>=766&&l.day<=779)
-assert.equal(src.length,744+tail.length+src.filter(l=>l.book==="以賽亞書").length+src.filter(l=>l.book==="彌迦書").length+src.filter(l=>l.book==="那鴻書").length+src.filter(l=>l.book==="歷代志下").length+src.filter(l=>l.book==="西番雅書").length+src.filter(l=>l.book==="哈巴谷書").length+src.filter(l=>l.studyFile==="jeremiah").length+src.filter(l=>l.studyFile==="psalms6").length+src.filter(l=>l.studyFile==="lamentations").length+src.filter(l=>l.studyFile==="obadiah").length+src.filter(l=>l.studyFile==="ezekiel").length+src.filter(l=>l.studyFile==="daniel").length+src.filter(l=>l.studyFile==="ezra").length+src.filter(l=>l.studyFile==="haggai").length+src.filter(l=>l.studyFile==="zechariah").length+src.filter(l=>l.studyFile==="esther").length+src.filter(l=>l.studyFile==="nehemiah").length+src.filter(l=>l.studyFile==="joel").length+src.filter(l=>l.studyFile==="malachi").length+src.filter(l=>l.studyFile==="between").length+src.filter(l=>l.studyFile==="luke").length)
-assert(deep(all[764])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&deep(all[929])&&deep(all[962])&&deep(all[1012])&&!deep(all[1095]))
+assert.equal(src.length,744+tail.length+src.filter(l=>l.book==="以賽亞書").length+src.filter(l=>l.book==="彌迦書").length+src.filter(l=>l.book==="那鴻書").length+src.filter(l=>l.book==="歷代志下").length+src.filter(l=>l.book==="西番雅書").length+src.filter(l=>l.book==="哈巴谷書").length+src.filter(l=>l.studyFile==="jeremiah").length+src.filter(l=>(l.studyFile==="psalms6"||l.studyFile==="psalms7")).length+src.filter(l=>l.studyFile==="lamentations").length+src.filter(l=>l.studyFile==="obadiah").length+src.filter(l=>l.studyFile==="ezekiel").length+src.filter(l=>l.studyFile==="daniel").length+src.filter(l=>l.studyFile==="ezra").length+src.filter(l=>l.studyFile==="haggai").length+src.filter(l=>l.studyFile==="zechariah").length+src.filter(l=>l.studyFile==="esther").length+src.filter(l=>l.studyFile==="nehemiah").length+src.filter(l=>l.studyFile==="joel").length+src.filter(l=>l.studyFile==="malachi").length+src.filter(l=>l.studyFile==="between").length+src.filter(l=>l.studyFile==="luke").length)
+assert(deep(all[764])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&deep(all[929])&&deep(all[962])&&deep(all[1012])&&(deep(all[1095])&&!deep(all[finalPsalms.items.at(-1).day])))
 for(const [i,l] of tail.entries()){
  assert.equal(l.day,766+i)
  assert.equal(l.id,10751+i)
@@ -26,7 +26,7 @@ for(const [i,l] of tail.entries()){
  assert(l.words.length===2&&l.questions.length===2&&l.compareGroups.length>=3)
 }
 assert.equal(new Set(src.filter(l=>l.book==='列王紀下'&&l.day!==695).map(l=>l.image[4])).size,17+tail.length)
-assert.equal(bookFiles.length,51)
+assert.equal(bookFiles.length,52)
 assert.equal(bookLists.length,bookFiles.length)
 for(const [i,[file]] of bookFiles.entries()){
  const group=bookLists[i].map(d=>lesson(d.id))
@@ -72,10 +72,10 @@ for(const d of all.slice(365,646))state.done[d.id]=today
 unlock()
 assert(got(191)&&!got(118))
 assert(validate(JSON.parse(JSON.stringify(state))).prizes.includes(191))
-assert(deep(all[743])&&deep(all[744])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&deep(all[929])&&deep(all[962])&&deep(all[1012])&&!deep(all[1095]))
+assert(deep(all[743])&&deep(all[744])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&deep(all[929])&&deep(all[962])&&deep(all[1012])&&(deep(all[1095])&&!deep(all[finalPsalms.items.at(-1).day])))
 assert(itinerary().includes('Day 647–744'))
 offline()
-console.log('PASS: 203 articles, 95 distinct collections, 51 reading packs, second year completion and unaltered book stamps')
+console.log('PASS: 203 articles, 95 distinct collections, 52 reading packs, second year completion and unaltered book stamps')
 `,ctx)
 
 // Offline coverage is a technical check, separate from the editorial reading log.
