@@ -2601,7 +2601,7 @@ function stagedFiles(v){
  }
  return [...new Set(files)]
 }
-const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6,11).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json'],...vols.slice(11,21).map(v=>['study/'+v.slug+'.json']),['study/psalms5.json'],...vols.slice(21,28).map(stagedFiles),stagedFiles(zionPsalms),...vols.slice(28).map(stagedFiles)]
+const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6,11).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json'],...vols.slice(11,21).map(v=>v.code==='2KI'?stagedFiles(v):['study/'+v.slug+'.json']),['study/psalms5.json'],...vols.slice(21,28).map(stagedFiles),stagedFiles(zionPsalms),...vols.slice(28).map(stagedFiles)]
 const bookLists=[items,markItems,jamesItems,psalmItems.slice(0,8),psalmItems.slice(8,15),...vols.slice(0,6).map(v=>v.code==='LEV'?v.items.slice(0,17):v.items),vols[2].items.slice(17),psalmItems.slice(15,27),...vols.slice(6,11).map(v=>v.items),psalmItems.slice(27,49),...vols.slice(11,21).map(v=>v.items),psalmItems.slice(49,59),...vols.slice(21,28).map(v=>v.items),zionPsalms.items,...vols.slice(28).map(v=>v.items)]
 // Pinned copies from the previous release stored a full introduction inside
 // the first reading. Split it when offline, using the same keys as fresh packs.
