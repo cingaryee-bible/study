@@ -291894,6 +291894,687 @@
       "meditation": "王在哪裏掌權。",
       "faith": "基督代求與審判不容私用。",
       "range": "110"
+    },
+    "11066": {
+      "id": 11066,
+      "book": "詩篇",
+      "day": 1066,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "צִדְקָתוֹ",
+          "ṣiḏqāṯô",
+          "他的公義",
+          "詩 111:3，112:3、9",
+          "名詞的詞尾都指「他的」。前兩處前面還有一個「和」。詩 111 把這詞放在神偉大的作為旁邊，詩 112 先說這人家裏的財富，後來再以他怎樣待窮人交代他的公義。[4][5][7][8]"
+        ],
+        [
+          "חוֹנֵן",
+          "ḥônēn",
+          "施恩的",
+          "詩 112:5",
+          "這個主動分詞形容一個人的為人。上一行說「有恩惠」，用了同根的形容詞，這裏接着用兩個分詞把行動寫出來，施恩，並且借給人。[4][7][9][10]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 111",
+          "https://www.bible.com/zh-TW/bible/312/PSA.111.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 111",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.111.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 111",
+          "https://www.bible.com/zh-TW/bible/40/PSA.111.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 111–112，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 111–112，成對的字母詩與恩待窮人",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 111，引言及 3–10 節，二十二行的排列",
+          "https://biblehub.com/commentaries/cambridge/psalms/111.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 112，3–9 節，光、恩惠和義行",
+          "https://biblehub.com/commentaries/cambridge/psalms/112.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צדקה，公義（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6666.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חנן，施恩（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/2603.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 112",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.112.RCUV",
+          "經文對讀"
+        ],
+        [
+          "中文標準譯本｜詩篇 112",
+          "https://www.bible.com/zh-TW/bible/312/PSA.112.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 112",
+          "https://www.bible.com/zh-TW/bible/40/PSA.112.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜出 34:5–7",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.34.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜林後 9:6–11",
+          "https://www.bible.com/zh-TW/bible/2625/2CO.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Writing board，28.9.4，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/544319",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544319，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544319",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "111:10",
+          "question": "有見識的人做了甚麼？",
+          "phrases": [
+            "所有**遵行這些**的",
+            "凡**遵行他命令**的",
+            "凡是**這樣行**的"
+          ],
+          "explanation": "原文在「行」後有指向複數的詞尾。標準譯本和新譯本讓讀者回頭找它所指的事，和修明說命令，讀來正好接到詩 112:1 的喜愛命令。[1][2][3][4][10]"
+        },
+        {
+          "ref": "112:3",
+          "question": "第六行的「公義」還在嗎？",
+          "phrases": [
+            "他的**公義**將存留到永遠",
+            "他的**義行**存到永遠",
+            "他的**仁義**存到永遠"
+          ],
+          "explanation": "和修由詩 111 的「公義」改作「義行」，新譯本改作「仁義」，標準譯本保留「公義」。讀到第 9 節，三譯各自沿用這裏的選字。[1][2][3][4][10][11][12]"
+        }
+      ],
+      "passage": "詩篇 111–112",
+      "focus": [
+        "111:10",
+        "112:3"
+      ],
+      "images": [
+        [
+          "psalms-1066-544319.jpg",
+          "長方形書寫板上有一列列深色字跡，部分位置另有紅色筆畫。",
+          "書寫板｜埃及中王國，約主前 1981–1802 年，木、灰泥、顏料",
+          "The Met · 28.9.4 · Gift of Edward S. Harkness, 1928 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544319",
+          "試看一個字在一行的甚麼位置，會怎樣幫助人找到它。這塊板寫的並非希伯來文，只借它練習留意字句排列。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 250,
+      "themes": [
+        "敬畏",
+        "公義",
+        "施予"
+      ],
+      "history": [
+        "字母詩與群體互助"
+      ],
+      "arguments": [
+        "同位行文及同詞換位"
+      ],
+      "connections": [
+        "出 34",
+        "林後 9"
+      ],
+      "debates": [
+        "112:4 所指、義與福"
+      ],
+      "applications": [
+        "把可用之物轉贈"
+      ],
+      "studyFocus": "第六行和第十八行。",
+      "meditation": "記念和倚靠。",
+      "faith": "不把家財看成敬虔憑據。",
+      "range": "111、112"
+    },
+    "11067": {
+      "id": 11067,
+      "book": "詩篇",
+      "day": 1067,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הַמַּשְׁפִּילִי לִרְאוֹת",
+          "hammašpîlî lirʾôṯ",
+          "那俯身觀看的",
+          "詩 113:6",
+          "分詞說到低下來，後面跟着不定詞「看」。上一節也是同樣的句法，先說高，再說坐。這兩行讓我們一面留意祂坐在哪裏，一面跟着祂的目光走。[1][4][5][7]"
+        ],
+        [
+          "לְהוֹשִׁיבִי",
+          "ləhôšîḇî",
+          "為要使人坐下",
+          "詩 113:8",
+          "這個不定詞用了使役式。第 5 節是祂坐，第 8 節是祂使人坐下，第 9 節再換成使役分詞，說祂使人安居。原文同一個動詞可以指坐，也可以指住，三譯都按地點換了說法。[1][2][3][4][8]"
+        ],
+        [
+          "יָרִים",
+          "yārîm",
+          "祂抬高",
+          "詩 113:7",
+          "這是使役式。第 4 節說上主高過萬國，用的正是同一字根。現在這個「高」有了受詞，原來那位在高處的神願意把貧窮人也抬到高處。[4][5][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 113",
+          "https://www.bible.com/zh-TW/bible/312/PSA.113.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 113",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.113.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 113",
+          "https://www.bible.com/zh-TW/bible/40/PSA.113.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 113，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 113，居高俯察與抬舉貧窮人的動詞",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 113，引言與 5–9 節，兩種抬舉及哈拿的歌",
+          "https://biblehub.com/commentaries/cambridge/psalms/113.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שפל，低下（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8213.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ישב，坐、居住（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3427.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，רום，高、抬高（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7311.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜撒上 2:4–8",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜撒上 1:4–8",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路 1:51–53",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Group of two women and a child，22.2.35，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/544225",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544225，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544225",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "113:6",
+          "question": "怎樣描寫上主觀看的動作？",
+          "phrases": [
+            "他**俯身**觀看",
+            "**自己謙卑**，觀看",
+            "他**俯首**垂顧"
+          ],
+          "explanation": "標準譯本和新譯本讓人看見一個俯身的姿態。和修的「自己謙卑」放在「坐在至高之處」之後，讓我們體會祂肯低下來的可貴。[1][2][3][4][7]"
+        },
+        {
+          "ref": "113:9",
+          "question": "婦人怎樣得着快樂？",
+          "phrases": [
+            "成為**有兒女的快樂母親**",
+            "成為**快樂的母親，兒女成羣**",
+            "成了**有許多兒女的快樂母親**"
+          ],
+          "explanation": "和修與新譯本強調兒女眾多。原句說的是「兒女」的複數，沒有數字，標準譯本讓人先看見這位母親的歡喜。[1][2][3][4]"
+        }
+      ],
+      "passage": "詩篇 113",
+      "focus": [
+        "113:6",
+        "113:9"
+      ],
+      "images": [
+        [
+          "psalms-1067-544225.jpg",
+          "石雕裏兩名女子一前一後，其中一人抱着孩子，另一人向前伸手。",
+          "兩名女子和孩子｜埃及，約主前 1981–1500 年，彩繪石灰岩",
+          "The Met · 22.2.35 · Rogers Fund, 1922 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544225",
+          "看看人物靠得多近，身體各向着誰。這件石雕只幫助想像身旁有人的情景，無法據此推斷兩人身世，或認定其中一位是詩中的母親。[13][14][15]"
+        ]
+      ],
+      "devotionalLength": 261,
+      "themes": [
+        "至高",
+        "俯察",
+        "抬舉"
+      ],
+      "history": [
+        "家中地位與貴族同坐"
+      ],
+      "arguments": [
+        "讚美、誰像、兩幅圖"
+      ],
+      "connections": [
+        "撒上 1–2",
+        "路 1"
+      ],
+      "debates": [
+        "天上地下接問句或觀看"
+      ],
+      "applications": [
+        "讓人加入座位"
+      ],
+      "studyFocus": "哈拿的兩幅畫換了次序。",
+      "meditation": "同坐之人改變。",
+      "faith": "為未能生育者留下空間。",
+      "range": "113"
+    },
+    "11068": {
+      "id": 11068,
+      "book": "詩篇",
+      "day": 1068,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "עֹשֵׂיהֶם",
+          "ʿōśêhem",
+          "造它們的人",
+          "詩 115:8",
+          "這是複數主動分詞，末尾的「它們」指金銀偶像。第 3 節說上主照心意「行」，第 15 節說祂「創造」天地，又用這個動詞。讀整段時，可以留意誰能造出甚麼。[2][4][7]"
+        ],
+        [
+          "בְּטַח",
+          "bəṭaḥ",
+          "你要倚靠",
+          "詩 115:9",
+          "這個命令是單數，整個以色列好像一個人。第 10、11 節向亞倫家和敬畏上主的人說，都改用複數。每一次都請人把信任放在同一位主身上。[4][5][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 115",
+          "https://www.bible.com/zh-TW/bible/312/PSA.115.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 115",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.115.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 115",
+          "https://www.bible.com/zh-TW/bible/40/PSA.115.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 115，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 115，首尾的我們、三組呼籲、不能讚美的危險",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 115，1–3、8–13、16–18 節，回應和敬拜的人",
+          "https://biblehub.com/commentaries/cambridge/psalms/115.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עשה，作、造（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/6213.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בטח，倚靠（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/982.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 44:14–17",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.44.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 146:3–6",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.146.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model of a Granary with Scribes，20.3.11，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/545281",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 545281，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/545281",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "115:9",
+          "question": "誰的盾牌？",
+          "phrases": [
+            "他是**他們的**幫助、他們的盾牌",
+            "他是**人的**幫助和盾牌",
+            "他是**你們的**幫助、你們的盾牌"
+          ],
+          "explanation": "和修用較廣的說法，新譯本讓同一群人接着聽，註明原文作「他們」。標準譯本保留第三人稱，聽起來很像另一群人加入應答，但未必能據此還原當日的唱法。[1][2][3][4][6]"
+        },
+        {
+          "ref": "115:17",
+          "question": "死亡叫人想起哪一種聲音？",
+          "phrases": [
+            "下到**寂靜之地**",
+            "下到**寂靜**中",
+            "下到**陰間**"
+          ],
+          "explanation": "新譯本把「寂靜」所指的地方說出來。和修和標準譯本留下聽覺上的印象，下一句活人的歌聲便顯得特別響亮。[1][2][3][6]"
+        }
+      ],
+      "passage": "詩篇 115",
+      "focus": [
+        "115:9",
+        "115:17"
+      ],
+      "images": [
+        [
+          "psalms-1068-545281.jpg",
+          "微型穀倉分成兩部分，有人背負穀袋，有人坐着，手放在書寫板旁。",
+          "穀倉與書吏模型｜埃及梅克特雷墓，約主前 1981–1975 年",
+          "The Met · 20.3.11 · Rogers Fund and Edward S. Harkness Gift, 1920 · CC0",
+          "https://www.metmuseum.org/art/collection/search/545281",
+          "造模型的人把搬運和記錄的動作做得很仔細。模型裏的手卻不會真的寫字。這是墓中出土的穀倉模型，與詩中受人倚靠的金銀神像用途不同，只借它觀察人的手能做甚麼。[11][12][13]"
+        ]
+      ],
+      "devotionalLength": 253,
+      "themes": [
+        "倚靠",
+        "稱頌",
+        "賜福"
+      ],
+      "history": [
+        "工藝與群體唱答"
+      ],
+      "arguments": [
+        "首尾的人稱及三次呼喚"
+      ],
+      "connections": [
+        "賽 44",
+        "詩 146"
+      ],
+      "debates": [
+        "敬畏者範圍、唱法"
+      ],
+      "applications": [
+        "收下稱讚再數算幫助"
+      ],
+      "studyFocus": "福與稱頌的方向。",
+      "meditation": "神的行動與無論大小。",
+      "faith": "不將詩中寂靜當完整死後論。",
+      "range": "115"
+    },
+    "11069": {
+      "id": 11069,
+      "book": "詩篇",
+      "day": 1069,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אֶקְרָא",
+          "ʾeqrāʾ",
+          "我呼求",
+          "詩 116:4、13、17",
+          "三次都是第一人稱未完成式，連前面的「耶和華的名」也一樣。回憶危難時，和修譯「求告」，舉杯時譯「稱揚」，獻祭時又作「求告」。新譯本後兩次都譯「稱揚」，標準譯本三次都用「呼求」。若只聽見兩種不同的事，便容易錯過詩人怎樣實踐第 2 節「我一生要求告他」的心願。[1][2][3][4][8]"
+        ],
+        [
+          "יָקָר",
+          "yāqār",
+          "珍貴的",
+          "詩 116:15",
+          "這個形容詞放在句首，有價值高、代價重的意思。說聖民的死這樣貴重，可以理解為主絕不輕看他們的死。不要把這句讀成主喜愛人死亡。[2][5][6][9]"
+        ],
+        [
+          "אֱמֶת",
+          "ʾĕmeṯ",
+          "信實",
+          "詩 117:2",
+          "這個名詞連着耶和華的名，後面只說「直到永遠」。中文加上「存」或「長存」，讓我們聽見今日經歷的慈愛，往後仍然可靠。[4][7][10][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 116",
+          "https://www.bible.com/zh-TW/bible/312/PSA.116.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 116",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.116.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 116",
+          "https://www.bible.com/zh-TW/bible/40/PSA.116.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 116–117，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 116–117，求告、舉杯、解開捆索和邀請萬國",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 116，3–9、12–19 節，瀕死、杯和還願",
+          "https://biblehub.com/commentaries/cambridge/psalms/116.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 117，第 1、2 節，萬國和我們",
+          "https://biblehub.com/commentaries/cambridge/psalms/117.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，קרא，呼求、宣告（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7121.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יקר，珍貴、代價高（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3368.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אמת，信實（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/571.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 117",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.117.RCUV",
+          "經文對讀"
+        ],
+        [
+          "中文標準譯本｜詩篇 117",
+          "https://www.bible.com/zh-TW/bible/312/PSA.117.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 117",
+          "https://www.bible.com/zh-TW/bible/40/PSA.117.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩 107:17–22",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.107.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜羅 15:7–12",
+          "https://www.bible.com/zh-TW/bible/2625/ROM.15.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Terracotta kylix (drinking cup)，74.51.1373，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/240950",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 240950，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/240950",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "116:7",
+          "question": "詩人請自己的心回到哪裏？",
+          "phrases": [
+            "當歸回**你的歇息之處**",
+            "你要復歸**安寧**",
+            "你要回復**安寧**"
+          ],
+          "explanation": "和修和新譯本讓人聽到驚惶過後的平靜。標準譯本把安歇寫成可以歸回的地方，保留原詞末尾「你的」，像是說那是心可以回去的家。[1][2][3][4]"
+        },
+        {
+          "ref": "117:2",
+          "question": "慈愛臨到誰？",
+          "phrases": [
+            "他的慈愛**對我們**何等大",
+            "他**向我們**大施慈愛",
+            "他**向我們**所施的慈愛極大"
+          ],
+          "explanation": "三譯都留下「我們」。邀請別人一同讚美時，詩人先說出自己這群人有甚麼可以感謝上主。[4][7][11][12][13]"
+        }
+      ],
+      "passage": "詩篇 116–117",
+      "focus": [
+        "116:7",
+        "117:2"
+      ],
+      "images": [
+        [
+          "psalms-1069-240950.jpg",
+          "淺身陶杯有短足，兩個彎起的杯耳向左右伸出，沿口有深色繪紋。",
+          "雙耳陶飲杯｜東希臘，主前六世紀中葉",
+          "The Met · 74.51.1373 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0",
+          "https://www.metmuseum.org/art/collection/search/240950",
+          "想像雙手捧着杯耳，慢慢把杯舉起。這件器物供觀察舉杯的動作，詩沒有交代那隻杯的材料和形狀，更沒有說是希臘飲杯。[16][17][18]"
+        ]
+      ],
+      "devotionalLength": 262,
+      "themes": [
+        "愛主",
+        "呼求",
+        "感謝"
+      ],
+      "history": [
+        "還願、感謝祭與杯"
+      ],
+      "arguments": [
+        "從一人向主到萬國回應"
+      ],
+      "connections": [
+        "詩 107",
+        "羅 15"
+      ],
+      "debates": [
+        "珍貴之義、杯用法"
+      ],
+      "applications": [
+        "重提一次已蒙垂聽的祈求"
+      ],
+      "studyFocus": "呼求就是報答的一部分。",
+      "meditation": "安歇和說出為何愛主。",
+      "faith": "不把死亡說成主的喜好。",
+      "range": "116、117"
     }
   },
   "canonical": {
