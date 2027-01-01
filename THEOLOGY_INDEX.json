@@ -287348,6 +287348,195 @@
       "meditation": "兩誓與夜間眾僕。",
       "faith": "貧窮人也是城中蒙福的人。",
       "range": "132、133、134"
+    },
+    "11037": {
+      "id": 11037,
+      "book": "尼希米記",
+      "day": 1039,
+      "kind": "書卷導論",
+      "revision": 2,
+      "words": [
+        [
+          "וָאֶשְׁאָלֵם",
+          "wāʾešʾālēm",
+          "我就問他們",
+          "尼 1:2",
+          "「我」和「他們」都在這個動詞裏。後面才接着說所問的事，先問人，再問城。把第 3 節也分成兩半來讀，看看來人有沒有漏答哪一部分。[2][4][19]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 1",
+          "https://www.bible.com/zh-TW/bible/312/NEH.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 1",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 1",
+          "https://www.bible.com/zh-TW/bible/40/NEH.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼 1:1–3、3:33、10:1",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 1:1–3，抄本銜接、書首和年代",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/1.htm",
+          "研經註釋"
+        ],
+        [
+          "ESV Global Study Bible｜Introduction to Nehemiah，日期、處境與主題",
+          "https://www.esv.org/resources/esv-global-study-bible/introduction-to-nehemiah/",
+          "研究資料"
+        ],
+        [
+          "USCCB｜Nehemiah，成書、結構與處境",
+          "https://bible.usccb.org/bible/nehemiah/0",
+          "研究資料"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נְחֶמְיָה，名字（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5166.htm",
+          "原文詞典"
+        ],
+        [
+          "USCCB｜Ezra，兩書流傳和年代問題",
+          "https://bible.usccb.org/bible/ezra/0",
+          "研究資料"
+        ],
+        [
+          "和合本修訂版・神版｜詩 134:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.134.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 3:12–15",
+          "https://www.bible.com/zh-TW/bible/2625/EST.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 8:1–10",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 9:5–38",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "《巴比倫他勒目》Bava Batra 15a，記錄的傳統",
+          "https://www.sefaria.org/Bava_Batra.15a",
+          "研究資料"
+        ],
+        [
+          "和合本修訂版・神版｜尼 13:6–31",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.13.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 8:24–36",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 2:1–20",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 4:1–6",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שאל，問（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7592.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דבר，話、事情（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/1697.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 122:6–9",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.122.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Manuscript Leaf with Opening of The Book of Nehemias, from a Bible，1998.538.1，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/469985",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 469985，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/469985",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:1",
+          "question": "第一行怎樣介紹尼希米留下的記錄？",
+          "phrases": [
+            "尼希米的**話語**",
+            "尼希米的**言語**如下",
+            "尼希米的**言行錄**"
+          ],
+          "explanation": "希伯來文這個複數名詞能指話，也能指所發生的事。新譯本讓讀者一開始就想到所言所行。和修和標準譯本先請人聽這個人說話。[1][2][3][4][5][20]"
+        }
+      ],
+      "passage": "尼希米記導論",
+      "focus": [
+        "1:1"
+      ],
+      "images": [
+        [
+          "nehemiah-1039-469985.jpg",
+          "雙欄文字的一頁抄本，右欄上方大字母中嵌有色彩明亮的小幅人物畫。",
+          "法國《聖經》抄本，《尼希米記》開篇｜約 1280 至 1300 年",
+          "The Met · 1998.538.1 · Gift of Mr. and Mrs. William D. Wixom, 1998 · CC0",
+          "https://www.metmuseum.org/art/collection/search/469985",
+          "先看右欄這幅小畫，它讓讀者在密密的文字中找到新的一卷。館方辨認出畫中有王和尼希米。這是中世紀讀者想像的場面，明天讀他們對話時，再留意經文實際寫了哪些動作。[22][23][24]"
+        ]
+      ],
+      "devotionalLength": 263,
+      "themes": [
+        "神記念誰"
+      ],
+      "history": [
+        "波斯猶大省與書珊"
+      ],
+      "arguments": [
+        "人與城的兩個問題"
+      ],
+      "connections": [
+        "詩 134",
+        "斯 3",
+        "詩 122"
+      ],
+      "debates": [
+        "第一人稱材料、王年與成書年代"
+      ],
+      "applications": [
+        "記下遠方一人"
+      ],
+      "studyFocus": "名單與人名的閱讀入口。",
+      "meditation": "開卷關心。",
+      "faith": "保留作者與編者的區分。",
+      "range": "全卷"
     }
   },
   "canonical": {
