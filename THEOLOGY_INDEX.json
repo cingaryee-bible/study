@@ -289911,6 +289911,318 @@
       "meditation": "說清楚實情",
       "faith": "禁食不保證結果",
       "range": "2:1–17"
+    },
+    "11054": {
+      "id": 11054,
+      "book": "約珥書",
+      "day": 1055,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְשִׁלַּמְתִּי לָכֶם",
+          "wəšillamtî lāḵem",
+          "我要償還給你們",
+          "珥 2:25",
+          "說話的是神，領受的是「你們」。原文接着把那些年當作償還的對象，像是蝗蟲把年月也吃掉了。下文讓人看見補還的樣子，是他們又可以吃飽。[1][2][4][7]"
+        ],
+        [
+          "אֶשְׁפּוֹךְ אֶת־רוּחִי",
+          "ʾešpôḵ ʾeṯ-rûḥî",
+          "我要傾倒我的靈",
+          "珥 2:28",
+          "動詞帶着把液體倒出來的畫面。第 29 節說到僕人和婢女，又完整說一次誰要把甚麼賜下。查希伯來聖經，這兩節在 3:1–2。[2][4][5][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/312/JOL.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.2.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜約珥書 2",
+          "https://www.bible.com/zh-TW/bible/40/JOL.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 珥 2，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml",
+          "原文底本"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Joel 2，18–32 節，雨、收成、澆灌與求告",
+          "https://biblehub.com/commentaries/cambridge/joel/2.htm",
+          "研經註釋"
+        ],
+        [
+          "Irv Busenitz｜Joel，The Gospel Coalition Bible Commentary，2:18–32，復興及彼得的引用",
+          "https://www.thegospelcoalition.org/commentary/joel/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁלם，償還（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7999.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁפך，傾倒（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8210.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜珥 1:2–4、10、18–20，缺乏的人與走獸",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜徒 2:5–21、32–39，彼得向眾人解說",
+          "https://www.bible.com/zh-TW/bible/2625/ACT.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜民 11:24–29，摩西的盼望",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.11.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Bowl of Figs，27.3.415，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/548795",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 548795，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/548795",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:23",
+          "question": "為甚麼要說這場雨？",
+          "phrases": [
+            "為**公義**的緣故賜給了你們秋雨",
+            "賞賜你們**合宜**的秋雨",
+            "賜給了你們**合時**的秋雨"
+          ],
+          "explanation": "標準譯本留下公義這一層意思。和修和新譯本想到雨水按時而來。前半句另可讀作「公義的教師」，但下半句又有秋雨和春雨，這裏按整段農事來讀較順。[1][2][3][4][5][6]"
+        },
+        {
+          "ref": "2:25",
+          "question": "蝗蟲吃掉了甚麼？",
+          "phrases": [
+            "它們所吃盡的**年份**",
+            "那些**年間所吃的**",
+            "在那些**年間吃盡的**"
+          ],
+          "explanation": "和修、新譯本讓人想到失去的收成。標準譯本照原文把「年份」放到被吃的位置。農夫等了一整年的時間，也在損失之內。[1][2][3][4]"
+        }
+      ],
+      "passage": "約珥書 2:18–32",
+      "focus": [
+        "2:23",
+        "2:25"
+      ],
+      "images": [
+        [
+          "joel-1055-548795.jpg",
+          "淺褐色陶碗中央放了幾顆已經乾縮的無花果。",
+          "一碗無花果｜埃及，約主前 1473–1458 年",
+          "The Met · 27.3.415 · Rogers Fund, 1927 · CC0",
+          "https://www.metmuseum.org/art/collection/search/548795",
+          "想起第一章受損的果樹，再讀第 22 節，這次誰先聽到果樹可以結果的好消息？這一碗無花果只作觀察果實之用。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 258,
+      "themes": [
+        "土地、百姓與靈"
+      ],
+      "history": [
+        "秋雨和春雨"
+      ],
+      "arguments": [
+        "從供應到同在"
+      ],
+      "connections": [
+        "民 11",
+        "徒 2"
+      ],
+      "debates": [
+        "教師或秋雨"
+      ],
+      "applications": [
+        "聽另一代分享"
+      ],
+      "studyFocus": "凡有血肉到凡求告／五旬節引文",
+      "meditation": "讓孩子說完",
+      "faith": "不把補還變成個人的時限承諾",
+      "range": "2:18–32"
+    },
+    "11055": {
+      "id": 11055,
+      "book": "約珥書",
+      "day": 1056,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְנִשְׁפַּטְתִּי עִמָּם",
+          "wənišpaṭtî ʿimmām",
+          "我要與他們爭訟",
+          "珥 3:2",
+          "這個動詞配上「與他們」，有雙方對簿的意味。神為祂的百姓向列國提出控訴。到了第 12 節，祂又說要坐下審判列國。希伯來聖經把本章編為第四章。[2][4][5][7]"
+        ],
+        [
+          "וְנִקֵּיתִי דָּמָם",
+          "wəniqqêṯî dāmām",
+          "我要洗清他們的血",
+          "珥 3:21",
+          "「他們的血」緊接在動詞後面。這個動詞可指免除罪責，也可指宣告無罪。若接上第 19 節，還有一種讀法，是神要為被殺的人昭雪，顯明他們流的是無辜的血。[2][4][5][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜約珥書 3",
+          "https://www.bible.com/zh-TW/bible/312/JOL.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜約珥書 3",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.3.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜約珥書 3",
+          "https://www.bible.com/zh-TW/bible/40/JOL.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 珥 3，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml",
+          "原文底本"
+        ],
+        [
+          "S. R. Driver｜Cambridge Bible for Schools and Colleges，Joel 3，2–3、9–16、19–21 節，谷名、斷案與血債",
+          "https://biblehub.com/commentaries/cambridge/joel/3.htm",
+          "研經註釋"
+        ],
+        [
+          "Irv Busenitz｜Joel，The Gospel Coalition Bible Commentary，3:1–21，列國的罪與錫安的保障",
+          "https://www.thegospelcoalition.org/commentary/joel/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁפט，審判、爭訟（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8199.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נקה，免罪、宣告無罪（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5352.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜珥 2:17、24，產業和滿溢的酒池",
+          "https://www.bible.com/zh-TW/bible/2625/JOL.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 2:2–4，列國與農具",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜摩 1:2、6–10，從錫安發聲與被擄者",
+          "https://www.bible.com/zh-TW/bible/2625/AMO.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Sickle，1977.234.23，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/326254",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 326254，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/326254",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:14",
+          "question": "誰需要作決定？",
+          "phrases": [
+            "有許許多多的人群在『**判決谷**』",
+            "在**斷定谷**有許多許多的人",
+            "無數的人群齊集在**判決谷**"
+          ],
+          "explanation": "單看「斷定」，容易想到人要作出選擇。「判決」叫人想起第 12 節那位已經坐下的審判者。站在谷中的列國要聽祂的裁決。[1][2][3][5][6]"
+        },
+        {
+          "ref": "3:21",
+          "question": "為甚麼一個譯本說免除，另兩個說追討？",
+          "phrases": [
+            "我必**追討**我尚未追討的殺人流血的罪",
+            "我要**免除**流人血的罪",
+            "現在我要**追討**我還未有追討的流人血的罪"
+          ],
+          "explanation": "和修正文從除罪來讀，旁註列出七十士譯本的「報復」。另兩譯突出追討。這裏牽涉底本讀法及怎樣理解「他們的血」，不能只把兩個動詞當作同義詞。[1][2][3][4][5][8]"
+        }
+      ],
+      "passage": "約珥書 3",
+      "focus": [
+        "3:14",
+        "3:21"
+      ],
+      "images": [
+        [
+          "joel-1056-326254.jpg",
+          "深色的鐵鐮刀向一側彎曲，表面粗糙。",
+          "以東鐵鐮刀｜主前第一千年",
+          "The Met · 1977.234.23 · Purchase, H. Dunscombe Colt Gift, 1977 · CC0",
+          "https://www.metmuseum.org/art/collection/search/326254",
+          "和修第 10 和第 13 節都說鐮刀，原文卻分別用修枝工具和收割工具的名稱。這件實物幫助想像收割動作，並非曾被打成兵器的證據。[4][5][12][13][14]"
+        ]
+      ],
+      "devotionalLength": 253,
+      "themes": [
+        "為受害者申訴"
+      ],
+      "history": [
+        "跨地販賣人口"
+      ],
+      "arguments": [
+        "備戰者與審判官"
+      ],
+      "connections": [
+        "賽 2",
+        "摩 1"
+      ],
+      "debates": [
+        "血債免除、追討、昭雪"
+      ],
+      "applications": [
+        "為失散孩子禱告"
+      ],
+      "studyFocus": "吼聲與泉水",
+      "meditation": "一名孩子的需要",
+      "faith": "不以報應作販賣人口的許可",
+      "range": "3"
     }
   },
   "canonical": {
