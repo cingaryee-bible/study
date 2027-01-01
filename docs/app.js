@@ -639,6 +639,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ stepscat:{name:"上行之詩十五首",ids:[31027,11029,31030,11032,31033,31035]},
  feastcat:{name:"從王的宴席到各家分送食物",ids:[11016,11017,11018,11019,11020,11021,31022,11024,11025,11026]},
  cordcat:{name:"從夜間異象到廣場上的孩子",ids:[21002,11002,11003,31004,31006,11008,11009]},
  basincat:{name:"從詔令到獻殿",ids:[10988,10989,10990,10991,10992,10993,10994]},
@@ -2028,7 +2029,17 @@ registerStudyExtras([
   "插畫只留幾根捲曲的草葉。屋頂的色彩和形狀是想像。詩人沒有交代是哪種草。",
   [["中文標準譯本 · 詩 129","https://www.bible.com/zh-TW/bible/312/PSA.129.CSBT"],["和合本修訂版．神版 · 詩 129","https://www.bible.com/zh-TW/bible/2625/PSA.129.RCUV"],["新譯本 · 詩 129","https://www.bible.com/zh-TW/bible/40/PSA.129.CNV"],["OSHB · 詩 129:6–8","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["A. F. Kirkpatrick · 詩 129:6–8，收割和祝福","https://biblehub.com/commentaries/cambridge/psalms/129.htm"],["The Met · 1985.328.24","https://www.metmuseum.org/art/collection/search/544065"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.stepscat="橙白虎斑貓穿綠色短袍，一腳踏上石級，舉起一隻前爪。"
+exhibits.psStair=["psalm-steps.jpg","耶路撒冷糞廠門附近的石級｜奧古斯特・薩爾茲曼，1854 年攝。留意鑿在岩石上的踏步。照片讓人想像行路時的高低起伏，無從據以確認詩人的路線。","The Met · 2005.100.373.57 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0","https://www.metmuseum.org/art/collection/search/286956"]
+registerStudyExtras([
+ ["stepscat","登階旅伴",[31027,31035],"psStair","詩篇 121:1–2","PSA/121","抬頭提問的人，後來聽見甚麼？",
+  "讀到「造天地的」先停一停。用手指按着這幾個字，翻到十五首上行之詩的最後一行。",
+  "兩處希伯來文都以 עֹשֵׂה שָׁמַיִם וָאָרֶץ（ʿōśēh šāmayim wāʾāreṣ），「造天地的」，收住一句話。詩 121 的人舉目望山，說我的幫助從耶和華來。到詩 134，耳邊響起一句向人說的祝福。那位從錫安賜福的，正是起初舉目時所仰望的那一位。",
+  "詩 121:1–2 和 134:3 都說「從」。哪一處回答誰能幫助我？哪一處又提到地方？",
+  "石級取意於「上行」。貓的衣着和動作是想像。詩題沒有指定每首詩要在哪一級唱。",
+  [["中文標準譯本 · 詩 121","https://www.bible.com/zh-TW/bible/312/PSA.121.CSBT"],["和合本修訂版．神版 · 詩 121","https://www.bible.com/zh-TW/bible/2625/PSA.121.RCUV"],["新譯本 · 詩 121","https://www.bible.com/zh-TW/bible/40/PSA.121.CNV"],["中文標準譯本 · 詩 134","https://www.bible.com/zh-TW/bible/312/PSA.134.CSBT"],["和合本修訂版．神版 · 詩 134","https://www.bible.com/zh-TW/bible/2625/PSA.134.RCUV"],["新譯本 · 詩 134","https://www.bible.com/zh-TW/bible/40/PSA.134.CNV"],["OSHB · 詩 121:2、134:3","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["A. F. Kirkpatrick · 詩 121:1–2，幫助從哪裏來","https://biblehub.com/commentaries/cambridge/psalms/121.htm"],["A. F. Kirkpatrick · 詩 134:3，從錫安來的祝福","https://biblehub.com/commentaries/cambridge/psalms/134.htm"],["The Met · 2005.100.373.57","https://www.metmuseum.org/art/collection/search/286956"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2106,6 +2117,7 @@ function knowledge(i,j=0,present=modal){
   bronzepair:["以斯拉記 8:33–34","EZR/8"],
   cordcat:["撒迦利亞書 8:4–5","ZEC/8"],
   feastcat:["以斯帖記 9:19、22","EST/9"],
+  stepscat:["詩篇 134:1–3","PSA/134"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2193,6 +2205,7 @@ function trailCompanion(l){
  if(l.book==='以斯拉記'&&l.segment===66&&got(companionIds.basincat))return companionIds.basincat
  if(companionUnits.cordcat.ids.includes(l.id)&&got(companionIds.cordcat))return companionIds.cordcat
  if(companionUnits.feastcat.ids.includes(l.id)&&got(companionIds.feastcat))return companionIds.feastcat
+ if(companionUnits.stepscat.ids.includes(l.id)&&got(companionIds.stepscat))return companionIds.stepscat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
