@@ -31,7 +31,7 @@
     ],
     [
       731,
-      826
+      835
     ]
   ],
   "revised": [
@@ -426,24 +426,60 @@
     [
       826,
       826
+    ],
+    [
+      827,
+      827
+    ],
+    [
+      828,
+      828
+    ],
+    [
+      829,
+      829
+    ],
+    [
+      830,
+      830
+    ],
+    [
+      831,
+      831
+    ],
+    [
+      832,
+      832
+    ],
+    [
+      833,
+      833
+    ],
+    [
+      834,
+      834
+    ],
+    [
+      835,
+      835
     ]
   ],
   "pendingFullText": [
     [
-      827,
+      836,
       1095
     ]
   ],
   "next": {
-    "day": 827,
-    "id": 10814,
-    "book": "哈巴谷書",
-    "kind": "書卷導論",
-    "name": "哈巴谷書導論"
+    "day": 836,
+    "id": 10823,
+    "book": "歷代志下",
+    "kind": "經文",
+    "name": "歷代志下 26"
   },
   "queue": [
     [
-      827,
+      836,
       1095
     ]
   ],
@@ -29793,6 +29829,580 @@
             ]
           ]
         }
+      ],
+      "commit": "08b2e42baac77f6eb574a0a41da625dcf157e965"
+    },
+    {
+      "range": [
+        827,
+        835
+      ],
+      "date": "2027-01-01",
+      "theme": "守望、義人得生和大衛家中被略去的三代",
+      "base": "08b2e42baac77f6eb574a0a41da625dcf157e965",
+      "build": "68982c2d6d13afe6",
+      "entries": [
+        {
+          "edited": true,
+          "day": 827,
+          "id": 10814,
+          "book": "哈巴谷書",
+          "range": "全卷",
+          "passage": "哈巴谷書導論",
+          "revision": 3,
+          "fingerprint": "526e12b00cf1b68cf134cc15c9228ca1842a0f95c2c8101b0c42e89e58aad64e",
+          "minutes": 18,
+          "focus": "守望者看甚麼",
+          "reading": "從西番雅書結尾進入瞭望臺。先知兩次具名，兩個甚麼，迦勒底人的時間位置。",
+          "observation": "誰開口，誰也想回答？",
+          "meditation": "聽別人的申訴，容許話未說完。",
+          "religion": "意大利版畫晚於先知，手中紙卷屬畫家想像。",
+          "comparison": [
+            "2:1"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 261,
+          "example": "合唱休止符",
+          "response": "為 831 留一行。",
+          "open": [
+            "保留部分受限連結及未直接核閱的原頁，包括 Blomberg 的父名討論。未核定以利亞寄信日期或撒迦利亞身分。"
+          ],
+          "acceptedBuild": "68982c2d6d13afe6",
+          "screenChars": [
+            2834,
+            5194
+          ]
+        },
+        {
+          "edited": true,
+          "day": 828,
+          "id": 10815,
+          "book": "哈巴谷書",
+          "range": "1",
+          "passage": "哈巴谷書 1",
+          "revision": 3,
+          "fingerprint": "fc7da77b6dce6750b0e1de323c5c1a0fdfab5453b483174db55ad3554cc342c0",
+          "minutes": 23,
+          "focus": "公理從誰出來",
+          "reading": "惡人包圍，三次出，惡人吞人。第 3 和 13 節疑問詞的位置，五次因此。",
+          "observation": "我、他、你各指誰？",
+          "meditation": "工具帶來的好處落在誰手上？",
+          "religion": "祭網屬諷刺，有說明。埃及撈魚浮雕示收網。",
+          "comparison": [
+            "1:4",
+            "1:7",
+            "1:13",
+            "1:14",
+            "1:17"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 266,
+          "example": "再用舊籌款故事",
+          "response": "看得益和受損，暫停傷人的做法。",
+          "open": [
+            "保留部分受限連結及未直接核閱的原頁，包括 Blomberg 的父名討論。未核定以利亞寄信日期或撒迦利亞身分。"
+          ],
+          "acceptedBuild": "68982c2d6d13afe6",
+          "screenChars": [
+            8237,
+            9327
+          ]
+        },
+        {
+          "edited": true,
+          "day": 829,
+          "id": 10816,
+          "book": "哈巴谷書",
+          "range": "2",
+          "passage": "哈巴谷書 2",
+          "revision": 3,
+          "fingerprint": "e5babc5ededa8eec35c6c949c4e00288128225f4213f3f27677ef45e7997bc79",
+          "minutes": 24,
+          "focus": "等候的義人與反問的眾民",
+          "reading": "默示的日期，五禍、飽足、榮耀和木石。酒與財富異讀，受辱者不負施害責任。",
+          "observation": "何人問要到幾時？末次禍哉在哪裏？",
+          "meditation": "向欠債的人追討也可出於信靠。",
+          "religion": "偶像有提示，巴比倫圓筒不指定詩中的城。",
+          "comparison": [
+            "2:1",
+            "2:2",
+            "2:4",
+            "2:5",
+            "2:7"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 259,
+          "example": "遷出後的按金",
+          "response": "歸還已到期物件或記念失物者。",
+          "open": [
+            "保留部分受限連結及未直接核閱的原頁，包括 Blomberg 的父名討論。未核定以利亞寄信日期或撒迦利亞身分。"
+          ],
+          "acceptedBuild": "68982c2d6d13afe6",
+          "screenChars": [
+            7130,
+            8056
+          ]
+        },
+        {
+          "edited": true,
+          "day": 830,
+          "id": 10817,
+          "book": "哈巴谷書",
+          "range": "3",
+          "passage": "哈巴谷書 3",
+          "revision": 3,
+          "fingerprint": "6da6b644de08a102afd857ac4042585d286d5b3ae62db569decbad7786c2dbbf",
+          "minutes": 25,
+          "focus": "踏海與踏上高處",
+          "reading": "幔子、腹和我。怒中求憐憫，拯救的對象，兩種等候和樂註。",
+          "observation": "誰發抖？誰使他能踏？",
+          "meditation": "為自己的需要禱告，也分給別人。",
+          "religion": "希臘銅鹿只觀姿態。",
+          "comparison": [
+            "3:1",
+            "3:7",
+            "3:9",
+            "3:13",
+            "3:14",
+            "3:16",
+            "3:16",
+            "3:19"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 267,
+          "example": "超市放回食物",
+          "response": "把戰兢和歡欣分給兩個人的禱告。",
+          "open": [
+            "保留部分受限連結及未直接核閱的原頁，包括 Blomberg 的父名討論。未核定以利亞寄信日期或撒迦利亞身分。"
+          ],
+          "acceptedBuild": "68982c2d6d13afe6",
+          "screenChars": [
+            7792,
+            8610
+          ]
+        },
+        {
+          "edited": true,
+          "day": 831,
+          "id": 10818,
+          "book": "哈巴谷書",
+          "range": "哈巴谷書 1:2–4、6、9–17、哈巴谷書 2:1–8、20、哈巴谷書 3:1–2、13–19",
+          "passage": "哈巴谷書整合",
+          "revision": 3,
+          "fingerprint": "659229fb3667510b641902f6599073a45ca33cf06611edcd001a46b5e7a1a22b",
+          "minutes": 22,
+          "focus": "網滿與田空",
+          "reading": "兩個歡喜同根，兩處力量異字，回答 827。",
+          "observation": "哪一句的前或後仍寫着食物？",
+          "meditation": "看看自己早走和替更者晚飯的關係。",
+          "religion": "補祭網比喻界線和說明。重看 712 浮雕，這次讀下層工程。",
+          "comparison": [
+            "1:2",
+            "1:11",
+            "1:15",
+            "2:6",
+            "3:2",
+            "3:18"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 251,
+          "example": "提早下班",
+          "response": "把兩句同留在禱告中。",
+          "open": [
+            "保留部分受限連結及未直接核閱的原頁，包括 Blomberg 的父名討論。未核定以利亞寄信日期或撒迦利亞身分。"
+          ],
+          "acceptedBuild": "68982c2d6d13afe6",
+          "screenChars": [
+            5777,
+            6439
+          ]
+        },
+        {
+          "edited": true,
+          "day": 832,
+          "id": 10819,
+          "book": "歷代志下",
+          "range": "21",
+          "passage": "歷代志下 21",
+          "revision": 3,
+          "fingerprint": "c8da80785a7691db4fb52952e71ea3a768f2edf88437187e31d4a21d17b1d860",
+          "minutes": 25,
+          "focus": "父親給國，上主給燈",
+          "reading": "三次給、兩個亞撒利雅音近名字和信中三次你的父。家延續，王仍受問責。",
+          "observation": "哪六人曾獲贈卻被殺？",
+          "meditation": "有權代表家人仍須讓人自主。",
+          "religion": "丘壇有說明。拉吉 34.126.64 與 826 的 .63 兩物。",
+          "comparison": [
+            "21:2",
+            "21:2",
+            "21:4",
+            "21:7",
+            "21:12",
+            "21:17",
+            "21:20"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 262,
+          "example": "代簽維修",
+          "response": "把可選擇部分交還當事人。",
+          "open": [
+            "保留部分受限連結及未直接核閱的原頁，包括 Blomberg 的父名討論。未核定以利亞寄信日期或撒迦利亞身分。"
+          ],
+          "acceptedBuild": "68982c2d6d13afe6",
+          "screenChars": [
+            8062,
+            8845
+          ]
+        },
+        {
+          "edited": true,
+          "day": 833,
+          "id": 10820,
+          "book": "歷代志下",
+          "range": "22、23",
+          "passage": "歷代志下 22–23",
+          "revision": 3,
+          "fingerprint": "95d16652e433dbdcd53c5e18f392dff94caa14c048323fad1dd5a82d1bda2452",
+          "minutes": 30,
+          "focus": "兩次藏身，三度立約",
+          "reading": "兩個約蘭，王子和奶媽、祭司和百夫長，進出和兩句反了。",
+          "observation": "無力和奮勇各說誰？",
+          "meditation": "讓交接的人有一起工作的時間。",
+          "religion": "巴力與死者均交代。埃及照料者造像不指認人物。",
+          "comparison": [
+            "22:2",
+            "22:2",
+            "22:6",
+            "22:9",
+            "22:11",
+            "23:1",
+            "23:8",
+            "23:11",
+            "23:11",
+            "23:13"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 272,
+          "example": "園圃交棒",
+          "response": "同做一次只靠文字難教的事。",
+          "open": [
+            "保留部分受限連結及未直接核閱的原頁，包括 Blomberg 的父名討論。未核定以利亞寄信日期或撒迦利亞身分。"
+          ],
+          "acceptedBuild": "68982c2d6d13afe6",
+          "screenChars": [
+            9766,
+            10631
+          ]
+        },
+        {
+          "edited": true,
+          "day": 834,
+          "id": 10821,
+          "book": "歷代志下",
+          "range": "24",
+          "passage": "歷代志下 24",
+          "revision": 3,
+          "fingerprint": "3d912ef64563a266a1e395eb6a1d7462cc22a42c80d2f879279049ca61780d12",
+          "minutes": 27,
+          "focus": "修殿的王聽誰",
+          "reading": "櫃子放回和人回轉，追討、命令和兩個葬處。",
+          "observation": "誰有權下令？誰被質問？",
+          "meditation": "能聽工程報告也要聽見委屈。",
+          "religion": "諸巴力、亞舍拉有提示。木匠箱不當奉獻櫃。",
+          "comparison": [
+            "24:6",
+            "24:10",
+            "24:13",
+            "24:17",
+            "24:22",
+            "24:23",
+            "24:25",
+            "24:25"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 256,
+          "example": "修葺會議",
+          "response": "承擔可補救的疏漏。",
+          "open": [
+            "保留部分受限連結及未直接核閱的原頁，包括 Blomberg 的父名討論。未核定以利亞寄信日期或撒迦利亞身分。"
+          ],
+          "acceptedBuild": "68982c2d6d13afe6",
+          "screenChars": [
+            9974,
+            11087
+          ]
+        },
+        {
+          "edited": true,
+          "day": 835,
+          "id": 10822,
+          "book": "歷代志下",
+          "range": "25",
+          "passage": "歷代志下 25",
+          "revision": 3,
+          "fingerprint": "84a50235ee3d319ffb8c61925b2b392d6f5d2f77c7c682bd3a99df6c1803397f",
+          "minutes": 26,
+          "focus": "付出的銀子與沒有全心的王",
+          "reading": "個人刑責、三千人和一萬俘虜、四個商議同根詞。兩位約阿施。",
+          "observation": "兩次王怎樣聽，誰問三次為何？",
+          "meditation": "付了錢仍可改正。",
+          "religion": "西珥崇拜有提示。鴨形砝碼與他連得分開。",
+          "comparison": [
+            "25:2",
+            "25:8",
+            "25:9",
+            "25:12",
+            "25:16",
+            "25:17",
+            "25:17",
+            "25:28"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 272,
+          "example": "印錯日期的單張",
+          "response": "寫下捨不得的代價和可行改動。",
+          "open": [
+            "保留部分受限連結及未直接核閱的原頁，包括 Blomberg 的父名討論。未核定以利亞寄信日期或撒迦利亞身分。"
+          ],
+          "acceptedBuild": "68982c2d6d13afe6",
+          "screenChars": [
+            11145,
+            12199
+          ]
+        }
+      ],
+      "translationGroups": 58,
+      "phraseChecks": 174,
+      "sourceCount": 502,
+      "checks": "58 組三譯對讀的 174 處短引及 39 組原文。九張實圖及館藏資料，另看歇步旅伴、棟梁和香料床圖文，44 項另註直讀 42 項。正文 409 個不同網址取得 392 個，另 17 個記 directRetry。網頁另核 Firth 定年、Nysse、Germany、Kim 頁 167–168 和 Poythress；館頁按 API 核資料。Chromium、WebKit 320 最大字和 390 預設字逐篇開合、註目、收藏及前後日，Chromium 另開離線含圖。",
+      "mobile": {
+        "chromium320": {
+          "days": 9,
+          "overflow": 0,
+          "threeVersionLinks": 174,
+          "references": 502
+        },
+        "chromium390": {
+          "days": 9,
+          "overflow": 0,
+          "threeVersionLinks": 174,
+          "references": 502
+        },
+        "webkit320": {
+          "days": 9,
+          "overflow": 0,
+          "threeVersionLinks": 174,
+          "references": 502
+        },
+        "webkit390": {
+          "days": 9,
+          "overflow": 0,
+          "threeVersionLinks": 174,
+          "references": 502
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://enterthebible.org/courses/habakkuk/lessons/summary-of-habakkuk/",
+          "uses": [
+            [
+              827,
+              27
+            ]
+          ]
+        },
+        {
+          "url": "https://etsjets.org/wp-content/uploads/2010/07/files_JETS-PDFs_39_39-1_39-1-pp071-101_JETS.pdf#page=11",
+          "uses": [
+            [
+              835,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://files.core.ac.uk/download/151480501.pdf#page=182",
+          "uses": [
+            [
+              834,
+              10
+            ]
+          ]
+        },
+        {
+          "url": "https://store.thegospelcoalition.org/assets/product_downloads/6477/9780805464375_Sample.pdf#page=122",
+          "uses": [
+            [
+              834,
+              33
+            ]
+          ]
+        },
+        {
+          "url": "https://www.mdpi.com/2077-1444/14/4/446",
+          "uses": [
+            [
+              832,
+              11
+            ],
+            [
+              834,
+              11
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/247984",
+          "uses": [
+            [
+              830,
+              50
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321674",
+          "uses": [
+            [
+              829,
+              38
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/323174",
+          "uses": [
+            [
+              832,
+              50
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/324434",
+          "uses": [
+            [
+              831,
+              29
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/324633",
+          "uses": [
+            [
+              835,
+              68
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544225",
+          "uses": [
+            [
+              833,
+              65
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544288",
+          "uses": [
+            [
+              834,
+              67
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/548547",
+          "uses": [
+            [
+              828,
+              48
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/625986",
+          "uses": [
+            [
+              827,
+              23
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              827,
+              24
+            ],
+            [
+              830,
+              52
+            ],
+            [
+              831,
+              30
+            ],
+            [
+              832,
+              52
+            ],
+            [
+              833,
+              67
+            ],
+            [
+              834,
+              69
+            ],
+            [
+              835,
+              70
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "uses": [
+            [
+              828,
+              49
+            ],
+            [
+              829,
+              39
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/habakkuk/",
+          "uses": [
+            [
+              827,
+              12
+            ],
+            [
+              828,
+              7
+            ],
+            [
+              829,
+              7
+            ],
+            [
+              830,
+              8
+            ],
+            [
+              831,
+              25
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -37990,16 +38600,16 @@
     "fullTextRead": [
       [
         731,
-        826
+        835
       ]
     ],
     "pending": [
       [
-        827,
+        836,
         1095
       ]
     ],
-    "batches": 11,
+    "batches": 12,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -38477,12 +39087,22 @@
       {
         "day": 828,
         "id": 10815,
-        "task": "呼求與公理"
+        "task": "呼求與公理",
+        "resolvedIn": [
+          827,
+          835
+        ],
+        "result": "暴力、公理和觀看。"
       },
       {
         "day": 832,
         "id": 10819,
-        "task": "回到約沙法之子"
+        "task": "回到約沙法之子",
+        "resolvedIn": [
+          827,
+          835
+        ],
+        "result": "接回 821，並對看 818 的葬禮。"
       },
       {
         "day": 964,
@@ -38567,22 +39187,42 @@
       {
         "day": 827,
         "id": 10814,
-        "task": "心聲與向上主的呼求"
+        "task": "心聲與向上主的呼求",
+        "resolvedIn": [
+          827,
+          835
+        ],
+        "result": "接續番 3 結語及向上主呼喊。"
       },
       {
         "day": 829,
         "id": 10816,
-        "task": "信和等候"
+        "task": "信和等候",
+        "resolvedIn": [
+          827,
+          835
+        ],
+        "result": "等候命令及義人。"
       },
       {
         "day": 832,
         "id": 10819,
-        "task": "約沙法家、船、王葬"
+        "task": "約沙法家、船、王葬",
+        "resolvedIn": [
+          827,
+          835
+        ],
+        "result": "接回 821，並對看 818 的葬禮。"
       },
       {
         "day": 834,
         "id": 10821,
-        "task": "先知受感"
+        "task": "先知受感",
+        "resolvedIn": [
+          827,
+          835
+        ],
+        "result": "靈的動作與先知發言。"
       },
       {
         "day": 836,
@@ -38613,9 +39253,64 @@
         "day": 1156,
         "id": 11156,
         "task": "約珥明引和不同鄉談"
+      },
+      {
+        "day": 836,
+        "id": 10823,
+        "task": "角門與強盛"
+      },
+      {
+        "day": 837,
+        "id": 10824,
+        "task": "軍隊和俘虜"
+      },
+      {
+        "day": 838,
+        "id": 10825,
+        "task": "殿門及潔淨"
+      },
+      {
+        "day": 923,
+        "id": 10909,
+        "task": "酸葡萄與刑責"
+      },
+      {
+        "day": 1038,
+        "id": 31035,
+        "task": "燈與受膏者"
+      },
+      {
+        "day": 1096,
+        "id": 11096,
+        "task": "拉網和伸冤"
+      },
+      {
+        "day": 1111,
+        "id": 11111,
+        "task": "亞伯與撒迦利亞"
+      },
+      {
+        "day": 1174,
+        "id": 11175,
+        "task": "加拉太書明引哈巴谷"
+      },
+      {
+        "day": 1182,
+        "id": 11183,
+        "task": "先知的警告"
+      },
+      {
+        "day": 1280,
+        "id": 11282,
+        "task": "羅 1 引文"
+      },
+      {
+        "day": 1325,
+        "id": 11328,
+        "task": "分擔憂患"
       }
     ],
-    "days": 96,
+    "days": 105,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
