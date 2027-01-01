@@ -120,6 +120,14 @@ if(audit.year3){
   for(const r of b.entries){
    assert(r.meditation&&r.reading&&r.response&&r.passage)
    assert.equal(r.chars,articles[r.id].devotionalLength)
+   const ix=articles[r.id],lesson=drafts.get(r.id)
+   assert.deepEqual(ix.images,[lesson.image],'圖說 '+r.day)
+   assert.deepEqual(ix.words,lesson.words,'原文 '+r.day)
+   assert.deepEqual(ix.compareGroups,lesson.compareGroups,'三譯 '+r.day)
+   assert.deepEqual(ix.sources.map(q=>q.url),lesson.sources.map(q=>q[1]),'來源 '+r.day)
+   assert.deepEqual([ix.studyFocus,ix.meditation,ix.annual3.action],[r.focus,r.meditation,r.response])
+   assert.deepEqual(ix.applications,[r.example+'。'+r.response])
+
    assert((r.chars>=250&&r.chars<=350)||r.lengthNote)
    assert.equal(r.minutes,days[r.day-1].minutes)
    assert(r.screenChars[0]>0&&r.screenChars[0]<=r.screenChars[1])
