@@ -644,6 +644,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ unrollcat:{name:"五篇兩約之間歷史專題",ids:[11072,11073,11074,11075,11076]},
  cupcat:{name:"從呼求到大會中感謝",ids:[11062,11063,11064,11065,11066,11067,11068,11069,11070,11071]},
  heedcat:{name:"從你們卻說到彼此談論",ids:[21057,31057,31059,11061]},
  tellcat:{name:"從述說災情到世代安居",ids:[11051,11052,11053,11054,11055,11056]},
@@ -2138,7 +2139,17 @@ registerStudyExtras([
   "兩柱之間的空間是簡圖，沒有按比例。原文沒說耶穌在哪一根柱子前停下腳步。",
   [["中文標準譯本 · 約 10","https://www.bible.com/zh-TW/bible/312/JHN.10.CSBT"],["和合本修訂版．神版 · 約 10","https://www.bible.com/zh-TW/bible/2625/JHN.10.RCUV"],["新譯本 · 約 10","https://www.bible.com/zh-TW/bible/40/JHN.10.CNV"],["SBLGNT · MorphGNT · 約 10:22–25","https://raw.githubusercontent.com/morphgnt/sblgnt/master/64-Jn-morphgnt.txt"],["Thayer · στοά","https://biblehub.com/greek/4745.htm"],["Thayer · κυκλόω","https://biblehub.com/greek/2944.htm"],["A. Plummer · 約 10:23–24，廊下的場面","https://biblehub.com/commentaries/cambridge/john/10.htm"],["The Met · 17.230.119","https://www.metmuseum.org/art/collection/search/250646"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.unrollcat="深色面罩的奶油色暹羅貓披深綠斗篷，兩隻前爪拉開一卷淺色書卷。"
+exhibits.histOpen=["luke-roll.jpg","紙草卷模型｜埃及，約主前 1396–1386 年，以施釉材料製作。小巧的藍色模型保留了收卷後的形狀。它出自埃及墓葬，並非猶太人的抄經用品，也不能據以復原會堂的書卷。","The Met · 30.8.34 · Theodore M. Davis Collection, Bequest of Theodore M. Davis, 1915 · CC0","https://www.metmuseum.org/art/collection/search/544836"]
+registerStudyExtras([
+ ["unrollcat","展卷旅伴",[11072,11076],"histOpen","以斯拉記 6:1–3","EZR/6","一卷收藏的話，何時有人聽見？",
+  "在第一篇找「尋得」，在最後一篇找「找到」。一處找回一卷書，一處已經拿着書，要找的是甚麼？",
+  "亞馬他城的人找到一卷記着諭旨的文書，讀者這才知道當年准許的事。在拿撒勒，耶穌手上已有以賽亞的書。ἀναπτύξας（anaptyxas）是「展開了」，πτύξας（ptyxas）是「捲起了」。兩個動作之間，會眾聽到先知的話。捲起書卷後，他們才聽見耶穌說「今天」。",
+  "在兩段各找一個時間的說法。哪一處的記錄把人帶回一位王在位的第一年？哪一處讓聽眾留意說話的這一刻？",
+  "暹羅貓的斗篷和卷上的花紋是插畫設計。圖中只有一卷，實際讀的兩段相隔很久，文字、場合和文書用途都不同。",
+  [["中文標準譯本 · 拉 6","https://www.bible.com/zh-TW/bible/312/EZR.6.CSBT"],["和合本修訂版．神版 · 拉 6","https://www.bible.com/zh-TW/bible/2625/EZR.6.RCUV"],["新譯本 · 拉 6","https://www.bible.com/zh-TW/bible/40/EZR.6.CNV"],["中文標準譯本 · 路 4","https://www.bible.com/zh-TW/bible/312/LUK.4.CSBT"],["和合本修訂版．神版 · 路 4","https://www.bible.com/zh-TW/bible/2625/LUK.4.RCUV"],["新譯本 · 路 4","https://www.bible.com/zh-TW/bible/40/LUK.4.CNV"],["OSHB · 拉 6:1–3","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml"],["SBLGNT · MorphGNT · 路 4:16–21","https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"],["Thayer · πτύσσω","https://biblehub.com/greek/4428.htm"],["H. E. Ryle · 拉 6:2，尋獲卷軸","https://biblehub.com/commentaries/cambridge/ezra/6.htm"],["F. W. Farrar · 路 4:17–21，讀、交還和坐下","https://biblehub.com/commentaries/cambridge/luke/4.htm"],["The Met · 30.8.34","https://www.metmuseum.org/art/collection/search/544836"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2221,6 +2232,7 @@ function knowledge(i,j=0,present=modal){
   tellcat:["約珥書 3:20","JOL/3"],
   heedcat:["瑪拉基書 3:16–17","MAL/3"],
   cupcat:["詩篇 116:13–18","PSA/116"],
+  unrollcat:["路加福音 4:16–21","LUK/4"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2313,6 +2325,7 @@ function trailCompanion(l){
  if(companionUnits.tellcat.ids.includes(l.id)&&got(companionIds.tellcat))return companionIds.tellcat
  if(companionUnits.heedcat.ids.includes(l.id)&&got(companionIds.heedcat))return companionIds.heedcat
  if(companionUnits.cupcat.ids.includes(l.id)&&got(companionIds.cupcat))return companionIds.cupcat
+ if(companionUnits.unrollcat.ids.includes(l.id)&&got(companionIds.unrollcat))return companionIds.unrollcat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
