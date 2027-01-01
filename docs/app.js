@@ -637,6 +637,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ cordcat:{name:"從夜間異象到廣場上的孩子",ids:[21002,11002,11003,31004,31006,11008,11009]},
  basincat:{name:"從詔令到獻殿",ids:[10988,10989,10990,10991,10992,10993,10994]},
  clapcat:{name:"從節期的呼聲到普世的歡呼",ids:[10967,10968,30969,10971,10972,10973,10974,10975]},
  cradlecat:{name:"從安慰百姓到走出巴比倫",ids:[10950,10951,10952,10953,10954,10955,30956,10958]},
@@ -1974,7 +1975,17 @@ registerStudyExtras([
   "經文說明數目、材質和光澤，沒有交代兩件的形狀。插畫借館藏淺碗的輪廓，讓亮光落在碗沿。實際器形可能各不相同。",
   [["中文標準譯本 · 拉 8","https://www.bible.com/zh-TW/bible/312/EZR.8.CSBT"],["和合本修訂版．神版 · 拉 8","https://www.bible.com/zh-TW/bible/2625/EZR.8.RCUV"],["新譯本 · 拉 8","https://www.bible.com/zh-TW/bible/40/EZR.8.CNV"],["OSHB · 拉 8:26–27、33–34","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml"],["BDB · צהב，發亮","https://biblehub.com/hebrew/6668.htm"],["BDB · חֲמוּדֹת，珍貴的東西","https://biblehub.com/hebrew/2532.htm"],["H. E. Ryle · 拉 8:27，銅器與金的比較","https://biblehub.com/commentaries/cambridge/ezra/8.htm"],["The Met · 37.140","https://www.metmuseum.org/art/collection/search/323580"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.cordcat="藍灰色短毛貓披着芥黃短斗篷，爪中一卷紅繩垂到地上。"
+exhibits.zeLine=["zechariah-cord.jpg","建築用的捲軸和繩｜埃及，約主前 2124–1504 年。留意木軸中間反覆繞上的麻繩。只借這件年代較早的工具認識收繩的方法，不能據此重畫先知看見的量繩。","The Met · 22.3.72 · Rogers Fund and Edward S. Harkness Gift, 1922 · CC0","https://www.metmuseum.org/art/collection/search/544315"]
+registerStudyExtras([
+ ["cordcat","量繩旅伴",[11003,11009],"zeLine","撒迦利亞書 2:1–5","ZEC/2","兩隻手裏各拿着甚麼？",
+  "第二章有人拿着繩。第八章也有人拿着東西。試着只看兩隻手，猜一猜他們各要在城裏做甚麼。",
+  "兩處都有 בְיָדוֹ（ḇəyāḏô），「在他手裏」。第一個人帶着繩去看城有多寬、多長。後來手拿枴杖的人坐下來了。這時候，先知還讓我們看見男孩和女孩在哪裏玩。一座城能讓人安坐，也能讓孩子玩耍。這份寬敞，用繩量得出來嗎？",
+  "重讀 2:4、8:5，把兩節裏住得下的人和牲畜、滿了整個廣場的孩子放在一起看。先知怎樣形容一座有人居住的城？",
+  "披肩和繩子的顏色是插畫設計。繩子收成一卷，讓我們想起第二章的量繩。異象沒有交代它的長度。",
+  [["中文標準譯本 · 亞 2","https://www.bible.com/zh-TW/bible/312/ZEC.2.CSBT"],["和合本修訂版．神版 · 亞 2","https://www.bible.com/zh-TW/bible/2625/ZEC.2.RCUV"],["新譯本 · 亞 2","https://www.bible.com/zh-TW/bible/40/ZEC.2.CNV"],["中文標準譯本 · 亞 8","https://www.bible.com/zh-TW/bible/312/ZEC.8.CSBT"],["和合本修訂版．神版 · 亞 8","https://www.bible.com/zh-TW/bible/2625/ZEC.8.RCUV"],["新譯本 · 亞 8","https://www.bible.com/zh-TW/bible/40/ZEC.8.CNV"],["OSHB · 亞 2:5–9、8:4–5，按希伯來文分章","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml"],["BDB · חֶבֶל，繩","https://biblehub.com/hebrew/2256.htm"],["T. T. Perowne · 亞 2:1–5，量城","https://biblehub.com/commentaries/cambridge/zechariah/2.htm"],["T. T. Perowne · 亞 8:4–5，街上的老幼","https://biblehub.com/commentaries/cambridge/zechariah/8.htm"],["The Met · 22.3.72","https://www.metmuseum.org/art/collection/search/544315"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2050,6 +2061,7 @@ function knowledge(i,j=0,present=modal){
   earthstool:["以賽亞書 66:18–21","ISA/66"],
   basincat:["以斯拉記 6:3–5","EZR/6"],
   bronzepair:["以斯拉記 8:33–34","EZR/8"],
+  cordcat:["撒迦利亞書 8:4–5","ZEC/8"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2135,6 +2147,7 @@ function trailCompanion(l){
  if(l.book==='以賽亞書'&&l.segment===63&&got(companionIds.cradlecat))return companionIds.cradlecat
  if(l.book==='詩篇'&&l.segment===64&&got(companionIds.clapcat))return companionIds.clapcat
  if(l.book==='以斯拉記'&&l.segment===66&&got(companionIds.basincat))return companionIds.basincat
+ if(companionUnits.cordcat.ids.includes(l.id)&&got(companionIds.cordcat))return companionIds.cordcat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat

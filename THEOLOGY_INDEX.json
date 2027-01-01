@@ -283659,6 +283659,329 @@
       "meditation": "物件背後的人",
       "faith": "不以人物象徵指控女性／區分新約回讀",
       "range": "5、6"
+    },
+    "11008": {
+      "id": 11008,
+      "book": "撒迦利亞書",
+      "day": 1017,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "הַאֶבְכֶּה",
+          "haʾeḇkeh",
+          "我還要哭嗎？",
+          "亞 7:3",
+          "開頭有提問的語氣，動詞是第一人稱單數。後面說「我做了」也是單數。一行人帶來的問題，收在一聲「我」裏。[2][4][7]"
+        ],
+        [
+          "הֲצוֹם צַמְתֻּנִי אָנִי",
+          "hăṣôm ṣamtunî ʾānî",
+          "你們真是為我禁食嗎？",
+          "亞 7:5",
+          "同一個禁食的動詞先用來加強語氣，再帶上「你們」和「我」的人稱記號。末了還有獨立的「我」。來人問能否停下來，神問他們面向誰。[1][2][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜撒迦利亞書 7",
+          "https://www.bible.com/zh-TW/bible/312/ZEC.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒迦利亞書 7",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.7.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜撒迦利亞書 7",
+          "https://www.bible.com/zh-TW/bible/40/ZEC.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 亞 7，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml",
+          "原文底本"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Zechariah 7，1–7、9–14 節，禁食和悖逆",
+          "https://biblehub.com/commentaries/cambridge/zechariah/7.htm",
+          "研經註釋"
+        ],
+        [
+          "Michael P. V. Barrett｜Zechariah，The Gospel Coalition Bible Commentary，7:1–14，哀悼和公義",
+          "https://www.thegospelcoalition.org/commentary/zechariah/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בכה，哭泣（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1058.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צום，禁食（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6684.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜王下 25:8–9、25，焚殿及基大利遇害",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 58:6–7，禁食與受欺壓的人",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.58.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 19:13–18，公正待人",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.19.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Loaf of Bread，36.3.73，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/548984",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 548984，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/548984",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:3",
+          "question": "誰在問還要不要哭？",
+          "phrases": [
+            "**我們**還要像這許多年來所做的那樣",
+            "**我**當如歷年以來所行",
+            "**我們**還要在五月哭泣和禁食"
+          ],
+          "explanation": "和修讓人聽見一個人開口。標準譯本和新譯本從同行的人看見一起守節的群體。下一道問題的聽眾比他們都多。[1][2][3][4]"
+        },
+        {
+          "ref": "7:11",
+          "question": "不肯聽，身體有甚麼反應？",
+          "phrases": [
+            "扭轉頑梗的**肩頭**",
+            "**聳肩**悖逆",
+            "硬著**頸項**"
+          ],
+          "explanation": "標準譯本和和修留下原句的肩膀，新譯本用「硬著頸項」表達抗拒。下一節進一步說到心，讓人明白這抗拒從何而來。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "撒迦利亞書 7",
+      "focus": [
+        "7:3",
+        "7:11"
+      ],
+      "images": [
+        [
+          "zechariah-1017-548984.jpg",
+          "棕色扁圓的餅，表面中央有一處突起和凹口。",
+          "保存下來的麵餅｜埃及，約主前 1491–1473 年",
+          "The Met · 36.3.73 · Rogers Fund, 1936 · CC0",
+          "https://www.metmuseum.org/art/collection/search/548984",
+          "望着這個餅，再讀第 6 節。來人想問不吃的日子，神也問他們為誰而吃。這件埃及食物只幫助想像一餐飯，無從說明伯特利的人吃的餅是哪一種。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 262,
+      "themes": [
+        "哀悼與公義"
+      ],
+      "history": [
+        "兩個月份的國難"
+      ],
+      "arguments": [
+        "問祭司到祭司也要聽"
+      ],
+      "connections": [
+        "王下 25",
+        "利 19",
+        "賽 58"
+      ],
+      "debates": [
+        "所哀悼的事件屬背景推斷"
+      ],
+      "applications": [
+        "輪候及分配"
+      ],
+      "studyFocus": "兩次不聽和荒地",
+      "meditation": "記念誰",
+      "faith": "不由禱告未蒙應允倒推其罪",
+      "range": "7"
+    },
+    "11009": {
+      "id": 11009,
+      "book": "撒迦利亞書",
+      "day": 1018,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אֱמֶת",
+          "ʾĕmeṯ",
+          "真實、信實",
+          "亞 8:3、8、16、19",
+          "同一個名詞用了五次。和修按語境譯為「忠實」「信實」「誠實話」「真正」和「誠實」，不容易看出給城起名的那個字，原來也是回答禁食問題的最後一句裏要人喜愛的事。[2][4][7]",
+          "留意第 16 節接連用了兩次。日常說的話和公開的判決，都要配得上這座城的名字。[1][2][3][4]"
+        ],
+        [
+          "יִפָּלֵא",
+          "yippālēʾ",
+          "難以成就、令人驚奇",
+          "亞 8:6",
+          "同一個動詞用在兩雙眼睛面前。百姓從過去的荒涼看眼前的應許，覺得難以想像。神的反問要他們想，這件事在祂眼中是否同樣困難。[2][3][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜撒迦利亞書 8",
+          "https://www.bible.com/zh-TW/bible/312/ZEC.8.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒迦利亞書 8",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.8.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜撒迦利亞書 8",
+          "https://www.bible.com/zh-TW/bible/40/ZEC.8.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 亞 8，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml",
+          "原文底本"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Zechariah 8，1–19、23 節，重建、城門及禁食",
+          "https://biblehub.com/commentaries/cambridge/zechariah/8.htm",
+          "研經註釋"
+        ],
+        [
+          "Michael P. V. Barrett｜Zechariah，The Gospel Coalition Bible Commentary，8:1–23，城的復興及列國",
+          "https://www.thegospelcoalition.org/commentary/zechariah/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אמת，真實、可靠（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/571.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פלא，超乎所能（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6381.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜王下 25:1–9、25，圍城、破城、焚殿及基大利遇害",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 7:2–5、9–10，五月之問",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 2:10–12，住在錫安",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 8:9–12，歡樂和分給人",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Openwork rattle，34.126.54，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/323164",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 323164，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/323164",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:6",
+          "question": "這些日子在餘民眼中怎樣？",
+          "phrases": [
+            "看為**奇妙**",
+            "看為**奇妙**",
+            "被視為**不可能的奇蹟**"
+          ],
+          "explanation": "標準譯本和和修保留驚奇的語氣，新譯本說明人在驚嘆之餘，可能還覺得眼前的生活和應許相隔太遠。[1][2][3][8]"
+        },
+        {
+          "ref": "8:23",
+          "question": "十個人抓住誰，想跟誰同行？",
+          "phrases": [
+            "一個**猶太人**的衣襟，說：讓我們與**你們**同去",
+            "一個**猶大人**衣服的邊，說：『我們要與**你們**同去",
+            "一個**猶大人**的衣襟，說：讓我們與**你們**同去吧"
+          ],
+          "explanation": "標準譯本在這裏稱那人為猶太人。三譯同樣讓人聽見，手抓住一個人的衣邊，口中卻稱呼一群人。下一句關於神同在的話，也用了複數的「你們」。[1][2][3][4]"
+        }
+      ],
+      "passage": "撒迦利亞書 8",
+      "focus": [
+        "8:6",
+        "8:23"
+      ],
+      "images": [
+        [
+          "zechariah-1018-323164.jpg",
+          "兩端較寬的陶製搖鈴，表面有一圈大小不一的小孔。",
+          "鏤空陶搖鈴｜拉吉，約主前八世紀末至七世紀",
+          "The Met · 34.126.54 · Gift of Harris D. and H. Dunscombe Colt, 1934 · CC0",
+          "https://www.metmuseum.org/art/collection/search/323164",
+          "這件發聲的器物，或許能幫助我們想像廣場也有聲音。它比先知的年代早。第 5 節沒有說孩子玩甚麼，也沒有說他們手上拿着搖鈴。[13][14][15]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "忠實的城"
+      ],
+      "history": [
+        "國難月份與節期"
+      ],
+      "arguments": [
+        "神回城",
+        "人歸回",
+        "列國同行"
+      ],
+      "connections": [
+        "王下 25",
+        "亞 2、7",
+        "尼 8"
+      ],
+      "debates": [
+        "奇妙或不可能",
+        "四個月份未明說原因"
+      ],
+      "applications": [
+        "共用空間"
+      ],
+      "studyFocus": "城門和歡宴同求誠實和平",
+      "meditation": "看見廣場裏的老幼",
+      "faith": "不催促哀悼者轉喜",
+      "range": "8"
     }
   },
   "canonical": {
