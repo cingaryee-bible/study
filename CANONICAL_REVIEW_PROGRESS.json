@@ -31,7 +31,7 @@
     ],
     [
       731,
-      835
+      845
     ]
   ],
   "revised": [
@@ -462,24 +462,64 @@
     [
       835,
       835
+    ],
+    [
+      836,
+      836
+    ],
+    [
+      837,
+      837
+    ],
+    [
+      838,
+      838
+    ],
+    [
+      839,
+      839
+    ],
+    [
+      840,
+      840
+    ],
+    [
+      841,
+      841
+    ],
+    [
+      842,
+      842
+    ],
+    [
+      843,
+      843
+    ],
+    [
+      844,
+      844
+    ],
+    [
+      845,
+      845
     ]
   ],
   "pendingFullText": [
     [
-      836,
+      846,
       1095
     ]
   ],
   "next": {
-    "day": 836,
-    "id": 10823,
-    "book": "歷代志下",
-    "kind": "經文",
-    "name": "歷代志下 26"
+    "day": 846,
+    "id": 20833,
+    "book": "耶利米書",
+    "kind": "書卷導論",
+    "name": "耶利米書導論"
   },
   "queue": [
     [
-      836,
+      846,
       1095
     ]
   ],
@@ -30403,6 +30443,600 @@
             ]
           ]
         }
+      ],
+      "commit": "ed87299be45f70bcafad840389a781c19155b194"
+    },
+    {
+      "range": [
+        836,
+        845
+      ],
+      "date": "2027-01-01",
+      "theme": "王的心、百姓的份與最後一聲祝福",
+      "base": "ed87299be45f70bcafad840389a781c19155b194",
+      "build": "ca3e9e8bec09ae9a",
+      "entries": [
+        {
+          "edited": true,
+          "day": 836,
+          "id": 10823,
+          "book": "歷代志下",
+          "range": "26",
+          "passage": "歷代志下 26",
+          "revision": 3,
+          "fingerprint": "7d5ab3113a12391ee68425e7c13e7a9d475d4df95a6abb5e300da1a3b53ce5f6",
+          "minutes": 27,
+          "focus": "受助、強盛、心高",
+          "reading": "父子燒香各有對象。角門重建、勇力與八十名祭司，尊榮和燒香兩個不屬你。",
+          "observation": "誰幫助王，誰敢攔他？",
+          "meditation": "有能力幫忙仍能尊重他人的職分。",
+          "religion": "塞浦路斯香爐有說明。",
+          "comparison": [
+            "26:5",
+            "26:8",
+            "26:13",
+            "26:15",
+            "26:18",
+            "26:21"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 266,
+          "example": "綵排場邊的提詞者",
+          "response": "給同伴施展的空間。",
+          "open": [
+            "受限網址另列。未核定隧道施工者、瑪拿西囚禁年份或約雅敬去世地點。第四年經文只作對讀。"
+          ],
+          "acceptedBuild": "ca3e9e8bec09ae9a",
+          "screenChars": [
+            7629,
+            8311
+          ]
+        },
+        {
+          "edited": true,
+          "day": 837,
+          "id": 10824,
+          "book": "歷代志下",
+          "range": "27、28",
+          "passage": "歷代志下 27–28",
+          "revision": 3,
+          "fingerprint": "2d96579333e840f09bfa396b2da1478c63c06958f090875672861cd9fb76b514",
+          "minutes": 32,
+          "focus": "誰讓被擄者回家",
+          "reading": "約坦與亞哈斯的門。兩批俘虜，俄德到以法蓮領袖的代詞，進貢與求援。",
+          "observation": "誰起來，送到哪裏才回去？",
+          "meditation": "能糾正集體造成的不便，不擅定他人的需要。",
+          "religion": "谷中敬拜有提示。塞浦路斯騎驢像。",
+          "comparison": [
+            "27:2",
+            "27:6",
+            "28:8",
+            "28:13",
+            "28:15",
+            "28:16",
+            "28:19"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 257,
+          "example": "集合地點變更後被落下的人",
+          "response": "補上當事人仍需要的一步。",
+          "open": [
+            "受限網址另列。未核定隧道施工者、瑪拿西囚禁年份或約雅敬去世地點。第四年經文只作對讀。"
+          ],
+          "acceptedBuild": "ca3e9e8bec09ae9a",
+          "screenChars": [
+            8371,
+            9152
+          ]
+        },
+        {
+          "edited": true,
+          "day": 838,
+          "id": 10825,
+          "book": "歷代志下",
+          "range": "29",
+          "passage": "歷代志下 29",
+          "revision": 3,
+          "fingerprint": "d714b1f15013ec8d661d40a7bc581dd9fe7c3966cc6dcae353ea2d96945a8c59",
+          "minutes": 31,
+          "focus": "重開殿門的人也歡喜",
+          "reading": "兩種接過，潔淨日期、七對利未人、燔祭和贖罪祭、樂聲及為百姓預備。",
+          "observation": "誰先分別為聖，誰接過甚麼？",
+          "meditation": "唱不出來時聽身旁的人唱。",
+          "religion": "尼普爾門臼只示轉軸。",
+          "comparison": [
+            "29:5",
+            "29:11",
+            "29:16",
+            "29:23",
+            "29:27",
+            "29:31",
+            "29:34",
+            "29:36"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 267,
+          "example": "久違的詩歌",
+          "response": "從第 36 節的百姓記下所領受。",
+          "open": [
+            "受限網址另列。未核定隧道施工者、瑪拿西囚禁年份或約雅敬去世地點。第四年經文只作對讀。"
+          ],
+          "acceptedBuild": "ca3e9e8bec09ae9a",
+          "screenChars": [
+            8141,
+            8976
+          ]
+        },
+        {
+          "edited": true,
+          "day": 839,
+          "id": 10826,
+          "book": "歷代志下",
+          "range": "30",
+          "passage": "歷代志下 30",
+          "revision": 3,
+          "fingerprint": "565b33b27d7971a81d5aad3ec99ade4042d22fd71f186ea2b13b8318d4b9fffb",
+          "minutes": 29,
+          "focus": "為哪些人求饒恕",
+          "reading": "三份支派名單、兩段七日、祭司自潔、寄居者歡喜，末了聲音達天。",
+          "observation": "有人取笑能否概括整地？",
+          "meditation": "不替沉默的家人回答。",
+          "religion": "埃及紙莎草書信不用作希西家信件的證物。",
+          "comparison": [
+            "30:5",
+            "30:8",
+            "30:11",
+            "30:12",
+            "30:18–19",
+            "30:20",
+            "30:27"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 265,
+          "example": "家人飯桌的笑聲",
+          "response": "按名記念。",
+          "open": [
+            "受限網址另列。未核定隧道施工者、瑪拿西囚禁年份或約雅敬去世地點。第四年經文只作對讀。"
+          ],
+          "acceptedBuild": "ca3e9e8bec09ae9a",
+          "screenChars": [
+            7284,
+            7961
+          ]
+        },
+        {
+          "edited": true,
+          "day": 840,
+          "id": 10827,
+          "book": "歷代志下",
+          "range": "31",
+          "passage": "歷代志下 31",
+          "revision": 3,
+          "fingerprint": "87194eff11b26a8b9be5aef4ac193520545eed6908450b17675e9eb19693008d",
+          "minutes": 26,
+          "focus": "怎樣分給各人",
+          "reading": "兩個份、三月至七月、倉庫到田野，給字的四處，兩種忠誠。",
+          "observation": "堆得很多之前，誰已吃飽？",
+          "meditation": "付出和交代，照顧領取者私隱。",
+          "religion": "亞舍拉有說明。尼卡雷職銜與時代分清。",
+          "comparison": [
+            "31:2",
+            "31:6",
+            "31:8",
+            "31:12",
+            "31:15",
+            "31:16",
+            "31:18"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 275,
+          "example": "交班前的物資",
+          "response": "交妥別人託付的一份。",
+          "open": [
+            "受限網址另列。未核定隧道施工者、瑪拿西囚禁年份或約雅敬去世地點。第四年經文只作對讀。"
+          ],
+          "acceptedBuild": "ca3e9e8bec09ae9a",
+          "screenChars": [
+            7121,
+            8000
+          ]
+        },
+        {
+          "edited": true,
+          "day": 841,
+          "id": 10828,
+          "book": "歷代志下",
+          "range": "32",
+          "passage": "歷代志下 32",
+          "revision": 3,
+          "fingerprint": "9ece6a4d1733e6a86a5e41599862d02894fc2c5e8888fadfd5567fc9b0bc3d84",
+          "minutes": 31,
+          "focus": "王心裏的一切",
+          "reading": "牆與水、使者和手、兩次亨通。被圍、王遇害及患病不按記事相連計年。",
+          "observation": "前後兩批人各問甚麼？",
+          "meditation": "感謝蒙恩也容得下仍未好轉的事。",
+          "religion": "神廟有說明。隧道照片不能斷定開鑿者。",
+          "comparison": [
+            "32:1",
+            "32:3",
+            "32:7",
+            "32:15",
+            "32:22",
+            "32:26",
+            "32:31"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 273,
+          "example": "病中代禱後的近況",
+          "response": "把回應接到所蒙的恩。",
+          "open": [
+            "受限網址另列。未核定隧道施工者、瑪拿西囚禁年份或約雅敬去世地點。第四年經文只作對讀。"
+          ],
+          "acceptedBuild": "ca3e9e8bec09ae9a",
+          "screenChars": [
+            8536,
+            9567
+          ]
+        },
+        {
+          "edited": true,
+          "day": 842,
+          "id": 10829,
+          "book": "歷代志下",
+          "range": "33",
+          "passage": "歷代志下 33",
+          "revision": 3,
+          "fingerprint": "a09c73afb05b95e155b974554c1a3e9f272f0247a008b26559f05747d6221760",
+          "minutes": 29,
+          "focus": "禱詞沒有錄下來",
+          "reading": "拒聽者蒙垂聽。亞述將領和巴比倫，兩個立、兩次記禱告，丘壇留下，亞們拒絕謙卑。",
+          "observation": "王像父親和不像父親之處？",
+          "meditation": "補救不等同要求別人再次信任。",
+          "religion": "星象與諸壇有說明。以撒‧哈頓稜柱無法證囚禁。",
+          "comparison": [
+            "33:6",
+            "33:10",
+            "33:11",
+            "33:12",
+            "33:13",
+            "33:17",
+            "33:19"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 277,
+          "example": "澄清同事已交文件",
+          "response": "照顧受影響的人。",
+          "open": [
+            "受限網址另列。未核定隧道施工者、瑪拿西囚禁年份或約雅敬去世地點。第四年經文只作對讀。"
+          ],
+          "acceptedBuild": "ca3e9e8bec09ae9a",
+          "screenChars": [
+            8972,
+            9897
+          ]
+        },
+        {
+          "edited": true,
+          "day": 843,
+          "id": 10830,
+          "book": "歷代志下",
+          "range": "34",
+          "passage": "歷代志下 34",
+          "revision": 3,
+          "fingerprint": "8978f8e1da5a1e3f641ec280d75f5512e173563c436fcfe8a26e222be4dc9ffe",
+          "minutes": 31,
+          "focus": "找到了書，還找到誰",
+          "reading": "八歲及第八年、十二與十八年。銀子、餘民、戶勒大的兩次回話和全體立約。",
+          "observation": "誰聽過又讀給人聽？",
+          "meditation": "朗讀者也在聽。",
+          "religion": "拆壇有說明並拒絕今日仿效。木錛為奠基埋藏。",
+          "comparison": [
+            "34:3",
+            "34:6",
+            "34:16",
+            "34:21",
+            "34:27",
+            "34:27",
+            "34:30",
+            "34:32"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 260,
+          "example": "預備崇拜讀經",
+          "response": "選一個動詞實行。",
+          "open": [
+            "受限網址另列。未核定隧道施工者、瑪拿西囚禁年份或約雅敬去世地點。第四年經文只作對讀。"
+          ],
+          "acceptedBuild": "ca3e9e8bec09ae9a",
+          "screenChars": [
+            7479,
+            8212
+          ]
+        },
+        {
+          "edited": true,
+          "day": 844,
+          "id": 10831,
+          "book": "歷代志下",
+          "range": "35",
+          "passage": "歷代志下 35",
+          "revision": 3,
+          "fingerprint": "f489fefaea9d27a66618ad52582b013c54aa67c31f318297546f2bb77671db63",
+          "minutes": 32,
+          "focus": "預備好了還要聽",
+          "reading": "兩次準備好、兩種烹調，為自己和別人。摩西的手與尼哥的話，亞哈、戶勒大和哀歌。",
+          "observation": "引號內外誰說話？",
+          "meditation": "分飯的人也算在內。",
+          "religion": "埃及戰車石雕只示挽具。",
+          "comparison": [
+            "35:3",
+            "35:6",
+            "35:14",
+            "35:18",
+            "35:20",
+            "35:20",
+            "35:22",
+            "35:24"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 274,
+          "example": "一起吃午飯",
+          "response": "商量分工休息。",
+          "open": [
+            "受限網址另列。未核定隧道施工者、瑪拿西囚禁年份或約雅敬去世地點。第四年經文只作對讀。"
+          ],
+          "acceptedBuild": "ca3e9e8bec09ae9a",
+          "screenChars": [
+            6676,
+            7611
+          ]
+        },
+        {
+          "edited": true,
+          "day": 845,
+          "id": 10832,
+          "book": "歷代志下",
+          "range": "36",
+          "passage": "歷代志下 36",
+          "revision": 3,
+          "fingerprint": "42d306b33421cc0061a56a30374d4c29537dd93fcdd7d02e0c7518dd527efa56",
+          "minutes": 33,
+          "focus": "誰可以上去",
+          "reading": "四王、三次器皿、兩個憐惜、被擄和兩個應驗。他的百姓與同在。",
+          "observation": "誰立王，誰能起行？",
+          "meditation": "不強迫受傷的人復見。",
+          "religion": "拿布廟磚有提示。君王相同不證器皿放在那裏。",
+          "comparison": [
+            "36:6",
+            "36:7",
+            "36:12",
+            "36:15",
+            "36:17",
+            "36:21",
+            "36:22",
+            "36:23"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 264,
+          "example": "禱告中久未提起的人",
+          "response": "記念離鄉者。",
+          "open": [
+            "受限網址另列。未核定隧道施工者、瑪拿西囚禁年份或約雅敬去世地點。第四年經文只作對讀。"
+          ],
+          "acceptedBuild": "ca3e9e8bec09ae9a",
+          "screenChars": [
+            7417,
+            8238
+          ]
+        }
+      ],
+      "translationGroups": 73,
+      "phraseChecks": 219,
+      "sourceCount": 465,
+      "checks": "219 處三譯短引及 33 組原文核對。九件館藏對照實圖與 API，另核西羅亞照片署名、兩種年代意見。366 個不同網址直取 350 個，另 16 個記 directRetry。交叉取得 Nihan 頁 151–152、Gane 代下 29–30、RINAP 3/2 導言頁 1。分食的鍋十條另註直取八條。Chromium、WebKit 320 最大字及 390 預設字逐篇開合、前後日、註目及收藏，Chromium 離線另頁含圖。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 219,
+          "references": 465
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 219,
+          "references": 465
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 219,
+          "references": 465
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 219,
+          "references": 465
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:HezekiahTunnel.jpg",
+          "uses": [
+            [
+              841,
+              23
+            ]
+          ]
+        },
+        {
+          "url": "https://doi.org/10.1179/033443511X13099584885268",
+          "uses": [
+            [
+              841,
+              26
+            ]
+          ]
+        },
+        {
+          "url": "https://oracc.museum.upenn.edu/rinap/downloads/Grayson_Novotny_RINAP_3_2.pdf#page=38",
+          "uses": [
+            [
+              841,
+              17
+            ]
+          ]
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/HezekiahTunnel.jpg",
+          "uses": [
+            [
+              841,
+              24
+            ]
+          ]
+        },
+        {
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110707014-006/pdf?licenseType=open-access",
+          "uses": [
+            [
+              838,
+              10
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/241342",
+          "uses": [
+            [
+              837,
+              49
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/244445",
+          "uses": [
+            [
+              836,
+              43
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321966",
+          "uses": [
+            [
+              842,
+              38
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321979",
+          "uses": [
+            [
+              845,
+              42
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/324912",
+          "uses": [
+            [
+              838,
+              41
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/543900",
+          "uses": [
+            [
+              840,
+              21
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544062",
+          "uses": [
+            [
+              844,
+              34
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/545447",
+          "uses": [
+            [
+              839,
+              20
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/568259",
+          "uses": [
+            [
+              843,
+              34
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              836,
+              44
+            ],
+            [
+              837,
+              50
+            ],
+            [
+              838,
+              42
+            ],
+            [
+              839,
+              23
+            ],
+            [
+              840,
+              24
+            ],
+            [
+              842,
+              41
+            ],
+            [
+              843,
+              37
+            ],
+            [
+              844,
+              37
+            ],
+            [
+              845,
+              45
+            ]
+          ]
+        },
+        {
+          "url": "https://www.saet.ac.uk/Christianity/SacrificeandtheOldTestament",
+          "uses": [
+            [
+              838,
+              11
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -38600,16 +39234,16 @@
     "fullTextRead": [
       [
         731,
-        835
+        845
       ]
     ],
     "pending": [
       [
-        836,
+        846,
         1095
       ]
     ],
-    "batches": 12,
+    "batches": 13,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -38817,7 +39451,12 @@
       {
         "day": 841,
         "id": 10828,
-        "task": "代下 32 的工程及勸勉"
+        "task": "代下 32 的工程及勸勉",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "牆與水、使者和手、兩次亨通。被圍、王遇害及患病不按記事相連計年。"
       },
       {
         "day": 892,
@@ -38862,12 +39501,22 @@
       {
         "day": 842,
         "id": 10829,
-        "task": "瑪拿西、亞們與謙卑"
+        "task": "瑪拿西、亞們與謙卑",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "拒聽者蒙垂聽。亞述將領和巴比倫，兩個立、兩次記禱告，丘壇留下，亞們拒絕謙卑。"
       },
       {
         "day": 843,
         "id": 10830,
-        "task": "約西亞的改革次序"
+        "task": "約西亞的改革次序",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "八歲及第八年、十二與十八年。銀子、餘民、戶勒大的兩次回話和全體立約。"
       },
       {
         "day": 1215,
@@ -38887,12 +39536,22 @@
       {
         "day": 844,
         "id": 10831,
-        "task": "守節與死亡記述"
+        "task": "守節與死亡記述",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "兩次準備好、兩種烹調，為自己和別人。摩西的手與尼哥的話，亞哈、戶勒大和哀歌。"
       },
       {
         "day": 845,
         "id": 10832,
-        "task": "八與十八，末段釋放與歸回"
+        "task": "八與十八，末段釋放與歸回",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "四王、三次器皿、兩個憐惜、被擄和兩個應驗。他的百姓與同在。"
       },
       {
         "day": 866,
@@ -39147,12 +39806,22 @@
       {
         "day": 839,
         "id": 10826,
-        "task": "逾越節醫治百姓"
+        "task": "逾越節醫治百姓",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "三份支派名單、兩段七日、祭司自潔、寄居者歡喜，末了聲音達天。"
       },
       {
         "day": 845,
         "id": 10832,
-        "task": "地與被擄"
+        "task": "地與被擄",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "四王、三次器皿、兩個憐惜、被擄和兩個應驗。他的百姓與同在。"
       },
       {
         "day": 995,
@@ -39227,12 +39896,22 @@
       {
         "day": 836,
         "id": 10823,
-        "task": "心高"
+        "task": "心高",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "父子燒香各有對象。角門重建、勇力與八十名祭司，尊榮和燒香兩個不屬你。"
       },
       {
         "day": 843,
         "id": 10830,
-        "task": "約西亞的日子"
+        "task": "約西亞的日子",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "八歲及第八年、十二與十八年。銀子、餘民、戶勒大的兩次回話和全體立約。"
       },
       {
         "day": 970,
@@ -39257,17 +39936,32 @@
       {
         "day": 836,
         "id": 10823,
-        "task": "角門與強盛"
+        "task": "角門與強盛",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "父子燒香各有對象。角門重建、勇力與八十名祭司，尊榮和燒香兩個不屬你。"
       },
       {
         "day": 837,
         "id": 10824,
-        "task": "軍隊和俘虜"
+        "task": "軍隊和俘虜",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "約坦與亞哈斯的門。兩批俘虜，俄德到以法蓮領袖的代詞，進貢與求援。"
       },
       {
         "day": 838,
         "id": 10825,
-        "task": "殿門及潔淨"
+        "task": "殿門及潔淨",
+        "resolvedIn": [
+          836,
+          845
+        ],
+        "result": "兩種接過，潔淨日期、七對利未人、燔祭和贖罪祭、樂聲及為百姓預備。"
       },
       {
         "day": 923,
@@ -39308,9 +40002,79 @@
         "day": 1325,
         "id": 11328,
         "task": "分擔憂患"
+      },
+      {
+        "day": 846,
+        "id": 20833,
+        "task": "接回約西亞年代"
+      },
+      {
+        "day": 847,
+        "id": 10833,
+        "task": "蒙召與王年"
+      },
+      {
+        "day": 853,
+        "id": 10839,
+        "task": "聖殿與警戒"
+      },
+      {
+        "day": 858,
+        "id": 10844,
+        "task": "瑪拿西及耶路撒冷"
+      },
+      {
+        "day": 867,
+        "id": 10853,
+        "task": "服事七十年"
+      },
+      {
+        "day": 879,
+        "id": 10866,
+        "task": "歸回"
+      },
+      {
+        "day": 885,
+        "id": 10872,
+        "task": "割卷與撕衣"
+      },
+      {
+        "day": 891,
+        "id": 10878,
+        "task": "尼哥的另一次戰事"
+      },
+      {
+        "day": 897,
+        "id": 10884,
+        "task": "城陷及約雅斤"
+      },
+      {
+        "day": 969,
+        "id": 10955,
+        "task": "居魯士"
+      },
+      {
+        "day": 998,
+        "id": 10989,
+        "task": "詔令和起行"
+      },
+      {
+        "day": 1109,
+        "id": 11109,
+        "task": "鄰舍與耶利哥"
+      },
+      {
+        "day": 1235,
+        "id": 11237,
+        "task": "殿中供應及權利"
+      },
+      {
+        "day": 1238,
+        "id": 11240,
+        "task": "共同吃飯"
       }
     ],
-    "days": 105,
+    "days": 115,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
