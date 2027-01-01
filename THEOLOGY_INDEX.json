@@ -282940,6 +282940,331 @@
       "meditation": "紙上留問號，不須預讀下文。",
       "faith": "先聽先知在處境中的話，不把戰亂硬配今日。",
       "range": "全卷"
+    },
+    "11002": {
+      "id": 11002,
+      "book": "撒迦利亞書",
+      "day": 1013,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שׁוּבוּ אֵלַי … וְאָשׁוּב אֲלֵיכֶם",
+          "šûḇû ʾēlay … wəʾāšûḇ ʾălêḵem",
+          "你們要轉向我……我就轉向你們",
+          "亞 1:3",
+          "前一句向多人發出命令，後一句由一位說「我」的回應。兩邊用同一個動詞。讀到第 16 節，這個動詞再出現，這一次清楚說出神要回到的地方。[2][4][7]"
+        ],
+        [
+          "הֲלֹא הִשִּׂיגוּ אֲבֹתֵיכֶם",
+          "hălōʾ hiśśîḡû ʾăḇōṯêḵem",
+          "它們豈沒有追上你們的祖先嗎？",
+          "亞 1:6",
+          "複數動詞，主語是前面的言語和律例。整句用反問，叫人想起那些話究竟有沒有趕上祖先。即使傳話的人已經不在，話仍然有效。[1][4][5][8]"
+        ],
+        [
+          "יֹשֶׁבֶת וְשֹׁקָטֶת",
+          "yōšeḇeṯ wəšōqāṭeṯ",
+          "安坐着，平靜着",
+          "亞 1:11",
+          "兩個陰性單數分詞都配合「地」，描寫巡邏時所見的狀況。第二個字指不受攪擾。這個報告還未說，先前受過傷害的城恢復了沒有。[2][4][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜撒迦利亞書 1",
+          "https://www.bible.com/zh-TW/bible/312/ZEC.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒迦利亞書 1",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜撒迦利亞書 1",
+          "https://www.bible.com/zh-TW/bible/40/ZEC.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 亞 1，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml",
+          "原文底本"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Zechariah 1，1–7、8–17、18–21，先人與兩個異象",
+          "https://biblehub.com/commentaries/cambridge/zechariah/1.htm",
+          "研經註釋"
+        ],
+        [
+          "Michael P. V. Barrett｜Zechariah，The Gospel Coalition Bible Commentary，1:7–21，巡邏的回報、代求與列國",
+          "https://www.thegospelcoalition.org/commentary/zechariah/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁוב，回轉、回來（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נשׂג，追上（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5381.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁקט，安靜（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8252.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜耶 25:11–12，七十年與巴比倫王",
+          "https://www.bible.com/zh-TW/bible/2625/JER.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 5:1–2，先知與動工的人",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Bronze bit，17.190.2075，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/249231",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 249231，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/249231",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:6",
+          "question": "言語和律例怎樣來到？",
+          "phrases": [
+            "**追上了**你們的祖先",
+            "**臨到**你們的祖先",
+            "已**報應**在你們的列祖身上"
+          ],
+          "explanation": "標準譯本留下追趕的圖畫，和修着眼於話終於臨到，新譯本從後面承認過失的話說出結果。第 5 節的反問至此有了回答。[1][2][3][5][8]"
+        },
+        {
+          "ref": "1:11",
+          "question": "安定的是誰？",
+          "phrases": [
+            "**全地**都安定、平靜",
+            "**全地**都安息平靜",
+            "**全地**都安定，一片平靜"
+          ],
+          "explanation": "三譯都把範圍說得很廣。讀到「全地」時稍停一下。第 12 節使者一開口，便把視線帶回有名字的地方。[1][2][3][6]"
+        }
+      ],
+      "passage": "撒迦利亞書 1",
+      "focus": [
+        "1:6",
+        "1:11"
+      ],
+      "images": [
+        [
+          "zechariah-1013-249231.jpg",
+          "兩邊弧形銅枝，中間有可活動的環扣和小環。",
+          "青銅馬嚼子｜希臘，主前四至三世紀",
+          "The Met · 17.190.2075 · Gift of J. Pierpont Morgan, 1917 · CC0",
+          "https://www.metmuseum.org/art/collection/search/249231",
+          "看一看連着小環的地方。這是人控制馬匹所用的器具，比先知的年代晚，並非異象中的裝備。讀者知道巡邏的隊伍受誰差遣，經文卻沒有細說馬具。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "平靜中的代求"
+      ],
+      "history": [
+        "大流士第二年兩次傳話",
+        "馬具對照"
+      ],
+      "arguments": [
+        "命令回轉至帶着憐憫回城"
+      ],
+      "connections": [
+        "耶 25",
+        "拉 5"
+      ],
+      "debates": [
+        "七十年與列國追責",
+        "不定四國"
+      ],
+      "applications": [
+        "水退後的需要"
+      ],
+      "studyFocus": "安逸列國與受苦城鎮",
+      "meditation": "重拾久未記念的地名",
+      "faith": "不以受管教免除加害者責任",
+      "range": "1"
+    },
+    "11003": {
+      "id": 11003,
+      "book": "撒迦利亞書",
+      "day": 1014,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "פְּרָזוֹת",
+          "pərāzôṯ",
+          "沒有城牆的村落",
+          "亞 2:4",
+          "這個複數名詞放在動詞之前，描繪耶路撒冷怎樣住人。把城和鄉村放在一句話裏，讓人想見住處延伸到圍牆以外。希伯來文的節號是 2:8。[2][4][6]"
+        ],
+        [
+          "וְנִלְווּ גוֹיִם רַבִּים",
+          "wənilwû ḡôyim rabbîm",
+          "許多國家要歸附",
+          "亞 2:11",
+          "動詞是複數，接着的介詞指出他們投向誰。他們歸附耶和華，跟第 8 節來擄掠的行動截然不同。這裏沒有把兩處的國家逐一配對。[2][4][8]"
+        ],
+        [
+          "וְשָׁכַנְתִּי בְתוֹכֵךְ",
+          "wəšāḵantî ḇəṯôḵēḵ",
+          "我要住在你中間",
+          "亞 2:10、11",
+          "動詞的「我」和句末陰性單數的「你」連着兩節都一樣。第 10 節向錫安說的應許，到了第 11 節，許多國家也成了子民，神仍對同一位說「你」。[2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜撒迦利亞書 2",
+          "https://www.bible.com/zh-TW/bible/312/ZEC.2.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒迦利亞書 2",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.2.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜撒迦利亞書 2",
+          "https://www.bible.com/zh-TW/bible/40/ZEC.2.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 亞 2，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml",
+          "原文底本"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Zechariah 2，1–5 節年輕人的身分，8–13 節說話者與聖城",
+          "https://biblehub.com/commentaries/cambridge/zechariah/2.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פרזות，空曠的聚居地（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6519.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁכן，居住（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/7931.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，לוה I，歸附（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3867.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜尼 2:17–18，重建城牆",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 8:3–5、20–23，廣場和列國",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cuneiform cylinder: inscription of Nebuchadnezzar II describing work done on a wall and moat，86.11.58，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/321674",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 321674，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321674",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "2:4",
+          "question": "城外的地方像甚麼？",
+          "phrases": [
+            "無城牆的**村鎮**",
+            "無城牆的**鄉村**",
+            "沒有城牆規限的**田野**"
+          ],
+          "explanation": "標準譯本和和修讓人想到一處處有人居住的村落，新譯本讓人看見一片開闊的地方。人和牲畜眾多，是這幅圖畫的要點。[1][2][3][6]"
+        },
+        {
+          "ref": "2:11",
+          "question": "誰說要住在城裏？",
+          "phrases": [
+            "作**我的**子民，**我必**住在你們中間",
+            "作**我的**子民。**我要**住在你中間",
+            "作**他的**子民，**他要**住在你們中間"
+          ],
+          "explanation": "標準譯本和和修保留神親口說的「我」。新譯本用「他」，讓讀者聽見受差遣者在轉述，兩條旁註都列出第一人稱。再讀下半節，「差遣了我」的「我」又在說受差遣的一位。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "撒迦利亞書 2",
+      "focus": [
+        "2:4",
+        "2:11"
+      ],
+      "images": [
+        [
+          "zechariah-1014-321674.jpg",
+          "橫放的泥圓筒，表面滿佈密密的楔形文字。",
+          "巴比倫王尼布甲尼撒二世的建築銘文｜主前 604–562 年間，泥製",
+          "The Met · 86.11.58 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321674",
+          "一座城的牆可以記在這麼小的器物上。按館方釋讀，銘文說到城牆和護城河的工程。它呈現的是巴比倫王關心的建設，與先知看見的耶路撒冷分屬兩地。[11][12][13]"
+        ]
+      ],
+      "devotionalLength": 252,
+      "themes": [
+        "同住與歸附"
+      ],
+      "history": [
+        "巴比倫王記述築牆"
+      ],
+      "arguments": [
+        "寬長未答",
+        "四圍和中間"
+      ],
+      "connections": [
+        "尼 2",
+        "亞 8"
+      ],
+      "debates": [
+        "年輕人身分",
+        "神說與使者轉述"
+      ],
+      "applications": [
+        "出入通道"
+      ],
+      "studyFocus": "從她中間到你中間",
+      "meditation": "為人騰出空間",
+      "faith": "不靠異象否定現實的防護",
+      "range": "2"
     }
   },
   "canonical": {

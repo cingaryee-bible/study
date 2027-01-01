@@ -32,7 +32,7 @@ for(const d of batch){
  if(got(ix))assert(html.includes('gift:'+ix+'"'),d.day)
 }
 assert.equal(images.size,179)
-assert(!got(118)&&got(130)&&deep(all[544])&&deep(all[635])&&deep(all[744])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&deep(all[929])&&deep(all[962])&&!deep(all[1012]))
+assert(!got(118)&&got(130)&&deep(all[544])&&deep(all[635])&&deep(all[744])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&deep(all[929])&&deep(all[962])&&deep(all[1012])&&!deep(all[1095]))
 assert(validate(JSON.parse(JSON.stringify(state))).prizes.includes(130))
 for(const d of psalmItems)assert(psalmLibrary().includes('read:'+d.id+'"'))
 for(let k=25;k<37;k++)legPage(k)

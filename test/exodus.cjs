@@ -82,7 +82,7 @@ for(const d of all.slice(256,370)){
 assert.equal(pictures.size,111)
 for(const b of ['利未記','民數記','申命記','約書亞記'])assert(got(bookId(b)))
 assert(got(118)&&!got(bookId('詩篇')))
-assert(deep(all[365])&&deep(all[544])&&deep(all[635])&&deep(all[744])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&deep(all[929])&&deep(all[962])&&!deep(all[1012]))
+assert(deep(all[365])&&deep(all[544])&&deep(all[635])&&deep(all[744])&&deep(all[779])&&deep(all[785])&&deep(all[786])&&deep(all[803])&&deep(all[804])&&deep(all[820])&&deep(all[821])&&deep(all[825])&&deep(all[826])&&deep(all[831])===(all[831].studyFile==='chronicles2')&&deep(all[844])&&deep(all[845])&&deep(all[867])&&deep(all[898])&&deep(all[906])&&deep(all[909])&&deep(all[929])&&deep(all[962])&&deep(all[1012])&&!deep(all[1095]))
 legPage(24);offline()
 assert(validate(JSON.parse(JSON.stringify(state))).prizes.includes(118))
 console.log('PASS: 215 studies from Exodus, 36 offline packs, 52 journey stamps, linked sources, day 745 introduction and scroll')

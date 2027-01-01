@@ -12,7 +12,7 @@ data=packs.flat();loaded=true
 const c=vols.find(v=>v.slug==='ezekiel'),rows=packs[40],ids=[20896,10896,10897,10898,10899,30900,10902,10903,10904,10905,10906,10907,10908,10909,10910,10911,10912,10913,10914,10915,10930,10931,10932,10933,10934,10935,10936,10937,10938,10939,10940,10941,10942,10943,10944,10945,10946,10947,10948,10949]
 assert.equal(c.pack,40)
 assert.equal(rows.length,40)
-for (const d of all.slice(963,1012)) assert.equal(deep(d),Boolean(d.studyFile),d.day)
+for (const d of all.slice(963,1095)) assert.equal(deep(d),Boolean(d.studyFile),d.day)
 assert.equal(c.name,'以西結書')
 assert.equal(bookFiles[c.pack][0],'study/ezekiel.json')
 assert.deepEqual(c.schedule.map(l=>l.id),ids)
