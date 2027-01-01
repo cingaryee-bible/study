@@ -284652,6 +284652,177 @@
       "meditation": "日用的鍋",
       "faith": "不以出身拒人敬拜",
       "range": "14"
+    },
+    "11016": {
+      "id": 11016,
+      "book": "以斯帖記",
+      "day": 1023,
+      "kind": "書卷導論",
+      "revision": 2,
+      "words": [
+        [
+          "מִשְׁתֶּה",
+          "mišteh",
+          "宴席",
+          "斯 1:3、5",
+          "這個名詞可以指有飲品招待客人的筵席。第 3 節前面是「擺設」的動詞，第 5 節又見這一對字。第二次，先要讀完一長串客人的介紹，才知道王又辦了甚麼。[2][4][5][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯帖記 1",
+          "https://www.bible.com/zh-TW/bible/312/EST.1.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯帖記 1",
+          "https://www.bible.com/zh-TW/bible/2625/EST.1.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯帖記 1",
+          "https://www.bible.com/zh-TW/bible/40/EST.1.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 斯 1:3、5，2:7",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml",
+          "原文底本"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，斯 1:1–9，王名、宴席與書珊",
+          "https://biblehub.com/commentaries/cambridge/esther/1.htm",
+          "研經註釋"
+        ],
+        [
+          "ESV Global Study Bible｜Introduction to Esther，Author and Date、Key Themes",
+          "https://www.esv.org/resources/esv-global-study-bible/introduction-to-esther/",
+          "研究資料"
+        ],
+        [
+          "Martien A. Halvorson-Taylor｜Esther，Bible Odyssey，名稱、離散群體與文本傳承",
+          "https://www.bibleodyssey.org/articles/esther/",
+          "研究資料"
+        ],
+        [
+          "USCCB｜The Book of Esther，宴席、成書及希臘文增補",
+          "https://bible.usccb.org/bible/esther/0",
+          "研究資料"
+        ],
+        [
+          "《巴比倫他勒目》Bava Batra 15a，猶太人書寫經卷的傳統",
+          "https://www.sefaria.org/Bava_Batra.15a",
+          "研究資料"
+        ],
+        [
+          "和合本修訂版・神版｜亞 14:16",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.14.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 9:19–32",
+          "https://www.bible.com/zh-TW/bible/2625/EST.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 120:1–7",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.120.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 1:1–4",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 2:5–7",
+          "https://www.bible.com/zh-TW/bible/2625/EST.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 4:1–12",
+          "https://www.bible.com/zh-TW/bible/2625/EST.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מִשְׁתֶּה，宴席（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/4960.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜拉 4:6",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Relief: figure in a procession，39.133，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/323723",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 323723，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/323723",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "1:5",
+          "question": "王怎樣列出邀請範圍？",
+          "phrases": [
+            "無論**尊卑**",
+            "無論**大小**",
+            "無論**尊卑大小**"
+          ],
+          "explanation": "和修保留從大到小的說法，標準譯本點出地位高低，新譯本把兩種說法合在一起。再讀前半句，這個「無論」說的是哪個地方的人？[1][2][3][4]"
+        }
+      ],
+      "passage": "以斯帖記導論",
+      "focus": [
+        "1:5"
+      ],
+      "images": [
+        [
+          "esther-1023-323723.jpg",
+          "石灰岩淺浮雕，一名側身男子一手垂在身旁，頭頂上方有一排花紋。",
+          "行列中的人物｜波斯波利斯，阿契美尼德時期，約主前 405–359 年",
+          "The Met · 39.133 · Fletcher Fund, 1939 · CC0",
+          "https://www.metmuseum.org/art/collection/search/323723",
+          "石板原在宮殿階梯旁。近看是單獨一個人，放回階梯才看得出他也在行列中。這是另一座王都較晚的作品，不能用來認出以斯帖記中的人物。[18][19][20]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "離散群體",
+        "神的看顧"
+      ],
+      "history": [
+        "波斯書珊與朝門"
+      ],
+      "arguments": [
+        "看宴席的主人及客人"
+      ],
+      "connections": [
+        "亞 14",
+        "詩 120",
+        "尼 1"
+      ],
+      "debates": [
+        "歷史背景與成書日期",
+        "增補"
+      ],
+      "applications": [
+        "留意合照邊緣的人"
+      ],
+      "studyFocus": "1:3、5 試讀宴席。",
+      "meditation": "讀前辨場景及期待。",
+      "faith": "不由神名缺席推論神不在場。",
+      "range": "全卷"
     }
   },
   "canonical": {
