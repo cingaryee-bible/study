@@ -31,7 +31,7 @@
     ],
     [
       731,
-      1065
+      1075
     ]
   ],
   "revised": [
@@ -1382,24 +1382,64 @@
     [
       1065,
       1065
+    ],
+    [
+      1066,
+      1066
+    ],
+    [
+      1067,
+      1067
+    ],
+    [
+      1068,
+      1068
+    ],
+    [
+      1069,
+      1069
+    ],
+    [
+      1070,
+      1070
+    ],
+    [
+      1071,
+      1071
+    ],
+    [
+      1072,
+      1072
+    ],
+    [
+      1073,
+      1073
+    ],
+    [
+      1074,
+      1074
+    ],
+    [
+      1075,
+      1075
     ]
   ],
   "pendingFullText": [
     [
-      1066,
+      1076,
       1095
     ]
   ],
   "next": {
-    "day": 1066,
-    "id": 11066,
-    "book": "詩篇",
-    "kind": "經文",
-    "name": "詩篇 111–112"
+    "day": 1076,
+    "id": 11076,
+    "book": "兩約之間",
+    "kind": "歷史文化專題",
+    "name": "歷史文化專題"
   },
   "queue": [
     [
-      1066,
+      1076,
       1095
     ]
   ],
@@ -44463,6 +44503,562 @@
             ]
           ]
         }
+      ],
+      "commit": "e32cf3b708e7ad9d3e09d56f1f8179f05a52b0fa"
+    },
+    {
+      "range": [
+        1066,
+        1075
+      ],
+      "date": "2027-01-01",
+      "theme": "從頌歌到重建、重獻與王的身分",
+      "base": "e32cf3b708e7ad9d3e09d56f1f8179f05a52b0fa",
+      "build": "f4bb88a530fbe52d",
+      "entries": [
+        {
+          "edited": true,
+          "day": 1066,
+          "id": 11066,
+          "book": "詩篇",
+          "range": "111、112",
+          "passage": "詩篇 111–112",
+          "revision": 3,
+          "fingerprint": "dcf9459ff9ee7e71fd9fd81ebc9ff2af80ca4adffe9ea2bb4b9caa923668286e",
+          "minutes": 25,
+          "focus": "兩次公義長存",
+          "reading": "兩套字母逐行核，第六行與第十八行。林後 9 取分給與公義。",
+          "observation": "敬畏與施予。",
+          "meditation": "施與受。",
+          "religion": "重用第 1061 日書寫板，明示這回只看行首。",
+          "comparison": [
+            "111:10",
+            "112:3"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 250,
+          "example": "轉贈禮券",
+          "response": "轉送。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f4bb88a530fbe52d",
+          "screenChars": [
+            3313,
+            3313
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1067,
+          "id": 11067,
+          "book": "詩篇",
+          "range": "113",
+          "passage": "詩篇 113",
+          "revision": 3,
+          "fingerprint": "6c3872ff9d45124fae46bf363356713fd64847b29f19e9ae647b6a3f7464b6da",
+          "minutes": 21,
+          "focus": "同坐",
+          "reading": "與哈拿次序倒置，對照馬利亞權勢失位。",
+          "observation": "坐與使人安居。",
+          "meditation": "身旁的位置。",
+          "religion": "石雕不定身世。",
+          "comparison": [
+            "113:6",
+            "113:9"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 261,
+          "example": "空椅",
+          "response": "讓座。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f4bb88a530fbe52d",
+          "screenChars": [
+            3211,
+            3211
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1068,
+          "id": 11068,
+          "book": "詩篇",
+          "range": "115",
+          "passage": "詩篇 115",
+          "revision": 3,
+          "fingerprint": "462228744c64f4c924cfbadffd89183cbcc28a7509a1e050995307e21daba086",
+          "minutes": 23,
+          "focus": "誰能出聲",
+          "reading": "詩 114 原在第 180 日。約珥的代求和唱答。擴觀察至 18 節。",
+          "observation": "喉嚨和死人。",
+          "meditation": "稱謝與接受。",
+          "religion": "墓中穀倉非偶像。",
+          "comparison": [
+            "115:9",
+            "115:17"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 253,
+          "example": "掌聲",
+          "response": "感謝幫助。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f4bb88a530fbe52d",
+          "screenChars": [
+            3161,
+            3161
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1069,
+          "id": 11069,
+          "book": "詩篇",
+          "range": "116、117",
+          "passage": "詩篇 116–117",
+          "revision": 3,
+          "fingerprint": "2f5181af55451f753deb1efd07281190d8eef094d67d62960873337d3976ece1",
+          "minutes": 25,
+          "focus": "兩次答覆",
+          "reading": "求救、舉杯、還願。林後 4 希臘承接與羅 15 邀請。",
+          "observation": "還願旅伴對兩處感謝祭。",
+          "meditation": "喜樂也能求告。",
+          "religion": "陶杯不考定儀式。",
+          "comparison": [
+            "116:7",
+            "117:2"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 262,
+          "example": "電話號碼",
+          "response": "求告與謝恩。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f4bb88a530fbe52d",
+          "screenChars": [
+            3509,
+            3899
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1070,
+          "id": 11070,
+          "book": "詩篇",
+          "range": "118",
+          "passage": "詩篇 118",
+          "revision": 3,
+          "fingerprint": "2de700c94ac274e19bbdf18b3654f56afb5b2853e29d4a89220ac1f0ed874c39",
+          "minutes": 28,
+          "focus": "誰在門前",
+          "reading": "個人、王與以色列，石頭及眾人，反轉帶出歡喜與求告。",
+          "observation": "引文明確分界。",
+          "meditation": "道賀仍可求救。",
+          "religion": "金門舊照非詩中義門。",
+          "comparison": [
+            "118:13",
+            "118:26"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 253,
+          "example": "合照",
+          "response": "感謝和求助。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f4bb88a530fbe52d",
+          "screenChars": [
+            3429,
+            3642
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1071,
+          "id": 11071,
+          "book": "詩篇",
+          "range": "詩篇 107:1–3、28–32、詩篇 114:1–8、詩篇 115:1–3、17–18、詩篇 116:1–4、16–19、詩篇 117:1–2、詩篇 118:1–5、10–12、23–29",
+          "passage": "詩篇整合",
+          "revision": 3,
+          "fingerprint": "0842c3c808de6c3a1aa386c49962a5e811a94e3c1e57d1eef079cd272fc0f8e7",
+          "minutes": 26,
+          "focus": "萬國與列邦",
+          "reading": "第 1062 日至今日共十天，修前指。卷五感謝和節期頌歌各有範圍。",
+          "observation": "三個群體位置。",
+          "meditation": "暫時唱不出的話。",
+          "religion": "城堡大門非金門。",
+          "comparison": [
+            "115:2",
+            "117:1"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 257,
+          "example": "共讀停頓",
+          "response": "選句禱告。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f4bb88a530fbe52d",
+          "screenChars": [
+            4058,
+            4391
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1072,
+          "id": 11072,
+          "book": "兩約之間",
+          "range": "以斯拉記 5:1–17、以斯拉記 6:1–5",
+          "passage": "歷史文化專題",
+          "revision": 3,
+          "fingerprint": "4468eba1791aa6d168447d1ca37c600119cfd88fbf8d2d9c755d1329f4fd2c6e",
+          "minutes": 24,
+          "focus": "兩份呈文",
+          "reading": "重讀第 1002 日，公文中指稱，復工與埃及文書相隔百多年。",
+          "observation": "兩個我們。",
+          "meditation": "認錯及承傳。",
+          "religion": "軍務泥版非居魯士諭令。",
+          "comparison": [
+            "拉 5:5",
+            "拉 5:17"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 277,
+          "example": "交接",
+          "response": "補緣由。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f4bb88a530fbe52d",
+          "screenChars": [
+            3728,
+            3922
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1073,
+          "id": 11073,
+          "book": "兩約之間",
+          "range": "使徒行傳 6:1–7",
+          "passage": "歷史文化專題",
+          "revision": 3,
+          "fingerprint": "c7ea0234c89980651bf9b5ddddfa40c6b348f318a94f92403fd89460a9dba8b8",
+          "minutes": 22,
+          "focus": "兩份服事",
+          "reading": "時代回溯，會堂銘文與希臘名字不鎖定口語。",
+          "observation": "門徒增多。",
+          "meditation": "照料跟上人數。",
+          "religion": "家書自有日期。",
+          "comparison": [
+            "徒 6:1",
+            "徒 6:4"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 274,
+          "example": "多人飯局",
+          "response": "簡稱寫全。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f4bb88a530fbe52d",
+          "screenChars": [
+            3326,
+            3580
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1074,
+          "id": 11074,
+          "book": "兩約之間",
+          "range": "約翰福音 10:22–30",
+          "passage": "歷史文化專題",
+          "revision": 3,
+          "fingerprint": "0b5d271538a20281cf834d23b0370a432078c22cbd96c9c54cfae4a4ff11cac2",
+          "minutes": 25,
+          "focus": "獻殿節",
+          "reading": "完工與重新獻壇。重核起義、八天及正典界線。",
+          "observation": "兩隻手。",
+          "meditation": "牧人認識羊。",
+          "religion": "陶燈非燈油傳說證明。",
+          "comparison": [
+            "約 10:24",
+            "約 10:29"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 267,
+          "example": "有限的雙手",
+          "response": "安靜交託。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f4bb88a530fbe52d",
+          "screenChars": [
+            3379,
+            3682
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1075,
+          "id": 11075,
+          "book": "兩約之間",
+          "range": "馬太福音 2:1–12、馬太福音 2:19–23",
+          "passage": "歷史文化專題",
+          "revision": 3,
+          "fingerprint": "17f75eac7d1849000fb2ef1cfdde04b00fb3825e9c8e412ec00a39e78ccc9536",
+          "minutes": 24,
+          "focus": "王的名號",
+          "reading": "元老院授位，民族長與實際統治，牧養引文及先知複數。",
+          "observation": "地與民。",
+          "meditation": "回程改道。",
+          "religion": "奧古斯都金幣非禮物指認。",
+          "comparison": [
+            "太 2:2",
+            "太 2:22"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 267,
+          "example": "出門安排",
+          "response": "預留時間。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "f4bb88a530fbe52d",
+          "screenChars": [
+            3398,
+            3753
+          ]
+        }
+      ],
+      "translationGroups": 20,
+      "phraseChecks": 60,
+      "sourceCount": 191,
+      "checks": "三譯短引 60 處、原文 22 組，十圖及館藏 API。155 個不同網址直取 140 個，限制列 directRetry。原文含六組 MorphGNT。直取受限另核 Hanson、TGC、NABRE 註釋。馬加比一書 2、4 換同譯本入口。Chromium、WebKit 各 320 最大字及 390 常規字，逐篇兩入口、收展、目錄、前後日、三譯經節、註目、圖片及返回、收藏，Chromium 新頁離線重開十篇。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 191
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 191
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 191
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 191
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://bible.usccb.org/bible/john/10",
+          "uses": [
+            [
+              1074,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://bible.usccb.org/bible/matthew/2",
+          "uses": [
+            [
+              1075,
+              10
+            ]
+          ]
+        },
+        {
+          "url": "https://www.kchanson.com/ANCDOCS/westsem/templeauth.html",
+          "uses": [
+            [
+              1072,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/240950",
+          "uses": [
+            [
+              1069,
+              16
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/241808",
+          "uses": [
+            [
+              1074,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/246866",
+          "uses": [
+            [
+              1075,
+              13
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/251788",
+          "uses": [
+            [
+              1073,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/286917",
+          "uses": [
+            [
+              1070,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/287053",
+          "uses": [
+            [
+              1071,
+              27
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321717",
+          "uses": [
+            [
+              1072,
+              16
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544225",
+          "uses": [
+            [
+              1067,
+              13
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544319",
+          "uses": [
+            [
+              1066,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/545281",
+          "uses": [
+            [
+              1068,
+              11
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              1066,
+              17
+            ],
+            [
+              1067,
+              15
+            ],
+            [
+              1068,
+              13
+            ],
+            [
+              1069,
+              18
+            ],
+            [
+              1070,
+              14
+            ],
+            [
+              1071,
+              29
+            ],
+            [
+              1072,
+              17
+            ],
+            [
+              1073,
+              16
+            ],
+            [
+              1074,
+              16
+            ],
+            [
+              1075,
+              14
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "uses": [
+            [
+              1066,
+              5
+            ],
+            [
+              1067,
+              5
+            ],
+            [
+              1068,
+              5
+            ],
+            [
+              1069,
+              5
+            ],
+            [
+              1070,
+              5
+            ],
+            [
+              1071,
+              5
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -52660,16 +53256,16 @@
     "fullTextRead": [
       [
         731,
-        1065
+        1075
       ]
     ],
     "pending": [
       [
-        1066,
+        1076,
         1095
       ]
     ],
-    "batches": 35,
+    "batches": 36,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -55577,7 +56173,12 @@
       {
         "day": 1072,
         "id": 11072,
-        "task": "帝國處境與年數"
+        "task": "帝國處境與年數",
+        "resolvedIn": [
+          1066,
+          1075
+        ],
+        "result": "重讀第 1002 日，公文中指稱，復工與埃及文書相隔百多年。"
       },
       {
         "day": 1156,
@@ -55602,7 +56203,12 @@
       {
         "day": 1069,
         "id": 11069,
-        "task": "還願旅伴兩篇"
+        "task": "還願旅伴兩篇",
+        "resolvedIn": [
+          1066,
+          1075
+        ],
+        "result": "求救、舉杯、還願。林後 4 希臘承接與羅 15 邀請。"
       },
       {
         "day": 1078,
@@ -55620,12 +56226,47 @@
         "task": "風浪並讀"
       },
       {
-        "day": 1156,
-        "id": 11156,
+        "day": 1155,
+        "id": 11155,
         "task": "徒 1 雙引與復活見證"
+      },
+      {
+        "day": 1076,
+        "id": 11076,
+        "task": "聖殿空間"
+      },
+      {
+        "day": 1079,
+        "id": 11079,
+        "task": "失位、升高與窮人"
+      },
+      {
+        "day": 1083,
+        "id": 11083,
+        "task": "分封及猶太轄區"
+      },
+      {
+        "day": 1138,
+        "id": 11138,
+        "task": "園戶及石頭"
+      },
+      {
+        "day": 1161,
+        "id": 11161,
+        "task": "七人與希臘話"
+      },
+      {
+        "day": 1255,
+        "id": 11256,
+        "task": "施與及詩 112"
+      },
+      {
+        "day": 1298,
+        "id": 11300,
+        "task": "邀請與接納"
       }
     ],
-    "days": 335,
+    "days": 345,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
