@@ -643,6 +643,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ cupcat:{name:"從呼求到大會中感謝",ids:[11062,11063,11064,11065,11066,11067,11068,11069,11070,11071]},
  heedcat:{name:"從你們卻說到彼此談論",ids:[21057,31057,31059,11061]},
  tellcat:{name:"從述說災情到世代安居",ids:[11051,11052,11053,11054,11055,11056]},
  masoncat:{name:"從查看廢墟到城門交託",ids:[11037,31038,11040,11041,11042,11043,11044]},
@@ -2116,7 +2117,17 @@ registerStudyExtras([
   "插畫把石塊畫在可見的轉角，用金色方便辨認。詩句沒有給出砌法，石塊放在基腳還是頂部仍有不同理解。",
   [["中文標準譯本 · 詩 118","https://www.bible.com/zh-TW/bible/312/PSA.118.CSBT"],["和合本修訂版．神版 · 詩 118","https://www.bible.com/zh-TW/bible/2625/PSA.118.RCUV"],["新譯本 · 詩 118","https://www.bible.com/zh-TW/bible/40/PSA.118.CNV"],["OSHB · 詩 118:19–24","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["A. F. Kirkpatrick · 詩 118:22–23，房角的石頭","https://biblehub.com/commentaries/cambridge/psalms/118.htm"],["The Met · 2005.100.373.18","https://www.metmuseum.org/art/collection/search/286918"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.cupcat="深棕白襪貓披着有流蘇的金黃色肩巾，雙手舉起一隻雙耳陶杯。"
+exhibits.psToast=["psalm-vow.jpg","雙耳銀杯｜羅馬，主前一世紀中葉。看看杯沿兩側的把手。這種器形與主文所見的陶杯可以比較。年代、文化和材料各異，不能據以確定詩人用哪一種杯。","The Met · 20.49.3 · Rogers Fund, 1920 · CC0","https://www.metmuseum.org/art/collection/search/250915"]
+registerStudyExtras([
+ ["cupcat","還願旅伴",[11062,11069],"psToast","詩篇 107:22","PSA/107","甚麼時候輪到我說「我要」？",
+  "請一邊先讀「願他們」，另一邊舉起手，好像捧着一隻杯，接讀詩 116:13–14。",
+  "兩篇都有 תּוֹדָה（tôḏāh），「感謝」。詩 107:22 盼望得救的人獻上感謝祭，歡呼述說。詩 116:17 把「他們」換成「我」，又把「他」換成「祢」。這個人先舉起杯，又說要在眾百姓面前還願。一句眾人唱給別人的話，現在可以由一個人親自向神說。",
+  "把 116:14 暫時遮住，繼續讀到第 18 節。哪一句又出現了？那一杯要舉在誰面前？",
+  "手裏的陶杯有兩個耳，方便貓爪捧起。詩人沒有交代杯的材質、形狀或容量，當年的完整禮序也不能從這幾句重建。",
+  [["中文標準譯本 · 詩 107","https://www.bible.com/zh-TW/bible/312/PSA.107.CSBT"],["和合本修訂版．神版 · 詩 107","https://www.bible.com/zh-TW/bible/2625/PSA.107.RCUV"],["新譯本 · 詩 107","https://www.bible.com/zh-TW/bible/40/PSA.107.CNV"],["中文標準譯本 · 詩 116","https://www.bible.com/zh-TW/bible/312/PSA.116.CSBT"],["和合本修訂版．神版 · 詩 116","https://www.bible.com/zh-TW/bible/2625/PSA.116.RCUV"],["新譯本 · 詩 116","https://www.bible.com/zh-TW/bible/40/PSA.116.CNV"],["OSHB · 詩 107:22、116:13–17","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["A. F. Kirkpatrick · 詩 107:22，感謝祭與述說","https://biblehub.com/commentaries/cambridge/psalms/107.htm"],["A. F. Kirkpatrick · 詩 116:13–17，救恩的杯和還願","https://biblehub.com/commentaries/cambridge/psalms/116.htm"],["The Met · 20.49.3","https://www.metmuseum.org/art/collection/search/250915"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2198,6 +2209,7 @@ function knowledge(i,j=0,present=modal){
   masoncat:["尼希米記 7:1–3","NEH/7"],
   tellcat:["約珥書 3:20","JOL/3"],
   heedcat:["瑪拉基書 3:16–17","MAL/3"],
+  cupcat:["詩篇 116:13–18","PSA/116"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2289,6 +2301,7 @@ function trailCompanion(l){
  if(companionUnits.masoncat.ids.includes(l.id)&&got(companionIds.masoncat))return companionIds.masoncat
  if(companionUnits.tellcat.ids.includes(l.id)&&got(companionIds.tellcat))return companionIds.tellcat
  if(companionUnits.heedcat.ids.includes(l.id)&&got(companionIds.heedcat))return companionIds.heedcat
+ if(companionUnits.cupcat.ids.includes(l.id)&&got(companionIds.cupcat))return companionIds.cupcat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat

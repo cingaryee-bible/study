@@ -7,6 +7,7 @@ for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileS
 vm.runInContext(`
 const range=(start,end)=>Array.from({length:end-start+1},(_,j)=>start+j)
 const expected={
+ 258:[1062,1063,1064,1065,1066,1067,1068,1069,1070,1071],
  256:[1058,1059,1060,1061],
  254:[1052,1053,1054,1055,1056,1057],
  251:[1039,1040,1041,1042,1043,1044,1045],

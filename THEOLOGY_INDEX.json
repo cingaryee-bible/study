@@ -292733,6 +292733,239 @@
       "meditation": "活着和看石頭。",
       "faith": "別人的喜事容得下自己的等待。",
       "range": "118"
+    },
+    "11071": {
+      "id": 11071,
+      "book": "詩篇",
+      "day": 1071,
+      "kind": "整合",
+      "revision": 2,
+      "words": [
+        [
+          "הֹדוּ",
+          "hôḏû",
+          "你們要稱謝",
+          "詩 107:1",
+          "這是向多人說的命令。到了詩 118:29 寫作 הוֹדוּ，多了一個標示元音的字母，仍是同一個命令。開頭和末尾都留下了空位，等一群人回答。[2][4][13][18]"
+        ],
+        [
+          "גּוֹיִם",
+          "gôyim",
+          "列國",
+          "詩 115:2，117:1",
+          "這個名詞是複數。詩 115 說「那些國族」，是句中的主語。詩 117 把「所有」放在前面，轉為直接呼喚他們。中文一處說列國，一處說萬國，指的仍是以色列以外的眾民族。[4][8][10][12][15][17]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 107",
+          "https://www.bible.com/zh-TW/bible/312/PSA.107.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 107",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.107.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 107",
+          "https://www.bible.com/zh-TW/bible/40/PSA.107.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 107–118，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 107、114–118，受邀者、人稱與列國",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 107，1–3、31–32 節，召集與稱謝",
+          "https://biblehub.com/commentaries/cambridge/psalms/107.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 114，1–8 節，出埃及與海的回應",
+          "https://biblehub.com/commentaries/cambridge/psalms/114.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 115，1–3 節，列國的問題",
+          "https://biblehub.com/commentaries/cambridge/psalms/115.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 116，1–4、16–19 節，還願者的聲音",
+          "https://biblehub.com/commentaries/cambridge/psalms/116.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 117，第 1、2 節，為以色列的緣故讚美",
+          "https://biblehub.com/commentaries/cambridge/psalms/117.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 118，開頭、結尾和節期頌歌",
+          "https://biblehub.com/commentaries/cambridge/psalms/118.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，גוי，國、民族（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1471.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ידה，稱謝（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3034.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 114",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.114.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 115",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.115.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 116",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.116.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 117",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.117.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 118",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.118.RCUV",
+          "經文對讀"
+        ],
+        [
+          "中文標準譯本｜詩篇 115",
+          "https://www.bible.com/zh-TW/bible/312/PSA.115.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 115",
+          "https://www.bible.com/zh-TW/bible/40/PSA.115.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜詩篇 117",
+          "https://www.bible.com/zh-TW/bible/312/PSA.117.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 117",
+          "https://www.bible.com/zh-TW/bible/40/PSA.117.CNV",
+          "繁體經文"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 113，引言，Hallel 與逾越節傳統",
+          "https://biblehub.com/commentaries/cambridge/psalms/113.htm",
+          "研經註釋"
+        ],
+        [
+          "《米示拿》Pesachim 10:5–7｜Intertextual Bible 英譯，第六段停在哪一句、第七段第四杯",
+          "https://intertextual.bible/read/mishnah-pesachim/10",
+          "猶太文獻"
+        ],
+        [
+          "和合本修訂版・神版｜可 14:12、22–26",
+          "https://www.bible.com/zh-TW/bible/2625/MRK.14.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 113:7–9",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.113.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Porte de la citadelle，2005.100.373.162，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/287053",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 287053，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/287053",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "115:2",
+          "question": "是誰在發問？",
+          "phrases": [
+            "**列國**為什麼要說",
+            "為何讓**列國**說",
+            "為甚麼容**列國的人**說"
+          ],
+          "explanation": "標準譯本和和修說「列國」，新譯本讓我們想到國中的人。那一句「他們的神」是圈外人談論以色列時所說的話。[4][15][19][20]"
+        },
+        {
+          "ref": "117:1",
+          "question": "誰可以加入這段歌聲？",
+          "phrases": [
+            "**萬國**啊，你們當讚美耶和華",
+            "**萬國**啊，你們要讚美耶和華",
+            "**萬國**啊！你們要讚美耶和華"
+          ],
+          "explanation": "三譯都由談論列國改為向萬國說話。把兩節放在一起，才發覺詩 115 提出疑問的那些人，也在這次邀請之內。[4][10][17][21][22]"
+        }
+      ],
+      "passage": "詩篇整合",
+      "focus": [
+        "115:2",
+        "117:1"
+      ],
+      "images": [
+        [
+          "psalms-1071-287053.jpg",
+          "褐色照片中厚重石牆有高低兩層拱門，門外是一片開闊的地面。",
+          "耶路撒冷城堡大門｜奧古斯特・薩爾茲曼，1854 年，鹽紙相片",
+          "The Met · 2005.100.373.162 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/287053",
+          "從遠處看門外可以站多少人，想像不同地方的人聚到一處。這道城堡大門不是詩 118 的義門，照片也沒有記錄逾越節隊伍。[27][28][29]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "邀請",
+        "列國",
+        "稱謝"
+      ],
+      "history": [
+        "逾越節頌歌與後來傳統"
+      ],
+      "arguments": [
+        "卷五開頭與讚美組詩結尾"
+      ],
+      "connections": [
+        "詩 113",
+        "可 14"
+      ],
+      "debates": [
+        "不同場景、不可重建最後晚餐"
+      ],
+      "applications": [
+        "抄一句能說出的禱告"
+      ],
+      "studyFocus": "列國既受邀又圍困。",
+      "meditation": "導論哪一句仍不能說出口。",
+      "faith": "讓現實威脅和盼望都被聽見。",
+      "range": "詩篇 107:1–3、28–32、詩篇 114:1–8、詩篇 115:1–3、17–18、詩篇 116:1–4、16–19、詩篇 117:1–2、詩篇 118:1–5、10–12、23–29"
     }
   },
   "canonical": {
