@@ -645,6 +645,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ opencat:{name:"誰接待誰，從百夫長到路上的村莊",ids:[11090,11091,11092,11093,11094,11095]},
  waxcat:{name:"路加的序言與兩個孩子",ids:[11077,11078,11079,11080,11081,11082]},
  unrollcat:{name:"五篇兩約之間歷史專題",ids:[11072,11073,11074,11075,11076]},
  cupcat:{name:"從呼求到大會中感謝",ids:[11062,11063,11064,11065,11066,11067,11068,11069,11070,11071]},
@@ -2171,7 +2172,17 @@ registerStudyExtras([
   "一整個和一切開的無花果方便辨認，顏色與切面是示意。經文沒有指定品種。",
   [["中文標準譯本 · 路 6","https://www.bible.com/zh-TW/bible/312/LUK.6.CSBT"],["和合本修訂版．神版 · 路 6","https://www.bible.com/zh-TW/bible/2625/LUK.6.RCUV"],["新譯本 · 路 6","https://www.bible.com/zh-TW/bible/40/LUK.6.CNV"],["SBLGNT · MorphGNT · 路 6:43–45","https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"],["Thayer · σῦκον，無花果","https://biblehub.com/greek/4810.htm"],["F. W. Farrar · 路 6:43–45，樹和果子","https://biblehub.com/commentaries/cambridge/luke/6.htm"],["The Met · 27.3.415","https://www.metmuseum.org/art/collection/search/548795"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.opencat="銀藍白相間的短尾貓穿磚紅織邊袍，張開兩臂，腳旁放着一把陶壺。"
+exhibits.lkHost=["luke-welcome.jpg","帶柄陶壺｜羅馬，主後一世紀。留意壺口和把手，想想倒水時手拿在哪裏。它只用來想像盛水的器具，不能說這件壺本為洗腳所用，更不是西門家的遺物。","The Met · 17.194.886 · Gift of J. Pierpont Morgan, 1917 · CC0","https://www.metmuseum.org/art/collection/search/250112"]
+registerStudyExtras([
+ ["opencat","接待旅伴",[11091,11095],"lkHost","路加福音 7:44–46","LUK/7","進了門，就一定受到接待嗎？",
+  "看一看西門的家。房子是他的，客人已經進來。耶穌說起水的時候，眼睛望着誰？祂向誰說話？",
+  "到了第九章，耶穌先讓一個小孩子站在身旁，說到接納這孩子。沒過幾節，一個村莊不接待祂。和修的「接納」和「接待」，用的是同一個希臘動詞 δέχομαι（dechomai）。剛才還要學習怎樣做主人的門徒，這一次卻成了不受歡迎的客人。",
+  "再讀 9:54–56。門徒想怎樣處理這一次拒絕？耶穌責備了誰？留意他們後來往哪裏去。",
+  "小水壺讓我們回想第七章沒有送來的水。衣袍、花紋與張開雙臂的動作是想像。經文沒有說村民拿着水壺。",
+  [["中文標準譯本 · 路 7","https://www.bible.com/zh-TW/bible/312/LUK.7.CSBT"],["和合本修訂版．神版 · 路 7","https://www.bible.com/zh-TW/bible/2625/LUK.7.RCUV"],["新譯本 · 路 7","https://www.bible.com/zh-TW/bible/40/LUK.7.CNV"],["中文標準譯本 · 路 9","https://www.bible.com/zh-TW/bible/312/LUK.9.CSBT"],["和合本修訂版．神版 · 路 9","https://www.bible.com/zh-TW/bible/2625/LUK.9.RCUV"],["新譯本 · 路 9","https://www.bible.com/zh-TW/bible/40/LUK.9.CNV"],["SBLGNT · MorphGNT · 路 7:44–46、9:46–56","https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"],["Thayer · δέχομαι，接受、接待","https://biblehub.com/greek/1209.htm"],["F. W. Farrar · 路 7:44–46，水和接待","https://biblehub.com/commentaries/cambridge/luke/7.htm"],["F. W. Farrar · 路 9:48、53–56，孩子和村莊","https://biblehub.com/commentaries/cambridge/luke/9.htm"],["The Met · 17.194.886","https://www.metmuseum.org/art/collection/search/250112"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2256,6 +2267,7 @@ function knowledge(i,j=0,present=modal){
   cupcat:["詩篇 116:13–18","PSA/116"],
   unrollcat:["路加福音 4:16–21","LUK/4"],
   waxcat:["路加福音 2:21","LUK/2"],
+  opencat:["路加福音 9:46–56","LUK/9"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2350,6 +2362,7 @@ function trailCompanion(l){
  if(companionUnits.cupcat.ids.includes(l.id)&&got(companionIds.cupcat))return companionIds.cupcat
  if(companionUnits.unrollcat.ids.includes(l.id)&&got(companionIds.unrollcat))return companionIds.unrollcat
  if(companionUnits.waxcat.ids.includes(l.id)&&got(companionIds.waxcat))return companionIds.waxcat
+ if(companionUnits.opencat.ids.includes(l.id)&&got(companionIds.opencat))return companionIds.opencat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
