@@ -457,6 +457,17 @@ function figure([file,alt,type,credit,url,prompt,cc],cite=false){
  return `<figure><button type="button" class="figure-open" data-a="view-image" aria-haspopup="dialog" aria-label="查看大圖：${esc(alt)}"><img decoding="async" referrerpolicy="no-referrer" src="${src}" width="540" height="320" alt="${esc(alt)}"></button><figcaption><b>${esc(type)}</b>${cite?paras([prompt]):txt(esc(prompt),'')}${link(url,esc(credit))}${cc?link(cc,'授權條款'):''}</figcaption></figure>`
 }
 function source([s,url,category,pg]){
+ // Resolve retired or unreliable links here so previously pinned articles benefit too.
+ if(url=='https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27'){
+  url='https://artsandculture.google.com/asset/stone-panels-from-the-south-west-palace-of-sennacherib-room-36-nos-8-10/rAGIgnhEtgM5NA'
+  s='大英博物館｜西拿基立西南宮第 36 室第 8–10 幅浮雕，拉吉之役、戰利品與離城的居民（Google Arts & Culture）'
+ }
+ if(url.split('#')[0]=='https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3532/SeanCookPhDThesis.pdf'){
+  url='https://research-repository.st-andrews.ac.uk/handle/10023/3532'
+  s+='（從大學典藏頁開啟 SeanCookPhDThesis.pdf）'
+ }
+ if(url=='https://oracc.museum.upenn.edu/rinap/downloads/Grayson_Novotny_RINAP_3_2.pdf#page=38')url='https://epub.ub.uni-muenchen.de/31824/1/Grayson_Novotny_RINAP_3_2.pdf#page=38'
+
  let type=category||(/biblehub/.test(url)?'原文工具':/metmuseum|britishmuseum|art\.|museum/.test(url)?'館藏資料':/usccb|hkbs|bible.org|biblegateway/.test(url)?'經文及註釋':/map/.test(url)?'地圖':/thetorah/.test(url)?'研究文章':'參考資料')
  return '<small>'+esc(type)+(pg?' · '+esc(pg):'')+'</small>'+link(url,esc(s)+' ↗')
 }

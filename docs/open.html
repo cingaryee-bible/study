@@ -2,7 +2,7 @@
 <meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fdfbf5">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="journal-build" content="198f8e77a833d9a9">
+<meta name="journal-build" content="d72bb8b95fd73739">
 <title>我的讀經手帳</title>
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
 <style>:root{--bg:#fdfbf5;--paper:#fffefa;--ink:#322e28;--hint:#695949;--line:#e3d9c8;--green:#285843;--amber:#8b4920;--soft:#f6eedb;--honey:#f7d589;--safe:env(safe-area-inset-bottom,0px);--top:env(safe-area-inset-top,0px);font:16px/1.56 "PingFang HK","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f3eee3;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
@@ -1202,6 +1202,17 @@ function figure([file,alt,type,credit,url,prompt,cc],cite=false){
  return `<figure><button type="button" class="figure-open" data-a="view-image" aria-haspopup="dialog" aria-label="查看大圖：${esc(alt)}"><img decoding="async" referrerpolicy="no-referrer" src="${src}" width="540" height="320" alt="${esc(alt)}"></button><figcaption><b>${esc(type)}</b>${cite?paras([prompt]):txt(esc(prompt),'')}${link(url,esc(credit))}${cc?link(cc,'授權條款'):''}</figcaption></figure>`
 }
 function source([s,url,category,pg]){
+ // Resolve retired or unreliable links here so previously pinned articles benefit too.
+ if(url=='https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27'){
+  url='https://artsandculture.google.com/asset/stone-panels-from-the-south-west-palace-of-sennacherib-room-36-nos-8-10/rAGIgnhEtgM5NA'
+  s='大英博物館｜西拿基立西南宮第 36 室第 8–10 幅浮雕，拉吉之役、戰利品與離城的居民（Google Arts & Culture）'
+ }
+ if(url.split('#')[0]=='https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3532/SeanCookPhDThesis.pdf'){
+  url='https://research-repository.st-andrews.ac.uk/handle/10023/3532'
+  s+='（從大學典藏頁開啟 SeanCookPhDThesis.pdf）'
+ }
+ if(url=='https://oracc.museum.upenn.edu/rinap/downloads/Grayson_Novotny_RINAP_3_2.pdf#page=38')url='https://epub.ub.uni-muenchen.de/31824/1/Grayson_Novotny_RINAP_3_2.pdf#page=38'
+
  let type=category||(/biblehub/.test(url)?'原文工具':/metmuseum|britishmuseum|art\.|museum/.test(url)?'館藏資料':/usccb|hkbs|bible.org|biblegateway/.test(url)?'經文及註釋':/map/.test(url)?'地圖':/thetorah/.test(url)?'研究文章':'參考資料')
  return '<small>'+esc(type)+(pg?' · '+esc(pg):'')+'</small>'+link(url,esc(s)+' ↗')
 }

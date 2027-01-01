@@ -19,7 +19,7 @@
     "NEW_WRITING.md",
     "review/Original-Reading-1-962.md"
   ],
-  "status": "year_3_editorial_complete_with_external_checks_open",
+  "status": "year_3_complete_published",
   "fullTextRead": [
     [
       1,
@@ -44806,21 +44806,21 @@
   "acceptance": {
     "fullTextComplete": true,
     "editorialComplete": true,
-    "annualComplete": false,
-    "published": false,
-    "liveChecked": false,
-    "releaseCandidate": "198f8e77a833d9a9",
+    "annualComplete": true,
+    "published": true,
+    "liveChecked": true,
+    "releaseCandidate": "d72bb8b95fd73739",
     "readWidth": [
       320,
       390
     ],
-    "tests": "release、review、canonical、46 個 test/*.cjs。兩引擎各兩種手機視窗逐篇驗收。",
+    "tests": "原建置 198f8e77a833d9a9 全年手機視窗紀錄保留。修訂後重跑 review、canonical、release、46 組測試，另兩引擎各 320 與 390 像素複驗全部七篇受影響文章及第 731、745、1095 日、備用入口和背包。",
     "open": [
-      "外部連結受限或逾時，逐項見 year3.sources.externalUnavailable。未作所有外站連通、頁碼及版本內容完全可驗的保證。",
       "瀏覽器模擬視窗，未做實體手機真人計時。站外經文、研究頁及原館藏頁需連線。",
-      "本輪只交 editorial-review。未部署，也未驗收正式站。",
       "第四年須補稿後再審，全部完成後仍須另作 1,460 日總審。"
-    ]
+    ],
+    "main": "4227392c328c5f7276e013ee955c8bcabe751ed2",
+    "deployment": 53164575296
   },
   "finalReview": {
     "requiredAfterDay": 1460,
@@ -53017,21 +53017,21 @@
     "acceptance": {
       "fullTextComplete": true,
       "editorialComplete": true,
-      "annualComplete": false,
-      "published": false,
-      "liveChecked": false,
-      "releaseCandidate": "198f8e77a833d9a9",
+      "annualComplete": true,
+      "published": true,
+      "liveChecked": true,
+      "releaseCandidate": "d72bb8b95fd73739",
       "readWidth": [
         320,
         390
       ],
-      "tests": "release、review、canonical、46 個 test/*.cjs。兩引擎各兩種手機視窗逐篇驗收。",
+      "tests": "原建置 198f8e77a833d9a9 全年手機視窗紀錄保留。修訂後重跑 review、canonical、release、46 組測試，另兩引擎各 320 與 390 像素複驗全部七篇受影響文章及第 731、745、1095 日、備用入口和背包。",
       "open": [
-        "外部連結受限或逾時，逐項見 year3.sources.externalUnavailable。未作所有外站連通、頁碼及版本內容完全可驗的保證。",
         "瀏覽器模擬視窗，未做實體手機真人計時。站外經文、研究頁及原館藏頁需連線。",
-        "本輪只交 editorial-review。未部署，也未驗收正式站。",
         "第四年須補稿後再審，全部完成後仍須另作 1,460 日總審。"
-      ]
+      ],
+      "main": "4227392c328c5f7276e013ee955c8bcabe751ed2",
+      "deployment": 53164575296
     },
     "schedule": {
       "years": [
@@ -64603,7 +64603,27 @@
           "metAPI": 437821
         }
       ],
-      "method": "逐批取得可用的原網址並核對內容，按原網址去重，含錨點。核稿後再試未取回的連結，受限流的館藏以相同 objectID 對公開館錄。直取限制包括另從搜尋頁、古譯和替代資料核對者。狀態碼不是斷鏈判決，未聲稱逐條以真人瀏覽器打開或逐頁全文核完。逐批狀態留在原紀錄。"
+      "method": "逐批取得可用的原網址並核對內容，按原網址去重，含錨點。核稿後再試未取回的連結，受限流的館藏以相同 objectID 對公開館錄。直取限制包括另從搜尋頁、古譯和替代資料核對者。狀態碼不是斷鏈判決，未聲稱逐條以真人瀏覽器打開或逐頁全文核完。逐批狀態留在原紀錄。",
+      "followUp": {
+        "date": "2027-01-02",
+        "record": "review/YEAR3_LINKS.json",
+        "originalQueue": 411,
+        "metObjectId": 277,
+        "direct": 16,
+        "web": 81,
+        "indexedOrAlternate": 37,
+        "unidentified": 0,
+        "readerLinksAdjusted": [
+          739,
+          743,
+          781,
+          806,
+          807,
+          812,
+          841
+        ],
+        "note": "按原註核實出處，部分透過索引、館藏及同文版本完成。原始 externalUnavailable 是首輪直取紀錄，不表示所有外站現時可直接連線。"
+      }
     },
     "images": {
       "local": 365,
@@ -74078,6 +74098,7 @@
       ],
       "method": "本機 Chromium。下載後斷線另開頁面，逐日核標題、正文入口、禱告及實圖解碼。補下載失敗保留文字，重試及移除共圖書卷。按既有規則測欠一篇、補齊、日期、重跑不重發。另以隔離測試資料滿足全部條件，在 320、390 逐件打開收藏、收進背包及重開，另測跳過、連取和動畫。59 項圖鑑圖片均斷網解碼。未把跨年條件當作第三年已解鎖，不另創第三年紀念章。"
     },
-    "status": "year_3_editorial_complete_with_external_checks_open"
+    "status": "year_3_complete_published",
+    "publishedVersion": "d72bb8b95fd73739"
   }
 }

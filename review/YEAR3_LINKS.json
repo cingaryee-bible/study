@@ -1,0 +1,7526 @@
+{
+ "date": "2027-01-02",
+ "baseline": "ba71655e615fb6c87f33af7ea8c080dc646afbbc",
+ "methods": {
+  "direct": "本次直接讀取 HTML 或原圖",
+  "web": "以網頁工具取得原頁或文件，含快取",
+  "indexed": "比對檢索收錄內容、同文版本、DOI 或典藏紀錄。非全文可用性保證",
+  "Met objectID": "以館方 API 驗證相同物件編號，非原網頁連通測試"
+ },
+ "notes": "http 為本次直接 GET，0 表示逾時。reader 為讀者端替代入口，保留原註號。每條按原始網址含頁碼計。",
+ "rows": [
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/hosea/",
+   "dayAndNote": [
+    [
+     731,
+     6
+    ],
+    [
+     732,
+     6
+    ],
+    [
+     733,
+     6
+    ],
+    [
+     734,
+     6
+    ],
+    [
+     735,
+     6
+    ],
+    [
+     736,
+     6
+    ],
+    [
+     737,
+     6
+    ],
+    [
+     738,
+     6
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/hosea/"
+  },
+  {
+   "url": "https://enterthebible.org/courses/jonah/lessons/introductory-issues-in-jonah/",
+   "dayAndNote": [
+    [
+     739,
+     9
+    ],
+    [
+     741,
+     6
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/jonah/lessons/introductory-issues-in-jonah/"
+  },
+  {
+   "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27",
+   "dayAndNote": [
+    [
+     739,
+     12
+    ],
+    [
+     743,
+     17
+    ],
+    [
+     781,
+     29
+    ]
+   ],
+   "http": 404,
+   "method": "indexed",
+   "evidence": "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27",
+   "reader": "https://artsandculture.google.com/asset/stone-panels-from-the-south-west-palace-of-sennacherib-room-36-nos-8-10/rAGIgnhEtgM5NA"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/jonah/",
+   "dayAndNote": [
+    [
+     740,
+     6
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/jonah/"
+  },
+  {
+   "url": "https://www.ibr-bbr.org/wp-content/uploads/2021/11/Schnittjer_Who_Knows_on_Joel.pdf#page=15",
+   "dayAndNote": [
+    [
+     744,
+     15
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.ibr-bbr.org/wp-content/uploads/2021/11/Schnittjer_Who_Knows_on_Joel.pdf#page=1"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/isaiah/",
+   "dayAndNote": [
+    [
+     745,
+     8
+    ],
+    [
+     746,
+     16
+    ],
+    [
+     747,
+     17
+    ],
+    [
+     748,
+     11
+    ],
+    [
+     749,
+     8
+    ],
+    [
+     750,
+     8
+    ],
+    [
+     751,
+     8
+    ],
+    [
+     752,
+     8
+    ],
+    [
+     753,
+     6
+    ],
+    [
+     754,
+     6
+    ],
+    [
+     755,
+     9
+    ],
+    [
+     756,
+     9
+    ],
+    [
+     757,
+     8
+    ],
+    [
+     758,
+     17
+    ],
+    [
+     759,
+     8
+    ],
+    [
+     760,
+     40
+    ],
+    [
+     761,
+     12
+    ],
+    [
+     762,
+     12
+    ],
+    [
+     763,
+     32
+    ],
+    [
+     764,
+     16
+    ],
+    [
+     765,
+     33
+    ],
+    [
+     791,
+     9
+    ],
+    [
+     793,
+     9
+    ],
+    [
+     794,
+     8
+    ],
+    [
+     796,
+     9
+    ],
+    [
+     797,
+     9
+    ],
+    [
+     799,
+     8
+    ],
+    [
+     800,
+     8
+    ],
+    [
+     802,
+     8
+    ],
+    [
+     804,
+     13
+    ],
+    [
+     964,
+     7
+    ],
+    [
+     965,
+     7
+    ],
+    [
+     966,
+     7
+    ],
+    [
+     967,
+     7
+    ],
+    [
+     968,
+     7
+    ],
+    [
+     969,
+     7
+    ],
+    [
+     970,
+     7
+    ],
+    [
+     971,
+     7
+    ],
+    [
+     972,
+     7
+    ],
+    [
+     973,
+     7
+    ],
+    [
+     974,
+     7
+    ],
+    [
+     975,
+     7
+    ],
+    [
+     976,
+     12
+    ],
+    [
+     977,
+     13
+    ],
+    [
+     978,
+     12
+    ],
+    [
+     987,
+     7
+    ],
+    [
+     988,
+     7
+    ],
+    [
+     989,
+     7
+    ],
+    [
+     990,
+     7
+    ],
+    [
+     991,
+     7
+    ],
+    [
+     992,
+     7
+    ],
+    [
+     993,
+     7
+    ],
+    [
+     994,
+     7
+    ],
+    [
+     995,
+     7
+    ],
+    [
+     996,
+     7
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/isaiah/"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/1",
+   "dayAndNote": [
+    [
+     746,
+     7
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://bible.usccb.org/bible/isaiah/1"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/3",
+   "dayAndNote": [
+    [
+     748,
+     7
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/isaiah/3"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/4",
+   "dayAndNote": [
+    [
+     748,
+     8
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/isaiah/4"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Various_subjects_of_archaeological_interest._A_primitive_winepress._Cut_in_sloping_rock_west_of_Hebron_road._Kilo_60-61_LOC_matpc.15696.jpg",
+   "dayAndNote": [
+    [
+     749,
+     12
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://commons.wikimedia.org/wiki/File:Various_subjects_of_archaeological_interest._A_primitive_winepress._Cut_in_sloping_rock_west_of_Hebron_road._Kilo_60-61_LOC_matpc.15696.jpg"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/9",
+   "dayAndNote": [
+    [
+     753,
+     8
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/isaiah/9"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/10",
+   "dayAndNote": [
+    [
+     754,
+     8
+    ],
+    [
+     764,
+     28
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/isaiah/10"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/11",
+   "dayAndNote": [
+    [
+     755,
+     11
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://bible.usccb.org/bible/isaiah/11"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/13",
+   "dayAndNote": [
+    [
+     756,
+     6
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/isaiah/13"
+  },
+  {
+   "url": "https://www.iranicaonline.org/articles/babylonia/babylonia-i/",
+   "dayAndNote": [
+    [
+     756,
+     22
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.iranicaonline.org/articles/babylonia/babylonia-i/"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/15",
+   "dayAndNote": [
+    [
+     758,
+     9
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/isaiah/15"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/16",
+   "dayAndNote": [
+    [
+     758,
+     12
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://bible.usccb.org/bible/isaiah/16"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Mesha_stele_(Louvre,_AO_5066).jpg",
+   "dayAndNote": [
+    [
+     758,
+     21
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://commons.wikimedia.org/wiki/File:Mesha_stele_(Louvre,_AO_5066).jpg"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/18",
+   "dayAndNote": [
+    [
+     759,
+     16
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://bible.usccb.org/bible/isaiah/18"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/19",
+   "dayAndNote": [
+    [
+     760,
+     9
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://bible.usccb.org/bible/isaiah/19"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/20",
+   "dayAndNote": [
+    [
+     760,
+     23
+    ],
+    [
+     764,
+     19
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://bible.usccb.org/bible/isaiah/20"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/21",
+   "dayAndNote": [
+    [
+     761,
+     8
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/isaiah/21"
+  },
+  {
+   "url": "https://library.biblicalarchaeology.org/sidebar/isaiahs-ire-the-tomb-of-the-royal-steward/",
+   "dayAndNote": [
+    [
+     762,
+     22
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://library.biblicalarchaeology.org/sidebar/isaiahs-ire-the-tomb-of-the-royal-steward/"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Silwan-inscr.jpg",
+   "dayAndNote": [
+    [
+     762,
+     23
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://commons.wikimedia.org/wiki/File:Silwan-inscr.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Silwan-inscr.jpg",
+   "dayAndNote": [
+    [
+     762,
+     24
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://upload.wikimedia.org/wikipedia/commons/7/74/Silwan-inscr.jpg"
+  },
+  {
+   "url": "https://www.chabad.org/library/bible_cdo/aid/15953/showrashi/true",
+   "dayAndNote": [
+    [
+     762,
+     33
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.chabad.org/library/bible_cdo/aid/15953/showrashi/true"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/23",
+   "dayAndNote": [
+    [
+     763,
+     7
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://bible.usccb.org/bible/isaiah/23"
+  },
+  {
+   "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/phoenician-sailing",
+   "dayAndNote": [
+    [
+     763,
+     13
+    ]
+   ],
+   "http": 429,
+   "method": "web",
+   "evidence": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/phoenician-sailing"
+  },
+  {
+   "url": "https://tyndalebulletin.org/api/v1/articles/29387-the-king-and-the-reader-hermeneutical-reflections-on-1-kings-20-21.pdf#page=10",
+   "dayAndNote": [
+    [
+     771,
+     12
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.tyndalebulletin.org/article/29387-the-king-and-the-reader-hermeneutical-reflections-on-1-kings-20-21"
+  },
+  {
+   "url": "https://academic.oup.com/book/6457",
+   "dayAndNote": [
+    [
+     773,
+     7
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://academic.oup.com/book/6457"
+  },
+  {
+   "url": "https://journals.sagepub.com/doi/10.1177/0309089208094459",
+   "dayAndNote": [
+    [
+     776,
+     7
+    ],
+    [
+     779,
+     14
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://journals.sagepub.com/doi/10.1177/0309089208094459"
+  },
+  {
+   "url": "https://journals.sagepub.com/doi/abs/10.1177/03090892231185163",
+   "dayAndNote": [
+    [
+     777,
+     14
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://journals.sagepub.com/doi/abs/10.1177/03090892231185163"
+  },
+  {
+   "url": "https://bibliographie.uni-tuebingen.de/xmlui/bitstream/handle/10900/148261/Grohmann_045.pdf?sequence=1#page=4",
+   "dayAndNote": [
+    [
+     778,
+     8
+    ]
+   ],
+   "http": 503,
+   "method": "web",
+   "evidence": "https://bibliographie.uni-tuebingen.de/xmlui/bitstream/handle/10900/148261/Grohmann_045.pdf?sequence=1#page=4"
+  },
+  {
+   "url": "https://enterthebible.org/courses/micah/lessons/background-of-micah/",
+   "dayAndNote": [
+    [
+     780,
+     5
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/micah/lessons/background-of-micah/"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/micah/",
+   "dayAndNote": [
+    [
+     780,
+     6
+    ],
+    [
+     780,
+     13
+    ],
+    [
+     781,
+     7
+    ],
+    [
+     782,
+     11
+    ],
+    [
+     783,
+     10
+    ],
+    [
+     784,
+     7
+    ],
+    [
+     785,
+     6
+    ],
+    [
+     786,
+     40
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.thegospelcoalition.org/commentary/micah/"
+  },
+  {
+   "url": "https://enterthebible.org/courses/micah/lessons/introductory-issues-in-micah/",
+   "dayAndNote": [
+    [
+     780,
+     12
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/micah/lessons/introductory-issues-in-micah/"
+  },
+  {
+   "url": "https://www.metmuseum.org/policies/image-resources",
+   "dayAndNote": [
+    [
+     781,
+     19
+    ],
+    [
+     782,
+     34
+    ],
+    [
+     783,
+     48
+    ],
+    [
+     785,
+     42
+    ],
+    [
+     787,
+     20
+    ],
+    [
+     794,
+     48
+    ],
+    [
+     800,
+     53
+    ],
+    [
+     810,
+     33
+    ],
+    [
+     816,
+     27
+    ],
+    [
+     820,
+     42
+    ],
+    [
+     828,
+     49
+    ],
+    [
+     829,
+     39
+    ]
+   ],
+   "http": 429,
+   "method": "web",
+   "evidence": "https://www.metmuseum.org/policies/image-resources"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/micah/4",
+   "dayAndNote": [
+    [
+     783,
+     14
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://bible.usccb.org/bible/micah/4"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/micah/6",
+   "dayAndNote": [
+    [
+     784,
+     6
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/micah/6"
+  },
+  {
+   "url": "https://www.metmuseum.org/hubs/open-access",
+   "dayAndNote": [
+    [
+     784,
+     39
+    ],
+    [
+     786,
+     49
+    ],
+    [
+     788,
+     43
+    ],
+    [
+     789,
+     38
+    ],
+    [
+     790,
+     46
+    ],
+    [
+     792,
+     42
+    ],
+    [
+     793,
+     63
+    ],
+    [
+     795,
+     44
+    ],
+    [
+     796,
+     66
+    ],
+    [
+     797,
+     53
+    ],
+    [
+     798,
+     40
+    ],
+    [
+     799,
+     64
+    ],
+    [
+     801,
+     55
+    ],
+    [
+     802,
+     62
+    ],
+    [
+     803,
+     55
+    ],
+    [
+     804,
+     77
+    ],
+    [
+     805,
+     24
+    ],
+    [
+     806,
+     47
+    ],
+    [
+     807,
+     51
+    ],
+    [
+     808,
+     76
+    ],
+    [
+     809,
+     55
+    ],
+    [
+     812,
+     58
+    ],
+    [
+     813,
+     49
+    ],
+    [
+     817,
+     57
+    ],
+    [
+     818,
+     59
+    ],
+    [
+     821,
+     87
+    ],
+    [
+     825,
+     83
+    ],
+    [
+     826,
+     36
+    ],
+    [
+     827,
+     24
+    ],
+    [
+     830,
+     52
+    ],
+    [
+     831,
+     30
+    ],
+    [
+     832,
+     52
+    ],
+    [
+     833,
+     67
+    ],
+    [
+     834,
+     69
+    ],
+    [
+     835,
+     70
+    ],
+    [
+     836,
+     44
+    ],
+    [
+     837,
+     50
+    ],
+    [
+     838,
+     42
+    ],
+    [
+     839,
+     23
+    ],
+    [
+     840,
+     24
+    ],
+    [
+     842,
+     41
+    ],
+    [
+     843,
+     37
+    ],
+    [
+     844,
+     37
+    ],
+    [
+     845,
+     45
+    ],
+    [
+     846,
+     23
+    ],
+    [
+     847,
+     17
+    ],
+    [
+     848,
+     21
+    ],
+    [
+     849,
+     22
+    ],
+    [
+     850,
+     27
+    ],
+    [
+     851,
+     12
+    ],
+    [
+     852,
+     12
+    ],
+    [
+     853,
+     12
+    ],
+    [
+     854,
+     12
+    ],
+    [
+     855,
+     12
+    ],
+    [
+     856,
+     12
+    ],
+    [
+     857,
+     43
+    ],
+    [
+     858,
+     53
+    ],
+    [
+     859,
+     48
+    ],
+    [
+     860,
+     27
+    ],
+    [
+     861,
+     34
+    ],
+    [
+     862,
+     34
+    ],
+    [
+     863,
+     26
+    ],
+    [
+     864,
+     28
+    ],
+    [
+     865,
+     27
+    ],
+    [
+     866,
+     27
+    ],
+    [
+     867,
+     30
+    ],
+    [
+     868,
+     19
+    ],
+    [
+     869,
+     18
+    ],
+    [
+     870,
+     23
+    ],
+    [
+     871,
+     19
+    ],
+    [
+     872,
+     19
+    ],
+    [
+     873,
+     20
+    ],
+    [
+     874,
+     22
+    ],
+    [
+     875,
+     24
+    ],
+    [
+     876,
+     32
+    ],
+    [
+     877,
+     23
+    ],
+    [
+     878,
+     32
+    ],
+    [
+     879,
+     30
+    ],
+    [
+     880,
+     33
+    ],
+    [
+     881,
+     38
+    ],
+    [
+     882,
+     40
+    ],
+    [
+     883,
+     13
+    ],
+    [
+     884,
+     17
+    ],
+    [
+     885,
+     12
+    ],
+    [
+     886,
+     16
+    ],
+    [
+     887,
+     12
+    ],
+    [
+     888,
+     17
+    ],
+    [
+     889,
+     17
+    ],
+    [
+     890,
+     17
+    ],
+    [
+     891,
+     12
+    ],
+    [
+     892,
+     18
+    ],
+    [
+     893,
+     12
+    ],
+    [
+     894,
+     12
+    ],
+    [
+     895,
+     12
+    ],
+    [
+     896,
+     12
+    ],
+    [
+     897,
+     12
+    ],
+    [
+     898,
+     28
+    ],
+    [
+     899,
+     26
+    ],
+    [
+     900,
+     18
+    ],
+    [
+     901,
+     21
+    ],
+    [
+     902,
+     22
+    ],
+    [
+     903,
+     21
+    ],
+    [
+     904,
+     23
+    ],
+    [
+     905,
+     22
+    ],
+    [
+     906,
+     38
+    ],
+    [
+     907,
+     19
+    ],
+    [
+     908,
+     12
+    ],
+    [
+     909,
+     19
+    ],
+    [
+     910,
+     24
+    ],
+    [
+     911,
+     14
+    ],
+    [
+     912,
+     17
+    ],
+    [
+     913,
+     9
+    ],
+    [
+     914,
+     9
+    ],
+    [
+     915,
+     9
+    ],
+    [
+     916,
+     9
+    ],
+    [
+     917,
+     9
+    ],
+    [
+     918,
+     9
+    ],
+    [
+     919,
+     9
+    ],
+    [
+     920,
+     9
+    ],
+    [
+     921,
+     9
+    ],
+    [
+     922,
+     9
+    ],
+    [
+     923,
+     9
+    ],
+    [
+     924,
+     9
+    ],
+    [
+     925,
+     9
+    ],
+    [
+     926,
+     9
+    ],
+    [
+     927,
+     9
+    ],
+    [
+     928,
+     9
+    ],
+    [
+     929,
+     9
+    ],
+    [
+     930,
+     20
+    ],
+    [
+     931,
+     9
+    ],
+    [
+     932,
+     11
+    ],
+    [
+     933,
+     10
+    ],
+    [
+     934,
+     9
+    ],
+    [
+     935,
+     11
+    ],
+    [
+     936,
+     11
+    ],
+    [
+     937,
+     10
+    ],
+    [
+     938,
+     11
+    ],
+    [
+     939,
+     13
+    ],
+    [
+     940,
+     9
+    ],
+    [
+     941,
+     12
+    ],
+    [
+     942,
+     11
+    ],
+    [
+     943,
+     18
+    ],
+    [
+     944,
+     9
+    ],
+    [
+     945,
+     9
+    ],
+    [
+     946,
+     9
+    ],
+    [
+     947,
+     9
+    ],
+    [
+     948,
+     9
+    ],
+    [
+     949,
+     9
+    ],
+    [
+     950,
+     9
+    ],
+    [
+     951,
+     9
+    ],
+    [
+     952,
+     9
+    ],
+    [
+     953,
+     9
+    ],
+    [
+     954,
+     9
+    ],
+    [
+     955,
+     9
+    ],
+    [
+     956,
+     9
+    ],
+    [
+     957,
+     9
+    ],
+    [
+     958,
+     9
+    ],
+    [
+     959,
+     9
+    ],
+    [
+     960,
+     9
+    ],
+    [
+     961,
+     9
+    ],
+    [
+     962,
+     9
+    ],
+    [
+     963,
+     26
+    ],
+    [
+     964,
+     9
+    ],
+    [
+     965,
+     9
+    ],
+    [
+     966,
+     9
+    ],
+    [
+     967,
+     9
+    ],
+    [
+     968,
+     9
+    ],
+    [
+     969,
+     9
+    ],
+    [
+     970,
+     9
+    ],
+    [
+     971,
+     9
+    ],
+    [
+     972,
+     15
+    ],
+    [
+     973,
+     15
+    ],
+    [
+     974,
+     15
+    ],
+    [
+     975,
+     16
+    ],
+    [
+     976,
+     22
+    ],
+    [
+     977,
+     26
+    ],
+    [
+     978,
+     23
+    ],
+    [
+     979,
+     17
+    ],
+    [
+     980,
+     19
+    ],
+    [
+     981,
+     17
+    ],
+    [
+     982,
+     17
+    ],
+    [
+     983,
+     16
+    ],
+    [
+     984,
+     20
+    ],
+    [
+     985,
+     10
+    ],
+    [
+     986,
+     10
+    ],
+    [
+     987,
+     10
+    ],
+    [
+     988,
+     10
+    ],
+    [
+     989,
+     10
+    ],
+    [
+     990,
+     10
+    ],
+    [
+     991,
+     10
+    ],
+    [
+     992,
+     10
+    ],
+    [
+     993,
+     10
+    ],
+    [
+     994,
+     10
+    ],
+    [
+     995,
+     10
+    ],
+    [
+     996,
+     10
+    ],
+    [
+     997,
+     23
+    ],
+    [
+     998,
+     16
+    ],
+    [
+     999,
+     14
+    ],
+    [
+     1000,
+     16
+    ],
+    [
+     1001,
+     15
+    ],
+    [
+     1002,
+     17
+    ],
+    [
+     1003,
+     17
+    ],
+    [
+     1004,
+     10
+    ],
+    [
+     1005,
+     10
+    ],
+    [
+     1006,
+     10
+    ],
+    [
+     1007,
+     17
+    ],
+    [
+     1008,
+     14
+    ],
+    [
+     1009,
+     15
+    ],
+    [
+     1010,
+     17
+    ],
+    [
+     1011,
+     29
+    ],
+    [
+     1012,
+     24
+    ],
+    [
+     1013,
+     14
+    ],
+    [
+     1014,
+     13
+    ],
+    [
+     1015,
+     19
+    ],
+    [
+     1016,
+     19
+    ],
+    [
+     1017,
+     14
+    ],
+    [
+     1018,
+     15
+    ],
+    [
+     1019,
+     17
+    ],
+    [
+     1020,
+     14
+    ],
+    [
+     1021,
+     17
+    ],
+    [
+     1022,
+     17
+    ],
+    [
+     1023,
+     20
+    ],
+    [
+     1024,
+     13
+    ],
+    [
+     1025,
+     14
+    ],
+    [
+     1026,
+     13
+    ],
+    [
+     1027,
+     12
+    ],
+    [
+     1028,
+     13
+    ],
+    [
+     1029,
+     17
+    ],
+    [
+     1030,
+     12
+    ],
+    [
+     1031,
+     12
+    ],
+    [
+     1032,
+     17
+    ],
+    [
+     1033,
+     21
+    ],
+    [
+     1034,
+     17
+    ],
+    [
+     1035,
+     17
+    ],
+    [
+     1036,
+     18
+    ],
+    [
+     1037,
+     21
+    ],
+    [
+     1038,
+     22
+    ],
+    [
+     1039,
+     24
+    ],
+    [
+     1040,
+     16
+    ],
+    [
+     1041,
+     14
+    ],
+    [
+     1042,
+     12
+    ],
+    [
+     1043,
+     12
+    ],
+    [
+     1044,
+     12
+    ],
+    [
+     1045,
+     13
+    ],
+    [
+     1046,
+     12
+    ],
+    [
+     1047,
+     13
+    ],
+    [
+     1048,
+     15
+    ],
+    [
+     1049,
+     12
+    ],
+    [
+     1050,
+     14
+    ],
+    [
+     1051,
+     18
+    ],
+    [
+     1052,
+     23
+    ],
+    [
+     1053,
+     15
+    ],
+    [
+     1054,
+     15
+    ],
+    [
+     1055,
+     14
+    ],
+    [
+     1056,
+     14
+    ],
+    [
+     1057,
+     21
+    ],
+    [
+     1058,
+     25
+    ],
+    [
+     1059,
+     20
+    ],
+    [
+     1060,
+     21
+    ],
+    [
+     1061,
+     25
+    ],
+    [
+     1062,
+     13
+    ],
+    [
+     1063,
+     13
+    ],
+    [
+     1064,
+     14
+    ],
+    [
+     1065,
+     16
+    ],
+    [
+     1066,
+     17
+    ],
+    [
+     1067,
+     15
+    ],
+    [
+     1068,
+     13
+    ],
+    [
+     1069,
+     18
+    ],
+    [
+     1070,
+     14
+    ],
+    [
+     1071,
+     29
+    ],
+    [
+     1072,
+     17
+    ],
+    [
+     1073,
+     16
+    ],
+    [
+     1074,
+     16
+    ],
+    [
+     1075,
+     14
+    ],
+    [
+     1076,
+     20
+    ],
+    [
+     1077,
+     23
+    ],
+    [
+     1078,
+     17
+    ],
+    [
+     1079,
+     16
+    ],
+    [
+     1080,
+     17
+    ],
+    [
+     1081,
+     20
+    ],
+    [
+     1082,
+     18
+    ],
+    [
+     1083,
+     16
+    ],
+    [
+     1084,
+     20
+    ],
+    [
+     1085,
+     15
+    ],
+    [
+     1086,
+     15
+    ],
+    [
+     1087,
+     16
+    ],
+    [
+     1088,
+     17
+    ],
+    [
+     1089,
+     16
+    ],
+    [
+     1090,
+     16
+    ],
+    [
+     1091,
+     14
+    ],
+    [
+     1092,
+     14
+    ],
+    [
+     1093,
+     14
+    ],
+    [
+     1094,
+     14
+    ],
+    [
+     1095,
+     17
+    ]
+   ],
+   "http": 429,
+   "method": "web",
+   "evidence": "https://www.metmuseum.org/hubs/open-access"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/micah/7",
+   "dayAndNote": [
+    [
+     785,
+     7
+    ],
+    [
+     786,
+     41
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/micah/7"
+  },
+  {
+   "url": "https://www.metmuseum.org/essays/nineveh",
+   "dayAndNote": [
+    [
+     787,
+     16
+    ],
+    [
+     788,
+     40
+    ],
+    [
+     790,
+     54
+    ],
+    [
+     824,
+     68
+    ]
+   ],
+   "http": 429,
+   "method": "web",
+   "evidence": "https://www.metmuseum.org/essays/nineveh"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/nahum/1",
+   "dayAndNote": [
+    [
+     788,
+     13
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/nahum/1"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/nahum/2",
+   "dayAndNote": [
+    [
+     788,
+     14
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/nahum/2"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/nahum/3",
+   "dayAndNote": [
+    [
+     789,
+     13
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://bible.usccb.org/bible/nahum/3"
+  },
+  {
+   "url": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+   "dayAndNote": [
+    [
+     791,
+     57
+    ]
+   ],
+   "http": 429,
+   "method": "web",
+   "evidence": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/25",
+   "dayAndNote": [
+    [
+     792,
+     10
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/isaiah/25"
+  },
+  {
+   "url": "https://media.thegospelcoalition.org/wp-content/uploads/2024/01/08222329/ForTheLoveOfGodVol2.pdf",
+   "dayAndNote": [
+    [
+     792,
+     12
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://media.thegospelcoalition.org/wp-content/uploads/2024/01/08222329/ForTheLoveOfGodVol2.pdf"
+  },
+  {
+   "url": "https://etsjets.org/wp-content/uploads/JETS_65.4_753-71_Harriman.pdf#page=12",
+   "dayAndNote": [
+    [
+     793,
+     11
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://etsjets.org/wp-content/uploads/JETS_65.4_753-71_Harriman.pdf#page=12"
+  },
+  {
+   "url": "https://www.tyndalebulletin.org/article/30296.pdf",
+   "dayAndNote": [
+    [
+     793,
+     12
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.tyndalebulletin.org/article/30296-the-intertextual-relationship-of-daniel-12-2-and-isaiah-26-19-evidence-from-qumran-and-the-greek-versions.pdf#page=1"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/28",
+   "dayAndNote": [
+    [
+     795,
+     8
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/isaiah/28"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/themelios/article/the-cryptic-saying-of-isaiah-28-and-pauls-controversy-over-tongues-in-1-corinthians-14/",
+   "dayAndNote": [
+    [
+     795,
+     9
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.thegospelcoalition.org/themelios/article/the-cryptic-saying-of-isaiah-28-and-pauls-controversy-over-tongues-in-1-corinthians-14/"
+  },
+  {
+   "url": "https://www.tyndalebulletin.org/article/31656-the-siege-and-deliverance-of-the-city-of-david-in-isaiah-29-1-8.pdf",
+   "dayAndNote": [
+    [
+     796,
+     11
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.tyndalebulletin.org/article/31656.pdf#page=1"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/30",
+   "dayAndNote": [
+    [
+     797,
+     8
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/isaiah/30"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/31",
+   "dayAndNote": [
+    [
+     798,
+     8
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://bible.usccb.org/bible/isaiah/31"
+  },
+  {
+   "url": "https://repository.sbts.edu/bitstream/handle/10392/6770/Chan_sbts_0207D_10690.pdf?isAllowed=y&sequence=1#page=194",
+   "dayAndNote": [
+    [
+     799,
+     10
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://repository.sbts.edu/bitstream/handle/10392/6770/Chan_sbts_0207D_10690.pdf?isAllowed=y&sequence=1#page=2"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/isaiah/33",
+   "dayAndNote": [
+    [
+     800,
+     12
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://bible.usccb.org/bible/isaiah/33"
+  },
+  {
+   "url": "https://www.galaxie.com/article/bsac152-607-02",
+   "dayAndNote": [
+    [
+     800,
+     13
+    ]
+   ],
+   "http": 522,
+   "method": "web",
+   "evidence": "https://www.galaxie.com/article/bsac152-607-02"
+  },
+  {
+   "url": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/113._The_Infinitive_Absolute",
+   "dayAndNote": [
+    [
+     802,
+     11
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/113._The_Infinitive_Absolute"
+  },
+  {
+   "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/sennacherib-and-jerusalem",
+   "dayAndNote": [
+    [
+     803,
+     51
+    ]
+   ],
+   "http": 429,
+   "method": "web",
+   "evidence": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/sennacherib-and-jerusalem"
+  },
+  {
+   "url": "https://build.oracc.org/rinap/downloads/Leichty_RINAP_4.pdf",
+   "dayAndNote": [
+    [
+     803,
+     53
+    ]
+   ],
+   "http": 503,
+   "method": "indexed",
+   "evidence": "https://build.oracc.org/rinap/downloads/Leichty_RINAP_4.pdf#page=38"
+  },
+  {
+   "url": "https://pure.qub.ac.uk/files/183790487/A_False_Messiah._A_Holistic_Literary_and_Theological_Reading_of_Isaiah_s_use_of_the_Hezekiah_Narratives.pdf#page=189",
+   "dayAndNote": [
+    [
+     804,
+     14
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://pure.qub.ac.uk/files/183790487/A_False_Messiah._A_Holistic_Literary_and_Theological_Reading_of_Isaiah_s_use_of_the_Hezekiah_Narratives.pdf#page=2"
+  },
+  {
+   "url": "https://enterthebible.org/courses/2-chronicles/lessons/introductory-issues-in-2-chronicles/",
+   "dayAndNote": [
+    [
+     805,
+     9
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/2-chronicles/lessons/introductory-issues-in-2-chronicles/"
+  },
+  {
+   "url": "https://classic.net.bible.org/dictionary.php?word=Chronicles%2C+Books+of",
+   "dayAndNote": [
+    [
+     805,
+     10
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://classic.net.bible.org/dictionary.php?word=Chronicles%2C+Books+of"
+  },
+  {
+   "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3532/SeanCookPhDThesis.pdf#page=144",
+   "dayAndNote": [
+    [
+     806,
+     9
+    ]
+   ],
+   "http": 0,
+   "method": "indexed",
+   "evidence": "https://research-repository.st-andrews.ac.uk/handle/10023/3532",
+   "reader": "https://research-repository.st-andrews.ac.uk/handle/10023/3532"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/course/knowing-the-bible-1-2-chronicles/",
+   "dayAndNote": [
+    [
+     807,
+     11
+    ],
+    [
+     809,
+     11
+    ],
+    [
+     813,
+     8
+    ],
+    [
+     815,
+     11
+    ],
+    [
+     818,
+     13
+    ],
+    [
+     821,
+     18
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/course/knowing-the-bible-1-2-chronicles/"
+  },
+  {
+   "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3532/SeanCookPhDThesis.pdf#page=148",
+   "dayAndNote": [
+    [
+     807,
+     12
+    ]
+   ],
+   "http": 0,
+   "method": "indexed",
+   "evidence": "https://research-repository.st-andrews.ac.uk/handle/10023/3532",
+   "reader": "https://research-repository.st-andrews.ac.uk/handle/10023/3532"
+  },
+  {
+   "url": "https://repository.nwu.ac.za/server/api/core/bitstreams/0bf33041-4283-4497-92ed-8bb9dc55ebea/content#page=103",
+   "dayAndNote": [
+    [
+     809,
+     12
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://repository.nwu.ac.za/server/api/core/bitstreams/0bf33041-4283-4497-92ed-8bb9dc55ebea/content#page=103"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File%3AThe_terrible_plague_of_locusts_in_Palestine%2C_March-June_1915._Close-up_of_same_tree%2C_showing_the_locusts_feasting._LOC_matpc.01903.jpg",
+   "dayAndNote": [
+    [
+     811,
+     11
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://commons.wikimedia.org/wiki/File%3AThe_terrible_plague_of_locusts_in_Palestine%2C_March-June_1915._Close-up_of_same_tree%2C_showing_the_locusts_feasting._LOC_matpc.01903.jpg"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/article/god-promise-bless-america/",
+   "dayAndNote": [
+    [
+     811,
+     51
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/article/god-promise-bless-america/"
+  },
+  {
+   "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3532/SeanCookPhDThesis.pdf",
+   "dayAndNote": [
+    [
+     812,
+     13
+    ]
+   ],
+   "http": 0,
+   "method": "indexed",
+   "evidence": "https://research-repository.st-andrews.ac.uk/handle/10023/3532",
+   "reader": "https://research-repository.st-andrews.ac.uk/handle/10023/3532"
+  },
+  {
+   "url": "https://www.loc.gov/pictures/item/2019637006/",
+   "dayAndNote": [
+    [
+     814,
+     70
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.loc.gov/pictures/item/2019637006/"
+  },
+  {
+   "url": "https://www.loc.gov/pictures/item/2019704379/",
+   "dayAndNote": [
+    [
+     815,
+     62
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.loc.gov/resource/matpc.13006/"
+  },
+  {
+   "url": "https://www.mdpi.com/2077-1444/14/4/446",
+   "dayAndNote": [
+    [
+     818,
+     10
+    ],
+    [
+     821,
+     15
+    ],
+    [
+     832,
+     11
+    ],
+    [
+     834,
+     11
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.mdpi.com/2077-1444/14/4/446"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Torah2.jpg",
+   "dayAndNote": [
+    [
+     819,
+     31
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://commons.wikimedia.org/wiki/File:Torah2.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Torah2.jpg",
+   "dayAndNote": [
+    [
+     819,
+     32
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Torah2.jpg"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/devotionals/read-the-bible/1-kings-22-1-thessalonians-5-daniel-4-psalms-108-109/",
+   "dayAndNote": [
+    [
+     820,
+     27
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.thegospelcoalition.org/devotionals/read-the-bible/1-kings-22-1-thessalonians-5-daniel-4-psalms-108-109/"
+  },
+  {
+   "url": "https://jasonderouchie.com/wp-content/uploads/2017/02/2025-Zephaniah-ZECOT-sample-DeRouchie.pdf",
+   "dayAndNote": [
+    [
+     822,
+     10
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://jasonderouchie.com/wp-content/uploads/2017/02/2025-Zephaniah-ZECOT-sample-DeRouchie.pdf"
+  },
+  {
+   "url": "https://enterthebible.org/courses/zephaniah/lessons/summary-of-zephaniah/",
+   "dayAndNote": [
+    [
+     822,
+     12
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/zephaniah/lessons/summary-of-zephaniah/"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Paleo-Hebrew_seal.jpg",
+   "dayAndNote": [
+    [
+     822,
+     29
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://commons.wikimedia.org/wiki/File:Paleo-Hebrew_seal.jpg"
+  },
+  {
+   "url": "https://repositorio.uca.edu.ar/bitstream/123456789/8017/1/constructs-prophecy-former-latter-prophets.pdf",
+   "dayAndNote": [
+    [
+     823,
+     8
+    ]
+   ],
+   "http": 503,
+   "method": "indexed",
+   "evidence": "https://repositorio.uca.edu.ar/bitstream/123456789/8017/1/constructs-prophecy-former-latter-prophets.pdf#page=136"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Silver_Hoard,_Ekron,_7th_Century_BC_(42499639944).jpg",
+   "dayAndNote": [
+    [
+     823,
+     53
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://commons.wikimedia.org/wiki/File:Silver_Hoard,_Ekron,_7th_Century_BC_(42499639944).jpg"
+  },
+  {
+   "url": "https://www.journals.uchicago.edu/doi/10.2307/1357424",
+   "dayAndNote": [
+    [
+     823,
+     55
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.journals.uchicago.edu/doi/10.2307/1357424"
+  },
+  {
+   "url": "https://journals.sagepub.com/doi/abs/10.1177/0309089219862823",
+   "dayAndNote": [
+    [
+     825,
+     12
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://journals.sagepub.com/doi/full/10.1177/0309089219862823"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/habakkuk/",
+   "dayAndNote": [
+    [
+     827,
+     12
+    ],
+    [
+     828,
+     7
+    ],
+    [
+     829,
+     7
+    ],
+    [
+     830,
+     8
+    ],
+    [
+     831,
+     25
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.thegospelcoalition.org/commentary/habakkuk/"
+  },
+  {
+   "url": "https://enterthebible.org/courses/habakkuk/lessons/summary-of-habakkuk/",
+   "dayAndNote": [
+    [
+     827,
+     27
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/habakkuk/lessons/summary-of-habakkuk/"
+  },
+  {
+   "url": "https://files.core.ac.uk/download/151480501.pdf#page=182",
+   "dayAndNote": [
+    [
+     834,
+     10
+    ]
+   ],
+   "http": 503,
+   "method": "indexed",
+   "evidence": "https://files.core.ac.uk/download/151480501.pdf#page=1"
+  },
+  {
+   "url": "https://store.thegospelcoalition.org/assets/product_downloads/6477/9780805464375_Sample.pdf#page=122",
+   "dayAndNote": [
+    [
+     834,
+     33
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://store.thegospelcoalition.org/assets/product_downloads/6477/9780805464375_Sample.pdf#page=6"
+  },
+  {
+   "url": "https://etsjets.org/wp-content/uploads/2010/07/files_JETS-PDFs_39_39-1_39-1-pp071-101_JETS.pdf#page=11",
+   "dayAndNote": [
+    [
+     835,
+     12
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://etsjets.org/wp-content/uploads/2010/07/files_JETS-PDFs_39_39-1_39-1-pp071-101_JETS.pdf#page=11"
+  },
+  {
+   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110707014-006/pdf?licenseType=open-access",
+   "dayAndNote": [
+    [
+     838,
+     10
+    ]
+   ],
+   "http": 202,
+   "method": "web",
+   "evidence": "https://www.degruyterbrill.com/document/doi/10.1515/9783110707014-006/pdf?licenseType=open-access"
+  },
+  {
+   "url": "https://www.saet.ac.uk/Christianity/SacrificeandtheOldTestament",
+   "dayAndNote": [
+    [
+     838,
+     11
+    ]
+   ],
+   "http": 503,
+   "method": "web",
+   "evidence": "https://www.saet.ac.uk/Christianity/SacrificeandtheOldTestament"
+  },
+  {
+   "url": "https://oracc.museum.upenn.edu/rinap/downloads/Grayson_Novotny_RINAP_3_2.pdf#page=38",
+   "dayAndNote": [
+    [
+     841,
+     17
+    ]
+   ],
+   "http": 503,
+   "method": "indexed",
+   "evidence": "https://oracc.museum.upenn.edu/rinap/downloads/Grayson_Novotny_RINAP_3_2.pdf#page=20",
+   "reader": "https://epub.ub.uni-muenchen.de/31824/1/Grayson_Novotny_RINAP_3_2.pdf#page=38"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:HezekiahTunnel.jpg",
+   "dayAndNote": [
+    [
+     841,
+     23
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://commons.wikimedia.org/wiki/File:HezekiahTunnel.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/HezekiahTunnel.jpg",
+   "dayAndNote": [
+    [
+     841,
+     24
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://upload.wikimedia.org/wikipedia/commons/6/68/HezekiahTunnel.jpg"
+  },
+  {
+   "url": "https://doi.org/10.1179/033443511X13099584885268",
+   "dayAndNote": [
+    [
+     841,
+     26
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.tandfonline.com/doi/abs/10.1179/033443511x13099584885268"
+  },
+  {
+   "url": "https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/126866/FischerG_231_Manuskript.pdf?isAllowed=y&sequence=1",
+   "dayAndNote": [
+    [
+     846,
+     24
+    ]
+   ],
+   "http": 503,
+   "method": "indexed",
+   "evidence": "https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/126866/FischerG_231_Manuskript.pdf?isAllowed=y&sequence=1#page=2"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/jeremiah/",
+   "dayAndNote": [
+    [
+     847,
+     14
+    ],
+    [
+     848,
+     18
+    ],
+    [
+     849,
+     13
+    ],
+    [
+     850,
+     17
+    ],
+    [
+     853,
+     45
+    ],
+    [
+     860,
+     18
+    ],
+    [
+     861,
+     23
+    ],
+    [
+     862,
+     21
+    ],
+    [
+     863,
+     17
+    ],
+    [
+     864,
+     18
+    ],
+    [
+     865,
+     17
+    ],
+    [
+     866,
+     19
+    ],
+    [
+     867,
+     17
+    ],
+    [
+     877,
+     14
+    ],
+    [
+     878,
+     23
+    ],
+    [
+     879,
+     20
+    ],
+    [
+     880,
+     23
+    ],
+    [
+     881,
+     22
+    ],
+    [
+     882,
+     27
+    ],
+    [
+     883,
+     9
+    ],
+    [
+     884,
+     13
+    ],
+    [
+     885,
+     8
+    ],
+    [
+     886,
+     12
+    ],
+    [
+     887,
+     8
+    ],
+    [
+     888,
+     13
+    ],
+    [
+     889,
+     13
+    ],
+    [
+     890,
+     13
+    ],
+    [
+     891,
+     8
+    ],
+    [
+     892,
+     14
+    ],
+    [
+     893,
+     8
+    ],
+    [
+     894,
+     8
+    ],
+    [
+     895,
+     8
+    ],
+    [
+     896,
+     8
+    ],
+    [
+     897,
+     8
+    ],
+    [
+     898,
+     24
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/jeremiah/"
+  },
+  {
+   "url": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/22-4_Jeremiah/Caught%20in%20the%20Middle%3B%20Jeremiah%27s%20Vocational%20Crisis.pdf#page=1",
+   "dayAndNote": [
+    [
+     862,
+     22
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://wordandworld.luthersem.edu/wp-content/uploads/pdfs/22-4_Jeremiah/Caught%20in%20the%20Middle%3B%20Jeremiah%27s%20Vocational%20Crisis.pdf#page=1"
+  },
+  {
+   "url": "https://eprints.soas.ac.uk/5123/1/Palace_names.pdf#page=5",
+   "dayAndNote": [
+    [
+     897,
+     32
+    ]
+   ],
+   "http": 503,
+   "method": "indexed",
+   "evidence": "https://eprints.soas.ac.uk/5123/1/Palace_names.pdf#page=1"
+  },
+  {
+   "url": "https://enterthebible.org/courses/lamentations/lessons/background-of-lamentations/",
+   "dayAndNote": [
+    [
+     899,
+     14
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/lamentations/lessons/background-of-lamentations/"
+  },
+  {
+   "url": "https://enterthebible.org/courses/lamentations/lessons/introductory-issues-in-lamentations/",
+   "dayAndNote": [
+    [
+     899,
+     15
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/lamentations/lessons/introductory-issues-in-lamentations/"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/lamentations/",
+   "dayAndNote": [
+    [
+     899,
+     17
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/lamentations/"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/obadiah/",
+   "dayAndNote": [
+    [
+     907,
+     8
+    ],
+    [
+     908,
+     7
+    ],
+    [
+     909,
+     16
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/obadiah/"
+  },
+  {
+   "url": "https://enterthebible.org/courses/obadiah/lessons/background-of-obadiah/",
+   "dayAndNote": [
+    [
+     907,
+     9
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/obadiah/lessons/background-of-obadiah/"
+  },
+  {
+   "url": "https://enterthebible.org/courses/obadiah/lessons/introductory-issues-in-obadiah/",
+   "dayAndNote": [
+    [
+     907,
+     10
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/obadiah/lessons/introductory-issues-in-obadiah/"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/ezekiel/",
+   "dayAndNote": [
+    [
+     910,
+     8
+    ],
+    [
+     911,
+     7
+    ],
+    [
+     912,
+     8
+    ],
+    [
+     913,
+     6
+    ],
+    [
+     914,
+     6
+    ],
+    [
+     915,
+     6
+    ],
+    [
+     916,
+     6
+    ],
+    [
+     917,
+     6
+    ],
+    [
+     918,
+     6
+    ],
+    [
+     919,
+     6
+    ],
+    [
+     920,
+     6
+    ],
+    [
+     921,
+     6
+    ],
+    [
+     922,
+     6
+    ],
+    [
+     923,
+     6
+    ],
+    [
+     924,
+     6
+    ],
+    [
+     925,
+     6
+    ],
+    [
+     926,
+     6
+    ],
+    [
+     927,
+     6
+    ],
+    [
+     928,
+     6
+    ],
+    [
+     929,
+     6
+    ],
+    [
+     944,
+     6
+    ],
+    [
+     945,
+     6
+    ],
+    [
+     946,
+     6
+    ],
+    [
+     947,
+     6
+    ],
+    [
+     948,
+     6
+    ],
+    [
+     949,
+     6
+    ],
+    [
+     950,
+     6
+    ],
+    [
+     951,
+     6
+    ],
+    [
+     952,
+     6
+    ],
+    [
+     953,
+     6
+    ],
+    [
+     954,
+     6
+    ],
+    [
+     955,
+     6
+    ],
+    [
+     956,
+     6
+    ],
+    [
+     957,
+     6
+    ],
+    [
+     958,
+     6
+    ],
+    [
+     959,
+     6
+    ],
+    [
+     960,
+     6
+    ],
+    [
+     961,
+     6
+    ],
+    [
+     962,
+     6
+    ],
+    [
+     963,
+     18
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/ezekiel/"
+  },
+  {
+   "url": "https://enterthebible.org/courses/ezekiel/lessons/introductory-issues-in-ezekiel/",
+   "dayAndNote": [
+    [
+     910,
+     9
+    ],
+    [
+     912,
+     7
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/ezekiel/lessons/introductory-issues-in-ezekiel/"
+  },
+  {
+   "url": "https://enterthebible.org/passage/ezekiel-11-3-introduction/",
+   "dayAndNote": [
+    [
+     910,
+     12
+    ],
+    [
+     911,
+     5
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/passage/ezekiel-11-3-introduction/"
+  },
+  {
+   "url": "https://enterthebible.org/courses/ezekiel/lessons/background-of-ezekiel/",
+   "dayAndNote": [
+    [
+     910,
+     13
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/ezekiel/lessons/background-of-ezekiel/"
+  },
+  {
+   "url": "https://enterthebible.org/passage/ezekiel-14-28-vision-of-the-glory-of-the-lord/",
+   "dayAndNote": [
+    [
+     911,
+     11
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/passage/ezekiel-14-28-vision-of-the-glory-of-the-lord/"
+  },
+  {
+   "url": "https://enterthebible.org/passage/ezekiel-21-33-the-call-of-the-prophet-and-the-scroll/",
+   "dayAndNote": [
+    [
+     912,
+     6
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/passage/ezekiel-21-33-the-call-of-the-prophet-and-the-scroll/"
+  },
+  {
+   "url": "https://enterthebible.org/passage/ezekiel-316-21-the-prophet-as-a-watchman/",
+   "dayAndNote": [
+    [
+     912,
+     14
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://enterthebible.org/passage/ezekiel-316-21-the-prophet-as-a-watchman/"
+  },
+  {
+   "url": "https://classic.net.bible.org/passage.php?passage=eze+14%3A14%3B28%3A3",
+   "dayAndNote": [
+    [
+     920,
+     19
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://classic.net.bible.org/passage.php?passage=eze+14%3A14%3B28%3A3"
+  },
+  {
+   "url": "https://enterthebible.org/passage/ezekiel-161-63-israel-the-unfaithful-wife/",
+   "dayAndNote": [
+    [
+     921,
+     13
+    ],
+    [
+     928,
+     17
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/passage/ezekiel-161-63-israel-the-unfaithful-wife/"
+  },
+  {
+   "url": "https://enterthebible.org/courses/daniel/lessons/introductory-issues-in-daniel/",
+   "dayAndNote": [
+    [
+     930,
+     3
+    ],
+    [
+     931,
+     14
+    ],
+    [
+     932,
+     6
+    ],
+    [
+     935,
+     14
+    ],
+    [
+     936,
+     20
+    ],
+    [
+     937,
+     13
+    ],
+    [
+     938,
+     3
+    ],
+    [
+     941,
+     17
+    ],
+    [
+     942,
+     6
+    ],
+    [
+     943,
+     32
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/daniel/lessons/introductory-issues-in-daniel/"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/daniel/",
+   "dayAndNote": [
+    [
+     930,
+     4
+    ],
+    [
+     931,
+     6
+    ],
+    [
+     932,
+     7
+    ],
+    [
+     933,
+     6
+    ],
+    [
+     934,
+     6
+    ],
+    [
+     935,
+     5
+    ],
+    [
+     936,
+     2
+    ],
+    [
+     937,
+     7
+    ],
+    [
+     938,
+     6
+    ],
+    [
+     939,
+     7
+    ],
+    [
+     940,
+     4
+    ],
+    [
+     941,
+     7
+    ],
+    [
+     942,
+     7
+    ],
+    [
+     943,
+     8
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/daniel/"
+  },
+  {
+   "url": "https://etsjets.org/wp-content/uploads/2010/10/files_JETS-PDFs_53_53-3_Chisholm_JETS_53-3_pp_561-577.pdf#page=10",
+   "dayAndNote": [
+    [
+     945,
+     16
+    ],
+    [
+     948,
+     19
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://etsjets.org/wp-content/uploads/2010/10/files_JETS-PDFs_53_53-3_Chisholm_JETS_53-3_pp_561-577.pdf#page=10"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/psalm-73-psalm-89/",
+   "dayAndNote": [
+    [
+     979,
+     6
+    ],
+    [
+     980,
+     10
+    ],
+    [
+     981,
+     10
+    ],
+    [
+     982,
+     10
+    ],
+    [
+     983,
+     7
+    ],
+    [
+     984,
+     7
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/psalm-73-psalm-89/"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/psalm-90-psalm-106/",
+   "dayAndNote": [
+    [
+     985,
+     7
+    ],
+    [
+     986,
+     7
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/psalm-90-psalm-106/"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/ezra/",
+   "dayAndNote": [
+    [
+     997,
+     9
+    ],
+    [
+     998,
+     6
+    ],
+    [
+     999,
+     6
+    ],
+    [
+     1000,
+     6
+    ],
+    [
+     1001,
+     6
+    ],
+    [
+     1002,
+     6
+    ],
+    [
+     1003,
+     6
+    ],
+    [
+     1007,
+     6
+    ],
+    [
+     1008,
+     6
+    ],
+    [
+     1009,
+     6
+    ],
+    [
+     1010,
+     6
+    ],
+    [
+     1011,
+     17
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/ezra/"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/haggai/",
+   "dayAndNote": [
+    [
+     1004,
+     7
+    ],
+    [
+     1005,
+     7
+    ],
+    [
+     1006,
+     7
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/haggai/"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/haggai/0?bk=Haggai&ch=",
+   "dayAndNote": [
+    [
+     1004,
+     21
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://bible.usccb.org/bible/haggai/0?bk=Haggai&ch="
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/zechariah/",
+   "dayAndNote": [
+    [
+     1012,
+     7
+    ],
+    [
+     1013,
+     6
+    ],
+    [
+     1015,
+     10
+    ],
+    [
+     1016,
+     10
+    ],
+    [
+     1017,
+     6
+    ],
+    [
+     1018,
+     6
+    ],
+    [
+     1019,
+     10
+    ],
+    [
+     1020,
+     6
+    ],
+    [
+     1021,
+     10
+    ],
+    [
+     1022,
+     6
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/zechariah/"
+  },
+  {
+   "url": "https://enterthebible.org/courses/zechariah/lessons/introductory-issues-in-zechariah/",
+   "dayAndNote": [
+    [
+     1012,
+     8
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/zechariah/lessons/introductory-issues-in-zechariah/"
+  },
+  {
+   "url": "https://enterthebible.org/courses/zechariah/lessons/outline-of-zechariah/",
+   "dayAndNote": [
+    [
+     1012,
+     21
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://enterthebible.org/courses/zechariah/lessons/outline-of-zechariah/"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+   "dayAndNote": [
+    [
+     1033,
+     5
+    ],
+    [
+     1034,
+     5
+    ],
+    [
+     1035,
+     5
+    ],
+    [
+     1036,
+     5
+    ],
+    [
+     1037,
+     5
+    ],
+    [
+     1038,
+     5
+    ],
+    [
+     1062,
+     5
+    ],
+    [
+     1063,
+     5
+    ],
+    [
+     1064,
+     5
+    ],
+    [
+     1065,
+     5
+    ],
+    [
+     1066,
+     5
+    ],
+    [
+     1067,
+     5
+    ],
+    [
+     1068,
+     5
+    ],
+    [
+     1069,
+     5
+    ],
+    [
+     1070,
+     5
+    ],
+    [
+     1071,
+     5
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/joel/",
+   "dayAndNote": [
+    [
+     1052,
+     14
+    ],
+    [
+     1053,
+     6
+    ],
+    [
+     1054,
+     6
+    ],
+    [
+     1055,
+     6
+    ],
+    [
+     1056,
+     6
+    ],
+    [
+     1057,
+     14
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/joel/"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/malachi/",
+   "dayAndNote": [
+    [
+     1058,
+     17
+    ],
+    [
+     1059,
+     10
+    ],
+    [
+     1060,
+     10
+    ],
+    [
+     1061,
+     18
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/malachi/"
+  },
+  {
+   "url": "https://www.kchanson.com/ANCDOCS/westsem/templeauth.html",
+   "dayAndNote": [
+    [
+     1072,
+     12
+    ]
+   ],
+   "http": 200,
+   "method": "direct",
+   "evidence": "https://www.kchanson.com/ANCDOCS/westsem/templeauth.html"
+  },
+  {
+   "url": "https://www.thegospelcoalition.org/commentary/luke/",
+   "dayAndNote": [
+    [
+     1077,
+     5
+    ],
+    [
+     1078,
+     5
+    ],
+    [
+     1079,
+     5
+    ],
+    [
+     1080,
+     5
+    ],
+    [
+     1081,
+     5
+    ],
+    [
+     1082,
+     5
+    ],
+    [
+     1083,
+     5
+    ],
+    [
+     1084,
+     5
+    ],
+    [
+     1085,
+     5
+    ],
+    [
+     1086,
+     5
+    ],
+    [
+     1087,
+     5
+    ],
+    [
+     1088,
+     5
+    ],
+    [
+     1089,
+     5
+    ],
+    [
+     1090,
+     6
+    ],
+    [
+     1091,
+     6
+    ],
+    [
+     1092,
+     6
+    ],
+    [
+     1093,
+     6
+    ],
+    [
+     1094,
+     6
+    ],
+    [
+     1095,
+     6
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://www.thegospelcoalition.org/commentary/luke/"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/luke/0",
+   "dayAndNote": [
+    [
+     1077,
+     9
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/luke/0"
+  },
+  {
+   "url": "https://www.tyndalebulletin.org/article/27652-detaching-the-census-an-alternative-reading-of-luke-2-1-7",
+   "dayAndNote": [
+    [
+     1081,
+     14
+    ]
+   ],
+   "http": 403,
+   "method": "indexed",
+   "evidence": "https://www.tyndalebulletin.org/article/27652.pdf#page=1"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/luke/8",
+   "dayAndNote": [
+    [
+     1093,
+     11
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/luke/8"
+  },
+  {
+   "url": "https://bible.usccb.org/bible/luke/9",
+   "dayAndNote": [
+    [
+     1094,
+     9
+    ],
+    [
+     1095,
+     9
+    ]
+   ],
+   "http": 403,
+   "method": "web",
+   "evidence": "https://bible.usccb.org/bible/luke/9"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/555953",
+   "dayAndNote": [
+    [
+     731,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "11.150.12",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555953"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/552688",
+   "dayAndNote": [
+    [
+     732,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "04.2.606",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552688"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/326254",
+   "dayAndNote": [
+    [
+     733,
+     7
+    ],
+    [
+     778,
+     6
+    ],
+    [
+     1056,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1977.234.23",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326254"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544255",
+   "dayAndNote": [
+    [
+     734,
+     7
+    ],
+    [
+     878,
+     30
+    ],
+    [
+     1037,
+     19
+    ],
+    [
+     1095,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "36.5",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544255"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/641648",
+   "dayAndNote": [
+    [
+     735,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "26.99.1(55)",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/641648"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/543881",
+   "dayAndNote": [
+    [
+     736,
+     7
+    ],
+    [
+     1060,
+     19
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "35.9.5",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/543881"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322611",
+   "dayAndNote": [
+    [
+     737,
+     7
+    ],
+    [
+     750,
+     14
+    ],
+    [
+     931,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "32.143.4",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322611"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/546259",
+   "dayAndNote": [
+    [
+     738,
+     7
+    ],
+    [
+     776,
+     6
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "44.4.52",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546259"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/625983",
+   "dayAndNote": [
+    [
+     739,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "29.16.24",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/625983"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/410876",
+   "dayAndNote": [
+    [
+     740,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2012.136.430.2",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/410876"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/645221",
+   "dayAndNote": [
+    [
+     741,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "51.501.1746(3)",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/645221"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/891695",
+   "dayAndNote": [
+    [
+     742,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2023.719",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/891695"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/388096",
+   "dayAndNote": [
+    [
+     743,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "56.605.10",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/388096"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/201981",
+   "dayAndNote": [
+    [
+     744,
+     17
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "57.108.17",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/201981"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322622",
+   "dayAndNote": [
+    [
+     745,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "32.143.15",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322622"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/325968",
+   "dayAndNote": [
+    [
+     746,
+     11
+    ],
+    [
+     852,
+     37
+    ],
+    [
+     914,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "69.24.11",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325968"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323111",
+   "dayAndNote": [
+    [
+     747,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323111"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/553620",
+   "dayAndNote": [
+    [
+     748,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "12.182.47a, b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/553620"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/549131",
+   "dayAndNote": [
+    [
+     751,
+     11
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "35.3.28a",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/549131"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322625",
+   "dayAndNote": [
+    [
+     752,
+     11
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "32.143.18",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322625"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322623",
+   "dayAndNote": [
+    [
+     753,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "32.143.16",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322623"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/546958",
+   "dayAndNote": [
+    [
+     754,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "16.10.403a–c",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546958"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/247244",
+   "dayAndNote": [
+    [
+     755,
+     20
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "06.1021.77",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/247244"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321676",
+   "dayAndNote": [
+    [
+     756,
+     15
+    ],
+    [
+     775,
+     6
+    ],
+    [
+     880,
+     31
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.60",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321676"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324923",
+   "dayAndNote": [
+    [
+     757,
+     17
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "59.107.3",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324923"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/329866",
+   "dayAndNote": [
+    [
+     759,
+     17
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2021.41.88",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/329866"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/573649",
+   "dayAndNote": [
+    [
+     760,
+     27
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "30.7.3",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/573649"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324204",
+   "dayAndNote": [
+    [
+     761,
+     20
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "52.23.7",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324204"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241306",
+   "dayAndNote": [
+    [
+     763,
+     21
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1751",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241306"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322895",
+   "dayAndNote": [
+    [
+     764,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "33.16.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322895"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/242073",
+   "dayAndNote": [
+    [
+     765,
+     19
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.2522",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/242073"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/464427",
+   "dayAndNote": [
+    [
+     766,
+     6
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.190.439",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/464427"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/287038",
+   "dayAndNote": [
+    [
+     767,
+     6
+    ],
+    [
+     939,
+     11
+    ],
+    [
+     969,
+     8
+    ],
+    [
+     1001,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.147",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/287038"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/325842",
+   "dayAndNote": [
+    [
+     768,
+     6
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "66.245.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325842"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544065",
+   "dayAndNote": [
+    [
+     769,
+     6
+    ],
+    [
+     1053,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1985.328.24",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544065"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322585",
+   "dayAndNote": [
+    [
+     770,
+     6
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "31.13.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322585"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323166",
+   "dayAndNote": [
+    [
+     771,
+     6
+    ],
+    [
+     1089,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.56",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323166"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544302",
+   "dayAndNote": [
+    [
+     772,
+     6
+    ],
+    [
+     846,
+     21
+    ],
+    [
+     915,
+     7
+    ],
+    [
+     973,
+     13
+    ],
+    [
+     982,
+     15
+    ],
+    [
+     1007,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "14.1.393a–d",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544302"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/548575",
+   "dayAndNote": [
+    [
+     773,
+     6
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "33.8.16",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548575"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323173",
+   "dayAndNote": [
+    [
+     774,
+     6
+    ],
+    [
+     826,
+     35
+    ],
+    [
+     966,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.63",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323173"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321775",
+   "dayAndNote": [
+    [
+     777,
+     6
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.197",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321775"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544258",
+   "dayAndNote": [
+    [
+     779,
+     6
+    ],
+    [
+     979,
+     15
+    ],
+    [
+     1036,
+     16
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "20.3.12",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544258"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322058",
+   "dayAndNote": [
+    [
+     780,
+     17
+    ],
+    [
+     909,
+     17
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.443",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322058"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323164",
+   "dayAndNote": [
+    [
+     781,
+     18
+    ],
+    [
+     1018,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.54",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323164"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544542",
+   "dayAndNote": [
+    [
+     782,
+     33
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "31.6.2",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544542"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/399377",
+   "dayAndNote": [
+    [
+     783,
+     47
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2012.136.683",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/399377"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/251377",
+   "dayAndNote": [
+    [
+     784,
+     38
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "23.160.33",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/251377"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/548795",
+   "dayAndNote": [
+    [
+     785,
+     41
+    ],
+    [
+     1055,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "27.3.415",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548795"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/328906",
+   "dayAndNote": [
+    [
+     786,
+     47
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "57.16.8b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/328906"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322624",
+   "dayAndNote": [
+    [
+     787,
+     19
+    ],
+    [
+     1047,
+     11
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "32.143.17",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322624"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324327",
+   "dayAndNote": [
+    [
+     788,
+     41
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "54.117.6",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324327"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/568270",
+   "dayAndNote": [
+    [
+     789,
+     37
+    ],
+    [
+     1004,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "25.3.108",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/568270"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322612",
+   "dayAndNote": [
+    [
+     790,
+     44
+    ],
+    [
+     887,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "32.143.5",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322612"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241229",
+   "dayAndNote": [
+    [
+     791,
+     55
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1674",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241229"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/248195",
+   "dayAndNote": [
+    [
+     792,
+     41
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "09.221.46l",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/248195"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/571365",
+   "dayAndNote": [
+    [
+     793,
+     61
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "25.10.8",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/571365"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/549481",
+   "dayAndNote": [
+    [
+     794,
+     45
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "07.230.34",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/549481"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/547178",
+   "dayAndNote": [
+    [
+     795,
+     43
+    ],
+    [
+     1088,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "33.4.59",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/547178"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/326387",
+   "dayAndNote": [
+    [
+     796,
+     64
+    ],
+    [
+     942,
+     9
+    ],
+    [
+     1006,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1978.93.13",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326387"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241343",
+   "dayAndNote": [
+    [
+     797,
+     51
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1788",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241343"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324551",
+   "dayAndNote": [
+    [
+     798,
+     39
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "56.131.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324551"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544555",
+   "dayAndNote": [
+    [
+     799,
+     62
+    ],
+    [
+     1057,
+     19
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "30.4.126",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544555"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/577298",
+   "dayAndNote": [
+    [
+     800,
+     50
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "20.3.4",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/577298"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324828",
+   "dayAndNote": [
+    [
+     801,
+     54
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "59.14",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324828"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/326646",
+   "dayAndNote": [
+    [
+     802,
+     60
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1980.324.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326646"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321672",
+   "dayAndNote": [
+    [
+     803,
+     54
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.55",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321672"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/243983",
+   "dayAndNote": [
+    [
+     804,
+     75
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.5103",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/243983"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324243",
+   "dayAndNote": [
+    [
+     805,
+     21
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "52.127.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324243"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544697",
+   "dayAndNote": [
+    [
+     806,
+     46
+    ],
+    [
+     874,
+     19
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "27.6.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544697"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/568255",
+   "dayAndNote": [
+    [
+     807,
+     49
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "25.3.111",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/568255"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/244561",
+   "dayAndNote": [
+    [
+     808,
+     75
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.5683",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/244561"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/248755",
+   "dayAndNote": [
+    [
+     809,
+     53
+    ],
+    [
+     1050,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "13.225.5a, b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/248755"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/548441",
+   "dayAndNote": [
+    [
+     810,
+     18
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "12.182.40",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548441"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/325562",
+   "dayAndNote": [
+    [
+     812,
+     57
+    ],
+    [
+     869,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "62.269.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325562"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/248157",
+   "dayAndNote": [
+    [
+     813,
+     47
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "09.221.20a–n",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/248157"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/546270",
+   "dayAndNote": [
+    [
+     816,
+     23
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.9.3",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546270"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/546271",
+   "dayAndNote": [
+    [
+     816,
+     24
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.9.4",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546271"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/505748",
+   "dayAndNote": [
+    [
+     817,
+     56
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "53.56.7",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/505748"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/326397",
+   "dayAndNote": [
+    [
+     818,
+     57
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1978.93.23",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326397"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544892",
+   "dayAndNote": [
+    [
+     820,
+     39
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1985.328.20",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544892"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241307",
+   "dayAndNote": [
+    [
+     821,
+     85
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1752",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241307"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/548507",
+   "dayAndNote": [
+    [
+     825,
+     81
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1985.328.12",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548507"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/625986",
+   "dayAndNote": [
+    [
+     827,
+     23
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "29.16.26",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/625986"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/548547",
+   "dayAndNote": [
+    [
+     828,
+     48
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "58.161",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548547"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321674",
+   "dayAndNote": [
+    [
+     829,
+     38
+    ],
+    [
+     1014,
+     11
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.58",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321674"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/247984",
+   "dayAndNote": [
+    [
+     830,
+     50
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "07.286.106",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/247984"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324434",
+   "dayAndNote": [
+    [
+     831,
+     29
+    ],
+    [
+     870,
+     20
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "55.121.4a, b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324434"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323174",
+   "dayAndNote": [
+    [
+     832,
+     50
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.64",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323174"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544225",
+   "dayAndNote": [
+    [
+     833,
+     65
+    ],
+    [
+     1067,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "22.2.35",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544225"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544288",
+   "dayAndNote": [
+    [
+     834,
+     67
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.9.31",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544288"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324633",
+   "dayAndNote": [
+    [
+     835,
+     68
+    ],
+    [
+     896,
+     9
+    ],
+    [
+     964,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "57.27.39",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324633"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/244445",
+   "dayAndNote": [
+    [
+     836,
+     43
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.5566",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/244445"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241342",
+   "dayAndNote": [
+    [
+     837,
+     49
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1787",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241342"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324912",
+   "dayAndNote": [
+    [
+     838,
+     41
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "59.41.83",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324912"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/545447",
+   "dayAndNote": [
+    [
+     839,
+     20
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "22.3.518",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545447"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/543900",
+   "dayAndNote": [
+    [
+     840,
+     21
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "48.67",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/543900"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321966",
+   "dayAndNote": [
+    [
+     842,
+     38
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.342",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321966"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/568259",
+   "dayAndNote": [
+    [
+     843,
+     34
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "25.3.116",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/568259"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544062",
+   "dayAndNote": [
+    [
+     844,
+     34
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1985.328.18",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544062"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321979",
+   "dayAndNote": [
+    [
+     845,
+     42
+    ],
+    [
+     963,
+     24
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.355",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321979"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323153",
+   "dayAndNote": [
+    [
+     847,
+     15
+    ],
+    [
+     1022,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.43",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323153"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/248779",
+   "dayAndNote": [
+    [
+     848,
+     19
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "13.225.29",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/248779"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544736",
+   "dayAndNote": [
+    [
+     849,
+     20
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "35.4.1a, b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544736"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/503949",
+   "dayAndNote": [
+    [
+     850,
+     25
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "89.4.2899",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/503949"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544550",
+   "dayAndNote": [
+    [
+     851,
+     9
+    ],
+    [
+     1034,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "33.8.18",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544550"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/325970",
+   "dayAndNote": [
+    [
+     852,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "69.24.13",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325970"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544624",
+   "dayAndNote": [
+    [
+     853,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "31.6.30",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544624"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/454011",
+   "dayAndNote": [
+    [
+     854,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2000.266",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/454011"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544297",
+   "dayAndNote": [
+    [
+     855,
+     9
+    ],
+    [
+     873,
+     17
+    ],
+    [
+     968,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "20.3.91",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544297"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324110",
+   "dayAndNote": [
+    [
+     856,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "50.198.2",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324110"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/548738",
+   "dayAndNote": [
+    [
+     857,
+     40
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "36.3.176",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548738"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/240194",
+   "dayAndNote": [
+    [
+     858,
+     50
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.607",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/240194"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/558134",
+   "dayAndNote": [
+    [
+     859,
+     45
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.6.133",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/558134"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323177",
+   "dayAndNote": [
+    [
+     860,
+     25
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.67",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323177"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323713",
+   "dayAndNote": [
+    [
+     861,
+     32
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "39.60.5",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323713"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/552568",
+   "dayAndNote": [
+    [
+     862,
+     32
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "22.3.39",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552568"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322488",
+   "dayAndNote": [
+    [
+     863,
+     24
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.190.2079",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322488"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/549200",
+   "dayAndNote": [
+    [
+     864,
+     26
+    ],
+    [
+     992,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "22.9.3",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/549200"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/575433",
+   "dayAndNote": [
+    [
+     865,
+     25
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "23.3.51",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/575433"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/545131",
+   "dayAndNote": [
+    [
+     866,
+     25
+    ],
+    [
+     1016,
+     17
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "36.3.57a, b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545131"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/240950",
+   "dayAndNote": [
+    [
+     867,
+     28
+    ],
+    [
+     1069,
+     16
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1373",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/240950"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322443",
+   "dayAndNote": [
+    [
+     868,
+     16
+    ],
+    [
+     1021,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "11.166.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322443"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/287037",
+   "dayAndNote": [
+    [
+     871,
+     16
+    ],
+    [
+     991,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.146",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/287037"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/543890",
+   "dayAndNote": [
+    [
+     872,
+     16
+    ],
+    [
+     1059,
+     18
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "22.1.3a, b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/543890"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544064",
+   "dayAndNote": [
+    [
+     875,
+     21
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1985.328.23",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544064"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/555866",
+   "dayAndNote": [
+    [
+     876,
+     29
+    ],
+    [
+     1063,
+     11
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "25.3.306a, b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555866"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/328745",
+   "dayAndNote": [
+    [
+     877,
+     21
+    ],
+    [
+     986,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "X.153",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/328745"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321699",
+   "dayAndNote": [
+    [
+     879,
+     28
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.101",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321699"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241236",
+   "dayAndNote": [
+    [
+     881,
+     36
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1681",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241236"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321504",
+   "dayAndNote": [
+    [
+     882,
+     38
+    ],
+    [
+     1008,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.4426",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321504"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544254",
+   "dayAndNote": [
+    [
+     883,
+     10
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "20.3.9",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544254"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/240117",
+   "dayAndNote": [
+    [
+     884,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.530",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/240117"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/554328",
+   "dayAndNote": [
+    [
+     885,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "12.182.7d",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/554328"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/572174",
+   "dayAndNote": [
+    [
+     886,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "40.3.21",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/572174"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323154",
+   "dayAndNote": [
+    [
+     888,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.44",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323154"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321675",
+   "dayAndNote": [
+    [
+     889,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.59",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321675"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/572202",
+   "dayAndNote": [
+    [
+     890,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "20.3.261",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/572202"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544720",
+   "dayAndNote": [
+    [
+     891,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "13.180.21",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544720"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323145",
+   "dayAndNote": [
+    [
+     892,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.35",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323145"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/549079",
+   "dayAndNote": [
+    [
+     893,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "36.3.212",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/549079"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324125",
+   "dayAndNote": [
+    [
+     894,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "51.25.11",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324125"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324377",
+   "dayAndNote": [
+    [
+     895,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "57.27.85",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324377"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/256861",
+   "dayAndNote": [
+    [
+     897,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1997.145.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/256861"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544847",
+   "dayAndNote": [
+    [
+     898,
+     25
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "27.3.560",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544847"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/287033",
+   "dayAndNote": [
+    [
+     899,
+     23
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.142",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/287033"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/552467",
+   "dayAndNote": [
+    [
+     900,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "25.3.225",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552467"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/557017",
+   "dayAndNote": [
+    [
+     901,
+     18
+    ],
+    [
+     955,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "15.3.1128",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/557017"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/287039",
+   "dayAndNote": [
+    [
+     902,
+     19
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.148",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/287039"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/240418",
+   "dayAndNote": [
+    [
+     903,
+     18
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.830",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/240418"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/240165",
+   "dayAndNote": [
+    [
+     904,
+     20
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.578",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/240165"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/287044",
+   "dayAndNote": [
+    [
+     905,
+     19
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.153",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/287044"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/287035",
+   "dayAndNote": [
+    [
+     906,
+     35
+    ],
+    [
+     975,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.144",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/287035"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/625979",
+   "dayAndNote": [
+    [
+     907,
+     17
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "29.16.23",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/625979"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/285872",
+   "dayAndNote": [
+    [
+     908,
+     10
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.1282",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/285872"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321906",
+   "dayAndNote": [
+    [
+     910,
+     18
+    ],
+    [
+     971,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.282",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321906"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/240076",
+   "dayAndNote": [
+    [
+     911,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.490",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/240076"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544837",
+   "dayAndNote": [
+    [
+     912,
+     15
+    ],
+    [
+     1003,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "30.8.33",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544837"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/473394",
+   "dayAndNote": [
+    [
+     913,
+     7
+    ],
+    [
+     990,
+     8
+    ],
+    [
+     1064,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "14.2.2a-e",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/473394"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/325346",
+   "dayAndNote": [
+    [
+     916,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "61.197.3",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325346"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544249",
+   "dayAndNote": [
+    [
+     917,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "07.231.10",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544249"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/546318",
+   "dayAndNote": [
+    [
+     918,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "24.1.6a–d",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546318"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/554466",
+   "dayAndNote": [
+    [
+     919,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "30.8.221",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/554466"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/576354",
+   "dayAndNote": [
+    [
+     920,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "20.3.202e",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/576354"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/325159",
+   "dayAndNote": [
+    [
+     921,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "61.100.25",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325159"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324042",
+   "dayAndNote": [
+    [
+     922,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "48.98.19",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324042"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/549046",
+   "dayAndNote": [
+    [
+     923,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "36.3.79a, b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/549046"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322586",
+   "dayAndNote": [
+    [
+     924,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "31.13.2",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322586"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/555681",
+   "dayAndNote": [
+    [
+     925,
+     7
+    ],
+    [
+     1065,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "14.3.61",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555681"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/326253",
+   "dayAndNote": [
+    [
+     926,
+     7
+    ],
+    [
+     972,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1977.234.22",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326253"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/248493",
+   "dayAndNote": [
+    [
+     927,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "11.140.7",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/248493"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/240951",
+   "dayAndNote": [
+    [
+     928,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1374",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/240951"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/244563",
+   "dayAndNote": [
+    [
+     929,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.5685",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/244563"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321527",
+   "dayAndNote": [
+    [
+     930,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "79.7.4",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321527"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/392001",
+   "dayAndNote": [
+    [
+     932,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "26.72.155",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/392001"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/448007",
+   "dayAndNote": [
+    [
+     933,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "27.94.39",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/448007"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/408112",
+   "dayAndNote": [
+    [
+     934,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "62.602.164",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/408112"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/374030",
+   "dayAndNote": [
+    [
+     935,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "51.501.6341",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/374030"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/891635",
+   "dayAndNote": [
+    [
+     936,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2023.675",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/891635"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322609",
+   "dayAndNote": [
+    [
+     937,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "32.143.2",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322609"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/247148",
+   "dayAndNote": [
+    [
+     938,
+     9
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "05.44.430",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/247148"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/466155",
+   "dayAndNote": [
+    [
+     940,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1987.442.4",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/466155"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/193425",
+   "dayAndNote": [
+    [
+     941,
+     10
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.120.12",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/193425"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/382751",
+   "dayAndNote": [
+    [
+     943,
+     16
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "53.600.3520",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/382751"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/552567",
+   "dayAndNote": [
+    [
+     944,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "26.3.294",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552567"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241354",
+   "dayAndNote": [
+    [
+     945,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1799",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241354"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241305",
+   "dayAndNote": [
+    [
+     946,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1750",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241305"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/325661",
+   "dayAndNote": [
+    [
+     947,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "64.37.2",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325661"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/551967",
+   "dayAndNote": [
+    [
+     948,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "15.3.1100",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/551967"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/552623",
+   "dayAndNote": [
+    [
+     949,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "68.23a, b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552623"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241227",
+   "dayAndNote": [
+    [
+     950,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1672",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241227"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241317",
+   "dayAndNote": [
+    [
+     951,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1762",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241317"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/240157",
+   "dayAndNote": [
+    [
+     952,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.570",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/240157"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/553112",
+   "dayAndNote": [
+    [
+     953,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "11.150.25",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/553112"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324776",
+   "dayAndNote": [
+    [
+     954,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "58.31.39",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324776"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324921",
+   "dayAndNote": [
+    [
+     956,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "59.107.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324921"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241318",
+   "dayAndNote": [
+    [
+     957,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1763",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241318"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/566041",
+   "dayAndNote": [
+    [
+     958,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "16.10.406d",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/566041"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/326647",
+   "dayAndNote": [
+    [
+     959,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1980.324.2",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326647"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/325902",
+   "dayAndNote": [
+    [
+     960,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "67.246.21",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/325902"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/254294",
+   "dayAndNote": [
+    [
+     961,
+     7
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "41.162.122",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/254294"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321976",
+   "dayAndNote": [
+    [
+     962,
+     7
+    ],
+    [
+     980,
+     17
+    ],
+    [
+     997,
+     21
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.352",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321976"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323151",
+   "dayAndNote": [
+    [
+     965,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.41",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323151"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241353",
+   "dayAndNote": [
+    [
+     967,
+     8
+    ],
+    [
+     1012,
+     22
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.1798",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241353"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/552233",
+   "dayAndNote": [
+    [
+     970,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1979.403",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552233"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/248124",
+   "dayAndNote": [
+    [
+     974,
+     13
+    ],
+    [
+     998,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "08.258.52",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/248124"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/244796",
+   "dayAndNote": [
+    [
+     976,
+     20
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.57.15",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/244796"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/626012",
+   "dayAndNote": [
+    [
+     977,
+     24
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "29.16.31",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/626012"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323144",
+   "dayAndNote": [
+    [
+     978,
+     21
+    ],
+    [
+     988,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.34",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323144"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/286913",
+   "dayAndNote": [
+    [
+     981,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.13",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/286913"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/286912",
+   "dayAndNote": [
+    [
+     983,
+     14
+    ],
+    [
+     1011,
+     27
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.12",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/286912"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/554341",
+   "dayAndNote": [
+    [
+     984,
+     18
+    ],
+    [
+     1002,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "12.181.203",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/554341"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/363013",
+   "dayAndNote": [
+    [
+     985,
+     8
+    ],
+    [
+     1035,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "30.49.7",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/363013"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544348",
+   "dayAndNote": [
+    [
+     987,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "12.182.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544348"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/548984",
+   "dayAndNote": [
+    [
+     989,
+     8
+    ],
+    [
+     1017,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "36.3.73",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548984"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/547755",
+   "dayAndNote": [
+    [
+     993,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "02.4.30",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/547755"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544256",
+   "dayAndNote": [
+    [
+     994,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "20.3.13",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544256"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/247106",
+   "dayAndNote": [
+    [
+     995,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "04.17.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/247106"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/286907",
+   "dayAndNote": [
+    [
+     996,
+     8
+    ],
+    [
+     1076,
+     19
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.7",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/286907"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321729",
+   "dayAndNote": [
+    [
+     999,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.150",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321729"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/286905",
+   "dayAndNote": [
+    [
+     1000,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.5",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/286905"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/547573",
+   "dayAndNote": [
+    [
+     1005,
+     8
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "22.3.245",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/547573"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/286968",
+   "dayAndNote": [
+    [
+     1009,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.69",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/286968"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/473393",
+   "dayAndNote": [
+    [
+     1010,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "14.2.4a–d",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/473393"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/249231",
+   "dayAndNote": [
+    [
+     1013,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.190.2075",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/249231"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/545318",
+   "dayAndNote": [
+    [
+     1015,
+     17
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "25.3.257a",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545318"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/554340",
+   "dayAndNote": [
+    [
+     1019,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "12.181.273",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/554340"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/816621",
+   "dayAndNote": [
+    [
+     1020,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2020.263.4",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/816621"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323723",
+   "dayAndNote": [
+    [
+     1023,
+     18
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "39.133",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323723"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324289",
+   "dayAndNote": [
+    [
+     1024,
+     11
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "54.3.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324289"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/543971",
+   "dayAndNote": [
+    [
+     1025,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "16.10.423",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/543971"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321636",
+   "dayAndNote": [
+    [
+     1026,
+     11
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.12",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321636"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/444336",
+   "dayAndNote": [
+    [
+     1027,
+     10
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "90.5.858",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/444336"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/322923",
+   "dayAndNote": [
+    [
+     1028,
+     11
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "33.175.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/322923"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/341990",
+   "dayAndNote": [
+    [
+     1029,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "80.3.79",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/341990"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/340942",
+   "dayAndNote": [
+    [
+     1030,
+     10
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "69.126.3",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/340942"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/926689",
+   "dayAndNote": [
+    [
+     1031,
+     10
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2025.335a, b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/926689"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324026",
+   "dayAndNote": [
+    [
+     1032,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "47.100.84",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324026"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/287032",
+   "dayAndNote": [
+    [
+     1033,
+     19
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.141",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/287032"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/249533",
+   "dayAndNote": [
+    [
+     1038,
+     20
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.194.292",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/249533"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/469985",
+   "dayAndNote": [
+    [
+     1039,
+     22
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1998.538.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/469985"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/324437",
+   "dayAndNote": [
+    [
+     1040,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "55.122.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/324437"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/553794",
+   "dayAndNote": [
+    [
+     1041,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "28.3.134",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/553794"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/401351",
+   "dayAndNote": [
+    [
+     1042,
+     10
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "51.501.3390",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/401351"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321766",
+   "dayAndNote": [
+    [
+     1043,
+     10
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.188",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321766"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/326388",
+   "dayAndNote": [
+    [
+     1044,
+     10
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1978.93.14",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/326388"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321915",
+   "dayAndNote": [
+    [
+     1045,
+     11
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.291",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321915"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/239512",
+   "dayAndNote": [
+    [
+     1046,
+     10
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2013.443",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/239512"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321720",
+   "dayAndNote": [
+    [
+     1048,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.133",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321720"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/286937",
+   "dayAndNote": [
+    [
+     1049,
+     10
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.37",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/286937"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/323175",
+   "dayAndNote": [
+    [
+     1051,
+     16
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "34.126.65",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/323175"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/545281",
+   "dayAndNote": [
+    [
+     1052,
+     21
+    ],
+    [
+     1068,
+     11
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "20.3.11",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545281"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/545020",
+   "dayAndNote": [
+    [
+     1054,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1991.240.14",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545020"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/545112",
+   "dayAndNote": [
+    [
+     1058,
+     23
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "28.9.5",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545112"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/544319",
+   "dayAndNote": [
+    [
+     1061,
+     23
+    ],
+    [
+     1066,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "28.9.4",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544319"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/437854",
+   "dayAndNote": [
+    [
+     1062,
+     11
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "96.29",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437854"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/286917",
+   "dayAndNote": [
+    [
+     1070,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.17",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/286917"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/287053",
+   "dayAndNote": [
+    [
+     1071,
+     27
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2005.100.373.162",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/287053"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/321717",
+   "dayAndNote": [
+    [
+     1072,
+     16
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "86.11.126",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/321717"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/251788",
+   "dayAndNote": [
+    [
+     1073,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "25.8",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/251788"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/241808",
+   "dayAndNote": [
+    [
+     1074,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "74.51.2255",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/241808"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/246866",
+   "dayAndNote": [
+    [
+     1075,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "99.35.6",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/246866"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/473633",
+   "dayAndNote": [
+    [
+     1077,
+     21
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2001.633",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/473633"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/435671",
+   "dayAndNote": [
+    [
+     1078,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "51.30.1",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/435671"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/464596",
+   "dayAndNote": [
+    [
+     1079,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.190.724",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/464596"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/458984",
+   "dayAndNote": [
+    [
+     1080,
+     15
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1975.1.44",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/458984"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/423658",
+   "dayAndNote": [
+    [
+     1081,
+     18
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.80.4(2)",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/423658"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/463821",
+   "dayAndNote": [
+    [
+     1082,
+     16
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "16.32.218",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/463821"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/444377",
+   "dayAndNote": [
+    [
+     1083,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "90.5.904",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/444377"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/465921",
+   "dayAndNote": [
+    [
+     1084,
+     18
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "18.145.1a, b",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/465921"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/465832",
+   "dayAndNote": [
+    [
+     1085,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.194.1736",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/465832"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/547713",
+   "dayAndNote": [
+    [
+     1086,
+     13
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "30.4.119",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/547713"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/250111",
+   "dayAndNote": [
+    [
+     1087,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "17.194.885",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/250111"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/251842",
+   "dayAndNote": [
+    [
+     1090,
+     14
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "25.78.62",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/251842"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/340422",
+   "dayAndNote": [
+    [
+     1091,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "67.95.11",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/340422"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/432117",
+   "dayAndNote": [
+    [
+     1092,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "1984.1102",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/432117"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/376791",
+   "dayAndNote": [
+    [
+     1093,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "2007.432",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/376791"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/437821",
+   "dayAndNote": [
+    [
+     1094,
+     12
+    ]
+   ],
+   "method": "Met objectID",
+   "accession": "13.75",
+   "evidence": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437821"
+  }
+ ]
+}
