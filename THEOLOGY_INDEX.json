@@ -294939,6 +294939,363 @@
       "meditation": "所見和不明白。",
       "faith": "神子真實成長並順從父母，不以本段認可傷害。",
       "range": "2:21–52"
+    },
+    "11083": {
+      "id": 11083,
+      "book": "路加福音",
+      "day": 1083,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "ποιήσατε οὖν καρπούς",
+          "poiēsate oun karpous",
+          "所以你們要結出果子",
+          "路 3:8",
+          "命令用複數，果子也是複數。這裏譯成「結出」的動詞，到問「做甚麼」時又出現了。和修換了說法，讀原文就能一路聽見，樹怎樣結果子，人又要怎樣做。[2][4][8]"
+        ],
+        [
+          "ἀξίους τῆς μετανοίας",
+          "axious tēs metanoias",
+          "與悔改相稱的",
+          "路 3:8",
+          "「相稱的」跟前面的「果子」同樣用複數，說明約翰要人結出怎樣的果子。下一段有不同的做法，卻要讓人從所做的認出同一件事，就是他們已經回轉。[1][2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜路加福音 3",
+          "https://www.bible.com/zh-TW/bible/312/LUK.3.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 3",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.3.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜路加福音 3",
+          "https://www.bible.com/zh-TW/bible/40/LUK.3.CNV",
+          "繁體經文"
+        ],
+        [
+          "MorphGNT｜SBL Greek New Testament，路加福音 3，經文和詞形",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+          "希臘文底本"
+        ],
+        [
+          "Peter G. Bolt｜The Gospel Coalition Bible Commentary，Luke，3",
+          "https://www.thegospelcoalition.org/commentary/luke/",
+          "福音派註釋"
+        ],
+        [
+          "F. W. Farrar｜Cambridge Bible for Schools and Colleges，Luke 3",
+          "https://biblehub.com/commentaries/cambridge/luke/3.htm",
+          "研經註釋"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，μετάνοια，悔改（頁內 Thayer’s Greek Lexicon）",
+          "https://biblehub.com/greek/3341.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ποιέω，結出、做（頁內 Thayer’s Greek Lexicon）",
+          "https://biblehub.com/greek/4160.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜賽 40:3–5，曠野中的聲音",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.40.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 42:1，神所喜悅的僕人和神的靈",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.42.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜太 1:1–17，從亞伯拉罕起的家譜",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路 1:76–80，曠野與預備道路",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路 4:1–4，曠野中關乎兒子的話",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Tunic，90.5.904，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/444377",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 444377，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/444377",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "3:22",
+          "question": "誰看見聖靈怎樣降下？",
+          "phrases": [
+            "好像鴿子，**有形有體地**降臨",
+            "降在他身上，**形狀彷彿鴿子**",
+            "仿佛鴿子，**有形體地**降在他身上"
+          ],
+          "explanation": "三譯都保留可見的形狀和鴿子的比喻。路加接着說有聲音，卻沒有列出現場哪些人都看見、聽見了。[1][2][3][4]"
+        },
+        {
+          "ref": "3:23",
+          "question": "人怎樣看耶穌和約瑟的關係？",
+          "phrases": [
+            "**照人看來**，他是約瑟的兒子",
+            "**依人看來**，他是約瑟的兒子",
+            "**人以為**他是約瑟的兒子"
+          ],
+          "explanation": "三譯都先交代人所知道的。把這個限定跟上一節天上說的「你是」放在一起，就知道路加希望讀者帶着哪兩個稱呼進入家譜。[1][2][3][6]"
+        }
+      ],
+      "passage": "路加福音 3",
+      "focus": [
+        "3:22",
+        "3:23"
+      ],
+      "images": [
+        [
+          "luke-1083-444377.jpg",
+          "一件平攤的長衣，領口兩側有深色長條和圓形花紋。",
+          "亞麻與羊毛長衣｜埃及，四世紀",
+          "The Met · 90.5.904 · Gift of George F. Baker, 1890 · CC0",
+          "https://www.metmuseum.org/art/collection/search/444377",
+          "把一件完整的衣服攤在眼前，再想約翰問有兩件的人可以怎樣做。這件衣服比約翰的時代晚了幾百年，只供觀察一件可以交到人手裏的衣物。[14][15][16]"
+        ]
+      ],
+      "devotionalLength": 253,
+      "themes": [
+        "悔改的果子與神的兒子"
+      ],
+      "history": [
+        "提庇留年款與分封"
+      ],
+      "arguments": [
+        "兩張名單之間"
+      ],
+      "connections": [
+        "賽 40",
+        "賽 42",
+        "太 1"
+      ],
+      "debates": [
+        "敘事先後及家譜不可強合"
+      ],
+      "applications": [
+        "分享與節制權力"
+      ],
+      "studyFocus": "家譜為何到亞當",
+      "meditation": "衣櫃中第二件衣裳",
+      "faith": "拒絕用出身取代悔改",
+      "range": "3"
+    },
+    "11084": {
+      "id": 11084,
+      "book": "路加福音",
+      "day": 1084,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "ἄφεσιν",
+          "aphesin",
+          "釋放",
+          "路 4:18",
+          "這個名詞先說被擄的人得到釋放，後半節換了詞尾，又用在受壓迫的人身上。對後一群人，除了宣告，還有讓他們自由離去的動作。[1][2][4][7]"
+        ],
+        [
+          "δεκτός",
+          "dektos",
+          "受接納的",
+          "路 4:24",
+          "這個形容詞在第 19 節配合「年」寫作 δεκτόν，和修用「悅納」。在第 24 節配合「先知」，和修說「接納」。把兩句放在一起，反差才清楚，家鄉的人聽見神施恩的喜訊，卻不歡迎那位傳話的人。[2][4][16]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜路加福音 4",
+          "https://www.bible.com/zh-TW/bible/312/LUK.4.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 4",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.4.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜路加福音 4",
+          "https://www.bible.com/zh-TW/bible/40/LUK.4.CNV",
+          "繁體經文"
+        ],
+        [
+          "MorphGNT｜SBL Greek New Testament，路加福音 4:1–30，經文和詞形",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+          "希臘文底本"
+        ],
+        [
+          "Peter G. Bolt｜The Gospel Coalition Bible Commentary，Luke，4:1–30",
+          "https://www.thegospelcoalition.org/commentary/luke/",
+          "福音派註釋"
+        ],
+        [
+          "F. W. Farrar｜Cambridge Bible for Schools and Colleges，Luke 4:1–30",
+          "https://biblehub.com/commentaries/cambridge/luke/4.htm",
+          "研經註釋"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ἄφεσις，釋放（頁內 Thayer’s Greek Lexicon）",
+          "https://biblehub.com/greek/859.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜申 8:2–3，曠野、飢餓與嗎哪",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 6:13–16，敬拜和試探",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.6.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 91:9–12，神的保護",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.91.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 61:1–2，恩年",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.61.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜賽 58:6，受欺壓者得自由",
+          "https://www.bible.com/zh-TW/bible/2625/ISA.58.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 25:8–13，禧年與自由",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王上 17:8–16，撒勒法的寡婦",
+          "https://www.bible.com/zh-TW/bible/2625/1KI.17.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜王下 5:1–14，乃縵得潔淨",
+          "https://www.bible.com/zh-TW/bible/2625/2KI.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，δεκτός，悅納、歡迎（頁內 Thayer’s Greek Lexicon）",
+          "https://biblehub.com/greek/1184.htm",
+          "原文詞典"
+        ],
+        [
+          "NET Bible｜Luke 4:18–21 註 69–76，禧年、兩段引文與聽見",
+          "https://www.biblegateway.com/passage/?search=Luke%204&version=NET",
+          "文本註釋"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Bowl Fragments with Menorah, Shofar, and Torah Ark，18.145.1a, b，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/465921",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 465921，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/465921",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "4:21",
+          "question": "經文在哪裏應驗？",
+          "phrases": [
+            "今天，在**你們耳中**的這段經文",
+            "**你們聽見**的這段經文",
+            "今天應驗在**你們中間**了"
+          ],
+          "explanation": "標準譯本保留「耳」字，和修把它譯成聽見的動作，新譯本拉近現場與應驗的關係。聽見經文的這群人，正要決定怎樣回應。[1][2][3][4][17]"
+        },
+        {
+          "ref": "4:24",
+          "question": "先知在家鄉遇見甚麼？",
+          "phrases": [
+            "**沒有**一位先知在自己的家鄉是**受歡迎**的",
+            "在自己家鄉**被人接納**的",
+            "**沒有**先知在他本鄉是**受歡迎**的"
+          ],
+          "explanation": "三句前面都有「沒有」。受歡迎容易讓人想到眾人剛才的稱讚。接納則進一步問，他們是否肯聽先知帶來的話？[1][2][3][5]"
+        }
+      ],
+      "passage": "路加福音 4:1–30",
+      "focus": [
+        "4:21",
+        "4:24"
+      ],
+      "images": [
+        [
+          "luke-1084-465921.jpg",
+          "玻璃殘片上的金色圖案，可見燈臺和彩飾的經卷櫃。",
+          "飾有燈臺、角和經卷櫃的玻璃碗殘片｜羅馬，約 300–350 年",
+          "The Met · 18.145.1a, b · Rogers Fund, 1918 · CC0",
+          "https://www.metmuseum.org/art/collection/search/465921",
+          "圖案裏的經卷櫃讓人想到書卷有人保管。路加記下書卷從耶穌手裏交還給誰？這是後世器物上的圖案，無從據此復原拿撒勒會堂的陳設。[18][19][20]"
+        ]
+      ],
+      "devotionalLength": 254,
+      "themes": [
+        "受差兒子的自由"
+      ],
+      "history": [
+        "會堂與禧年"
+      ],
+      "arguments": [
+        "曠野與家鄉的要求"
+      ],
+      "connections": [
+        "申 6、8",
+        "詩 91",
+        "賽 61、58",
+        "利 25",
+        "王上 17",
+        "王下 5"
+      ],
+      "debates": [
+        "不可用試探者自述立論"
+      ],
+      "applications": [
+        "為陌生人蒙恩感謝"
+      ],
+      "studyFocus": "何以兩例引起怒氣",
+      "meditation": "別人先得幫助",
+      "faith": "不把神恩據為己有",
+      "range": "4:1–30"
     }
   },
   "canonical": {
