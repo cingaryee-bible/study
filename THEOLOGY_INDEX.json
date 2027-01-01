@@ -284309,6 +284309,349 @@
       "meditation": "感恩時問誰付出",
       "faith": "審判不能免除失職者的責任",
       "range": "11"
+    },
+    "31013": {
+      "id": 31013,
+      "book": "撒迦利亞書",
+      "day": 1021,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אֲשֶׁר דָּקָרוּ",
+          "ʾăšer dāqārû",
+          "他們所刺的",
+          "亞 12:10",
+          "動詞的主語是「他們」，跟仰望和哀哭的人相同。13:3 的「刺死」也用了這個動詞。相同的動作出現在不同的場景，受刺者要按各段的上下文分辨。[2][5][7][11]"
+        ],
+        [
+          "וּצְרַפְתִּים",
+          "ûṣərap̄tîm",
+          "我要熬煉他們",
+          "亞 13:9",
+          "詞尾的「他們」指留下的三分之一。熬煉原指煉金屬，下一行就有銀子作比。及至他們開口，原文又用單數，讓整羣人一起說出一句「我的神」。[5][7][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜撒迦利亞書 12",
+          "https://www.bible.com/zh-TW/bible/312/ZEC.12.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒迦利亞書 12",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.12.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜撒迦利亞書 12",
+          "https://www.bible.com/zh-TW/bible/40/ZEC.12.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜撒迦利亞書 13",
+          "https://www.bible.com/zh-TW/bible/312/ZEC.13.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒迦利亞書 13",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.13.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜撒迦利亞書 13",
+          "https://www.bible.com/zh-TW/bible/40/ZEC.13.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 亞 12、13，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml",
+          "原文底本"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Zechariah 12，7–14 節，帳棚、仰望與各家哀哭",
+          "https://biblehub.com/commentaries/cambridge/zechariah/12.htm",
+          "研經註釋"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Zechariah 13，1–9 節，潔淨與牧人被擊",
+          "https://biblehub.com/commentaries/cambridge/zechariah/13.htm",
+          "研經註釋"
+        ],
+        [
+          "Michael P. V. Barrett｜Zechariah，The Gospel Coalition Bible Commentary，12:1–13:9，保護、施恩與潔淨",
+          "https://www.thegospelcoalition.org/commentary/zechariah/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דקר，刺穿（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/1856.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，צרף，熬煉（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/6884.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜約 19:31–37，作見證的人及所引經文",
+          "https://www.bible.com/zh-TW/bible/2625/JHN.19.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜太 26:30–35、56，牧人與離散的羊",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.26.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Sickle sword，11.166.1，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/322443",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 322443，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/322443",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "12:12",
+          "question": "各家怎樣哀哭？",
+          "phrases": [
+            "大衛家族**獨在一處**",
+            "大衛家的家族**聚在一處**",
+            "大衛家**獨在一處**"
+          ],
+          "explanation": "和修讓人看到一家人聚在一起，另兩譯更突出各家分開。原文一再說各自一處，連各家的婦女也分別提到。[1][2][3][7][8]"
+        },
+        {
+          "ref": "13:9",
+          "question": "回答神的，是一個人還是許多人？",
+          "phrases": [
+            "耶和華是**我們的神**",
+            "耶和華是**我的　神**",
+            "耶和華是**我們的　神**"
+          ],
+          "explanation": "標準譯本和新譯本按人數譯作「我們」。和修保存原句的單數。這一羣人也可以像一個人那樣，親口回答神。[4][5][6][7]"
+        }
+      ],
+      "passage": "撒迦利亞書 12–13",
+      "focus": [
+        "12:12",
+        "13:9"
+      ],
+      "images": [
+        [
+          "zechariah-1021-322443.jpg",
+          "青銅劍刃向一邊彎曲，短柄末端平直。",
+          "亞述青銅鐮形劍｜約主前 1307–1275 年",
+          "The Met · 11.166.1 · Gift of J. Pierpont Morgan, 1911 · CC0",
+          "https://www.metmuseum.org/art/collection/search/322443",
+          "13:7 像向一件兵器說話，接着卻讓人看見整羣羊四散。館藏只供觀察刀刃，經文沒有說那把刀劍是哪種形制。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 252,
+      "themes": [
+        "保衛與潔淨"
+      ],
+      "history": [
+        "猶大帳棚和王城"
+      ],
+      "arguments": [
+        "守城、哀哭、泉源、答話"
+      ],
+      "connections": [
+        "約 19",
+        "太 26"
+      ],
+      "debates": [
+        "被刺者人稱轉換"
+      ],
+      "applications": [
+        "道歉尊重界線"
+      ],
+      "studyFocus": "仰望我為他哭",
+      "meditation": "風波平息後仍要面對誰",
+      "faith": "拒絕私刑與族群歸罪",
+      "range": "12、13"
+    },
+    "11015": {
+      "id": 11015,
+      "book": "撒迦利亞書",
+      "day": 1022,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "יְהוָה אֶחָד וּשְׁמוֹ אֶחָד",
+          "YHWH ʾeḥāḏ ûšəmô ʾeḥāḏ",
+          "耶和華獨一，祂的名也獨一",
+          "亞 14:9",
+          "「一」在兩句話的結尾各出現一次。把前半節的「全地」讀進來，就知道先知所盼望的，是列國同來敬拜這一位王。[2][4][7]"
+        ],
+        [
+          "כְנַעֲנִי",
+          "ḵənaʿănî",
+          "迦南人、商人",
+          "亞 14:21",
+          "這個字可以指族群，也可以指從事買賣的人。若取商人的意思，前面說獻祭的人隨手就能取鍋來用，便提供了一條理解的線索。若讀迦南人，須同時記得本章已描寫列國來敬拜。[1][2][3][4][5][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜撒迦利亞書 14",
+          "https://www.bible.com/zh-TW/bible/312/ZEC.14.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒迦利亞書 14",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.14.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜撒迦利亞書 14",
+          "https://www.bible.com/zh-TW/bible/40/ZEC.14.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 亞 14，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml",
+          "原文底本"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Zechariah 14，4–9、16–21 節，山谷、住棚節與器皿",
+          "https://biblehub.com/commentaries/cambridge/zechariah/14.htm",
+          "研經註釋"
+        ],
+        [
+          "Michael P. V. Barrett｜Zechariah，The Gospel Coalition Bible Commentary，14:1–21，爭戰與敬拜",
+          "https://www.thegospelcoalition.org/commentary/zechariah/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אחד，一、獨一（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/259.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כנעני，迦南人、商人（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3669.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜出 28:35–38，大祭司的金牌",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.28.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜啟 22:1–5，河水與光",
+          "https://www.bible.com/zh-TW/bible/2625/REV.22.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 1:9–17，先知的問題與應許",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 8:4–5、20–23，廣場與列國",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.8.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 11:15–17，失職的牧人",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.11.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 23:39–43，住棚節",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cooking pot，34.126.43，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/323153",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 323153，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/323153",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "14:9",
+          "question": "誰承認神是獨一的？",
+          "phrases": [
+            "耶和華就是**唯一的**",
+            "耶和華必為**獨一無二**",
+            "**人人都承認**耶和華是獨一無二的"
+          ],
+          "explanation": "原文沒有直接說「人人都承認」。新譯本把上句「全地」所含的回應說了出來。另兩譯讓我們先聽見神是誰，再從下文看誰來敬拜。[1][2][3][4]"
+        },
+        {
+          "ref": "14:21",
+          "question": "殿中不再有誰？",
+          "phrases": [
+            "必不再有**迦南人**",
+            "必不再有**做買賣的人**",
+            "必不再有**商人**"
+          ],
+          "explanation": "和修、新譯本接着鍋的用途來讀，標準譯本保留族名。無論採哪一讀法，都不宜把它變成今天憑出身拒人敬拜的規定。[1][2][3][5][8]"
+        }
+      ],
+      "passage": "撒迦利亞書 14",
+      "focus": [
+        "14:9",
+        "14:21"
+      ],
+      "images": [
+        [
+          "zechariah-1022-323153.jpg",
+          "紅褐色矮身陶鍋，圓腹兩側各有一個把手。",
+          "雙耳陶鍋｜拉吉，約主前八世紀末至七世紀",
+          "The Met · 34.126.43 · Gift of Harris D. and H. Dunscombe Colt, 1934 · CC0",
+          "https://www.metmuseum.org/art/collection/search/323153",
+          "兩隻把手方便人提起鍋。第 21 節說到凡獻祭的人都能來取用，哪些地方的鍋也在其中？這件較早期的拉吉陶器供觀察形制，沒有證據顯示它曾在聖殿使用。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 264,
+      "themes": [
+        "萬國敬拜"
+      ],
+      "history": [
+        "出埃及與住棚節"
+      ],
+      "arguments": [
+        "從攻城到守節"
+      ],
+      "connections": [
+        "出 28",
+        "利 23",
+        "啟 22"
+      ],
+      "debates": [
+        "地貌與迦南人雙義"
+      ],
+      "applications": [
+        "款待新鄰居"
+      ],
+      "studyFocus": "額上金牌與馬鈴的字",
+      "meditation": "日用的鍋",
+      "faith": "不以出身拒人敬拜",
+      "range": "14"
     }
   },
   "canonical": {
