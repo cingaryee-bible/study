@@ -57,7 +57,8 @@ const vols=[
  ['esther','以斯帖記','EST','斯',[68],true],
  ['nehemiah','尼希米記','NEH','尼',[70],true],
  ['joel','約珥書','JOL','珥',[71],true],
- ['malachi','瑪拉基書','MAL','瑪',[71],true]
+ ['malachi','瑪拉基書','MAL','瑪',[71],true],
+ ['between','兩約之間','INT','兩約',[73],true]
 ].map(([slug,name,code,abbr,steps,staged=false],i)=>{
  // Psalm groups 7 and 8 own slots 29 and 37, respectively.
  const pack=i<6?i+5:i<11?i+7:i<21?i+8:i<28?i+9:i+10
@@ -377,7 +378,7 @@ function psalmLibrary(){
 function volumeLibrary(v){
  const current=v.items.includes(focus())?focus():v.items.find(l=>!done(l.id))||v.items[0]
  const later=all.filter(l=>l.book===v.name&&!deep(l))
- return `<div class="soft stack"><div class="spread"><div><h2>${v.name}</h2><p class="muted">${later.length?'已備深度研讀':'全卷'} · 已完成 ${volProgress(v)} 篇</p></div>${btn('offline',newPins[v.pack-4]||v.code==='LEV'&&newPins[7]?'離線管理':'下載研讀','btn')}</div>
+ return `<div class="soft stack"><div class="spread"><div><h2>${v.name}</h2><p class="muted">${later.length?'已備深度研讀':v.slug==='between'?'五篇專題':'全卷'} · 已完成 ${volProgress(v)} 篇</p></div>${btn('offline',newPins[v.pack-4]||v.code==='LEV'&&newPins[7]?'離線管理':'下載研讀','btn')}</div>
  <div class="bar"><div style="width:${100*v.items.filter(l=>done(l.id)).length/v.items.length}%"></div></div>
  ${btn('read:'+current.id,'Day '+current.day+' · '+current.title+'　›','mark-start')}</div>`+
  v.steps.filter(k=>v.items.some(l=>l.segment===k)).map((k,i)=>{
@@ -2600,7 +2601,7 @@ function act(command){
  const [a,arg]=command.split(':'),n=Number(arg)
  if(pages.includes(a)){lib=notetab=mode=cat=0;yearIndex=openSegment=-1;return go(a)}
  switch(a){
- case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':case 'nahum':case 'chronicles2':case 'zephaniah':case 'habakkuk':case 'jeremiah':case 'lamentations':case 'obadiah':case 'ezekiel':case 'daniel':case 'malachi':case 'joel':case 'nehemiah':case 'esther':case 'zechariah':case 'haggai':case 'ezra':lib=vols.find(v=>v.slug===a).lib;return go('bible')
+ case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':case 'nahum':case 'chronicles2':case 'zephaniah':case 'habakkuk':case 'jeremiah':case 'lamentations':case 'obadiah':case 'ezekiel':case 'daniel':case 'between':case 'malachi':case 'joel':case 'nehemiah':case 'esther':case 'zechariah':case 'haggai':case 'ezra':lib=vols.find(v=>v.slug===a).lib;return go('bible')
  case 'psalms':lib=5;return go('bible')
  case 'james':lib=4;return go('bible')
  case 'mark':lib=3;return go('bible')

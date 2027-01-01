@@ -292966,6 +292966,347 @@
       "meditation": "導論哪一句仍不能說出口。",
       "faith": "讓現實威脅和盼望都被聽見。",
       "range": "詩篇 107:1–3、28–32、詩篇 114:1–8、詩篇 115:1–3、17–18、詩篇 116:1–4、16–19、詩篇 117:1–2、詩篇 118:1–5、10–12、23–29"
+    },
+    "11072": {
+      "id": 11072,
+      "book": "兩約之間",
+      "day": 1072,
+      "kind": "歷史文化專題",
+      "revision": 2,
+      "words": [
+        [
+          "עַבְדוֹהִי",
+          "ʿaḇḏôhî",
+          "祂的僕人",
+          "拉 5:11",
+          "這一段用亞蘭文。末尾已經帶着「祂的」，後面才說明所指的是天和地的神。奏文送到王面前，長老卻先用自己所事奉的那一位來回答身分的問題。[2][7][8]"
+        ],
+        [
+          "יִתְבַּקַּר",
+          "yiṯbaqqar",
+          "願查考",
+          "拉 5:17",
+          "這個動詞採用被動形式。達乃提出請求，沒有指定由哪一位官員去翻檔案。第六章從王的命令寫起，接着才是尋獲的地點。兩章合讀，就知道提出要求、下令和找到記錄是幾件事。[5][7][9][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯拉記第 5 章",
+          "https://www.bible.com/zh-TW/bible/312/EZR.5.CSBT",
+          "繁體經文及旁註"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記第 5 章",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.5.RCUV",
+          "繁體經文及旁註"
+        ],
+        [
+          "新譯本｜以斯拉記第 5 章",
+          "https://www.bible.com/zh-TW/bible/40/EZR.5.CNV",
+          "繁體經文及旁註"
+        ],
+        [
+          "中文標準譯本｜以斯拉記第 6 章",
+          "https://www.bible.com/zh-TW/bible/312/EZR.6.CSBT",
+          "繁體經文及旁註"
+        ],
+        [
+          "和合本修訂版・神版｜以斯拉記第 6 章",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.6.RCUV",
+          "繁體經文及旁註"
+        ],
+        [
+          "新譯本｜以斯拉記第 6 章",
+          "https://www.bible.com/zh-TW/bible/40/EZR.6.CNV",
+          "繁體經文及旁註"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜拉 5:6–17、6:1–5",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml",
+          "亞蘭文底本及詞形"
+        ],
+        [
+          "Brown–Driver–Briggs｜亞蘭文 僕人",
+          "https://biblehub.com/hebrew/5649.htm",
+          "詞形、上下文和其他用例"
+        ],
+        [
+          "Brown–Driver–Briggs｜亞蘭文 查考",
+          "https://biblehub.com/hebrew/1240.htm",
+          "詞形、上下文和其他用例"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges 5",
+          "https://biblehub.com/commentaries/cambridge/ezra/5.htm",
+          "5:3–6、9–17，說話者、公文與省分"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges 6",
+          "https://biblehub.com/commentaries/cambridge/ezra/6.htm",
+          "6:1–5，查找和亞馬他的記錄"
+        ],
+        [
+          "K. C. Hanson｜Petition for Temple Authorization",
+          "https://www.kchanson.com/ANCDOCS/westsem/templeauth.html",
+          "象島亞蘭文文書，發信人、收信人、請求及年代"
+        ],
+        [
+          "Posen Library｜Request about the Rebuilding of the Elephantine Temple",
+          "https://www.posenlibrary.com/entry/request-about-rebuilding-elephantine-temple",
+          "象島祭司的要求與另一文書所見的限制"
+        ],
+        [
+          "和合本修訂版・神版｜哈該書 1:1、12–15",
+          "https://www.bible.com/zh-TW/bible/2625/HAG.1.RCUV",
+          "大流士年間的勸勉與復工"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 121:1–8",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.121.RCUV",
+          "守護與人的出入"
+        ],
+        [
+          "The Met｜86.11.126 Cuneiform tablet impressed with seal: account of archers for military service, Ebabbar archive",
+          "https://www.metmuseum.org/art/collection/search/321717",
+          "藏品資料、圖像與年代"
+        ],
+        [
+          "The Met｜Open Access",
+          "https://www.metmuseum.org/hubs/open-access",
+          "公有領域藏品影像，CC0"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "拉 5:5",
+          "question": "誰沒有攔阻他們？",
+          "phrases": [
+            "**那些人**就沒有讓他們停工",
+            "**沒有人**叫他們停工",
+            "**總督等人**沒有阻止他們建造"
+          ],
+          "explanation": "和修讓我們先看見工程得以繼續。標準譯本用「那些人」回指上文，新譯本把身分補了出來。原文的動詞是複數，這一句沒有再列官銜。三譯都把眼目看顧長老放在前面。[1][2][3][7][10]",
+          "path": "EZR/5"
+        },
+        {
+          "ref": "拉 5:17",
+          "question": "達乃請王到哪裏查？",
+          "phrases": [
+            "在**巴比倫王室案卷的庫房**裡調查",
+            "請查閱**巴比倫王的檔案庫**",
+            "請查考**王在巴比倫的庫房**"
+          ],
+          "explanation": "和修把存放的東西說得很清楚。新譯本較容易叫人想到庫藏，標準譯本把兩方面寫出來。如今再讀六章 1–2 節，分開王吩咐去查的地方和卷軸出現的地方。[1][2][3][5][11]",
+          "path": "EZR/5"
+        }
+      ],
+      "passage": "歷史文化專題",
+      "focus": [
+        "拉 5:5",
+        "拉 5:17"
+      ],
+      "images": [
+        [
+          "between-321717.jpg",
+          "長方形的淺棕色泥版，上下排列幾行楔形壓痕。",
+          "服役弓箭手的記錄｜約主前 514 年，可能出自美索不達米亞的西帕爾",
+          "The Met · 86.11.126 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321717",
+          "同在波斯帝國統治下，地方仍會使用楔形文字記錄事務。看一看這塊泥版，再找拉 6:2 怎樣形容尋獲的文件。這件軍務記錄與耶路撒冷建殿無關。[16][17]"
+        ]
+      ],
+      "devotionalLength": 277,
+      "themes": [
+        "散居與建殿"
+      ],
+      "history": [
+        "河西省區與象島請願書"
+      ],
+      "arguments": [
+        "公函內外兩個我們"
+      ],
+      "connections": [
+        "該 1",
+        "詩 121"
+      ],
+      "debates": [
+        "拉 5:4 人稱及兩地獻祭"
+      ],
+      "applications": [
+        "交接工作說明緣由"
+      ],
+      "studyFocus": "領袖姓名和可稽核的旨令",
+      "meditation": "承認不光彩的往事並續建",
+      "faith": "區別神看顧、王准許及敬拜判斷",
+      "range": "以斯拉記 5:1–17、以斯拉記 6:1–5"
+    },
+    "11073": {
+      "id": 11073,
+      "book": "兩約之間",
+      "day": 1073,
+      "kind": "歷史文化專題",
+      "revision": 2,
+      "words": [
+        [
+          "παρεθεωροῦντο",
+          "paretheōrounto",
+          "她們一直被忽略",
+          "徒 6:1",
+          "這個動詞的主語要讀到句末，原來是「他們的寡婦」。未完成時把被忽略描述為當時持續的情況，配合「每日」更能聽出分量。被動語態沒有點名誰失職，也沒有交代動機。[1][4][8]"
+        ],
+        [
+          "διακονίᾳ",
+          "diakonia",
+          "服事、供應",
+          "徒 6:1、4",
+          "第一節照料生活，第四節服事神的話，希臘文兩次都是同一個名詞，連詞形也相同。和修分別說「供給」和「事奉」，我們很容易錯過兩者的聯繫。標準譯本兩處保留「服事」。第二節管理飯食的動詞也來自同一詞族。[1][2][3][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜使徒行傳第 6 章",
+          "https://www.bible.com/zh-TW/bible/312/ACT.6.CSBT",
+          "繁體經文及旁註"
+        ],
+        [
+          "和合本修訂版・神版｜使徒行傳第 6 章",
+          "https://www.bible.com/zh-TW/bible/2625/ACT.6.RCUV",
+          "繁體經文及旁註"
+        ],
+        [
+          "新譯本｜使徒行傳第 6 章",
+          "https://www.bible.com/zh-TW/bible/40/ACT.6.CNV",
+          "繁體經文及旁註"
+        ],
+        [
+          "SBLGNT｜MorphGNT，使徒行傳 6:1–7",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/65-Ac-morphgnt.txt",
+          "希臘文、詞形與引文"
+        ],
+        [
+          "Thayer｜Ἑλληνιστής",
+          "https://biblehub.com/greek/1675.htm",
+          "希臘文字義與用例"
+        ],
+        [
+          "Thayer｜Ἑβραῖος",
+          "https://biblehub.com/greek/1445.htm",
+          "希臘文字義與用例"
+        ],
+        [
+          "Thayer｜διακονία",
+          "https://biblehub.com/greek/1248.htm",
+          "希臘文字義與用例"
+        ],
+        [
+          "Thayer｜παραθεωρέω",
+          "https://biblehub.com/greek/3865.htm",
+          "希臘文字義與用例"
+        ],
+        [
+          "J. R. Lumby｜Cambridge Bible for Schools and Colleges 6",
+          "https://biblehub.com/commentaries/cambridge/acts/6.htm",
+          "6:1–7，希臘名字、飯食和傳道"
+        ],
+        [
+          "NABRE｜Acts 6:1–7，註 1、2",
+          "https://bible.usccb.org/bible/acts/6",
+          "耶路撒冷的兩群信徒及七人後來的工作"
+        ],
+        [
+          "University of Colorado Boulder, Classics｜The Hellenistic Period",
+          "https://www.colorado.edu/classics/2018/06/14/hellenistic-period-cultural-historical-overview",
+          "亞歷山大以後的文化交流及時代劃分"
+        ],
+        [
+          "University of Michigan｜Jerusalem: The Theodotus Inscription",
+          "https://image-database.nes.lsa.umich.edu/items/show/196",
+          "出土地點和銘文所用語言"
+        ],
+        [
+          "Philip A. Harland｜AGRW 270，Theodotos",
+          "https://philipharland.com/greco-roman-associations/270-dedication-of-a-synagogue-by-theodotos/",
+          "主後 70 年前的耶路撒冷會堂銘文原文及英譯"
+        ],
+        [
+          "和合本修訂版・神版｜使徒行傳 2:5–11",
+          "https://www.bible.com/zh-TW/bible/2625/ACT.2.RCUV",
+          "各地的語言與聽見"
+        ],
+        [
+          "The Met｜25.8 Papyrus letter in Greek",
+          "https://www.metmuseum.org/art/collection/search/251788",
+          "藏品資料、圖像與年代"
+        ],
+        [
+          "The Met｜Open Access",
+          "https://www.metmuseum.org/hubs/open-access",
+          "公有領域藏品影像，CC0"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "徒 6:1",
+          "question": "第二群人是怎樣稱呼的？",
+          "phrases": [
+            "抱怨那些**說希伯來語的猶太人**",
+            "向**希伯來人**發怨言",
+            "埋怨**本地的希伯來人**"
+          ],
+          "explanation": "標準譯本將雙方的分別放在語言，新譯本還寫出地方關係。和修較接近原來的稱謂。當時猶太人也會使用亞蘭語，個別門徒可能說得一口流利希臘語。短短一個稱呼不足以劃清界線。[4][5][6][10]",
+          "path": "ACT/6"
+        },
+        {
+          "ref": "徒 6:4",
+          "question": "使徒要繼續專注甚麼？",
+          "phrases": [
+            "禱告和**福音的服事工作**",
+            "祈禱和**傳道的事奉**",
+            "專心祈禱、**傳道**"
+          ],
+          "explanation": "新譯本用動詞表達工作的內容。重讀第一節，標準譯本最容易聽出兩份工作共用的名詞。需要有人全心投入傳道，也需要有人持續照料餐桌。[1][2][3][4][7]",
+          "path": "ACT/6"
+        }
+      ],
+      "passage": "歷史文化專題",
+      "focus": [
+        "徒 6:1",
+        "徒 6:4"
+      ],
+      "images": [
+        [
+          "between-251788.jpg",
+          "棕色紙草殘片，四邊有缺口，橫行文字密密排列。",
+          "兄弟之間的希臘文家書｜羅馬治下的埃及，主後三世紀初",
+          "The Met · 25.8 · Gift of M. Nahman, 1925 · CC0",
+          "https://www.metmuseum.org/art/collection/search/251788",
+          "收信人要幫忙帶麵包、豆類等食物。這是一張用希臘文寫成的購物清單，讓我們看看希臘文如何進入日常生活。信比今天所讀的事件晚近兩個世紀，並非教會分配食物的紀錄。[15][16]"
+        ]
+      ],
+      "devotionalLength": 274,
+      "themes": [
+        "多語群體與服事"
+      ],
+      "history": [
+        "希臘化與會堂銘文"
+      ],
+      "arguments": [
+        "兩次增多之間的怨言"
+      ],
+      "connections": [
+        "徒 2、6"
+      ],
+      "debates": [
+        "希臘名字不定出身",
+        "未給執事職銜"
+      ],
+      "applications": [
+        "新朋友和通知"
+      ],
+      "studyFocus": "兩份服事同一名詞",
+      "meditation": "不以委任代替看見需要",
+      "faith": "傳道與照料均需聖靈智慧",
+      "range": "使徒行傳 6:1–7"
     }
   },
   "canonical": {
