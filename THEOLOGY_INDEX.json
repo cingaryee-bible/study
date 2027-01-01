@@ -285580,6 +285580,324 @@
       "meditation": "忠實的聆聽。",
       "faith": "不把延期寫成神示策略。",
       "range": "5"
+    },
+    "31022": {
+      "id": 31022,
+      "book": "以斯帖記",
+      "day": 1029,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "נָדְדָה שְׁנַת הַמֶּלֶךְ",
+          "nāḏəḏâ šənaṯ hammeleḵ",
+          "王的睡意逃走了",
+          "斯 6:1",
+          "動詞在前，主語是王的睡眠。「逃走」本來可以形容人離去。別人的行動王可以吩咐，自己的睡意去了，他只能請人拿一本書來。[2][7][10]"
+        ],
+        [
+          "נַפְשִׁי … נַפְשׁוֹ",
+          "nap̄šî … nap̄šô",
+          "我的性命／他的性命",
+          "斯 7:3、7",
+          "同一個名詞，換了末尾表示所屬的字。前一處是王后自己的話，後一處是敘事者描述哈曼的處境。王去花園一趟，席上為性命懇求的人就換了。[5][7][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯帖記 6",
+          "https://www.bible.com/zh-TW/bible/312/EST.6.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯帖記 6",
+          "https://www.bible.com/zh-TW/bible/2625/EST.6.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯帖記 6",
+          "https://www.bible.com/zh-TW/bible/40/EST.6.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜以斯帖記 7",
+          "https://www.bible.com/zh-TW/bible/312/EST.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯帖記 7",
+          "https://www.bible.com/zh-TW/bible/2625/EST.7.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯帖記 7",
+          "https://www.bible.com/zh-TW/bible/40/EST.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以斯帖記 6–7，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml",
+          "原文底本"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，斯 6:1–14，史籍、王袍及歸家",
+          "https://biblehub.com/commentaries/cambridge/esther/6.htm",
+          "研經註釋"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，斯 7:1–10，7:4 的歧義及席間求生",
+          "https://biblehub.com/commentaries/cambridge/esther/7.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נדד，逃去（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5074.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נפש，性命（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5315.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜斯 2:10、20–23",
+          "https://www.bible.com/zh-TW/bible/2625/EST.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 5:9–14",
+          "https://www.bible.com/zh-TW/bible/2625/EST.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "ESV Global Study Bible｜Introduction to Esther，Author and Date、Key Themes",
+          "https://www.esv.org/resources/esv-global-study-bible/introduction-to-esther/",
+          "研究資料"
+        ],
+        [
+          "The Metropolitan Museum of Art｜The Banquet of Ahasuerus and Esther，80.3.79，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/341990",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 341990，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/341990",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "6:6",
+          "question": "王聽得見哈曼的答話嗎？",
+          "phrases": [
+            "哈曼**心裡說**",
+            "哈曼**心裏說**",
+            "哈曼**心裡想**"
+          ],
+          "explanation": "原句把這段話放在他心裏。讀者先聽見他給自己的答案，才知道為甚麼下一句向王開出的清單如此詳盡。[1][2][3][7]"
+        },
+        {
+          "ref": "7:4",
+          "question": "王后最後提到誰的損失？",
+          "phrases": [
+            "那樣的**患難**不值得打擾王",
+            "我們的**痛苦**比起王的損失",
+            "王的損失是**敵人**不能補償的"
+          ],
+          "explanation": "一句難譯的話。相同的子音，元音讀法稍異，可以指困苦，也可指對頭。和修另註「敵人所得的，抵不過王的損失」。譯者還要判斷王受的是打擾還是損失。各種讀法裏，王后都顧到王怎樣看事情。[4][5][6][7][9]"
+        }
+      ],
+      "passage": "以斯帖記 6–7",
+      "focus": [
+        "6:6",
+        "7:4"
+      ],
+      "images": [
+        [
+          "esther-1029-341990.jpg",
+          "深褐色紙上有成群人物，淺色筆觸點出衣褶，背後高大的建築佔了大半畫面。",
+          "奧雷利奧・洛米《亞哈隨魯與以斯帖的宴席》｜1600 至 1617 年",
+          "The Met · 80.3.79 · Gift of Cornelius Vanderbilt, 1880 · CC0",
+          "https://www.metmuseum.org/art/collection/search/341990",
+          "畫家要在一幅畫裏安排人物的位置。讀第 7 章，試追蹤王離席、回來時各看到甚麼。圖像是後世對宴席的構想，人物的表情不能替我們解釋王的判斷。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 254,
+      "themes": [
+        "眷顧與請命"
+      ],
+      "history": [
+        "宮中史籍與賞賜"
+      ],
+      "arguments": [
+        "席間兩個求生者"
+      ],
+      "connections": [
+        "斯 2",
+        "斯 5"
+      ],
+      "debates": [
+        "敵人或痛苦、榻前動機"
+      ],
+      "applications": [
+        "找回舊日幫助者"
+      ],
+      "studyFocus": "兩次我字的範圍。",
+      "meditation": "停讀和追問。",
+      "faith": "不把巧合變成應許。",
+      "range": "6、7"
+    },
+    "11024": {
+      "id": 11024,
+      "book": "以斯帖記",
+      "day": 1030,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "לְהָשִׁיב",
+          "ləhāšîḇ",
+          "收回",
+          "斯 8:5、8",
+          "「回轉」的使役形，用於文書，指把頒出的詔書收回。第 5 節它緊接「請寫下」這個請求。第 8 節王在同一個字前放了「不能」。有權寫下的王，說自己不能收回。[2][4][6]"
+        ],
+        [
+          "מִתְיַהֲדִים",
+          "miṯyahăḏîm",
+          "自稱是猶太人",
+          "斯 8:17",
+          "這個複數分詞由猶太人的稱呼構成。有人理解為成了猶太人，三個中譯都着重他們怎樣表明身分。下半句明說他們害怕，並沒有交代各人怎樣改變信仰。[1][2][3][4][5][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜以斯帖記 8",
+          "https://www.bible.com/zh-TW/bible/312/EST.8.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜以斯帖記 8",
+          "https://www.bible.com/zh-TW/bible/2625/EST.8.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜以斯帖記 8",
+          "https://www.bible.com/zh-TW/bible/40/EST.8.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 以斯帖記 8，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml",
+          "原文底本"
+        ],
+        [
+          "A. W. Streane｜Cambridge Bible for Schools and Colleges，斯 8:5–17，兩封諭旨及族群身分",
+          "https://biblehub.com/commentaries/cambridge/esther/8.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שוב，Hiphil 使回轉（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יהד，表明猶太身分（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3054.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜斯 3:10–15",
+          "https://www.bible.com/zh-TW/bible/2625/EST.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜斯 4:1–4",
+          "https://www.bible.com/zh-TW/bible/2625/EST.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Esther and Mordecai before King Ahasuerus (Esther 8:1- 12)，69.126.3，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/340942",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 340942，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/340942",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:8",
+          "question": "王把決定交給誰？",
+          "phrases": [
+            "照著**你們眼中看為好的**",
+            "照**你們看為好的**",
+            "照著**你們的意思**"
+          ],
+          "explanation": "「你們」是複數。王向末底改和以斯帖一起說。標準譯本還保留「眼中」，正好接着王后問在王眼中是否蒙恩。[1][2][3][4]"
+        },
+        {
+          "ref": "8:11–12",
+          "question": "准許攻擊的對象包括誰？",
+          "phrases": [
+            "甚至他們的**孩童和婦女**",
+            "以及他們的**妻子兒女**",
+            "包括**婦孺**"
+          ],
+          "explanation": "原文在敵對的軍力之後還有「幼兒和婦女」。三譯都把他們列入可遭殺害的人。標準譯本、和修合兩節翻譯。這裏是諭旨准許的範圍，還要聽下一章實際報告了甚麼。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "以斯帖記 8",
+      "focus": [
+        "8:8",
+        "8:11–12"
+      ],
+      "images": [
+        [
+          "esther-1030-340942.jpg",
+          "畫面左方坐着一人，伸手向前，右方幾位站着的人朝向他，背後有高大的拱門。",
+          "喬瓦尼・德韋基《以斯帖和末底改在亞哈隨魯王面前》｜十六至十七世紀初",
+          "The Met · 69.126.3 · Rogers Fund, 1969 · CC0",
+          "https://www.metmuseum.org/art/collection/search/340942",
+          "從人物伸出的手看過去，想想第 2 節的交接。畫家把多個人安放在一起，經文卻一件一件記下誰把甚麼交給誰。這是後世繪畫，宮殿的式樣出自想像。[10][11][12]"
+        ]
+      ],
+      "devotionalLength": 268,
+      "themes": [
+        "救命與報仇"
+      ],
+      "history": [
+        "王印與各族文字"
+      ],
+      "arguments": [
+        "王后再求",
+        "收信人改變"
+      ],
+      "connections": [
+        "斯 3",
+        "斯 4"
+      ],
+      "debates": [
+        "婦孺及自稱猶太人"
+      ],
+      "applications": [
+        "分享求助途徑"
+      ],
+      "studyFocus": "兩道諭旨逐項比較。",
+      "meditation": "自己獲得通融以後。",
+      "faith": "不粉飾對平民的威脅。",
+      "range": "8"
     }
   },
   "canonical": {
