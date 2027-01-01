@@ -288005,6 +288005,449 @@
       "meditation": "給肯做工者休息。",
       "faith": "不把咒願當神的命令。",
       "range": "4"
+    },
+    "11042": {
+      "id": 11042,
+      "book": "尼希米記",
+      "day": 1043,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "נֹשִׁים",
+          "nōšîm",
+          "借出",
+          "尼 5:10",
+          "這是複數分詞，主語包括尼希米、他的弟兄和僕人。動詞指作債主，把銀錢和糧食借出去。單憑這個字，不能斷定尼希米也收過跟貴族一樣的利息。[1][2][4][5][6]"
+        ],
+        [
+          "לֶחֶם הַפֶּחָה",
+          "leḥem happeḥâ",
+          "省長的糧食",
+          "尼 5:14",
+          "兩個名詞相連，前一個可以指餅，或泛指食物。這是省長按職分可得的供給，和修譯作「俸祿」，前面仍然用「吃」來說。到了第 18 節，他親自列出桌上有甚麼。[2][4][5][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 5",
+          "https://www.bible.com/zh-TW/bible/312/NEH.5.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 5",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.5.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 5",
+          "https://www.bible.com/zh-TW/bible/40/NEH.5.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 5，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 5:1–19，借貸、百分之一和省長供應",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/5.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נשׁה，作債主（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5383.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，לחם，餅、食物（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3899.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜利 25:35–43",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.25.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 4:14",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cuneiform tablet impressed with cylinder seal: promissory note for silver，86.11.188，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/321766",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 321766，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321766",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "5:10",
+          "question": "這筆貸款已經借出了嗎？",
+          "phrases": [
+            "也**在借出**銀子和糧食",
+            "也**要**把銀錢糧食借給百姓",
+            "**要**把銀錢和五穀借給他們"
+          ],
+          "explanation": "標準譯本讀成正在做的事，和修與新譯本讀來像是打算這樣做。無論從何時開始，下一句的「我們」把尼希米也包括在內。[1][2][3][4]"
+        },
+        {
+          "ref": "5:11",
+          "question": "歸還的部分有多大？",
+          "phrases": [
+            "**百分之一**的銀子",
+            "銀錢的**利息**",
+            "**百分之一**的利錢"
+          ],
+          "explanation": "和修旁註也列出「百分之一的銀錢」。有解經者按月息理解，原句卻沒有寫明計算的期間。要求歸還的東西，還包括一家人賴以生活的園地和房屋。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "尼希米記 5",
+      "focus": [
+        "5:10",
+        "5:11"
+      ],
+      "images": [
+        [
+          "nehemiah-1043-321766.jpg",
+          "一片方形泥版，表面橫排的楔形刻痕延伸到邊緣。",
+          "蓋有滾印的銀款債據｜阿契美尼德時期，約主前 515 年",
+          "The Met · 86.11.188 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321766",
+          "一項還款承諾，可以記在泥上留下憑據。對讀第 12、13 節，這一次要履行承諾的是誰？有誰在場聽見？這塊泥版並非猶大百姓的借據。[10][11][12]"
+        ]
+      ],
+      "devotionalLength": 256,
+      "themes": [
+        "敬畏神與照顧弟兄"
+      ],
+      "history": [
+        "田地、稅與省長供給"
+      ],
+      "arguments": [
+        "兩張餐桌"
+      ],
+      "connections": [
+        "利 25",
+        "尼 4"
+      ],
+      "debates": [
+        "貸款時態及百分之一"
+      ],
+      "applications": [
+        "還清代墊款"
+      ],
+      "studyFocus": "菜單與百姓勞役。",
+      "meditation": "不讓人獨力承擔。",
+      "faith": "不把奴役等同日常欠款。",
+      "range": "5"
+    },
+    "11043": {
+      "id": 11043,
+      "book": "尼希米記",
+      "day": 1044,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "חַזֵּק אֶת יָדָי",
+          "ḥazzēq ʾeṯ yāḏāy",
+          "求祢堅固我的手",
+          "尼 6:9",
+          "動詞是對一位說的命令式。前面還在說「他們的手」會軟弱，這裏忽然變成「我的手」。領頭的人也知道，自己同樣需要力量把事情做下去。[2][4][6]"
+        ],
+        [
+          "לְיָרְאֵנִי",
+          "ləyārəʾēnî",
+          "要使我害怕",
+          "尼 6:19",
+          "末尾的「我」是受影響的人，整個動詞說明多比雅寫信的目的。第 16 節也有同一字根，那裏四圍的人自己懼怕。別人怕過，並不表示他們就會停止恐嚇。[1][2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 6",
+          "https://www.bible.com/zh-TW/bible/312/NEH.6.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 6",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.6.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 6",
+          "https://www.bible.com/zh-TW/bible/40/NEH.6.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 6，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 6:1–19，未封的信、聖所與列國的反應",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/6.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חזק，使堅強（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/2388.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ירא，使人害怕（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3372.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜民 18:5–7",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 4:11–16",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Bulla，1978.93.14，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/326388",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 326388，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/326388",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "6:9",
+          "question": "他在跟誰說話？",
+          "phrases": [
+            "**神哪**，求你使我的手堅強",
+            "**現在**，求你堅固我的手",
+            "**現在**，堅固我的手"
+          ],
+          "explanation": "原句由「現在」轉到祈求，沒有寫明對方的稱呼。標準譯本把這句讀作向神的禱告，和修用「求你」提示語氣。可對照第 14 節明寫的稱呼。[1][2][3][4]"
+        },
+        {
+          "ref": "6:16",
+          "question": "眾人怎樣受挫？",
+          "phrases": [
+            "眼中**充滿失落**",
+            "**愁眉不展**",
+            "敵人的聲勢**一落千丈**"
+          ],
+          "explanation": "原文的圖像是「在自己眼中大大跌落」。標準譯本留下眼睛，和修寫在臉上，新譯本寫出聲勢的轉變。三譯都接着說明他們看出工程因誰完成。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "尼希米記 6",
+      "focus": [
+        "6:9",
+        "6:16"
+      ],
+      "images": [
+        [
+          "nehemiah-1044-326388.jpg",
+          "褐色泥塊中央有一道很深的圓形印痕，四周的邊緣厚薄不一。",
+          "行政文書用的封泥｜伊朗帕薩爾加德，約主前五至二世紀初",
+          "The Met · 1978.93.14 · Purchase, H. Dunscombe Colt Gift, 1978 · CC0",
+          "https://www.metmuseum.org/art/collection/search/326388",
+          "印章可以在泥上留下痕跡。讀第 5 節，想想為甚麼要特地交代信沒有封。這塊封泥只供觀察文書處理的材料，不能證明尼希米所收的信通常用甚麼封口。[10][11][12]"
+        ]
+      ],
+      "devotionalLength": 268,
+      "themes": [
+        "懼怕中祈求"
+      ],
+      "history": [
+        "未封的信和婚姻網絡"
+      ],
+      "arguments": [
+        "完工沒有止息恐嚇"
+      ],
+      "connections": [
+        "民 18",
+        "拉 4"
+      ],
+      "debates": [
+        "6:9 稱呼及 6:11 限制"
+      ],
+      "applications": [
+        "不傳未證消息"
+      ],
+      "studyFocus": "兩種傳信。",
+      "meditation": "收信者的一步。",
+      "faith": "不保證完工即平安。",
+      "range": "6"
+    },
+    "11044": {
+      "id": 11044,
+      "book": "尼希米記",
+      "day": 1045,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "לְהִתְיַחֵשׂ",
+          "ləhiṯyaḥēś",
+          "按家譜登記",
+          "尼 7:5",
+          "這個不定詞說明召集眾人的目的。家族的來歷會影響一個人能否擔任某些職分。讀到第 64 節，還會看見有人在登記的記錄裏找自己的名字。[2][4][6]"
+        ],
+        [
+          "וָאֶמְצָא … וְלֹא נִמְצָא",
+          "wāʾemṣāʾ … wəlōʾ nimṣāʾ",
+          "我找到了／卻沒有找到",
+          "尼 7:5、64",
+          "第一處是主動，尼希米找到一卷書。第二處用了被動式，所查的記錄並沒有被找到。對於正在等候證明的人，找到整卷家譜和找到屬於自己的一行，是兩件事。[2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 7",
+          "https://www.bible.com/zh-TW/bible/312/NEH.7.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 7",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.7.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 7",
+          "https://www.bible.com/zh-TW/bible/40/NEH.7.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 7，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 7:1–73，守門、數字與抄本",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/7.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יחשׂ，家譜登記（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/3187.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מצא，尋見與被尋見（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/4672.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜尼 1:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 2:1–6、64–67",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.2.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜代上 9:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/1CH.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cuneiform tablet: list of workmen, Ebabbar archive，86.11.291，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/321915",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 321915，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321915",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "7:4",
+          "question": "怎樣形容這座城？",
+          "phrases": [
+            "這城**兩面寬廣**",
+            "城**又寬又大**",
+            "城既**寬闊又廣大**"
+          ],
+          "explanation": "原句用「兩手」說明地方向兩邊伸展，標準譯本保留方向。和修、新譯本讓人看見地方之大，與下一句人之少相對。[1][2][3][4][5]"
+        },
+        {
+          "ref": "7:5",
+          "question": "誰的名字寫在冊上？",
+          "phrases": [
+            "那些**先前上來**之人",
+            "**第一次上來**之人",
+            "**頭一次上來**的人"
+          ],
+          "explanation": "這些人比尼希米早到。和修、新譯本把時間說得更具體。對照下一節，他們原是被哪一國的王擄走的？[1][2][3][4]"
+        }
+      ],
+      "passage": "尼希米記 7",
+      "focus": [
+        "7:4",
+        "7:5"
+      ],
+      "images": [
+        [
+          "nehemiah-1045-321915.jpg",
+          "近方形的泥版下端殘缺，橫行密密排列，上面可見斜向的裂紋。",
+          "埃巴巴爾檔案中的工人名單｜阿契美尼德時期，約主前 522 至 486 年",
+          "The Met · 86.11.291 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321915",
+          "名單很長，其中一行卻可能關乎某一個人的身分。看看泥版上可以寫下多少行，又有哪些地方難以辨認。這份資料登記的是工人，跟尼希米找到的家譜用途不同。[11][12][13]"
+        ]
+      ],
+      "devotionalLength": 269,
+      "themes": [
+        "名字與守城"
+      ],
+      "history": [
+        "人少城大和歸回名冊"
+      ],
+      "arguments": [
+        "找到和找不到"
+      ],
+      "connections": [
+        "拉 2",
+        "代上 9"
+      ],
+      "debates": [
+        "馬騾行與家族人數"
+      ],
+      "applications": [
+        "保留跟進記錄"
+      ],
+      "studyFocus": "兩冊同異。",
+      "meditation": "等候證明的人。",
+      "faith": "不把未獲資格當作從未歸回。",
+      "range": "7"
     }
   },
   "canonical": {

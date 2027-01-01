@@ -640,6 +640,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ masoncat:{name:"從查看廢墟到城門交託",ids:[11037,31038,11040,11041,11042,11043,11044]},
  stepscat:{name:"上行之詩十五首",ids:[31027,11029,31030,11032,31033,31035]},
  feastcat:{name:"從王的宴席到各家分送食物",ids:[11016,11017,11018,11019,11020,11021,31022,11024,11025,11026]},
  cordcat:{name:"從夜間異象到廣場上的孩子",ids:[21002,11002,11003,31004,31006,11008,11009]},
@@ -2040,7 +2041,17 @@ registerStudyExtras([
   "石級取意於「上行」。貓的衣着和動作是想像。詩題沒有指定每首詩要在哪一級唱。",
   [["中文標準譯本 · 詩 121","https://www.bible.com/zh-TW/bible/312/PSA.121.CSBT"],["和合本修訂版．神版 · 詩 121","https://www.bible.com/zh-TW/bible/2625/PSA.121.RCUV"],["新譯本 · 詩 121","https://www.bible.com/zh-TW/bible/40/PSA.121.CNV"],["中文標準譯本 · 詩 134","https://www.bible.com/zh-TW/bible/312/PSA.134.CSBT"],["和合本修訂版．神版 · 詩 134","https://www.bible.com/zh-TW/bible/2625/PSA.134.RCUV"],["新譯本 · 詩 134","https://www.bible.com/zh-TW/bible/40/PSA.134.CNV"],["OSHB · 詩 121:2、134:3","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["A. F. Kirkpatrick · 詩 121:1–2，幫助從哪裏來","https://biblehub.com/commentaries/cambridge/psalms/121.htm"],["A. F. Kirkpatrick · 詩 134:3，從錫安來的祝福","https://biblehub.com/commentaries/cambridge/psalms/134.htm"],["The Met · 2005.100.373.57","https://www.metmuseum.org/art/collection/search/286956"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
 ])
-const postReadingKinds=new Set(['stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.masoncat="棕色豹紋貓穿靛藍圍裙，兩隻前爪抱着一塊長方形的石頭。"
+exhibits.nePost=["nehemiah-stone.jpg","耶路撒冷聖殿區東面外牆｜奧古斯特・薩爾茲曼，1854 年攝。由遠處看石牆和上方的建築，想想一個地名能指向多長的一段。照片中所見的圍牆不能用來定位尼希米時代的馬門或祭司住宅。","The Met · 2005.100.373.13 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0","https://www.metmuseum.org/art/collection/search/286913"]
+registerStudyExtras([
+ ["masoncat","修牆旅伴",[11040,11044],"nePost","尼希米記 3:28","NEH/3","石頭放下了，人還在哪裏？",
+  "盯着馬門以上的那一段城牆。若要在圖上畫出祭司工作的地方，你還得知道他們哪一件事？",
+  "兩節末尾都有 נֶגֶד בֵּיתוֹ（neḡeḏ bêṯô），「在自己房屋的對面」。和修在一處說「對面」，另一處說「前面」。第三章祭司各在自家對面修造。到了第七章，城門已安上門扇，再出現這個位置時，經文說到的是居民站崗。",
+  "把兩節各讀一次，每次讀到「自己房屋」就停下來。誰在那裏？要做甚麼？哪一處沒有說到要拿起工具？",
+  "圍裙和斑紋屬於旅伴造型。經文沒有給石塊定下這個大小，也沒有說全城居民都住在城牆旁邊。",
+  [["中文標準譯本 · 尼 3","https://www.bible.com/zh-TW/bible/312/NEH.3.CSBT"],["和合本修訂版．神版 · 尼 3","https://www.bible.com/zh-TW/bible/2625/NEH.3.RCUV"],["新譯本 · 尼 3","https://www.bible.com/zh-TW/bible/40/NEH.3.CNV"],["中文標準譯本 · 尼 7","https://www.bible.com/zh-TW/bible/312/NEH.7.CSBT"],["和合本修訂版．神版 · 尼 7","https://www.bible.com/zh-TW/bible/2625/NEH.7.RCUV"],["新譯本 · 尼 7","https://www.bible.com/zh-TW/bible/40/NEH.7.CNV"],["OSHB · 尼 3:28、7:3","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml"],["H. E. Ryle · 尼 3:28，祭司修造之處","https://biblehub.com/commentaries/cambridge/nehemiah/3.htm"],["H. E. Ryle · 尼 7:3，守門和站崗","https://biblehub.com/commentaries/cambridge/nehemiah/7.htm"],["The Met · 2005.100.373.13","https://www.metmuseum.org/art/collection/search/286913"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2119,6 +2130,7 @@ function knowledge(i,j=0,present=modal){
   cordcat:["撒迦利亞書 8:4–5","ZEC/8"],
   feastcat:["以斯帖記 9:19、22","EST/9"],
   stepscat:["詩篇 134:1–3","PSA/134"],
+  masoncat:["尼希米記 7:1–3","NEH/7"],
   spicebed:['歷代志下 21:19–20','2CH/21'],
   wallbeam:['哈巴谷書 2:19–20','HAB/2'],
   pausecat:['哈巴谷書 1:13','HAB/1'],
@@ -2207,6 +2219,7 @@ function trailCompanion(l){
  if(companionUnits.cordcat.ids.includes(l.id)&&got(companionIds.cordcat))return companionIds.cordcat
  if(companionUnits.feastcat.ids.includes(l.id)&&got(companionIds.feastcat))return companionIds.feastcat
  if(companionUnits.stepscat.ids.includes(l.id)&&got(companionIds.stepscat))return companionIds.stepscat
+ if(companionUnits.masoncat.ids.includes(l.id)&&got(companionIds.masoncat))return companionIds.masoncat
  if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
  if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
  if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
