@@ -8,8 +8,10 @@ const year=fs.readdirSync(dir).filter(f=>f.endsWith('.json'))
 const plan=JSON.parse(fs.readFileSync(__dirname+'/../docs/route.js','utf8').split('=').slice(1).join('=').trim().replace(/;$/,''))
 const ends=new Map(plan.days.flatMap(d=>d.refs.map(([,path,,,end])=>[path,end])))
 const code={士:'JDG',得:'RUT',代上:'1CH',箴:'PRO',歌:'SNG',傳:'ECC',伯:'JOB',摩:'AMO',何:'HOS',創:'GEN',出:'EXO',利:'LEV',民:'NUM',申:'DEU',書:'JOS',詩:'PSA',可:'MRK',雅:'JAS',來:'HEB',
-  太:'MAT',路:'LUK',約:'JHN',約壹:'1JN',徒:'ACT',羅:'ROM',撒上:'1SA',撒下:'2SA',王上:'1KI',王下:'2KI'}
-const book=Object.fromEntries(year.map(x=>[x.book,x.readings[0][1].split('/')[0]]))
+  太:'MAT',路:'LUK',約:'JHN',約壹:'1JN',徒:'ACT',羅:'ROM',撒上:'1SA',撒下:'2SA',王上:'1KI',王下:'2KI',代下:'2CH',拿:'JON',賽:'ISA',彌:'MIC',鴻:'NAM',番:'ZEP',哈:'HAB',耶:'JER',哀:'LAM',俄:'OBA',結:'EZK',但:'DAN',拉:'EZR',該:'HAG',亞:'ZEC',斯:'EST',尼:'NEH',珥:'JOL',瑪:'MAL'}
+// An integration can start its readings in a different book (Day 777).
+// Derive the host book from the scheduled main passages.
+const book=Object.fromEntries(plan.days.filter(d=>d.refs.length).map(d=>[d.book,d.refs[0][1].split('/')[0]]))
 const abbrev={...book,...code}
 const ref=new RegExp('('+Object.keys(abbrev).sort((a,b)=>b.length-a.length).join('|')+')?\\s*(\\d+)[:：](\\d+(?:[–－-]\\d+)?(?:、\\d+(?![\\d:：])(?:[–－-]\\d+)?)*)','g')
 function ranges(s){
@@ -26,6 +28,9 @@ function check(a,q){
    assert.ok(allowed.some(([p,rs])=>path===p&&rs.some(([l,h])=>l<=a&&a<=b&&b<=h)),why+' ('+path+' '+part+')')
   }
  }
+ // A history feature may use a single Scripture book other than its section title.
+ const hosts=new Set(allowed.map(([p])=>p.split('/')[0]))
+ const host=book[a.book]||(hosts.size===1?[...hosts][0]:undefined)
  // Resolve every chapter, including contracted ranges such as 第五至七章.
  function ordinal(part){
   const digits='零一二三四五六七八九'
@@ -39,7 +44,7 @@ function check(a,q){
  for(const [,first,last=first] of q.matchAll(/第\s*([零〇一二三四五六七八九十百兩\d]+)(?:\s*[至到–－-]\s*第?\s*([零〇一二三四五六七八九十百兩\d]+))?\s*章/g)){
   const lo=ordinal(first),hi=ordinal(last)
   assert(hi>=lo&&hi-lo<allowed.length,why+' (章 '+first+'–'+last+')')
-  for(let n=lo;n<=hi;n++)assert(allowed.some(([p])=>p===book[a.book]+'/'+n),why+' (章 '+n+')')
+  for(let n=lo;n<=hi;n++)assert(allowed.some(([p])=>p===host+'/'+n),why+' (章 '+n+')')
  }
  // 詩篇 uses 篇 and paired psalms do not share a verse count.
  if(a.book==='詩篇'){
@@ -49,12 +54,12 @@ function check(a,q){
    for(let n=lo;n<=hi;n++)assert(allowed.some(([p])=>p==='PSA/'+n),why)
   }
  }
- let target=book[a.book]
+ let target=host
  for(const match of q.matchAll(ref)){
   const [,name,ch,part]=match
-  // In 找出 4:8 the final 出 belongs to the verb. An explicit 出 4:8
+  // In 找出 4:8, 圈出 4:8 or 標出 4:8 the final 出 belongs to the verb. An explicit 出 4:8
   // (including 找出出 4:8) still identifies Exodus.
-  const verb=name==='出' && /找$/.test(q.slice(0,match.index))
+  const verb=name==='出' && /[找圈標]$/.test(q.slice(0,match.index))
   if(name&&!verb)target=abbrev[name]
   verify(target+'/'+ch,part)
  }
@@ -136,4 +141,17 @@ if(reviewed>=655){
  assert.throws(()=>check(year[644],'讀 22:17，再看 22:36。'),/Day 645 /)
  assert.throws(()=>check(year[651],'先讀伯 5:2。'),/Day 652 /)
 }
+if(reviewed>=777){
+ check(year[776],'圈出 18:25，標出賽 36:10。')
+ assert.throws(()=>check(year[776],'圈出出 18:25。'),/Day 777 /)
+ check(year[776],'王下 18:25 和賽 36:10。')
+ assert.throws(()=>check(year[776],'王下 18:25 和賽 36:11。'),/Day 777 /)
+ assert.throws(()=>check(year[776],'賽 36:2 和王下 18:26。'),/Day 777 /)
+}
+if(reviewed>=790){
+ check(year[789],'鴻 2:11–13 和彌 4:4。')
+ assert.throws(()=>check(year[789],'鴻 2:11 和彌 4:8。'),/Day 790 /)
+ assert.throws(()=>check(year[789],'鴻 1:7–15。'),/Day 790 /)
+}
+check({day:1076,book:'兩約之間',readings:[['路加福音 2:22–27','LUK/2'],['路加福音 4:16–22','LUK/4']]},'第二章找 2:27，再讀第四章。')
 console.log('PASS: through Day '+reviewed+', '+count+' meditation prompts, explicit references and Day 9 / 37 regressions')
