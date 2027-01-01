@@ -31,7 +31,7 @@
     ],
     [
       731,
-      800
+      808
     ]
   ],
   "revised": [
@@ -322,24 +322,56 @@
     [
       800,
       800
+    ],
+    [
+      801,
+      801
+    ],
+    [
+      802,
+      802
+    ],
+    [
+      803,
+      803
+    ],
+    [
+      804,
+      804
+    ],
+    [
+      805,
+      805
+    ],
+    [
+      806,
+      806
+    ],
+    [
+      807,
+      807
+    ],
+    [
+      808,
+      808
     ]
   ],
   "pendingFullText": [
     [
-      801,
+      809,
       1095
     ]
   ],
   "next": {
-    "day": 801,
-    "id": 30787,
-    "book": "以賽亞書",
+    "day": 809,
+    "id": 10796,
+    "book": "歷代志下",
     "kind": "經文",
-    "name": "以賽亞書 34–35"
+    "name": "歷代志下 5"
   },
   "queue": [
     [
-      801,
+      809,
       1095
     ]
   ],
@@ -27806,6 +27838,568 @@
             ]
           ]
         }
+      ],
+      "commit": "d5e36af3e3add140fe64bbccfbcd9c3de14223c2"
+    },
+    {
+      "range": [
+        801,
+        808
+      ],
+      "date": "2027-01-01",
+      "theme": "從受圍的城回到造殿的人",
+      "base": "d5e36af3e3add140fe64bbccfbcd9c3de14223c2",
+      "build": "78e88dbfb1501b75",
+      "entries": [
+        {
+          "edited": true,
+          "day": 801,
+          "id": 30787,
+          "book": "以賽亞書",
+          "range": "34、35",
+          "passage": "以賽亞書 34–35",
+          "revision": 3,
+          "fingerprint": "1798c7255c904cce0c649268b48c1d5a1709afd9ffdd8ab08946134a1028e3c8",
+          "minutes": 27,
+          "focus": "給焦急的人帶整句話",
+          "reading": "由 800 到 802，荒地與聖路誰可經過？分地給動物、空虛混沌、伸冤和救贖的對象。",
+          "observation": "當誰行走，甚麼逃走？",
+          "meditation": "聽完整句，不以醫治時間和智能判斷歸屬。",
+          "religion": "夜間動物和傳統譯讀保留說明，伊朗小鹿只助觀姿態。",
+          "comparison": [
+            "34:5",
+            "34:8",
+            "34:14",
+            "34:16",
+            "35:4",
+            "35:8",
+            "35:10"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 256,
+          "example": "聚會後留路給輪椅",
+          "response": "記下 35:4 上主要做的事。",
+          "open": [
+            "原頁與論文的直接讀取限制見 directRetry。"
+          ],
+          "acceptedBuild": "78e88dbfb1501b75",
+          "screenChars": [
+            9720,
+            10897
+          ]
+        },
+        {
+          "edited": true,
+          "day": 802,
+          "id": 10789,
+          "book": "以賽亞書",
+          "range": "36",
+          "passage": "以賽亞書 36",
+          "revision": 3,
+          "fingerprint": "346a496903926f8385a28add0fd5b5e79b21015aad25a3dba6662502f754419f",
+          "minutes": 27,
+          "focus": "城牆上的聽眾",
+          "reading": "接 798、801。將軍如何轉述希西家的話，奉命之說可由誰證實？",
+          "observation": "留心王的稱呼與靜默的主語。",
+          "meditation": "不猜害怕的人是誰，分辨傳話和冒名。",
+          "religion": "諸神是發言人所作的類比，附說明。無鬚男子沒有將軍身分證據。",
+          "comparison": [
+            "36:2",
+            "36:4",
+            "36:5",
+            "36:16",
+            "36:16",
+            "36:17",
+            "36:21"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 260,
+          "example": "轉告探訪時間",
+          "response": "分清第 10、16 節的發言和命令者。",
+          "open": [
+            "原頁與論文的直接讀取限制見 directRetry。"
+          ],
+          "acceptedBuild": "78e88dbfb1501b75",
+          "screenChars": [
+            9568,
+            10699
+          ]
+        },
+        {
+          "edited": true,
+          "day": 803,
+          "id": 10790,
+          "book": "以賽亞書",
+          "range": "37",
+          "passage": "以賽亞書 37",
+          "revision": 3,
+          "fingerprint": "cd7a6aa959e2ee89dfdb6c473cf853bdf54f8f18b31291c8c8c8bcdaca9198e1",
+          "minutes": 28,
+          "focus": "聽到威嚇的王和被質問的王",
+          "reading": "三次聽見，砍樹和向用斧者誇口。701、690、681 與特哈加稱號問題分列。",
+          "observation": "6、11、26 節分別叫誰聽？",
+          "meditation": "讓蒙拯救的人有下一季的生活。",
+          "religion": "述及廟宇保留說明。核 86.11.55 第 2′ 行為王子身分。",
+          "comparison": [
+            "37:7",
+            "37:11",
+            "37:22",
+            "37:26",
+            "37:28",
+            "37:29",
+            "37:30"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 268,
+          "example": "新環境與長出新葉",
+          "response": "記下下次為人安頓禱告的日子。",
+          "open": [
+            "原頁與論文的直接讀取限制見 directRetry。"
+          ],
+          "acceptedBuild": "78e88dbfb1501b75",
+          "screenChars": [
+            10583,
+            11737
+          ]
+        },
+        {
+          "edited": true,
+          "day": 804,
+          "id": 30791,
+          "book": "以賽亞書",
+          "range": "38、39",
+          "passage": "以賽亞書 38–39",
+          "revision": 3,
+          "fingerprint": "ff30ebeddd12cc25841e08c9a8141cc7d236879c4ec69432887c03355c0de143",
+          "minutes": 30,
+          "focus": "日子將到與我在世的日子",
+          "reading": "朝牆、眼淚、詩歌和看遍的寶庫。區別兩份以賽亞古卷與後抄的兩節。",
+          "observation": "自己的和孩子的將來，三問中哪句未答？",
+          "meditation": "謝恩可留給後來的人，痛苦時也能呼求。",
+          "religion": "塞浦路斯香瓶年代較晚。",
+          "comparison": [
+            "38:1",
+            "38:8",
+            "38:12",
+            "38:13",
+            "38:17",
+            "38:19",
+            "38:21",
+            "39:2",
+            "39:8"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 268,
+          "example": "住院後記得同桌吃飯的人",
+          "response": "記下稱謝或呼求。",
+          "open": [
+            "原頁與論文的直接讀取限制見 directRetry。"
+          ],
+          "acceptedBuild": "78e88dbfb1501b75",
+          "screenChars": [
+            11137,
+            12664
+          ]
+        },
+        {
+          "edited": true,
+          "day": 805,
+          "id": 20793,
+          "book": "歷代志下",
+          "range": "全卷",
+          "passage": "歷代志下 1–36 章，試讀 6:12–13",
+          "revision": 3,
+          "fingerprint": "9141c588f649eda7c49754981bbe1f13ca8302353bc731b698204fe15358fbb4",
+          "minutes": 18,
+          "focus": "從一個人的病回到會眾面前",
+          "reading": "803–804 的圍城和患病引向 810。569–570 上卷重接，先試讀兩節，再看兩次讀這卷的目的。",
+          "observation": "第二次伸手多了甚麼方向？",
+          "meditation": "想起站在壇前和將在院前的人，不以勝敗定忠誠。",
+          "religion": "波斯達利克是後人熟悉的計量，不能據以定卷年。",
+          "comparison": [
+            "6:13"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 266,
+          "example": "領禱與家庭決定",
+          "response": "先記一人，821 回查院前的家庭。",
+          "open": [
+            "原頁與論文的直接讀取限制見 directRetry。"
+          ],
+          "acceptedBuild": "78e88dbfb1501b75",
+          "screenChars": [
+            3602,
+            6476
+          ]
+        },
+        {
+          "edited": true,
+          "day": 806,
+          "id": 10793,
+          "book": "歷代志下",
+          "range": "1",
+          "passage": "歷代志下 1",
+          "revision": 3,
+          "fingerprint": "9a7250e92562613daf6a9d425a61d0f19ce31ec48646c65b23754da681f615d4",
+          "minutes": 22,
+          "focus": "誰有本領判斷",
+          "reading": "審判官與王、我的百姓、兩次立王。辨認約櫃與壇、求問對象、求得與沒求的。",
+          "observation": "第 10、11 節換了哪個人稱？",
+          "meditation": "上帝仍稱我的百姓。財富無普遍應許。",
+          "religion": "埃及車馬浮雕更早，不證商路。",
+          "comparison": [
+            "1:2",
+            "1:5",
+            "1:5",
+            "1:10",
+            "1:11",
+            "1:16",
+            "1:17"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 267,
+          "example": "當值的人報名",
+          "response": "把求智慧的用途說出來。",
+          "open": [
+            "原頁與論文的直接讀取限制見 directRetry。"
+          ],
+          "acceptedBuild": "78e88dbfb1501b75",
+          "screenChars": [
+            7873,
+            8817
+          ]
+        },
+        {
+          "edited": true,
+          "day": 807,
+          "id": 10794,
+          "book": "歷代志下",
+          "range": "2",
+          "passage": "歷代志下 2",
+          "revision": 3,
+          "fingerprint": "2e6ab520e38f107505474de9f878d4bea413860dce036a4fea611d397bec5c0d",
+          "minutes": 23,
+          "focus": "被點算的人",
+          "reading": "兩座房子、王和匠人共有的智慧，賜王與監工在誰之上。",
+          "observation": "先算三組，再看寄居者總數。",
+          "meditation": "別人手上的智慧與未交代的選擇。",
+          "religion": "超乎眾神保留說明。埃及錛的出土背景不作戶蘭用具。",
+          "comparison": [
+            "2:1",
+            "2:2",
+            "2:6",
+            "2:10",
+            "2:13",
+            "2:17"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 270,
+          "example": "衣櫃搬入窄位",
+          "response": "描述一項手藝需要懂的事。",
+          "open": [
+            "原頁與論文的直接讀取限制見 directRetry。"
+          ],
+          "acceptedBuild": "78e88dbfb1501b75",
+          "screenChars": [
+            7911,
+            8635
+          ]
+        },
+        {
+          "edited": true,
+          "day": 808,
+          "id": 10795,
+          "book": "歷代志下",
+          "range": "3、4",
+          "passage": "歷代志下 3–4",
+          "revision": 3,
+          "fingerprint": "39144c9d731adccf0cf929c86977dd78e5394c2e6599321013abf8d6705a4436",
+          "minutes": 30,
+          "focus": "誰在動手建殿",
+          "reading": "由禾場到工程，二十肘、相接的翼、左右分列的盆。重數十三次他造和第十四次戶蘭。",
+          "observation": "兩側的五個、清洗何物和燈盞。",
+          "meditation": "造燈臺和往後點燈。",
+          "religion": "塞浦路斯青銅燈臺不可作殿內金器復原。",
+          "comparison": [
+            "3:4",
+            "3:12",
+            "3:13",
+            "3:16",
+            "4:3",
+            "4:6",
+            "4:11",
+            "4:20"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 259,
+          "example": "聖經裏留着的絲帶",
+          "response": "留書籤重讀上下文。",
+          "open": [
+            "原頁與論文的直接讀取限制見 directRetry。"
+          ],
+          "acceptedBuild": "78e88dbfb1501b75",
+          "screenChars": [
+            10522,
+            11505
+          ]
+        }
+      ],
+      "translationGroups": 52,
+      "phraseChecks": 156,
+      "sourceCount": 499,
+      "checks": "核 52 組三譯短引共 156 處、37 組原文，代下 2 按希伯來章節重對。428 個不同註目網址直接取得 407 個，重試保留 21 個見 directRetry。八幅照片和館方元資料另核。Chromium、WebKit 各 320 最大字及 390 預設字，Chromium 離線另開八篇連圖片。登記後 46 組測試通過。",
+      "mobile": {
+        "chromium320": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 156,
+          "references": 499
+        },
+        "chromium390": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 156,
+          "references": 499
+        },
+        "webkit320": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 156,
+          "references": 499
+        },
+        "webkit390": {
+          "days": 8,
+          "overflow": 0,
+          "threeVersionLinks": 156,
+          "references": 499
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://biblehub.com/hebrew/6213.htm",
+          "uses": [
+            [
+              803,
+              36
+            ],
+            [
+              808,
+              50
+            ]
+          ]
+        },
+        {
+          "url": "https://build.oracc.org/rinap/downloads/Leichty_RINAP_4.pdf",
+          "uses": [
+            [
+              803,
+              53
+            ]
+          ]
+        },
+        {
+          "url": "https://classic.net.bible.org/dictionary.php?word=Chronicles%2C+Books+of",
+          "uses": [
+            [
+              805,
+              10
+            ]
+          ]
+        },
+        {
+          "url": "https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/113._The_Infinitive_Absolute",
+          "uses": [
+            [
+              802,
+              11
+            ]
+          ]
+        },
+        {
+          "url": "https://enterthebible.org/courses/2-chronicles/lessons/introductory-issues-in-2-chronicles/",
+          "uses": [
+            [
+              805,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://pure.qub.ac.uk/files/183790487/A_False_Messiah._A_Holistic_Literary_and_Theological_Reading_of_Isaiah_s_use_of_the_Hezekiah_Narratives.pdf#page=189",
+          "uses": [
+            [
+              804,
+              14
+            ]
+          ]
+        },
+        {
+          "url": "https://repositorio.uca.edu.ar/bitstream/123456789/8002/1/reflections-empire-isaiah-1-39-aster.pdf#page=272",
+          "uses": [
+            [
+              802,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3532/SeanCookPhDThesis.pdf#page=144",
+          "uses": [
+            [
+              806,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3532/SeanCookPhDThesis.pdf#page=148",
+          "uses": [
+            [
+              807,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/243983",
+          "uses": [
+            [
+              804,
+              75
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/244561",
+          "uses": [
+            [
+              808,
+              75
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321672",
+          "uses": [
+            [
+              803,
+              54
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/324243",
+          "uses": [
+            [
+              805,
+              21
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/324828",
+          "uses": [
+            [
+              801,
+              54
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/326646",
+          "uses": [
+            [
+              802,
+              60
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544697",
+          "uses": [
+            [
+              806,
+              46
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/568255",
+          "uses": [
+            [
+              807,
+              49
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/sennacherib-and-jerusalem",
+          "uses": [
+            [
+              803,
+              51
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              801,
+              55
+            ],
+            [
+              802,
+              62
+            ],
+            [
+              803,
+              55
+            ],
+            [
+              804,
+              77
+            ],
+            [
+              805,
+              24
+            ],
+            [
+              806,
+              47
+            ],
+            [
+              807,
+              51
+            ],
+            [
+              808,
+              76
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "uses": [
+            [
+              802,
+              8
+            ],
+            [
+              804,
+              13
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/course/knowing-the-bible-1-2-chronicles/",
+          "uses": [
+            [
+              807,
+              11
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -36003,16 +36597,16 @@
     "fullTextRead": [
       [
         731,
-        800
+        808
       ]
     ],
     "pending": [
       [
-        801,
+        809,
         1095
       ]
     ],
-    "batches": 8,
+    "batches": 9,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -36140,7 +36734,12 @@
       {
         "day": 802,
         "id": 10789,
-        "task": "賽 36 與王下 18"
+        "task": "賽 36 與王下 18",
+        "resolvedIn": [
+          801,
+          808
+        ],
+        "result": "對照將軍的話、清單長短及兩處古譯。"
       },
       {
         "day": 1111,
@@ -36205,7 +36804,12 @@
       {
         "day": 803,
         "id": 10790,
-        "task": "亞述王誇口砍樹"
+        "task": "亞述王誇口砍樹",
+        "resolvedIn": [
+          801,
+          808
+        ],
+        "result": "賽 10 斧頭和賽 37 砍樹，聽見的主語與禱告者。"
       },
       {
         "day": 841,
@@ -36245,7 +36849,12 @@
       {
         "day": 804,
         "id": 30791,
-        "task": "禱告、王宮與後代"
+        "task": "禱告、王宮與後代",
+        "resolvedIn": [
+          801,
+          808
+        ],
+        "result": "王與兒女、耳聽和歡喜、安穩和公義。"
       },
       {
         "day": 842,
@@ -36421,9 +37030,64 @@
         "day": 1455,
         "id": 11455,
         "task": "眼淚與死亡"
+      },
+      {
+        "day": 809,
+        "id": 10796,
+        "task": "翅膀下安放何物"
+      },
+      {
+        "day": 810,
+        "id": 10797,
+        "task": "垂聽與圍城和疾病"
+      },
+      {
+        "day": 812,
+        "id": 10799,
+        "task": "徭役與奴僕"
+      },
+      {
+        "day": 821,
+        "id": 10808,
+        "task": "導論留下的家庭和會眾"
+      },
+      {
+        "day": 825,
+        "id": 10812,
+        "task": "錫安中間的王"
+      },
+      {
+        "day": 828,
+        "id": 10815,
+        "task": "呼求與公理"
+      },
+      {
+        "day": 832,
+        "id": 10819,
+        "task": "回到約沙法之子"
+      },
+      {
+        "day": 964,
+        "id": 10950,
+        "task": "804 以後的安慰和道路"
+      },
+      {
+        "day": 972,
+        "id": 10959,
+        "task": "錫安開口"
+      },
+      {
+        "day": 1090,
+        "id": 11090,
+        "task": "使者、看見和聽見"
+      },
+      {
+        "day": 1428,
+        "id": 11427,
+        "task": "落果與書卷"
       }
     ],
-    "days": 70,
+    "days": 78,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
