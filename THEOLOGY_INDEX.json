@@ -291558,6 +291558,342 @@
       "meditation": "堅定怎樣容下疑問。",
       "faith": "不用古代軍歌許可今日敵意。",
       "range": "108"
+    },
+    "11064": {
+      "id": 11064,
+      "book": "詩篇",
+      "day": 1064,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וַאֲנִי תְפִלָּה",
+          "waʾănî ṯəpillâ",
+          "而我，禱告",
+          "詩 109:4",
+          "「我」後面只有一個名詞，沒有寫出動詞。和修譯成「我專心祈禱」，表達這個人好像整個都投入禱告中了。第 7 節用同一個名詞，後面多了「他的」。[2][4][6][7]"
+        ],
+        [
+          "שָׂטָן",
+          "śāṭān",
+          "控告者",
+          "詩 109:6",
+          "這個名詞可以指敵對者，也可以作專名。這裏沒有定冠詞，前面又有「一個惡人」和它成對，接着說到受審，讀作在審訊中指控別人的人，已經能說明他的角色。[1][4][6][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 109",
+          "https://www.bible.com/zh-TW/bible/312/PSA.109.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 109",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.109.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 109",
+          "https://www.bible.com/zh-TW/bible/40/PSA.109.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 109，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 109，受誣者的祈求與使徒行傳的引用",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 109，引言及 6–20、31 節，引述說的根據和限制",
+          "https://biblehub.com/commentaries/cambridge/psalms/109.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תפלה，禱告（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8605.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שטן，對頭、控告者（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7854.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜亞 3:1–2",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜徒 1:15–26",
+          "https://www.bible.com/zh-TW/bible/2625/ACT.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜太 5:43–48",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Wooden Box with Bronze Balance Scale，14.2.2a-e，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/473394",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 473394，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/473394",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "109:6",
+          "question": "站在右邊的人來做甚麼？",
+          "phrases": [
+            "一個**控告者**",
+            "**對頭**",
+            "一個**對頭**"
+          ],
+          "explanation": "和修和新譯本說明彼此敵對，標準譯本提早讓我們聽到下一節的法庭用語，旁註另列「撒旦」。先看第 4 節那些與詩人作對的人，便知道控告可以來自身邊的人。[1][2][3][4][8]"
+        },
+        {
+          "ref": "109:20",
+          "question": "這句話是判詞還是願望？",
+          "phrases": [
+            "**願**這成為來自耶和華的報償",
+            "**這就是**那些與我作對、用惡言議論我的人從耶和華所受的報應",
+            "**願**敵對我和用惡言攻擊我的，都從耶和華那裡得到這報應"
+          ],
+          "explanation": "這一句沒有明寫「是」或「願」。和修讀作詩人的宣告，標準譯本和新譯本讀作他的祈願。兩種讀法中，說話的仍是受害者，尚未聽見上主宣判。[1][2][3][4][6]"
+        }
+      ],
+      "passage": "詩篇 109",
+      "focus": [
+        "109:6",
+        "109:20"
+      ],
+      "images": [
+        [
+          "psalms-1064-473394.jpg",
+          "橫桿兩端用細線吊着兩個秤盤，後面放着窄長木盒。",
+          "木盒與銅合金天平｜拜占庭時期埃及，主後 500–600 年",
+          "The Met · 14.2.2a-e · Rogers Fund, 1914 · CC0",
+          "https://www.metmuseum.org/art/collection/search/473394",
+          "循着兩邊細線看哪一端懸得較低，再想想一個人尚未受審，右邊就有人要他入罪。借天平想像偏袒帶來的後果，無意指它是詩中審訊的用具。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 259,
+      "themes": [
+        "求告",
+        "咒願",
+        "伸冤"
+      ],
+      "history": [
+        "古代受審意象"
+      ],
+      "arguments": [
+        "右邊兩次、處境揭開"
+      ],
+      "connections": [
+        "亞 3",
+        "徒 1",
+        "太 5"
+      ],
+      "debates": [
+        "引述或本人咒願"
+      ],
+      "applications": [
+        "聽完並關心安危"
+      ],
+      "studyFocus": "衣袍、報應和後來引用。",
+      "meditation": "受苦的身體與幫助。",
+      "faith": "聽受害者、拒絕牽連家人。",
+      "range": "109"
+    },
+    "11065": {
+      "id": 11065,
+      "book": "詩篇",
+      "day": 1065,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "לַאדֹנִי",
+          "laʾḏōnî",
+          "對我主",
+          "詩 110:1",
+          "起首的介詞指向聽話的人，末尾的讀音表示「我的」。在馬所拉文本，第 1 節讀作「我主」，第 5 節的 אֲדֹנָי（ʾăḏōnāy）則是稱呼神的讀法。兩處的輔音一樣，標出的元音幫助我們分辨。[1][4][6][7]"
+        ],
+        [
+          "לִימִינִי",
+          "lîmînî",
+          "在我右邊",
+          "詩 110:1",
+          "末尾「我的」是耶和華說的。第 5 節換成「你的」，前面的介詞也換了。原句沒有引號標出在哪裏轉向誰說話，不能單靠這兩個詞尾決定每一行的主語。[2][4][6][9]"
+        ],
+        [
+          "עַל־דִּבְרָתִי",
+          "ʿal-diḇrāṯî",
+          "照着……的方式",
+          "詩 110:4",
+          "這裏通常把介詞和名詞連起來讀，下一個名字說明按誰的樣式。末尾的長音可以解作詩歌中連接名詞的舊式結尾。單憑這句，還看不出有一支世代相傳的祭司家族。[4][6][8][10]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 110",
+          "https://www.bible.com/zh-TW/bible/312/PSA.110.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 110",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.110.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 110",
+          "https://www.bible.com/zh-TW/bible/40/PSA.110.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 110，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 110，兩道宣告及基督徒怎樣讀這首詩",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 110，引言與 1、3–7 節，說話者、異讀與王的職分",
+          "https://biblehub.com/commentaries/cambridge/psalms/110.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，אדון，主與稱呼的讀音（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/113.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，דברה，方式、等次（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1700.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ימין，右手、右邊（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3225.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜創 14:17–20",
+          "https://www.bible.com/zh-TW/bible/2625/GEN.14.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜太 22:41–46",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.22.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜來 7:15–25",
+          "https://www.bible.com/zh-TW/bible/2625/HEB.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 16:8",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.16.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Staff，14.3.61，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/555681",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 555681，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/555681",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "110:3",
+          "question": "百姓聚集在甚麼景象之中？",
+          "phrases": [
+            "以**聖潔為裝飾**",
+            "在**聖山上**掌權的日子",
+            "以**聖潔為裝飾**"
+          ],
+          "explanation": "底本中兩個形近的希伯來字母，讀作 ד 或 ר，會讓人想到妝飾或群山。標準譯本和新譯本按現存馬所拉文本寫裝飾，和修取山的讀法，旁註也列出「聖潔妝飾中」。[1][2][3][4][6]"
+        },
+        {
+          "ref": "110:4",
+          "question": "誓言提出哪一種祭司？",
+          "phrases": [
+            "照著麥基洗德的**等級**",
+            "照着麥基洗德的**體系**",
+            "照著麥基洗德的**體系**"
+          ],
+          "explanation": "讀「等級」容易想到誰較高，讀「體系」容易想到一套制度。回到麥基洗德的故事，先看看他兼有哪兩種身分，比為祭司排座次更貼近這首詩。[1][2][3][8][10]"
+        }
+      ],
+      "passage": "詩篇 110",
+      "focus": [
+        "110:3",
+        "110:4"
+      ],
+      "images": [
+        [
+          "psalms-1065-555681.jpg",
+          "木杖橫放，杖身細長，兩端略略向上彎曲。",
+          "木杖｜埃及中王國，約主前 1981–1802 年",
+          "The Met · 14.3.61 · Rogers Fund and Edward S. Harkness Gift, 1914 · CC0",
+          "https://www.metmuseum.org/art/collection/search/555681",
+          "用眼睛從杖的一端看到另一端，想像第 2 節說的「伸出」。這是一根木杖，只比擬伸展的方向，不能當作錫安的王所用的權杖。[14][15][16]"
+        ]
+      ],
+      "devotionalLength": 258,
+      "themes": [
+        "王",
+        "祭司",
+        "等候"
+      ],
+      "history": [
+        "王權與戰場意象"
+      ],
+      "arguments": [
+        "兩次神言及兩個右邊"
+      ],
+      "connections": [
+        "創 14",
+        "太 22",
+        "來 7"
+      ],
+      "debates": [
+        "聖山或聖潔妝飾",
+        "說話對象"
+      ],
+      "applications": [
+        "再為人代求"
+      ],
+      "studyFocus": "等到與永遠。",
+      "meditation": "王在哪裏掌權。",
+      "faith": "基督代求與審判不容私用。",
+      "range": "110"
     }
   },
   "canonical": {
