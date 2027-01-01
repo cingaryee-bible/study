@@ -283982,6 +283982,333 @@
       "meditation": "看見廣場裏的老幼",
       "faith": "不催促哀悼者轉喜",
       "range": "8"
+    },
+    "31010": {
+      "id": 31010,
+      "book": "撒迦利亞書",
+      "day": 1019,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְנוֹשָׁע",
+          "wənôšāʿ",
+          "並且蒙拯救",
+          "亞 9:9",
+          "這個形態可以描寫得了拯救、因而得勝的人。在這裏，王自己得到幫助。到了 9:16，經文說得很清楚，拯救羊羣的是耶和華。[1][2][7][10][11]"
+        ],
+        [
+          "אֶשְׁרְקָה לָהֶם",
+          "ʾešrəqâ lāhem",
+          "我要向他們吹哨",
+          "亞 10:8",
+          "這是一種發聲示意的動作。聲音可以用來召人，下一個動詞便說要聚集他們。經文沒有提到要用甚麼器具。[4][5][6][7][12]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜撒迦利亞書 9",
+          "https://www.bible.com/zh-TW/bible/312/ZEC.9.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒迦利亞書 9",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.9.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜撒迦利亞書 9",
+          "https://www.bible.com/zh-TW/bible/40/ZEC.9.CNV",
+          "繁體經文"
+        ],
+        [
+          "中文標準譯本｜撒迦利亞書 10",
+          "https://www.bible.com/zh-TW/bible/312/ZEC.10.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒迦利亞書 10",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.10.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜撒迦利亞書 10",
+          "https://www.bible.com/zh-TW/bible/40/ZEC.10.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 亞 9、10，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml",
+          "原文底本"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Zechariah 9，1–17 節，沿海各城、王與被囚的人",
+          "https://biblehub.com/commentaries/cambridge/zechariah/9.htm",
+          "研經註釋"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Zechariah 10，1–12 節，雨、羊羣與召聚",
+          "https://biblehub.com/commentaries/cambridge/zechariah/10.htm",
+          "研經註釋"
+        ],
+        [
+          "Michael P. V. Barrett｜Zechariah，The Gospel Coalition Bible Commentary，9:9–10:12，君王的得勝、坐騎和列國",
+          "https://www.thegospelcoalition.org/commentary/zechariah/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ישׁע，得救、獲勝（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/3467.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שׁרק，發聲示意（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/8319.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜太 21:1–11，耶穌進耶路撒冷",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.21.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 72:8–14，王的疆域與窮人的呼求",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.72.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Figurine, donkey，12.181.273，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/554340",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 554340，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/554340",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "9:9",
+          "question": "王自己經歷了甚麼？",
+          "phrases": [
+            "他是公義的，**得勝的**",
+            "他是公義的，並且**施行拯救**",
+            "他是公義的，是**得勝的**"
+          ],
+          "explanation": "和修把焦點放在王帶給百姓的拯救。另兩譯讀出王已獲勝。若問原句怎樣描寫王，後者較能保留他自己蒙拯救的一面。[1][2][3][7][11]"
+        },
+        {
+          "ref": "10:8",
+          "question": "神怎樣召集他們？",
+          "phrases": [
+            "向他們**發出哨聲**",
+            "我要**呼叫**",
+            "向他們**吹哨子**"
+          ],
+          "explanation": "和修說明聲音的用意，其餘兩譯讓人聽見那聲音的特點。接着第 9 節才揭曉，受召的人已散到列國去了。[4][5][6][12]"
+        }
+      ],
+      "passage": "撒迦利亞書 9–10",
+      "focus": [
+        "9:9",
+        "10:8"
+      ],
+      "images": [
+        [
+          "zechariah-1019-554340.jpg",
+          "淺色陶驢四腳站立，背上有突起的鞍具。",
+          "陶驢像｜埃及，約主前 1550–1300 年",
+          "The Met · 12.181.273 · Rogers Fund, 1912 · CC0",
+          "https://www.metmuseum.org/art/collection/search/554340",
+          "從驢背的裝備看出這種動物能負重。再讀 9:9–10，先知讓王騎着驢，又說城中哪一種坐騎要除去？這件早期埃及陶像無法指明王的坐騎有何配備。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "向列國講和平的王"
+      ],
+      "history": [
+        "推羅失勢及非利士餘民"
+      ],
+      "arguments": [
+        "迦薩失王與錫安迎王"
+      ],
+      "connections": [
+        "詩 72",
+        "太 21"
+      ],
+      "debates": [
+        "施救或得救"
+      ],
+      "applications": [
+        "說清楚事實且不羞辱"
+      ],
+      "studyFocus": "戰弓兩次轉換",
+      "meditation": "談和前帶甚麼",
+      "faith": "保留必要的安全措施",
+      "range": "9、10"
+    },
+    "11012": {
+      "id": 11012,
+      "book": "撒迦利亞書",
+      "day": 1020,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "נֹעַם",
+          "nōʿam",
+          "恩惠",
+          "亞 11:7、10",
+          "這個名詞可指令人喜悅的美好。杖名在和修譯作「恩惠」。第 10 節說到折斷時，才把這個名字跟約連起來。[2][4][7]"
+        ],
+        [
+          "חֹבְלִים",
+          "ḥōḇəlîm",
+          "連結者",
+          "亞 11:7、14",
+          "這個名字用複數，含有把東西繫在一起的意思。第 14 節點出所繫在一起的雙方，是猶大和以色列。三譯在這裏都取「聯合」。[1][2][3][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜撒迦利亞書 11",
+          "https://www.bible.com/zh-TW/bible/312/ZEC.11.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜撒迦利亞書 11",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.11.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜撒迦利亞書 11",
+          "https://www.bible.com/zh-TW/bible/40/ZEC.11.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 亞 11，經文與詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml",
+          "原文底本"
+        ],
+        [
+          "T. T. Perowne｜Cambridge Bible for Schools and Colleges，Zechariah 11，4–17 節，牧人的工作、報酬和兩杖",
+          "https://biblehub.com/commentaries/cambridge/zechariah/11.htm",
+          "研經註釋"
+        ],
+        [
+          "Michael P. V. Barrett｜Zechariah，The Gospel Coalition Bible Commentary，11:1–17，被拒的牧人與失職的牧人",
+          "https://www.thegospelcoalition.org/commentary/zechariah/",
+          "福音派研究"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נעם，悅人、恩惠（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/5278.htm",
+          "詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，חבל，連結及兩杖的名字（頁內 Brown-Driver-Briggs）",
+          "https://biblehub.com/hebrew/2254.htm",
+          "詞典"
+        ],
+        [
+          "和合本修訂版・神版｜太 27:3–10，銀錢與窰戶的田",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.27.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜結 34:2–6、11–16，誰尋找失散的羊",
+          "https://www.bible.com/zh-TW/bible/2625/EZK.34.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜亞 10:2–3、6–10，召集四散的人",
+          "https://www.bible.com/zh-TW/bible/2625/ZEC.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Roman Landscape with a Shepherd and Sheep，2020.263.4，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/816621",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 816621，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/816621",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "11:11",
+          "question": "羊羣在做甚麼？",
+          "phrases": [
+            "**仰望**我的困苦羊群",
+            "羊羣中最困苦的，**看着**我",
+            "那些**仰望**我的困苦羊群"
+          ],
+          "explanation": "和修容易讓人想像他們注視先知的一舉一動。另兩譯的「仰望」也可讓人想到他們有所期待。原句強調他們一直留意先知，經文明說的結果是他們認出神的話。[1][2][3][4][5]"
+        },
+        {
+          "ref": "11:13",
+          "question": "那筆錢聽起來值多少？",
+          "phrases": [
+            "他們給我估定的**高價**",
+            "他們對我所估定的**好價錢**",
+            "他們認為我應得的**高價**"
+          ],
+          "explanation": "單看高價或好價錢，都像一句讚賞。把神說的話連着先知扔錢的動作讀，才聽得出反諷。[1][2][3][5][6]"
+        }
+      ],
+      "passage": "撒迦利亞書 11",
+      "focus": [
+        "11:11",
+        "11:13"
+      ],
+      "images": [
+        [
+          "zechariah-1020-816621.jpg",
+          "樹蔭下有多隻羊擠在一起，遠處可見水面和橋。",
+          "卡斯蒂廖內《羅馬風景中的牧人與羊》｜約 1640 年代末，銅板油畫",
+          "The Met · 2020.263.4 · Bequest of Errol M. Rudman, 2020 · CC0",
+          "https://www.metmuseum.org/art/collection/search/816621",
+          "先找畫中最靠近牧人的羊，再試找一隻容易被忽略的。這幅後世風景畫讓人練習從整羣看到個別的羊，並非先知行動的歷史圖解。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "善牧的工價"
+      ],
+      "history": [
+        "買賣牲口"
+      ],
+      "arguments": [
+        "兩次折杖中間的估價"
+      ],
+      "connections": [
+        "結 34",
+        "太 27"
+      ],
+      "debates": [
+        "三牧人身分及引文署名"
+      ],
+      "applications": [
+        "照顧者休息"
+      ],
+      "studyFocus": "牧人看見肥羊卻不顧受傷的",
+      "meditation": "感恩時問誰付出",
+      "faith": "審判不能免除失職者的責任",
+      "range": "11"
     }
   },
   "canonical": {
