@@ -286593,6 +286593,368 @@
       "meditation": "受盡藐視及三種危險。",
       "faith": "不把受辱者趕到感恩的下一步。",
       "range": "123、124"
+    },
+    "31030": {
+      "id": 31030,
+      "book": "詩篇",
+      "day": 1035,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "גּוֹרַל הַצַּדִּיקִים",
+          "gôral haṣṣaddîqîm",
+          "義人所得的份",
+          "詩 125:3",
+          "第一個詞可以指用來抽籤的籤，也指分到的那一份。這裏說一根杖壓在上面。那塊讓人難以安生的土地，原是他們所得的份。[1][2][4][8]"
+        ],
+        [
+          "בְּשׁוּב … שׁוּבָה",
+          "bəšûḇ … šûḇâ",
+          "當……使人歸回時／求祢使人歸回",
+          "詩 126:1、4",
+          "前一個動詞跟在介詞後，引出一段回憶。後一個是直接向上主發出的祈求。詩人有信心再求，正因為那件叫他不敢相信的事，他曾經歷過。[4][5][7][9][10]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 125",
+          "https://www.bible.com/zh-TW/bible/312/PSA.125.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 125",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.125.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 125",
+          "https://www.bible.com/zh-TW/bible/40/PSA.125.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 125–126，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 125 的杖及 126 的兩段",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 125，1–5 節，群山和管轄",
+          "https://biblehub.com/commentaries/cambridge/psalms/125.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 126，1–6 節，復興及南地水道",
+          "https://biblehub.com/commentaries/cambridge/psalms/126.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，גורל，籤及分得的地業（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1486.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שוב，歸回與復興（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7725.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 126",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.126.RCUV",
+          "經文對讀"
+        ],
+        [
+          "中文標準譯本｜詩篇 126",
+          "https://www.bible.com/zh-TW/bible/312/PSA.126.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 126",
+          "https://www.bible.com/zh-TW/bible/40/PSA.126.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜拉 1:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 121:1–3",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.121.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Landscape with Riverbed and Mountains，30.49.7，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/363013",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 363013，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/363013",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "125:3",
+          "question": "這片土地跟義人有甚麼關係？",
+          "phrases": [
+            "義人**所分得的土地**",
+            "義人的**土地**",
+            "義人的**地業**"
+          ],
+          "explanation": "標準譯本保留分配的動作。和修用「土地」帶出所在，新譯本的「地業」則讓人想到家中有份可以承接的產業。現在最令人擔心的竟是人會怎樣用自己的手。[1][2][3][8]"
+        },
+        {
+          "ref": "126:4",
+          "question": "水從哪裏來？",
+          "phrases": [
+            "**南地**的水回流",
+            "**尼革夫**的河水復流",
+            "**南地**的河水復流"
+          ],
+          "explanation": "和修把地名的聲音留下來，另兩譯用方位。猶大以南乾旱的地方，平日乾涸的河道可以在雨後重新有水。經文讓我們想像的，是眼前一條空的河床能有怎樣的改變。[7][10][11][12]"
+        }
+      ],
+      "passage": "詩篇 125–126",
+      "focus": [
+        "125:3",
+        "126:4"
+      ],
+      "images": [
+        [
+          "psalms-1035-363013.jpg",
+          "兩邊的山坡向中央傾斜，前方低處散落石塊。",
+          "《河床與群山》｜Alexander Cozens，1770–1786 年，灰及黃彩水洗畫",
+          "The Met · 30.49.7 · Harris Brisbane Dick Fund, 1930 · CC0",
+          "https://www.metmuseum.org/art/collection/search/363013",
+          "沿着近處的石頭望向山間，試在這張畫上找詩人用的兩幅圖。這是後世畫家的風景畫，並非尼革夫實景。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 257,
+      "themes": [
+        "圍繞",
+        "復興",
+        "收成"
+      ],
+      "history": [
+        "尼革夫水道"
+      ],
+      "arguments": [
+        "山中倚靠與杖的年期",
+        "兩次歸回"
+      ],
+      "connections": [
+        "詩 121",
+        "拉 1"
+      ],
+      "debates": [
+        "波斯背景不定",
+        "返回或復興"
+      ],
+      "applications": [
+        "病後復康"
+      ],
+      "studyFocus": "帶種與帶禾的重複。",
+      "meditation": "長期壓力、祈求和感謝。",
+      "faith": "盼望不作醫療結果保證。",
+      "range": "125、126"
+    },
+    "11032": {
+      "id": 11032,
+      "book": "詩篇",
+      "day": 1036,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "שָׁוְא",
+          "šāwʾ",
+          "徒然",
+          "詩 127:1–2",
+          "在原句裏，三次都先聽見這個詞，才聽見勞力、警醒或早起的人。第三次甚至連「若不是」也省下來，讓人帶着前兩次的條件聽下去。[2][4][8]"
+        ],
+        [
+          "שֵׁנָא",
+          "šēnāʾ",
+          "睡眠",
+          "詩 127:2",
+          "這是名詞。可以作「給」的受詞，讀成賜下睡眠。也有人把它讀成表示時間，理解為人在睡夢中，神仍然供給。前者直接說明所賜何物，後者要從上文補出人的所需。[4][6][9]"
+        ],
+        [
+          "יְגִיעַ כַּפֶּיךָ",
+          "yəḡîaʿ kappêḵā",
+          "你雙手勞碌所得的",
+          "詩 128:2",
+          "第一個詞可指辛勞，也可以指勞動的成果。由於下半句說你可以吃，就知道這裏特別看重工作的人能親自享用成果。[4][7][10][11]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 127",
+          "https://www.bible.com/zh-TW/bible/312/PSA.127.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 127",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.127.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 127",
+          "https://www.bible.com/zh-TW/bible/40/PSA.127.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 127–128，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 127–128，房屋、兒女與勞碌",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 127，1–5 節，安睡的譯法、城門",
+          "https://biblehub.com/commentaries/cambridge/psalms/127.htm",
+          "研經註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 128，2–6 節，生活及祝願",
+          "https://biblehub.com/commentaries/cambridge/psalms/128.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שוא，枉然（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/7723.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，שנא，睡眠（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8142.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，יגיע，勞碌所得（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3018.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 128",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.128.RCUV",
+          "經文對讀"
+        ],
+        [
+          "中文標準譯本｜詩篇 128",
+          "https://www.bible.com/zh-TW/bible/312/PSA.128.CSBT",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 128",
+          "https://www.bible.com/zh-TW/bible/40/PSA.128.CNV",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜得 4:1–4",
+          "https://www.bible.com/zh-TW/bible/2625/RUT.4.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜撒上 1:4–8",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Model Bakery and Brewery from the Tomb of Meketre，20.3.12，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/544258",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 544258，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/544258",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "127:2",
+          "question": "神所愛的人得到甚麼？",
+          "phrases": [
+            "使他所愛的人**安睡**",
+            "叫他**安然睡覺**",
+            "使他所愛的**安睡**"
+          ],
+          "explanation": "三譯都把睡眠讀成禮物。讀完這句，先別急着量度自己睡得有多好。上文說的是人以為只要再多熬一會，便能獨力把事情辦妥的困境。[1][2][3][6]"
+        },
+        {
+          "ref": "128:2",
+          "question": "誰的手供應了這一餐？",
+          "phrases": [
+            "你**手**辛苦得來的",
+            "你要吃**勞碌得來的**",
+            "你**親手**勞碌得來的"
+          ],
+          "explanation": "和修把重點放在勞動成果。標準譯本和新譯本貼近原句，讓我們也看見一雙可以拿起食物的手。[4][10][11][12][13]"
+        }
+      ],
+      "passage": "詩篇 127–128",
+      "focus": [
+        "127:2",
+        "128:2"
+      ],
+      "images": [
+        [
+          "psalms-1036-544258.jpg",
+          "長方形木製模型裏有兩個作坊，工人分別站在器皿和工作枱旁。",
+          "烘餅與釀酒作坊模型｜埃及梅克特雷墓，約主前 1981–1975 年",
+          "The Met · 20.3.12 · Rogers Fund and Edward S. Harkness Gift, 1920 · CC0",
+          "https://www.metmuseum.org/art/collection/search/544258",
+          "這一次留意做餅的人。模型給我們看到分工，卻看不出誰能坐下來享用成果。這也是詩 128:2 特別要說的事。埃及的隨葬模型不能作為詩人家中的生活實錄。[16][17][18]"
+        ]
+      ],
+      "devotionalLength": 263,
+      "themes": [
+        "安歇",
+        "家",
+        "城"
+      ],
+      "history": [
+        "家戶支援、城門議事"
+      ],
+      "arguments": [
+        "看守建造",
+        "餐桌與城門"
+      ],
+      "connections": [
+        "得 4",
+        "撒上 1"
+      ],
+      "debates": [
+        "睡眠或在睡中",
+        "家戶圖像"
+      ],
+      "applications": [
+        "保障輪班用膳"
+      ],
+      "studyFocus": "兩種飯與首句。",
+      "meditation": "作息與城的平安。",
+      "faith": "不以失眠、婚姻或生育量度信心。",
+      "range": "127、128"
     }
   },
   "canonical": {
