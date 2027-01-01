@@ -31,7 +31,7 @@
     ],
     [
       731,
-      955
+      965
     ]
   ],
   "revised": [
@@ -942,24 +942,64 @@
     [
       955,
       955
+    ],
+    [
+      956,
+      956
+    ],
+    [
+      957,
+      957
+    ],
+    [
+      958,
+      958
+    ],
+    [
+      959,
+      959
+    ],
+    [
+      960,
+      960
+    ],
+    [
+      961,
+      961
+    ],
+    [
+      962,
+      962
+    ],
+    [
+      963,
+      963
+    ],
+    [
+      964,
+      964
+    ],
+    [
+      965,
+      965
     ]
   ],
   "pendingFullText": [
     [
-      956,
+      966,
       1095
     ]
   ],
   "next": {
-    "day": 956,
-    "id": 10942,
-    "book": "以西結書",
+    "day": 966,
+    "id": 10952,
+    "book": "以賽亞書",
     "kind": "經文",
-    "name": "以西結書 41–42"
+    "name": "以賽亞書 42"
   },
   "queue": [
     [
-      956,
+      966,
       1095
     ]
   ],
@@ -38012,6 +38052,578 @@
             ]
           ]
         }
+      ],
+      "commit": "ce631486a3e384634e039096a9bd9b34a360d9cb"
+    },
+    {
+      "range": [
+        956,
+        965
+      ],
+      "date": "2027-01-01",
+      "theme": "從殿門到城門，從被擄的子民到聽安慰的城",
+      "base": "ce631486a3e384634e039096a9bd9b34a360d9cb",
+      "build": "52c6c36b6fc950be",
+      "entries": [
+        {
+          "edited": true,
+          "day": 956,
+          "id": 10942,
+          "book": "以西結書",
+          "range": "41、42",
+          "passage": "以西結書 41–42",
+          "revision": 3,
+          "fingerprint": "845aec5405cce8c2cea68b5efcfeb88998ad87e9be3960925f87753ddbeea98f",
+          "minutes": 37,
+          "focus": "進去與出來",
+          "reading": "41:3 省去我，只可推論先知停步。量竿和肘，往百姓處換衣。",
+          "observation": "兩組三層房、牆有何用？",
+          "meditation": "帶領的習慣也可放下。",
+          "religion": "象牙板木框重裝。",
+          "comparison": [
+            "41:3",
+            "41:22",
+            "42:10",
+            "42:16",
+            "42:20"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 254,
+          "example": "探病留湯",
+          "response": "進另一處前停步。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "52c6c36b6fc950be",
+          "screenChars": [
+            4877,
+            5174
+          ]
+        },
+        {
+          "edited": true,
+          "day": 957,
+          "id": 10943,
+          "book": "以西結書",
+          "range": "43",
+          "passage": "以西結書 43",
+          "revision": 3,
+          "fingerprint": "ad95c406b60b30c6c04c0dec8815c9d24d4c3131cb1866d419fb351f8bd52cf1",
+          "minutes": 32,
+          "focus": "從東方而來",
+          "reading": "回看榮光、開口、潔壇和悅納的次序。",
+          "observation": "血用在哪裏，悅納誰？",
+          "meditation": "留意敬拜後隔牆的話。",
+          "religion": "陶牛角和壇角。",
+          "comparison": [
+            "43:3",
+            "43:7",
+            "43:10",
+            "43:26",
+            "43:27"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 253,
+          "example": "隔壁的孩子",
+          "response": "更正傷人話語。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "52c6c36b6fc950be",
+          "screenChars": [
+            5290,
+            5721
+          ]
+        },
+        {
+          "edited": true,
+          "day": 958,
+          "id": 10944,
+          "book": "以西結書",
+          "range": "44",
+          "passage": "以西結書 44",
+          "revision": 3,
+          "fingerprint": "2e4b53ef21a2c5fb574704882764ce72e17de9c208e370e7e9d205510b2656f1",
+          "minutes": 33,
+          "focus": "伺候誰",
+          "reading": "外東門與內院，失職者有後果仍有責任。",
+          "observation": "看守者，誰站在誰前？",
+          "meditation": "通融與絆倒。",
+          "religion": "亞麻布只示材質。",
+          "comparison": [
+            "44:3",
+            "44:8",
+            "44:15",
+            "44:19",
+            "44:23"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 273,
+          "example": "遴選名單",
+          "response": "守私隱。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "52c6c36b6fc950be",
+          "screenChars": [
+            4560,
+            4913
+          ]
+        },
+        {
+          "edited": true,
+          "day": 959,
+          "id": 10945,
+          "book": "以西結書",
+          "range": "45",
+          "passage": "以西結書 45",
+          "revision": 3,
+          "fingerprint": "ec4395d7fd56180d9fef7583ae24d2ea5146b58efb275d378ceef6f9e3ce4cfc",
+          "minutes": 32,
+          "focus": "核數",
+          "reading": "天平到王的本分。麥六十分之一，油百分之一，羊二百分之一。",
+          "observation": "為誰預備？",
+          "meditation": "交代算法，保障貧者。",
+          "religion": "古鴨砝碼非換算率。",
+          "comparison": [
+            "45:1",
+            "45:5",
+            "45:9",
+            "45:10",
+            "45:20"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 260,
+          "example": "飯錢分賬",
+          "response": "先出示單據。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "52c6c36b6fc950be",
+          "screenChars": [
+            4646,
+            5166
+          ]
+        },
+        {
+          "edited": true,
+          "day": 960,
+          "id": 10946,
+          "book": "以西結書",
+          "range": "46",
+          "passage": "以西結書 46",
+          "revision": 3,
+          "fingerprint": "c00e1f1ad46c777e47be2acf8682778c383e4a7be4c2a68b70b23064b176e9f5",
+          "minutes": 30,
+          "focus": "門要開到何時",
+          "reading": "內外東門、安息日和甘心祭。王同行，賞賜有限。",
+          "observation": "出口與灶位。",
+          "meditation": "不能用鄰舍的地賞賜家人。",
+          "religion": "雙耳陶鍋晚期參照。",
+          "comparison": [
+            "46:1",
+            "46:9",
+            "46:10",
+            "46:13",
+            "46:18"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 260,
+          "example": "分配假期",
+          "response": "保留別人已得的一份。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "52c6c36b6fc950be",
+          "screenChars": [
+            4609,
+            4914
+          ]
+        },
+        {
+          "edited": true,
+          "day": 961,
+          "id": 10947,
+          "book": "以西結書",
+          "range": "47",
+          "passage": "以西結書 47",
+          "revision": 3,
+          "fingerprint": "7822e998330513c2e0ad573f80319c171e7ff59697940e282aad746d98e116a1",
+          "minutes": 31,
+          "focus": "河水和寄居者",
+          "reading": "量四次過三次。麻繩與量繩不認定同一條。寄居者有地。",
+          "observation": "水深與地界。",
+          "meditation": "有一天安頓。",
+          "religion": "東希臘魚瓶非當地魚種證據。",
+          "comparison": [
+            "47:3",
+            "47:8",
+            "47:9",
+            "47:22"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 290,
+          "example": "未拆紙箱",
+          "response": "為新鄰居預備。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "52c6c36b6fc950be",
+          "screenChars": [
+            4821,
+            5184
+          ]
+        },
+        {
+          "edited": true,
+          "day": 962,
+          "id": 10948,
+          "book": "以西結書",
+          "range": "48",
+          "passage": "以西結書 48",
+          "revision": 3,
+          "fingerprint": "f4abb632c4a96debf5167905b642947acd638c503b983b12cf18ffeedc9d5d65",
+          "minutes": 32,
+          "focus": "兩份名單",
+          "reading": "利未與約瑟兩子，城農地與王地，界內外。",
+          "observation": "十二份和十二門。",
+          "meditation": "供糧者。",
+          "religion": "田地泥版不能復原地界。",
+          "comparison": [
+            "48:8",
+            "48:15",
+            "48:19",
+            "48:35"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 283,
+          "example": "清晨街市",
+          "response": "畫出兩處餘地。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "52c6c36b6fc950be",
+          "screenChars": [
+            4990,
+            5525
+          ]
+        },
+        {
+          "edited": true,
+          "day": 963,
+          "id": 10949,
+          "book": "以西結書",
+          "range": "以西結書 36:17–28、以西結書 37:7–14、21–28、以西結書 43:1–9、以西結書 48:30–35",
+          "passage": "以西結書整合，選讀 以西結書 36:17–28、以西結書 37:7–14、21–28、以西結書 43:1–9、以西結書 48:30–35",
+          "revision": 3,
+          "fingerprint": "f415492ead7ce4d6b5fc9e5e82a598747c757ef2bced4a758ee6519078adc87e",
+          "minutes": 31,
+          "focus": "誰先行動",
+          "reading": "全讀四章選段。神先潔淨，歸屬的次序倒轉。以色列全家歸地。",
+          "observation": "列國兩種眼光。",
+          "meditation": "仍稱我的子民。",
+          "religion": "尼波與王室銘文已說明。",
+          "comparison": [
+            "36:20",
+            "37:14",
+            "37:27",
+            "43:7",
+            "48:35"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 266,
+          "example": "從前的和音",
+          "response": "記念異地朋友。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "52c6c36b6fc950be",
+          "screenChars": [
+            5810,
+            6326
+          ]
+        },
+        {
+          "edited": true,
+          "day": 964,
+          "id": 10950,
+          "book": "以賽亞書",
+          "range": "40",
+          "passage": "以賽亞書 40",
+          "revision": 3,
+          "fingerprint": "01b3b24da7dbfe4d32db3e1da42242e20e99517f107bf0f4258fb7bc4567b018",
+          "minutes": 27,
+          "focus": "誰安慰雅各",
+          "reading": "接第 804 日與以西結末句，膀臂聚羊、引導乳養者，公平的路與我的冤屈。",
+          "observation": "報信者，案件。",
+          "meditation": "行走也是力量。",
+          "religion": "亞述鴨形砝碼異於 959，另註造像。",
+          "comparison": [
+            "40:2",
+            "40:27"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 261,
+          "example": "等候申請",
+          "response": "跟進後歇息。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "52c6c36b6fc950be",
+          "screenChars": [
+            4353,
+            5012
+          ]
+        },
+        {
+          "edited": true,
+          "day": 965,
+          "id": 10951,
+          "book": "以賽亞書",
+          "range": "41",
+          "passage": "以賽亞書 41",
+          "revision": 3,
+          "fingerprint": "ea7ee2ee7e66d3fa9dfd0eeb125f23055c53c68ad70866529a322e346341ad79",
+          "minutes": 26,
+          "focus": "扶穩誰的手",
+          "reading": "四個同根字，兩隻右手，公堂與口渴者。",
+          "observation": "釘子與攙扶。",
+          "meditation": "匠人的力量有界限。",
+          "religion": "陶壺非偶像，工場另註。",
+          "comparison": [
+            "41:7",
+            "41:13"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 258,
+          "example": "展覽掛畫",
+          "response": "分開能做和不能控制的事。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "52c6c36b6fc950be",
+          "screenChars": [
+            3820,
+            4269
+          ]
+        }
+      ],
+      "translationGroups": 42,
+      "phraseChecks": 126,
+      "sourceCount": 242,
+      "checks": "三譯短引 126 處、原文 35 組，十圖及館藏 API。176 個不同網址直取 163 個，限制列 directRetry。核對 Petter 43、Davidson 45、NETS 980–985、四福音及書信引語。Chromium、WebKit 各 320 最大字及 390 常規字，逐篇兩入口、收展、目錄、前後日、三譯經節、註目、圖片及返回、收藏，Chromium 新頁離線重開十篇。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 126,
+          "references": 242
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 126,
+          "references": 242
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 126,
+          "references": 242
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 126,
+          "references": 242
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/241318",
+          "uses": [
+            [
+              957,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/254294",
+          "uses": [
+            [
+              961,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321976",
+          "uses": [
+            [
+              962,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321979",
+          "uses": [
+            [
+              963,
+              24
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/323151",
+          "uses": [
+            [
+              965,
+              8
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/324633",
+          "uses": [
+            [
+              964,
+              8
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/324921",
+          "uses": [
+            [
+              956,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/325902",
+          "uses": [
+            [
+              960,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/326647",
+          "uses": [
+            [
+              959,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/566041",
+          "uses": [
+            [
+              958,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              956,
+              9
+            ],
+            [
+              957,
+              9
+            ],
+            [
+              958,
+              9
+            ],
+            [
+              959,
+              9
+            ],
+            [
+              960,
+              9
+            ],
+            [
+              961,
+              9
+            ],
+            [
+              962,
+              9
+            ],
+            [
+              963,
+              26
+            ],
+            [
+              964,
+              9
+            ],
+            [
+              965,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "uses": [
+            [
+              956,
+              6
+            ],
+            [
+              957,
+              6
+            ],
+            [
+              958,
+              6
+            ],
+            [
+              959,
+              6
+            ],
+            [
+              960,
+              6
+            ],
+            [
+              961,
+              6
+            ],
+            [
+              962,
+              6
+            ],
+            [
+              963,
+              18
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/isaiah/",
+          "uses": [
+            [
+              964,
+              7
+            ],
+            [
+              965,
+              7
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -46209,16 +46821,16 @@
     "fullTextRead": [
       [
         731,
-        955
+        965
       ]
     ],
     "pending": [
       [
-        956,
+        966,
         1095
       ]
     ],
-    "batches": 24,
+    "batches": 25,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -46796,7 +47408,12 @@
       {
         "day": 964,
         "id": 10950,
-        "task": "804 以後的安慰和道路"
+        "task": "804 以後的安慰和道路",
+        "resolvedIn": [
+          956,
+          965
+        ],
+        "result": "接第 804 日與以西結末句，膀臂聚羊、引導乳養者，公平的路與我的冤屈。"
       },
       {
         "day": 972,
@@ -47896,7 +48513,12 @@
       {
         "day": 957,
         "id": 10943,
-        "task": "榮耀返回"
+        "task": "榮耀返回",
+        "resolvedIn": [
+          956,
+          965
+        ],
+        "result": "回看榮光、開口、潔壇和悅納的次序。"
       },
       {
         "day": 1184,
@@ -48001,7 +48623,12 @@
       {
         "day": 957,
         "id": 10943,
-        "task": "東門的榮耀"
+        "task": "東門的榮耀",
+        "resolvedIn": [
+          956,
+          965
+        ],
+        "result": "回看榮光、開口、潔壇和悅納的次序。"
       },
       {
         "day": 1114,
@@ -48171,17 +48798,32 @@
       {
         "day": 957,
         "id": 10943,
-        "task": "祭壇和悅納"
+        "task": "祭壇和悅納",
+        "resolvedIn": [
+          956,
+          965
+        ],
+        "result": "回看榮光、開口、潔壇和悅納的次序。"
       },
       {
         "day": 961,
         "id": 10947,
-        "task": "兩次持繩"
+        "task": "兩次持繩",
+        "resolvedIn": [
+          956,
+          965
+        ],
+        "result": "量四次過三次。麻繩與量繩不認定同一條。寄居者有地。"
       },
       {
         "day": 963,
         "id": 10949,
-        "task": "守望與回家"
+        "task": "守望與回家",
+        "resolvedIn": [
+          956,
+          965
+        ],
+        "result": "全讀四章選段。神先潔淨，歸屬的次序倒轉。以色列全家歸地。"
       },
       {
         "day": 1215,
@@ -48227,9 +48869,64 @@
         "day": 1456,
         "id": 11456,
         "task": "量城與無殿"
+      },
+      {
+        "day": 966,
+        "id": 10952,
+        "task": "僕人之名"
+      },
+      {
+        "day": 969,
+        "id": 10955,
+        "task": "居魯士的右手"
+      },
+      {
+        "day": 972,
+        "id": 10959,
+        "task": "錫安說自己被忘記"
+      },
+      {
+        "day": 1083,
+        "id": 11083,
+        "task": "引至救恩"
+      },
+      {
+        "day": 1211,
+        "id": 11213,
+        "task": "約翰自述曠野聲音"
+      },
+      {
+        "day": 1227,
+        "id": 11229,
+        "task": "基督的心"
+      },
+      {
+        "day": 1252,
+        "id": 11253,
+        "task": "神的殿和偶像"
+      },
+      {
+        "day": 1294,
+        "id": 11296,
+        "task": "誰作謀士"
+      },
+      {
+        "day": 1390,
+        "id": 11390,
+        "task": "話與福音"
+      },
+      {
+        "day": 1456,
+        "id": 11456,
+        "task": "兩座城與支派命名"
+      },
+      {
+        "day": 1457,
+        "id": 11457,
+        "task": "樹葉醫治萬民"
       }
     ],
-    "days": 225,
+    "days": 235,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
