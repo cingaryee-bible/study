@@ -31,7 +31,7 @@
     ],
     [
       731,
-      925
+      935
     ]
   ],
   "revised": [
@@ -822,24 +822,64 @@
     [
       925,
       925
+    ],
+    [
+      926,
+      926
+    ],
+    [
+      927,
+      927
+    ],
+    [
+      928,
+      928
+    ],
+    [
+      929,
+      929
+    ],
+    [
+      930,
+      930
+    ],
+    [
+      931,
+      931
+    ],
+    [
+      932,
+      932
+    ],
+    [
+      933,
+      933
+    ],
+    [
+      934,
+      934
+    ],
+    [
+      935,
+      935
     ]
   ],
   "pendingFullText": [
     [
-      926,
+      936,
       1095
     ]
   ],
   "next": {
-    "day": 926,
-    "id": 10912,
-    "book": "以西結書",
+    "day": 936,
+    "id": 10922,
+    "book": "但以理書",
     "kind": "經文",
-    "name": "以西結書 21"
+    "name": "但以理書 6"
   },
   "queue": [
     [
-      926,
+      936,
       1095
     ]
   ],
@@ -36089,6 +36129,611 @@
             ]
           ]
         }
+      ],
+      "commit": "0e24fab2d7e2cee02708c49707ed76b20914dc7e"
+    },
+    {
+      "range": [
+        926,
+        935
+      ],
+      "date": "2027-01-01",
+      "theme": "圍城的口信與宮中的名字",
+      "base": "0e24fab2d7e2cee02708c49707ed76b20914dc7e",
+      "build": "933fd972ea827465",
+      "entries": [
+        {
+          "edited": true,
+          "day": 926,
+          "id": 10912,
+          "book": "以西結書",
+          "range": "21",
+          "passage": "以西結書 21",
+          "revision": 3,
+          "fingerprint": "7bab633473710d1649e0666dcb004edbcfaaf7e115b8b0ba0d950a24a288a4a8",
+          "minutes": 32,
+          "focus": "刀和路口",
+          "reading": "同一把刀在兩種主語下，義人遇害與 18 章各人罪責有別。考希臘不義與不法。",
+          "observation": "看腰、手與岔路。",
+          "meditation": "嘆息要有人聽。",
+          "religion": "以東鐵箭頭，非占卜器具。",
+          "comparison": [
+            "21:3",
+            "21:7",
+            "21:21",
+            "21:27"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 257,
+          "example": "電話裏停頓",
+          "response": "不催對方開口。",
+          "open": [
+            "個別網站直取受限，詳 directRetry。王年及四國分歧保留。下半卷、結 33、第四年另查。"
+          ],
+          "acceptedBuild": "933fd972ea827465",
+          "screenChars": [
+            4301,
+            4686
+          ]
+        },
+        {
+          "edited": true,
+          "day": 927,
+          "id": 10913,
+          "book": "以西結書",
+          "range": "22",
+          "passage": "以西結書 22",
+          "revision": 3,
+          "fingerprint": "f232727ebd312e89aa2780545afd65f297ef554a1ee6b356e63515e2283746c3",
+          "minutes": 31,
+          "focus": "誰在城中",
+          "reading": "修牆及站在神面前並看。希臘文另讀行事正直，25 領袖與 28 先知分開。",
+          "observation": "由虧負寡婦到使寡婦增多。",
+          "meditation": "先 7 受欺壓後 12 忘記。",
+          "religion": "銅錠非煉銀爐渣。",
+          "comparison": [
+            "22:7",
+            "22:12",
+            "22:25",
+            "22:28",
+            "22:30"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 279,
+          "example": "末班車與會議紀錄",
+          "response": "跟進少數顧慮。",
+          "open": [
+            "個別網站直取受限，詳 directRetry。王年及四國分歧保留。下半卷、結 33、第四年另查。"
+          ],
+          "acceptedBuild": "933fd972ea827465",
+          "screenChars": [
+            4343,
+            4687
+          ]
+        },
+        {
+          "edited": true,
+          "day": 928,
+          "id": 10914,
+          "book": "以西結書",
+          "range": "23",
+          "passage": "以西結書 23",
+          "revision": 3,
+          "fingerprint": "7502076f15650dbe451442dec5e23cac450aed5647943f2651541080738aa60b",
+          "minutes": 39,
+          "focus": "誰為孩子決定",
+          "reading": "城選盟友與喪失兒女，37 為我而生。經火兩本有別，39 同指殺害。",
+          "observation": "兩次看見，誰來圍城？",
+          "meditation": "選校走路，說明類比的限度。",
+          "religion": "陶杯深淺及性暴力提示。",
+          "comparison": [
+            "23:4",
+            "23:11",
+            "23:14",
+            "23:32",
+            "23:38"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 267,
+          "example": "陪孩子走路",
+          "response": "按家人的方式親自試一次。",
+          "open": [
+            "個別網站直取受限，詳 directRetry。王年及四國分歧保留。下半卷、結 33、第四年另查。"
+          ],
+          "acceptedBuild": "933fd972ea827465",
+          "screenChars": [
+            4751,
+            5042
+          ]
+        },
+        {
+          "edited": true,
+          "day": 929,
+          "id": 10915,
+          "book": "以西結書",
+          "range": "24",
+          "passage": "以西結書 24",
+          "revision": 3,
+          "fingerprint": "48d1fde7dd5c9ce022717f8c406b9215dc31c8ac1971913fb29abac32f94f752",
+          "minutes": 32,
+          "focus": "相遇之日",
+          "reading": "記下圍城，兩個預兆，誰會開口。第 33 章神先使他開口，刪除時間推斷。",
+          "observation": "從你到你們再到他們。",
+          "meditation": "保留眼淚與嘆息。",
+          "religion": "口沿和把手，鍋身不存。",
+          "comparison": [
+            "24:2",
+            "24:6",
+            "24:16",
+            "24:17",
+            "24:22"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 280,
+          "example": "喪後翌晨",
+          "response": "問候或安靜。",
+          "open": [
+            "個別網站直取受限，詳 directRetry。王年及四國分歧保留。下半卷、結 33、第四年另查。"
+          ],
+          "acceptedBuild": "933fd972ea827465",
+          "screenChars": [
+            4739,
+            5035
+          ]
+        },
+        {
+          "edited": true,
+          "day": 930,
+          "id": 10916,
+          "book": "但以理書",
+          "range": "全卷",
+          "passage": "但以理書導論，試讀 但以理書 1:1–7、但以理書 2:1–4、但以理書 7:1–3、15–16、但以理書 10:1–3、但以理書 12:1–4",
+          "revision": 3,
+          "fingerprint": "d2cb391822154aa13aa1ee7c7f1a1ed86b96d35bf1f435b8efbe4be39e1fbfda",
+          "minutes": 19,
+          "focus": "入宮前的名字",
+          "reading": "試讀第 1 章，看名字、站立與明白。分文體、語文、傳述和兩種希臘見證。",
+          "observation": "兩組姓名由誰決定？",
+          "meditation": "直呼本名，讀前留問題。",
+          "religion": "埃吉比檔案不是少年名冊。",
+          "comparison": [
+            "1:4"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 257,
+          "example": "職銜與名字",
+          "response": "選線至 943 回想。",
+          "open": [
+            "個別網站直取受限，詳 directRetry。王年及四國分歧保留。下半卷、結 33、第四年另查。"
+          ],
+          "acceptedBuild": "933fd972ea827465",
+          "screenChars": [
+            2850,
+            4920
+          ]
+        },
+        {
+          "edited": true,
+          "day": 931,
+          "id": 10917,
+          "book": "但以理書",
+          "range": "1",
+          "passage": "但以理書 1",
+          "revision": 3,
+          "fingerprint": "e2c1608410a31e277429dbc8be32efe4e3dbf95630862956a6bb99f2b731b959",
+          "minutes": 27,
+          "focus": "膳食與考核",
+          "reading": "起名、立志同詞，王權下神三次賜下。王年與臣服年數分開。",
+          "observation": "誰怕，誰答應？",
+          "meditation": "從太監長的頭到交更。",
+          "religion": "新亞述浮雕不還原巴比倫食物。",
+          "comparison": [
+            "1:2",
+            "1:8",
+            "1:13",
+            "1:16",
+            "1:21"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 267,
+          "example": "交接班",
+          "response": "替接手者預備。",
+          "open": [
+            "個別網站直取受限，詳 directRetry。王年及四國分歧保留。下半卷、結 33、第四年另查。"
+          ],
+          "acceptedBuild": "933fd972ea827465",
+          "screenChars": [
+            4459,
+            4865
+          ]
+        },
+        {
+          "edited": true,
+          "day": 932,
+          "id": 10918,
+          "book": "但以理書",
+          "range": "2",
+          "passage": "但以理書 2",
+          "revision": 3,
+          "fingerprint": "25fc023e4308260ddd28f3afc39070ff8767581e661a9a2b92b5ade624de72a5",
+          "minutes": 36,
+          "focus": "夢裏的人和眾人",
+          "reading": "四人求、一人知道、替其餘求情。兩套四國說都要借名。",
+          "observation": "夢與解釋，複數和單數。",
+          "meditation": "感恩時同伴仍在。",
+          "religion": "林布蘭版畫不定材料。",
+          "comparison": [
+            "2:5",
+            "2:11",
+            "2:23",
+            "2:34",
+            "2:43"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 275,
+          "example": "久別禱伴",
+          "response": "記下同禱者。",
+          "open": [
+            "個別網站直取受限，詳 directRetry。王年及四國分歧保留。下半卷、結 33、第四年另查。"
+          ],
+          "acceptedBuild": "933fd972ea827465",
+          "screenChars": [
+            4636,
+            5016
+          ]
+        },
+        {
+          "edited": true,
+          "day": 933,
+          "id": 10919,
+          "book": "但以理書",
+          "range": "3",
+          "passage": "但以理書 3",
+          "revision": 3,
+          "fingerprint": "59283c607b2579fd0d531f4e942bf3e11eb69f641e6218687dbe33d60375e87a",
+          "minutes": 30,
+          "focus": "站立與倒下",
+          "reading": "亞蘭文 7 與 23 同根，第 18 節按讀音。第四人兩希臘本有別。",
+          "observation": "口供裏消失的清單。",
+          "meditation": "祭祖分歧與家人回憶，留意壯士。",
+          "religion": "陶燈是後世描繪。",
+          "comparison": [
+            "3:7",
+            "3:17",
+            "3:18",
+            "3:25",
+            "3:27"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 262,
+          "example": "整理舊照片",
+          "response": "承諾做到的事。",
+          "open": [
+            "個別網站直取受限，詳 directRetry。王年及四國分歧保留。下半卷、結 33、第四年另查。"
+          ],
+          "acceptedBuild": "933fd972ea827465",
+          "screenChars": [
+            4446,
+            5020
+          ]
+        },
+        {
+          "edited": true,
+          "day": 934,
+          "id": 10920,
+          "book": "但以理書",
+          "range": "4",
+          "passage": "但以理書 4",
+          "revision": 3,
+          "fingerprint": "cf2974ee1ea9b39f0a5f01f1997fac76c4e72b05a0e77bc4df486128d0382e2b",
+          "minutes": 32,
+          "focus": "樹下的窮人",
+          "reading": "君王先後兩次發言，七期和一年分開。古譯施捨，寬容與平安。",
+          "observation": "樹、人和換人稱。",
+          "meditation": "在聚餐留熱飯。",
+          "religion": "Blyth 蝕刻。",
+          "comparison": [
+            "4:9",
+            "4:16",
+            "4:26",
+            "4:27",
+            "4:34"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 265,
+          "example": "聚餐的凳子",
+          "response": "輪換服侍。",
+          "open": [
+            "個別網站直取受限，詳 directRetry。王年及四國分歧保留。下半卷、結 33、第四年另查。"
+          ],
+          "acceptedBuild": "933fd972ea827465",
+          "screenChars": [
+            4371,
+            4654
+          ]
+        },
+        {
+          "edited": true,
+          "day": 935,
+          "id": 10921,
+          "book": "但以理書",
+          "range": "5",
+          "passage": "但以理書 5",
+          "revision": 3,
+          "fingerprint": "02d407c41f1bae24e00386368090e6efc86699438cb6e91b90be85a9c4727f51",
+          "minutes": 31,
+          "focus": "兩隻手",
+          "reading": "數、秤、分。君王親屬及重量各有證據限度。",
+          "observation": "誰已知道，誰被稱重？",
+          "meditation": "改讀氣息，避開接連飲宴及重述好消息。",
+          "religion": "Muller 版畫館註錯置人名。",
+          "comparison": [
+            "5:6",
+            "5:22",
+            "5:25",
+            "5:26",
+            "5:28"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 258,
+          "example": "讀禱文換氣",
+          "response": "為一項恩賜感謝。",
+          "open": [
+            "個別網站直取受限，詳 directRetry。王年及四國分歧保留。下半卷、結 33、第四年另查。"
+          ],
+          "acceptedBuild": "933fd972ea827465",
+          "screenChars": [
+            4524,
+            4908
+          ]
+        }
+      ],
+      "translationGroups": 45,
+      "phraseChecks": 135,
+      "sourceCount": 201,
+      "checks": "三譯短引 135 處、原文 32 組，十張圖及館藏 API。150 個不同網址直取 135 個，其餘見 directRetry。另核 Petter、Chase、Enter the Bible、NETS、吾珥銘文譯文、館頁 51.501.6341 和 74.51.4426。Chromium、WebKit 各 320 最大字及 390 常規字，逐篇兩入口、收展、目錄、前後日、三譯經節、註目、圖片及返回、收藏，Chromium 新頁離線重開十篇。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 135,
+          "references": 201
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 135,
+          "references": 201
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 135,
+          "references": 201
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 135,
+          "references": 201
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://enterthebible.org/courses/daniel/lessons/introductory-issues-in-daniel/",
+          "uses": [
+            [
+              930,
+              3
+            ],
+            [
+              931,
+              14
+            ],
+            [
+              932,
+              6
+            ],
+            [
+              935,
+              14
+            ]
+          ]
+        },
+        {
+          "url": "https://enterthebible.org/passage/ezekiel-161-63-israel-the-unfaithful-wife/",
+          "uses": [
+            [
+              928,
+              17
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/240951",
+          "uses": [
+            [
+              928,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/244563",
+          "uses": [
+            [
+              929,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/248493",
+          "uses": [
+            [
+              927,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321527",
+          "uses": [
+            [
+              930,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/322611",
+          "uses": [
+            [
+              931,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/326253",
+          "uses": [
+            [
+              926,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/374030",
+          "uses": [
+            [
+              935,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/392001",
+          "uses": [
+            [
+              932,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/408112",
+          "uses": [
+            [
+              934,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/448007",
+          "uses": [
+            [
+              933,
+              8
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              926,
+              9
+            ],
+            [
+              927,
+              9
+            ],
+            [
+              928,
+              9
+            ],
+            [
+              929,
+              9
+            ],
+            [
+              930,
+              20
+            ],
+            [
+              931,
+              9
+            ],
+            [
+              932,
+              11
+            ],
+            [
+              933,
+              10
+            ],
+            [
+              934,
+              9
+            ],
+            [
+              935,
+              11
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/daniel/",
+          "uses": [
+            [
+              930,
+              4
+            ],
+            [
+              931,
+              6
+            ],
+            [
+              932,
+              7
+            ],
+            [
+              933,
+              6
+            ],
+            [
+              934,
+              6
+            ],
+            [
+              935,
+              5
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/ezekiel/",
+          "uses": [
+            [
+              926,
+              6
+            ],
+            [
+              927,
+              6
+            ],
+            [
+              928,
+              6
+            ],
+            [
+              929,
+              6
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -44286,16 +44931,16 @@
     "fullTextRead": [
       [
         731,
-        925
+        935
       ]
     ],
     "pending": [
       [
-        926,
+        936,
         1095
       ]
     ],
-    "batches": 21,
+    "batches": 22,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -45893,12 +46538,22 @@
       {
         "day": 929,
         "id": 10915,
-        "task": "開口與等候"
+        "task": "開口與等候",
+        "resolvedIn": [
+          926,
+          935
+        ],
+        "result": "記下圍城，兩個預兆，誰會開口。第 33 章神先使他開口，刪除時間推斷。"
       },
       {
         "day": 931,
         "id": 10917,
-        "task": "王年與食物"
+        "task": "王年與食物",
+        "resolvedIn": [
+          926,
+          935
+        ],
+        "result": "起名、立志同詞，王權下神三次賜下。王年與臣服年數分開。"
       },
       {
         "day": 937,
@@ -45953,22 +46608,42 @@
       {
         "day": 926,
         "id": 10912,
-        "task": "刀臨義人與惡人及節號"
+        "task": "刀臨義人與惡人及節號",
+        "resolvedIn": [
+          926,
+          935
+        ],
+        "result": "同一把刀在兩種主語下，義人遇害與 18 章各人罪責有別。考希臘不義與不法。"
       },
       {
         "day": 927,
         "id": 10913,
-        "task": "缺口和粉刷"
+        "task": "缺口和粉刷",
+        "resolvedIn": [
+          926,
+          935
+        ],
+        "result": "修牆及站在神面前並看。希臘文另讀行事正直，25 領袖與 28 先知分開。"
       },
       {
         "day": 928,
         "id": 10914,
-        "task": "女性比喻與受害者"
+        "task": "女性比喻與受害者",
+        "resolvedIn": [
+          926,
+          935
+        ],
+        "result": "城選盟友與喪失兒女，37 為我而生。經火兩本有別，39 同指殺害。"
       },
       {
         "day": 930,
         "id": 10916,
-        "task": "但以理的名字"
+        "task": "但以理的名字",
+        "resolvedIn": [
+          926,
+          935
+        ],
+        "result": "試讀第 1 章，看名字、站立與明白。分文體、語文、傳述和兩種希臘見證。"
       },
       {
         "day": 947,
@@ -46019,9 +46694,54 @@
         "day": 1430,
         "id": 11429,
         "task": "取火倒地"
+      },
+      {
+        "day": 936,
+        "id": 10922,
+        "task": "臨窗旅伴與三人得救"
+      },
+      {
+        "day": 937,
+        "id": 10923,
+        "task": "四國與人子"
+      },
+      {
+        "day": 941,
+        "id": 10927,
+        "task": "婚盟及希臘化爭議"
+      },
+      {
+        "day": 943,
+        "id": 10929,
+        "task": "導讀三線回訪"
+      },
+      {
+        "day": 944,
+        "id": 10930,
+        "task": "亞捫旁觀與王的岔路"
+      },
+      {
+        "day": 949,
+        "id": 10935,
+        "task": "鳥獸在樹倒之後"
+      },
+      {
+        "day": 950,
+        "id": 10936,
+        "task": "前一晚開口，翌晨報信"
+      },
+      {
+        "day": 1138,
+        "id": 11138,
+        "task": "被棄的石與砸碎"
+      },
+      {
+        "day": 1446,
+        "id": 31445,
+        "task": "不拜獸像與火窰"
       }
     ],
-    "days": 195,
+    "days": 205,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
