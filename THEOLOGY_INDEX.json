@@ -295793,6 +295793,364 @@
       "meditation": "一個難撥的電話",
       "faith": "不以新舊貶低猶太信仰",
       "range": "5:17–39"
+    },
+    "11088": {
+      "id": 11088,
+      "book": "路加福音",
+      "day": 1088,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "Κύριός ἐστιν τοῦ σαββάτου ὁ υἱὸς τοῦ ἀνθρώπου",
+          "kyrios estin tou sabbatou ho huios tou anthrōpou",
+          "人子是安息日的主",
+          "路 6:5",
+          "原句一開始就說「主」，到句尾才說出誰是主。對話從門徒手上做的事開始，現在讀者要留意的，是這位人子怎樣看待安息日。[2][4][7]"
+        ],
+        [
+          "ὁ δὲ ἐποίησεν",
+          "ho de epoiēsen",
+          "他就照做了",
+          "路 6:10",
+          "原句只用一個「做」的動詞，前面的命令已交代要做甚麼。下一節同一動詞換成複數，那些正在商議的人也想有所行動。這兩種人想做的事相距多遠！[2][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜路加福音 6",
+          "https://www.bible.com/zh-TW/bible/312/LUK.6.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 6",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.6.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜路加福音 6",
+          "https://www.bible.com/zh-TW/bible/40/LUK.6.CNV",
+          "繁體經文"
+        ],
+        [
+          "MorphGNT｜SBL Greek New Testament，路加福音 6:1–19，經文和詞形",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+          "希臘文底本"
+        ],
+        [
+          "Peter G. Bolt｜The Gospel Coalition Bible Commentary，Luke，6:1–19",
+          "https://www.thegospelcoalition.org/commentary/luke/",
+          "福音派註釋"
+        ],
+        [
+          "F. W. Farrar｜Cambridge Bible for Schools and Colleges，Luke 6:1–19",
+          "https://biblehub.com/commentaries/cambridge/luke/6.htm",
+          "研經註釋"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，κύριος，主（頁內 Thayer’s Greek Lexicon）",
+          "https://biblehub.com/greek/2962.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ποιέω，做（頁內 Thayer’s Greek Lexicon）",
+          "https://biblehub.com/greek/4160.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜申 23:24–25，手摘麥穗",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 20:8–11，安息與工作",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.20.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜撒上 21:1–6，大衛向祭司求餅",
+          "https://www.bible.com/zh-TW/bible/2625/1SA.21.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜利 24:5–9，供餅與祭司",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜可 3:1–6，伸手與商議",
+          "https://www.bible.com/zh-TW/bible/2625/MRK.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路 5:22–26，在地上有權柄的人子",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Sample of Grain from Merimda，33.4.59，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/547178",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 547178，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/547178",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "6:2",
+          "question": "開口發問的是誰？",
+          "phrases": [
+            "**有一些**法利賽人",
+            "**有幾個**法利賽人",
+            "**有幾個**法利賽人"
+          ],
+          "explanation": "三譯都留下範圍。這是在猶太人中間關於安息日的爭論，不宜把幾個人的做法推到所有守安息日的人身上。[1][2][3][4]"
+        },
+        {
+          "ref": "6:10",
+          "question": "聽見命令，那人做了甚麼？",
+          "phrases": [
+            "那個人**一伸**",
+            "他**照着做**",
+            "他把手**一伸**"
+          ],
+          "explanation": "標準譯本和新譯本順着上一句，寫出手的動作。和修保留了「做」字，讓人聽見這個人怎樣回應耶穌的吩咐。[1][2][3][4][8]"
+        }
+      ],
+      "passage": "路加福音 6:1–19",
+      "focus": [
+        "6:2",
+        "6:10"
+      ],
+      "images": [
+        [
+          "luke-1088-547178.jpg",
+          "淺色容器裏盛滿深褐色的細小穀粒。",
+          "炭化的穀粒｜埃及梅里姆達，約主前 4500–4000 年",
+          "The Met · 33.4.59 · Gift of Albert Rothbart, 1933 · CC0",
+          "https://www.metmuseum.org/art/collection/search/547178",
+          "看這些細小的穀粒，再把第 1 節的動作一個個讀出來。這份早期埃及穀物樣本只幫助想像一小撮穀粒，並非門徒當時摘取的麥種。[15][16][17]"
+        ]
+      ],
+      "devotionalLength": 260,
+      "themes": [
+        "人子的主權"
+      ],
+      "history": [
+        "手摘麥穗和祭司供餅"
+      ],
+      "arguments": [
+        "兩回安息日更換發問者"
+      ],
+      "connections": [
+        "申 23",
+        "出 20",
+        "撒上 21",
+        "利 24",
+        "可 3"
+      ],
+      "debates": [
+        "爭議是安息日不是偷竊"
+      ],
+      "applications": [
+        "聆聽當事人"
+      ],
+      "studyFocus": "從商議到禱告和十二人",
+      "meditation": "決定怎樣幫助之前",
+      "faith": "不概括法利賽人",
+      "range": "6:1–19"
+    },
+    "11089": {
+      "id": 11089,
+      "book": "路加福音",
+      "day": 1089,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "ποία ὑμῖν χάρις ἐστίν",
+          "poia hymin charis estin",
+          "你們有甚麼可稱許的？",
+          "路 6:32–34",
+          "同一句問話連着出現三次。這個名詞在此可指人所得的稱許或回報。耶穌把提問留着，每次只換一種做法，從愛人到善待人，再到借出財物。[1][2][3][4][13]"
+        ],
+        [
+          "γίνεσθε οἰκτίρμονες",
+          "ginesthe oiktirmones",
+          "你們要仁慈",
+          "路 6:36",
+          "向眾門徒發出的命令，接着一句關於父親的話。前面複數的「仁慈」，到了父親身上用單數。孩子可以從父親怎樣對待忘恩的人，認識這句吩咐。[2][4][7]"
+        ],
+        [
+          "καὶ ποιῶν αὐτούς",
+          "kai poiōn autous",
+          "並且實行這些話",
+          "路 6:47",
+          "「實行」和前面的「來」、「聽」用同一種分詞形式，三個動作說的是同一個人。最後的「這些」接回耶穌的話。比喻要我們回頭問，剛才到底聽見了甚麼。[2][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜路加福音 6",
+          "https://www.bible.com/zh-TW/bible/312/LUK.6.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜路加福音 6",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.6.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜路加福音 6",
+          "https://www.bible.com/zh-TW/bible/40/LUK.6.CNV",
+          "繁體經文"
+        ],
+        [
+          "MorphGNT｜SBL Greek New Testament，路加福音 6:20–49，經文和詞形",
+          "https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt",
+          "希臘文底本"
+        ],
+        [
+          "Peter G. Bolt｜The Gospel Coalition Bible Commentary，Luke，6:20–49",
+          "https://www.thegospelcoalition.org/commentary/luke/",
+          "福音派註釋"
+        ],
+        [
+          "F. W. Farrar｜Cambridge Bible for Schools and Colleges，Luke 6:20–49",
+          "https://biblehub.com/commentaries/cambridge/luke/6.htm",
+          "研經註釋"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，οἰκτίρμων，憐憫、仁慈（頁內 Thayer’s Greek Lexicon）",
+          "https://biblehub.com/greek/3629.htm",
+          "原文詞典"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，ποιέω，做、實行（頁內 Thayer’s Greek Lexicon）",
+          "https://biblehub.com/greek/4160.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜路 1:50–53，飢餓與富足的倒轉",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜路 3:7–14，果子與所做的事",
+          "https://www.bible.com/zh-TW/bible/2625/LUK.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜太 5:1–12、44–48，有福和愛仇敵",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜太 7:21–27，聽見主的話與建造房子",
+          "https://www.bible.com/zh-TW/bible/2625/MAT.7.RCUV",
+          "經文對讀"
+        ],
+        [
+          "Joseph H. Thayer｜Greek-English Lexicon，χάρις，參 Luke 6:32–34 的解釋",
+          "https://biblehub.com/greek/5485.htm",
+          "原文詞典"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Bowl，34.126.56，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/323166",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 323166，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/323166",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "6:20",
+          "question": "耶穌向誰宣告有福？",
+          "phrases": [
+            "**貧乏的人**是蒙福的",
+            "**貧窮的人**有福了",
+            "**貧窮的人**有福了"
+          ],
+          "explanation": "三譯都沒有加上「心靈」。馬太有這個限定，路加的下文卻直接向富足和飽足的人說話。讀這裏，要看見真正缺少生活所需的門徒。[1][2][3][11]"
+        },
+        {
+          "ref": "6:32",
+          "question": "只愛那些愛自己的人，可以期待甚麼？",
+          "phrases": [
+            "有什麼**可稱讚的**嗎",
+            "有甚麼**可感謝的**呢",
+            "那有甚麼**好處**呢"
+          ],
+          "explanation": "三個譯法分別着眼於稱許、道謝和所得的好處。到了借貸的例子，人期待收回多少就說得很具體了。[1][2][3][13]"
+        },
+        {
+          "ref": "6:47",
+          "question": "來到耶穌面前還要做甚麼？",
+          "phrases": [
+            "聽了我的話而**實行**的人",
+            "聽了我的話又**去做**的",
+            "聽我的話並且**去行**的"
+          ],
+          "explanation": "三譯都把聽見和實行連在一起。再讀第 49 節，那個沒有根基的人，原來也同樣聽過。[1][2][3][4]"
+        }
+      ],
+      "passage": "路加福音 6:20–49",
+      "focus": [
+        "6:20",
+        "6:32",
+        "6:47"
+      ],
+      "images": [
+        [
+          "luke-1089-323166.jpg",
+          "深色淺腹陶碗，碗口闊，邊緣稍微向外伸展。",
+          "拉吉陶碗｜約主前八世紀末至七世紀",
+          "The Met · 34.126.56 · Gift of Harris D. and H. Dunscombe Colt, 1934 · CC0",
+          "https://www.metmuseum.org/art/collection/search/323166",
+          "想像穀物在碗裏搖動時，空隙漸漸減少，於是還能再添。這件陶碗比耶穌的時代早，只借它觀察容積，不能據此斷定第 38 節量器的大小。[14][15][16]"
+        ]
+      ],
+      "devotionalLength": 265,
+      "themes": [
+        "效法仁慈的父"
+      ],
+      "history": [
+        "升斗和衣襟"
+      ],
+      "arguments": [
+        "從有福到去做"
+      ],
+      "connections": [
+        "路 1、3",
+        "太 5、7"
+      ],
+      "debates": [
+        "不可用馬太填補路加"
+      ],
+      "applications": [
+        "與得罪自己的人同桌"
+      ],
+      "studyFocus": "水到前的工作",
+      "meditation": "多添一塊粟米",
+      "faith": "愛仇敵不授權施暴",
+      "range": "6:20–49"
     }
   },
   "canonical": {
