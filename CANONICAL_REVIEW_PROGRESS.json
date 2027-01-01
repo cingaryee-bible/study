@@ -31,7 +31,7 @@
     ],
     [
       731,
-      895
+      905
     ]
   ],
   "revised": [
@@ -702,24 +702,64 @@
     [
       895,
       895
+    ],
+    [
+      896,
+      896
+    ],
+    [
+      897,
+      897
+    ],
+    [
+      898,
+      898
+    ],
+    [
+      899,
+      899
+    ],
+    [
+      900,
+      900
+    ],
+    [
+      901,
+      901
+    ],
+    [
+      902,
+      902
+    ],
+    [
+      903,
+      903
+    ],
+    [
+      904,
+      904
+    ],
+    [
+      905,
+      905
     ]
   ],
   "pendingFullText": [
     [
-      896,
+      906,
       1095
     ]
   ],
   "next": {
-    "day": 896,
-    "id": 10883,
-    "book": "耶利米書",
-    "kind": "經文",
-    "name": "耶利米書 51:33–64"
+    "day": 906,
+    "id": 10893,
+    "book": "耶利米哀歌",
+    "kind": "整合",
+    "name": "耶利米哀歌整合"
   },
   "queue": [
     [
-      896,
+      906,
       1095
     ]
   ],
@@ -34138,6 +34178,595 @@
             ]
           ]
         }
+      ],
+      "commit": "b264d9fa32b21a571c074e7b40b58a73ab3af6dd"
+    },
+    {
+      "range": [
+        896,
+        905
+      ],
+      "date": "2027-01-01",
+      "theme": "從河裏的書卷到城裏的哀哭，誰替人申辯",
+      "base": "b264d9fa32b21a571c074e7b40b58a73ab3af6dd",
+      "build": "f234259aca827259",
+      "entries": [
+        {
+          "edited": true,
+          "day": 896,
+          "id": 10883,
+          "book": "耶利米書",
+          "range": "51:33–64",
+          "passage": "耶利米書 51:33–64",
+          "revision": 3,
+          "fingerprint": "4a9334853766e6d600c1679b0636fc58e2edf248deb2703619d68cee72000a6b",
+          "minutes": 34,
+          "focus": "沉卷以後的話",
+          "reading": "示沙克接第 867 日，遠地記念聖所。58 和 64 節困乏的複數與單數城。所寫複數與所讀單數分開。",
+          "observation": "拴石、投河、宣告是哪個次序？",
+          "meditation": "可以帶着難過的記憶禱告。",
+          "religion": "彼勒受審有提示。重用 835 鴨形砝碼，改看繫繩。",
+          "comparison": [
+            "51:34",
+            "51:35",
+            "51:36",
+            "51:50",
+            "51:59",
+            "51:64"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 254,
+          "example": "想起離家那天",
+          "response": "不代人改寫記憶。",
+          "open": [
+            "受限網址詳本批。沉卷的傳抄、若干王年和作者未定。第四年待實稿。"
+          ],
+          "acceptedBuild": "f234259aca827259",
+          "screenChars": [
+            5198,
+            5575
+          ]
+        },
+        {
+          "edited": true,
+          "day": 897,
+          "id": 10884,
+          "book": "耶利米書",
+          "range": "52",
+          "passage": "耶利米書 52",
+          "revision": 3,
+          "fingerprint": "e747d1f205db4e30a021c393b373327b0bc723e6e0bbc3765831814917008a4a",
+          "minutes": 36,
+          "focus": "兩王的餘生",
+          "reading": "五肘和三肘不能換算統一。四月破城與五月焚殿，初七和初十各歸其書。王被囚至死未記葬禮。三批合計 4600，非被擄總人口。",
+          "observation": "兩個死日，之前每日如何？",
+          "meditation": "席位及衣食仍要有人掛念。",
+          "religion": "希臘三腳架不復原殿內盆座。",
+          "comparison": [
+            "52:10",
+            "52:15",
+            "52:20",
+            "52:22",
+            "52:23",
+            "52:25",
+            "52:31",
+            "52:33",
+            "52:34"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 257,
+          "example": "離開監牢後",
+          "response": "與人同桌。",
+          "open": [
+            "受限網址詳本批。沉卷的傳抄、若干王年和作者未定。第四年待實稿。"
+          ],
+          "acceptedBuild": "f234259aca827259",
+          "screenChars": [
+            6023,
+            6698
+          ]
+        },
+        {
+          "edited": true,
+          "day": 898,
+          "id": 10885,
+          "book": "耶利米書",
+          "range": "耶利米書 1:1–12、耶利米書 29:1–14、耶利米書 31:27–34、耶利米書 51:59–64、耶利米書 52:31–34",
+          "passage": "耶利米書整合，選讀 耶利米書 1:1–12、耶利米書 29:1–14、耶利米書 31:27–34、耶利米書 51:59–64、耶利米書 52:31–34",
+          "revision": 3,
+          "fingerprint": "e5b9217985a6fcaf7ebb5db5c473c5dc5f469a8ca52b093015a2df5ee3bf8ef0",
+          "minutes": 40,
+          "focus": "兩份送到巴比倫的文字",
+          "reading": "建造、栽植從使命、命令到應許。38、39、45 三次性命如戰利品，存活仍受苦。回應第 846 日的三問。",
+          "observation": "看守話與看守人。",
+          "meditation": "住得不久也能享用出產。",
+          "religion": "埃及紙莎草不定原信材料。",
+          "comparison": [
+            "1:12",
+            "29:1",
+            "29:4",
+            "29:5",
+            "29:10",
+            "31:27",
+            "31:28",
+            "31:34",
+            "51:62",
+            "52:32"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 272,
+          "example": "搬家前的紙箱",
+          "response": "為住處求平安。",
+          "open": [
+            "受限網址詳本批。沉卷的傳抄、若干王年和作者未定。第四年待實稿。"
+          ],
+          "acceptedBuild": "f234259aca827259",
+          "screenChars": [
+            7380,
+            7804
+          ]
+        },
+        {
+          "edited": true,
+          "day": 899,
+          "id": 10886,
+          "book": "耶利米哀歌",
+          "range": "全卷",
+          "passage": "耶利米哀歌導論，試讀 耶利米哀歌 1:1–2、耶利米哀歌 2:10–13、耶利米哀歌 3:17–24、耶利米哀歌 4:17–22、耶利米哀歌 5:19–22",
+          "revision": 3,
+          "fingerprint": "20e05dbc366e58e723db6cf96d51def5631b5f001e0169d0594ccb9dcf25223f",
+          "minutes": 18,
+          "focus": "她獨坐的夜",
+          "reading": "希臘序與希伯來詩的署名分開。王后是擬人，試讀限 1:1–2。第一章 ע פ，第二至四章倒序，末章 22 節沒有字母排列。",
+          "observation": "先前與現在，身旁有誰？",
+          "meditation": "夜裏無人安慰。",
+          "religion": "1854 城門不定軍隊逃亡處。",
+          "comparison": [
+            "1:1"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 253,
+          "example": "地圖上的城",
+          "response": "寫地名代禱。",
+          "open": [
+            "受限網址詳本批。沉卷的傳抄、若干王年和作者未定。第四年待實稿。"
+          ],
+          "acceptedBuild": "f234259aca827259",
+          "screenChars": [
+            2950,
+            5116
+          ]
+        },
+        {
+          "edited": true,
+          "day": 900,
+          "id": 10887,
+          "book": "耶利米哀歌",
+          "range": "1",
+          "passage": "耶利米哀歌 1",
+          "revision": 3,
+          "fingerprint": "e635e4165acd8ed257c372aecc212e5a6a6489be44d8ab4afe2c2173c4d3a49b",
+          "minutes": 29,
+          "focus": "她請誰看",
+          "reading": "9、11 節插入我，17 旁述，18 復為我。和修註腳與 NETS 分列。聖所見證從遠方回到城裏。",
+          "observation": "安慰的五次提述和兩次聽見。",
+          "meditation": "換糧、尋糧和重新得力。",
+          "religion": "重看 661 的捲網，分辨張網者。",
+          "comparison": [
+            "1:9",
+            "1:11",
+            "1:12",
+            "1:16",
+            "1:21"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 259,
+          "example": "辦完大事沒吃午飯",
+          "response": "預留方便翻熱的食物。",
+          "open": [
+            "受限網址詳本批。沉卷的傳抄、若干王年和作者未定。第四年待實稿。"
+          ],
+          "acceptedBuild": "f234259aca827259",
+          "screenChars": [
+            4776,
+            5069
+          ]
+        },
+        {
+          "edited": true,
+          "day": 901,
+          "id": 10888,
+          "book": "耶利米哀歌",
+          "range": "2",
+          "passage": "耶利米哀歌 2",
+          "revision": 3,
+          "fingerprint": "5a1f00eb4a658bc9cc04b18611dbd84053dfd2ad3c4d1084af7d1c51c018233a",
+          "minutes": 31,
+          "focus": "兩次把手伸出",
+          "reading": "神收回右手，卻不收回拆牆的手。四次傾倒，從憤怒到向神傾心。準繩從警告到悲哀。",
+          "observation": "兩次如過節，誰在場？",
+          "meditation": "不用自己的經歷衡量別人的痛。",
+          "religion": "307 的埃及木尺比對準繩。",
+          "comparison": [
+            "2:4",
+            "2:6",
+            "2:12",
+            "2:13",
+            "2:18"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 256,
+          "example": "孩子要餅",
+          "response": "按孩子所缺祈求。",
+          "open": [
+            "受限網址詳本批。沉卷的傳抄、若干王年和作者未定。第四年待實稿。"
+          ],
+          "acceptedBuild": "f234259aca827259",
+          "screenChars": [
+            4831,
+            5252
+          ]
+        },
+        {
+          "edited": true,
+          "day": 902,
+          "id": 10889,
+          "book": "耶利米哀歌",
+          "range": "3:1–33",
+          "passage": "耶利米哀歌 3:1–33",
+          "revision": 3,
+          "fingerprint": "ba06a1f181732de1bba13aef20c61680e4d137992f7680dc8e41747b60c41053",
+          "minutes": 32,
+          "focus": "兩次因此與三次好",
+          "reading": "17 福樂轉 25–27 的好，沒有解除銅鏈的記敘。交代希臘本 22–24、29 的不同處理。",
+          "observation": "等候中還有哪個或者？",
+          "meditation": "主不存心叫人受苦。",
+          "religion": "後世石階只對照鑿石用途。",
+          "comparison": [
+            "3:8",
+            "3:19",
+            "3:21",
+            "3:22",
+            "3:29"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 262,
+          "example": "醒後仍惦念難題",
+          "response": "用求祢記得禱告。",
+          "open": [
+            "受限網址詳本批。沉卷的傳抄、若干王年和作者未定。第四年待實稿。"
+          ],
+          "acceptedBuild": "f234259aca827259",
+          "screenChars": [
+            5174,
+            5675
+          ]
+        },
+        {
+          "edited": true,
+          "day": 903,
+          "id": 10890,
+          "book": "耶利米哀歌",
+          "range": "3:34–66",
+          "passage": "耶利米哀歌 3:34–66",
+          "revision": 3,
+          "fingerprint": "8553abe7836a8774510ac4641c335a44ddca45bc88f36ac71212d6d635797c95",
+          "minutes": 30,
+          "focus": "我們犯罪和無故被追",
+          "reading": "公正、訴訟倒序回到本人。申辯與耶 51:36 同根。修正 59、60 節逐字引文。",
+          "observation": "看見與求審理夾在哪裏？",
+          "meditation": "群體認罪不抹去受屈。",
+          "religion": "陶鳥不定種屬。",
+          "comparison": [
+            "3:36",
+            "3:42",
+            "3:51",
+            "3:56",
+            "3:64"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 253,
+          "example": "委屈仍在繼續",
+          "response": "以已看見和求祢兩句禱告。",
+          "open": [
+            "受限網址詳本批。沉卷的傳抄、若干王年和作者未定。第四年待實稿。"
+          ],
+          "acceptedBuild": "f234259aca827259",
+          "screenChars": [
+            5040,
+            5493
+          ]
+        },
+        {
+          "edited": true,
+          "day": 904,
+          "id": 10891,
+          "book": "耶利米哀歌",
+          "range": "4",
+          "passage": "耶利米哀歌 4",
+          "revision": 3,
+          "fingerprint": "71daf0469bd816b9aa6d2a9bf9591356c27e5f7b2dbf34fa8ec5e2ea82875015",
+          "minutes": 32,
+          "focus": "誰走在街上",
+          "reading": "四次街道與自己的廣場。受膏者、救援國不武斷指名。兩次罪孽從錫安到以東。",
+          "observation": "誰被當作瓦器，誰遭遺棄？",
+          "meditation": "飢餓不能判定孩子的罪。",
+          "religion": "塞浦路斯陶壺和手工，磨石與岔路首項。",
+          "comparison": [
+            "4:2",
+            "4:3",
+            "4:7",
+            "4:9",
+            "4:21"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 265,
+          "example": "舊相片",
+          "response": "尊重人和他的名字。",
+          "open": [
+            "受限網址詳本批。沉卷的傳抄、若干王年和作者未定。第四年待實稿。"
+          ],
+          "acceptedBuild": "f234259aca827259",
+          "screenChars": [
+            4989,
+            5361
+          ]
+        },
+        {
+          "edited": true,
+          "day": 905,
+          "id": 10892,
+          "book": "耶利米哀歌",
+          "range": "5",
+          "passage": "耶利米哀歌 5",
+          "revision": 3,
+          "fingerprint": "c0035a62ef24fec8df0d3ce12016bfb755ca29808a3f173e188c3873dd12619f",
+          "minutes": 29,
+          "focus": "我們的柴和年日",
+          "reading": "祖先犯罪與我們犯罪並存。受害者不負施害者責任。和修末問、古希臘直陳與會堂重讀分開。",
+          "observation": "顧念與忘記，誰為水和柴付出？",
+          "meditation": "生活裏的重擔帶進禱告。",
+          "religion": "十九世紀水泉。磨石和穀粒兩日解鎖，不推定器形。",
+          "comparison": [
+            "5:4",
+            "5:11",
+            "5:13",
+            "5:18",
+            "5:22"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 259,
+          "example": "整理家用單據",
+          "response": "分擔勞動。",
+          "open": [
+            "受限網址詳本批。沉卷的傳抄、若干王年和作者未定。第四年待實稿。"
+          ],
+          "acceptedBuild": "f234259aca827259",
+          "screenChars": [
+            5288,
+            5791
+          ]
+        }
+      ],
+      "translationGroups": 56,
+      "phraseChecks": 168,
+      "sourceCount": 296,
+      "checks": "三譯短引 168 處、原文 27 組，另核耶 51:34、哀 5:21 所讀形式。十張圖及館藏 API。216 個不同網址直取 200 個。其餘見 directRetry，另查 Patton、Saldivar、Enter the Bible、George 第 5 頁檢索摘錄與 Alstola 全文，分開取得內容和直連通行。Chromium、WebKit 各 320 最大字及 390 常規字，逐篇兩入口、收展、目錄、前後日、三譯經節、註目、圖片及返回、收藏，Chromium 新頁離線重開十篇。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 168,
+          "references": 296
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 168,
+          "references": 296
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 168,
+          "references": 296
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 168,
+          "references": 296
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://enterthebible.org/courses/lamentations/lessons/background-of-lamentations/",
+          "uses": [
+            [
+              899,
+              14
+            ]
+          ]
+        },
+        {
+          "url": "https://enterthebible.org/courses/lamentations/lessons/introductory-issues-in-lamentations/",
+          "uses": [
+            [
+              899,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://eprints.soas.ac.uk/5123/1/Palace_names.pdf#page=5",
+          "uses": [
+            [
+              897,
+              32
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/240165",
+          "uses": [
+            [
+              904,
+              20
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/240418",
+          "uses": [
+            [
+              903,
+              18
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/256861",
+          "uses": [
+            [
+              897,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/287033",
+          "uses": [
+            [
+              899,
+              23
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/287039",
+          "uses": [
+            [
+              902,
+              19
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/287044",
+          "uses": [
+            [
+              905,
+              19
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/324633",
+          "uses": [
+            [
+              896,
+              9
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544847",
+          "uses": [
+            [
+              898,
+              25
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/552467",
+          "uses": [
+            [
+              900,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/557017",
+          "uses": [
+            [
+              901,
+              18
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              896,
+              12
+            ],
+            [
+              897,
+              12
+            ],
+            [
+              898,
+              28
+            ],
+            [
+              899,
+              26
+            ],
+            [
+              900,
+              18
+            ],
+            [
+              901,
+              21
+            ],
+            [
+              902,
+              22
+            ],
+            [
+              903,
+              21
+            ],
+            [
+              904,
+              23
+            ],
+            [
+              905,
+              22
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/jeremiah/",
+          "uses": [
+            [
+              896,
+              8
+            ],
+            [
+              897,
+              8
+            ],
+            [
+              898,
+              24
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/lamentations/",
+          "uses": [
+            [
+              899,
+              17
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -42335,16 +42964,16 @@
     "fullTextRead": [
       [
         731,
-        895
+        905
       ]
     ],
     "pending": [
       [
-        896,
+        906,
         1095
       ]
     ],
-    "batches": 18,
+    "batches": 19,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -42707,7 +43336,12 @@
       {
         "day": 897,
         "id": 10884,
-        "task": "銅頂、陷城與約雅斤"
+        "task": "銅頂、陷城與約雅斤",
+        "resolvedIn": [
+          896,
+          905
+        ],
+        "result": "五肘和三肘不能換算統一。四月破城與五月焚殿，初七和初十各歸其書。王被囚至死未記葬禮。三批合計 4600，非被擄總人口。"
       },
       {
         "day": 1114,
@@ -43217,7 +43851,12 @@
       {
         "day": 897,
         "id": 10884,
-        "task": "城陷及約雅斤"
+        "task": "城陷及約雅斤",
+        "resolvedIn": [
+          896,
+          905
+        ],
+        "result": "五肘和三肘不能換算統一。四月破城與五月焚殿，初七和初十各歸其書。王被囚至死未記葬禮。三批合計 4600，非被擄總人口。"
       },
       {
         "day": 969,
@@ -43432,7 +44071,12 @@
       {
         "day": 897,
         "id": 10884,
-        "task": "王被囚"
+        "task": "王被囚",
+        "resolvedIn": [
+          896,
+          905
+        ],
+        "result": "五肘和三肘不能換算統一。四月破城與五月焚殿，初七和初十各歸其書。王被囚至死未記葬禮。三批合計 4600，非被擄總人口。"
       },
       {
         "day": 921,
@@ -43552,7 +44196,12 @@
       {
         "day": 896,
         "id": 10883,
-        "task": "示沙克"
+        "task": "示沙克",
+        "resolvedIn": [
+          896,
+          905
+        ],
+        "result": "示沙克接第 867 日，遠地記念聖所。58 和 64 節困乏的複數與單數城。所寫複數與所讀單數分開。"
       },
       {
         "day": 917,
@@ -43662,7 +44311,12 @@
       {
         "day": 897,
         "id": 10884,
-        "task": "西底家身後"
+        "task": "西底家身後",
+        "resolvedIn": [
+          896,
+          905
+        ],
+        "result": "五肘和三肘不能換算統一。四月破城與五月焚殿，初七和初十各歸其書。王被囚至死未記葬禮。三批合計 4600，非被擄總人口。"
       },
       {
         "day": 923,
@@ -43702,22 +44356,42 @@
       {
         "day": 896,
         "id": 10883,
-        "task": "聖殿和記憶"
+        "task": "聖殿和記憶",
+        "resolvedIn": [
+          896,
+          905
+        ],
+        "result": "示沙克接第 867 日，遠地記念聖所。58 和 64 節困乏的複數與單數城。所寫複數與所讀單數分開。"
       },
       {
         "day": 897,
         "id": 10884,
-        "task": "破城和焚殿兩個日期"
+        "task": "破城和焚殿兩個日期",
+        "resolvedIn": [
+          896,
+          905
+        ],
+        "result": "五肘和三肘不能換算統一。四月破城與五月焚殿，初七和初十各歸其書。王被囚至死未記葬禮。三批合計 4600，非被擄總人口。"
       },
       {
         "day": 898,
         "id": 10885,
-        "task": "性命如戰利品"
+        "task": "性命如戰利品",
+        "resolvedIn": [
+          896,
+          905
+        ],
+        "result": "建造、栽植從使命、命令到應許。38、39、45 三次性命如戰利品，存活仍受苦。回應第 846 日的三問。"
       },
       {
         "day": 900,
         "id": 10887,
-        "task": "城與百姓的聲音"
+        "task": "城與百姓的聲音",
+        "resolvedIn": [
+          896,
+          905
+        ],
+        "result": "9、11 節插入我，17 旁述，18 復為我。和修註腳與 NETS 分列。聖所見證從遠方回到城裏。"
       },
       {
         "day": 908,
@@ -43758,9 +44432,64 @@
         "day": 1451,
         "id": 11451,
         "task": "離城並按所行報應"
+      },
+      {
+        "day": 906,
+        "id": 10893,
+        "task": "觀看與安慰"
+      },
+      {
+        "day": 908,
+        "id": 10894,
+        "task": "岔路和以東的杯"
+      },
+      {
+        "day": 915,
+        "id": 30900,
+        "task": "聖殿與城中人"
+      },
+      {
+        "day": 923,
+        "id": 10909,
+        "task": "父子犯罪與承受後果"
+      },
+      {
+        "day": 1037,
+        "id": 31033,
+        "task": "守夜與早晨"
+      },
+      {
+        "day": 1089,
+        "id": 11089,
+        "task": "另一邊臉"
+      },
+      {
+        "day": 1125,
+        "id": 11125,
+        "task": "為城哀哭"
+      },
+      {
+        "day": 1132,
+        "id": 11132,
+        "task": "無故與認罪"
+      },
+      {
+        "day": 1135,
+        "id": 11135,
+        "task": "河邊與記憶"
+      },
+      {
+        "day": 1295,
+        "id": 11297,
+        "task": "伸冤和給仇敵吃喝"
+      },
+      {
+        "day": 1451,
+        "id": 11451,
+        "task": "投石和血債"
       }
     ],
-    "days": 165,
+    "days": 175,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
