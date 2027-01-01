@@ -288448,6 +288448,465 @@
       "meditation": "等候證明的人。",
       "faith": "不把未獲資格當作從未歸回。",
       "range": "7"
+    },
+    "11045": {
+      "id": 11045,
+      "book": "尼希米記",
+      "day": 1046,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מְפֹרָשׁ",
+          "məp̄ōrāš",
+          "清楚地",
+          "尼 8:8",
+          "這個被動分詞在這裏形容宣讀的方式。可以理解為把內容分明地讀出來。也有人認為包括翻成聽眾熟悉的語言。句中沒有寫出另一種語言的名稱。[2][4][5][6]"
+        ],
+        [
+          "הֵבִינוּ",
+          "hēḇînû",
+          "他們明白了",
+          "尼 8:12",
+          "第 7 節的利未人使百姓明白，第 12 節換成百姓自己明白。同一字根既可以說一個人懂了，也可說他幫助別人懂。要留心每一句裏誰在做甚麼。[2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 8",
+          "https://www.bible.com/zh-TW/bible/312/NEH.8.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 8",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.8.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 8",
+          "https://www.bible.com/zh-TW/bible/40/NEH.8.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 8，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 8:1–18，廣場、解說、翻譯及住棚",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/8.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，פרשׁ，分明地（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/6567.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בין，明白及使人明白（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/995.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜利 23:39–43",
+          "https://www.bible.com/zh-TW/bible/2625/LEV.23.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 3:1–6",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.3.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Torah crown (keter)，2013.443，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/239512",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 239512，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/239512",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "8:8",
+          "question": "宣讀時還做了甚麼？",
+          "phrases": [
+            "**講解闡釋**",
+            "清清楚楚地念　神的律法書，**講明意思**",
+            "把意義**清楚翻譯出來**"
+          ],
+          "explanation": "新譯本把這件事理解為翻譯，有人由歸回者可能使用亞蘭語作解釋。和修分開朗讀和講明意思，標準譯本着重闡釋。三譯最後都回到聽的人能明白。[1][2][3][5]"
+        },
+        {
+          "ref": "8:10",
+          "question": "誰叫大家回去吃喝？",
+          "phrases": [
+            "**以斯拉**對他們說",
+            "**尼希米**對他們說",
+            "**尼希米**又對他們說"
+          ],
+          "explanation": "原文只有「他對他們說」。第 9 節同時提到省長、祭司文士和利未人。三譯各按上下文補出一個名字，希伯來文這一句沒有明寫哪一位。[1][2][3][4]"
+        }
+      ],
+      "passage": "尼希米記 8",
+      "focus": [
+        "8:8",
+        "8:10"
+      ],
+      "images": [
+        [
+          "nehemiah-1046-239512.jpg",
+          "銀製冠飾頂端呈波浪形，表面有卷葉花紋和鎏金的細節。",
+          "律法書卷冠飾｜威尼斯，約 1740 至 1750 年",
+          "The Met · 2013.443 · Director's Fund, 2013 · CC0",
+          "https://www.metmuseum.org/art/collection/search/239512",
+          "後世工匠為律法書卷製作精細華美的冠飾。讀第 5、6 節，這群聽眾以甚麼動作表達敬意？這是十八世紀的物件，不能用來推定以斯拉手裏的書卷也有冠飾。[10][11][12]"
+        ]
+      ],
+      "devotionalLength": 253,
+      "themes": [
+        "聽懂而分享"
+      ],
+      "history": [
+        "木臺、廣場及搭棚"
+      ],
+      "arguments": [
+        "聽讀到實踐"
+      ],
+      "connections": [
+        "利 23",
+        "拉 3"
+      ],
+      "debates": [
+        "8:10 誰說、8:17 何謂這樣"
+      ],
+      "applications": [
+        "備餐分送"
+      ],
+      "studyFocus": "同一節期的兩次記載。",
+      "meditation": "午飯時的明白。",
+      "faith": "不定譯成哪一種語言。",
+      "range": "8"
+    },
+    "11046": {
+      "id": 11046,
+      "book": "尼希米記",
+      "day": 1047,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "אַל יִמְעַט לְפָנֶיךָ",
+          "ʾal yimʿaṭ ləp̄āneḵā",
+          "願這在祢面前不算小",
+          "尼 9:32",
+          "「小」是動詞，前面加上否定的祈求。究竟求神不要把甚麼看小？原文到後面才列出一代又一代所遇到的苦。這是向大而可畏的神說的話。[2][4][6]"
+        ],
+        [
+          "עֲבָדִים",
+          "ʿăḇāḏîm",
+          "奴僕",
+          "尼 9:36",
+          "複數名詞在同一節出現兩次。第一次說「今天」作奴僕，第二次加上「在這地上」。下一節說明他們受制於諸王，連自己的牲畜也不能自由支配。[1][2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 9",
+          "https://www.bible.com/zh-TW/bible/312/NEH.9.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 9",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.9.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 9",
+          "https://www.bible.com/zh-TW/bible/40/NEH.9.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 9，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 9:1–38，認罪、未被撇棄與波斯統治",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/9.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מעט，變小（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/4591.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עבד，奴僕（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5650.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜出 34:4–9",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.34.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜拉 9:8–9",
+          "https://www.bible.com/zh-TW/bible/2625/EZR.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 10:31–39",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.10.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Relief: procession of captives，32.143.17，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/322624",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 322624，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/322624",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "9:32",
+          "question": "求神怎樣看這段日子？",
+          "phrases": [
+            "求你不要**輕看**我們的苦難",
+            "求你不要**看為小事**",
+            "看為**小事**"
+          ],
+          "explanation": "標準譯本先說出苦難，和修、新譯本讓我們先聽一長串受苦的人，才聽到「小事」這個詞。試慢慢讀完這些人，再說這句祈求。[1][2][3][4]"
+        },
+        {
+          "ref": "9:36",
+          "question": "他們怎樣說到自己的處境？",
+          "phrases": [
+            "**看哪**，我們如今成了奴僕",
+            "**看哪**，我們今日成了奴僕",
+            "我們今天**竟**成了奴僕"
+          ],
+          "explanation": "原句兩次請神看。新譯本兩次用「竟」，把這群人對眼前反差的驚歎說了出來。他們現在站的地方，正是祖先所盼望的地方。[1][2][3][4]"
+        }
+      ],
+      "passage": "尼希米記 9",
+      "focus": [
+        "9:32",
+        "9:36"
+      ],
+      "images": [
+        [
+          "nehemiah-1047-322624.jpg",
+          "淺色石刻殘片，幾個人物排成一行，身體和雙腳朝同一方向移動。",
+          "俘虜行列浮雕｜亞述，約主前 704 至 681 年",
+          "The Met · 32.143.17 · Gift of John D. Rockefeller Jr., 1932 · CC0",
+          "https://www.metmuseum.org/art/collection/search/322624",
+          "第 32 節把苦難追溯到亞述諸王。王室藝術留下被擄者的行列，禱告則讓我們聽到受苦者的聲音。不能憑這件浮雕指認被擄的人就是書中哪一群。[11][12][13]"
+        ]
+      ],
+      "devotionalLength": 253,
+      "themes": [
+        "認罪與苦難"
+      ],
+      "history": [
+        "亞述以降與帝國收取出產"
+      ],
+      "arguments": [
+        "兩次公義、兩次為奴"
+      ],
+      "connections": [
+        "出 34",
+        "拉 9"
+      ],
+      "debates": [
+        "回到土地仍不自由"
+      ],
+      "applications": [
+        "向神同陳過錯和痛苦"
+      ],
+      "studyFocus": "紅海與今日的呼求。",
+      "meditation": "容許同說兩件事。",
+      "faith": "不用自己的認罪指責別人受苦。",
+      "range": "9"
+    },
+    "11047": {
+      "id": 11047,
+      "book": "尼希米記",
+      "day": 1048,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "וְנִטֹּשׁ",
+          "wəniṭṭōš",
+          "我們也要放下",
+          "尼 10:31（希伯來文 10:32）",
+          "一個動詞，後面接兩樣東西，第七年和各人手中的債。田地放下來，就不耕種。債權放下來，就不向欠債的人追討。中文要把兩個場合分開說。[2][4][6]"
+        ],
+        [
+          "וְלֹא נַעֲזֹב",
+          "wəlōʾ naʿăzōḇ",
+          "我們也不撇下",
+          "尼 10:39（希伯來文 10:40）",
+          "這裏換了另一個動詞，同樣以「我們」說話，前面加了否定。地和債務有該放手的時候，神的殿卻是大家應許不會撇下的。[1][2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜尼希米記 10",
+          "https://www.bible.com/zh-TW/bible/312/NEH.10.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜尼希米記 10",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.10.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜尼希米記 10",
+          "https://www.bible.com/zh-TW/bible/40/NEH.10.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 尼希米記 10，全段詞形與分節",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml",
+          "原文底本"
+        ],
+        [
+          "H. E. Ryle｜Cambridge Bible for Schools and Colleges，尼 10:1–39，起誓、銀子與木柴",
+          "https://biblehub.com/commentaries/cambridge/nehemiah/10.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נטשׁ，休耕與豁免（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5203.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עזב，撇棄（見 Brown-Driver-Briggs 條）",
+          "https://biblehub.com/hebrew/5800.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜尼 9:36–38",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.9.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜申 15:1–6",
+          "https://www.bible.com/zh-TW/bible/2625/DEU.15.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜尼 5:1–5",
+          "https://www.bible.com/zh-TW/bible/2625/NEH.5.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜民 18:25–29",
+          "https://www.bible.com/zh-TW/bible/2625/NUM.18.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜出 30:11–16",
+          "https://www.bible.com/zh-TW/bible/2625/EXO.30.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Cuneiform tablet impressed with three cylinder seals and three stamp seals: renunciation of claim，86.11.133，館藏、年代、圖像與材質",
+          "https://www.metmuseum.org/art/collection/search/321720",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 321720，公共領域與署名記錄",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/321720",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖片依 CC0 開放",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "10:32",
+          "question": "每人每年要拿多少？",
+          "phrases": [
+            "三分之一**謝克爾**銀子",
+            "三分之一**舍客勒**",
+            "**四克銀子**"
+          ],
+          "explanation": "前兩譯是同一重量單位的不同音譯，新譯本用了約數。《出埃及記》另有半舍客勒，在數點百姓時收取。這裏說的是群體為自己訂的年度供應，不能只比兩個分數。[1][2][3][4][5][12]"
+        },
+        {
+          "ref": "10:39",
+          "question": "怎樣說出全體的決心？",
+          "phrases": [
+            "絕不**撇棄**",
+            "絕不會**不顧**",
+            "決不會**疏忽供應**"
+          ],
+          "explanation": "標準譯本和和修保留較廣的意思。新譯本加入「供應」，讓人想起前面剛列出要交到庫房的物資，還有等候領取的人。[1][2][3][4]"
+        }
+      ],
+      "passage": "尼希米記 10",
+      "focus": [
+        "10:32",
+        "10:39"
+      ],
+      "images": [
+        [
+          "nehemiah-1048-321720.jpg",
+          "灰褐色泥版有密集的橫行楔形字，右下角和邊緣較光滑。",
+          "放棄追索權的泥版文書｜阿契美尼德時期，約主前 422 年",
+          "The Met · 86.11.133 · Purchase, 1886 · CC0",
+          "https://www.metmuseum.org/art/collection/search/321720",
+          "館方記錄這份文書有三個滾印和三個印章的痕跡。試想第 1 到 27 節把用印者的姓名一一寫下，有甚麼作用。這是另一項民事記錄，與猶大人所立的約無涉。[13][14][15]"
+        ]
+      ],
+      "devotionalLength": 252,
+      "themes": [
+        "立約與日常供應"
+      ],
+      "history": [
+        "輪值木柴、每年經費"
+      ],
+      "arguments": [
+        "自己放手和不撇下"
+      ],
+      "connections": [
+        "申 15",
+        "民 18",
+        "出 30"
+      ],
+      "debates": [
+        "不同銀額的場合"
+      ],
+      "applications": [
+        "參與固定預備"
+      ],
+      "studyFocus": "祭壇缺柴。",
+      "meditation": "水壺旁的輪值。",
+      "faith": "不把定額直接移植。",
+      "range": "10"
     }
   },
   "canonical": {
