@@ -292575,6 +292575,164 @@
       "meditation": "安歇和說出為何愛主。",
       "faith": "不把死亡說成主的喜好。",
       "range": "116、117"
+    },
+    "11070": {
+      "id": 11070,
+      "book": "詩篇",
+      "day": 1070,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "מָאֲסוּ",
+          "māʾăsû",
+          "他們棄絕了",
+          "詩 118:22",
+          "複數動詞，做這事的「建造者」緊跟在後面。原句先把石頭放在最前，然後才說匠人怎樣看它。下一節要我們用另一雙眼睛看同一塊石頭。[1][4][7]"
+        ],
+        [
+          "הוֹשִׁיעָה נָּא",
+          "hôšîʿâ nnāʾ",
+          "求祢拯救",
+          "詩 118:25",
+          "向一位「你」發出的請求。命令式後面還有一個表示懇求的短詞。和修旁註所列「和散那」跟這聲求救的縮短形式有關。即使今天常在讚美中聽到它，也別錯過求主出手的迫切。[2][4][6][8][9]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 118",
+          "https://www.bible.com/zh-TW/bible/312/PSA.118.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 118",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.118.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 118",
+          "https://www.bible.com/zh-TW/bible/40/PSA.118.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 118，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 118，進門、受棄的石頭和前來的人",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 118，引言與 13、19–27 節，代表的聲音和節期的話",
+          "https://biblehub.com/commentaries/cambridge/psalms/118.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，מאס，拒絕（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3988.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，ישע，拯救（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3467.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，נא，懇求的語氣（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/4994.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 24:3–10",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.24.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜可 12:1–12",
+          "https://www.bible.com/zh-TW/bible/2625/MRK.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Jérusalem, Enceinte du Temple, Détails de la Porte Dorée，2005.100.373.17，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/286917",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 286917，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/286917",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "118:13",
+          "question": "是誰推了他一把？",
+          "phrases": [
+            "我**被人**推搡",
+            "**你**用力推我",
+            "**他們**極力推我"
+          ],
+          "explanation": "原句忽然轉向一個「你」，沒有叫出名字。和修保留這個轉向。新譯本接着列邦來讀，標準譯本用被動句。兩者旁註都讓我們看到和修所採的讀法。[1][2][3][4][5]"
+        },
+        {
+          "ref": "118:26",
+          "question": "先向一個人還是一群人祝福？",
+          "phrases": [
+            "那**一位**，是蒙祝福的…祝福**你們**",
+            "奉耶和華的名**來的**是應當稱頌的…為**你們**祝福",
+            "奉耶和華的名**來的**是應當稱頌的…給**你們**祝福"
+          ],
+          "explanation": "前半的分詞是單數，標準譯本特意譯出「那一位」。下半句三譯都是「你們」，叫人想像一位領頭的人連同一群同行的人進來。[1][2][3][4][6]"
+        }
+      ],
+      "passage": "詩篇 118",
+      "focus": [
+        "118:13",
+        "118:26"
+      ],
+      "images": [
+        [
+          "psalms-1070-286917.jpg",
+          "褐色照片裏，石砌門洞上方有一層層突出的線腳，陰影壓在下方石塊上。",
+          "耶路撒冷金門細部｜奧古斯特・薩爾茲曼，1854 年，鹽紙相片",
+          "The Met · 2005.100.373.17 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0",
+          "https://www.metmuseum.org/art/collection/search/286917",
+          "把目光沿着石縫移向門口，想像第 19 至 23 節從開門說到石頭。照片所見是十九世紀的建築外觀，不能藉此指認詩裏的門或某塊石頭。[12][13][14]"
+        ]
+      ],
+      "devotionalLength": 253,
+      "themes": [
+        "慈愛",
+        "得救",
+        "轉變"
+      ],
+      "history": [
+        "進殿、壇角和祝福"
+      ],
+      "arguments": [
+        "我、我們、你們到主前"
+      ],
+      "connections": [
+        "詩 24",
+        "可 12"
+      ],
+      "debates": [
+        "王或群體、祭牲或樹枝"
+      ],
+      "applications": [
+        "歡喜與代求同行"
+      ],
+      "studyFocus": "為何還要再求救。",
+      "meditation": "活着和看石頭。",
+      "faith": "別人的喜事容得下自己的等待。",
+      "range": "118"
     }
   },
   "canonical": {
