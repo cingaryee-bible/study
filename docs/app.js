@@ -1864,7 +1864,7 @@ exhibits.lamMill=["lamentations-grinding.jpg","磨穀的僕人｜埃及古王國
 registerStudyExtras([
  ["grainstone","磨石和穀粒",[10891,10892],"lamMill","耶利米哀歌 4:4","LAM/4","少了哪一種聲音？",
   "哀歌第五首有兩行接連寫「年輕人」。第一行寫他們現在做甚麼，第二行呢？",
-  "哀 5:13、14 用的都是 בַּחוּרִים（baḥûrîm）。和修說年輕人扛磨石，中標和新譯都說到推磨。原句把「磨」和「負擔」放在一起，兩種讀法都聽得見那份辛苦。下一行又出現年輕人，這回提到他們不再奏樂。再讀一遍，說到城門口的老人時，這兩次「年輕人」剛好把他們夾在中間。",
+  "哀 5:13、14 用的都是 בַּחוּרִים（baḥûrîm）。和修說年輕人扛磨石，中文標準譯本和新譯本都說到推磨。原句把「磨」和「負擔」放在一起，兩種讀法都聽得見那份辛苦。下一行又出現年輕人，這回提到他們不再奏樂。再讀一遍，說到城門口的老人時，這兩次「年輕人」剛好把他們夾在中間。",
   "從 4:4 走到 5:4、9、13–14，餅、柴和糧食，各人要付甚麼代價？第 4 節讀到柴要付錢，到第 13 節，還要記起誰為了木柴而跌倒。",
   "館方從造像辨認出磨穀的工作，照片裏看不見完整的磨。小圖取和修的「磨石」，畫成石板、手石和幾顆穀粒，形狀是想像。埃及雕像不作猶大器物的樣本。",
   [["中文標準譯本 · 哀 4","https://www.bible.com/zh-TW/bible/312/LAM.4.CSBT"],["和合本修訂版．神版 · 哀 4","https://www.bible.com/zh-TW/bible/2625/LAM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 哀 4","https://www.bible.com/zh-TW/bible/40/LAM.4.CNV"],["中文標準譯本 · 哀 5","https://www.bible.com/zh-TW/bible/312/LAM.5.CSBT"],["和合本修訂版．神版 · 哀 5","https://www.bible.com/zh-TW/bible/2625/LAM.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 哀 5","https://www.bible.com/zh-TW/bible/40/LAM.5.CNV"],["OSHB · 哀 4:4，5:4、9、13–14","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Lam.xml"],["BDB · טְחוֹן，限看 Brown-Driver-Briggs 條文","https://biblehub.com/hebrew/2911.htm"],["BDB · בָּחוּר，年輕人","https://biblehub.com/hebrew/970.htm"],["BDB · עֵץ，木、柴","https://biblehub.com/hebrew/6086.htm"],["Ellicott’s Commentary 等 · 哀 5:13，負磨或做磨穀的苦工","https://biblehub.com/commentaries/lamentations/5-13.htm"],["The Met · 1979.403","https://www.metmuseum.org/art/collection/search/552233"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
@@ -1873,7 +1873,7 @@ palDescriptions.crossroadcat="白底黑橙三色的短尾貓，穿金邊藍綠�
 exhibits.obaFlight=["obadiah-eagle.jpg","展翅的鷹｜法國 Antoine-Louis Barye，約 1833–34 年塑模，約 1875 年前鑄造。先看爪下的石頭，再看停在半空的雙翼。","The Met · 43.140 · Gift of Otto P. Schwarzschild, 1943 · CC0","https://www.metmuseum.org/art/collection/search/199389"]
 registerStudyExtras([
  ["crossroadcat","岔路旅伴",[10891,10894],"obaFlight","耶利米哀歌 4:18–21","LAM/4","同一隻鷹，兩個方向",
-  "站在山路上往上望，兩卷書都提到鷹。哪一句說牠飛得快？哪一句說牠飛得高？",
+  "站在山路上往上望，兩卷書都提到鷹。哪一句拿鷹來比追兵的速度？哪一句借鷹說到以東住得多高？",
   "先聽哀歌裏逃跑的人說「我們」。追趕他們的比空中的鷹還快，山上和曠野都不安全。換到俄巴底亞書，神向自以為住得高的以東說「你」。即使高到能在星宿中搭窩，仍會被拉下來。兩處都用 נֶשֶׁר（nešer）這個詞，一處比較速度，另一處比較高度。哀歌第 19 節沒有指名追兵就是以東人。",
   "從哀 4:19 讀到 21 節。以東的名字在哪裏才出現？再讀俄 1:3–4、14。先知從高處望到岔路口，以東若站在那裏，擋住的是誰的去路？",
   "三色短尾貓的短衣、包袱和伸爪是想像，讓人從趕路者的位置看山路。銅鷹是後世雕塑，可幫助觀察展翅的姿勢，不能據此判定詩中的鳥種。",
@@ -1883,7 +1883,7 @@ exhibits.ezBrick=["ezekiel-brick.jpg","有銘文的磚｜約主前二十世紀�
 registerStudyExtras([
  ["brickcity","磚上的城",[10898,10904],"ezBrick","以西結書 4:1–3","EZK/4","手先在牆的哪一邊？",
   "在磚上畫一座城，接着要站在圍城的人那一邊，還是出城的人那一邊？到第十二章再看一次。",
-  "第 4 章的 חָקַק（ḥāqaq）有刻劃的意思，和修說「畫」，中標和新譯都說「刻」。耶路撒冷小得可以擺在面前，以西結卻要在它四圍放置攻城的器具。第 12 章換成 חָתַר（ḥāṯar），挖通。先知的手真的要在牆上開一個洞，好把東西帶出去。這一次，人看見的是一個被迫離開家園的人。",
+  "第 4 章的 חָקַק（ḥāqaq）有刻劃的意思，和修說「畫」，中文標準譯本和新譯本都說「刻」。耶路撒冷小得可以擺在面前，以西結卻要在它四圍放置攻城的器具。第 12 章換成 חָתַר（ḥāṯar），挖通。先知的手真的要在牆上開一個洞，好把東西帶出去。這一次，人看見的是一個被迫離開家園的人。",
   "第 4 章把磚擺在誰面前？第 12 章挖牆又是在誰眼前？讀到 12:12，找出哪一個人到了天黑還要蒙住臉。",
   "平面和土色參考展品。城樓、門洞、刻畫的工具和線條由畫者想像。第 12 章沒有說挖開的牆是用這種磚砌成的。",
   [["中文標準譯本 · 結 4","https://www.bible.com/zh-TW/bible/312/EZK.4.CSBT"],["和合本修訂版．神版 · 結 4","https://www.bible.com/zh-TW/bible/2625/EZK.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 4","https://www.bible.com/zh-TW/bible/40/EZK.4.CNV"],["中文標準譯本 · 結 12","https://www.bible.com/zh-TW/bible/312/EZK.12.CSBT"],["和合本修訂版．神版 · 結 12","https://www.bible.com/zh-TW/bible/2625/EZK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 12","https://www.bible.com/zh-TW/bible/40/EZK.12.CNV"],["OSHB · 結 4:1、12:5–7","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml"],["BDB · חקק，刻畫","https://biblehub.com/hebrew/2710.htm"],["BDB · חתר，挖掘","https://biblehub.com/hebrew/2864.htm"],["Davidson · 結 4:1–3","https://biblehub.com/commentaries/cambridge/ezekiel/4.htm"],["Davidson · 結 12:3–12","https://biblehub.com/commentaries/cambridge/ezekiel/12.htm"],["The Met · 41.160.188","https://www.metmuseum.org/art/collection/search/323756"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
