@@ -77,3 +77,19 @@ assert(itinerary().includes('Day 647–744'))
 offline()
 console.log('PASS: 203 articles, 95 distinct collections, 51 reading packs, second year completion and unaltered book stamps')
 `,ctx)
+
+// Offline coverage is a technical check, separate from the editorial reading log.
+const packs=vm.runInContext('bookFiles',ctx)
+const year3=new Set()
+for(const group of packs){
+ const [source]=group
+ for(const x of JSON.parse(fs.readFileSync('docs/'+source,'utf8'))){
+  if(x.day<731||x.day>1095)continue
+  assert(!year3.has(x.day),'duplicate day '+x.day)
+  year3.add(x.day)
+  const image='study/'+x.image[0]
+  assert(!image.includes('://')&&fs.statSync('docs/'+image).size>0,image)
+  assert.equal(group.filter(f=>f===image).length,1,'Day '+x.day+' must download '+image)
+ }
+}
+assert.equal(year3.size,365)

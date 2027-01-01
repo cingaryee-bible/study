@@ -209064,7 +209064,7 @@
       "day": 731,
       "book": "何西阿書",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "words": [
         [
           "אָכְלוּ",
@@ -209171,6 +209171,12 @@
           "label": "《新譯本》｜何 6:11，收割與歸回",
           "url": "https://www.bible.com/zh-TW/bible/40/HOS.6.CNV",
           "category": "繁體經文"
+        },
+        {
+          "number": 16,
+          "label": "The Met｜11.150.12，館藏原圖，CC0",
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -209214,12 +209220,12 @@
       ],
       "images": [
         [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image",
+          "hosea-731-555953.jpg",
           "木座上有工作的人、容器和一頭斑點牛。",
           "釀酒、製餅和屠宰模型｜埃及梅爾出土，約公元前 2030–1640 年，木、石膏底料、顏料",
           "The Met · 11.150.12 · Rogers Fund, 1911 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/555953",
-          "試分辨模型裏同時進行的工作。這件埃及模型遠早於何西阿，能幫助想像多人分工，無法替我們指認第 8 節用哪一種爐。[7]"
+          "試分辨模型裏同時進行的工作。這件埃及模型遠早於何西阿，能幫助想像多人分工，無法替我們指認第 8 節用哪一種爐。[7][16]"
         ]
       ],
       "devotionalLength": 262,
@@ -209263,7 +209269,7 @@
       "day": 732,
       "book": "何西阿書",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "words": [
         [
           "וְלֹא יָדָעְתִּי",
@@ -209352,6 +209358,12 @@
           "label": "《和合本修訂版・神版》｜何 6:6、9，祭物和示劍路",
           "url": "https://www.bible.com/zh-TW/bible/2625/HOS.6.RCUV",
           "category": "經文對讀"
+        },
+        {
+          "number": 13,
+          "label": "The Met｜04.2.606，館藏原圖，CC0",
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/552688/2244993/main-image",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -209395,12 +209407,12 @@
       ],
       "images": [
         [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/552688/2244993/main-image",
+          "hosea-732-552688.jpg",
           "公牛四足站立，兩角之間可見圓盤。",
           "公牛小像｜埃及，公元前 664–332 年，青銅或銅合金",
           "The Met · 04.2.606 · Gift of Darius Ogden Mills, 1904 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/552688",
-          "館方以公牛小像為題。這件埃及作品可讓我們細看匠人怎樣塑造牛的形態，不能用來辨認撒瑪利亞的牛犢。第 6 節為甚麼特意提起匠人？[7]"
+          "館方以公牛小像為題。這件埃及作品可讓我們細看匠人怎樣塑造牛的形態，不能用來辨認撒瑪利亞的牛犢。第 6 節為甚麼特意提起匠人？[7][13]"
         ]
       ],
       "devotionalLength": 272,
@@ -209444,7 +209456,7 @@
       "day": 733,
       "book": "何西阿書",
       "kind": "逐段研讀",
-      "revision": 7,
+      "revision": 8,
       "words": [
         [
           "צֹפֶה",
@@ -209533,6 +209545,12 @@
           "label": "《和合本修訂版・神版》｜羅 12:15",
           "url": "https://www.bible.com/zh-TW/bible/2625/ROM.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "category": "經文對讀"
+        },
+        {
+          "number": 13,
+          "label": "The Met｜1977.234.23，館藏原圖，CC0",
+          "url": "https://images.metmuseum.org/CRDImages/an/web-large/ME1977_234_23.jpg",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -209576,12 +209594,12 @@
       ],
       "images": [
         [
-          "https://images.metmuseum.org/CRDImages/an/web-large/ME1977_234_23.jpg",
+          "joel-1056-326254.jpg",
           "鐵製鐮刀，刀身狹長，向一邊彎曲。",
           "收割用的鐮刀｜黎凡特 Tawilan，以東文化，公元前第一千紀，鐵",
           "The Met · 1977.234.23 · Purchase, H. Dunscombe Colt Gift, 1977 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/326254",
-          "鐮刀可以把穀物割下來。從收割到禾場，再從禾場到節期，第 2 至 5 節哪一步走不下去？這件以東器物只幫助想像收割，無法證明先知所指的節期日期。[7]"
+          "鐮刀可以把穀物割下來。從收割到禾場，再從禾場到節期，第 2 至 5 節哪一步走不下去？這件以東器物只幫助想像收割，無法證明先知所指的節期日期。[7][13]"
         ]
       ],
       "devotionalLength": 264,
@@ -209624,7 +209642,7 @@
       "day": 734,
       "book": "何西阿書",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "words": [
         [
           "מִשְׁפָּט",
@@ -209719,6 +209737,12 @@
           "label": "Swete 編《七十士譯本》｜何 10:7，水面的枯枝",
           "url": "https://biblehub.com/sepd/hosea/10.htm",
           "category": "古希臘譯本"
+        },
+        {
+          "number": 14,
+          "label": "The Met｜36.5，館藏原圖，CC0",
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544255/1227574/main-image",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -209773,12 +209797,12 @@
       ],
       "images": [
         [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544255/1227574/main-image",
+          "jeremiah-oxen-pair.jpg",
           "兩頭斑點牛拉着鉤形木犁，一人跟在後面扶犁。",
           "耕田的人｜埃及中王國，約公元前 1981–1885 年，彩繪木模型",
           "The Met · 36.5 · Gift of Valdemar Hammer Jr., in memory of his father, 1936 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/544255",
-          "館方指出這種埃及木犁只能劃開泥土，方便下種，不能把整層泥土翻轉。觀察哪一端入土，哪一端由人扶着。經文沒有交代以色列人用的犁是哪一款。[7]"
+          "館方指出這種埃及木犁只能劃開泥土，方便下種，不能把整層泥土翻轉。觀察哪一端入土，哪一端由人扶着。經文沒有交代以色列人用的犁是哪一款。[7][14]"
         ]
       ],
       "devotionalLength": 259,
@@ -209822,7 +209846,7 @@
       "day": 735,
       "book": "何西阿書",
       "kind": "逐段研讀",
-      "revision": 8,
+      "revision": 9,
       "words": [
         [
           "עֹל",
@@ -209929,6 +209953,12 @@
           "label": "SBLGNT｜太 2:13–21，引文及回程的次序",
           "url": "https://biblehub.com/sbl/matthew/2.htm",
           "category": "希臘文新約"
+        },
+        {
+          "number": 16,
+          "label": "The Met｜26.99.1(55)，館藏原圖，CC0",
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/641648/1334186/main-image",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -209994,12 +210024,12 @@
       ],
       "images": [
         [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/641648/1334186/main-image",
+          "hosea-735-641648.jpg",
           "一位婦人把孩子抱在懷裏，身旁坐着另一位婦人。",
           "拿娥米與孩子俄備得｜據 Simeon Solomon 畫作製版，1863–1881 年，紙本木刻版畫",
           "The Met · 26.99.1(55) · Anonymous Gift, 1926 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/641648",
-          "這幅版畫取材自得 4:16–17。看一看孩子的身體靠在哪裏，再讀何 11:3 的膀臂。這是借另一個故事觀察抱孩子的姿勢，不能據此裁決下一節軛與嬰孩的異讀。[11][7]"
+          "這幅版畫取材自得 4:16–17。看一看孩子的身體靠在哪裏，再讀何 11:3 的膀臂。這是借另一個故事觀察抱孩子的姿勢，不能據此裁決下一節軛與嬰孩的異讀。[11][7][16]"
         ]
       ],
       "devotionalLength": 275,
@@ -210043,7 +210073,7 @@
       "day": 736,
       "book": "何西阿書",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "words": [
         [
           "שָׁמָר",
@@ -210156,6 +210186,12 @@
           "label": "Swete 編《七十士譯本》｜何 12:4（依網頁節號），他們哭了、向他們",
           "url": "https://biblehub.com/sepd/hosea/12.htm",
           "category": "古希臘譯本"
+        },
+        {
+          "number": 17,
+          "label": "The Met｜35.9.5，館藏原圖，CC0",
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/543881/1221142/main-image",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -210210,12 +210246,12 @@
       ],
       "images": [
         [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/543881/1221142/main-image",
+          "malachi-1060-543881.jpg",
           "淺黃色長方形法碼，四角圓鈍，表面有刻紋。",
           "五德本法碼｜埃及古王國，約公元前 2649–2100 年，黃色碧玉或蛋白石",
           "The Met · 35.9.5 · Gift of  Edward S. Harkness, 1935 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/543881",
-          "德本是古埃及的重量單位。這件器物遠早於何西阿，不能拿來換算他筆下的交易。試把它放在第 7 節的天平旁，想一想，誰有機會查驗雙方所用的標準？[7]"
+          "德本是古埃及的重量單位。這件器物遠早於何西阿，不能拿來換算他筆下的交易。試把它放在第 7 節的天平旁，想一想，誰有機會查驗雙方所用的標準？[7][17]"
         ]
       ],
       "devotionalLength": 273,
@@ -210259,7 +210295,7 @@
       "day": 737,
       "book": "何西阿書",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "words": [
         [
           "יְדַעְתִּיךָ",
@@ -210372,6 +210408,12 @@
           "label": "Swete 編《七十士譯本》｜賽 25:8，吞吃的主語",
           "url": "https://biblehub.com/sepd/isaiah/25.htm",
           "category": "古希臘譯本"
+        },
+        {
+          "number": 17,
+          "label": "The Met｜32.143.4，館藏原圖，CC0",
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/322611/1568265/main-image",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -210415,12 +210457,12 @@
       ],
       "images": [
         [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/322611/1568265/main-image",
+          "isaiah-king.jpg",
           "戴冠蓄鬚的王手持淺碗和弓，旁邊站着一名侍從。",
           "王與侍從浮雕｜新亞述，尼姆魯德，約公元前 883–859 年，石膏質雪花石",
           "The Met · 32.143.4 · Gift of John D. Rockefeller Jr., 1932 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/322611",
-          "試找出王冠和弓，這些細節怎樣讓人認出王？這幅浮雕早於撒瑪利亞陷落，刻的是亞述王室形象。第 10 節被追問下落的卻是以色列自己要求的王。[7]"
+          "試找出王冠和弓，這些細節怎樣讓人認出王？這幅浮雕早於撒瑪利亞陷落，刻的是亞述王室形象。第 10 節被追問下落的卻是以色列自己要求的王。[7][17]"
         ]
       ],
       "devotionalLength": 266,
@@ -210463,7 +210505,7 @@
       "day": 738,
       "book": "何西阿書",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "words": [
         [
           "שׁוּבָה",
@@ -210570,6 +210612,12 @@
           "label": "SBLGNT｜來 13:15–16，頌讚、行善與分享",
           "url": "https://biblehub.com/sbl/hebrews/13.htm",
           "category": "希臘文新約"
+        },
+        {
+          "number": 16,
+          "label": "The Met｜44.4.52，館藏原圖，CC0",
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/546259/1084235/main-image",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -210635,12 +210683,12 @@
       ],
       "images": [
         [
-          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/546259/1084235/main-image",
+          "kings2-776-546259.jpg",
           "綠色圓腹玻璃瓶，瓶口向外張開，像石榴的花萼。",
           "石榴形瓶｜埃及新王國，約公元前 1300–1080 年，玻璃",
           "The Met · 44.4.52 · Rogers Fund, 1944 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/546259",
-          "匠人把果實的外形留在玻璃上。這件埃及器物供觀察造形，何西阿沒有提到石榴。讀第 5 至 8 節，試找出器物可以模仿的形態，和只有活着的樹才會有的變化。[7]"
+          "匠人把果實的外形留在玻璃上。這件埃及器物供觀察造形，何西阿沒有提到石榴。讀第 5 至 8 節，試找出器物可以模仿的形態，和只有活着的樹才會有的變化。[7][16]"
         ]
       ],
       "devotionalLength": 276,
@@ -210684,7 +210732,7 @@
       "day": 739,
       "book": "約拿書",
       "kind": "書卷導論",
-      "revision": 8,
+      "revision": 9,
       "words": [
         [
           "קוּם",
@@ -210791,6 +210839,12 @@
           "label": "《和合本修訂版・神版》拿 3:1–4，第二次差遣",
           "url": "https://www.bible.com/zh-TW/bible/2625/JON.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "category": "經文對讀"
+        },
+        {
+          "number": 16,
+          "label": "The Met｜29.16.24，館藏原圖，CC0",
+          "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835425.jpg",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -210822,12 +210876,12 @@
       ],
       "images": [
         [
-          "https://images.metmuseum.org/CRDImages/dp/web-large/DP835425.jpg",
+          "jonah-739-625983.jpg",
           "戴帽的先知坐着，手上托着一條尾巴捲起的魚，頭上有寫着名字的飾帶。",
           "〈先知約拿〉｜Francesco Rosselli，1480–1490 年，雕版畫",
           "The Met · 29.16.24 · Harris Brisbane Dick Fund, 1929 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/625983",
-          "畫家把一條魚畫得小得可以托在手上。若遮去上方的名字，這條魚能幫你認出誰？書卷開首又用甚麼方法介紹他？[13]"
+          "畫家把一條魚畫得小得可以托在手上。若遮去上方的名字，這條魚能幫你認出誰？書卷開首又用甚麼方法介紹他？[13][16]"
         ]
       ],
       "devotionalLength": 256,
@@ -210872,7 +210926,7 @@
       "day": 740,
       "book": "約拿書",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "words": [
         [
           "וַיֵּרֶד",
@@ -210956,6 +211010,12 @@
           "label": "Bible Hub｜拿 1:13，划槳、回到陸地與「不能」",
           "url": "https://biblehub.com/text/jonah/1-13.htm",
           "category": "逐詞對照"
+        },
+        {
+          "number": 12,
+          "label": "The Met｜2012.136.430.2，館藏原圖，CC0",
+          "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP833238.jpg",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -211020,12 +211080,12 @@
       ],
       "images": [
         [
-          "https://images.metmuseum.org/CRDImages/dp/web-large/DP833238.jpg",
+          "jonah-740-410876.jpg",
           "斜雨落在翻起的浪頭上，右邊一艘帆船傾側，遠處還有船影。",
           "〈水〉｜Stefano della Bella，約 1645–1650 年，蝕刻版畫",
           "The Met · 2012.136.430.2 · Bequest of Phyllis Massar, 2011 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/410876",
-          "這幅《四元素》組畫中的海景，比約拿的時代晚得多。畫家讓我們看見船如何傾側。拿 1:4–5 還讓我們進到船裏，看見哪些從岸上看不見的事？[8]"
+          "這幅《四元素》組畫中的海景，比約拿的時代晚得多。畫家讓我們看見船如何傾側。拿 1:4–5 還讓我們進到船裏，看見哪些從岸上看不見的事？[8][12]"
         ]
       ],
       "devotionalLength": 270,
@@ -211070,7 +211130,7 @@
       "day": 741,
       "book": "約拿書",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "words": [
         [
           "וַתַּעַל",
@@ -211153,6 +211213,12 @@
           "label": "《和合本修訂版・神版》詩 116:1–14，呼求與還願",
           "url": "https://www.bible.com/zh-TW/bible/2625/PSA.116.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
           "category": "經文對讀"
+        },
+        {
+          "number": 12,
+          "label": "The Met｜51.501.1746(3)，館藏原圖，CC0",
+          "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP322046.jpg",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -211206,12 +211272,12 @@
       ],
       "images": [
         [
-          "https://images.metmuseum.org/CRDImages/dp/web-large/DP322046.jpg",
+          "jonah-741-645221.jpg",
           "一條張口的大魚佔了畫面左方，右方的人正以雙手撐向岸邊，遠處有船。",
           "〈魚把約拿吐到岸上〉｜Antonius Wierix II 據 Maerten de Vos 原作刻製，約 1585 年",
           "The Met · 51.501.1746(3) · The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1951 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/645221",
-          "這幅雕版畫選了第 10 節。先用手遮住岸邊，再讀第 9 節。此時詩裏已經有了甚麼，畫裏的哪一幕卻還未發生？魚的外貌出自畫家的想像。[9]"
+          "這幅雕版畫選了第 10 節。先用手遮住岸邊，再讀第 9 節。此時詩裏已經有了甚麼，畫裏的哪一幕卻還未發生？魚的外貌出自畫家的想像。[9][12]"
         ]
       ],
       "devotionalLength": 273,
@@ -211257,7 +211323,7 @@
       "day": 742,
       "book": "約拿書",
       "kind": "逐段研讀",
-      "revision": 5,
+      "revision": 6,
       "words": [
         [
           "נֶהְפָּכֶת",
@@ -211358,6 +211424,12 @@
           "label": "H. B. Swete 編｜希臘文七十士譯本，拿 3:3–5，城的路程與宣告的期限",
           "url": "https://biblehub.com/sepd/jonah/3.htm",
           "category": "七十士譯本"
+        },
+        {
+          "number": 15,
+          "label": "The Met｜2023.719，館藏原圖，CC0",
+          "url": "https://images.metmuseum.org/CRDImages/an/web-large/DP-35715-003.jpg",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -211433,12 +211505,12 @@
       ],
       "images": [
         [
-          "https://images.metmuseum.org/CRDImages/an/web-large/DP-35715-003.jpg",
+          "jonah-742-891695.jpg",
           "彩色書名頁中央印有英文書名和作者，四周是藍紅相間的圖案，兩旁有帶翼形象。",
           "《尼尼微古蹟》書名頁｜Austen Henry Layard，倫敦，1849 年",
           "The Met · 2023.719 · Henrietta and Christopher McCall Collection，2023 年購藏 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/891695",
-          "這頁出自十九世紀的考古圖冊，並非古代王宮的原貌。館方指出，早期發掘者一度還未能確定哪處遺址才是尼尼微。圖冊重建宮殿的工作，和第 6 節用四個動作寫王，各能讓我們知道甚麼？[7]"
+          "這頁出自十九世紀的考古圖冊，並非古代王宮的原貌。館方指出，早期發掘者一度還未能確定哪處遺址才是尼尼微。圖冊重建宮殿的工作，和第 6 節用四個動作寫王，各能讓我們知道甚麼？[7][15]"
         ]
       ],
       "devotionalLength": 259,
@@ -211482,7 +211554,7 @@
       "day": 743,
       "book": "約拿書",
       "kind": "逐段研讀",
-      "revision": 6,
+      "revision": 7,
       "words": [
         [
           "רָעָה",
@@ -211601,6 +211673,12 @@
           "label": "大英博物館｜Discover the Arab World，第 27 頁，Stone relief of the siege of Lachish",
           "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27",
           "category": "歷史背景"
+        },
+        {
+          "number": 18,
+          "label": "The Met｜56.605.10，館藏原圖，CC0",
+          "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-34398-001.jpg",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -211665,12 +211743,12 @@
       ],
       "images": [
         [
-          "https://images.metmuseum.org/CRDImages/dp/web-large/DP-34398-001.jpg",
+          "jonah-743-388096.jpg",
           "暗色版畫中，一個人張開雙臂伏在岸邊，身後的大魚張着嘴。",
           "〈先知約拿〉｜Wallerant Vaillant 據 Pieter Lastman 原作製作，十七世紀中葉，黑底版畫",
           "The Met · 56.605.10 · The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1956 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/388096",
-          "畫面裏，張開的魚口和伸展的身體佔了多少地方？這是畫家想像的上岸一幕。把畫中的人和第 8 節在烈日下發昏的人放在一起看，從前需要上主搭救的身體，如今又需要甚麼？[8][15]"
+          "畫面裏，張開的魚口和伸展的身體佔了多少地方？這是畫家想像的上岸一幕。把畫中的人和第 8 節在烈日下發昏的人放在一起看，從前需要上主搭救的身體，如今又需要甚麼？[8][15][18]"
         ]
       ],
       "devotionalLength": 263,
@@ -211714,7 +211792,7 @@
       "day": 744,
       "book": "約拿書",
       "kind": "整合研讀",
-      "revision": 5,
+      "revision": 6,
       "words": [
         [
           "וְלֹא נֹאבֵד",
@@ -211887,6 +211965,12 @@
           "label": "SBL 希臘文新約｜路 11:29–32，誰成了神蹟",
           "url": "https://biblehub.com/sbl/luke/11.htm",
           "category": "希臘文底本"
+        },
+        {
+          "number": 27,
+          "label": "The Met｜57.108.17，館藏原圖，CC0",
+          "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-47194-004.jpg",
+          "category": "館藏圖像"
         }
       ],
       "compareGroups": [
@@ -211973,12 +212057,12 @@
       ],
       "images": [
         [
-          "https://images.metmuseum.org/CRDImages/es/web-large/DP-47194-004.jpg",
+          "jonah-744-201981.jpg",
           "長八角形金屬盒蓋，左方有人登船，中間是帆船和海浪，右方可見大魚及岸邊的人。",
           "約拿故事煙草盒｜荷蘭，十八世紀，黃銅、銅和銀",
           "The Met · 57.108.17 · Gift of C. Gustave Mourraille, in memory of his sister, Miss M. Mathilde Mourraille, 1957 · 公有領域",
           "https://www.metmuseum.org/art/collection/search/201981",
-          "館方在盒蓋上辨認出四幕，還把海中的人物描述為約拿跳海。讀 1:12–15，提議的人和動手的人各是誰？只看這件後世工藝品，會漏聽哪一群人的禱告？[17]"
+          "館方在盒蓋上辨認出四幕，還把海中的人物描述為約拿跳海。讀 1:12–15，提議的人和動手的人各是誰？只看這件後世工藝品，會漏聽哪一群人的禱告？[17][27]"
         ]
       ],
       "devotionalLength": 283,

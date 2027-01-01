@@ -2601,7 +2601,7 @@ function stagedFiles(v){
  }
  return [...new Set(files)]
 }
-const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6,11).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json'],...vols.slice(11,21).map(v=>v.code==='2KI'?stagedFiles(v):['study/'+v.slug+'.json']),['study/psalms5.json'],...vols.slice(21,28).map(stagedFiles),stagedFiles(zionPsalms),...vols.slice(28).map(stagedFiles)]
+const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6,11).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json'],...vols.slice(11,21).map(stagedFiles),['study/psalms5.json'],...vols.slice(21,28).map(stagedFiles),stagedFiles(zionPsalms),...vols.slice(28).map(stagedFiles)]
 const bookLists=[items,markItems,jamesItems,psalmItems.slice(0,8),psalmItems.slice(8,15),...vols.slice(0,6).map(v=>v.code==='LEV'?v.items.slice(0,17):v.items),vols[2].items.slice(17),psalmItems.slice(15,27),...vols.slice(6,11).map(v=>v.items),psalmItems.slice(27,49),...vols.slice(11,21).map(v=>v.items),psalmItems.slice(49,59),...vols.slice(21,28).map(v=>v.items),zionPsalms.items,...vols.slice(28).map(v=>v.items)]
 // Pinned copies from the previous release stored a full introduction inside
 // the first reading. Split it when offline, using the same keys as fresh packs.
@@ -2628,13 +2628,16 @@ function stagedPack(list,i){
  if(!list.every((l,j)=>l.id===v.schedule[j].id&&l.book===v.name&&l.kind===v.schedule[j].kind))return null
  return list.slice(0,v.items.length)
 }
+// Older downloads may contain the text without newly added photos.
+// Offer an in-place refresh without discarding the saved book on failure.
+const incompletePacks=new Set()
 function offline(){
- const section=(m,pinned,title,n)=>'<h3>'+title+' · '+n+(m===0?' 段':' 篇')+'</h3>'+btn('pin:'+m,pinned?'移除'+title+'下載':'下載'+title,'primary wide')+txt(pinned?'✓ 已下載':'尚未下載')
+ const section=(m,pinned,title,n)=>'<h3>'+title+' · '+n+(m===0?' 段':' 篇')+'</h3>'+btn('pin:'+m,pinned?'移除'+title+'下載':'下載'+title,'primary wide')+(pinned&&incompletePacks.has(m)?btn('refreshpack:'+m,'補下載'+title+'圖片','btn wide')+txt('已下載文字，部分圖片仍需連線。'):txt(pinned?'✓ 已下載':'尚未下載'))
  modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏及註釋連結需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',8)+section(4,newPins[0],'詩篇選讀（二）',7)+section(12,newPins[8],'詩篇選讀（三、四）',12)+section(18,newPins[14],'詩篇選讀（五、六）',22)+section(29,newPins[25],'詩篇選讀（七）',10)+section(37,newPins[33],'詩篇選讀（八）',bookLists[37].length)+vols.map((v,j)=>section(v.pack,newPins[v.pack-4],v.name+(j===2?' 1–16 章':''),bookLists[v.pack].length)+(j===2?section(11,newPins[7],'利未記 17–27 章',12):'')).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
 }
-async function pin(iBook){
- const msg=$('#offlineMsg'),files=bookFiles[iBook],pins=[state.pinned,markPinned,jamesPinned,psalmPinned,...newPins],enabled=pins[iBook]
- const buttons=$$('dialog [data-a^="pin:"]')
+async function pin(iBook,refresh=false){
+ const msg=$('#offlineMsg'),files=bookFiles[iBook],pins=[state.pinned,markPinned,jamesPinned,psalmPinned,...newPins],enabled=pins[iBook]&&!refresh
+ const buttons=$$('dialog [data-a^="pin:"],dialog [data-a^="refreshpack:"]')
  buttons.forEach(b=>b.disabled=true)
  try{
   const cache=await caches.open(cacheName)
@@ -2651,6 +2654,7 @@ async function pin(iBook){
    if(!validBook(list,iBook))throw Error()
    await Promise.all(files.map((f,i)=>cache.put(f,responses[i])))
   }
+  incompletePacks.delete(iBook)
   if(iBook>=4)newPins[iBook-4]=!enabled;else if(iBook===3)psalmPinned=!enabled;else if(iBook===2)jamesPinned=!enabled;else if(iBook===1)markPinned=!enabled;else state.pinned=!enabled
   save(false);if(dialog.open&&msg.isConnected)offline();if(page==='bible')draw()
  }catch{msg.textContent='未能完成下載。請確認網絡正常及允許離線儲存，重新開啟後再試。'}
@@ -2721,7 +2725,8 @@ function act(command){
  case 'complete':return complete(n)
  case 'undo':delete state.done[n];save();close();$('[data-a^="complete:"]').textContent='完成今日研讀';return toast('已取消標記')
  case 'offline':return offline()
- case 'pin':return pin(n)
+ case 'refreshpack':return pin(n,true)
+  case 'pin':return pin(n)
  case 'export':if(!all.some(l=>hasNote(l.id)))return toast('手帳暫時沒有筆記');return download('讀經筆記-'+today+'.txt',notebook())
  case 'print':if(!all.some(l=>hasNote(l.id)))return toast('手帳暫時沒有筆記');$('#printing').textContent=notebook();return window.print()
  case 'backup':return backup()
@@ -2821,7 +2826,12 @@ async function init(){
  if(restored.some(i=>postReadingKinds.has(rewards[i][2])))save(false)
  if(window.caches)try{
   const cache=await caches.open(cacheName)
-  state.pinned=!!await cache.match(assets[0]);markPinned=!!await cache.match(markAssets[0]);jamesPinned=!!await cache.match(jamesAssets[0]);psalmPinned=!!await cache.match(psalmAssets[0]);for(let j=0;j<newPins.length;j++)newPins[j]=!!await cache.match(bookFiles[j+4][0])
+  state.pinned=!!await cache.match(assets[0]);markPinned=!!await cache.match(markAssets[0]);jamesPinned=!!await cache.match(jamesAssets[0]);psalmPinned=!!await cache.match(psalmAssets[0]);const saved=new Set((await cache.keys()).map(r=>r.url))
+  for(let j=0;j<newPins.length;j++){
+   const files=bookFiles[j+4],has=f=>saved.has(new URL(f,document.baseURI).href)
+   newPins[j]=has(files[0])
+   if(newPins[j]&&!files.every(has))incompletePacks.add(j+4)
+  }
  }catch{}
  if(state.reading&&!lesson(state.last))state.reading=false
  if(state.last&&data.length&&!lesson(state.last))state.last=data[0].id
