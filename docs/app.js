@@ -661,6 +661,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ lampwatch:{name:"從進屋祝平安到門前的叩門聲",ids:[11108,11109,11110,11111,11112,11113,11114,11115]},
  listenpaw:{name:"從困苦人的心願到眾使者的歌聲",ids:[11096,11097,11098,11099,11100,11101,11102,11103,11104,11105,11106,11107]},
  opencat:{name:"誰接待誰，從百夫長到路上的村莊",ids:[11090,11091,11092,11093,11094,11095]},
  waxcat:{name:"路加的序言與兩個孩子",ids:[11077,11078,11079,11080,11081,11082]},
@@ -2205,7 +2206,10 @@ registerStudyExtras([["tearpouch","盛淚的皮袋",[11100],"psTally","詩篇 56
 palDescriptions.listenpaw="黑白貓披着鵝黃色披風，膝上有卷軸，抬起一隻前掌靠近耳朵。"
 exhibits.psEar=["isaiah-assyrian-profile.jpg","男子側面浮雕｜新亞述，約主前 721–705 年。沿着眼角往後看，找出雕刻者留下的耳廓。看得見耳朵，就能知道他在聽誰嗎？這是觀察人物造型的例子，並非詩中的使者。","The Met · 1980.324.1 · Gift of Louise Crane, 1980 · CC0","https://www.metmuseum.org/art/collection/search/326646"]
 registerStudyExtras([["listenpaw","側耳旅伴",[11096,11107],"psEar","詩篇 10:16–18","PSA/10","兩幅王權圖畫裏，誰在聽？","詩 10:16 和 103:19 都講到上主作王。各讀下去一節，試把聽的人和發出聲音的人連起來。","第一次，困苦的人連心裏的願望也有人聽。詩人向王說 שָׁמַעְתָּ（šāmaʿtā），祢已聽見。第二次，用上同一個動詞的另一個形式 לִשְׁמֹעַ（lišmōaʿ），這回聽從命令的是大有能力的使者。《中文標準譯本》在詩 103:20 的旁註保留了「話語的聲音」。一邊是王肯聽微小的人，一邊是大有能力的也要聽王的話。","再找詩 10:18 的孤兒，然後回到詩 103:6。聽見心願的王，要為甚麼人做甚麼事？","抬起的前掌把視線帶到耳朵，膝上的卷軸提醒我們再讀一句。貓咪、服飾和卷軸都是想像，沒有把雕像中的人畫成天使。",[["中文標準譯本 · 詩 10","https://www.bible.com/zh-TW/bible/312/PSA.10.CSBT"],["和合本修訂版・神版 · 詩 10","https://www.bible.com/zh-TW/bible/2625/PSA.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 詩 10","https://www.bible.com/zh-TW/bible/40/PSA.10.CNV"],["中文標準譯本 · 詩 103","https://www.bible.com/zh-TW/bible/312/PSA.103.CSBT"],["和合本修訂版・神版 · 詩 103","https://www.bible.com/zh-TW/bible/2625/PSA.103.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 詩 103","https://www.bible.com/zh-TW/bible/40/PSA.103.CNV"],["詩 10:17 · 希伯來文詞形","https://biblehub.com/interlinear/psalms/10-17.htm"],["詩 103:20 · 希伯來文詞形","https://biblehub.com/interlinear/psalms/103-20.htm"],["A. F. Kirkpatrick · 詩 103:19–22","https://biblehub.com/commentaries/cambridge/psalms/103.htm"],["The Met · 1980.324.1","https://www.metmuseum.org/art/collection/search/326646"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]])
-const postReadingKinds=new Set(['listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.lampwatch="藍眼睛布偶貓穿青綠短袍，束起腰帶，雙手捧着一盞亮着的陶燈。"
+exhibits.lkNightLamp=["luke-1085-465832.jpg","陶油燈｜羅馬，一至三世紀。由下層的淺碟看到上面突起的部分。這盞燈若放上燈臺，誰會最先看到亮光？館藏用來比較燈的造型，沒有記錄比喻中那一夜的陳設。","The Met · 17.194.1736 · Gift of J. Pierpont Morgan, 1917 · CC0","https://www.metmuseum.org/art/collection/search/465832"]
+registerStudyExtras([["lampwatch","候門旅伴",[11111,11113],"lkNightLamp","路加福音 11:33–36","LUK/11","門外的人進來時","一次要讓進來的人看見亮光，另一次要等一個人回來。假如站在屋裏，哪一次會聽到叩門聲？","路 11:33 提到一盞燈，希臘文 λύχνον（lychnon）是單數。到了 12:35，λύχνοι（lychnoi）是複數。中文讀到「燈」，未必留意到這個小變化。耶穌把我們帶到一群等候的人中間，有燈火，有束起的腰帶。他們準備好一起迎接主人，門打開以後，讀者卻要再看一次腰帶。","第 35 節，誰要束緊腰帶？第 37 節，換了誰束腰？主人讓誰坐下來吃飯？把這幾個動作連起來讀，看看這一夜誰服侍了誰。","貓捧一盞燈，提醒我們從第十一章讀到第十二章。燈嘴、花紋和腰帶顏色出自插畫想像。第十二章沒有規定每個人要拿幾盞燈。",[["中文標準譯本 · 路 11","https://www.bible.com/zh-TW/bible/312/LUK.11.CSBT"],["和合本修訂版・神版 · 路 11","https://www.bible.com/zh-TW/bible/2625/LUK.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 路 11","https://www.bible.com/zh-TW/bible/40/LUK.11.CNV"],["中文標準譯本 · 路 12","https://www.bible.com/zh-TW/bible/312/LUK.12.CSBT"],["和合本修訂版・神版 · 路 12","https://www.bible.com/zh-TW/bible/2625/LUK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 路 12","https://www.bible.com/zh-TW/bible/40/LUK.12.CNV"],["希臘文詞形 · 路 11:33","https://biblehub.com/interlinear/luke/11-33.htm"],["希臘文詞形 · 路 12:35","https://biblehub.com/interlinear/luke/12-35.htm"],["希臘文詞形 · 路 12:37","https://biblehub.com/interlinear/luke/12-37.htm"],["F. W. Farrar · Cambridge Bible，路 12:35–38","https://biblehub.com/commentaries/cambridge/luke/12.htm"],["The Met · 17.194.1736","https://www.metmuseum.org/art/collection/search/465832"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]])
+const postReadingKinds=new Set(['lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2262,6 +2266,7 @@ function knowledge(i,j=0,present=modal){
  const left=missing(r)
  const museum=exhibits[key].length>2?figure([path,label,label,exhibits[key][2],exhibits[key][3],'']):figure([file,label,label,'The Met · 公有領域 · 查看館藏及出處',obj,''])
  const parallels={
+  lampwatch:["路加福音 12:35–38","LUK/12"],
   listenpaw:["詩篇 103:19–22","PSA/103"],
   crown:['列王紀上 11:5','1KI/11'],
   ark:['出埃及記 40:20–21','EXO/40'],shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
@@ -2371,6 +2376,7 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
+ if(companionUnits.lampwatch.ids.includes(l.id)&&got(companionIds.lampwatch))return companionIds.lampwatch
  if(companionUnits.listenpaw.ids.includes(l.id)&&got(companionIds.listenpaw))return companionIds.listenpaw
  if(l.book==='耶利米書'&&got(companionIds.seasoncat))return companionIds.seasoncat
  if(l.book==='但以理書'&&got(companionIds.windowcat))return companionIds.windowcat
