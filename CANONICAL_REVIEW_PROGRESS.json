@@ -31,7 +31,7 @@
     ],
     [
       731,
-      1005
+      1015
     ]
   ],
   "revised": [
@@ -1142,24 +1142,64 @@
     [
       1005,
       1005
+    ],
+    [
+      1006,
+      1006
+    ],
+    [
+      1007,
+      1007
+    ],
+    [
+      1008,
+      1008
+    ],
+    [
+      1009,
+      1009
+    ],
+    [
+      1010,
+      1010
+    ],
+    [
+      1011,
+      1011
+    ],
+    [
+      1012,
+      1012
+    ],
+    [
+      1013,
+      1013
+    ],
+    [
+      1014,
+      1014
+    ],
+    [
+      1015,
+      1015
     ]
   ],
   "pendingFullText": [
     [
-      1006,
+      1016,
       1095
     ]
   ],
   "next": {
-    "day": 1006,
-    "id": 10996,
-    "book": "哈該書",
+    "day": 1016,
+    "id": 31006,
+    "book": "撒迦利亞書",
     "kind": "經文",
-    "name": "哈該書 2"
+    "name": "撒迦利亞書 5–6"
   },
   "queue": [
     [
-      1006,
+      1016,
       1095
     ]
   ],
@@ -41006,6 +41046,577 @@
             ]
           ]
         }
+      ],
+      "commit": "460fd3a214d28d943b6d1a3b4c4b83ac6dacba84"
+    },
+    {
+      "range": [
+        1006,
+        1015
+      ],
+      "date": "2027-01-01",
+      "theme": "誰與我們同住，誰還沒有發聲",
+      "base": "460fd3a214d28d943b6d1a3b4c4b83ac6dacba84",
+      "build": "d16653dc44fb849c",
+      "entries": [
+        {
+          "edited": true,
+          "day": 1006,
+          "id": 10996,
+          "book": "哈該書",
+          "range": "2",
+          "passage": "哈該書 2",
+          "revision": 3,
+          "fingerprint": "b1c3d37e47842346ae92d77a82e3f7f498e7e0f60d700d8fb67bcc248dd3e42e",
+          "minutes": 32,
+          "focus": "舊殿以前",
+          "reading": "百姓心志和神的靈，印與省長，三種奠基讀法。",
+          "observation": "誰回答先知？",
+          "meditation": "未見結果先同工。",
+          "religion": "印與泥封。",
+          "comparison": [
+            "2:9",
+            "2:18"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 271,
+          "example": "重學詩歌",
+          "response": "分享學習過程。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "d16653dc44fb849c",
+          "screenChars": [
+            3855,
+            4359
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1007,
+          "id": 10997,
+          "book": "以斯拉記",
+          "range": "7",
+          "passage": "以斯拉記 7",
+          "revision": 3,
+          "fingerprint": "8e0bfe08a23e8c32d157c1f6be6aa359bdaf6a45ba6a209ae7a98ed6617d86f0",
+          "minutes": 27,
+          "focus": "在誰手中",
+          "reading": "重返亞達薛西第七年，律法、智慧和複數的教導。",
+          "observation": "神的手與人的手。",
+          "meditation": "遵行才教。",
+          "religion": "書吏用具。",
+          "comparison": [
+            "7:10",
+            "7:25"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 279,
+          "example": "商議報酬",
+          "response": "親身實行。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "d16653dc44fb849c",
+          "screenChars": [
+            3832,
+            3952
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1008,
+          "id": 10998,
+          "book": "以斯拉記",
+          "range": "8",
+          "passage": "以斯拉記 8",
+          "revision": 3,
+          "fingerprint": "f7710475414781e150fc4acbba9cce4be502c6817400cfc74f85bad6475d4cb9",
+          "minutes": 28,
+          "focus": "兩處起行",
+          "reading": "巴比倫初一及河邊十二日，1496 隨行男丁、後到者、孩子與兩次過秤。",
+          "observation": "何人未列？",
+          "meditation": "聽見為孩子求平安。",
+          "religion": "銘文砝碼。",
+          "comparison": [
+            "8:21",
+            "8:24"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 277,
+          "example": "行程休息",
+          "response": "預留空檔。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "d16653dc44fb849c",
+          "screenChars": [
+            3601,
+            3601
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1009,
+          "id": 10999,
+          "book": "以斯拉記",
+          "range": "9",
+          "passage": "以斯拉記 9",
+          "revision": 3,
+          "fingerprint": "9c1fe65ba393d51dd9873865d34a55ae50ff9028f7c0f4480423f544970dbd8f",
+          "minutes": 26,
+          "focus": "誰的我們",
+          "reading": "分辨申 7、23 與埃及人，對讀歸附和路得的話。",
+          "observation": "誰沒有丟棄？",
+          "meditation": "自願承擔與逼受傷者認錯有別。",
+          "religion": "牆非斷代。",
+          "comparison": [
+            "9:8",
+            "9:9"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 269,
+          "example": "公共認罪",
+          "response": "分辨責任。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "d16653dc44fb849c",
+          "screenChars": [
+            3832,
+            3832
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1010,
+          "id": 11000,
+          "book": "以斯拉記",
+          "range": "10",
+          "passage": "以斯拉記 10",
+          "revision": 3,
+          "fingerprint": "fc035930006165c68d242937dfb4a255e4d4eb7555ec0b62fefefed2b889cf95",
+          "minutes": 33,
+          "focus": "答應與執行",
+          "reading": "提案、誓約、調查、子女，兩種希臘敘述。",
+          "observation": "異議及代價。",
+          "meditation": "給受影響者日後支援。",
+          "religion": "後世書寫板。",
+          "comparison": [
+            "10:3",
+            "10:15",
+            "10:44"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 261,
+          "example": "會議紀錄",
+          "response": "跟進後果。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "d16653dc44fb849c",
+          "screenChars": [
+            4203,
+            4467
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1011,
+          "id": 11001,
+          "book": "以斯拉記",
+          "range": "以斯拉記 2:59–65、以斯拉記 3:1–6、10–13、以斯拉記 8:15–23、以斯拉記 10:1–4、9–15、44",
+          "passage": "以斯拉記整合",
+          "revision": 3,
+          "fingerprint": "1093b8df4cb5fe2fc9c46d8b3b574d6c26c3809f022655fde5fce82eab9d697b",
+          "minutes": 29,
+          "focus": "還有下一句",
+          "reading": "兩次上路、殿前哭聲和全會眾。第 10 章回答以斯拉。",
+          "observation": "全體與此外。",
+          "meditation": "允許在禱告中停下。",
+          "religion": "東面遠景重看家庭。",
+          "comparison": [
+            "2:65",
+            "3:11",
+            "8:20",
+            "10:12"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 255,
+          "example": "公禱",
+          "response": "抄頌詞。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "d16653dc44fb849c",
+          "screenChars": [
+            4615,
+            4615
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1012,
+          "id": 21002,
+          "book": "撒迦利亞書",
+          "range": "全卷",
+          "passage": "撒迦利亞書導論",
+          "revision": 3,
+          "fingerprint": "67e691572a9fcd641399299011959e201c8d4a53a2671856b9c6ec989261b1c1",
+          "minutes": 18,
+          "focus": "先知的問題",
+          "reading": "王年跨年，兩次無年款的默示。",
+          "observation": "誰解說？",
+          "meditation": "保存問題。",
+          "religion": "古陶車。",
+          "comparison": [
+            "1:9"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 259,
+          "example": "翻查註解",
+          "response": "三欄觀察。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "d16653dc44fb849c",
+          "screenChars": [
+            2727,
+            4496
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1013,
+          "id": 11002,
+          "book": "撒迦利亞書",
+          "range": "1",
+          "passage": "撒迦利亞書 1",
+          "revision": 4,
+          "fingerprint": "a1a39704834c13ac9b59f62cf21a59587832a73ef068960a50495abcebb0cd60",
+          "minutes": 27,
+          "focus": "報告後的代求",
+          "reading": "七十年分別問服役、憐憫、禁食，回轉接瑪 3。",
+          "observation": "誰仍在等候？",
+          "meditation": "平靜後仍記念。",
+          "religion": "嚼子非異象裝備。",
+          "comparison": [
+            "1:6",
+            "1:11"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 256,
+          "example": "水浸過後",
+          "response": "更新代禱。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "d16653dc44fb849c",
+          "screenChars": [
+            3476,
+            3476
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1014,
+          "id": 11003,
+          "book": "撒迦利亞書",
+          "range": "2",
+          "passage": "撒迦利亞書 2",
+          "revision": 3,
+          "fingerprint": "cf445d9905645f88e442dc86ef25a119149866074eeec0ea9a823f7f03f23bec",
+          "minutes": 24,
+          "focus": "城中誰住",
+          "reading": "她中間、你中間，希臘本作他們要住。",
+          "observation": "列國做甚麼？",
+          "meditation": "珍惜共同生活。",
+          "religion": "巴比倫城牆銘文。",
+          "comparison": [
+            "2:4",
+            "2:11"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 255,
+          "example": "街坊聲音",
+          "response": "為鄰舍祈禱。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "d16653dc44fb849c",
+          "screenChars": [
+            3175,
+            3315
+          ]
+        },
+        {
+          "edited": true,
+          "day": 1015,
+          "id": 31004,
+          "book": "撒迦利亞書",
+          "range": "3、4",
+          "passage": "撒迦利亞書 3–4",
+          "revision": 3,
+          "fingerprint": "056912772ad69c965f0f7f74c38c9a8ded014c4adb97aadf04dbb3f9376b7bed",
+          "minutes": 30,
+          "focus": "衣服和工具",
+          "reading": "大祭司蒙潔淨、省長靠靈做工，七眼與石垂線異解。",
+          "observation": "誰提冠冕？",
+          "meditation": "交託與用手。",
+          "religion": "褶襉麻布。",
+          "comparison": [
+            "3:4",
+            "4:6"
+          ],
+          "voice": "我們；經文、禱告保留說話者。",
+          "chars": 257,
+          "example": "工作分配",
+          "response": "拿起工具禱告。",
+          "open": [
+            "直取限制見 directRetry。第四年實稿待回讀。"
+          ],
+          "acceptedBuild": "d16653dc44fb849c",
+          "screenChars": [
+            3852,
+            4139
+          ]
+        }
+      ],
+      "translationGroups": 22,
+      "phraseChecks": 66,
+      "sourceCount": 202,
+      "checks": "三譯短引 66 處、原文 25 組，十圖及館藏 API。147 個不同網址直取 131 個，限制列 directRetry。原文亞 2:5–17 對中譯 2:1–13。覆核 Kwak 表 5.4、希臘拉 10:44，來 12、林前 7、啟 11 希臘文。Chromium、WebKit 各 320 最大字及 390 常規字，逐篇兩入口、收展、目錄、前後日、三譯經節、註目、圖片及返回、收藏，Chromium 新頁離線重開十篇。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 66,
+          "references": 202
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 66,
+          "references": 202
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 66,
+          "references": 202
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 66,
+          "references": 202
+        }
+      },
+      "directRetry": [
+        {
+          "url": "https://enterthebible.org/courses/zechariah/lessons/introductory-issues-in-zechariah/",
+          "uses": [
+            [
+              1012,
+              8
+            ]
+          ]
+        },
+        {
+          "url": "https://enterthebible.org/courses/zechariah/lessons/outline-of-zechariah/",
+          "uses": [
+            [
+              1012,
+              21
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/241353",
+          "uses": [
+            [
+              1012,
+              22
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/249231",
+          "uses": [
+            [
+              1013,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/286912",
+          "uses": [
+            [
+              1011,
+              27
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/286968",
+          "uses": [
+            [
+              1009,
+              13
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321504",
+          "uses": [
+            [
+              1008,
+              12
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/321674",
+          "uses": [
+            [
+              1014,
+              11
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/326387",
+          "uses": [
+            [
+              1006,
+              8
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/473393",
+          "uses": [
+            [
+              1010,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/544302",
+          "uses": [
+            [
+              1007,
+              15
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/545318",
+          "uses": [
+            [
+              1015,
+              17
+            ]
+          ]
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "uses": [
+            [
+              1006,
+              10
+            ],
+            [
+              1007,
+              17
+            ],
+            [
+              1008,
+              14
+            ],
+            [
+              1009,
+              15
+            ],
+            [
+              1010,
+              17
+            ],
+            [
+              1011,
+              29
+            ],
+            [
+              1012,
+              24
+            ],
+            [
+              1013,
+              14
+            ],
+            [
+              1014,
+              13
+            ],
+            [
+              1015,
+              19
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/ezra/",
+          "uses": [
+            [
+              1007,
+              6
+            ],
+            [
+              1008,
+              6
+            ],
+            [
+              1009,
+              6
+            ],
+            [
+              1010,
+              6
+            ],
+            [
+              1011,
+              17
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/haggai/",
+          "uses": [
+            [
+              1006,
+              7
+            ]
+          ]
+        },
+        {
+          "url": "https://www.thegospelcoalition.org/commentary/zechariah/",
+          "uses": [
+            [
+              1012,
+              7
+            ],
+            [
+              1013,
+              6
+            ],
+            [
+              1015,
+              10
+            ]
+          ]
+        }
       ]
     }
   ],
@@ -49203,16 +49814,16 @@
     "fullTextRead": [
       [
         731,
-        1005
+        1015
       ]
     ],
     "pending": [
       [
-        1006,
+        1016,
         1095
       ]
     ],
-    "batches": 29,
+    "batches": 30,
     "acceptance": {
       "annualComplete": false,
       "editorialComplete": false,
@@ -50440,7 +51051,12 @@
       {
         "day": 1006,
         "id": 10996,
-        "task": "所羅巴伯與印"
+        "task": "所羅巴伯與印",
+        "resolvedIn": [
+          1006,
+          1015
+        ],
+        "result": "百姓心志和神的靈，印與省長，三種奠基讀法。"
       },
       {
         "day": 1051,
@@ -50600,7 +51216,12 @@
       {
         "day": 1013,
         "id": 11002,
-        "task": "七十年和憐憫"
+        "task": "七十年和憐憫",
+        "resolvedIn": [
+          1006,
+          1015
+        ],
+        "result": "七十年分別問服役、憐憫、禁食，回轉接瑪 3。"
       },
       {
         "day": 1017,
@@ -51690,40 +52311,125 @@
       {
         "day": 1006,
         "id": 10996,
-        "task": "同在與誰的靈"
+        "task": "同在與誰的靈",
+        "resolvedIn": [
+          1006,
+          1015
+        ],
+        "result": "百姓心志和神的靈，印與省長，三種奠基讀法。"
       },
       {
         "day": 1007,
         "id": 10997,
-        "task": "返回亞達薛西"
+        "task": "返回亞達薛西",
+        "resolvedIn": [
+          1006,
+          1015
+        ],
+        "result": "重返亞達薛西第七年，律法、智慧和複數的教導。"
       },
       {
         "day": 1009,
         "id": 10999,
-        "task": "分別與歸附"
+        "task": "分別與歸附",
+        "resolvedIn": [
+          1006,
+          1015
+        ],
+        "result": "分辨申 7、23 與埃及人，對讀歸附和路得的話。"
       },
       {
         "day": 1010,
         "id": 11000,
-        "task": "婚姻及子女"
+        "task": "婚姻及子女",
+        "resolvedIn": [
+          1006,
+          1015
+        ],
+        "result": "提案、誓約、調查、子女，兩種希臘敘述。"
       },
       {
         "day": 1011,
         "id": 11001,
-        "task": "歸回三問"
+        "task": "歸回三問",
+        "resolvedIn": [
+          1006,
+          1015
+        ],
+        "result": "兩次上路、殿前哭聲和全會眾。第 10 章回答以斯拉。"
       },
       {
         "day": 1015,
         "id": 31004,
-        "task": "祭司和省長"
+        "task": "祭司和省長",
+        "resolvedIn": [
+          1006,
+          1015
+        ],
+        "result": "大祭司蒙潔淨、省長靠靈做工，七眼與石垂線異解。"
       },
       {
         "day": 1045,
         "id": 11044,
         "task": "尼 7 名冊位置與分項"
+      },
+      {
+        "day": 1016,
+        "id": 31006,
+        "task": "苗裔與受冠者"
+      },
+      {
+        "day": 1017,
+        "id": 11008,
+        "task": "七十年與禁食"
+      },
+      {
+        "day": 1018,
+        "id": 11009,
+        "task": "同住、量繩與枴杖"
+      },
+      {
+        "day": 1022,
+        "id": 11015,
+        "task": "回收導論三問"
+      },
+      {
+        "day": 1040,
+        "id": 31038,
+        "task": "護送和城牆"
+      },
+      {
+        "day": 1046,
+        "id": 11045,
+        "task": "講解律法"
+      },
+      {
+        "day": 1050,
+        "id": 11049,
+        "task": "兩隊和歡聲"
+      },
+      {
+        "day": 1060,
+        "id": 31059,
+        "task": "轉向與供應"
+      },
+      {
+        "day": 1083,
+        "id": 11083,
+        "task": "所羅巴伯與撒拉鐵"
+      },
+      {
+        "day": 1232,
+        "id": 11234,
+        "task": "同住與孩子"
+      },
+      {
+        "day": 1433,
+        "id": 11432,
+        "task": "兩棵樹與兩個燈臺"
       }
     ],
-    "days": 275,
+    "days": 285,
     "preflight": {
       "method": "讀者端技術預檢，與逐篇全文閱讀分開。只將統計和問題位置送回編輯。 731–738 及 749–1095 使用 e33d696d7f7a36a7 基線畫面，739–748 用修訂後版本。四視窗逐日看寬度、收合、三譯與引註按鈕、前後日、路線及收藏操作。離線與獎勵用本批建置、本機 Chromium 新資料，並無讀取讀者私人資料。每條獎勵測欠一篇、補齊、日期和重跑不重派，以設定的所需 ID 為準，含跨年條件。外連原圖不計入離線圖。",
       "build": "507a3d1058cff1e7",
