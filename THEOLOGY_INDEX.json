@@ -291251,6 +291251,313 @@
       "meditation": "一通電話",
       "faith": "不以和解壓倒安全",
       "range": "瑪拉基書 1:2、6–8、瑪拉基書 2:7–10、13–17、瑪拉基書 3:1–5、13–18、瑪拉基書 4:1–6"
+    },
+    "11062": {
+      "id": 11062,
+      "book": "詩篇",
+      "day": 1062,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "תִּתְבַּלָּע",
+          "tiṯballāʿ",
+          "被吞沒",
+          "詩 107:27",
+          "這個動詞用自反詞形，在這裏有被動的意思，配合陰性單數的「智慧」。人在海上怕被浪吞沒，詩人卻說，先被吞沒的是他們所有的智慧，連平日最熟練的本領也派不上用場。[1][4][6][8]"
+        ],
+        [
+          "וַיַּתְעֵם",
+          "wayyaṯʿēm",
+          "他使他們迷失",
+          "詩 107:40",
+          "第 4 節的動詞說他們自己在飄流。這裏同一個動詞變了使役式，詞尾還指出受影響的「他們」，就是上半句的貴族。這次是神使人走到無路之處。[2][4][7]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 107",
+          "https://www.bible.com/zh-TW/bible/312/PSA.107.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 107",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.107.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 107",
+          "https://www.bible.com/zh-TW/bible/40/PSA.107.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 107，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 107，被召集的人、四幅圖和末段的智慧",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 107，3、4、27、33–43 節，四方與結尾",
+          "https://biblehub.com/commentaries/cambridge/psalms/107.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，תעה，飄流、使迷失（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/8582.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，בלע，吞沒（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/1104.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 106:47–48",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.106.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜伯 12:20–25",
+          "https://www.bible.com/zh-TW/bible/2625/JOB.12.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Whalers，96.29，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/437854",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 437854，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/437854",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "107:3",
+          "question": "第四個方向是甚麼？",
+          "phrases": [
+            "從北從**南**",
+            "從北從**海那邊**",
+            "從**南**從北"
+          ],
+          "explanation": "和修保留了「海」。標準譯本和新譯本順着東西南北成對的讀法，正文作「南」，旁註都指出原文字面是海。究竟指哪一片海仍有不同解釋，重點是人從各方被召集。[1][2][3][4][6]"
+        },
+        {
+          "ref": "107:43",
+          "question": "詩怎樣把聽的人請進來？",
+          "phrases": [
+            "**誰是**有智慧的呢？願他留意這些事",
+            "**凡**有智慧的必在這些事上留心",
+            "**凡**有智慧的，願他留意這些事"
+          ],
+          "explanation": "標準譯本把原來的疑問詞譯成問句。和修說出智慧人的特徵，新譯本保留邀請的語氣。讀完四群人的事，聽的人也有該做的事。[1][2][3][4][5]"
+        }
+      ],
+      "passage": "詩篇 107",
+      "focus": [
+        "107:3",
+        "107:43"
+      ],
+      "images": [
+        [
+          "psalms-1062-437854.jpg",
+          "大片灰黃的海霧和浪花之間隱約見一艘帆船，左前方露出鯨的身影。",
+          "捕鯨者｜透納，約 1845 年，布本油畫",
+          "The Met · 96.29 · Catharine Lorillard Wolfe Collection, Wolfe Fund, 1896 · CC0",
+          "https://www.metmuseum.org/art/collection/search/437854",
+          "先找船，再試着分辨海和天的界線。眼睛一時難以定位，可以幫我們體會第 26、27 節的搖晃。畫的是十九世紀捕鯨，詩只說出海做生意。[11][12][13]"
+        ]
+      ],
+      "devotionalLength": 251,
+      "themes": [
+        "慈愛",
+        "智慧",
+        "救贖"
+      ],
+      "history": [
+        "航海、城市、召集"
+      ],
+      "arguments": [
+        "四段呼求至逆轉"
+      ],
+      "connections": [
+        "詩 106",
+        "伯 12"
+      ],
+      "debates": [
+        "南或海",
+        "經歷與群體寫照"
+      ],
+      "applications": [
+        "認路者求助"
+      ],
+      "studyFocus": "飢餓者建城、貴族失路。",
+      "meditation": "最想說的呼求和歡喜。",
+      "faith": "不為受苦的人妄判罪因。",
+      "range": "107"
+    },
+    "11063": {
+      "id": 11063,
+      "book": "詩篇",
+      "day": 1063,
+      "kind": "經文",
+      "revision": 2,
+      "words": [
+        [
+          "כְּבוֹדִי",
+          "kəḇôḏî",
+          "我的榮耀",
+          "詩 108:1",
+          "名詞末尾的「我的」，到第 5 節換成「你的」。那裏說的是神的榮耀，這裏連着兩個歌唱的動作，指人能向神唱出讚美的那一部分。原文把詩題算作第 1 節，這兩處在希伯來文是第 2 和第 6 節。[2][4][6][7]"
+        ],
+        [
+          "אָעִירָה שָּׁחַר",
+          "ʾāʿîrā šāḥar",
+          "我要喚醒黎明",
+          "詩 108:2",
+          "前半句是對樂器說的命令，醒來。後半句仍是同一個動詞，轉成第一人稱的使役式，說出歌者自己的心願，讓黎明也醒過來。原文在第 3 節。[1][4][8]"
+        ]
+      ],
+      "sources": [
+        [
+          "中文標準譯本｜詩篇 108",
+          "https://www.bible.com/zh-TW/bible/312/PSA.108.CSBT",
+          "繁體經文"
+        ],
+        [
+          "和合本修訂版・神版｜詩篇 108",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.108.RCUV",
+          "繁體經文"
+        ],
+        [
+          "新譯本｜詩篇 108",
+          "https://www.bible.com/zh-TW/bible/40/PSA.108.CNV",
+          "繁體經文"
+        ],
+        [
+          "Open Scriptures Hebrew Bible｜WLC 詩 108，詩句及詞形",
+          "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml",
+          "原文底本"
+        ],
+        [
+          "Bruce K. Waltke｜The Gospel Coalition Bible Commentary，Psalms 107–150，詩 108，詩 57 與 60 的祈求如何相接",
+          "https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/",
+          "福音派註釋"
+        ],
+        [
+          "A. F. Kirkpatrick｜Cambridge Bible for Schools and Colleges，Psalm 108，引言及第 1、5–13 節，新詩的處境與取材",
+          "https://biblehub.com/commentaries/cambridge/psalms/108.htm",
+          "研經註釋"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，כבוד，榮耀（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/3519.htm",
+          "原文詞典"
+        ],
+        [
+          "Brown、Driver、Briggs｜Hebrew and English Lexicon，עור，醒起、喚醒（頁內 Brown-Driver-Briggs 條目）",
+          "https://biblehub.com/hebrew/5782.htm",
+          "原文詞典"
+        ],
+        [
+          "和合本修訂版・神版｜詩 57:1、7–11",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.57.RCUV",
+          "經文對讀"
+        ],
+        [
+          "和合本修訂版・神版｜詩 60:1–12",
+          "https://www.bible.com/zh-TW/bible/2625/PSA.60.RCUV",
+          "經文對讀"
+        ],
+        [
+          "The Metropolitan Museum of Art｜Harp，25.3.306a, b，年代、材質、照片及來源",
+          "https://www.metmuseum.org/art/collection/search/555866",
+          "館藏原頁"
+        ],
+        [
+          "The Met Collection API｜Object 555866，公有領域記錄與影像網址",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/555866",
+          "圖像資料"
+        ],
+        [
+          "The Met｜Open Access，公有領域圖像採 CC0",
+          "https://www.metmuseum.org/hubs/open-access",
+          "圖片授權"
+        ]
+      ],
+      "compareGroups": [
+        {
+          "ref": "108:1",
+          "question": "我用甚麼唱歌？",
+          "phrases": [
+            "我的**靈**要唱詩歌頌",
+            "我**口**要唱詩歌頌",
+            "我要用我的**靈**歌唱和頌讚"
+          ],
+          "explanation": "和修用發聲的「口」，標準譯本、新譯本用人的內在生命「靈」。三譯的註都讓讀者看見「榮耀」這個較難懂的讀法。新譯本還列出「肝」，是理解這個詞的另一條路。[1][2][3][4][7]"
+        },
+        {
+          "ref": "108:6",
+          "question": "這次求神答應誰？",
+          "phrases": [
+            "求你回應**我**",
+            "求你應允**我**",
+            "應允**我們**"
+          ],
+          "explanation": "新譯本把這句讀成群體的請求。和修和標準譯本保留這裏的單數，讓我們聽見一個人為眾人求告，到了第 11 節，他自己也在「我們」中間。[1][2][3][4]"
+        }
+      ],
+      "passage": "詩篇 108",
+      "focus": [
+        "108:1",
+        "108:6"
+      ],
+      "images": [
+        [
+          "psalms-1063-555866.jpg",
+          "弧形木製豎琴放在深色背景上，左下的琴身中空，右側琴頸彎向上方。",
+          "豎琴｜埃及，約主前 1580–1295 年，木",
+          "The Met · 25.3.306a, b · Rogers Fund, 1925 · CC0",
+          "https://www.metmuseum.org/art/collection/search/555866",
+          "今天它靜靜躺着，若聽見「醒來」，你會想像甚麼聲音？這件埃及樂器只讓我們想像詩人對樂器說話的情景，不能用來確定以色列琴瑟的形制。[11][12][13]"
+        ]
+      ],
+      "devotionalLength": 255,
+      "themes": [
+        "大衛",
+        "讚美",
+        "求援"
+      ],
+      "history": [
+        "古代地名與軍隊"
+      ],
+      "arguments": [
+        "清晨、神諭、軍隊"
+      ],
+      "connections": [
+        "詩 57",
+        "60"
+      ],
+      "debates": [
+        "榮耀的轉喻及新詩處境"
+      ],
+      "applications": [
+        "記念缺席者"
+      ],
+      "studyFocus": "舊歌結尾成為請求的開頭。",
+      "meditation": "堅定怎樣容下疑問。",
+      "faith": "不用古代軍歌許可今日敵意。",
+      "range": "108"
     }
   },
   "canonical": {

@@ -9,7 +9,7 @@ ctx.packs=paths.map(([file])=>JSON.parse(fs.readFileSync('docs/'+file,'utf8')))
 for(const file of paths[37])assert(fs.statSync('docs/'+file).size>0,file)
 vm.runInContext(`
 data=packs.flat();loaded=true
-const c=zionPsalms,rows=packs[37],ids=[10854,10855,10856,10857,10858,10859,10860,30861,10863,10967,10968,30969,10971,10972,10973,10974,10975,31027,11029,31030,11032,31033,31035]
+const c=zionPsalms,rows=packs[37],ids=[10854,10855,10856,10857,10858,10859,10860,30861,10863,10967,10968,30969,10971,10972,10973,10974,10975,31027,11029,31030,11032,31033,31035,11062,11063,11064,11065,11066,11067,11068,11069,11070,11071]
 assert.equal(c.pack,37)
 assert.equal(c.name,'詩篇')
 assert.equal(bookFiles[c.pack][0],'study/psalms6.json')
