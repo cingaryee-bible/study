@@ -661,6 +661,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ listenpaw:{name:"從困苦人的心願到眾使者的歌聲",ids:[11096,11097,11098,11099,11100,11101,11102,11103,11104,11105,11106,11107]},
  opencat:{name:"誰接待誰，從百夫長到路上的村莊",ids:[11090,11091,11092,11093,11094,11095]},
  waxcat:{name:"路加的序言與兩個孩子",ids:[11077,11078,11079,11080,11081,11082]},
  unrollcat:{name:"五篇兩約之間歷史專題",ids:[11072,11073,11074,11075,11076]},
@@ -2201,7 +2202,10 @@ registerStudyExtras([
 ])
 exhibits.psTally=["psalms-1066-544319.jpg","書寫板｜埃及中王國，約主前 1981–1802 年。留意深色字行中間的紅筆。在板上寫字的人可以記下一點一滴，詩人卻把甚麼交給神記下來？這是木板上塗灰泥的書寫實物，並非經文中的冊子。","The Met · 28.9.4 · Gift of Edward S. Harkness, 1928 · CC0","https://www.metmuseum.org/art/collection/search/544319"]
 registerStudyExtras([["tearpouch","盛淚的皮袋",[11100],"psTally","詩篇 56:8–9","PSA/56","眼淚要放在誰的袋裏？","一節裏有皮袋，又有冊子。試讀出每件東西前面的「你」和「我」，兩件都屬於誰？","聽聽 נֹדִי（nōḏî，我的流離）和 בְנֹאדֶךָ（ḇənōʾḏeḵā，在你的皮袋裏）。兩個詞讀起來很近，意思卻不同。流離的人要走多少路，連他自己也未必數得清。他把眼淚放進禱告裏，求神替他收起來。讀到最後，袋子旁邊還多了一本冊子。這幅圖畫無須假定古人有用小瓶盛淚的風俗。","把第 8 節的疑問讀到第 9 節。詩人說自己知道一件事。那句話裏，「神」和「我」又怎樣連在一起？","皮袋取自詩 56:8。袋口、肩帶、縫線、藍色水滴是插畫想像。書寫板供比較記錄的方式，不能用來還原皮袋。",[["中文標準譯本 · 詩 56","https://www.bible.com/zh-TW/bible/312/PSA.56.CSBT"],["和合本修訂版・神版 · 詩 56","https://www.bible.com/zh-TW/bible/2625/PSA.56.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 詩 56","https://www.bible.com/zh-TW/bible/40/PSA.56.CNV"],["希伯來文與詞形 · 詩 56:8","https://biblehub.com/interlinear/psalms/56-8.htm"],["BDB · נֹאד，皮袋","https://biblehub.com/hebrew/4997.htm"],["A. F. Kirkpatrick · 詩 56:8 皮袋與冊子","https://biblehub.com/commentaries/cambridge/psalms/56.htm"],["The Met · 28.9.4","https://www.metmuseum.org/art/collection/search/544319"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]])
-const postReadingKinds=new Set(['tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.listenpaw="黑白貓披着鵝黃色披風，膝上有卷軸，抬起一隻前掌靠近耳朵。"
+exhibits.psEar=["isaiah-assyrian-profile.jpg","男子側面浮雕｜新亞述，約主前 721–705 年。沿着眼角往後看，找出雕刻者留下的耳廓。看得見耳朵，就能知道他在聽誰嗎？這是觀察人物造型的例子，並非詩中的使者。","The Met · 1980.324.1 · Gift of Louise Crane, 1980 · CC0","https://www.metmuseum.org/art/collection/search/326646"]
+registerStudyExtras([["listenpaw","側耳旅伴",[11096,11107],"psEar","詩篇 10:16–18","PSA/10","兩幅王權圖畫裏，誰在聽？","詩 10:16 和 103:19 都講到上主作王。各讀下去一節，試把聽的人和發出聲音的人連起來。","第一次，困苦的人連心裏的願望也有人聽。詩人向王說 שָׁמַעְתָּ（šāmaʿtā），祢已聽見。第二次，用上同一個動詞的另一個形式 לִשְׁמֹעַ（lišmōaʿ），這回聽從命令的是大有能力的使者。《中文標準譯本》在詩 103:20 的旁註保留了「話語的聲音」。一邊是王肯聽微小的人，一邊是大有能力的也要聽王的話。","再找詩 10:18 的孤兒，然後回到詩 103:6。聽見心願的王，要為甚麼人做甚麼事？","抬起的前掌把視線帶到耳朵，膝上的卷軸提醒我們再讀一句。貓咪、服飾和卷軸都是想像，沒有把雕像中的人畫成天使。",[["中文標準譯本 · 詩 10","https://www.bible.com/zh-TW/bible/312/PSA.10.CSBT"],["和合本修訂版・神版 · 詩 10","https://www.bible.com/zh-TW/bible/2625/PSA.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 詩 10","https://www.bible.com/zh-TW/bible/40/PSA.10.CNV"],["中文標準譯本 · 詩 103","https://www.bible.com/zh-TW/bible/312/PSA.103.CSBT"],["和合本修訂版・神版 · 詩 103","https://www.bible.com/zh-TW/bible/2625/PSA.103.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 詩 103","https://www.bible.com/zh-TW/bible/40/PSA.103.CNV"],["詩 10:17 · 希伯來文詞形","https://biblehub.com/interlinear/psalms/10-17.htm"],["詩 103:20 · 希伯來文詞形","https://biblehub.com/interlinear/psalms/103-20.htm"],["A. F. Kirkpatrick · 詩 103:19–22","https://biblehub.com/commentaries/cambridge/psalms/103.htm"],["The Met · 1980.324.1","https://www.metmuseum.org/art/collection/search/326646"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]])
+const postReadingKinds=new Set(['listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2258,6 +2262,7 @@ function knowledge(i,j=0,present=modal){
  const left=missing(r)
  const museum=exhibits[key].length>2?figure([path,label,label,exhibits[key][2],exhibits[key][3],'']):figure([file,label,label,'The Met · 公有領域 · 查看館藏及出處',obj,''])
  const parallels={
+  listenpaw:["詩篇 103:19–22","PSA/103"],
   crown:['列王紀上 11:5','1KI/11'],
   ark:['出埃及記 40:20–21','EXO/40'],shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
   oilcat:['列王紀下 8:1–6','2KI/8'],pledgecoat:['出埃及記 22:26–27','EXO/22'],figcat:['阿摩司書 7:14–15','AMO/7'],
@@ -2366,6 +2371,7 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
+ if(companionUnits.listenpaw.ids.includes(l.id)&&got(companionIds.listenpaw))return companionIds.listenpaw
  if(l.book==='耶利米書'&&got(companionIds.seasoncat))return companionIds.seasoncat
  if(l.book==='但以理書'&&got(companionIds.windowcat))return companionIds.windowcat
  if(l.book==='以西結書'&&got(companionIds.watchcat))return companionIds.watchcat
