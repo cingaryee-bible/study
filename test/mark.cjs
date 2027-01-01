@@ -6,7 +6,7 @@ const ctx=vm.createContext({document:node,window:node,location,history:{pushStat
  localStorage:{getItem(){return '{"positions":{"1":550,"10029":2000}}'},setItem(k,v){this.raw=v}},
  innerHeight:800,scrollY:1000,scrollTo(x,y){ctx.scrollY=y},requestAnimationFrame:fn=>fn(),
  sessionStorage:{getItem(){return JSON.stringify({hash:location.hash,y:890,open:[2]})},removeItem(){}},
- console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
+ console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum','chronicles2','zephaniah','habakkuk','jeremiah','psalms6','lamentations','obadiah','ezekiel','daniel','ezra','haggai','zechariah','esther','nehemiah','joel','malachi','between','luke'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
@@ -106,7 +106,7 @@ console.log('PASS: 11 James studies, 108 verses, 3 translations, inline referenc
 location.hash='#psalms';routing(true)
 assert.equal(lib,5)
 const psIndex=psalmLibrary(),psAll=all.filter(l=>l.book==='詩篇')
-assert.equal(psalmItems.length,59);assert.equal(psAll.length,125)
+assert.equal(psalmItems.length,59+src.filter(l=>l.studyFile==="psalms6").length);assert.equal(psAll.length,125)
 assert.equal(psalmItems.slice(0,8).flatMap(l=>l.refs).reduce((n,[,,a,b])=>n+b-a+1,0),109)
 assert(validBook(src.filter(isPsalmStudy).slice(0,8),3))
 assert(!validBook(src.filter(isPsalmStudy).slice(0,8).reverse(),3))
@@ -114,7 +114,7 @@ assert(psAll.every(l=>psIndex.includes('read:'+l.id+'"')))
 assert(deep(all[174]));assert.equal(lesson(all[174].id).day,175)
 assert(all.slice(0,365).every(d=>deep(d)&&lesson(d.id).sources.length>0))
 assert(all.slice(0,744).every(deep))
-assert.equal(all.filter(deep).length,744+src.filter(l=>l.day>=766&&l.day<=779).length)
+assert.equal(all.filter(deep).length,744+src.filter(l=>l.day>=766&&l.day<=779).length+src.filter(l=>l.book==="以賽亞書").length+src.filter(l=>l.book==="彌迦書").length+src.filter(l=>l.book==="那鴻書").length+src.filter(l=>l.book==="歷代志下").length+src.filter(l=>l.book==="西番雅書").length+src.filter(l=>l.book==="哈巴谷書").length+src.filter(l=>l.studyFile==="jeremiah").length+src.filter(l=>l.studyFile==="psalms6").length+src.filter(l=>l.studyFile==="lamentations").length+src.filter(l=>l.studyFile==="obadiah").length+src.filter(l=>l.studyFile==="ezekiel").length+src.filter(l=>l.studyFile==="daniel").length+src.filter(l=>l.studyFile==="ezra").length+src.filter(l=>l.studyFile==="haggai").length+src.filter(l=>l.studyFile==="zechariah").length+src.filter(l=>l.studyFile==="esther").length+src.filter(l=>l.studyFile==="nehemiah").length+src.filter(l=>l.studyFile==="joel").length+src.filter(l=>l.studyFile==="malachi").length+src.filter(l=>l.studyFile==="between").length+src.filter(l=>l.studyFile==="luke").length)
 const finishedBefore=finishedBooks()
 for(const [i,d] of psalmItems.slice(1,8).entries()){
  const n=[1,2,8,19,29,33,104][i]
@@ -135,7 +135,7 @@ for(const [i,d] of psalmItems.slice(1,8).entries()){
    assert(html.includes(paras([g.explanation])),d.day+' '+g.ref+' 細讀譯文')
   }
  }
- for(const k of [grouped?'三譯本對讀 · 詩篇</summary>':'三譯本對讀 · 詩 '+n+':','lang="he" dir="rtl"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','詩篇選讀 · 七組目錄','整合靈修',l.image[0],'2625/PSA.'+n+'.','40/PSA.'+n+'.','312/PSA.'+n+'.',grouped?'關鍵用詞（節錄）':l.compareNote])assert(html.includes(k),d.day+' '+k)
+ for(const k of [grouped?'三譯本對讀 · 詩篇</summary>':'三譯本對讀 · 詩 '+n+':','lang="he" dir="rtl"','今日實踐','註釋與參考資料','延伸閱讀','寫在手帳','詩篇選讀 · 分組目錄','整合靈修',l.image[0],'2625/PSA.'+n+'.','40/PSA.'+n+'.','312/PSA.'+n+'.',grouped?'關鍵用詞（節錄）':l.compareNote])assert(html.includes(k),d.day+' '+k)
  assert(!urls.has(l.image[0]))
  urls.add(l.image[0])
  for(let j=1;j<=l.sources.length;j++)assert(html.includes('data-a="ref:'+j+'"'))

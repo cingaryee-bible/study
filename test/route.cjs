@@ -1,6 +1,6 @@
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict')
 const node={addEventListener(){},showModal(){},close(){},querySelector(){return this},querySelectorAll(){return []}}
-const ctx=vm.createContext({document:node,window:node,history:{},localStorage:{getItem(){return null},setItem(){}},console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
+const ctx=vm.createContext({reviewed:require('../CANONICAL_REVIEW_PROGRESS.json').fullTextRead.at(-1)[1],document:node,window:node,history:{},localStorage:{getItem(){return null},setItem(){}},console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum','chronicles2','zephaniah','habakkuk','jeremiah','psalms6','lamentations','obadiah','ezekiel','daniel','ezra','haggai','zechariah','esther','nehemiah','joel','malachi','between','luke'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
@@ -47,13 +47,17 @@ for(const [i,l] of all.entries()){
   if(label==='創世記 1:31–2:3'){
    checkPassage(html,'GEN/1','1:31',['312'],l.day)
    checkPassage(html,'GEN/2','2:1–3',['312'],l.day)
+  }else if(label==='以斯拉記 4:24–5:2'){
+   assert.equal(path,'EZR/4')
+   checkPassage(html,'EZR/4','4:24',['312'],l.day)
+   checkPassage(html,'EZR/5','5:1–2',['312'],l.day)
   }else checkPassage(html,path,label,['312'],l.day)
  }
  assert(!/回應詩歌|聽歌詞，回到經文|youtube|youtu[.]be|<iframe|id="player"/i.test(html),'music on day '+l.day)
  assert(!/undefined|NaN|\\[object Object\\]/.test(html),'render '+l.day)
  assert(html.includes('禱告')&&html.includes('完成今日研讀'))
  assert(html.includes('下一日')===(l.day<1460))
- if(l.day<=744||l.segment===50&&deep(l)){
+ if(l.day<=744||deep(l)){
   const full=lesson(l.id)
   // Figure references must work independently of the book or article layout.
   const caption=html.split('<figcaption>')[1]?.split('</figcaption>')[0]
@@ -61,7 +65,7 @@ for(const [i,l] of all.entries()){
    assert(full.sources[n-1],'caption source '+n+' Day '+l.day)
    assert(caption?.includes('data-a="ref:'+n+'"'),'caption button '+n+' Day '+l.day)
   }
-  if(l.day<=365){
+  if(l.day<=reviewed||l.book==='以賽亞書'||l.book==='彌迦書'||l.book==='那鴻書'||l.book==='歷代志下'||l.book==='西番雅書'||l.book==='哈巴谷書'){
    // More than one contrast may be marked in a row, e.g. the two names on Day 16.
    const groups=html.split('<div class="verse-group">').slice(1)
    assert.equal(groups.length,full.compareGroups.length,'comparison count Day '+l.day)
@@ -80,7 +84,11 @@ for(const [i,l] of all.entries()){
   const code=({'創世記':'GEN','馬可福音':'MRK','雅各書':'JAS','詩篇':'PSA'})[l.book]||volume(l).code
   const refs=full.compareRefs||[full.words[0][3].match(/[0-9]+:[0-9]+/)[0]]
   // Expectations come from the verse label, independently of the renderer and group.path.
-  const expectedChapter=ref=>ref.startsWith('賽 ')?'ISA/'+ref.slice(2).split(':')[0]:ref.startsWith('出 ')?'EXO/'+ref.slice(2).split(':')[0]:code+'/'+ref.split(':')[0]
+  const expectedChapter=ref=>ref.startsWith('王下 ')?'2KI/'+ref.slice(3).split(':')[0]:ref.startsWith('拉 ')?'EZR/'+ref.slice(2).split(':')[0]:ref.startsWith('徒 ')?'ACT/'+ref.slice(2).split(':')[0]:ref.startsWith('約 ')?'JHN/'+ref.slice(2).split(':')[0]:ref.startsWith('太 ')?'MAT/'+ref.slice(2).split(':')[0]:ref.startsWith('路 ')?'LUK/'+ref.slice(2).split(':')[0]:ref.startsWith('哀 ')?'LAM/'+ref.slice(2).split(':')[0]:ref.startsWith('賽 ')?'ISA/'+ref.slice(2).split(':')[0]:ref.startsWith('出 ')?'EXO/'+ref.slice(2).split(':')[0]:ref.startsWith('彌 ')?'MIC/'+ref.slice(2).split(':')[0]:ref.startsWith('鴻 ')?'NAM/'+ref.slice(2).split(':')[0]:ref.startsWith('代上 ')?'1CH/'+ref.slice(3).split(':')[0]:ref.startsWith('代下 ')?'2CH/'+ref.slice(3).split(':')[0]:ref.startsWith('番 ')?'ZEP/'+ref.slice(2).split(':')[0]:ref.startsWith('哈 ')?'HAB/'+ref.slice(2).split(':')[0]:code+'/'+ref.split(':')[0]
+  if(l.day===777){
+   for(const ref of ['王下 18:17','王下 18:20'])assert(full.compareGroups.some(g=>g.ref===ref&&g.path==='2KI/18'))
+   assert(!comp.includes('/ISA.18.'))
+  }
   if(l.day===155){
    assert(full.compareGroups.some(g=>g.ref==='出 13:19'&&g.path==='EXO/13'))
    assert(!comp.includes('/GEN.13.19.'))
@@ -99,6 +107,11 @@ for(const [i,l] of all.entries()){
     checkPassage(comp,'1CH/22','22:9',['312','2625'],l.day)
     checkPassage(comp,'1CH/22','22:8',['40'],l.day)
     assert(comp.includes('新譯本 22:8')&&!comp.includes('/40/1CH.22.9.CNV'))
+   }else if(l.day===905&&ref==='5:22'){
+    // YouVersion CNV presents Lam 5:21 and 5:22 together, starting at 5:21.
+    checkPassage(comp,'LAM/5','5:22',['312','2625'],l.day)
+    checkPassage(comp,'LAM/5','5:21–22',['40'],l.day)
+    assert(comp.includes('新譯本 5:21–22')&&!comp.includes('/40/LAM.5.22.CNV'))
    }else checkPassage(comp,expectedChapter(ref),ref,['312','2625','40'],l.day)
   }
   if(i&&deep(all[i-1])&&![155,175,553].includes(l.day))assert.notEqual(full.image[0],lesson(all[i-1].id).image[0],'repeat image '+l.day)

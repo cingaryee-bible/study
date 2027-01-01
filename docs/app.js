@@ -5,7 +5,7 @@ const {items,units,eras}=plan, books=eras.flatMap(e=>e.books),unit=u=>items.filt
 const all=route.days.map(d=>{
  const original=items.find(x=>x.id===d.gen)
  const s=route.segments[d.segment]
- const l={...d,id:d.id,title:d.title||s.title,revision:1,
+ const l={...d,id:d.id,title:d.title||s.title,revision:d.studyFile?d.revision:1,
    readings:d.refs.map(([name,path])=>[d.book+' '+name,path]),...original}
  if(original)Object.assign(original,{day:d.day,no:d.no,gen:d.gen,segment:d.segment,refs:d.refs})
  return l
@@ -13,8 +13,11 @@ const all=route.days.map(d=>{
 const markItems=all.filter(l=>l.book==='馬可福音')
 const jamesItems=all.filter(l=>l.book==='雅各書')
 const jamesDone=()=>jamesItems.filter(l=>done(l.id)).length
-const isPsalmStudy=l=>l?.book==='詩篇'&&(l.kind==='詩歌研讀'||l.kind==='書卷導論')
+const isPsalmStudy=l=>l?.book==='詩篇'&&(l.kind==='詩歌研讀'||l.kind==='書卷導論'||l.studyFile==='psalms6')
 const psalmItems=all.filter(isPsalmStudy)
+// Keep the seven earlier groups in their original packs, including saved downloads.
+const zionPsalms={slug:'psalms6',name:'詩篇',pack:37,staged:true,
+ schedule:all.filter(l=>l.book==='詩篇'&&[57,64,69,72].includes(l.segment)),items:psalmItems.slice(59)}
 const vols=[
  ['exodus','出埃及記','EXO','出',[8,10,12]],
  ['hebrews','希伯來書','HEB','來',[11,14]],
@@ -36,12 +39,39 @@ const vols=[
  ['kings2','列王紀下','2KI','王下',[45,50]],
  ['amos','阿摩司書','AMO','摩',[46]],
  ['hosea','何西阿書','HOS','何',[47]],
- ['jonah','約拿書','JON','拿',[48]]
-].map(([slug,name,code,abbr,steps],i)=>({slug,name,code,abbr,steps,lib:i+6,pack:i<6?i+5:i<11?i+7:i+8,items:all.filter(l=>steps.includes(l.segment))}))
-const volume=l=>vols.find(v=>v.name===l?.book&&v.steps.includes(l.segment))
+ ['jonah','約拿書','JON','拿',[48]],
+ ['isaiah','以賽亞書','ISA','賽',[49,52,63,65],true],
+ ['micah','彌迦書','MIC','彌',[51],true],
+ ['nahum','那鴻書','NAM','鴻',[51],true],
+ ['chronicles2','歷代志下','2CH','代下',[53,55],true],
+ ['zephaniah','西番雅書','ZEP','番',[54],true],
+ ['habakkuk','哈巴谷書','HAB','哈',[54],true],
+ ['jeremiah','耶利米書','JER','耶',[56,58],true],
+ ['lamentations','耶利米哀歌','LAM','哀',[59],true],
+ ['obadiah','俄巴底亞書','OBA','俄',[59],true],
+ ['ezekiel','以西結書','EZK','結',[60,62],true],
+ ['daniel','但以理書','DAN','但',[61],true],
+ ['ezra','以斯拉記','EZR','拉',[66],true],
+ ['haggai','哈該書','HAG','該',[66],true],
+ ['zechariah','撒迦利亞書','ZEC','亞',[67],true],
+ ['esther','以斯帖記','EST','斯',[68],true],
+ ['nehemiah','尼希米記','NEH','尼',[70],true],
+ ['joel','約珥書','JOL','珥',[71],true],
+ ['malachi','瑪拉基書','MAL','瑪',[71],true],
+ ['between','兩約之間','INT','兩約',[73],true],
+ ['luke','路加福音','LUK','路',[74,76,78],true]
+].map(([slug,name,code,abbr,steps,staged=false],i)=>{
+ // Psalm groups 7 and 8 own slots 29 and 37, respectively.
+ const pack=i<6?i+5:i<11?i+7:i<21?i+8:i<28?i+9:i+10
+ // Segments 51, 54 and 66 each contain two books with independent shelves and downloads.
+ const schedule=all.filter(l=>l.book===name&&steps.includes(l.segment))
+ const items=staged?schedule.filter(l=>l.studyFile===slug):schedule
+ return {slug,name,code,abbr,steps,lib:i+6,pack,items,schedule,staged}
+})
+const volume=l=>vols.find(v=>v.name===l?.book&&v.steps.includes(l.segment)&&(!v.staged||l.studyFile===v.slug))
 const volProgress=v=>v.items.filter(l=>done(l.id)).length+' / '+v.items.length
 const volLinks=()=>vols.map(v=>btn(v.slug,v.name+' · '+volProgress(v)+' 篇　›','btn wide top')).join('')
-const newPins=Array(vols.length+5).fill(false)
+const newPins=Array(vols.length+6).fill(false)
 const psalmDone=()=>psalmItems.filter(l=>done(l.id)).length
 const studyNumber=l=>isPsalmStudy(l)?'選讀第 '+l.no+' 日':'第 '+l.no+(l.gen?' 段':' 篇')
 const deep=l=>!!(volume(l)||isPsalmStudy(l)||l?.gen||l?.book==='馬可福音'||l?.book==='雅各書')
@@ -87,7 +117,7 @@ function fullRoute(){
  '<section class="soft atlas">'+row('<h2>'+yearLabels[i]+'</h2>','<b>'+read+' / 365</b>')+
  txt('Day '+(from+1)+'–'+(from+365)+'　·　全程 1,460 日，66 卷')+
  '<div class="bar"><div style="width:'+100*read/365+'%"></div></div>'+
- txt('每卷首次出現時，先用一日讀導論，再按日程讀專題和經文。Day 1–744 及 Day 766–779 提供完整研讀。其餘日子可讀簡明導論、分段經文及默想提示。','muted gap')+
+ txt('每卷首次出現時，先用一日讀導論，再按日程讀專題和經文。已有 '+all.filter(deep).length+' 日提供完整研讀。其餘日子可讀簡明導論、分段經文及默想提示。','muted gap')+
  '<form id="jump" class="row"><label for="dayNumber">Day</label><input id="dayNumber" type="number" min="1" max="1460" required inputmode="numeric" placeholder="1–1460"><button type="submit" class="btn">前往</button></form></section>'+
  route.segments.map((s,j)=>{
   const start=Math.max(from+1,s.start),end=Math.min(from+365,s.end)
@@ -268,7 +298,7 @@ function home(){
  <div class="spread catch">${late.length?btn('late','尚有 '+late.length+' 篇待補讀　›'):start?btn('date:'+today,due?'今日安排 · '+due.name:'查看今日'):'<span class="muted">自由進度</span>'}${btn('schedule',start?'重設日期　›':'自訂讀經日程　›')}</div>
  <section class="paper cal">${row('<h2>'+icon('cal')+(+today.slice(5,7))+' 月讀經日曆</h2>',btn('calendar:'+today.slice(0,7),'查看月曆　›','sm'))}<div class="week">${Array.from({length:7},(_,i)=>cell(shift(today,i-weekday),true)).join('')}</div></section>
  <section class="progress">${row('<h2>'+icon('paw')+'我的進度</h2>',btn('progress',(volume(l)?l.book+'　'+volProgress(volume(l)):isPsalmStudy(l)?'詩篇選讀　'+psalmDone()+' / '+psalmItems.length:l.book==='雅各書'?'雅各書　'+jamesDone()+' / 11':l.book==='馬可福音'?'馬可福音　'+markDone()+' / 41':l.gen?'創世記　'+count()+' / '+items.length:l.book+'　'+all.filter(x=>x.book===l.book&&done(x.id)).length+' / '+all.filter(x=>x.book===l.book).length),'muted'))}<div class="bar"><div style="width:${100*totalDone()/all.length}%"></div></div><div class="center">${btn('progress','全程 '+totalDone()+' / 1,460 日　 ·　 已讀完 '+finishedBooks()+' 卷','muted')}</div></section>
- <div class="shelf-links">${btn('bible',icon('books')+'創世記 · 95 段','btn')}${btn('mark',icon('books')+'馬可福音 · 41 篇','btn')}${btn('psalms',icon('books')+'詩篇選讀 · 59 篇','btn')}${btn('james',icon('books')+'雅各書 · 11 篇','btn')}${vols.map(v=>btn(v.slug,icon('books')+v.name+' · '+v.items.length+' 篇','btn')).join('')}${btn('route:0',icon('books')+'四年全程','btn')}</div><p class="small top">可選用 Google Drive 同步進度及筆記 · <a href="privacy.html">私隱說明</a></p>`
+ <div class="shelf-links">${btn('bible',icon('books')+'創世記 · 95 段','btn')}${btn('mark',icon('books')+'馬可福音 · 41 篇','btn')}${btn('psalms',icon('books')+'詩篇選讀 · '+psalmItems.length+' 篇','btn')}${btn('james',icon('books')+'雅各書 · 11 篇','btn')}${vols.map(v=>btn(v.slug,icon('books')+v.name+' · '+v.items.length+' 篇','btn')).join('')}${btn('route:0',icon('books')+'四年全程','btn')}</div><p class="small top">可選用 Google Drive 同步進度及筆記 · <a href="privacy.html">私隱說明</a></p>`
 }
 function schedule(){
  let next=pending()
@@ -328,16 +358,20 @@ function studyLibrary(list,groups,abbr,chapters,pinned){
 function psalmLibrary(){
  const current=isPsalmStudy(focus())?focus():psalmItems.find(l=>!done(l.id))||psalmItems[0]
  const later=route.segments.map((s,i)=>[s,all.filter(l=>l.book==='詩篇'&&l.segment===i&&!isPsalmStudy(l))]).filter(([,ls])=>ls.length)
- return `<div class="soft stack"><div class="spread"><div><h2>詩篇選讀</h2><p class="muted">Day 73–80、175–181、288–293、327–332、466–476、523–533、666–675 · 已完成 ${psalmDone()} / 59 篇</p></div>${btn('offline',psalmPinned||newPins[0]||newPins[8]||newPins[14]||newPins[25]?'離線管理':'下載選讀','btn')}</div>
+ return `<div class="soft stack"><div class="spread"><div><h2>詩篇選讀</h2><p class="muted">Day 73–80、175–181、288–293、327–332、466–476、523–533、666–675、868–${Math.min(876,psalmItems.at(-1).day)}${psalmItems.length>68?'、979–'+Math.min(986,psalmItems.at(-1).day):''}${psalmItems.length>76?'、1033–'+Math.min(1038,psalmItems.at(-1).day):''}${psalmItems.length>82?'、1062–'+psalmItems.at(-1).day:''} · 已完成 ${psalmDone()} / ${psalmItems.length} 篇</p></div>${btn('offline',psalmPinned||newPins[0]||newPins[8]||newPins[14]||newPins[25]||newPins[33]?'離線管理':'下載選讀','btn')}</div>
  <div class="bar"><div style="width:${100*psalmDone()/psalmItems.length}%"></div></div>
  ${btn('read:'+current.id,current.name+'　'+current.title+'　›','mark-start')}</div>
- <h3 class="mark-part">受造世界怎樣讚美？</h3>
+ <h3 class="mark-part">從有福的人到受造世界的讚美</h3>
  <div class="paper unit psalm-list">${psalmItems.slice(0,8).map(entry).join('')}</div><h3 class="mark-part">後代怎樣記述出埃及？</h3><div class="paper unit psalm-list">${psalmItems.slice(8,15).map(entry).join('')}</div>
  <h3 class="mark-part">曠野的禱告 · 詩篇 90–96</h3><div class="paper unit psalm-list">${psalmItems.slice(15,21).map(entry).join('')}</div>
  <h3 class="mark-part">把律法讀成禱告 · 詩篇 119</h3><div class="paper unit psalm-list">${psalmItems.slice(21,27).map(entry).join('')}</div>
  <h3 class="mark-part">在敵人面前向誰呼求？ · 詩篇 3–7、11–18</h3><div class="paper unit psalm-list">${psalmItems.slice(27,38).map(entry).join('')}</div>
  <h3 class="mark-part">受膏、悔罪與尋求庇護 · 詩篇 20–28、30–32、51</h3><div class="paper unit psalm-list">${psalmItems.slice(38,49).map(entry).join('')}</div>
- <h3 class="mark-part">義人受苦的禱告 · 詩篇 34–43、49、73</h3><div class="paper unit psalm-list">${psalmItems.slice(49).map(entry).join('')}</div>
+ <h3 class="mark-part">義人受苦的禱告 · 詩篇 34–43、49、73</h3><div class="paper unit psalm-list">${psalmItems.slice(49,59).map(entry).join('')}</div>
+ <h3 class="mark-part">聖城危急時的群體祈禱 · 詩篇 44–48、50、74–76、79–80</h3><div class="paper unit psalm-list">${psalmItems.slice(59,68).map(entry).join('')}</div>
+ ${psalmItems.length>68?`<h3 class="mark-part">從節期的呼聲到普世的歡呼 · 詩篇 81–89、97–100</h3><div class="paper unit psalm-list">${psalmItems.slice(68,76).map(entry).join('')}</div>`:''}
+ ${psalmItems.length>76?`<h3 class="mark-part">從遠方到殿中 · 詩篇 120–134</h3><div class="paper unit psalm-list">${psalmItems.slice(76,82).map(entry).join('')}</div>`:''}
+ ${psalmItems.length>82?`<h3 class="mark-part">從曠野到城門 · 詩篇 107–113、115–118</h3><div class="paper unit psalm-list">${psalmItems.slice(82).map(entry).join('')}</div>`:''}
  <h3 class="mark-part">四年計劃中的其他詩篇</h3>
  <p class="muted">以下日子提供經文分段、閱讀提示和手帳。</p>`+
  later.map(([s,ls])=>'<details class="paper unit segment"><summary><span class="stretch"><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small>'+s.title+'</span><small>'+ls.filter(l=>done(l.id)).length+' / '+ls.length+'</small></summary>'+ls.map(entry).join('')+'</details>').join('')
@@ -345,13 +379,14 @@ function psalmLibrary(){
 function volumeLibrary(v){
  const current=v.items.includes(focus())?focus():v.items.find(l=>!done(l.id))||v.items[0]
  const later=all.filter(l=>l.book===v.name&&!deep(l))
- return `<div class="soft stack"><div class="spread"><div><h2>${v.name}</h2><p class="muted">全卷 · 已完成 ${volProgress(v)} 篇</p></div>${btn('offline',newPins[v.pack-4]||v.code==='LEV'&&newPins[7]?'離線管理':'下載研讀','btn')}</div>
+ return `<div class="soft stack"><div class="spread"><div><h2>${v.name}</h2><p class="muted">${later.length?'已備深度研讀':v.slug==='between'?'五篇專題':'全卷'} · 已完成 ${volProgress(v)} 篇</p></div>${btn('offline',newPins[v.pack-4]||v.code==='LEV'&&newPins[7]?'離線管理':'下載研讀','btn')}</div>
  <div class="bar"><div style="width:${100*v.items.filter(l=>done(l.id)).length/v.items.length}%"></div></div>
  ${btn('read:'+current.id,'Day '+current.day+' · '+current.title+'　›','mark-start')}</div>`+
- v.steps.map((k,i)=>{
-  const s=route.segments[k]
+ v.steps.filter(k=>v.items.some(l=>l.segment===k)).map((k,i)=>{
+  const s=route.segments[k],part=v.schedule.filter(l=>l.segment===k)
+  const label=part.length===s.end-s.start+1?s.label:v.name
   const bridge=i?route.segments.slice(v.steps[i-1]+1,k).map(g=>btn('read:'+all[g.start-1].id,'穿插研讀 · Day '+g.start+'–'+g.end+'　'+g.label+'　›','wide top muted')).join(''):''
-  return bridge+'<h3 class="mark-part">'+s.title+'</h3><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small><div class="paper unit psalm-list gap">'+v.items.filter(l=>l.segment===k).map(entry).join('')+'</div>'
+  return bridge+'<h3 class="mark-part">'+s.title+'</h3><small>Day '+part[0].day+'–'+part.at(-1).day+' · '+label+'</small><div class="paper unit psalm-list gap">'+v.items.filter(l=>l.segment===k).map(entry).join('')+'</div>'
  }).join('')+(later.length?'<details class="paper unit segment top"><summary>其他經文分段與手帳</summary>'+later.map(entry).join('')+'</details>':'')
 }
 function library(){
@@ -360,7 +395,11 @@ function library(){
 }
 function booklist(){return eras.map((e,i)=>`<details class="unit paper" ${!i?'open':''}><summary>${pad(i+1)}　${e.title}</summary><p class="muted">${e.focus}</p><div class="row wrap gap">${e.books.map(b=>btn('book:'+books.indexOf(b),b.name,'pill')).join('')}</div></details>`).join('')}
 
-const lesson=n=>deep(by(n))?data.find(l=>l.id===+n):by(n)
+// The initial hash check also receives the old IDs of combined readings.
+const lesson=n=>{
+ const d=by(n)
+ return deep(d)?data.find(l=>l.id===d.id):d
+}
 // Reading labels carry the exact verses. Keep full chapters in YouVersion's chapter reader.
 const chapterEnds=new Map(route.days.flatMap(d=>d.refs.map(([,path,,,last])=>[path,last])))
 function scripture([name,path],id='312',ref=name){
@@ -418,6 +457,17 @@ function figure([file,alt,type,credit,url,prompt,cc],cite=false){
  return `<figure><button type="button" class="figure-open" data-a="view-image" aria-haspopup="dialog" aria-label="查看大圖：${esc(alt)}"><img decoding="async" referrerpolicy="no-referrer" src="${src}" width="540" height="320" alt="${esc(alt)}"></button><figcaption><b>${esc(type)}</b>${cite?paras([prompt]):txt(esc(prompt),'')}${link(url,esc(credit))}${cc?link(cc,'授權條款'):''}</figcaption></figure>`
 }
 function source([s,url,category,pg]){
+ // Resolve retired or unreliable links here so previously pinned articles benefit too.
+ if(url=='https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27'){
+  url='https://artsandculture.google.com/asset/stone-panels-from-the-south-west-palace-of-sennacherib-room-36-nos-8-10/rAGIgnhEtgM5NA'
+  s='大英博物館｜西拿基立西南宮第 36 室第 8–10 幅浮雕，拉吉之役、戰利品與離城的居民（Google Arts & Culture）'
+ }
+ if(url.split('#')[0]=='https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/3532/SeanCookPhDThesis.pdf'){
+  url='https://research-repository.st-andrews.ac.uk/handle/10023/3532'
+  s+='（從大學典藏頁開啟 SeanCookPhDThesis.pdf）'
+ }
+ if(url=='https://oracc.museum.upenn.edu/rinap/downloads/Grayson_Novotny_RINAP_3_2.pdf#page=38')url='https://epub.ub.uni-muenchen.de/31824/1/Grayson_Novotny_RINAP_3_2.pdf#page=38'
+
  let type=category||(/biblehub/.test(url)?'原文工具':/metmuseum|britishmuseum|art\.|museum/.test(url)?'館藏資料':/usccb|hkbs|bible.org|biblegateway/.test(url)?'經文及註釋':/map/.test(url)?'地圖':/thetorah/.test(url)?'研究文章':'參考資料')
  return '<small>'+esc(type)+(pg?' · '+esc(pg):'')+'</small>'+link(url,esc(s)+' ↗')
 }
@@ -468,7 +518,7 @@ function translationComparison(l,vbook){
     '<h4>細讀譯文</h4>'+paras([explanation])+'</div>'
   })
   return '<details class="compare grouped" open><summary>三譯本對讀 · '+esc(l.compareHeading||l.book)+'</summary>'+
-   txt('按譯本名稱可閱讀所列經節。')+groups.join('')+(l.compareCitations?paras([l.compareCitations]):'')+'</details>'
+   txt(l.day>=731&&l.day<=1095?'按譯本名稱可閱讀所列經節。預計時間包括讀經、研讀和簡短回應。逐項對讀和延伸研究可以另留時間。':'按譯本名稱可閱讀所列經節。')+groups.join('')+(l.compareCitations?paras([l.compareCitations]):'')+'</details>'
  }
  const refs=l.compareRefs||[l.words[0][3].match(/\d+:\d+/)[0]]
  const links=refs.map(ref=>{
@@ -526,14 +576,15 @@ function article(){
   out+=section('延伸研究 · 成書與三譯本對讀','<h3>'+esc(heading)+'</h3>'+paras(notes)+translationComparison(l,vbook),'research','books',false)
   if(l.readings.length>1)out+=section('日後重溫的經文',l.readings.map((r,i)=>i?passage(r,i):'').join(''),'','',false)
  }
- out+=section('延伸閱讀',scripture(l.further)+paras([l.further[2]]),'','',!guided)+section('註釋與參考資料','<ol class="ref">'+l.sources.map(s=>'<li>'+source(s)+'</li>').join('')+'</ol>','','',!guided)
+ out+=section('延伸閱讀',scripture(l.further)+paras([l.further[2]]),'','',!guided)+section('註釋與參考資料','<ol class="ref">'+l.sources.map(s=>'<li>'+source(s)+'</li>').join('')+'</ol>','','',!guided&&!(l.day>=731&&l.day<=1095))
  if(!intro)out+=introLink(l,'重溫'+l.book+'導論')
  if(isPs){
   if(l.day===80&&l.recap)out+=section('回到詩篇第一篇，接着讀馬可福音',entry(psalmItems[1])+entry(all[l.day]))
-  out+=btn('psalms','詩篇選讀 · 七組目錄　›','wide gap')
+  out+=btn('psalms','詩篇選讀 · 分組目錄　›','wide gap')
  }
  if(vbook){
   if(g&&vbook.code==='EXO')out+=section('從創世記到出埃及記',entry(by(95))+entry(all[156]))
+  if(l.day===1095)out+=section('回望第三年',txt('選一段重讀，留意誰在看，誰在聽，誰還在等候。')+entry(all[730])+entry(all[742])+entry(all[899])+entry(all[963])+entry(all[999])+entry(all[1076])+btn('edit:'+l.id,'寫下第三年回顧','btn wide top'),'','',false)
   if(l.day===730)out+=section('回望第二年',entry(all[365])+entry(all[551])+entry(all[646])+btn('gift:'+legId(51),'查看第二年紀念章　›','wide gap'))
   if(l.day===365)out+=section('回望第一年',txt('翻開手帳，挑一條線索，記下一個今年才留意到的細節。下面的篇章可以留待日後重溫。')+
    section('一頓飯，誰預備給誰？',txt('創世記說上帝把食物賜給誰？馬可怎樣寫耶穌和門徒分餅？雅各又向誰追問一句平安的用處？')+entry(all[6])+entry(all[41])+entry(all[123]),'','',false)+
@@ -570,7 +621,7 @@ const finishedBooks=()=>canon.filter(b=>mainReadings[b].length&&mainReadings[b].
 function progress(){
  let part=0,gen=0,mrk=0,jas=0,ps=0
  for(let l of all.filter(x=>done(x.id)))for(let [,,a,b,c] of l.refs){part+=(b-a+1)/c;if(l.gen)gen+=(b-a+1)/c;if(l.book==='馬可福音')mrk+=(b-a+1)/c;if(l.book==='雅各書')jas+=(b-a+1)/c;if(l.book==='詩篇')ps+=(b-a+1)/c}
- modal('我的進度',`${btn('bag','我的郵票與護照　'+albumCount()+' / 66 卷','btn wide gap')}<div class="soft stack top"><h2>創世記　${count()} / 95 段</h2><p>創世記經文　${(gen/50*100).toFixed(2)}%</p><h2>馬可福音　${markDone()} / 41 篇</h2><p>馬可福音經文　${(mrk/16*100).toFixed(2)}%</p><h2>詩篇選讀　${psalmDone()} / 59 篇</h2><p>全卷詩篇經文　${(ps/150*100).toFixed(2)}%</p><h2>雅各書　${jamesDone()} / 11 篇</h2><p>雅各書經文　${(jas/5*100).toFixed(2)}%</p>${vols.map(v=>'<h2>'+v.name+'　'+volProgress(v)+' 篇</h2>').join('')}<p>全程　${totalDone()} / 1,460 日</p><p>全本經文進度　${(part/1189*100).toFixed(3)}%</p></div>${txt('每章按已讀經節比例計算。導論、專題、整合及總結只計入篇數。','muted gap')}${btn('route:0','查看四年全程','primary wide')}`)
+ modal('我的進度',`${btn('bag','我的郵票與護照　'+albumCount()+' / 66 卷','btn wide gap')}<div class="soft stack top"><h2>創世記　${count()} / 95 段</h2><p>創世記經文　${(gen/50*100).toFixed(2)}%</p><h2>馬可福音　${markDone()} / 41 篇</h2><p>馬可福音經文　${(mrk/16*100).toFixed(2)}%</p><h2>詩篇選讀　${psalmDone()} / ${psalmItems.length} 篇</h2><p>全卷詩篇經文　${(ps/150*100).toFixed(2)}%</p><h2>雅各書　${jamesDone()} / 11 篇</h2><p>雅各書經文　${(jas/5*100).toFixed(2)}%</p>${vols.map(v=>'<h2>'+v.name+'　'+volProgress(v)+' 篇</h2>').join('')}<p>全程　${totalDone()} / 1,460 日</p><p>全本經文進度　${(part/1189*100).toFixed(3)}%</p></div>${txt('每章按已讀經節比例計算。導論、專題、整合及總結只計入篇數。','muted gap')}${btn('route:0','查看四年全程','primary wide')}`)
 }
 const hasNote=n=>state.notes[n]?.lines.some(s=>s.trim())
 function journal(){
@@ -603,6 +654,56 @@ function download(filename,s,type='text/plain'){
 function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id)).map(l=>'Day '+l.day+'　'+l.name+'　'+l.title+'\n\n'+noteText(l.id)).join('\n\n──────────\n\n')}
 
 // Unlock rules are independent of reading order and earlier chapters.
+// Companions mark a reading unit. Store stable lesson IDs, never day numbers.
+// The much shorter field-note lists are still used for links and museum notes.
+const companionUnits={
+ opencat:{name:"誰接待誰，從百夫長到路上的村莊",ids:[11090,11091,11092,11093,11094,11095]},
+ waxcat:{name:"路加的序言與兩個孩子",ids:[11077,11078,11079,11080,11081,11082]},
+ unrollcat:{name:"五篇兩約之間歷史專題",ids:[11072,11073,11074,11075,11076]},
+ cupcat:{name:"從呼求到大會中感謝",ids:[11062,11063,11064,11065,11066,11067,11068,11069,11070,11071]},
+ heedcat:{name:"從你們卻說到彼此談論",ids:[21057,31057,31059,11061]},
+ tellcat:{name:"從述說災情到世代安居",ids:[11051,11052,11053,11054,11055,11056]},
+ masoncat:{name:"從查看廢墟到城門交託",ids:[11037,31038,11040,11041,11042,11043,11044]},
+ stepscat:{name:"上行之詩十五首",ids:[31027,11029,31030,11032,31033,31035]},
+ feastcat:{name:"從王的宴席到各家分送食物",ids:[11016,11017,11018,11019,11020,11021,31022,11024,11025,11026]},
+ cordcat:{name:"從夜間異象到廣場上的孩子",ids:[21002,11002,11003,31004,31006,11008,11009]},
+ basincat:{name:"從詔令到獻殿",ids:[10988,10989,10990,10991,10992,10993,10994]},
+ clapcat:{name:"從節期的呼聲到普世的歡呼",ids:[10967,10968,30969,10971,10972,10973,10974,10975]},
+ cradlecat:{name:"從安慰百姓到走出巴比倫",ids:[10950,10951,10952,10953,10954,10955,30956,10958]},
+ watchcat:{name:"聽見警告以後",ids:[10897,10904,10905,10909,10913,10915,10936]},
+ windowcat:{name:"在王宮裏事奉誰",ids:[10916,10917,10918,10919,10920,10921,10922]},
+ singer:{name:'從有福的人到受造世界的讚美',ids:[20073,10073,10074,10075,10076,10077,10078,10079]},
+ letter:{name:'從聽道、行道到舌頭與智慧',ids:[10119,10120,10121,10122,10123,10124,10125]},
+ trailcat:{name:'摩西蒙召與以色列人出發',ids:[10157,10158,10159,10166,10167,10168,10169]},
+ priestcat:{name:'從祭司就職到贖罪日',ids:[10231,10232,10233,10234,10235,10236,10237,10238,10239]},
+ scoutcat:{name:'從西奈出發到百姓拒絕進入迦南',ids:[10273,10274,10275,10276,10277,10278,10279]},
+ scrollcat:{name:'重刻石版與交託律法書',ids:[10314,10315,10316,10317,10339,10340,10341,10342,10343]},
+ horncat:{name:'過約旦河、耶利哥與艾城',ids:[10346,10347,10348,10349,10350,10351,10352]},
+ valorcat:{name:'從士師興起到基甸的家',ids:[10367,10368,10369,10370,10371,10372,10373]},
+ gleanercat:{name:'田角的吩咐與路得的故事',ids:[10257,10386,10387,10388,10389,10390,10391]},
+ boycat:{name:'牧童受膏與逃亡的開始',ids:[10443,10444,10445,10446,10447,10448,10449]},
+ courtcat:{name:'從為掃羅彈琴到迎接約櫃',ids:[10443,10471,10472,10473,10474,10475,10476]},
+ taxcat:{name:'耶穌醫治、呼召與差遣',ids:[10426,10427,10428,10429,10430,10431,10432]},
+ disciplecat:{name:'從湖邊蒙召到復活後受差',ids:[10399,10536,10537,10538,10539,10540,10541,10542,10543,10544]},
+ gatecat:{name:'從守門的家族到聖殿分工',ids:[10552,10553,10554,10555,10556,10557,10558,10559,10560]},
+ craftcat:{name:'所羅門求智慧、建殿與獻殿',ids:[10566,10567,10568,10569,10570,10571,10572]},
+ vinecat:{name:'雅歌全卷',ids:[20587,10587,10588,10589,10590,10591,10592,10593,10594]},
+ marketcat:{name:'箴言裏的買賣與待人之道',ids:[10596,10597,10598,10599,10600,10601,10602]},
+ seedcat:{name:'從凡事有時到趁早撒種',ids:[10612,10613,10614,10615,10616,10617,10618,10619,10620]},
+ prophetcat:{name:'亞哈作王時的先知',ids:[10626,10627,10628,10629,10630,10631,10632,10633,10634]},
+ deercat:{name:'義人受苦的禱告',ids:[10654,10655,10656,10657,10658,10659,10660,10661,10662,10663]},
+ starcat:{name:'約伯仰望星宿，直到神從旋風回答',ids:[10643,10672,10673,10674,10675,10676,10677,10678]},
+ oilcat:{name:'以利沙接過外衣以後',ids:[10684,10685,10686,10687,10688,10689,10690]},
+ figcat:{name:'從列國受審到大衛倒塌的帳幕重建',ids:[10701,10702,10703,10704,10705,10706,10707,10708,10709]},
+ lilycat:{name:'從消散的朝露到重新開花',ids:[10716,10717,10718,10719,10720,10721,10722,10723,10724]},
+ sailcat:{name:'約拿書全卷',ids:[10725,10726,10727,10728,10729,10730]},
+ troughcat:{name:'以賽亞的呼召與百姓的耳朵',ids:[20731,10731,10732,10733,10734,10735,10736,10737]},
+ surveyorcat:{name:'彌迦書全卷',ids:[20765,10765,30766,30768,10770,10771,10772]},
+ palmscat:{name:'所羅門建殿與獻殿的禱告',ids:[20793,10793,10794,10795,10796,10797,10798]},
+ pausecat:{name:'西番雅書與哈巴谷書',ids:[10809,10810,10811,10812,10813,10814,10815,10816,10817,10818]},
+ seasoncat:{name:'耶利米蒙召與百姓不肯聽的話',ids:[10833,10834,10835,10836,10837,10838,10839,10840]},
+ crossroadcat:{name:'耶利米哀歌與俄巴底亞書',ids:[10886,10887,10888,10889,10890,10891,10892,10893,20894,10894,10895]},
+}
 const rewards=[
  ['古巴比倫印紋',5,'star','讀到第四日，記下光體與時節的關係。'],
  ['庭園模型',8,'tree','細看樹蔭和水池的佈局。模型來自埃及，只供對照。'],
@@ -644,8 +745,8 @@ const legBase=79,legLists=route.segments.slice(0,8).map(s=>all.slice(s.start-1,s
 rewards.push(...canon.slice(1).map(b=>[b,'book','book','']),
  ...firstLegs.map(([name,note],i)=>[name,legLists[i].map(l=>l.id),'leg',note]),
  ['湖畔旅伴',markItems.slice(0,7).map(l=>l.id),'lake','藍色領巾配上漁網。再看西門和安得烈放下的是甚麼，雅各和約翰離開時還有誰留在船上。',10031],
- ['詩歌旅伴',[10073,10074],'singer','嫩綠領巾讓人想起溪邊的樹。試把詩篇第一篇開頭和第二篇結尾的「有福」連起來讀。',10073],
- ['送信旅伴',jamesItems.slice(0,3).map(l=>l.id),'letter','紅領巾和一封信。讀雅各書的上款時，想想這封信要去到哪些散居各地的人手裏。',10119],
+ ['詩歌旅伴',companionUnits.singer.ids,'singer','嫩綠領巾讓人想起溪邊的樹。試把詩篇第一篇開頭和第二篇結尾的「有福」連起來讀。',10073],
+ ['送信旅伴',companionUnits.letter.ids,'letter','紅領巾和一封信。讀雅各書的上款時，想想這封信要去到哪些散居各地的人手裏。',10119],
  ['麻繩漁網',10031,'net','看看捲起來的漁網。捕魚以外，誰要花時間整理這張網？'],
  ['香膏瓶',10092,'jar','這件小玻璃瓶讓人想像香料怎樣盛載。馬可記下的女人拿着玉瓶，她做了甚麼令旁觀者不滿？'],
  ['弓形豎琴',10078,'harp','沿着弧形木架找琴弦的位置。埃及館藏供比較形制，詩篇第三十三篇提到哪些樂器？'],
@@ -764,6 +865,39 @@ function drawGift(i){
   ivorybed:'<path fill="#a06142" d="M11 30H22V80H11ZM111 60H123V96H111ZM27 63H39V96H27ZM102 20H113V72H102Z"/><path d="M11 48L106 40L127 58V76H27L11 66Z" fill="#ffebbf"/><path fill="#6bb6ab" d="M11 42Q22 35 102 35L127 51Q134 60 121 61H32Q15 58 11 42Z"/><path d="M27 68H126" stroke="#ad7856" stroke-width="4" stroke-dasharray="5 6"/><path d="M26 41Q35 12 51 24L71 41Q71 48 52 49Z" fill="#ffcf6a"/>',
   flatcake:'<ellipse cx="70" cy="70" rx="59" ry="26" fill="#b76846"/><ellipse cx="70" cy="64" rx="59" ry="26" fill="#ffe1a0"/><path d="M13 67Q21 10 63 13Q110 13 127 59Q75 27 13 67Z" fill="#a36340"/><path d="M15 61Q68 13 126 55" fill="none" stroke="#dc9754" stroke-width="5"/><g fill="#6d412a" stroke="none"><ellipse cx="45" cy="35" rx="8" ry="4"/><ellipse cx="70" cy="24" rx="7" ry="5"/><circle cx="91" cy="31" r="4"/></g><path d="M39 71Q45 67 49 70M65 57L74 56M86 76L94 73M103 62L111 64M54 78L61 77" stroke="#cb904d" stroke-width="5"/>',
   fieldplough:'<path d="M15 88Q55 76 123 87L126 98H10Z" fill="#c48a54"/><path fill="#e1a558" d="M12 19L18 9L98 75L88 84Z"/><path d="M114 8L123 13L101 73L82 80Z" fill="#c98b45"/><path d="M57 12L67 8L94 70L82 75Z" fill="#e7b86a"/><path fill="#847469" d="M46 94L81 65L105 68L115 82Z"/><path stroke="#93562d" stroke-width="4" d="M76 52L65 65M71 47L60 60M100 49L112 54"/>',
+  sharepot:'<ellipse fill="#e4c6a0" stroke="none" cx="70" cy="94" rx="39" ry="5"/><path fill="none" stroke="#ca8257" d="M49 19Q41 15 49 7M69 18Q77 13 70 5M88 19Q82 15 89 9"/><path fill="#57908a" d="M24 35Q18 55 32 78Q42 94 70 94T108 78Q122 55 116 35Z"/><path fill="#79afa1" d="M32 46Q33 78 62 84L57 51Z" stroke="none"/><ellipse fill="#dba75c" cx="70" cy="35" rx="51" ry="14"/><ellipse fill="#875e45" cx="70" cy="35" rx="43" ry="9"/><path fill="#efc783" d="M32 39Q70 29 108 39Q73 49 32 39Z"/><path fill="none" d="M25 44C-2 32 3 78 28 64L31 60M115 44C142 32 137 78 112 64L109 60" stroke-width="6"/><path fill="none" stroke="#efbd7e" stroke-width="2.1" d="M25 44C-2 32 3 78 28 64L31 60M115 44C142 32 137 78 112 64L109 60"/><circle cx="30" cy="45" r="5" fill="#eaba77"/><circle cx="110" cy="45" r="5" fill="#eaba77"/><path stroke="#e8c984" fill="none" d="M41 57Q70 65 99 57M46 71Q51 76 56 76"/>',
+  splitcistern:'<ellipse fill="#e2d9be" stroke="none" cx="70" cy="94" rx="57" ry="7"/><path fill="#ba8c61" d="M11 30L45 18L124 23L130 37L122 90L96 98L15 87L8 56Z"/><path fill="#efd299" d="M11 30L99 36L130 25L125 76L96 93L17 86Z"/><path fill="#966747" d="M52 23V43Q27 52 28 70Q30 85 67 85Q107 84 110 69Q111 49 86 43V23Z"/><path fill="#cda670" stroke="none" d="M56 30V47Q36 54 35 66Q80 56 105 67Q105 54 81 47V30Z"/><ellipse fill="#f4d4a0" cx="69" cy="22" rx="23" ry="9"/><ellipse fill="#6e5139" cx="69" cy="21" rx="16" ry="5"/><path fill="#75c4c7" d="M29 65Q38 61 48 65T69 65T90 65T110 65Q112 85 68 85Q26 84 29 65Z"/><path stroke="#fffcde" fill="none" d="M46 71Q55 74 62 72M73 77H84"/><path d="M116 43L101 54L113 62L98 74L110 81L102 94M18 48L26 51M19 69L22 68" fill="none"/><path fill="#76becd" d="M113 94Q107 103 115 103Q122 103 113 94Z"/>',
+  shardflask:'<ellipse fill="#dfc5a3" stroke="none" cx="69" cy="94" rx="57" ry="6"/><g transform="rotate(-14 48 54)"><path fill="none" stroke-width="10" d="M37 40C9 30 16 69 33 67"/><path fill="none" stroke="#f5b481" stroke-width="5" d="M37 40C9 30 16 69 33 67"/><path fill="#dc8961" d="M51 15H80L77 28Q78 34 91 38L77 46L73 38L58 53L63 62L50 76L52 90Q28 85 31 49Q31 40 49 34Q55 31 51 15Z"/><ellipse fill="#f3b589" cx="65" cy="14" rx="16" ry="6"/><ellipse fill="#854333" cx="65" cy="14" rx="10" ry="2"/><path stroke="#f7c992" fill="none" d="M39 48L49 43M38 55L51 49M40 67L42 73"/></g><g transform="rotate(18 91 71)"><path fill="none" stroke-width="9" d="M98 43C126 32 121 70 107 69"/><path fill="none" stroke="#eeac77" stroke-width="4" d="M98 43C126 32 121 70 107 69"/><path fill="#ca774e" d="M64 88L65 75L80 63L75 52L89 38L91 46L100 42Q110 53 105 79L95 87Z"/><path fill="#995334" d="M64 88L65 75L80 63L75 52L89 38L82 52L86 64L70 78Z"/><path fill="none" stroke="#fbcb87" d="M89 53L103 50M92 59L100 57"/></g><path fill="#da885f" d="M12 89L15 76L28 88ZM112 94L120 82L130 90L127 95Z"/><path fill="none" stroke="#d2a133" d="M94 22L101 12M101 27L114 23"/>',
+  citytower:'<ellipse cx="70" cy="98" rx="56" ry="5" stroke="none" fill="#d7c2a9"/><path fill="#cea077" d="M10 52h14V42h11v10h66V42h10v10h16v39H10Z"/><path fill="#ffe2a2" d="M38 21H51V9h13v12h13V9h13v12h12v15l-6 5 5 55H39l5-55-6-5Z"/><path fill="#d59465" d="M39 96l5-55-6-5V21h13V9h13v12h13V9h13v12h12v15l-6 5H44l-5 55Z"/><path fill="#855746" d="M61 96V78a9 9 0 0 1 18 0v18M57 51v9M81 51v9"/><path fill="none" stroke-width="2.4" d="M40 34h60M43 65h13m-8 13h-6m41-12h14m-9 14h11M11 65h24m-24 13h23m-15-13v12m11 1v11m78-25h18m-18 12h18m-9-12v12M14 87h5m98-2h6"/><path fill="#859774" d="M12 94C-1 73 21 65 21 88C27 70 49 83 32 96ZM105 96C89 82 109 73 112 89C118 67 140 81 123 96Z"/>',
+  baruchdeed:'<ellipse cx="72" cy="94" rx="56" ry="6" fill="#dfc9ac" stroke="none"/><path fill="#ffe9b2" d="M17 19L84 6L104 75L36 92Z"/><path fill="none" d="M32 34L76 25M36 45L71 38M40 56l40-9M44 67l21-5"/><g transform="rotate(17,99,56)"><path fill="#ffc779" d="M83 16V87Q98 99 116 87V16Z"/><ellipse cx="99.5" cy="16" rx="16.5" ry="8" fill="#fff2c9"/><path fill="none" d="M106 16q-8-5-13 0q1 5 16 4M83 45l33 7M83 51l33-5M90 50l-9 26 8-3 6 5 4-26M104 52l5 24 5-6 6 1-11-21"/><path fill="#bb6343" d="M97 39Q116 37 110 54Q105 65 91 58Q82 46 97 39Z"/><path fill="none" stroke="#ffcd83" stroke-width="2" d="M94 54l10-9m-10 1 9 7"/></g>',
+  grainstone:'<ellipse fill="#d6c4a6" stroke="none" cx="72" cy="89" rx="60" ry="9"/><path fill="#9c8475" d="M12 55L125 37L128 62Q127 74 109 78L39 93Q18 93 13 81Z"/><path fill="#d2b798" d="M12 56Q15 45 33 42L103 30Q126 28 125 41Q126 51 111 55L39 70Q12 72 12 56Z"/><path fill="#ad906f" stroke="none" d="M29 55Q28 50 44 48L104 37Q122 39 99 47L47 59Q31 61 29 55"/><path fill="#92827a" d="M63 34Q60 23 72 22Q79 19 85 26L103 49Q108 59 98 63Q87 66 82 59Z"/><path fill="none" stroke-width="2.5" d="M83 58Q83 45 102 48M23 76h4m18 4h3m61-15h3m-36 8h4m-16-9h2m1-37h5m3 9h2m13 2h2"/><g fill="#f3c665" stroke-width="1.7"><ellipse cx="48" cy="47" rx="4" ry="2"/><ellipse cx="59" cy="53" rx="4" ry="2"/><ellipse cx="66" cy="44" rx="4" ry="2"/><ellipse cx="92" cy="87" rx="4" ry="2"/><ellipse cx="107" cy="85" rx="4" ry="2"/></g>',
+  brickcity:'<ellipse fill="#e2ccaf" stroke="none" cx="70" cy="91" rx="58" ry="7"/><path fill="#b27a51" d="M12 22L126 16L132 76L122 86L24 92L10 80Z"/><path fill="#f1c38a" d="M11 23L19 14L115 8L126 16L121 73L24 79L11 73Z"/><path fill="none" stroke="#9a5f42" d="M27 63V36L34 35V42L41 41V33L48 33V45L85 43V31L91 30V37L99 36V28L106 27V58L77 60V54C77 43 58 44 58 55V61ZM53 34L66 23L79 33M26 85L74 81M108 79L120 78"/><path fill="#ffefb2" d="M83 74L125 40L132 49L92 80L76 84Z"/><path fill="#805535" d="M83 74L92 80L76 84Z"/>',
+  wallwords:'<ellipse cx="70" cy="93" rx="55" ry="5" fill="#decbb2" stroke="none"/><path fill="#e1c598" d="M10 81V24L25 10H99L111 23V78L100 89H34Z"/><path fill="#fff1ca" d="M10 72V24L25 10H90L100 23V69L93 77H23Z"/><path stroke="#cda773" fill="none" d="M23 13L30 23L24 28M11 63L23 58L29 63M80 16L89 26L86 32"/><text x="57" y="45" font-family="serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#694639" stroke="none">מנא מנא</text><text x="57" y="66" font-family="serif" font-size="19" text-anchor="middle" fill="#694639" stroke="none">תקל ופרסין</text><path fill="#698376" d="M67 83Q99 69 128 76Q136 80 129 88Q95 97 68 92Q62 90 67 83Z"/><path stroke="#f3d9a0" fill="none" d="M90 82L91 87L106 85L105 80Z"/>',
+  reedline:'<ellipse cx="69" cy="87" rx="62" ry="8" fill="#e4d4b9" stroke="none"/><path fill="#f3cf76" d="M8 77L114 10L124 15L126 23L19 90L11 86Z"/><path fill="none" d="M11 86L124 15M26 66L30 74M44 55L48 62M62 43L66 50M80 32L84 39M98 21L102 28"/><path fill="#ffecc5" d="M55 70C58 39 121 37 121 70C120 103 55 99 55 70ZM76 68C76 79 102 78 100 68C99 59 75 60 76 68Z" fill-rule="evenodd"/><path fill="none" d="M71 52L82 62M60 65L76 68M70 87L80 74M107 87L97 74M120 65L100 69M107 51L96 62M108 87Q128 91 131 75"/><path fill="#89cacc" d="M20 24Q15 40 25 40Q38 39 20 24ZM41 10Q31 25 40 26Q51 26 41 10Z"/>',
+  hiddenarrow:'<ellipse fill="#e7d2aa" stroke="none" cx="69" cy="91" rx="46" ry="6"/><path fill="#f5cd73" d="M50 66L87 13L92 17L55 70ZM69 71L110 25L114 29L74 74ZM36 62L66 12L71 16L40 67Z"/><path fill="#69c9b2" d="M58 27L57 15L66 3L68 14L79 13L70 26ZM79 25L79 13L91 3L91 15L103 16L90 27ZM100 35L100 25L114 16L112 27L125 29L111 39Z"/><path fill="#c87544" d="M44 29L95 59L69 87Q62 97 48 90L27 77Q19 71 26 60Z"/><path fill="#ffcf71" d="M44 26L99 57L93 66L38 35ZM25 61L68 85L62 91L22 69Z"/><path fill="#8cd5c1" d="M45 57L57 52L60 64L48 68Z"/>',
+  swallownest:'<ellipse fill="#ead3ad" stroke="none" cx="69" cy="88" rx="58" ry="7"/><path fill="#cf9153" d="M9 54Q68 27 129 53Q115 93 72 89Q25 92 9 54Z"/><path fill="#925639" d="M9 54Q65 25 129 53Q76 77 9 54Z"/><path fill="#a0dbd0" d="M36 56C24 47 44 15 57 22Q72 44 58 58Z M62 57Q67 17 85 26Q100 44 85 59Z"/><path fill="#ffbc54" d="M57 34L67 38L58 42Z M70 36L62 40L70 44Z"/><ellipse fill="#462f25" cx="50" cy="34" rx="2" ry="2"/><ellipse fill="#462f25" cx="78" cy="35" rx="2" ry="2"/><path fill="#f2c475" d="M10 49Q62 70 128 47L121 65Q73 85 18 67Z"/><path fill="none" stroke="#925639" d="M14 54Q55 70 105 84M33 80L115 56M16 61L37 49M51 87L94 66L130 42M70 69L36 50M32 77L9 69M82 88L112 69"/>',
+  earthstool:'<ellipse fill="#dccbac" stroke="none" cx="70" cy="88" rx="61" ry="8"/><path fill="#966243" d="M27 36H41L39 76H29Z M104 36H117L120 74H106Z M14 49H30L26 89H13Z M84 51H99L103 89H88Z"/><path fill="#c37c4f" d="M12 34L53 16L127 24V38L95 60L12 52Z"/><path fill="#f4cf85" d="M11 33L51 13L127 23L94 43Z"/><path fill="none" stroke="#885638" d="M94 43V59M32 32L55 21L104 26L88 36ZM35 51L37 42M52 54L54 44M69 55L71 46"/><path fill="#93cbbb" d="M22 37L87 44V55L22 48Z"/>',
+  piercedpurse:'<ellipse fill="#e8d7b7" stroke="none" cx="69" cy="90" rx="48" ry="6"/><path fill="#b87546" d="M42 10Q49 6 56 11L67 6L76 11L88 7L81 26Q96 36 98 55Q100 70 86 75Q79 78 73 75Q28 82 29 54Q30 40 48 26Z"/><path fill="#e9a661" stroke="none" d="M48 32Q45 41 43 52T62 71Q33 72 35 53Q36 42 48 32"/><path fill="none" d="M54 14L57 23M73 14L70 23M61 32L58 41M72 31L79 43M41 60Q46 67 53 67"/><path fill="#ffd376" d="M47 22Q64 25 82 20L84 26Q62 31 45 28Z"/><path fill="none" stroke="#315e58" d="M81 23Q108 17 100 35Q94 44 81 23Q109 36 108 53"/><path fill="#492e2c" d="M76 64L83 61L90 66L86 75L76 74Z"/><path fill="#c9ddd9" d="M78 69L85 68L89 74L82 78L77 75ZM93 87L101 80L109 83L105 90H94ZM59 86L69 83L75 90L64 93Z"/>',
+  bronzepair:'<ellipse fill="#e2d2b5" stroke="none" cx="70" cy="87" rx="63" ry="8"/><path fill="#9d6841" d="M8 32Q13 66 50 69Q84 65 89 32Z"/><ellipse fill="#f9cf74" cx="48.5" cy="32" rx="40.5" ry="15"/><ellipse fill="#ae7642" cx="48" cy="31" rx="33" ry="9"/><path stroke="#efb866" fill="none" d="M21 47Q31 61 43 62M41 50L45 58"/><path fill="#cb894c" d="M50 54Q57 89 91 89Q123 89 132 54Z"/><ellipse fill="#ffdc80" cx="91" cy="54" rx="41" ry="14"/><ellipse fill="#925e39" cx="91" cy="54" rx="32" ry="9"/><path fill="#e5ab5f" stroke="none" d="M64 58Q87 44 119 57Q95 67 64 58"/><path fill="none" stroke="#744535" d="M62 69Q71 81 80 82M78 72Q81 80 88 84M99 72L95 84M117 69Q110 80 104 82"/><path fill="#fff1a3" d="M106 7L109 18L120 22L109 25L106 35L102 25L92 22L102 18Z"/>',
+  staffpair:'<ellipse stroke="none" fill="#e9dabc" cx="69" cy="92" rx="60" ry="7"/><path fill="#b47946" d="M20 86L51 52L53 59L61 58L57 65L29 95ZM60 45L94 6Q104 1 105 12L68 53L69 45L61 49Z"/><path fill="#f6ca78" d="M32 73L41 82L35 88L26 80ZM81 20L90 28L85 34L75 27Z"/><path fill="#d49762" d="M67 85L92 59L94 65L102 62L99 71L77 94ZM101 51L122 24Q134 17 133 31L110 59L111 51L102 56Z"/><path fill="#8bcaba" d="M78 74L87 82L81 89L72 81ZM115 33L125 41L119 48L109 40Z"/><path fill="none" stroke="#b85525" d="M38 44L48 46M47 29L54 38M80 53L87 54M83 43L91 48"/>',
+  sceptretip:'<ellipse fill="#e6d2ae" stroke="none" cx="66" cy="91" rx="51" ry="6"/><path fill="#d78c36" d="M22 79L106 16L113 24L31 91Q21 92 22 79Z"/><path d="M28 80L101 24" stroke="#fff1a8" fill="none"/><path fill="#ffd572" d="M82 26Q96 26 96 10Q108 17 118 7Q114 21 124 26Q108 31 109 45Z"/><path fill="#659e92" d="M91 34L101 46L94 51L83 39Z"/><circle cx="27" cy="86" r="10" fill="#fcc453"/><circle cx="105" cy="26" r="6" fill="#fff4cb"/><path fill="none" stroke="#c9892b" d="M73 23L65 20M84 13L80 6M116 52L122 58"/>',
+  roofsprout:'<ellipse cx="70" cy="91" rx="61" ry="7" stroke="none" fill="#e8dabb"/><path fill="#e79c64" d="M14 61L86 53L127 65L126 81L51 93L14 77Z"/><path fill="#ffdb96" d="M14 62L84 50L127 65L52 76Z"/><path fill="none" d="M52 76V92M91 72V86M32 69V83"/><path fill="#d89f45" d="M67 61Q45 24 26 46Q41 40 57 63ZM69 61Q64 9 96 19Q75 22 76 59ZM77 60Q91 27 113 51Q98 43 86 60Z"/><path d="M51 42Q52 32 42 28M82 29L91 25M107 29L113 25" fill="none" stroke="#b56c31"/>',
+  readstage:'<ellipse fill="#efd7ae" stroke="none" cx="71" cy="92" rx="63" ry="7"/><path fill="#b27949" d="M18 42H29V81H18ZM68 57H79V94H68ZM114 43H124V79H114ZM62 27H71V67H62Z"/><path fill="#bf8752" d="M16 39L69 56L128 35V48L69 69L16 52Z"/><path fill="#f0bf78" d="M10 31L67 12L133 31L69 56Z"/><path fill="none" d="M32 39L88 19M52 47L111 25M69 56V67"/><path fill="#dda159" d="M44 69L76 79V89L44 79ZM33 78L64 88V97L33 87Z"/>',
+  zionhorn:'<ellipse fill="#edd6ac" stroke="none" cx="65" cy="91" rx="58" ry="6"/><path fill="#e8b576" d="M12 31Q35 70 71 59Q97 53 92 16L124 19Q126 77 76 86Q27 94 7 34Z"/><path fill="#ffe198" d="M90 17C92 7 126 10 127 18S90 26 90 17Z"/><path fill="#975637" d="M99 17Q109 13 119 18Q108 20 99 17Z"/><path fill="none" d="M96 37Q111 43 122 38M88 53Q99 64 115 58M75 61Q77 77 89 82M55 64L56 84M36 60L30 68" stroke="#b9733a"/><path fill="none" stroke="#dd8d29" d="M77 16L64 11M77 24L66 28M79 32L73 39"/>',
+  refinepot:'<ellipse fill="#e9dabb" stroke="none" cx="71" cy="90" rx="56" ry="7"/><path fill="#e88030" d="M36 75Q20 56 39 36Q37 53 50 50Q48 38 77 13Q67 37 90 40L100 28Q127 65 98 79Z"/><path fill="#f9ce4e" d="M54 74Q43 59 58 47L65 59L79 41L91 63L98 56Q107 77 88 82Z"/><path fill="#b77750" d="M31 26L101 34L76 84Q57 97 46 80Z"/><path fill="#eec187" d="M26 24Q42 9 103 25L113 28L104 38Q70 49 29 35Z"/><path fill="#c6c9be" d="M36 29Q55 19 97 33Q67 39 36 29Z"/><path fill="none" stroke="#edb576" d="M43 46L54 75"/>',
+  turnstone:'<ellipse fill="#ebdbbf" stroke="none" cx="70" cy="89" rx="64" ry="8"/><path fill="#d6b487" d="M7 40L61 25L129 40V72L64 91L7 71Z"/><path fill="#fcdfad" d="M7 40L64 19L129 40L64 57Z"/><path fill="none" d="M64 57V90M36 51V80M96 50V80M7 55L64 74L129 56"/><path fill="#dfa253" d="M33 36V18L63 28L102 16V36L63 48Z"/><path fill="#ffe59b" d="M33 18L68 6L102 16L63 28Z"/><path fill="none" d="M63 28V48M16 17L23 22M112 22L123 16" stroke="#a2652d"/>',
+  walkporch:'<ellipse fill="#efdfbd" stroke="none" cx="70" cy="91" rx="55" ry="6"/><path fill="#d2b890" d="M27 15H49V78H27ZM89 15H111V78H89Z"/><path fill="#f7dfaa" d="M14 10H124V23H14ZM20 23H56V31H20ZM82 23H118V31H82ZM21 74H55V82H21ZM83 74H117V82H83ZM15 82H124V91H15Z"/><path fill="none" stroke="#fff1c6" d="M34 36V68M43 36V68M96 36V68M105 36V68"/><path fill="none" stroke="#b58754" d="M57 69L68 62M68 69L79 62"/>',
+  pickedfig:'<ellipse cx="70" cy="90" rx="60" ry="8" stroke="none" fill="#edd9b8"/><path fill="#80ae6f" d="M74 52Q33 62 24 31L46 32L36 8Q57 8 64 28L80 9Q95 30 74 52Z"/><path fill="none" stroke="#557246" d="M45 19L73 49"/><path fill="#94719b" d="M51 25C52 58 12 50 17 78Q23 97 51 91Q80 88 79 69C75 52 60 51 58 24Z"/><path fill="#cca2b7" stroke="none" d="M31 65Q26 71 29 77Q36 77 40 66Z"/><path fill="#d1d68e" d="M94 30Q91 43 75 54C49 81 86 101 110 89Q135 75 111 51L100 31Z"/><path fill="#e58071" d="M95 49Q90 57 82 62C66 81 103 92 111 74Q115 65 95 49Z"/><path fill="none" stroke="#f7dd99" d="M88 68L90 69M97 60L99 62M100 73L103 71M94 76L93 76"/>',
+  spicebed:'<path fill="#a68877" d="M8 51L89 18L132 44V64L49 98L8 74Z"/><path fill="#d8c1a7" d="M8 51L49 74V98L8 74Z"/><path fill="#c1a693" d="M49 74L132 44V64L49 98Z"/><path fill="#fff3da" d="M8 51L89 18L132 44L49 77Z"/><path fill="#edbd74" d="M19 51L88 25L121 44L50 69Z"/><path d="M14 63L28 71M88 72L95 69M110 63L123 58" stroke="#88766b" stroke-width="2"/><g transform="translate(38 51) rotate(14)" stroke-width="1.8"><ellipse rx="8" ry="4.2" fill="#b4633c"/><path d="M-5 1Q-10 -11 2 -7Q4 -2 -5 1" fill="#87964f"/><circle r="3.4" fill="#f5d880" cx="4" cy="-3"/></g><g transform="translate(58 43) rotate(5)" stroke-width="1.8"><ellipse rx="8" ry="4.2" fill="#b4633c"/><path d="M-5 1Q-10 -11 2 -7Q4 -2 -5 1" fill="#87964f"/><circle r="3.4" fill="#f5d880" cx="4" cy="-3"/></g><g transform="translate(78 36) rotate(-19)" stroke-width="1.8"><ellipse rx="8" ry="4.2" fill="#b4633c"/><path d="M-5 1Q-10 -11 2 -7Q4 -2 -5 1" fill="#87964f"/><circle r="3.4" fill="#f5d880" cx="4" cy="-3"/></g><g transform="translate(59 58) rotate(25)" stroke-width="1.8"><ellipse rx="8" ry="4.2" fill="#b4633c"/><path d="M-5 1Q-10 -11 2 -7Q4 -2 -5 1" fill="#87964f"/><circle r="3.4" fill="#f5d880" cx="4" cy="-3"/></g><g transform="translate(81 49) rotate(-14)" stroke-width="1.8"><ellipse rx="8" ry="4.2" fill="#b4633c"/><path d="M-5 1Q-10 -11 2 -7Q4 -2 -5 1" fill="#87964f"/><circle r="3.4" fill="#f5d880" cx="4" cy="-3"/></g><g transform="translate(101 41) rotate(19)" stroke-width="1.8"><ellipse rx="8" ry="4.2" fill="#b4633c"/><path d="M-5 1Q-10 -11 2 -7Q4 -2 -5 1" fill="#87964f"/><circle r="3.4" fill="#f5d880" cx="4" cy="-3"/></g><path d="M44 31Q50 27 46 22T51 11M62 25Q68 19 64 15T68 5" fill="none" stroke="#bb8e62" stroke-width="3"/>',
+  wallbeam:'<path fill="#ad8860" d="M14 54L49 31L124 42V80L85 98L14 82Z"/><path fill="#b79d82" d="M85 57L124 42V80L85 98Z"/><path fill="#f4d99e" d="M14 54L49 31L124 42L85 61Z"/><path fill="#e6bc85" d="M14 54L82 61L85 98L14 82Z"/><path stroke="#91653a" fill="none" d="M14 68L85 80L124 62M45 56V72M32 72V86M67 77V93M105 52V71M96 76V93M40 35L79 41L50 57M69 48L100 53"/><path fill="#8f5530" d="M46 26L59 14L112 31L113 50L95 63L46 45Z"/><path fill="#cb834a" d="M46 26L59 14L112 31L95 42Z"/><path fill="#ffcb7c" d="M95 42L112 31L113 50L95 63Z"/><ellipse cx="104" cy="47" rx="4" ry="7" fill="none" stroke="#a66030"/><path d="M53 34L76 42Q80 40 84 45L91 47M54 21L80 29M52 41L72 48" stroke="#6a432a" fill="none"/><path d="M35 74Q21 72 21 63Q34 61 35 74Q34 63 42 61Q45 68 35 74Z" fill="#a9ce7f"/><path d="M19 42L12 39M28 36L22 26M36 32V20M114 23L120 14M122 30L132 25" stroke="#bd632e" stroke-width="4"/>',
+  stonesill:'<path fill="#a36c49" d="M9 57L46 12L131 34V48L95 96L9 72Z"/><path fill="#d6a770" d="M9 57L94 80L95 96L9 72Z"/><path fill="#ffdfa2" d="M9 57L46 12L131 34L106 66L101 65L102 71L94 81Z"/><g transform="matrix(1 .27 -.62 .76 48 17)" stroke-width="1.9" stroke="#85502e"><path fill="#f8c779" d="M0 0H76V51H0Z"/><path fill="#b77d57" d="M6 9H70V42H6Z"/><path fill="#f9db99" d="M8 11H37V40H8ZM39 11H68V40H39Z"/><g transform="translate(22.5 25.5)"><path fill="#db8454" d="M0 0Q-11 0 -12 -12Q0 -11 0 0Q0 -11 12 -12Q11 0 0 0Q11 0 12 12Q0 11 0 0Q0 11 -12 12Q-11 0 0 0Z"/><ellipse rx="5.6" ry="5.6" fill="#fff2b9"/><circle r="2.1" fill="#983e29" stroke="none"/></g><g transform="translate(53.5 25.5)"><path fill="#db8454" d="M0 0Q-11 0 -12 -12Q0 -11 0 0Q0 -11 12 -12Q11 0 0 0Q11 0 12 12Q0 11 0 0Q0 11 -12 12Q-11 0 0 0Z"/><ellipse rx="5.6" ry="5.6" fill="#fff2b9"/><circle r="2.1" fill="#983e29" stroke="none"/></g><circle cx="6" cy="4.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="6" cy="46.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="15" cy="4.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="15" cy="46.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="24" cy="4.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="24" cy="46.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="33" cy="4.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="33" cy="46.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="42" cy="4.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="42" cy="46.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="51" cy="4.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="51" cy="46.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="60" cy="4.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="60" cy="46.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="69" cy="4.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/><circle cx="69" cy="46.5" r="2.2" fill="#ffedbb" stroke-width="1.4"/></g><path d="M102 71L103 77L99 83M28 65L32 70L30 74M52 75L65 79" stroke="#96603a" fill="none"/>',
+  framedrum:'<g transform="rotate(-23 70 54)"><path d="M18 44V64A52 35 0 0 0 122 64V44Z" fill="#a75536"/><path d="M19 47V56A51 35 0 0 0 121 56V47Z" fill="#df8650" stroke="none"/><path d="M18 48V56A52 35 0 0 0 122 56V48A52 35 0 0 1 18 48Z" fill="#52aaa2" stroke-width="2"/><path d="M23 67L30 82L39 79L48 94L58 85L70 98L82 85L92 94L101 79L110 82L117 67" fill="none" stroke="#ffcf7d" stroke-width="3"/><ellipse cx="70" cy="44" rx="52" ry="35" fill="#f5bd67"/><ellipse cx="70" cy="44" rx="47" ry="30.5" fill="#f5d6a4" stroke="#7e4828" stroke-width="2"/><path d="M27 46A44 29 0 0 1 113 39Q108 65 68 66Q39 66 27 46Z" fill="#fff0c9" stroke="none"/><path d="M31 44Q31 33 49 25M55 23L62 22" fill="none" stroke="#fffdf2" stroke-width="4"/><path d="M45 60Q61 67 81 61M86 59L92 57" fill="none" stroke="#eaba7e" stroke-width="2"/><path d="M38 49Q35 45 38 40M100 43Q101 46 99 49M96 53L94 55" fill="none" stroke="#d59563" stroke-width="2"/><path d="M13 36Q8 43 12 52M4 39L4 47M127 36Q132 43 128 52M136 39L136 47" stroke="#a75536" stroke-width="3" fill="none"/></g>',
+  brickmould:'<g transform="rotate(-5 70 54)"><path d="M17 17H119V37H17Z" fill="#865136"/><path d="M17 17L23 11H115L119 17Z" fill="#f7ca80"/><path d="M23 22H110M53 32Q74 28 90 31" stroke="#683c2c" stroke-width="1.9" fill="none"/><path d="M35 17V37L23 81L19 56Z" fill="#aa6a42"/><path d="M102 17V37L117 80L121 56Z" fill="#b67248"/><path d="M27 16H36L22 60H10Z" fill="#ffdc95"/><path d="M101 16H110L128 60H116Z" fill="#ffdc95"/><path d="M27 24L17 50M107 22L118 48" stroke="#d38c51" stroke-width="2" fill="none"/><path d="M5 57H134V84Q134 86 131 86H8Q5 86 5 83Z" fill="#d58746"/><path d="M5 57L10 51H128L134 57Z" fill="#ffd795"/><path d="M8 61H131V68Q113 64 98 66Q74 70 54 68Q34 65 8 68Z" fill="#eda863" stroke="none"/><path d="M29 77Q57 73 70 76T110 77M76 65Q95 63 104 65" stroke="#ad5b35" stroke-width="2" fill="none"/><path d="M8 82H131" fill="none" stroke="#bf6c35"/><g fill="#874d31"><circle cx="17" cy="71" r="4.5"/><circle cx="121" cy="71" r="4.5"/></g><path fill="#bf6345" d="M28 56Q27 46 38 44Q43 35 53 41Q59 41 62 48Q72 49 71 57Q70 64 64 65Q60 76 54 75Q48 75 47 67Q42 65 38 67Q29 66 28 56Z"/><path d="M33 53Q37 47 42 48Q47 41 53 46M59 53Q64 52 65 56" fill="none" stroke="#f9ae77" stroke-width="3"/><path d="M27 95Q22 88 33 85Q37 80 42 85Q53 83 55 91Q55 96 44 96Z" fill="#bf6345"/><path d="M33 90Q36 87 40 88" stroke="#f9ae77" fill="none"/><ellipse cx="64" cy="93" rx="4" ry="3" fill="#bf6345"/><path fill="#76c6c6" d="M80 43C69 42 70 32 76 24L83 14C84 23 99 41 80 43Z"/><path fill="none" stroke="#d9f6ea" stroke-width="3" d="M77 32Q74 37 79 38"/></g>',
+  scantephah:'<path fill="#b66b3d" d="M15 30H125L118 82C115 109 25 109 22 82Z"/><path fill="#e49a54" stroke="none" d="M17 31H111L104 84Q99 98 57 98Q26 95 23 81Z"/><path fill="#f5bd70" stroke="none" d="M34 36L51 41L53 97Q43 96 38 93ZM78 41L97 36L92 94L75 98Z"/><path fill="none" stroke="#99572e" stroke-width="1.9" d="M33 41L39 93M54 46L56 98M77 46L76 99M101 42L95 96M113 39L107 92"/><path fill="#71bdb1" d="M17 55C28 76 112 76 123 55L121 69C110 91 30 91 19 69Z"/><path fill="none" stroke="#c2ead3" stroke-width="2.8" d="M28 66Q46 76 82 73"/><g fill="#ffe493" stroke-width="1.7"><circle cx="34" cy="72" r="3"/><circle cx="67" cy="77" r="3"/><circle cx="102" cy="73" r="3"/></g><ellipse fill="#ffcf82" cx="70" cy="30" rx="56" ry="22"/><ellipse fill="#b87031" cx="70" cy="30" rx="47" ry="15.5"/><path fill="#f3b642" stroke="none" d="M25 31Q27 22 39 22Q46 16 56 18Q62 13 72 16Q82 14 93 18Q107 18 116 30C111 48 31 50 25 31Z"/><g fill="#ffe794" stroke="#9f5527" stroke-width="1.6"><ellipse cx="35" cy="29" rx="5.6" ry="2.7" transform="rotate(-24 35 29)"/><ellipse cx="48" cy="23" rx="5" ry="2.7" transform="rotate(-16 48 23)"/><ellipse cx="45" cy="35" rx="6" ry="3" transform="rotate(23 45 35)"/><ellipse cx="59" cy="31" rx="6" ry="3" transform="rotate(-33 59 31)"/><ellipse cx="63" cy="21" rx="5" ry="2.6" transform="rotate(20 63 21)"/><ellipse cx="66" cy="39" rx="5" ry="2.5" transform="rotate(10 66 39)"/><ellipse cx="76" cy="27" rx="6.7" ry="3" transform="rotate(15 76 27)"/><ellipse cx="82" cy="37" rx="6" ry="3" transform="rotate(-28 82 37)"/><ellipse cx="87" cy="21" rx="5" ry="2.8" transform="rotate(15 87 21)"/><ellipse cx="95" cy="31" rx="5.6" ry="3" transform="rotate(32 95 31)"/><ellipse cx="106" cy="27" rx="4" ry="2.2" transform="rotate(22 106 27)"/></g><path stroke="#c18a36" stroke-width="1.2" fill="none" d="M32 30L35 29M45 24L48 23M42 34L46 35M55 33L59 31M60 20L63 21M63 38L66 39M72 26L77 27M79 38L82 37M84 20L87 21M92 29L95 31M104 26L106 27"/><path stroke="#ffe696" stroke-width="2" d="M47 29L50 29M68 32L70 32M93 39L95 38M101 22L103 23M31 34L33 35M73 19L76 19M52 39L54 40"/><path d="M22 26Q26 18 45 15M42 55L48 56" stroke="#fff4cd" stroke-width="3.5" fill="none"/>',
+  cargoamphora:'<g transform="rotate(30 70 53)"><path fill="#f2bd73" fill-rule="evenodd" d="M53 24C26 12 22 44 48 45L47 38C36 39 34 26 49 31ZM87 24C114 12 118 44 92 45L93 38C104 39 106 26 91 31Z"/><path fill="#e29959" d="M60 9V16Q46 20 46 32C46 60 50 76 64 93Q70 101 76 93C90 76 94 60 94 32Q94 21 80 16V9Z"/><path d="M61 15Q47 23 48 35Q48 79 70 95Q82 81 85 37Q85 19 75 15Z" stroke="none" fill="#f5c87d"/><path fill="#79c3ba" d="M46 35Q70 42 94 35L93 45Q70 52 47 45Z"/><path fill="#f9daa0" d="M57 8Q70 5 83 8V14Q70 17 57 14Z"/><path d="M60 23Q55 25 55 30M54 54L56 63" stroke="#fff1c9" stroke-width="4"/><path d="M65 75L71 77L77 74" fill="none" stroke="#bb683d"/></g><path d="M29 83Q20 83 16 70Q27 70 29 83ZM32 66Q19 56 31 50Q36 55 32 66ZM96 80Q99 64 115 64Q114 75 96 80Z" fill="#7acac7"/><path d="M23 93Q33 88 44 93T66 93T88 93T110 93" fill="none" stroke="#438d91" stroke-width="4"/>',
+  reedboat:'<path d="M9 83Q24 74 38 82T65 82T93 82T126 81L121 89Q112 96 99 91T69 92Q54 99 38 91Q24 87 19 90Z" fill="#98d4cc" stroke="none"/><path d="M31 55L35 34Q37 20 51 20H71Q81 22 85 30L87 54Z" fill="#f7ca74"/><path d="M35 45L39 31Q43 22 51 22M43 46L46 30Q48 24 53 22M51 47L54 31Q56 25 60 22" fill="none" stroke="#c0863e" stroke-width="2"/><path d="M58 54L60 34Q62 21 73 21Q84 22 86 37L87 53Z" fill="#a96c39"/><path d="M61 32H84M34 36L59 38M33 43L59 45" fill="none" stroke-width="2"/><path d="M7 42L10 31L19 30Q22 46 40 49Q76 55 102 49Q117 45 122 22L132 25Q134 61 102 76Q63 90 30 71Q14 62 7 42Z" fill="#be853d"/><path fill="#ffd276" d="M7 35L9 27L19 29Q24 47 43 48Q115 57 120 22L131 23Q129 72 77 71Q23 73 7 35Z"/><path d="M14 36Q25 64 66 63Q114 69 126 32M24 44Q49 59 77 57" stroke="#be853d" stroke-width="2" fill="none"/><path d="M11 44L22 38L25 43L14 50ZM35 47L42 48L38 75L31 72ZM96 49L103 48L110 71L103 75ZM117 33L131 36L130 42L115 39Z" fill="#73b9a5"/><path d="M74 40Q76 37 79 40L51 83L45 81Z" fill="#ddb272"/><path d="M53 72L60 76L52 94Q45 99 36 89Z" fill="#dd784c"/><path d="M47 86L53 78" fill="none" stroke="#ffa972" stroke-width="2"/><path d="M11 85Q19 79 25 83M64 87Q74 81 82 85M103 85L110 83" stroke="#437f87" stroke-width="3.5" fill="none"/>',
+  brokenyoke:'<g fill="none"><path stroke-width="10" d="M17 44Q13 94 32 92T49 40M93 47Q90 98 110 92T124 40"/><path stroke-width="5" stroke="#93c6b1" d="M17 44Q13 94 32 92T49 40M93 47Q90 98 110 92T124 40"/></g><path fill="#bd7640" d="M6 49L8 35Q36 21 63 30L56 38L65 41L55 49L60 60Q37 43 15 62Q6 65 6 49ZM80 36L87 45L78 51L85 55L78 64Q95 47 124 59Q137 65 134 39L129 33Q107 26 80 36Z"/><path fill="#ffcc78" d="M7 36Q34 19 63 30L55 37L64 40L54 47L56 50Q35 37 7 54ZM80 36L87 45L78 51L84 54Q104 41 134 52L134 35Q108 23 80 36Z"/><path stroke="#ffe8ad" stroke-width="3" fill="none" d="M16 37L26 33M99 36Q107 34 117 36"/><path fill="#ef9161" d="M23 28L31 26L36 48L28 51ZM107 29L115 30L112 52L104 51Z"/><g fill="none" stroke-width="3"><path stroke="#ce643a" d="M66 21L61 12M74 20L79 8M82 25L91 19"/><path stroke="#85502f" d="M43 34L48 35M121 42L126 43"/></g><path fill="#ffc565" d="M66 63L69 54L73 63ZM60 74L65 69L65 78Z"/>',
+  vinehook:'<path d="M64 79Q94 69 116 45M91 67Q97 79 113 82" stroke-width="5" stroke="#835335" fill="none"/><ellipse cx="116" cy="45" rx="5" ry="3.5" fill="#ffd191" transform="rotate(34 116 45)"/><path d="M92 68Q90 56 98 52L99 57Q110 51 107 45Q92 36 87 51L81 43Q72 63 92 68Z" fill="#b9d271"/><path d="M96 73Q110 62 119 69L114 73Q123 72 128 80L122 82L126 91L110 89L109 95Q94 89 96 73Z" fill="#8bba77"/><path d="M97 74L114 82" stroke="#527046"/><path fill="#c0dada" d="M41 61C54 28 73 6 98 9Q116 11 121 31Q104 18 85 34Q68 46 55 71Z"/><path d="M50 59Q76 15 103 21" stroke-width="5" stroke="#f2fffa" fill="none"/><path d="M40 55L60 69L36 100Q28 105 19 98Q11 92 17 82Z" fill="#d78c49"/><path d="M22 86L39 65" stroke-width="4" stroke="#ffce80"/><circle cx="27" cy="92" r="3" fill="#ffdf80"/><path d="M38 58L45 49L65 63L59 73Z" fill="#f4c968"/>',
   eastbooth:'<path fill="#b77943" d="M26 40H35V98H26ZM103 36H112V98H103ZM70 37H78V79H70Z"/><path d="M12 51L35 18L104 24L126 54Z" fill="#e0aa59"/><path fill="none" stroke="#995827" d="M43 24L30 44M55 25L46 45M69 25V47M80 26L87 47M94 31L104 47"/><path d="M109 92Q132 60 112 32Q97 9 62 18" stroke="#5e854d" fill="none" stroke-width="5"/><path fill="#8eb95b" d="M83 16Q58 -4 45 15Q56 35 83 16ZM102 23Q96 2 123 7Q128 22 102 23ZM119 38Q120 20 136 22Q140 39 119 38ZM110 31Q90 19 86 34Q95 45 110 31Z"/>',
   cymbals:'<g transform="rotate(-24 45 57)"><ellipse cx="45" cy="57" rx="27" ry="40" fill="#e2a14d"/><ellipse cx="48" cy="56" rx="23" ry="37" fill="#ffda7b"/><ellipse cx="48" cy="56" rx="12" ry="19" fill="#e6a749"/><path d="M44 48Q56 43 52 58" fill="none" stroke="#fff3c4" stroke-width="4"/></g><g transform="rotate(24 96 58)"><ellipse cx="96" cy="58" rx="23" ry="40" fill="#f9cf76"/><path d="M97 38C124 29 124 85 97 78Q106 57 97 38Z" fill="#e89d4a"/><path d="M115 50Q135 57 115 67" fill="none"/></g><path d="M67 18V7M58 21L51 13M76 21L84 12" stroke="#d5892e" stroke-width="4"/>',
   cubitrod:'<g transform="rotate(-25 70 54)"><path d="M12 41H128V67L121 73H5V47Z" fill="#c77a46"/><path d="M5 47H121V73H5Z" fill="#ffcc81"/><path d="M5 47L12 41H128L121 47Z" fill="#ffedbd"/><path d="M17 48V65M25 48V55M33 48V55M41 48V65M49 48V55M57 48V55M65 48V65M73 48V55M81 48V55M89 48V65M97 48V55M105 48V55M113 48V65" fill="none"/></g>',
@@ -967,7 +1101,7 @@ function notesFor(i){
  // The two older models share a drawing, but point to different museum records.
  return fieldNotes[i===4?'wall':i===9?'granary':rewards[i]?.[2]]
 }
-rewards.push(...[["曠野旅伴",[10157,10158,10169],"trailcat","比較出 12:11，那一夜眾人吃飯反而要穿上鞋。兩次指示要人準備迎接甚麼？",10158],["蒲草箱",[10157],"basket2","把創 6:14 和出 2:3 並讀，兩個容器都經過甚麼處理？"],["木磚模",[10156,10160],"mould","法老抽走了哪一道工序的供應？每天交磚的數目有沒有變？"],["米利暗的手鼓",[10171],"timbrel","一人發起，眾人應答。試把詩 136 的重複句交給另一組人朗讀。"],["約櫃",[10208,10220],"ark","讀出 37:1–9 的製作記錄，再讀出 40:20–21。誰把甚麼放進去？幔子最後遮住甚麼？"],["以弗得",[10211,10222],"ephod","再看出 39:3，工匠怎樣令金可以和線一同編織？"],["會幕的幔子",[10209,10223],"veil","讀利 16:2，誰不可隨時進去？再看來 10:19–22，誰可以靠着耶穌的血進到神面前？"],["素祭的細麵",[10225],"meal","若連兩隻鳥也負擔不起，利 5:11–13 容許人帶細麵。這次獻的是甚麼祭？為甚麼不加油和乳香？"]])
+rewards.push(...[["曠野旅伴",companionUnits.trailcat.ids,"trailcat","比較出 12:11，那一夜眾人吃飯反而要穿上鞋。兩次指示要人準備迎接甚麼？",10158],["蒲草箱",[10157],"basket2","把創 6:14 和出 2:3 並讀，兩個容器都經過甚麼處理？"],["木磚模",[10156,10160],"mould","法老抽走了哪一道工序的供應？每天交磚的數目有沒有變？"],["米利暗的手鼓",[10171],"timbrel","一人發起，眾人應答。試把詩 136 的重複句交給另一組人朗讀。"],["約櫃",[10208,10220],"ark","讀出 37:1–9 的製作記錄，再讀出 40:20–21。誰把甚麼放進去？幔子最後遮住甚麼？"],["以弗得",[10211,10222],"ephod","再看出 39:3，工匠怎樣令金可以和線一同編織？"],["會幕的幔子",[10209,10223],"veil","讀利 16:2，誰不可隨時進去？再看來 10:19–22，誰可以靠着耶穌的血進到神面前？"],["素祭的細麵",[10225],"meal","若連兩隻鳥也負擔不起，利 5:11–13 容許人帶細麵。這次獻的是甚麼祭？為甚麼不加油和乳香？"]])
 // Append after the original 110 prizes. Saved prize ids are shared across devices.
 const yearLegs=[
  ['田邊留穗','祭壇旁的聖潔走到田邊，成了留給別人的一角。下一卷仍從會幕傳出聲音，這次要數點誰？'],
@@ -1233,6 +1367,7 @@ function registerStudyExtras(extras){
  for(const [kind,name,ids,key,passage,code,label,question,body,ask,design,references] of extras){
   const prize=[name,ids,kind,ask]
   if(palDescriptions[kind]){
+   prize[1]=companionUnits[kind].ids
    companionIds[kind]=rewards.length
    prize.push(ids[0])
   }
@@ -1414,6 +1549,7 @@ Object.assign(palDescriptions,{
  "oilcat": "戴珊瑚色頭巾、往陶罐倒油的小貓",
  "figcat": "戴着葉冠、抱着一籃夏果的橘虎斑貓",
  "lilycat": "披淡紫色披肩、捧着白百合的小白貓",
+ "troughcat": "繫青綠領巾的淺橘虎斑貓，拿着乾草在飼料槽旁側頭豎耳",
  "sailcat": "繫藍頭巾、手握木槳，腳邊有小魚的三色貓"
 })
 Object.assign(exhibits,{
@@ -1430,11 +1566,11 @@ Object.assign(exhibits,{
  guide664:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/444332/853687/main-image","長衣殘片｜可能來自埃及，公元五至六世紀","The Met · 90.5.854 · Gift of George F. Baker, 1890 · CC0","https://www.metmuseum.org/art/collection/search/444332"],
  guide706:["https://images.metmuseum.org/CRDImages/an/web-large/DP110618.jpg","象牙透雕家具飾板｜新亞述時期，約公元前九至八世紀，可能出自敘利亞","The Met · 57.80.20 · Fletcher Fund, 1957 · CC0","https://www.metmuseum.org/art/collection/search/324701"],
  guide708:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/552485/1229286/main-image","有蓋小籃｜埃及底比斯，約公元前 721–525 年","The Met · 22.3.65a, b · Rogers Fund and Edward S. Harkness Gift, 1922 · CC0","https://www.metmuseum.org/art/collection/search/552485"],
- guide717:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/555953/1178671/main-image","釀酒、製餅和屠宰木模型｜埃及梅爾（Meir）出土，約公元前 2030–1640 年，11.150.12","The Met · 11.150.12 · Rogers Fund, 1911 · 公有領域","https://www.metmuseum.org/art/collection/search/555953"],
- guide720:["https://collectionapi.metmuseum.org/api/collection/v1/iiif/544255/1227574/main-image","耕田的人｜埃及中王國，約公元前 1981–1885 年，彩繪木模型","The Met · 36.5 · Gift of Valdemar Hammer Jr., in memory of his father, 1936 · 公有領域","https://www.metmuseum.org/art/collection/search/544255"],
- guide334941:["https://images.metmuseum.org/CRDImages/dp/web-large/DP805174.jpg","兩朵白百合習作｜法國畫家 Antoine Berjon，水粉與粉筆，年代未詳","The Met · 28.40.11 · Harris Brisbane Dick Fund, 1928 · 公有領域","https://www.metmuseum.org/art/collection/search/334941"],
- guide726:["https://images.metmuseum.org/CRDImages/dp/web-large/DP833238.jpg","風暴中的船｜Stefano della Bella，約 1645–50 年","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/410876"],
- guide730:["https://images.metmuseum.org/CRDImages/es/web-large/DP-47194-004.jpg","約拿故事圖飾盒｜十八世紀","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/201981"]
+ guide717:["hosea-731-555953.jpg","釀酒、製餅和屠宰木模型｜埃及梅爾（Meir）出土，約公元前 2030–1640 年，11.150.12","The Met · 11.150.12 · Rogers Fund, 1911 · 公有領域","https://www.metmuseum.org/art/collection/search/555953"],
+ guide720:["jeremiah-oxen-pair.jpg","耕田的人｜埃及中王國，約公元前 1981–1885 年，彩繪木模型","The Met · 36.5 · Gift of Valdemar Hammer Jr., in memory of his father, 1936 · 公有領域","https://www.metmuseum.org/art/collection/search/544255"],
+ guide334941:["hosea-lilies-334941.jpg","兩朵白百合習作｜法國畫家 Antoine Berjon，水粉與粉筆，年代未詳","The Met · 28.40.11 · Harris Brisbane Dick Fund, 1928 · 公有領域","https://www.metmuseum.org/art/collection/search/334941"],
+ guide726:["jonah-740-410876.jpg","〈水〉，風暴中的船｜Stefano della Bella，約 1645–1650 年，蝕刻版畫","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/410876"],
+ guide730:["jonah-744-201981.jpg","約拿故事煙草盒｜荷蘭，十八世紀","The Met · 公有領域 · 館藏原頁","https://www.metmuseum.org/art/collection/search/201981"]
 })
 registerStudyExtras([
  ["shard","灰中的瓦片",[10637],"guide674","約伯記 2:7–13","JOB/2","灰中的一雙手",
@@ -1546,6 +1682,520 @@ registerStudyExtras([
   "插畫的枝架和棚頂是想像的搭法。館方介紹說，盒底刻着約拿向城民宣講的一幕。換成第四章第 5 節，要把他移到哪裏？",
   [["希伯來文逐字對照 · 約拿書 4:5","https://biblehub.com/text/jonah/4-5.htm"]]]
 ])
+// Append after the original 210 reward slots. A new reader can see the
+// silhouette and reading condition without the answer to the day's question.
+Object.assign(exhibits,{
+ isaTrough:['isaiah-donkey.jpg','陶驢側身站立，背上有小環。埃及底比斯，約主前 1550–1300 年，長九厘米。','The Met · 12.181.273 · Rogers Fund, 1912 · 公有領域','https://www.metmuseum.org/art/collection/search/554340'],
+ isaCargo:['isaiah-cargo.jpg','雙耳陶罐，塞浦路斯，約主前六至五世紀，高 57.8 厘米。留意兩耳之間的腓尼基文字。','The Met · 74.51.2300 · The Cesnola Collection, Purchased by subscription, 1874–76 · 公有領域','https://www.metmuseum.org/art/collection/search/241854'],
+ isaBoat:['isaiah-boat.jpg','船尾伸出一支長槳，船中有小篷。埃及底比斯的漁獵船模型，約主前 1981–1975 年。這是彩繪木模型，並非使者的船。','The Met · 20.3.6 · Rogers Fund and Edward S. Harkness Gift, 1920 · 公有領域','https://www.metmuseum.org/art/collection/search/544126'],
+ isaYoke:['isaiah-yoke.jpg','兩頭牛並排拉着犁，留意牛頭上方連着兩邊的橫木。埃及中王國，彩繪木模型，約主前 1981–1885 年。','The Met · 36.5 · Gift of Valdemar Hammer Jr., in memory of his father, 1936 · 公有領域','https://www.metmuseum.org/art/collection/search/544255'],
+ isaFlint:['isaiah-flint.jpg','收割鐮刀的一片燧石刃，下緣有小齒。埃及孟斐斯地區，約主前 1200–1080 年。','The Met · 09.180.1378 · Rogers Fund, 1909 · 公有領域','https://www.metmuseum.org/art/collection/search/568292']
+})
+registerStudyExtras([
+ ["troughcat","豎耳旅伴",[10731],"isaTrough","以賽亞書 1:2–3","ISA/1","兩個「主人」",
+  "牛和驢各有一個「主人」，希伯來文也重複用了同一個詞嗎？",
+  "把和修第 3 節兩個「主人」圈起來。牛認得的是 קֹנֵהוּ（qōnēhû），用一個分詞指擁有牠的那一位。到了驢，跟在「槽」後面的是 בְּעָלָיו（bəʿālāyw），這次用名詞說牠的主人。兩個詞在這裏都可以譯作主人。詩人換了說法，卻把「認識」這個動詞留給兩隻動物合用。讀到以色列，這個動詞再出現，前面多了哪個字？",
+  "再由第 2 節讀到第 4 節。上主說起人和自己的關係，先說「兒女」，又說「我的民」。第 4 節末了，這群人把背向着誰？",
+  "館藏小陶驢讓人看見古埃及人如何塑造驢身，沒有畫出先知說的食槽。貓的耳朵回應第 2 節的呼喚。領巾、乾草和木槽的形狀由畫者設計，並非猶大飼養牲畜的考古復原。",
+  [["原文底本 · OSHB 賽 1:2–4","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · 分詞與擁有者","https://biblehub.com/hebrew/7069.htm"],["BDB · 驢的主人","https://biblehub.com/hebrew/1167.htm"],["NET · 賽 1:3 省略的動詞","https://www.biblegateway.com/passage/?search=Isaiah+1&version=NET"]]],
+ ["vinehook","修枝的鐮刀",[10732],"isaFlint","以賽亞書 2:3–4","ISA/2","一個「打」字，兩件工具",
+  "讀到第二件兵器時，詩人有沒有再寫一次「打」字？",
+  "中文說把刀打成犁頭，把槍打成鐮刀。希伯來文在兩組兵器之前只寫一次 וְכִתְּתוּ（wəḵittəṯû，他們要打製）。讀到第二組，口裏雖然沒有再讀這個動詞，心裏已把那一下接上了。往後讀到第 20 節，又有兩件東西共用一個動詞，這回是金偶像和銀偶像。",
+  "把第 4 節的兵器和第 20 節的偶像分成兩行。哪一行要動手改造，哪一行要拋掉？第 8 節特別提到誰的手指？",
+  "第 4 節寫出兩件農具，沒有畫出刀形。彎鉤和內刃參照 NET 第 4 節的修枝刀說明。木柄、鉚釘和剪下的綠枝是想像。館藏的燧石片原屬埃及收割穀物的鐮刀，數片嵌入木柄。它讓我們比較另一種鐮刀，不能用來復原經文的修枝刀。",
+  [["原文底本 · OSHB 賽 2:4、8、20","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · 打製","https://biblehub.com/hebrew/3807.htm"],["BDB · 修枝刀","https://biblehub.com/hebrew/4211.htm"],["NET · 賽 2:4 農具形制","https://www.biblegateway.com/passage/?search=Isaiah+2&version=NET"]]]
+])
+registerStudyExtras([
+ ["brokenyoke","折斷的軛",[10738,10739],"isaYoke","以賽亞書 9:4","ISA/9","誰的肩頭？",
+  "兩次提到米甸，兩次提到軛。怎樣看得出，說話的人已經轉過身來，向着受壓的人說話？",
+  "軛是套在牲畜身上、讓牠們拉動重物的器具。以賽亞借它說人怎樣受欺壓。九章 4 節的 שִׁכְמוֹ（šiḵmô）末尾是「他的」。整群百姓當作一個人來說，和修就譯作「他們」所負的重軛。十章 27 節變成 שִׁכְמֶךָ（šiḵmeḵā），「你的肩頭」。緊接着連頸項也帶同一個「你的」。原來剛才聽人講述的那一群，現在可以親耳聽見上主對自己說話。",
+  "重讀九章 4 節的「你都已經折斷」，再讀十章 24–27 節的「你的肩頭」。兩次說「你」，各在向誰說話？",
+  "經文說到軛折斷。橫木跨過兩頭牛的樣子參考埃及耕田模型。模型的軛是完整的。斷口、飛起的木屑和垂下的青綠繩圈是插畫想像，不能據此復原猶大的農具。",
+  [["原文底本 · OSHB 賽 9:3（和修 9:4）、10:24–27","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · 肩頭與負重","https://biblehub.com/hebrew/7926.htm"],["BDB · 軛與服役","https://biblehub.com/hebrew/5923.htm"],["NET · 賽 9:3–4，受話者與集合單數","https://www.biblegateway.com/passage/?search=Isaiah+9&version=NET"],["NET · 賽 10:27，肩頭上的重擔","https://www.biblegateway.com/passage/?search=Isaiah+10&version=NET"]]]
+])
+registerStudyExtras([
+ ["reedboat","使者的蒲草船",[10744,10157],"isaBoat","以賽亞書 18:1–3","ISA/18","河邊和水面上的差派",
+  "蒲草箱和蒲草船，除了同一種材料，還有哪一個動作把兩段經文連起來？",
+  "摩西的母親取了蒲草箱，把嬰孩放在裏面。以賽亞提到的船也用蒲草，兩處都是 גֹּמֶא（gōmeʾ，紙莎草）。再看看誰打發誰去。出埃及記說法老的女兒「派」使女去拿箱子，以賽亞書說那地「差遣」使者走水路。兩個動詞都出自 שׁלח（šālaḥ，差派）。一邊只要走到河邊的蘆葦中，一邊卻要乘船遠行。",
+  "重讀出埃及記二章 3–5 節，留意是誰先看見箱子。再讀以賽亞書十八章 2–3 節，使者出發以後，輪到誰要看、要聽？",
+  "經文寫使者乘蒲草船。船身兩端翹起、小篷和長槳取意於下方較早的埃及漁獵船模型。用蜜黃色畫一束束草莖，青綠色繩索、空船和水紋都是插畫想像。古實使者的船有沒有篷，經文沒有說。",
+  [["出 2:3、5 · 蒲草與差派，OSHB","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Exod.xml"],["賽 18:2 · 差遣和蒲草，OSHB","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · 蒲草的兩種用途","https://biblehub.com/hebrew/1573.htm"],["BDB · 派人前往","https://biblehub.com/hebrew/7971.htm"],["NABRE · 賽 18:1–2，捆紮草莖","https://bible.usccb.org/bible/isaiah/18"]]]
+])
+registerStudyExtras([
+ ["cargoamphora","拋下的貨物",[10748,10726],"isaCargo","以賽亞書 23:8–9","ISA/23","誰讓船輕了？",
+  "他施這個地名，怎會把船上的貨物和岸上的商人連在一起？",
+  "約拿上了一艘往他施的船。風浪一來，水手把貨物拋進海裏，為要「減輕」載重。以賽亞叫他施的船隻哀號，說起推羅那些受人尊重的商人，誰能使他們被人看輕？兩處都用了 לְהָקֵל（ləhāqēl）。同一個動詞，都帶着「為要」的意思。水手想減去貨物的重量。先知說，萬軍之耶和華要使世人眼中舉足輕重的人失去尊榮。",
+  "回到約拿書一章 3–5 節，再讀以賽亞書二十三章 8–9 節。水手想保住甚麼？商人又有甚麼連自己也保不住？",
+  "約拿書只說船上有貨物。雙耳和尖底取材自館藏陶罐。地中海東部的沉船遺址曾發現同類器物。綠帶、水花和傾側的角度是插畫演繹，無法知道水手拋下的是哪種貨物。",
+  [["拿 1:5 · 水手拋貨的目的，OSHB","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml"],["賽 23:9 · 降卑尊貴者，OSHB","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["Brown–Driver–Briggs · קלל，使役式兩義，拿 1:5 和賽 23:9","https://biblehub.com/hebrew/7043.htm"],["NABRE · 拿 1:3–5，往他施的船","https://bible.usccb.org/bible/jonah/1"],["The Met · New Perspectives on Phoenician Sailing，沉船和貨物","https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/phoenician-sailing"]]]
+])
+// Append Micah after the five Isaiah additions. Saved reward numbers never move.
+palDescriptions.surveyorcat='繫青綠領巾的橘白貓伏低身子，一爪按着繩圈，另一爪拉住繫在木樁上的繩'
+exhibits.micRope=['micah-rope.jpg','看右邊的繩結，再沿着一股股纖維繞回中間。這段繩直徑一厘米，出土於埃及底比斯，約主前 1550–1300 年。館方推測可能用棕櫚纖維製成。','The Met · 12.181.219 · Rogers Fund, 1912 · 公有領域 · CC0','https://www.metmuseum.org/art/collection/search/554338']
+registerStudyExtras([
+ ["surveyorcat","量地旅伴",[30766],"micRope","彌迦書 2:4–5","MIC/2","繩子為誰拉開？",
+  "哀歌還在唱「我們的田地」，歌聲一停，彌迦怎樣稱呼聽歌的人？",
+  "先在第四節開頭找「你們」。עֲלֵיכֶם（ʿălêḵem）末尾的「你們」是複數。聽完哀歌，再看第五節的 לְךָ（ləḵā，為你），這次是單數。在和修「你必無人」後面停一停。沒有人為你做甚麼？和修寫「抽籤拉繩」，旁註解作「劃地為界」。那根量繩本來可以在眾人面前劃出你的一份。如今，竟沒有人為你拉開它了。",
+  "回到第二節，看看誰有本事把別人的田佔去。再讀第五節，試把「為你」放在「抽籤拉繩」前面。這一次，誰連自己的一份也分不到？",
+  "旅伴按着繩圈，伸爪拉直一段繩，讓我們看見第五節說沒有人來做的事。繩股扭合和盤繞的模樣可跟下圖比較。館方只稱這件埃及藏品為繩，沒有說它曾用來量地。經文沒有提到木樁。把繩的一端繫在樁上，配上橘白貓和青綠領巾，都是畫者的想像。",
+  [["和修神版 · 彌 2:2、4–5 及「抽籤拉繩」旁註","https://www.bible.com/zh-TW/bible/2625/MIC.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["OSHB · 彌 2:4–5，兩個人稱詞尾","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mic.xml"],["逐詞對照 · 彌 2:4 的複數","https://biblehub.com/text/micah/2-4.htm"],["逐詞對照 · 彌 2:5 的單數","https://biblehub.com/text/micah/2-5.htm"],["Brown–Driver–Briggs · חֶבֶל 第二義，量繩","https://biblehub.com/hebrew/2256.htm"],["NET · 彌 2:5，分地與失去份額","https://www.biblegateway.com/passage/?search=Micah+2&version=NET"],["The Met · Rope，原圖","https://images.metmuseum.org/CRDImages/eg/web-large/12.181.219.jpg"],["The Met · 圖像開放使用","https://www.metmuseum.org/hubs/open-access"],["CC0 1.0 · 使用條款","https://creativecommons.org/publicdomain/zero/1.0/"]]]
+])
+exhibits.micGranary=['micah-granary.jpg','沿右邊的梯級向上看，左上方坐着的人膝上攤着甚麼？這座木製糧倉模型有書記和監工，長 38 厘米，出土於埃及艾斯尤特，約主前 2030–1850 年。','The Met · 11.150.3 · Rogers Fund, 1911 · 公有領域 · CC0','https://www.metmuseum.org/art/collection/search/555954']
+registerStudyExtras([
+ ["scantephah","小量斗",[10770],"micGranary","彌迦書 6:10","MIC/6","滿到斗口，仍然少了",
+  "如果穀物已經裝到斗口，買的人還會少收嗎？",
+  "把小斗裏的穀倒進一個足量的斗，斗口下方便會空出一截。和修說「變小了的伊法」。伊法是量穀物等乾貨用的容量單位，也可以指量器。第十一節才輪到天平和法碼，用來稱重量。兩句話中間還藏着一條線索。第十節「不義之財」的「不義」，和第十一節「不公道的天平」的「不公道」，原文都用 רֶשַׁע（rešaʿ）。同一個詞，把家中積下的財物和做買賣的手法連在一起。",
+  "重讀第十、十一節。先看惡人家中多了甚麼，再看手中的量斗和袋裏的法碼。誰拿回家的東西可能少了？",
+  "彌迦提到變小了的伊法。小圖把穀粒畫到斗口，方便想像一斗也可以短少。圓形斗口、木板和青綠色的箍都由畫者設計。下圖可見糧倉裏有人搬運，有人記錄。從這件埃及模型看不出猶大的量斗有多大。",
+  [["和修神版 · 彌 6:10–11，伊法和法碼","https://www.bible.com/zh-TW/bible/2625/MIC.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["OSHB · 彌 6:10–11 的兩次 רֶשַׁע","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mic.xml"],["Brown–Driver–Briggs · אֵיפָה，容量與量器","https://biblehub.com/hebrew/374.htm"],["Brown–Driver–Briggs · רָזוֹן 第三義，短少","https://biblehub.com/hebrew/7332.htm"],["Brown–Driver–Briggs · רֶשַׁע，彌 6:10–11 兩處用例","https://biblehub.com/hebrew/7562.htm"],["NET · 彌 6:10–11，量斗與稱重的兩種欺詐手法","https://www.biblegateway.com/passage/?search=Micah+6&version=NET"],["The Met · 糧倉模型第四視角原圖","https://images.metmuseum.org/CRDImages/eg/web-large/11.150.3_view_4.jpg"],["The Met · 圖像開放使用","https://www.metmuseum.org/hubs/open-access"],["CC0 1.0 · 使用條款","https://creativecommons.org/publicdomain/zero/1.0/"]]]
+])
+// Read Nahum 3 before opening the mould. Keep the earlier Exodus mould separate.
+exhibits.namMould=['nahum-brickmould.jpg','木製磚模模型，長 9.9 厘米，闊 6 厘米。看看中空的木框，前面那塊木板在兩端各伸出一小截。出土於埃及底比斯帝王谷 KV 20 墓前的奠基埋藏，約主前 1473–1458 年。','The Met · 30.8.7 · Theodore M. Davis Collection, Bequest of Theodore M. Davis, 1915 · 公有領域 · CC0','https://www.metmuseum.org/art/collection/search/573656']
+registerStudyExtras([
+ ["brickmould","圍城的磚模",[10775],"namMould","那鴻書 3:13–14","NAM/3","要用力的兩個地方",
+  "那鴻書三章十四節，尼尼微要加固堡壘。讀到這節末了，手裏可以握緊的又是甚麼？",
+  "這一連串命令中，有兩道用了同一個希伯來文字根 חזק。先是 חַזְּקִי（ḥazzəqî），叫尼尼微加固堡壘。說到取土踹泥，末了一句又聽到 הַחֲזִיקִי（haḥăzîqî），這一回可以解作抓緊。連着後面的名詞 מַלְבֵּן（malbēn）來看，《中文標準譯本》譯作「修繕磚窯」，《和合本修訂版》作「做成磚模」，《新譯本》作「緊握磚模」。踹過的泥正好壓進木框，移開框，磚就成了形。按磚模的讀法，先知從整座城的防務，一直說到手裏這件工具。第十五節開頭的 שָׁם（šām，「在那裏」）讓人想到剛才忙着造磚的地方。詩裏沒有說明確切地點。",
+  "從第十三節一口氣讀到第十五節。第十三節，火燒了甚麼？第十五節，火又要吞滅誰？把第十四節夾在兩處火光中間再讀一次。叫人預備守城的命令，語氣有甚麼不同？",
+  "小圖按經文裏的水和泥，添了一滴水和幾團濕泥。木框兩端伸出的形狀參考下圖，木紋、顏色和泥黏在框上的位置由畫者設計。館藏是埃及人做的模型，年代早得多，無法據此推算尼尼微的磚有多大。",
+  [["和修神版 · 鴻 3:13–15，門閂、磚模與「在那裏」","https://www.bible.com/zh-TW/bible/2625/NAM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["中文標準譯本 · 鴻 3:14，修繕磚窯","https://www.bible.com/zh-TW/bible/312/NAM.3.CSBT"],["新譯本 · 鴻 3:14，緊握磚模","https://www.bible.com/zh-TW/bible/40/NAM.3.CNV"],["OSHB · Nah.3.13–15，兩道命令和火的動作","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Nah.xml"],["Brown–Driver–Briggs · חָזַק，Piel 加固、Hiphil 抓緊","https://biblehub.com/hebrew/2388.htm"],["Brown–Driver–Briggs · מַלְבֵּן 第一義，磚模","https://biblehub.com/hebrew/4404.htm"],["Brown–Driver–Briggs · שָׁם，放在句首的「在那裏」","https://biblehub.com/hebrew/8033.htm"],["NET · 鴻 3:14–15，抓緊磚模及火吞滅的比喻","https://www.biblegateway.com/passage/?search=Nahum+3&version=NET"],["David J. Clark 及 Howard A. Hatton · A Handbook on the Book of Nahum，3:14，守城命令及製磚工序","https://tips.translation.bible/tip_verse/nah-314/"],["Clark 及 Hatton · 同書 3:15，「在那裏」的指向","https://tips.translation.bible/tip_verse/nah-315/"],["The Met · 木製磚模模型原圖，30.8.7","https://images.metmuseum.org/CRDImages/eg/web-large/30.8.7.jpg"],["The Met · 圖像開放使用","https://www.metmuseum.org/hubs/open-access"],["CC0 1.0 · 使用條款","https://creativecommons.org/publicdomain/zero/1.0/"]]]
+])
+// The two readings belong together. Preserve Miriam's earlier rectangular drum.
+exhibits.isaFrame=['isaiah-framedrum.jpg','持鼓女子陶像，塞浦路斯文化，約主前 600–480 年，高 11.1 厘米。先找她兩邊的手肘，再順着手臂看。兩手之間只露出窄窄的鼓邊。','The Met · 74.51.1678 · The Cesnola Collection, Purchased by subscription, 1874–76 · 公有領域 · CC0','https://www.metmuseum.org/art/collection/search/241233']
+registerStudyExtras([
+ ["framedrum","詩裏的手鼓",[10777,10783],"isaFrame","以賽亞書 24:8","ISA/24","「每打一下」的拍子",
+  "以賽亞書三十章三十二節，《和合本修訂版》寫「節奏」，《新譯本》寫「聲音」。猜猜看，希伯來文用了哪一個詞？",
+  "這兩個詞都沒有寫出來。二十四章八節，鼓和琴各佔一行，中間隔着狂歡者的喧嘩。到了三十章三十二節，鼓和琴緊挨在一起。仔細看 בְּתֻפִּים וּבְכִנֹּרוֹת（伴着鼓，也伴着琴），兩個樂器的名字前都加了同一個小小的介詞 ב。聽見前面說「每打一下」，你很容易聽出鼓點，彷彿每一杖都有人跟着敲一下。再往前讀，第二十九節已經有人歡歡喜喜地唱歌，鼓和琴也可以是伴着他們歡慶的樂聲。",
+  "再讀三十章二十九至三十二節。「你們」唱起歌來像在過節。亞述卻聽見誰的聲音就驚惶？留心詩中誰在唱歌，誰手裏有杖。詩人沒有把杖交給唱歌的人。",
+  "《中文標準譯本》寫「搖鈴鼓」，但從這件陶像看不出鼓邊有沒有金屬鈴片。小圖參考她手中薄薄的鼓框，把鼓轉過來，讓你看見鼓面。圓形是框鼓的一種做法，藍綠色的邊、花紋和兩旁的震動線由畫者設計。看這件塞浦路斯陶像，只能幫助我們想像持鼓的姿勢。",
+  [["和修神版 · 賽 24:7–9，擊鼓之樂和彈琴之樂","https://www.bible.com/zh-TW/bible/2625/ISA.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["和修神版 · 賽 30:29–32，歌聲和「節奏」","https://www.bible.com/zh-TW/bible/2625/ISA.30.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 賽 30:29–32，「聲音」","https://www.bible.com/zh-TW/bible/40/ISA.30.CNV"],["中文標準譯本 · 賽 30:29–32，搖鈴鼓、彈豎琴","https://www.bible.com/zh-TW/bible/312/ISA.30.CSBT"],["OSHB · Isa.24.8 及 Isa.30.32，兩種樂器、單複數和字首的介詞","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["Brown–Driver–Briggs · תֹּף，鼓，H8596","https://biblehub.com/hebrew/8596.htm"],["Brown–Driver–Briggs · כִּנּוֹר，琴，H3658","https://biblehub.com/hebrew/3658.htm"],["Ogden 及 Sterk · A Handbook on Isaiah，24:8，三行詩的排法","https://tips.translation.bible/tip_verse/isa-248/"],["Ogden 及 Sterk · 同書 30:31，亞述聽見的聲音","https://tips.translation.bible/tip_verse/isa-3031/"],["Ogden 及 Sterk · 同書 30:32，節拍或歡慶的讀法。另見頁內 Human-made Things in the Bible 的框鼓條目","https://tips.translation.bible/tip_verse/isa-3032/"],["NET · 賽 30:32，樂器前的「伴着」","https://www.biblegateway.com/passage/?search=Isaiah+30&version=NET"],["The Met · 持鼓女子陶像原圖，74.51.1678","https://images.metmuseum.org/CRDImages/gr/web-large/DP101732.jpg"],["The Met · 公有領域圖像的開放使用","https://www.metmuseum.org/policies/image-resources"],["CC0 1.0 · 使用條款","https://creativecommons.org/publicdomain/zero/1.0/"]]]
+])
+// Append after the Isaiah drum so existing journal IDs stay unchanged.
+palDescriptions.palmscat="藍灰色的俄羅斯藍貓穿淡黃綠邊闊袖袍，跪在方臺上，仰起臉，兩隻前掌向上攤開"
+exhibits.chrPalms=["chronicles2-palms.jpg","Jan Luyken《所羅門獻殿》，1700 年，蝕刻試印。往畫面右邊找跪在高臺上的王，再看左下角俯伏的人。畫家讓我們一眼看見兩種姿勢。經文先後在甚麼時候寫到它們？","Rijksmuseum · RP-P-OB-44.906 · Jan Luyken · 公有領域","https://www.rijksmuseum.nl/en/collection/object/Inwijding-van-de-tempel-van-Salomo--6f61611a125ea1efadb36f938b30f8c4"]
+registerStudyExtras([
+ ["palmscat","舉手旅伴",[10797,10798],"chrPalms","歷代志下 6:12–13","2CH/6","手向天，臉向地",
+  "王的手朝哪裏伸？眾人俯伏的時候，臉又向着哪裏？",
+  "獻殿時，所羅門在全會眾面前跪下，雙手向天。原文 הַשָּׁמַיְמָה（haššāmaymâ）末了的 ה，說明手向哪裏伸。等到王禱告完畢，眾人看見火降下來，便在石板地俯伏。和修一個「俯伏」，原文還說到臉朝哪裏。אַרְצָה（ʾarṣâ），向着地，也有同一個指方向的字尾。王的手向上，眾人的臉向下，他們敬拜的是同一位主。",
+  "再讀七章 3、6 節。剛才俯伏的人，聽見祭司吹號時是甚麼姿勢？在兩節裏找找，哪一句關於主慈愛的話又出現了？",
+  "六章 13 節的銅臺有多長就有多寬。旅伴也跪在方臺上，露出兩個小肉墊，提醒我們「舉手」也可以譯作「張開雙手」。下圖是後來畫家想像的場面。藍灰毛色、綠腰帶、袖口和矮矮的臺座都是插畫設計，沒有依照古人衣飾或銅臺比例復原。",
+  [["和修神版 · 代下 6:12–13","https://www.bible.com/zh-TW/bible/2625/2CH.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 代下 6:13，張開雙手","https://www.bible.com/zh-TW/bible/40/2CH.6.CNV"],["和修神版 · 代下 7:1–6","https://www.bible.com/zh-TW/bible/2625/2CH.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["中文標準譯本 · 代下 7:3，臉伏於地","https://www.bible.com/zh-TW/bible/312/2CH.7.CSBT"],["OSHB · 2Chr.6.13、7.3，兩處 Sd","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml"],["Open Scriptures · Suffix types，方向字尾","https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html"],["Omanson、Ellington · 代下 6:13，臺上的王","https://tips.translation.bible/tip_verse/2chr-613/"],["Omanson、Ellington · 代下 7:3，臉、地與鋪石","https://tips.translation.bible/tip_verse/2chr-73/"],["Rijksmuseum · Inwijding van de tempel van Salomo，作品與權利","https://www.rijksmuseum.nl/en/collection/object/Inwijding-van-de-tempel-van-Salomo--6f61611a125ea1efadb36f938b30f8c4"],["Rijksmuseum · RP-P-OB-44.906，館藏原圖","https://iiif.micr.io/pDrRR/full/960,/0/default.jpg"]]]
+])
+exhibits.zepSill=["zephaniah-sill.jpg","像地毯的石門檻｜新亞述時期，約主前七世紀，可能來自尼尼微。寬約 74 厘米，厚 6.5 厘米。試找兩朵大花之間，還排着多少朵小花？","The Met · X.153 · Museum Accession · 公有領域（CC0）","https://www.metmuseum.org/art/collection/search/328745"]
+registerStudyExtras([
+ ["stonesill","刻花的石門檻",[10810,10811],"zepSill","西番雅書 1:9","ZEP/1","誰走過這裏？",
+  "門檻上，誰留下了腳印？",
+  "在《西番雅書》找一找「門檻」。第一章 9 節，有人跳過去。目光跟着他們往屋裏走，就看見屋子裏塞滿了殘暴和詭詐。第二章 14 節，眼睛卻從尼尼微的柱頂移到窗戶，再落到門檻上。讀到這裏，你看見誰進出嗎？窗前傳出聲音，門檻上只剩荒涼。和修本兩處都說「門檻」，希伯來文第一處用 מִפְתָּן（mip̄tān），第二處用 סַף（sap̄）。第一處還有個不易察覺的重複。短短半節，兩次用上介詞 עַל（ʿal）。第一次引出上主要追究的人，第二次引出他們跳過的門檻。和修本把兩處的意思分別放進「懲罰」和「跳過」裏。詩中沒有說地上留了誰的腳印，也沒有把這兩處寫成同一座房子的前後。",
+  "再讀第二章 13 至 15 節。門檻上看不見住戶，末了一節卻有人經過。他們有甚麼動作？回看第一章 9 節，有人把房屋塞滿。甚麼東西即使把屋子填滿了，也不能叫人安居？",
+  "這件展品用雪花石膏雕出地毯的花樣。亞述宮殿的門口人來人往，石頭比織物耐磨，開採、搬運和雕刻卻很費工。小圖借了相鄰的兩朵大花和小花邊，把紋樣簡化，顏色、斜看的角度和缺角由畫者設計。經文沒有指明門檻的材質，也無從認定照片中的就是詩人所說的那一塊。",
+  [["和修神版 · 番 1:8–9，誰使房屋充滿","https://www.bible.com/zh-TW/bible/2625/ZEP.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["和修神版 · 番 2:13–15，聲音與門檻，另見 14 節註","https://www.bible.com/zh-TW/bible/2625/ZEP.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["中文標準譯本 · 番 1:9，躍過門檻","https://www.bible.com/zh-TW/bible/312/ZEP.1.CSBT"],["新譯本 · 番 2:14，門檻上必有荒涼","https://www.bible.com/zh-TW/bible/40/ZEP.2.CNV"],["Open Scriptures Hebrew Bible · Zeph.1.9、2.14，介詞與名詞","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zeph.xml"],["Bible Hub · 番 1:9，兩個 עַל，及 הַמִּפְתָּן","https://biblehub.com/text/zephaniah/1-9.htm"],["Bible Hub · 番 2:14，窗戶與 בַּסַּף","https://biblehub.com/text/zephaniah/2-14.htm"],["Brown–Driver–Briggs · מִפְתָּן，H4670","https://biblehub.com/hebrew/4670.htm"],["Brown–Driver–Briggs · סַף，H5592","https://biblehub.com/hebrew/5592.htm"],["Clark、Hatton · UBS Handbook，番 1:9，跳過門檻的幾種解釋","https://tips.translation.bible/tip_verse/zeph-19/"],["Clark、Hatton · UBS Handbook，番 2:14，荒涼、鳥鳴與門口","https://tips.translation.bible/tip_verse/zeph-214/"],["Swete · 希臘文舊約，番 2:14，κόρακες 及門道","https://biblehub.com/sepd/zephaniah/2.htm"],["The Met · X.153，仿地毯的石門檻、材質及殘存紋樣","https://www.metmuseum.org/art/collection/search/328745"],["The Met · Open Access，公有領域圖像 CC0","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.pausecat="戴着珊瑚色菱紋紫斗篷的玳瑁色德文卷毛貓，金棕斑紋，停步回頭，側着大耳朵"
+exhibits.habEar=["habakkuk-ear.jpg","埃及的石耳｜Ramessumerysutekh 的耳朵模型，新王國時期，約主前 1300 至 1200 年，高 29.4 厘米。看看耳廓裏的刻字和下方較淺的痕跡。館方參照埃及人獻在神廟的耳形石碑，推想這些耳朵使人想到祈求被聽見。","The Met · 59.99.1 · Rogers Fund, 1959 · Anna-Marie Kellen 攝影 · 公有領域 CC0","https://www.metmuseum.org/art/collection/search/549526"]
+registerStudyExtras([
+ ["pausecat","歇步旅伴",[10812,10815],"habEar","西番雅書 3:17","ZEP/3","他靜默，你為何沉默？",
+  "哪一個字母，讓詩句變成了當面的提問？",
+  "先看和修本的「他在愛中靜默」，再看「為何你保持沉默呢」。在希伯來文裏，這兩個動詞同出於 חרשׁ。把字排在一起，由右往左看。西番雅寫 יַחֲרִישׁ（yaḥărîš），開頭是 י，面向錫安說「他」。哈巴谷寫 תַּחֲרִישׁ（taḥărîš），開頭換了 ת，轉向上主說「你」。兩處都是使役式的未完成式，這裏可以讀作保持安靜。換字母所改變的是人稱。使第二句成為質問的「為何」，在原文前半句已經出現了。這個對照按希伯來文本來讀，古希臘譯本在西番雅那一行卻讀作祂要在愛中更新你。",
+  "把「靜默」前後兩行也讀出來。誰因誰歡喜？再回到哈巴谷那裏，先知眼見誰在吞滅誰？若把上一卷寫給錫安的安慰，直接拿來回答這一次的呼救，我們會漏聽甚麼？",
+  "貓咪走着走着，抬起一隻前掌，回頭側耳聽。石耳啟發了這個動作，讓我們留意說話的方向。這是另一個時代的埃及宗教文物，兩位先知都沒有提到它。德文卷毛貓的大耳朵、玳瑁斑紋和紫斗篷是插畫設計。",
+  [["和合本修訂版．神版 · 番 3:14–18","https://www.bible.com/zh-TW/bible/2625/ZEP.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["中文標準譯本 · 番 3:17，沉默","https://www.bible.com/zh-TW/bible/312/ZEP.3.CSBT"],["新譯本 · 番 3:17，默然愛你","https://www.bible.com/zh-TW/bible/40/ZEP.3.CNV"],["和合本修訂版．神版 · 哈 1:2–4、12–13","https://www.bible.com/zh-TW/bible/2625/HAB.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["中文標準譯本 · 哈 1:13，緘默","https://www.bible.com/zh-TW/bible/312/HAB.1.CSBT"],["新譯本 · 哈 1:13，緘默","https://www.bible.com/zh-TW/bible/40/HAB.1.CNV"],["OSHB · 番 3:17，兩處歡喜之間的動詞","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zeph.xml"],["OSHB · 哈 1:13，疑問詞和兩個第二人稱動詞","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hab.xml"],["OSHB · Hebrew Morphology Codes，動詞人稱","https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html"],["Bible Hub · 番 3:17，Hiphil 第三人稱","https://biblehub.com/text/zephaniah/3-17.htm"],["Bible Hub · 哈 1:13，Hiphil 第二人稱","https://biblehub.com/text/habakkuk/1-13.htm"],["Brown–Driver–Briggs · חרשׁ，H2790，沉默","https://biblehub.com/hebrew/2790.htm"],["Clark、Hatton · UBS Handbook，番 3:17，靜默與更新兩種讀法","https://tips.translation.bible/story/translation-commentary-on-zephaniah-317/"],["Swete · 希臘文舊約，番 3:17，καινιεῖ σε","https://biblehub.com/sepd/zephaniah/3.htm"],["Clark、Hatton · UBS Handbook，哈 1:13，吞滅比自己公義的人","https://tips.translation.bible/story/translation-commentary-on-habakkuk-113/"],["The Met · Open Access，公有領域圖像 CC0","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.habWall=["habakkuk-courtyard.jpg","拿撒勒村生活博物館｜重建民居的內院。沿着右邊牆上的長影往上看，找到木頭伸進石牆的地方了嗎？這是現代搭建的展示，供我們觀察兩種材料如何相接，不能拿來復原哈巴谷時代的房子。","Ian Scott · Interior courtyard in a multi-generational house · 2011 年 5 月 31 日 · Flickr 5806638478，經 Wikimedia Commons · 等比例縮小 · CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Interior_courtyard_in_a_multi-generational_house_(5806638478).jpg"]
+registerStudyExtras([
+ ["wallbeam","會應聲的棟梁",[10816],"habWall","哈巴谷書 2:11","HAB/2","牆裏有一對證人",
+  "哪兩件東西倒轉了次序，也不再說話？",
+  "先讀第 11 節。石頭先喊，接着棟梁應聲。回應誰呢？希伯來文 יַעֲנֶנָּה（yaʿănennāh）在「他要回答」後面還帶着一個陰性單數的「她」。往前找，剛才開口的石頭 אֶבֶן（ʾeḇen）正是陰性單數。原來一句「應聲」，已把屋裏這一對證人連了起來。再讀第 19 節，同樣的 עֵץ（ʿēṣ，木）和石頭，卻是木在先，石在後。這回輪到人向它們喊，叫它們醒來。用來建屋的材料在詩裏會揭發主人的惡行，做成偶像，包上金銀，倒連一口氣也沒有。",
+  "重讀第 9 至 11 節。主人想保住誰的家？他為此剪除了誰？把棟梁的回聲接在第 10 節後面，想想這家裏有甚麼事藏不住。再讀第 19、20 節。最後，全地要在誰面前肅靜？",
+  "經文給了石和木，也給了它們聲音。譯作「棟梁」的 כָּפִיס 在希伯來聖經只見於這一節，究竟是哪一類承托木料，很難說得準。插畫參考內院木端搭在牆上的樣子，畫出一角石牆。木紋、石縫的小草和兩邊的聲線由畫者加上。",
+  [["和修本．神版 · 哈 2:9–12、18–20","https://www.bible.com/zh-TW/bible/2625/HAB.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["中文標準譯本 · 哈 2:11、19，椽木和啞巴石頭","https://www.bible.com/zh-TW/bible/312/HAB.2.CSBT"],["新譯本 · 哈 2:11、19，樹和啞石","https://www.bible.com/zh-TW/bible/40/HAB.2.CNV"],["Open Scriptures Hebrew Bible · 哈 2:11、19，石與木","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hab.xml"],["OSHB · Hebrew Morphology Codes，受詞後綴","https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html"],["Bible Hub · 哈 2:11，呼叫與回應的詞形","https://biblehub.com/text/habakkuk/2-11.htm"],["Bible Hub · 哈 2:19，兩個命令的對象","https://biblehub.com/text/habakkuk/2-19.htm"],["BDB · כָּפִיס，H3714，可能指屋椽或大梁","https://biblehub.com/hebrew/3714.htm"],["BDB · אֶבֶן，H68，石頭","https://biblehub.com/hebrew/68.htm"],["BDB · עֵץ，H6086，樹與木料","https://biblehub.com/hebrew/6086.htm"],["BDB · ענה，H6030，回應","https://biblehub.com/hebrew/6030.htm"],["Clark、Hatton · UBS Handbook，哈 2:11，建材作證","https://tips.translation.bible/story/translation-commentary-on-habakkuk-211/"],["Clark、Hatton · UBS Handbook，哈 2:19，命令物件醒起","https://tips.translation.bible/story/translation-commentary-on-habakkuk-219/"],["Creative Commons · 照片授權 CC BY-SA 2.0","https://creativecommons.org/licenses/by-sa/2.0/"]]]
+])
+exhibits.chrBed=["chronicles2-bed.jpg","埃及新王國時期的摺床模型｜約主前 1550 至 1300 年，長 30.8 厘米。請看兩段木框相接的地方。木框是古物，穿過框邊的繩子是現代補配的。","The Met · Model of a Folding Bed · 20.2.13a–c · Rogers Fund, 1920 · 公有領域 CC0","https://www.metmuseum.org/art/collection/search/545758"]
+registerStudyExtras([
+ ["spicebed","鋪香料的床",[10805,10819],"chrBed","歷代志下 16:13–14","2CH/16","一連三次躺下",
+  "同一個「躺下」，怎樣從一句死訊走到一張床？",
+  "亞撒「與他祖先同睡」，和修本接着說「人把他放在床上」。希伯來文在「同睡」、「放」和「床」裏，接連用上 שׁכב 這三個字母。先是 וַיִּשְׁכַּב（wayyiškaḇ），他躺下。接着是使役式 וַיַּשְׁכִּיבֻהוּ（wayyaškîḇuhû），他們使他躺下。再來是名詞 מִשְׁכָּב（miškāḇ），躺下的地方。第一句是常見的死訊，後兩處卻讓我們看見活着的人，怎樣為離世的人預備安身之處。",
+  "還有一件事要勞動活着的人。第十六章 14 節，他們為誰生火誌哀？第二十一章 19、20 節，同樣葬在大衛城，百姓卻沒有為誰生火？把「為他」讀清楚。點火表達哀悼，經文沒有說把遺體放進火裏。",
+  "中文標準譯本用「棺架」，和修本和新譯本用「床」。譯經手冊推測，這裏很可能是墓室的石臺。埃及的摺床模型只供比較日常用床的構造。小圖借用床面的長方形，畫成低矮的石臺，鋪上經文提及的調和香料。香料的形狀、顏色和排列是想像。",
+  [["中文標準譯本 · 代下 16:13–14","https://www.bible.com/zh-TW/bible/312/2CH.16.CSBT"],["和合本修訂版．神版 · 代下 16:13–14","https://www.bible.com/zh-TW/bible/2625/2CH.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 代下 16:13–14","https://www.bible.com/zh-TW/bible/40/2CH.16.CNV"],["中文標準譯本 · 代下 21:19–20","https://www.bible.com/zh-TW/bible/312/2CH.21.CSBT"],["和合本修訂版．神版 · 代下 21:19–20","https://www.bible.com/zh-TW/bible/2625/2CH.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 代下 21:19–20","https://www.bible.com/zh-TW/bible/40/2CH.21.CNV"],["Open Scriptures Hebrew Bible · 代下 16:13–14、21:19–20","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/2Chr.xml"],["OSHB · Hebrew Morphology Codes，動詞詞幹和人稱","https://hb.openscriptures.org/parsing/HebrewMorphologyCodes.html"],["BDB · שׁכב，H7901，躺下和使人躺下","https://biblehub.com/hebrew/7901.htm"],["BDB · מִשְׁכָּב，H4904，床或躺臥之處","https://biblehub.com/hebrew/4904.htm"],["BDB · שְׂרֵפָה，H8316，誌哀所燃的火","https://biblehub.com/hebrew/8316.htm"],["Omanson、Ellington · UBS Handbook，代下 16:14，安放遺體的地方和誌哀的火","https://tips.translation.bible/tip_verse/2chr-1614/"],["SIL Translator’s Notes · 代下 21:19，百姓沒有生火","https://tips.translation.bible/tip_verse/2chr-2119/"],["The Met · Open Access，公有領域圖像 CC0","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.chrPot=["chronicles2-rim.jpg","塞浦路斯青銅大鍋的口沿和提耳｜青銅時代晚期，約主前 1300–1050 年。順着外圈看，兩邊的弧形提耳還在，鍋身呢？","The Met · 74.51.5685 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0","https://www.metmuseum.org/art/collection/search/244563"]
+registerStudyExtras([
+ ["sharepot","分食的鍋",[10831],"chrPot","歷代志下 35:13–15","2CH/35","不用離開崗位的人",
+  "隔着兩節，一頭是「速速地送」，另一頭卻有人可以留在原地。誰在趕？誰不用走？",
+  "約西亞守逾越節，利未人要做兩種烹調。第 13 節兩次用 בשׁל（bšl，烹煮），怎樣知道哪一次是烤？第一次跟着「用火」，說的是逾越節的羔羊。第二次列出一連三種器皿，鍋裏煮的是其他聖物。緊接着，和修本說「速速地送給眾百姓」。這個「送」很有動感。וַיָּרִיצוּ（wayyārîṣû）來自 רוץ（rûṣ，跑），用的是使役式，像是讓東西跑起來。原文沒說送去時連鍋也端走。到了第 15 節，守門的人不用離開崗位，原因也寫出來了。他們的弟兄已為他們預備。",
+  "從第 14 節的「然後」讀到「直到晚上」。在利未人終於為自己預備的那一刻，還有哪一群人要由他們照顧？再看看「為」字後面的人，試將這頓飯的先後次序讀出來。",
+  "經文列出三種器具，末一種在中文標準譯本、和修本和新譯本分別譯作罐子、釜和煎盤。小圖只畫其中的一口鍋。提耳和口沿借自年代早得多的塞浦路斯殘件，鍋身的弧度、顏色和熱氣由畫者補上。單憑殘件不能知道耶路撒冷的利未人用哪一款鍋。",
+  [["中文標準譯本 · 代下 35","https://www.bible.com/zh-TW/bible/312/2CH.35.CSBT"],["和合本修訂版．神版 · 代下 35","https://www.bible.com/zh-TW/bible/2625/2CH.35.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 代下 35","https://www.bible.com/zh-TW/bible/40/2CH.35.CNV"],["Bible Hub · 35:13 原文與詞形","https://biblehub.com/text/2_chronicles/35-13.htm"],["Bible Hub · 35:15 原文與詞形","https://biblehub.com/text/2_chronicles/35-15.htm"],["BDB · בשׁל，烹煮","https://biblehub.com/hebrew/1310.htm"],["BDB · רוץ，跑、急送","https://biblehub.com/hebrew/7323.htm"],["Bible Hub · 35:13 註釋對讀","https://biblehub.com/commentaries/2_chronicles/35-13.htm"],["The Met · 74.51.5685","https://www.metmuseum.org/art/collection/search/244563"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.seasoncat="一隻銀底深灰斑點的埃及貓，穿金邊深綠背心，雙爪抱住開花的杏枝，仰頭微笑，尾巴有深色環紋。"
+exhibits.jerAlmond=["jeremiah-almond.jpg","扁桃（杏仁樹）植物圖版｜左邊的枝條有花和花蕾，右邊的一枝卻有綠葉和果實。遮住其中一邊，你會靠甚麼認出它？","Franz Eugen Köhler · Köhler’s Medizinal-Pflanzen · 1897 · Wikimedia Commons · 公有領域，縮圖轉存","https://commons.wikimedia.org/wiki/File:Prunus_dulcis_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-250.jpg"]
+registerStudyExtras([
+ ["seasoncat","候時旅伴",[10833,10840],"jerAlmond","耶利米書 1:5–12","JER/1","四次說到「知道」",
+  "耶利米說自己不知道，百姓也不知道。誰肯把這句話說出口？",
+  "試把第 1 章的兩句話跟第 8 章的一行詩排在一起。先是上主說「我尚未將你造在母腹中，就已認識你」，耶利米答「我不知道怎麼說」。再聽詩句的頭尾。鸛鳥「知道自己的季節」，百姓卻「不知道耶和華的法則」。四處都用了 ידע（yādaʿ，認識、知道）。留意最後一次，說「不知道」的是誰？那是上主對百姓的評語。到了下一節，我們才聽見這班人怎樣形容自己。他們說自己有智慧，還有耶和華的律法。倒是那個坦白說自己不知道的年輕人，聽見上主問他看見甚麼，就答得出是一根杏樹枝。",
+  "再試着從「我的話」找到「耶和華的話」。第 1 章 9 節放進先知口中的「我的話」是複數 דְבָרַי（ḏəḇāray）。第 12 節上主看守的「我的話」是單數 דְּבָרִי（dəḇārî）。到第 8 章 9 節，背棄的「話」也是單數。對照讀，誰把話放進人的口中，誰卻把話推開？",
+  "和修本的「杏樹」指結杏仁的扁桃。經文只說一根枝，沒有說耶利米看見花。插畫參考植物圖版加上花朵，讓銀底斑點埃及貓仰頭等候飛鳥。品種和金邊背心是創作，花也不能用來推算先知所處的季節。鳥兒「守候」用 שׁמר（šāmar），跟杏樹諧音的「看守」才是 שׁקד（šāqaḏ）。",
+  [["中文標準譯本 · 耶 1","https://www.bible.com/zh-TW/bible/312/JER.1.CSBT"],["和合本修訂版．神版 · 耶 1","https://www.bible.com/zh-TW/bible/2625/JER.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 耶 1","https://www.bible.com/zh-TW/bible/40/JER.1.CNV"],["中文標準譯本 · 耶 8","https://www.bible.com/zh-TW/bible/312/JER.8.CSBT"],["和合本修訂版．神版 · 耶 8","https://www.bible.com/zh-TW/bible/2625/JER.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 耶 8","https://www.bible.com/zh-TW/bible/40/JER.8.CNV"],["Bible Hub · 1:5 原文與詞形","https://biblehub.com/text/jeremiah/1-5.htm"],["Bible Hub · 1:6 原文與詞形","https://biblehub.com/text/jeremiah/1-6.htm"],["Bible Hub · 1:9 原文與詞形","https://biblehub.com/text/jeremiah/1-9.htm"],["Bible Hub · 1:11 原文與詞形","https://biblehub.com/text/jeremiah/1-11.htm"],["Bible Hub · 1:12 原文與詞形","https://biblehub.com/text/jeremiah/1-12.htm"],["Bible Hub · 8:7 原文與詞形","https://biblehub.com/text/jeremiah/8-7.htm"],["Bible Hub · 8:9 原文與詞形","https://biblehub.com/text/jeremiah/8-9.htm"],["BDB · דבר，話","https://biblehub.com/hebrew/1697.htm"],["BDB · מאס，棄絕","https://biblehub.com/hebrew/3988.htm"],["BDB · ידע，認識、知道","https://biblehub.com/hebrew/3045.htm"],["BDB · שׁקד，杏樹","https://biblehub.com/hebrew/8247.htm"],["BDB · שׁקד，看守","https://biblehub.com/hebrew/8245.htm"],["BDB · שׁמר，留心時令","https://biblehub.com/hebrew/8104.htm"],["Bible Hub · 8:7 註釋對讀","https://biblehub.com/commentaries/jeremiah/8-7.htm"],["Köhler · Prunus dulcis，圖版和解說","https://commons.wikimedia.org/wiki/File:Prunus_dulcis_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-250.jpg"]]]
+])
+exhibits.jerCistern=["jeremiah-cistern.jpg","馬薩達蓄水池內部｜抬頭看光線照進來的地方，再沿着池壁向下看。池裏的水要從外面引進來。","Rachel Lyra Hospodar · Masada cistern · 2007 · Wikimedia Commons · CC BY 2.0 · 等比縮小、重新壓縮","https://commons.wikimedia.org/wiki/File:Masada_cistern_%28425812100%29.jpg"]
+registerStudyExtras([
+ ["splitcistern","裂開的水池",[10834,10846],"jerCistern","耶利米書 2:13","JER/2","泉源前後的名字",
+  "把兩處「活水的泉源」抄下來。若按希伯來文的次序，哪一次要到最後一個字，才讀出泉源的名字？",
+  "兩節都保留一串相同的字，עָזְבוּ מְקוֹר מַיִם חַיִּים（ʿāzəḇû məqôr mayim ḥayyîm），「他們離棄了活水的泉源」。第 2 章把受詞「我」放到這串字前面。上主親自說，百姓離棄的就是我。第 17 章已經沒有提起破裂的水池，卻讓我們再聽見這串字，讀到「活水」之後才添上「耶和華」。三個中譯本都把這個名字移到泉源前面。原來這一句最後念到的，跟全節開頭向以色列的盼望呼喊的，正是同一位。",
+  "回到第 2 章。中文標準譯本的「水窖」，和修本的「水池」，都要有人鑿出來。試把「為自己」三個字也念出聲。花力氣為自己鑿了池，最後卻連哪一件事也辦不到？再把第 17 章 13 節末接着第 14 節讀，聽聽那個名字。",
+  "照片用馬薩達的蓄水設施作比較。當地有引水道在雨季把水送入蓄水池，並非耶利米指名的地方。小圖想像把地層切開，借岩壁畫出池身，添上裂縫和漏出的水滴。照片沒有用來證明池子漏水。",
+  [["中文標準譯本 · 耶 2","https://www.bible.com/zh-TW/bible/312/JER.2.CSBT"],["和合本修訂版．神版 · 耶 2","https://www.bible.com/zh-TW/bible/2625/JER.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 耶 2","https://www.bible.com/zh-TW/bible/40/JER.2.CNV"],["中文標準譯本 · 耶 17","https://www.bible.com/zh-TW/bible/312/JER.17.CSBT"],["和合本修訂版．神版 · 耶 17","https://www.bible.com/zh-TW/bible/2625/JER.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 耶 17","https://www.bible.com/zh-TW/bible/40/JER.17.CNV"],["Bible Hub · 2:13 原文與詞形","https://biblehub.com/text/jeremiah/2-13.htm"],["Bible Hub · 17:13 原文與詞形","https://biblehub.com/text/jeremiah/17-13.htm"],["BDB · מָקוֹר，泉源","https://biblehub.com/hebrew/4726.htm"],["BDB · בֹּאר，水池","https://biblehub.com/hebrew/877.htm"],["BDB · עזב，離棄","https://biblehub.com/hebrew/5800.htm"],["Bible Hub · 2:13 註釋對讀","https://biblehub.com/commentaries/jeremiah/2-13.htm"],["Bible Hub · 17:13 註釋對讀","https://biblehub.com/commentaries/jeremiah/17-13.htm"],["以色列自然與公園管理局 · 馬薩達引水和蓄水系統","https://en.parks.org.il/trip/journey-through-history-at-masada/"],["Rachel Lyra Hospodar · 原圖及授權","https://commons.wikimedia.org/wiki/File:Masada_cistern_%28425812100%29.jpg"],["CC BY 2.0 · 授權連結","https://creativecommons.org/licenses/by/2.0/"]]]
+])
+exhibits.jerBottle=["jeremiah-lachish-bottle.jpg","拉吉出土的雙耳陶瓶｜鐵器時代第二期，約主前八世紀末至七世紀，高 14 厘米。看瓶口、頸部和兩邊的耳，再看小圖分開的幾片。","The Met · 34.126.34 · Gift of Harris D. and H. Dunscombe Colt, 1934 · CC0","https://www.metmuseum.org/art/collection/search/323144"]
+registerStudyExtras([
+ ["shardflask","打碎的瓶",[10847,10848],"jerBottle","耶利米書 19:10–15","JER/19","三次打碎，接着誰挨打？",
+  "瓶要在誰的眼前打碎？下一章一開始，巴施戶珥是親眼看見碎瓶的人嗎？",
+  "在第 19 章 10、11 節，把「打碎」讀三次。先是「你要」打碎瓶，接着是「我要」打碎這民和這城，最後是「人」打碎陶匠的器皿。三次都是 שׁבר（šāḇar），主語從第二人稱到第一人稱，再換成泛指的第三人稱。頭一次還指明了觀眾，就是跟先知同去的人。後來，耶利米已從陀斐特回來，在殿院向眾百姓說話。巴施戶珥聽見預言，經文卻沒有說他也在谷中看見打碎瓶子的一幕。",
+  "沿着「聽」讀過分章的地方。百姓硬着頸項「不聽」，總管卻「聽見」了。同一個 שׁמע（šāmaʿ），他聽後做甚麼？和修說「打」，中文標準譯本說「讓人打」。這裏換了動詞，וַיַּכֶּה（wayyakkeh，擊打）。無論有沒有假手於人，這位總管要為誰身上的傷負責？",
+  "第 19 章 1 節的器物，和修譯「瓷瓶」，中文標準譯本作「瓦罐」，新譯本作「瓦瓶」。原文說陶匠的陶器，不能由中文的「瓷」字判定燒製技術。插畫借了拉吉陶瓶的雙耳和短頸，顏色、斷口和碎片數目都是想像。館藏那件仍能看見完整輪廓。",
+  [["中文標準譯本 · 耶 18","https://www.bible.com/zh-TW/bible/312/JER.18.CSBT"],["和合本修訂版．神版 · 耶 18","https://www.bible.com/zh-TW/bible/2625/JER.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 耶 18","https://www.bible.com/zh-TW/bible/40/JER.18.CNV"],["中文標準譯本 · 耶 19","https://www.bible.com/zh-TW/bible/312/JER.19.CSBT"],["和合本修訂版．神版 · 耶 19","https://www.bible.com/zh-TW/bible/2625/JER.19.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 耶 19","https://www.bible.com/zh-TW/bible/40/JER.19.CNV"],["中文標準譯本 · 耶 20","https://www.bible.com/zh-TW/bible/312/JER.20.CSBT"],["和合本修訂版．神版 · 耶 20","https://www.bible.com/zh-TW/bible/2625/JER.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 耶 20","https://www.bible.com/zh-TW/bible/40/JER.20.CNV"],["Bible Hub · 18:4 原文與詞形","https://biblehub.com/text/jeremiah/18-4.htm"],["Bible Hub · 19:1 原文與詞形","https://biblehub.com/text/jeremiah/19-1.htm"],["Bible Hub · 19:10 原文與詞形","https://biblehub.com/text/jeremiah/19-10.htm"],["Bible Hub · 19:11 原文與詞形","https://biblehub.com/text/jeremiah/19-11.htm"],["Bible Hub · 19:14 原文與詞形","https://biblehub.com/text/jeremiah/19-14.htm"],["Bible Hub · 19:15 原文與詞形","https://biblehub.com/text/jeremiah/19-15.htm"],["Bible Hub · 20:1 原文與詞形","https://biblehub.com/text/jeremiah/20-1.htm"],["Bible Hub · 20:2 原文與詞形","https://biblehub.com/text/jeremiah/20-2.htm"],["BDB · בַּקְבֻּק，瓶","https://biblehub.com/hebrew/1228.htm"],["BDB · חֶרֶשׂ，陶器","https://biblehub.com/hebrew/2789.htm"],["BDB · שׁבר，打碎","https://biblehub.com/hebrew/7665.htm"],["BDB · שׁמע，聽見與聽從","https://biblehub.com/hebrew/8085.htm"],["BDB · נכה，擊打","https://biblehub.com/hebrew/5221.htm"],["Bible Hub · 19:1 註釋對讀","https://biblehub.com/commentaries/jeremiah/19-1.htm"],["Bible Hub · 20:2 註釋對讀","https://biblehub.com/commentaries/jeremiah/20-2.htm"],["The Met · 34.126.34","https://www.metmuseum.org/art/collection/search/323144"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.psTower=["psalms6-city-tower.jpg","耶路撒冷，大衛塔｜Auguste Salzmann，1854 年，紙底片鹽紙相片。站在相機的位置，只看得見城牆的一邊。要繞過哪個轉角，才數得清？","The Met · 2005.100.373.69 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0","https://www.metmuseum.org/art/collection/search/286968"]
+registerStudyExtras([
+ ["citytower","繞城數城樓",[10857,10859],"psTower","詩篇 48:9–13","PSA/48","誰要動身看這座城？",
+  "兩首詩都說到神的右手，也都請人走一趟。哪一趟路是請神走的？",
+  "詩篇 48 篇，會眾在殿中想念神的慈愛，說祂的右手滿了公義。接着「你們」要出發，繞着錫安走，數點城樓，回來才有話傳給後代。第 74 篇第 3 節換了一個方向。舉步的邀請是向「你」一位發出的。詩人求神親自走到聖所被毀的地方。到了第 11 節，同樣稱為「你的右手」（יְמִינֶךָ，yəmîneḵā），這次竟像收回去了。",
+  "重讀詩 48:10–13 和 74:3、9–11。第一群人要把看過的事說給誰聽？第二群人看不見自己的標幟，連哪個關乎將來的問題也無人能答？詩 48 的詩題在希伯來文另佔一節，這裏的第 10 節是原文第 11 節。",
+  "方樓和牆身的高低參考相中輪廓。頂部缺口、拱門位置和樹叢是畫者安排。詩句叫人數城樓，沒有交代數目。十九世紀的照片也無法還原詩人所見的錫安。",
+  [["中文標準譯本 · 詩 48","https://www.bible.com/zh-TW/bible/312/PSA.48.CSBT"],["和合本修訂版．神版 · 詩 48","https://www.bible.com/zh-TW/bible/2625/PSA.48.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 詩 48","https://www.bible.com/zh-TW/bible/40/PSA.48.CNV"],["中文標準譯本 · 詩 74","https://www.bible.com/zh-TW/bible/312/PSA.74.CSBT"],["和合本修訂版．神版 · 詩 74","https://www.bible.com/zh-TW/bible/2625/PSA.74.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 詩 74","https://www.bible.com/zh-TW/bible/40/PSA.74.CNV"],["OSHB · 詩 48:11、13–14，74:3、11，按希伯來文節號","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["BDB · יָמִין，右手","https://biblehub.com/hebrew/3225.htm"],["BDB · פַּעַם，腳步","https://biblehub.com/hebrew/6471.htm"],["BDB · שׁוב，使退回","https://biblehub.com/hebrew/7725.htm"],["A. F. Kirkpatrick · Psalm 48:9–14，從殿中到城外","https://biblehub.com/commentaries/cambridge/psalms/48.htm"],["A. F. Kirkpatrick · Psalm 74:3、11，求主舉步、伸手","https://biblehub.com/commentaries/cambridge/psalms/74.htm"],["The Met · 2005.100.373.69","https://www.metmuseum.org/art/collection/search/286968"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.jerDeed=["jeremiah-sealed-case.jpg","蓋有三個滾印的泥套｜約主前二十至十九世紀，古亞述商人聚居時期。看看覆在外層的印紋，裏面原有一塊記錄裁決的泥版。","The Met · 66.245.19b · Gift of Mr. and Mrs. J. J. Klejman, 1966 · CC0","https://www.metmuseum.org/art/collection/search/328899"]
+registerStudyExtras([
+ ["baruchdeed","封緘和敞開的買契",[10869,10872],"jerDeed","耶利米書 32:10–15","JER/32","兩次交給巴錄",
+  "把兩次「交給巴錄」的句子讀到句號。哪一次交出去的時候，還有許多話未寫上去？",
+  "耶利米書 32:12 和 36:32 都用 נָתַן（nāṯan，交給）這個動詞。第一處，契上已經有人簽了字，還有一群人親眼看着交收。第二處，耶利米交出另一卷，巴錄接過才把先前燒去的話逐一寫下，末了還加上許多相仿的話。兩次都是交給巴錄，交託他的工作卻很不同。",
+  "重讀 36:14。官長說「拿在手裏」，接着是巴錄「手拿書卷」（和修）。再讀第 21 節，這次是誰去取卷？最後回到第 32 節。若按王的在位次序，約雅敬年間重寫的卷和西底家年間的買契，哪件事較早發生？",
+  "看封緘的作用，可參考這件年代早得多的泥套。館藏是裁決文書的外套，跟亞拿突買契的內容、地點都有別。兩張一開一捲方便辨認，紙色、繫帶和封印的樣子都是想像。",
+  [["中文標準譯本 · 耶 32","https://www.bible.com/zh-TW/bible/312/JER.32.CSBT"],["和合本修訂版．神版 · 耶 32","https://www.bible.com/zh-TW/bible/2625/JER.32.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 耶 32","https://www.bible.com/zh-TW/bible/40/JER.32.CNV"],["中文標準譯本 · 耶 36","https://www.bible.com/zh-TW/bible/312/JER.36.CSBT"],["和合本修訂版．神版 · 耶 36","https://www.bible.com/zh-TW/bible/2625/JER.36.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 耶 36","https://www.bible.com/zh-TW/bible/40/JER.36.CNV"],["OSHB · 耶 32:10–14，36:14、21、32，交付和接收","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml"],["BDB · נתן，交給","https://biblehub.com/hebrew/5414.htm"],["BDB · יָד，手","https://biblehub.com/hebrew/3027.htm"],["A. W. Streane · Jeremiah 32:10–14，買契與封緘","https://biblehub.com/commentaries/cambridge/jeremiah/32.htm"],["A. W. Streane · Jeremiah 36:14、20–23、32，書卷的去向","https://biblehub.com/commentaries/cambridge/jeremiah/36.htm"],["The Met · 66.245.19b","https://www.metmuseum.org/art/collection/search/328899"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.lamMill=["lamentations-grinding.jpg","磨穀的僕人｜埃及古王國第五王朝後半，約主前 2420–2323 年，彩繪石灰石。留意頭、肩和身體的角度。單看這件殘像，能看出手裏拿着甚麼嗎？","The Met · 1979.403 · Purchase, Lila Acheson Wallace Gift, 1979 · CC0","https://www.metmuseum.org/art/collection/search/552233"]
+registerStudyExtras([
+ ["grainstone","磨石和穀粒",[10891,10892],"lamMill","耶利米哀歌 4:4","LAM/4","少了哪一種聲音？",
+  "哀歌第五首有兩行接連寫「年輕人」。第一行寫他們現在做甚麼，第二行呢？",
+  "哀 5:13、14 用的都是 בַּחוּרִים（baḥûrîm）。和修說年輕人扛磨石，中文標準譯本和新譯本都說到推磨。原句把「磨」和「負擔」放在一起，兩種讀法都聽得見那份辛苦。下一行又出現年輕人，這回提到他們不再奏樂。再讀一遍，說到城門口的老人時，這兩次「年輕人」剛好把他們夾在中間。",
+  "從 4:4 走到 5:4、9、13–14，餅、柴和糧食，各人要付甚麼代價？第 4 節讀到柴要付錢，到第 13 節，還要記起誰為了木柴而跌倒。",
+  "館方從造像辨認出磨穀的工作，照片裏看不見完整的磨。小圖取和修的「磨石」，畫成石板、手石和幾顆穀粒，形狀是想像。埃及雕像不作猶大器物的樣本。",
+  [["中文標準譯本 · 哀 4","https://www.bible.com/zh-TW/bible/312/LAM.4.CSBT"],["和合本修訂版．神版 · 哀 4","https://www.bible.com/zh-TW/bible/2625/LAM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 哀 4","https://www.bible.com/zh-TW/bible/40/LAM.4.CNV"],["中文標準譯本 · 哀 5","https://www.bible.com/zh-TW/bible/312/LAM.5.CSBT"],["和合本修訂版．神版 · 哀 5","https://www.bible.com/zh-TW/bible/2625/LAM.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 哀 5","https://www.bible.com/zh-TW/bible/40/LAM.5.CNV"],["OSHB · 哀 4:4，5:4、9、13–14","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Lam.xml"],["BDB · טְחוֹן，限看 Brown-Driver-Briggs 條文","https://biblehub.com/hebrew/2911.htm"],["BDB · בָּחוּר，年輕人","https://biblehub.com/hebrew/970.htm"],["BDB · עֵץ，木、柴","https://biblehub.com/hebrew/6086.htm"],["Ellicott’s Commentary 等 · 哀 5:13，負磨或做磨穀的苦工","https://biblehub.com/commentaries/lamentations/5-13.htm"],["The Met · 1979.403","https://www.metmuseum.org/art/collection/search/552233"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.crossroadcat="白底黑橙三色的短尾貓，穿金邊藍綠短衣，揹着米白包袱，仰頭邁步，一爪向後伸。"
+exhibits.obaFlight=["obadiah-eagle.jpg","展翅的鷹｜法國 Antoine-Louis Barye，約 1833–34 年塑模，約 1875 年前鑄造。先看爪下的石頭，再看停在半空的雙翼。","The Met · 43.140 · Gift of Otto P. Schwarzschild, 1943 · CC0","https://www.metmuseum.org/art/collection/search/199389"]
+registerStudyExtras([
+ ["crossroadcat","岔路旅伴",[10891,10894],"obaFlight","耶利米哀歌 4:18–21","LAM/4","同一隻鷹，兩個方向",
+  "站在山路上往上望，兩卷書都提到鷹。哪一句拿鷹來比追兵的速度？哪一句借鷹說到以東住得多高？",
+  "先聽哀歌裏逃跑的人說「我們」。追趕他們的比空中的鷹還快，山上和曠野都不安全。換到俄巴底亞書，神向自以為住得高的以東說「你」。即使高到能在星宿中搭窩，仍會被拉下來。兩處都用 נֶשֶׁר（nešer）這個詞，一處比較速度，另一處比較高度。哀歌第 19 節沒有指名追兵就是以東人。",
+  "從哀 4:19 讀到 21 節。以東的名字在哪裏才出現？再讀俄 1:3–4、14。先知從高處望到岔路口，以東若站在那裏，擋住的是誰的去路？",
+  "三色短尾貓的短衣、包袱和伸爪是想像，讓人從趕路者的位置看山路。銅鷹是後世雕塑，可幫助觀察展翅的姿勢，不能據此判定詩中的鳥種。",
+  [["中文標準譯本 · 哀 4","https://www.bible.com/zh-TW/bible/312/LAM.4.CSBT"],["和合本修訂版．神版 · 哀 4","https://www.bible.com/zh-TW/bible/2625/LAM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 哀 4","https://www.bible.com/zh-TW/bible/40/LAM.4.CNV"],["中文標準譯本 · 俄 1","https://www.bible.com/zh-TW/bible/312/OBA.1.CSBT"],["和合本修訂版．神版 · 俄 1","https://www.bible.com/zh-TW/bible/2625/OBA.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 俄 1","https://www.bible.com/zh-TW/bible/40/OBA.1.CNV"],["OSHB · 哀 4:18–21，追趕者和鷹","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Lam.xml"],["OSHB · 俄 1:3–4、14，鷹與岔路","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Obad.xml"],["BDB · נֶשֶׁר，鷹類","https://biblehub.com/hebrew/5404.htm"],["BDB · פֶּרֶק，岔路口","https://biblehub.com/hebrew/6563.htm"],["T. T. Perowne · Obadiah 4、14，鷹巢與逃脫的人","https://biblehub.com/commentaries/cambridge/obadiah/1.htm"],["The Met · 43.140","https://www.metmuseum.org/art/collection/search/199389"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.ezBrick=["ezekiel-brick.jpg","有銘文的磚｜約主前二十世紀，陶質，帶釉。留意大片平面中間一小塊有字的地方。這件磚比以西結的時代早得多，留下的是字，經文吩咐先知在磚上留下的是一座城。","The Met · 41.160.188 · Bequest of W. Gedney Beatty, 1941 · CC0","https://www.metmuseum.org/art/collection/search/323756"]
+registerStudyExtras([
+ ["brickcity","磚上的城",[10898,10904],"ezBrick","以西結書 4:1–3","EZK/4","手先在牆的哪一邊？",
+  "在磚上畫一座城，接着要站在圍城的人那一邊，還是出城的人那一邊？到第十二章再看一次。",
+  "第 4 章的 חָקַק（ḥāqaq）有刻劃的意思，和修說「畫」，中文標準譯本和新譯本都說「刻」。耶路撒冷小得可以擺在面前，以西結卻要在它四圍放置攻城的器具。第 12 章換成 חָתַר（ḥāṯar），挖通。先知的手真的要在牆上開一個洞，好把東西帶出去。這一次，人看見的是一個被迫離開家園的人。",
+  "第 4 章把磚擺在誰面前？第 12 章挖牆又是在誰眼前？讀到 12:12，找出哪一個人到了天黑還要蒙住臉。",
+  "平面和土色參考展品。城樓、門洞、刻畫的工具和線條由畫者想像。第 12 章沒有說挖開的牆是用這種磚砌成的。",
+  [["中文標準譯本 · 結 4","https://www.bible.com/zh-TW/bible/312/EZK.4.CSBT"],["和合本修訂版．神版 · 結 4","https://www.bible.com/zh-TW/bible/2625/EZK.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 4","https://www.bible.com/zh-TW/bible/40/EZK.4.CNV"],["中文標準譯本 · 結 12","https://www.bible.com/zh-TW/bible/312/EZK.12.CSBT"],["和合本修訂版．神版 · 結 12","https://www.bible.com/zh-TW/bible/2625/EZK.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 12","https://www.bible.com/zh-TW/bible/40/EZK.12.CNV"],["OSHB · 結 4:1、12:5–7","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml"],["BDB · חקק，刻畫","https://biblehub.com/hebrew/2710.htm"],["BDB · חתר，挖掘","https://biblehub.com/hebrew/2864.htm"],["Davidson · 結 4:1–3","https://biblehub.com/commentaries/cambridge/ezekiel/4.htm"],["Davidson · 結 12:3–12","https://biblehub.com/commentaries/cambridge/ezekiel/12.htm"],["The Met · 41.160.188","https://www.metmuseum.org/art/collection/search/323756"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.danWriting=["daniel-written-weight.jpg","帶銘文的長石法碼｜巴比倫，約主前九至八世紀，重 165 克。細看石上刻字的位置。這件較早的實物讓我們把「讀字」和「稱重」放在一起想，不能用它替牆上的任何一個詞折算重量。","The Met · 74.51.4426 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0","https://www.metmuseum.org/art/collection/search/321504"]
+registerStudyExtras([
+ ["wallwords","牆上的字跡",[10921],"danWriting","但以理書 5:22–28","DAN/5","秤上放了誰？",
+  "先把第 26、27、28 節各讀一遍。每句提到王的時候，後面是否都跟着「國」字？",
+  "按 Driver 介紹的一種讀法，牆上的字聽來像在報重量，開頭的 מְנֵא（mənēʾ）可以指一種法碼的分量。但以理講解時，第一句說神數算「你國的年日」，最後一句說「你的國」要分裂。夾在中間的那一句，放到天平上秤的卻是「你」。伯沙撒聽見的，還有對他本人的評語。",
+  "遮住第 25 節，從第 22 節找起。還沒有讀出牆上的字以前，但以理已經說出王怎樣看自己了嗎？把「不謙卑自己」和「自高」連起來讀。",
+  "粉刷過的牆見 5:5。插畫用兩行現代方體字寫出 5:25 的輔音，排法和牆色都是想像。前面的法碼參考照片，是幫助讀者想起第 27 節的提示，經文沒有說宴會中有這件東西。",
+  [["中文標準譯本 · 但 5","https://www.bible.com/zh-TW/bible/312/DAN.5.CSBT"],["和合本修訂版．神版 · 但 5","https://www.bible.com/zh-TW/bible/2625/DAN.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 但 5","https://www.bible.com/zh-TW/bible/40/DAN.5.CNV"],["OSHB · 但 5:5、22–28，亞蘭文","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml"],["BDB · מְנֵא，重量單位","https://biblehub.com/hebrew/4484.htm"],["S. R. Driver · 但 5:25–28，法碼名稱及諧音","https://biblehub.com/commentaries/cambridge/daniel/5.htm"],["The Met · 74.51.4426","https://www.metmuseum.org/art/collection/search/321504"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.windowcat="灰耳尖白色長毛貓，穿金邊酒紅短袍，靠着木窗跪下，合起前爪，閉眼禱告。"
+exhibits.danWindow=["daniel-ivory-window.jpg","窗與隼頭翼獸象牙飾板｜亞述，約主前八至七世紀。上格可以看到層層窗框和欄杆。這是家具裝飾，沒有描繪但以理。下格的隼頭翼獸屬古代圖像，與禱告對象無關。","The Met · 61.197.7 · Rogers Fund, 1961 · CC0","https://www.metmuseum.org/art/collection/search/325350"]
+registerStudyExtras([
+ ["windowcat","臨窗旅伴",[10917,10922],"danWindow","但以理書 1:8–14","DAN/1","王能規定人向誰求嗎？",
+  "一個少年向太監長提出請求，後來同一個人竟因向神祈求被告。兩回的決定，各在甚麼地方作出？",
+  "第一章的希伯來文把「立志」寫成放在心上。決定了，還要向眼前的人開口，先找太監長，後來再向管理他們的人提出試驗。第六章有一道禁令，規定人三十天內只能向王求。但以理照常回家，窗戶向着耶路撒冷開着。在王的禁令生效期間，他仍然在神面前跪下。",
+  "把 1:8 的「懇求」讀到句尾，再讀 6:7、10。若只留意他求了甚麼，會漏聽第 10 節裏哪一個跟「禱告」並排的動詞？",
+  "窗的方向和跪下的動作見 6:10。借長毛貓閉眼合爪，陪我們停在一天三次的禱告前。酒紅袍、金邊和木窗造型均屬插畫想像，沒有照搬象牙板的圖案。",
+  [["中文標準譯本 · 但 1","https://www.bible.com/zh-TW/bible/312/DAN.1.CSBT"],["和合本修訂版．神版 · 但 1","https://www.bible.com/zh-TW/bible/2625/DAN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 但 1","https://www.bible.com/zh-TW/bible/40/DAN.1.CNV"],["中文標準譯本 · 但 6","https://www.bible.com/zh-TW/bible/312/DAN.6.CSBT"],["和合本修訂版．神版 · 但 6","https://www.bible.com/zh-TW/bible/2625/DAN.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 但 6","https://www.bible.com/zh-TW/bible/40/DAN.6.CNV"],["OSHB · 但 1:8 和 6:11，後者即和修 6:10","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Dan.xml"],["BDB · שׂים，放置","https://biblehub.com/hebrew/7760.htm"],["BDB · 亞蘭文 יְדָא，稱謝","https://biblehub.com/hebrew/3029.htm"],["S. R. Driver · 但 1:8，膳食與請求","https://biblehub.com/commentaries/cambridge/daniel/1.htm"],["S. R. Driver · 但 6:10，開着的窗與平日的禱告","https://biblehub.com/commentaries/cambridge/daniel/6.htm"],["The Met · 61.197.7","https://www.metmuseum.org/art/collection/search/325350"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.watchcat="肉桂色大耳虎斑貓，白嘴邊，穿湖水藍短衣、繫金黃圍巾，一爪搭在城牆上，一爪舉起，豎耳向遠處張望。"
+exhibits.ezLookout=["ezekiel-watch-wall.jpg","耶路撒冷，聖殿區東面遠景｜Auguste Salzmann，1854 年，紙底片鹽紙相片。站在牆外看過去，試想從牆的另一邊可以看見甚麼。照片比先知晚了二千多年，牆上也沒有拍到經文裏的守望者。","The Met · 2005.100.373.12 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0","https://www.metmuseum.org/art/collection/search/286912"]
+registerStudyExtras([
+ ["watchcat","守望旅伴",[10897,10936],"ezLookout","以西結書 3:16–21","EZK/3","是誰挑選守望者？",
+  "先找第 33 章裏兩次立守望者的話。同一個職分，誰有權選人？",
+  "比喻裏，那地的百姓從自己中間選一個人。他見刀劍臨到，就要吹角。到了 33:7，百姓成了要受警戒的人。這一回，是神立以西結。把 3:17 跟 33:7 並排，兩次都用 צֹפֶה（ṣōp̄eh，守望者），兩次接着都吩咐這個看守的人，先聽神口中的話。",
+  "讀 33:3–6，把「看見」和「聽見」分給不同的人。到第 7 節，先知要用耳朵做的，跟百姓聽角聲有甚麼分別？",
+  "貓咪豎起耳朵，伸爪提醒身邊的人。城牆取意於遠望的需要，石塊形狀、服色和站位都是想像。經文沒有指定先知站在哪道牆上。",
+  [["中文標準譯本 · 結 3","https://www.bible.com/zh-TW/bible/312/EZK.3.CSBT"],["和合本修訂版．神版 · 結 3","https://www.bible.com/zh-TW/bible/2625/EZK.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 3","https://www.bible.com/zh-TW/bible/40/EZK.3.CNV"],["中文標準譯本 · 結 33","https://www.bible.com/zh-TW/bible/312/EZK.33.CSBT"],["和合本修訂版．神版 · 結 33","https://www.bible.com/zh-TW/bible/2625/EZK.33.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 33","https://www.bible.com/zh-TW/bible/40/EZK.33.CNV"],["OSHB · 結 3:17、33:2–7，聽與警戒","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml"],["BDB · צפה，察看、守望","https://biblehub.com/hebrew/6822.htm"],["BDB · זהר，警戒，結 3:17 和 33:7","https://biblehub.com/hebrew/2094.htm"],["Davidson · 結 3:16–21，守望者的責任","https://biblehub.com/commentaries/cambridge/ezekiel/3.htm"],["Davidson · 結 33:1–9，比喻與應用","https://biblehub.com/commentaries/cambridge/ezekiel/33.htm"],["The Met · 2005.100.373.12","https://www.metmuseum.org/art/collection/search/286912"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.ezMeasure=["ezekiel-measure.jpg","量尺殘片｜埃及，約主前 1300–1080 年，燧石。仔細看邊緣短線怎樣分隔。這段石尺只餘 4.6 厘米，不能拿來校準異象裏的肘長。","The Met · 41.160.102 · Bequest of W. Gedney Beatty, 1941 · CC0","https://www.metmuseum.org/art/collection/search/551184"]
+registerStudyExtras([
+ ["reedline","量竿與繩",[10941,10947],"ezMeasure","以西結書 40:3–5","EZK/40","兩次拿在手裏的繩",
+  "把第 40 章的兩件工具分開，哪一件先用？量到河水時，又看見哪一件？",
+  "40:3 的 פְּתִיל（pəṯîl）是繩，旁邊還寫出材料是麻。先派上用場的卻是六肘長的蘆葦竿，量出一道牆的厚度和高度各是一竿。到 47:3，那人拿着 קַו（qaw），這次直接叫它量繩，沒有再說用甚麼做成。兩次手裏都有繩，我們不能斷定這是同一條。",
+  "試用手指比出一肘再加一掌。用這樣的長度量牆，跟站到河裏量深淺，哪一次數字一直相同，人的感受卻一直在變？",
+  "竿身分六段，提醒讀者每肘還加一掌。麻繩盤法、顏色和水滴屬插畫想像，照片只幫我們認出刻度，插畫不按實物比例。",
+  [["中文標準譯本 · 結 40","https://www.bible.com/zh-TW/bible/312/EZK.40.CSBT"],["和合本修訂版．神版 · 結 40","https://www.bible.com/zh-TW/bible/2625/EZK.40.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 40","https://www.bible.com/zh-TW/bible/40/EZK.40.CNV"],["中文標準譯本 · 結 47","https://www.bible.com/zh-TW/bible/312/EZK.47.CSBT"],["和合本修訂版．神版 · 結 47","https://www.bible.com/zh-TW/bible/2625/EZK.47.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["新譯本 · 結 47","https://www.bible.com/zh-TW/bible/40/EZK.47.CNV"],["OSHB · 結 40:3–5、47:3–5","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml"],["BDB · פְּתִיל，線、繩","https://biblehub.com/hebrew/6616.htm"],["BDB · קַו，量繩","https://biblehub.com/hebrew/6957.htm"],["Davidson · 結 40:3–5，繩與竿","https://biblehub.com/commentaries/cambridge/ezekiel/40.htm"],["Davidson · 結 47:3–5，四次丈量","https://biblehub.com/commentaries/cambridge/ezekiel/47.htm"],["The Met · 41.160.102","https://www.metmuseum.org/art/collection/search/551184"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.cradlecat="暖棕色緬甸貓穿橙紅長衣，雙爪攏起薄荷綠條紋背巾，懷裏睡着一隻白色小貓。"
+exhibits.isaCarry=["isaiah-embrace.jpg","抱着幼兒的坐姿女像｜塞浦路斯，約主前 600–480 年，陶製。留意成人的手臂如何承托孩子。這是另一地方的塑像，只借抱姿來讀比喻，不能據此辨認兩人的身分。","The Met · 74.51.1716 · The Cesnola Collection, Purchased by subscription, 1874–76 · CC0","https://www.metmuseum.org/art/collection/search/241271"]
+registerStudyExtras([
+ ["cradlecat","懷抱旅伴",[10950,30956],"isaCarry","以賽亞書 40:10–11","ISA/40","抱在懷裏的是誰？",
+  "第 40 章裏，同一個牧人怎樣照顧兩種步速的羊？到第 46 章，被抱起的又有多大年紀？",
+  "牧人把羔羊抱起來，卻慢慢領着哺乳的母羊走。說他「要抱」的 יִשָּׂא（yiśśāʾ），到了 46:4 變成 אֶשָּׂא（ʾeśśāʾ），是上主親口說「我要背」。這回聽話的是雅各家。從母腹到白髮，一個民族走過的漫長歲月，濃縮在一個人逐漸老去的身體裏。",
+  "再讀 40:10。那裏的膀臂有甚麼權力？到了下一節，哪一隻羊會感受到那膀臂的力量？",
+  "小貓蜷在胸前，取意於羔羊被抱起的姿勢。背巾、衣服及小貓睡着的神情都是想像。",
+  [["中文標準譯本 · 賽 40","https://www.bible.com/zh-TW/bible/312/ISA.40.CSBT"],["和合本修訂版．神版 · 賽 40","https://www.bible.com/zh-TW/bible/2625/ISA.40.RCUV"],["新譯本 · 賽 40","https://www.bible.com/zh-TW/bible/40/ISA.40.CNV"],["中文標準譯本 · 賽 46","https://www.bible.com/zh-TW/bible/312/ISA.46.CSBT"],["和合本修訂版．神版 · 賽 46","https://www.bible.com/zh-TW/bible/2625/ISA.46.RCUV"],["新譯本 · 賽 46","https://www.bible.com/zh-TW/bible/40/ISA.46.CNV"],["OSHB · 賽 40:11、46:3–4","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · נשא，提起、背負","https://biblehub.com/hebrew/5375.htm"],["J. Skinner · 賽 40:10–11，牧人","https://biblehub.com/commentaries/cambridge/isaiah/40.htm"],["J. Skinner · 賽 46:3–4，從出生到老年","https://biblehub.com/commentaries/cambridge/isaiah/46.htm"],["The Met · 74.51.1716","https://www.metmuseum.org/art/collection/search/241271"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.isaArrow=["ezekiel-ironarrow.jpg","鐵箭鏃｜尼姆魯德，約主前 612 年。鏃是箭的尖端。詩句把箭藏在袋中，照片則只保留箭頭，無法告訴我們箭袋的形狀。","The Met · 58.31.39 · Rogers Fund, 1958 · CC0","https://www.metmuseum.org/art/collection/search/324776"]
+registerStudyExtras([
+ ["hiddenarrow","箭袋",[10959],"isaArrow","以賽亞書 49:1–4","ISA/49","這支箭射出去了嗎？",
+  "把第 2 節的兩個「藏」圈起來。先說藏在哪裏，再看藏起來的是誰。",
+  "第一句有 הֶחְבִּיאָנִי（heḥbîʾānî），第二句用 הִסְתִּירָנִי（histîrānî）。兩個動詞都可譯為「他把我藏起來」。前句用手的蔭庇，後句用箭袋。快刀比喻僕人的口，磨利的箭卻指僕人自己。詩句停在箭還藏着的一刻，聽眾已在第 1 節聽見僕人開口呼喚海島。",
+  "再讀第 4 節。僕人怎樣估量已經付出的力氣？他把工作的評價交給誰？",
+  "露出的箭羽讓人看得見袋裏有箭。箭數、羽色、袋身紋樣和材料都屬插畫想像。",
+  [["中文標準譯本 · 賽 49","https://www.bible.com/zh-TW/bible/312/ISA.49.CSBT"],["和合本修訂版．神版 · 賽 49","https://www.bible.com/zh-TW/bible/2625/ISA.49.RCUV"],["新譯本 · 賽 49","https://www.bible.com/zh-TW/bible/40/ISA.49.CNV"],["OSHB · 賽 49:1–3","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · חבא，使隱藏","https://biblehub.com/hebrew/2244.htm"],["BDB · סתר，隱藏","https://biblehub.com/hebrew/5641.htm"],["J. Skinner · 賽 49:2，兩幅比喻","https://biblehub.com/commentaries/cambridge/isaiah/49.htm"],["The Met · 58.31.39","https://www.metmuseum.org/art/collection/search/324776"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.psSwallow=["psalms-swallow.jpg","燕子浮雕｜埃及，主前 400–30 年，石灰岩。沿着長翼看到分叉的尾端。這件作品沒有畫出鳥巢，也不能證明耶路撒冷聖所內有甚麼品種的鳥。","The Met · 07.228.9 · Rogers Fund, 1907 · CC0","https://www.metmuseum.org/art/collection/search/544124"]
+registerStudyExtras([
+ ["swallownest","燕巢",[30969],"psSwallow","詩篇 84:1–4","PSA/84","一個窩，幾代鳥？",
+  "一句話提到兩隻鳥，怎樣知道還有更多小鳥在場？",
+  "第一行的 צִפּוֹר（ṣippôr）可泛指雀鳥，和修譯作麻雀。牠找到的是 בַיִת（bayiṯ），一個家。接着是燕子，為自己找着 קֵן（qēn），一個窩。詩人再多說了幾個字，提到牠安放的幼鳥。下一行看見「祢的殿」，原文用的又是第一隻鳥找到的那個「家」字。",
+  "把第 3 節的「家」接到第 4 節的「殿」。若能在那裏長久住下來，人會不住地做甚麼？",
+  "巢裏露出兩隻雛鳥，讓人看見一個家要安頓的下一代。幼鳥的數目、顏色和築巢材料是插畫想像。",
+  [["中文標準譯本 · 詩 84","https://www.bible.com/zh-TW/bible/312/PSA.84.CSBT"],["和合本修訂版．神版 · 詩 84","https://www.bible.com/zh-TW/bible/2625/PSA.84.RCUV"],["新譯本 · 詩 84","https://www.bible.com/zh-TW/bible/40/PSA.84.CNV"],["OSHB · 詩 84:3，希伯來文第 4 節","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["BDB · צפור，雀鳥","https://biblehub.com/hebrew/6833.htm"],["BDB · דרור，燕子","https://biblehub.com/hebrew/1866.htm"],["BDB · קן，巢","https://biblehub.com/hebrew/7064.htm"],["A. F. Kirkpatrick · 詩 84:3–4，幼鳥與祭壇","https://biblehub.com/commentaries/cambridge/psalms/84.htm"],["The Met · 07.228.9","https://www.metmuseum.org/art/collection/search/544124"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.clapcat="奶油色虎斑重點色貓穿紫色短袍、斜繫藍綠披帶，仰頭歡唱，雙爪拍掌，腳旁有兩朵水花。"
+exhibits.psClaps=["psalms-hands.jpg","成對拍板｜埃及，約主前 1900–1640 年，河馬牙雕。留心掌形和伸出的手指，兩件相對可敲擊打拍。這是埃及的樂器，詩 98:8 寫的是水，沒有說人用這種拍板。","The Met · 22.1.143a, b · Rogers Fund and Edward S. Harkness Gift, 1922 · CC0","https://www.metmuseum.org/art/collection/search/546840"]
+registerStudyExtras([
+ ["clapcat","拍掌旅伴",[10967,10974,10975],"psClaps","詩篇 98:4–9","PSA/98","同一句號召，唱了兩次",
+  "先讀詩 98:4 的前半句，再讀詩 100:1。和修的「全地」和「普天下」，是兩個不同的地方嗎？",
+  "這兩處連用詞和先後次序都相同。הָרִיעוּ לַיהוָה כָּל־הָאָרֶץ（hārîʿû laYHWH kol-hāʾāreṣ），「全地啊，要向耶和華歡呼！」在詩 81:1，這個「要歡呼」向着雅各的神發出。到詩 98，海和地也有聲音，連奔流的水也拍起掌來。再唱一次同一句話，詩 100 接着就請全地進門。",
+  "讀詩 100:2–4，找出兩次邀請人進來的話。第一次走到誰的面前，第二次又走進哪些地方？",
+  "貓咪照着水的動作拍掌。水花和披帶是想像，身旁沒有添加樂器，讓人留意詩裏是誰在拍掌。",
+  [["中文標準譯本 · 詩 81","https://www.bible.com/zh-TW/bible/312/PSA.81.CSBT"],["和合本修訂版．神版 · 詩 81","https://www.bible.com/zh-TW/bible/2625/PSA.81.RCUV"],["新譯本 · 詩 81","https://www.bible.com/zh-TW/bible/40/PSA.81.CNV"],["中文標準譯本 · 詩 98","https://www.bible.com/zh-TW/bible/312/PSA.98.CSBT"],["和合本修訂版．神版 · 詩 98","https://www.bible.com/zh-TW/bible/2625/PSA.98.RCUV"],["新譯本 · 詩 98","https://www.bible.com/zh-TW/bible/40/PSA.98.CNV"],["中文標準譯本 · 詩 100","https://www.bible.com/zh-TW/bible/312/PSA.100.CSBT"],["和合本修訂版．神版 · 詩 100","https://www.bible.com/zh-TW/bible/2625/PSA.100.RCUV"],["新譯本 · 詩 100","https://www.bible.com/zh-TW/bible/40/PSA.100.CNV"],["OSHB · 詩 81:1、98:4、8、100:1","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["BDB · רוע，發出歡呼","https://biblehub.com/hebrew/7321.htm"],["Kirkpatrick · 詩 98:4–9，全地與拍掌","https://biblehub.com/commentaries/cambridge/psalms/98.htm"],["Kirkpatrick · 詩 100:1，重現詩 98:4","https://biblehub.com/commentaries/cambridge/psalms/100.htm"],["The Met · 22.1.143a, b","https://www.metmuseum.org/art/collection/search/546840"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.isaFoot=["isaiah-lowstool.jpg","矮凳｜埃及，約主前 1981–1802 年，木及植物材料。四角的短腳撐着低低的框架。館方稱它為矮凳，只借外形對照高度，不能斷言它曾用來承托雙腳。","The Met · 12.182.57 · Rogers Fund, 1912 · CC0","https://www.metmuseum.org/art/collection/search/544253"]
+registerStudyExtras([
+ ["earthstool","腳凳",[10986],"isaFoot","以賽亞書 66:1–2","ISA/66","腳下的地方有多大？",
+  "先用手比出一張座椅和腳凳的距離，然後把「天」和「地」放回去。這雙腳可以放在哪裏？",
+  "הֲדֹם רַגְלָי（hăḏōm raḡlāy）是「我雙腳的凳子」。這一行把整個大地放在王的腳下。下一行連問兩次 אֵי־זֶה（ʾê-zeh），「哪一個？」先問人能造哪一所房子，接着問哪一處才是祂安歇的地方。第 2 節忽然有了「這一個」。這次，祂指着的是人。",
+  "回到第 20 節，找出這一章稍後仍要進入耶和華殿的人。開頭的問句會讓你怎樣想像這次回來？",
+  "插畫把凳面畫低，配上一圈青色木條。高度和花紋屬於想像。詩句沒有為我們留下家具圖樣。",
+  [["中文標準譯本 · 賽 66","https://www.bible.com/zh-TW/bible/312/ISA.66.CSBT"],["和合本修訂版．神版 · 賽 66","https://www.bible.com/zh-TW/bible/2625/ISA.66.RCUV"],["新譯本 · 賽 66","https://www.bible.com/zh-TW/bible/40/ISA.66.CNV"],["OSHB · 賽 66:1–2、20","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml"],["BDB · הֲדֹם，腳凳","https://biblehub.com/hebrew/1916.htm"],["J. Skinner · 賽 66:1–2，天地與殿宇","https://biblehub.com/commentaries/cambridge/isaiah/66.htm"],["The Met · 12.182.57","https://www.metmuseum.org/art/collection/search/544253"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.basincat="黑白燕尾服貓穿金邊藍綠外衣，兩隻白爪一起向前捧出一隻銀碗。"
+exhibits.ezraTransfer=["ezra-silver-bowl.jpg","放射紋銀碗｜阿契美尼德時期，約主前五至四世紀。從中央沿着一條紋路看到碗沿，想想點收時可以怎樣辨別不同的器物。這件銀器沒有證據屬於耶路撒冷的殿。","The Met · 55.122.1 · Gift of The Kevorkian Foundation, 1955 · CC0","https://www.metmuseum.org/art/collection/search/324437"]
+registerStudyExtras([
+ ["basincat","交收旅伴",[10989,10994],"ezraTransfer","以斯拉記 1:7–11","EZR/1","數完了，還要放在哪裏？",
+  "第 1 章點名誰收下器皿？到第 6 章的檔案裏，你還找得到這個人名嗎？",
+  "第 1 章寫下米提利達和設巴薩的名字。וַיִּסְפְּרֵם（wayyispərēm）是「他數了它們」，一個詞就把經手的人和一批器皿連起來。第 6 章的亞蘭文檔案把焦點落在地方。第 3 節的 אֲתַר（ʾăṯar）是獻祭的地方，到第 5 節同一個字再出現，說明器皿也有自己的位置。",
+  "重讀 6:3–5。把殿的尺寸、經費和器皿各圈一次。若只留下建築的尺寸，還能知道歸還器皿的用意嗎？",
+  "雙爪捧起銀器，提醒人交收的動作。衣襟金邊、碗沿和貓咪的毛色都是插畫設計，沒有據此還原司庫的服飾。",
+  [["中文標準譯本 · 拉 1","https://www.bible.com/zh-TW/bible/312/EZR.1.CSBT"],["和合本修訂版．神版 · 拉 1","https://www.bible.com/zh-TW/bible/2625/EZR.1.RCUV"],["新譯本 · 拉 1","https://www.bible.com/zh-TW/bible/40/EZR.1.CNV"],["中文標準譯本 · 拉 6","https://www.bible.com/zh-TW/bible/312/EZR.6.CSBT"],["和合本修訂版．神版 · 拉 6","https://www.bible.com/zh-TW/bible/2625/EZR.6.RCUV"],["新譯本 · 拉 6","https://www.bible.com/zh-TW/bible/40/EZR.6.CNV"],["OSHB · 拉 1:7–11 希伯來文、6:3–5 亞蘭文","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml"],["BDB · ספר，數點","https://biblehub.com/hebrew/5608.htm"],["BDB · אֲתַר，地方，亞蘭文","https://biblehub.com/hebrew/870.htm"],["H. E. Ryle · 拉 1:8，司庫與設巴薩","https://biblehub.com/commentaries/cambridge/ezra/1.htm"],["H. E. Ryle · 拉 6:5，器皿的去處","https://biblehub.com/commentaries/cambridge/ezra/6.htm"],["The Met · 55.122.1","https://www.metmuseum.org/art/collection/search/324437"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.hagPouch=["haggai-leather-pouch.jpg","皮袋｜埃及，約主前 1550–1300 年。留意皮革的摺痕。這個袋子用來裝梳妝用具，比哈該的年代早得多，只供觀察材料，沒有證據說它曾用來裝工錢。","The Met · 12.182.7a · Rogers Fund, 1912 · CC0","https://www.metmuseum.org/art/collection/search/554327"]
+registerStudyExtras([
+ ["piercedpurse","破洞的錢袋",[10995],"hagPouch","哈該書 1:5–9","HAG/1","工錢已經領到手了，然後呢？",
+  "讀第 6 節，順着撒種、吃、喝、穿衣的次序，試着猜一猜，輪到領工錢的人，會少了甚麼？",
+  "這一句把「領工錢」連說兩次。讀到這裏，還不知道領得多還是少。跟着一個 אֶל（ʾel），「往……裏去」，帶我們看錢去了哪裏。צְרוֹר נָקוּב（ṣərôr nāqûḇ）是一個穿了洞的袋子。手裏明明有收穫，袋底卻留不住。",
+  "再讀第 9 節，看百姓把收成帶到哪裏，又發生了甚麼事。先知在這裏點名責備的是甚麼？讀到別人的生活拮据時，我們有甚麼是無從知道的？",
+  "插畫借用皮革的棕色。經文只說袋子有洞。繩結、洞的位置和掉出來的碎銀都由畫者想像，當日怎樣出糧並沒有寫明。",
+  [["中文標準譯本 · 該 1","https://www.bible.com/zh-TW/bible/312/HAG.1.CSBT"],["和合本修訂版．神版 · 該 1","https://www.bible.com/zh-TW/bible/2625/HAG.1.RCUV"],["新譯本 · 該 1","https://www.bible.com/zh-TW/bible/40/HAG.1.CNV"],["OSHB · 該 1:5–9","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Hag.xml"],["BDB · צְרוֹר，袋子","https://biblehub.com/hebrew/6872.htm"],["BDB · נקב，穿孔","https://biblehub.com/hebrew/5344.htm"],["T. T. Perowne · 該 1:6，工錢和破袋","https://biblehub.com/commentaries/cambridge/haggai/1.htm"],["The Met · 12.182.7a","https://www.metmuseum.org/art/collection/search/554327"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.ezraBronze=["ezra-bronze-bowl.jpg","青銅碗｜西亞，阿契美尼德時期，約主前五世紀。試沿着碗身看凸起的弧線怎樣接住光。這是同一時期金屬工藝的例子，無從把它認作清單上的任何一件。","The Met · 37.140 · Gift of Walter Hauser, 1937 · CC0","https://www.metmuseum.org/art/collection/search/323580"]
+registerStudyExtras([
+ ["bronzepair","兩件銅器",[10998],"ezraBronze","以斯拉記 8:26–27","EZR/8","清單唸到最後，金變成了甚麼？",
+  "第 27 節先說二十個，再說兩個。哪一組有價碼？試找出這一節開頭和結尾的兩個「金」字。",
+  "第一個「金」說明碗用甚麼製成。第二個藏在 חֲמוּדֹת כַּזָּהָב（ḥămûḏōṯ kazzāhāḇ）裏，意思是「像金子一樣珍貴」。那兩件器皿很光亮，材料卻是銅。「像」字讓我們知道人多麼看重它們，仍沒有告訴我們兩件合共值多少。",
+  "到了 33–34 節，接收的人要逐件核對甚麼？假如你是交收的人，要怎樣把兩件銅器和二十個金碗分開記下？",
+  "經文說明數目、材質和光澤，沒有交代兩件的形狀。插畫借館藏淺碗的輪廓，讓亮光落在碗沿。實際器形可能各不相同。",
+  [["中文標準譯本 · 拉 8","https://www.bible.com/zh-TW/bible/312/EZR.8.CSBT"],["和合本修訂版．神版 · 拉 8","https://www.bible.com/zh-TW/bible/2625/EZR.8.RCUV"],["新譯本 · 拉 8","https://www.bible.com/zh-TW/bible/40/EZR.8.CNV"],["OSHB · 拉 8:26–27、33–34","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml"],["BDB · צהב，發亮","https://biblehub.com/hebrew/6668.htm"],["BDB · חֲמוּדֹת，珍貴的東西","https://biblehub.com/hebrew/2532.htm"],["H. E. Ryle · 拉 8:27，銅器與金的比較","https://biblehub.com/commentaries/cambridge/ezra/8.htm"],["The Met · 37.140","https://www.metmuseum.org/art/collection/search/323580"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.cordcat="藍灰色短毛貓披着芥黃短斗篷，爪中一卷紅繩垂到地上。"
+exhibits.zeLine=["zechariah-cord.jpg","建築用的捲軸和繩｜埃及，約主前 2124–1504 年。留意木軸中間反覆繞上的麻繩。只借這件年代較早的工具認識收繩的方法，不能據此重畫先知看見的量繩。","The Met · 22.3.72 · Rogers Fund and Edward S. Harkness Gift, 1922 · CC0","https://www.metmuseum.org/art/collection/search/544315"]
+registerStudyExtras([
+ ["cordcat","量繩旅伴",[11003,11009],"zeLine","撒迦利亞書 2:1–5","ZEC/2","兩隻手裏各拿着甚麼？",
+  "第二章有人拿着繩。第八章也有人拿着東西。試着只看兩隻手，猜一猜他們各要在城裏做甚麼。",
+  "兩處都有 בְיָדוֹ（ḇəyāḏô），「在他手裏」。第一個人帶着繩去看城有多寬、多長。後來手拿枴杖的人坐下來了。這時候，先知還讓我們看見男孩和女孩在哪裏玩。一座城能讓人安坐，也能讓孩子玩耍。這份寬敞，用繩量得出來嗎？",
+  "重讀 2:4、8:5，把兩節裏住得下的人和牲畜、滿了整個廣場的孩子放在一起看。先知怎樣形容一座有人居住的城？",
+  "披肩和繩子的顏色是插畫設計。繩子收成一卷，讓我們想起第二章的量繩。異象沒有交代它的長度。",
+  [["中文標準譯本 · 亞 2","https://www.bible.com/zh-TW/bible/312/ZEC.2.CSBT"],["和合本修訂版．神版 · 亞 2","https://www.bible.com/zh-TW/bible/2625/ZEC.2.RCUV"],["新譯本 · 亞 2","https://www.bible.com/zh-TW/bible/40/ZEC.2.CNV"],["中文標準譯本 · 亞 8","https://www.bible.com/zh-TW/bible/312/ZEC.8.CSBT"],["和合本修訂版．神版 · 亞 8","https://www.bible.com/zh-TW/bible/2625/ZEC.8.RCUV"],["新譯本 · 亞 8","https://www.bible.com/zh-TW/bible/40/ZEC.8.CNV"],["OSHB · 亞 2:5–9、8:4–5，按希伯來文分章","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml"],["BDB · חֶבֶל，繩","https://biblehub.com/hebrew/2256.htm"],["T. T. Perowne · 亞 2:1–5，量城","https://biblehub.com/commentaries/cambridge/zechariah/2.htm"],["T. T. Perowne · 亞 8:4–5，街上的老幼","https://biblehub.com/commentaries/cambridge/zechariah/8.htm"],["The Met · 22.3.72","https://www.metmuseum.org/art/collection/search/544315"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.zeStaves=["zechariah-staff.jpg","木杖｜埃及，約主前 2030–1640 年。先看完整的長度，再想像它從中折斷。這件木杖來自另一年代和地方，無法告訴我們兩根杖用甚麼木材造成。","The Met · 19.3.37 · Rogers Fund, 1919 · CC0","https://www.metmuseum.org/art/collection/search/545599"]
+registerStudyExtras([
+ ["staffpair","折斷的兩根杖",[11012],"zeStaves","撒迦利亞書 11:7–14","ZEC/11","兩聲折斷，中間聽見甚麼？",
+  "先把第 10 和 14 節接起來讀。然後把中間三節放回去，留意牧人等誰來作決定。",
+  "兩次都是 וָאֶגְדַּע（wāʾeḡdaʿ），「我就折斷」。恩惠折斷，牧人提到與萬民所立的約。聯合折斷，說的是猶大和以色列之間的手足之情。兩次動作之間，牧人請人衡量他的工作值多少，他們便秤出三十塊銀錢。",
+  "第 11 節有人認出這是耶和華的話。到了第 12 節，牧人給對方哪兩個選擇？敘事有沒有逐一交代是誰稱出工價的？",
+  "黃和綠兩種色帶讓人辨認哪兩截原屬一根。色帶和斷口的形狀都是畫者的構思。經文為兩杖起了名字，沒有說上面刻了字。",
+  [["中文標準譯本 · 亞 11","https://www.bible.com/zh-TW/bible/312/ZEC.11.CSBT"],["和合本修訂版．神版 · 亞 11","https://www.bible.com/zh-TW/bible/2625/ZEC.11.RCUV"],["新譯本 · 亞 11","https://www.bible.com/zh-TW/bible/40/ZEC.11.CNV"],["OSHB · 亞 11:7–14","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Zech.xml"],["T. T. Perowne · 亞 11:7、10–14，兩杖與工價","https://biblehub.com/commentaries/cambridge/zechariah/11.htm"],["The Met · 19.3.37","https://www.metmuseum.org/art/collection/search/545599"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.estTip=["esther-audience.jpg","真蒂萊斯基《以斯帖在亞哈隨魯面前》｜約 1620 年代，油畫。王后在畫中向後倒下。手帳所讀希伯來文本在這裏記下她走近王。這幅畫讓我們比較兩種講故事的方式，不能用來考證波斯朝服或金杖的樣式。","The Met · 69.281 · Gift of Elinor Dorrance Ingersoll, 1969 · CC0","https://www.metmuseum.org/art/collection/search/436453"]
+registerStudyExtras([
+ ["sceptretip","金杖",[11021],"estTip","以斯帖記 5:1–2","EST/5","金杖有沒有換手？",
+  "把杖橫放在王和以斯帖中間。誰先有動作？下一個人要走到哪裏才碰得到它？",
+  "同一節第一次說 שַׁרְבִיט הַזָּהָב（šarḇîṭ hazzāhāḇ），「金杖」，還說明在王的手裏。第二次卻把目光收窄到 רֹאשׁ הַשַּׁרְבִיט（rōʾš haššarḇîṭ），「杖頭」。王伸出杖。以斯帖走近，摸到杖頭。敘事在這裏停了一下，沒有說王把杖交給她。",
+  "再讀第 1 節，記下殿門在誰面前。到了第 2 節，第一個縮短兩人距離的動作，是哪一個？",
+  "金色取自經文。插畫放大杖頭，用花瓣和藍綠色的環標出觸碰的位置，裝飾屬於想像。",
+  [["中文標準譯本 · 斯 5","https://www.bible.com/zh-TW/bible/312/EST.5.CSBT"],["和合本修訂版．神版 · 斯 5","https://www.bible.com/zh-TW/bible/2625/EST.5.RCUV"],["新譯本 · 斯 5","https://www.bible.com/zh-TW/bible/40/EST.5.CNV"],["OSHB · 斯 5:1–2","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml"],["A. W. Streane · 斯 5:2，伸杖和觸杖","https://biblehub.com/commentaries/cambridge/esther/5.htm"],["The Met · 69.281","https://www.metmuseum.org/art/collection/search/436453"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.feastcat="深棕橘斑的長毛玳瑁貓穿珊瑚紅滾邊的米白短袍，雙爪捧出一籃食物。"
+exhibits.estServe=["esther-feast.jpg","送上食物和飲料的兩名侍從｜波斯波利斯，約主前 358–338 年，石灰岩浮雕。留意兩人前後排列的身影。出自較晚的波斯宮廷環境，只供想像宴席中的侍應，沒有描繪以斯帖或普珥節。","The Met · 34.158 · Harris Brisbane Dick Fund, 1934 · CC0","https://www.metmuseum.org/art/collection/search/323178"]
+registerStudyExtras([
+ ["feastcat","分送旅伴",[11017,11025],"estServe","以斯帖記 1:3–8","EST/1","一桌飯可以送到多遠？",
+  "看浮雕裏送食物的人，一起往哪裏走？再看第九章，這次送東西的人要走向誰？",
+  "開卷和第九章都用 מִשְׁתֶּה（mišteh），「筵席」。頭一章王擺宴席，把人召到自己面前。第九章過節的人把一份份食物從家中送出去。第 19 節說一個人送給同伴。第 22 節再說一次，後面還加了一群收禮的人。",
+  "找出多寫的那群人。若只在能夠互相回禮的朋友之間分送，會讀漏末了哪一句？",
+  "以斯帖記沒有說要用哪種容器送禮。食籃的蓋子和短袍上的小花都是想像，讓我們記得送禮的人也可以出現在王宮以外。",
+  [["中文標準譯本 · 斯 1","https://www.bible.com/zh-TW/bible/312/EST.1.CSBT"],["和合本修訂版．神版 · 斯 1","https://www.bible.com/zh-TW/bible/2625/EST.1.RCUV"],["新譯本 · 斯 1","https://www.bible.com/zh-TW/bible/40/EST.1.CNV"],["中文標準譯本 · 斯 9","https://www.bible.com/zh-TW/bible/312/EST.9.CSBT"],["和合本修訂版．神版 · 斯 9","https://www.bible.com/zh-TW/bible/2625/EST.9.RCUV"],["新譯本 · 斯 9","https://www.bible.com/zh-TW/bible/40/EST.9.CNV"],["OSHB · 斯 1:3–8、9:19、22","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Esth.xml"],["A. W. Streane · 斯 1:3–8，筵席和賓客","https://biblehub.com/commentaries/cambridge/esther/1.htm"],["A. W. Streane · 斯 9:19、22，分送食物","https://biblehub.com/commentaries/cambridge/esther/9.htm"],["The Met · 34.158","https://www.metmuseum.org/art/collection/search/323178"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.psRoof=["psalm-harvest.jpg","成熟的大麥｜埃及阿瑪爾納，約主前 1347–1330 年，石灰岩浮雕。看看沉甸甸的穗子怎樣彎下來。用這一幅有收成的圖畫反觀詩人所願的落空。詩中屋頂上的草沒有指明是大麥。","The Met · 1985.328.24 · Gift of Norbert Schimmel, 1985 · CC0","https://www.metmuseum.org/art/collection/search/544065"]
+registerStudyExtras([
+ ["roofsprout","房頂上的草",[31033],"psRoof","詩篇 129:6–8","PSA/129","誰還未來得及開口？",
+  "把三節當作三幅圖。第一幅在屋頂，第二幅只畫一雙手。到最後一幅，試着加一個人進去。",
+  "詩人盼望恨惡錫安的人像草一般枯乾。說到這裏，圖畫還沒完。第 7 節有 מִלֵּא（millēʾ），「填滿」。草連一把也湊不足，哪裏還能抱滿懷？第 8 節又寫出一整句過路人給收割者的祝福，偏偏在前面加了「也不說」。連這一聲招呼都沒有機會響起。",
+  "從第 3 節回頭讀。先前有人拿別人的背來犁田。現在詩人願哪一種耕作沒有收成？",
+  "插畫只留幾根捲曲的草葉。屋頂的色彩和形狀是想像。詩人沒有交代是哪種草。",
+  [["中文標準譯本 · 詩 129","https://www.bible.com/zh-TW/bible/312/PSA.129.CSBT"],["和合本修訂版．神版 · 詩 129","https://www.bible.com/zh-TW/bible/2625/PSA.129.RCUV"],["新譯本 · 詩 129","https://www.bible.com/zh-TW/bible/40/PSA.129.CNV"],["OSHB · 詩 129:6–8","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["A. F. Kirkpatrick · 詩 129:6–8，收割和祝福","https://biblehub.com/commentaries/cambridge/psalms/129.htm"],["The Met · 1985.328.24","https://www.metmuseum.org/art/collection/search/544065"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.stepscat="橙白虎斑貓穿綠色短袍，一腳踏上石級，舉起一隻前爪。"
+exhibits.psStair=["psalm-steps.jpg","耶路撒冷糞廠門附近的石級｜奧古斯特・薩爾茲曼，1854 年攝。留意鑿在岩石上的踏步。照片讓人想像行路時的高低起伏，無從據以確認詩人的路線。","The Met · 2005.100.373.57 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0","https://www.metmuseum.org/art/collection/search/286956"]
+registerStudyExtras([
+ ["stepscat","登階旅伴",[31027,31035],"psStair","詩篇 121:1–2","PSA/121","抬頭提問的人，後來聽見甚麼？",
+  "讀到「造天地的」先停一停。用手指按着這幾個字，翻到十五首上行之詩的最後一行。",
+  "兩處希伯來文都以 עֹשֵׂה שָׁמַיִם וָאָרֶץ（ʿōśēh šāmayim wāʾāreṣ），「造天地的」，收住一句話。詩 121 的人舉目望山，說我的幫助從耶和華來。到詩 134，耳邊響起一句向人說的祝福。那位從錫安賜福的，正是起初舉目時所仰望的那一位。",
+  "詩 121:1–2 和 134:3 都說「從」。哪一處回答誰能幫助我？哪一處又提到地方？",
+  "石級取意於「上行」。貓的衣着和動作是想像。詩題沒有指定每首詩要在哪一級唱。",
+  [["中文標準譯本 · 詩 121","https://www.bible.com/zh-TW/bible/312/PSA.121.CSBT"],["和合本修訂版．神版 · 詩 121","https://www.bible.com/zh-TW/bible/2625/PSA.121.RCUV"],["新譯本 · 詩 121","https://www.bible.com/zh-TW/bible/40/PSA.121.CNV"],["中文標準譯本 · 詩 134","https://www.bible.com/zh-TW/bible/312/PSA.134.CSBT"],["和合本修訂版．神版 · 詩 134","https://www.bible.com/zh-TW/bible/2625/PSA.134.RCUV"],["新譯本 · 詩 134","https://www.bible.com/zh-TW/bible/40/PSA.134.CNV"],["OSHB · 詩 121:2、134:3","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["A. F. Kirkpatrick · 詩 121:1–2，幫助從哪裏來","https://biblehub.com/commentaries/cambridge/psalms/121.htm"],["A. F. Kirkpatrick · 詩 134:3，從錫安來的祝福","https://biblehub.com/commentaries/cambridge/psalms/134.htm"],["The Met · 2005.100.373.57","https://www.metmuseum.org/art/collection/search/286956"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.masoncat="棕色豹紋貓穿靛藍圍裙，兩隻前爪抱着一塊長方形的石頭。"
+exhibits.nePost=["nehemiah-stone.jpg","耶路撒冷聖殿區東面外牆｜奧古斯特・薩爾茲曼，1854 年攝。由遠處看石牆和上方的建築，想想一個地名能指向多長的一段。照片中所見的圍牆不能用來定位尼希米時代的馬門或祭司住宅。","The Met · 2005.100.373.13 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0","https://www.metmuseum.org/art/collection/search/286913"]
+registerStudyExtras([
+ ["masoncat","修牆旅伴",[11040,11044],"nePost","尼希米記 3:28","NEH/3","石頭放下了，人還在哪裏？",
+  "盯着馬門以上的那一段城牆。若要在圖上畫出祭司工作的地方，你還得知道他們哪一件事？",
+  "兩節末尾都有 נֶגֶד בֵּיתוֹ（neḡeḏ bêṯô），「在自己房屋的對面」。和修在一處說「對面」，另一處說「前面」。第三章祭司各在自家對面修造。到了第七章，城門已安上門扇，再出現這個位置時，經文說到的是居民站崗。",
+  "把兩節各讀一次，每次讀到「自己房屋」就停下來。誰在那裏？要做甚麼？哪一處沒有說到要拿起工具？",
+  "圍裙和斑紋屬於旅伴造型。經文沒有給石塊定下這個大小，也沒有說全城居民都住在城牆旁邊。",
+  [["中文標準譯本 · 尼 3","https://www.bible.com/zh-TW/bible/312/NEH.3.CSBT"],["和合本修訂版．神版 · 尼 3","https://www.bible.com/zh-TW/bible/2625/NEH.3.RCUV"],["新譯本 · 尼 3","https://www.bible.com/zh-TW/bible/40/NEH.3.CNV"],["中文標準譯本 · 尼 7","https://www.bible.com/zh-TW/bible/312/NEH.7.CSBT"],["和合本修訂版．神版 · 尼 7","https://www.bible.com/zh-TW/bible/2625/NEH.7.RCUV"],["新譯本 · 尼 7","https://www.bible.com/zh-TW/bible/40/NEH.7.CNV"],["OSHB · 尼 3:28、7:3","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml"],["H. E. Ryle · 尼 3:28，祭司修造之處","https://biblehub.com/commentaries/cambridge/nehemiah/3.htm"],["H. E. Ryle · 尼 7:3，守門和站崗","https://biblehub.com/commentaries/cambridge/nehemiah/7.htm"],["The Met · 2005.100.373.13","https://www.metmuseum.org/art/collection/search/286913"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.neStand=["nehemiah-wood.jpg","矮凳｜埃及，約主前 1981–1802 年。留意橫木如何接在四角的腳柱上。這是尺寸和年代都不同的木製器具，只供觀察支架。它不足以復原水門前的木臺。","The Met · 12.182.57 · Rogers Fund, 1912 · CC0","https://www.metmuseum.org/art/collection/search/544253"]
+registerStudyExtras([
+ ["readstage","宣讀律法的木臺",[11045],"neStand","尼希米記 8:3–5","NEH/8","從臺下看得見甚麼？",
+  "讀一次只聽耳朵，讀第二次只留意眼睛。百姓何時聽到律法？又在甚麼動作發生時站起來？",
+  "מִגְדַּל עֵץ（miḡdal ʿēṣ）直譯是「木塔」。這裏特意造了一座高臺。第 4 節記下站在以斯拉身邊的人。下一節寫他的位置高過眾人，讓人看得見他展開書卷。原先是臺上的人站着，現在站起來的是臺下的百姓。",
+  "把第 3 節的「從清早到中午」和第 5 節的「一展開」放在一起。哪一句在概述整個上午？哪一句把我們帶回開始時的一刻？",
+  "臺面的木板、接合和兩級踏步是想像，經文沒有列出尺寸。這座臺要容得下多人，與今日只擺一本書的講臺很不相同。",
+  [["中文標準譯本 · 尼 8","https://www.bible.com/zh-TW/bible/312/NEH.8.CSBT"],["和合本修訂版．神版 · 尼 8","https://www.bible.com/zh-TW/bible/2625/NEH.8.RCUV"],["新譯本 · 尼 8","https://www.bible.com/zh-TW/bible/40/NEH.8.CNV"],["OSHB · 尼 8:3–5","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Neh.xml"],["H. E. Ryle · 尼 8:4–5，高臺和站立的百姓","https://biblehub.com/commentaries/cambridge/nehemiah/8.htm"],["The Met · 12.182.57","https://www.metmuseum.org/art/collection/search/544253"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.jlHorn=["joel-horn.jpg","猶太號角｜公羊角製，館方暫定為十八世紀。由細端看到呈弧形的寬端。這件樂器只能幫助想像角的形狀，與先知的年代相距甚遠。","The Met · 89.4.2899 · The Crosby Brown Collection of Musical Instruments, 1889 · CC0","https://www.metmuseum.org/art/collection/search/503949"]
+registerStudyExtras([
+ ["zionhorn","錫安的號角",[11053],"jlHorn","約珥書 2:1、15–17","JOL/2","隔了十四節，城裏又響起甚麼？",
+  "先把第 1、15 節的開頭一起讀出來，聲音分岔的時候才停下來。",
+  "兩次開頭連字序都相同。תִּקְעוּ שׁוֹפָר בְּצִיּוֹן（tiqʿû šôp̄ār bəṣiyyôn），「要在錫安吹角」。頭一次接着發警報，地上的居民要發顫。第二次接着宣告禁食和集會。剛才聽到警報的人，現在要到一起來。",
+  "到第 16 節找找，年紀最小的聽眾可能還不懂警報是甚麼。誰要帶着他們來？祭司又要替誰開口？",
+  "插畫的彎度和刻紋取意於較晚的角製號角。約珥書沒有交代兩次是誰吹的，或有沒有換一支角。",
+  [["中文標準譯本 · 珥 2","https://www.bible.com/zh-TW/bible/312/JOL.2.CSBT"],["和合本修訂版．神版 · 珥 2","https://www.bible.com/zh-TW/bible/2625/JOL.2.RCUV"],["新譯本 · 珥 2","https://www.bible.com/zh-TW/bible/40/JOL.2.CNV"],["OSHB · 珥 2:1、15–17","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml"],["S. R. Driver · 珥 2:1、15，號角的兩次用途","https://biblehub.com/commentaries/cambridge/joel/2.htm"],["The Met · 89.4.2899","https://www.metmuseum.org/art/collection/search/503949"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.tellcat="奶油色重點虎斑貓披綠斗篷，低頭跟繫着珊瑚紅領巾的小虎斑貓說話。"
+exhibits.jlTell=["joel-story.jpg","兩名女子和一個孩子｜埃及，約主前 1981–1500 年。試從側面辨認三個不同高度的身影。這件作品可以幫我們留意同一畫面裏的大人和孩子，無法斷定他們的親屬關係或對話。","The Met · 22.2.35 · Rogers Fund, 1922 · CC0","https://www.metmuseum.org/art/collection/search/544225"]
+registerStudyExtras([
+ ["tellcat","傳述旅伴",[11052,11055],"jlTell","約珥書 1:2–3","JOL/1","小孩長大了，下一句由誰說？",
+  "請一個人先讀「你們」，另一個人讀「子」。接着，剛才讀「子」的人要接過哪一個角色？",
+  "聽見故事的孩子，接着要把故事傳給自己的孩子。第一章第 3 節末了那個接棒的人稱為 דּוֹר אַחֵר（dôr ʾaḥēr），「另一代」。到 3:20，「代」又出現，而且一連兩次。和修譯成「萬代」。原來書末也有目光投向那一代還沒有出生的人。",
+  "再讀 1:3 和 3:20。前一句向聽眾託付哪一段記憶？後一句說到哪一座城仍會有人住下來？",
+  "斗篷和紅領巾把兩代聽眾分開。貓的大小、衣物和相處的姿勢都是想像。",
+  [["中文標準譯本 · 珥 1","https://www.bible.com/zh-TW/bible/312/JOL.1.CSBT"],["和合本修訂版．神版 · 珥 1","https://www.bible.com/zh-TW/bible/2625/JOL.1.RCUV"],["新譯本 · 珥 1","https://www.bible.com/zh-TW/bible/40/JOL.1.CNV"],["中文標準譯本 · 珥 3","https://www.bible.com/zh-TW/bible/312/JOL.3.CSBT"],["和合本修訂版．神版 · 珥 3","https://www.bible.com/zh-TW/bible/2625/JOL.3.RCUV"],["新譯本 · 珥 3","https://www.bible.com/zh-TW/bible/40/JOL.3.CNV"],["OSHB · 珥 1:3、4:20，希伯來文分章","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml"],["S. R. Driver · 珥 1:2–3，親歷與轉述","https://biblehub.com/commentaries/cambridge/joel/1.htm"],["The Met · 22.2.35","https://www.metmuseum.org/art/collection/search/544225"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.mlSilver=["malachi-pot.jpg","熔煉用的陶坩堝｜埃及，主前十五世紀。從敞口一直看到漸窄的底部。這件器物僅供認識熔煉容器，未據之推斷瑪拉基時代的銀匠用了同一方法。","The Met · 25.3.96a · Rogers Fund, 1925 · CC0","https://www.metmuseum.org/art/collection/search/575526"]
+registerStudyExtras([
+ ["refinepot","熬煉的坩堝",[31059],"mlSilver","瑪拉基書 3:2–4","MAL/3","誰先坐下，誰才得以站立？",
+  "把第 2 節的兩個問題和第 3 節開頭的動作連起來。站和坐的是同一群人嗎？",
+  "坩堝是耐熱的容器，方便人熔煉金屬。比喻中先知卻沒有細寫器具。他先說火，接着寫 וְיָשַׁב（wəyāšaḇ），「他要坐下」。讀者終於看見一位正在做工的人。經文明說他要潔淨的是利未人，隨後又說到他們怎樣獻上供物。",
+  "翻到第 4 節，留意耶和華悅納甚麼。若把火焰單獨抽出來解釋每一個人的苦難，會漏掉這段話要處理的哪件事？",
+  "坩堝是為了表現金屬加工而加的圖像。先知沒有指定爐具和工序，也沒有描寫工匠從銀面看見自己的樣子。",
+  [["中文標準譯本 · 瑪 3","https://www.bible.com/zh-TW/bible/312/MAL.3.CSBT"],["和合本修訂版．神版 · 瑪 3","https://www.bible.com/zh-TW/bible/2625/MAL.3.RCUV"],["新譯本 · 瑪 3","https://www.bible.com/zh-TW/bible/40/MAL.3.CNV"],["OSHB · 瑪 3:2–4","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mal.xml"],["T. T. Perowne · 瑪 3:2–4，煉淨和獻供物","https://biblehub.com/commentaries/cambridge/malachi/3.htm"],["The Met · 25.3.96a","https://www.metmuseum.org/art/collection/search/575526"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.heedcat="銀白長毛貓有一隻深色耳朵，穿紫袍繫金腰帶，一爪抱卷，一爪放在耳旁。"
+exhibits.mlListen=["malachi-record.jpg","書吏的調色板和筆｜埃及，主前 664–332 年。看長木板上的凹處和一旁細長的筆。只是筆具的對照，書卷沒有說紀念冊是用甚麼寫成的。","The Met · 14.1.393a–d · Rogers Fund, 1914 · CC0","https://www.metmuseum.org/art/collection/search/544302"]
+registerStudyExtras([
+ ["heedcat","聆聽旅伴",[31057,31059],"mlListen","瑪拉基書 1:6","MAL/1","說話的方向變了嗎？",
+  "讀第一章，祭司的問題朝着誰？再翻第三章，這次有人在彼此說話，誰在聽？",
+  "兩段都提到 שֵׁם（šēm），「名」。開頭祭司問自己怎樣藐視了神的名。到了 3:16，先知把耳朵轉向另一群人。經文沒有抄下他們說過的話，卻說耶和華側耳而聽，寫在冊上的人是敬畏祂、思念祂名的人。",
+  "第 17 節再提一個兒子。第一章父親所等候的是甚麼？第三章父親要怎樣待這個兒子？",
+  "卷子代表紀念冊。紫袍和腰帶都是插畫設計，貓咪的手勢提醒我們留意究竟是誰側耳在聽。",
+  [["中文標準譯本 · 瑪 1","https://www.bible.com/zh-TW/bible/312/MAL.1.CSBT"],["和合本修訂版．神版 · 瑪 1","https://www.bible.com/zh-TW/bible/2625/MAL.1.RCUV"],["新譯本 · 瑪 1","https://www.bible.com/zh-TW/bible/40/MAL.1.CNV"],["中文標準譯本 · 瑪 3","https://www.bible.com/zh-TW/bible/312/MAL.3.CSBT"],["和合本修訂版．神版 · 瑪 3","https://www.bible.com/zh-TW/bible/2625/MAL.3.RCUV"],["新譯本 · 瑪 3","https://www.bible.com/zh-TW/bible/40/MAL.3.CNV"],["OSHB · 瑪 1:6、3:16–17","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mal.xml"],["T. T. Perowne · 瑪 1:6，父與主","https://biblehub.com/commentaries/cambridge/malachi/1.htm"],["T. T. Perowne · 瑪 3:16，彼此談論與記念","https://biblehub.com/commentaries/cambridge/malachi/3.htm"],["The Met · 14.1.393a–d","https://www.metmuseum.org/art/collection/search/544302"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.psAngle=["psalm-angle.jpg","耶路撒冷聖殿區東北角的東面｜奧古斯特・薩爾茲曼，1854 年攝。看看牆身的邊線和幾層石塊。這只是一幅轉角照片，不能從牆上指認詩裏的石頭。","The Met · 2005.100.373.18 · Gilman Collection, Gift of The Howard Gilman Foundation, 2005 · CC0","https://www.metmuseum.org/art/collection/search/286918"]
+registerStudyExtras([
+ ["turnstone","房角的頭塊石頭",[11070],"psAngle","詩篇 118:22–23","PSA/118","哪一個人先看見石頭？",
+  "想像把同一塊石頭畫兩次。第一次要畫匠人的手，第二次要畫觀看的人。兩幅圖的題字，你會各選哪個動詞？",
+  "אֶבֶן（ʾeḇen），「石頭」，只在第 22 節開頭出現一次。末尾是 לְרֹאשׁ פִּנָּה（lərōʾš pinnāh），「作房角之首」。和修再寫一次「石頭」，讓人聽見兩個位置上都是同一塊。到第 23 節，觀看的人說出這個轉變從誰而來。",
+  "先讀「匠人」，然後讀第 23 節的「我們」。兩邊對這塊石頭的看法相距多遠？經文有說匠人起初因甚麼丟棄它嗎？",
+  "插畫把石塊畫在可見的轉角，用金色方便辨認。詩句沒有給出砌法，石塊放在基腳還是頂部仍有不同理解。",
+  [["中文標準譯本 · 詩 118","https://www.bible.com/zh-TW/bible/312/PSA.118.CSBT"],["和合本修訂版．神版 · 詩 118","https://www.bible.com/zh-TW/bible/2625/PSA.118.RCUV"],["新譯本 · 詩 118","https://www.bible.com/zh-TW/bible/40/PSA.118.CNV"],["OSHB · 詩 118:19–24","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["A. F. Kirkpatrick · 詩 118:22–23，房角的石頭","https://biblehub.com/commentaries/cambridge/psalms/118.htm"],["The Met · 2005.100.373.18","https://www.metmuseum.org/art/collection/search/286918"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.cupcat="深棕白襪貓披着有流蘇的金黃色肩巾，雙手舉起一隻雙耳陶杯。"
+exhibits.psToast=["psalm-vow.jpg","雙耳銀杯｜羅馬，主前一世紀中葉。看看杯沿兩側的把手。這種器形與主文所見的陶杯可以比較。年代、文化和材料各異，不能據以確定詩人用哪一種杯。","The Met · 20.49.3 · Rogers Fund, 1920 · CC0","https://www.metmuseum.org/art/collection/search/250915"]
+registerStudyExtras([
+ ["cupcat","還願旅伴",[11062,11069],"psToast","詩篇 107:22","PSA/107","甚麼時候輪到我說「我要」？",
+  "請一邊先讀「願他們」，另一邊舉起手，好像捧着一隻杯，接讀詩 116:13–14。",
+  "兩篇都有 תּוֹדָה（tôḏāh），「感謝」。詩 107:22 盼望得救的人獻上感謝祭，歡呼述說。詩 116:17 把「他們」換成「我」，又把「他」換成「祢」。這個人先舉起杯，又說要在眾百姓面前還願。一句眾人唱給別人的話，現在可以由一個人親自向神說。",
+  "把 116:14 暫時遮住，繼續讀到第 18 節。哪一句又出現了？那一杯要舉在誰面前？",
+  "手裏的陶杯有兩個耳，方便貓爪捧起。詩人沒有交代杯的材質、形狀或容量，當年的完整禮序也不能從這幾句重建。",
+  [["中文標準譯本 · 詩 107","https://www.bible.com/zh-TW/bible/312/PSA.107.CSBT"],["和合本修訂版．神版 · 詩 107","https://www.bible.com/zh-TW/bible/2625/PSA.107.RCUV"],["新譯本 · 詩 107","https://www.bible.com/zh-TW/bible/40/PSA.107.CNV"],["中文標準譯本 · 詩 116","https://www.bible.com/zh-TW/bible/312/PSA.116.CSBT"],["和合本修訂版．神版 · 詩 116","https://www.bible.com/zh-TW/bible/2625/PSA.116.RCUV"],["新譯本 · 詩 116","https://www.bible.com/zh-TW/bible/40/PSA.116.CNV"],["OSHB · 詩 107:22、116:13–17","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml"],["A. F. Kirkpatrick · 詩 107:22，感謝祭與述說","https://biblehub.com/commentaries/cambridge/psalms/107.htm"],["A. F. Kirkpatrick · 詩 116:13–17，救恩的杯和還願","https://biblehub.com/commentaries/cambridge/psalms/116.htm"],["The Met · 20.49.3","https://www.metmuseum.org/art/collection/search/250915"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.jnPorch=["john-portico.jpg","帶柱座和柱頭的大理石柱｜羅馬，約主後 117–138 年。由下往上看柱子各部分。這是一件較晚的羅馬建築構件，不是從耶路撒冷所羅門廊拆下的柱子。","The Met · 17.230.119 · Rogers Fund, 1917 · CC0","https://www.metmuseum.org/art/collection/search/250646"]
+registerStudyExtras([
+ ["walkporch","廊柱",[11074],"jnPorch","約翰福音 10:22–25","JHN/10","廊下的空間怎樣變小了？",
+  "沿着兩根柱子之間的空地，想像有人在走動。下一句還留給他多少空間？",
+  "στοά（stoa）是有頂蓋的柱廊。第 23 節耶穌在廊下來回走動，希臘文用未完成時。第 24 節把眾人的動作用一句話說完，ἐκύκλωσαν（ekyklōsan），「他們圍住了」。原來是我們的目光跟着耶穌走，現在問話的人都在祂周圍了。",
+  "若只讀第 24 節，人群希望聽到怎樣的答案？第 25 節，耶穌又請他們看甚麼？約翰有沒有說所有過節的人都曾上前圍住祂？",
+  "兩柱之間的空間是簡圖，沒有按比例。原文沒說耶穌在哪一根柱子前停下腳步。",
+  [["中文標準譯本 · 約 10","https://www.bible.com/zh-TW/bible/312/JHN.10.CSBT"],["和合本修訂版．神版 · 約 10","https://www.bible.com/zh-TW/bible/2625/JHN.10.RCUV"],["新譯本 · 約 10","https://www.bible.com/zh-TW/bible/40/JHN.10.CNV"],["SBLGNT · MorphGNT · 約 10:22–25","https://raw.githubusercontent.com/morphgnt/sblgnt/master/64-Jn-morphgnt.txt"],["Thayer · στοά","https://biblehub.com/greek/4745.htm"],["Thayer · κυκλόω","https://biblehub.com/greek/2944.htm"],["A. Plummer · 約 10:23–24，廊下的場面","https://biblehub.com/commentaries/cambridge/john/10.htm"],["The Met · 17.230.119","https://www.metmuseum.org/art/collection/search/250646"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.unrollcat="深色面罩的奶油色暹羅貓披深綠斗篷，兩隻前爪拉開一卷淺色書卷。"
+exhibits.histOpen=["luke-roll.jpg","紙草卷模型｜埃及，約主前 1396–1386 年，以施釉材料製作。小巧的藍色模型保留了收卷後的形狀。它出自埃及墓葬，並非猶太人的抄經用品，也不能據以復原會堂的書卷。","The Met · 30.8.34 · Theodore M. Davis Collection, Bequest of Theodore M. Davis, 1915 · CC0","https://www.metmuseum.org/art/collection/search/544836"]
+registerStudyExtras([
+ ["unrollcat","展卷旅伴",[11072,11076],"histOpen","以斯拉記 6:1–3","EZR/6","一卷收藏的話，何時有人聽見？",
+  "在第一篇找「尋得」，在最後一篇找「找到」。一處找回一卷書，一處已經拿着書，要找的是甚麼？",
+  "亞馬他城的人找到一卷記着諭旨的文書，讀者這才知道當年准許的事。在拿撒勒，耶穌手上已有以賽亞的書。ἀναπτύξας（anaptyxas）是「展開了」，πτύξας（ptyxas）是「捲起了」。兩個動作之間，會眾聽到先知的話。捲起書卷後，他們才聽見耶穌說「今天」。",
+  "在兩段各找一個時間的說法。哪一處的記錄把人帶回一位王在位的第一年？哪一處讓聽眾留意說話的這一刻？",
+  "暹羅貓的斗篷和卷上的花紋是插畫設計。圖中只有一卷，實際讀的兩段相隔很久，文字、場合和文書用途都不同。",
+  [["中文標準譯本 · 拉 6","https://www.bible.com/zh-TW/bible/312/EZR.6.CSBT"],["和合本修訂版．神版 · 拉 6","https://www.bible.com/zh-TW/bible/2625/EZR.6.RCUV"],["新譯本 · 拉 6","https://www.bible.com/zh-TW/bible/40/EZR.6.CNV"],["中文標準譯本 · 路 4","https://www.bible.com/zh-TW/bible/312/LUK.4.CSBT"],["和合本修訂版．神版 · 路 4","https://www.bible.com/zh-TW/bible/2625/LUK.4.RCUV"],["新譯本 · 路 4","https://www.bible.com/zh-TW/bible/40/LUK.4.CNV"],["OSHB · 拉 6:1–3","https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezra.xml"],["SBLGNT · MorphGNT · 路 4:16–21","https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"],["Thayer · πτύσσω","https://biblehub.com/greek/4428.htm"],["H. E. Ryle · 拉 6:2，尋獲卷軸","https://biblehub.com/commentaries/cambridge/ezra/6.htm"],["F. W. Farrar · 路 4:17–21，讀、交還和坐下","https://biblehub.com/commentaries/cambridge/luke/4.htm"],["The Met · 30.8.34","https://www.metmuseum.org/art/collection/search/544836"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.waxcat="肉桂色短毛貓穿淺藍束腰外袍，一爪托着木框小寫字板，另一爪拿起筆。"
+exhibits.lkWax=["luke-tablet.jpg","成對的木製寫字板｜科普特文化，約主後 500–700 年。看木框內凹下的深色部分。這件板在凹處填蠟，能用尖筆書寫。年代比路加所記的事晚數百年，不能當作撒迦利亞手上那塊。","The Met · 14.2.4a–d · Rogers Fund, 1914 · CC0","https://www.metmuseum.org/art/collection/search/473393"]
+registerStudyExtras([
+ ["waxcat","寫字板旅伴",[11080,11082],"lkWax","路加福音 1:59–64","LUK/1","早在第八天之前，誰聽過這兩個名字？",
+  "用手遮住寫字板那一句。大家原先打算給孩子起甚麼名字？母親怎樣說？揭開手，再讀父親寫的話。",
+  "撒迦利亞拿來一塊 πινακίδιον（pinakidion），「小寫字板」。親友想知道他要怎樣給孩子起名。他寫的卻是「他的名字是約翰」。翻到下一章，也是到第八天，眾人給孩子起名叫耶穌。這一次，路加特別回頭告訴大家，名字是何時起的。",
+  "重讀 1:13 和 1:31。兩個關於名字的吩咐，各是誰先聽見的？故事來到第八天，以前聽見的話如何在家中實現？",
+  "旅伴拿着一塊深色板面的小板。這種書寫方法有古物可參考，經文沒有注明板的材質，也沒有說撒迦利亞當時寫哪一種文字。",
+  [["中文標準譯本 · 路 1","https://www.bible.com/zh-TW/bible/312/LUK.1.CSBT"],["和合本修訂版．神版 · 路 1","https://www.bible.com/zh-TW/bible/2625/LUK.1.RCUV"],["新譯本 · 路 1","https://www.bible.com/zh-TW/bible/40/LUK.1.CNV"],["中文標準譯本 · 路 2","https://www.bible.com/zh-TW/bible/312/LUK.2.CSBT"],["和合本修訂版．神版 · 路 2","https://www.bible.com/zh-TW/bible/2625/LUK.2.RCUV"],["新譯本 · 路 2","https://www.bible.com/zh-TW/bible/40/LUK.2.CNV"],["SBLGNT · MorphGNT · 路 1:59–64、2:21","https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"],["Thayer · πινακίδιον","https://biblehub.com/greek/4093.htm"],["F. W. Farrar · 路 1:63，板上的名字","https://biblehub.com/commentaries/cambridge/luke/1.htm"],["F. W. Farrar · 路 2:21，命名","https://biblehub.com/commentaries/cambridge/luke/2.htm"],["The Met · 14.2.4a–d","https://www.metmuseum.org/art/collection/search/473393"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+exhibits.lkFig=["luke-fig.jpg","盛無花果的陶碗｜埃及，約主前 1473–1458 年。碗底只見少量乾縮果實。它出自埃及神殿的奠基埋藏，屬當地宗教環境。這裏只比較果實形貌，不以當地儀式解釋耶穌的比喻。","The Met · 27.3.415 · Rogers Fund, 1927 · CC0","https://www.metmuseum.org/art/collection/search/548795"]
+registerStudyExtras([
+ ["pickedfig","無花果",[11089],"lkFig","路加福音 6:43–45","LUK/6","耶穌說到哪兩種找錯地方的採摘？",
+  "畫一隻要去採果子的手。第 44 節有哪兩個地方，不論手伸得多遠，也摘不到想要的果子？",
+  "上半節先讓人看見果子，從果子認出是哪一棵樹。下半節剛好倒過來，指出眼前的荊棘和蒺藜，讓聽眾自己想，怎能到那裏收取 σῦκα（syka），「無花果」，或摘葡萄呢？第 45 節說到人心裏的收藏，最後輪到嘴巴了。",
+  "把第 45 節那句關於口的話接到比喻後面。這一回，從人身上長出來、旁人聽得見的「果子」是甚麼？",
+  "一整個和一切開的無花果方便辨認，顏色與切面是示意。經文沒有指定品種。",
+  [["中文標準譯本 · 路 6","https://www.bible.com/zh-TW/bible/312/LUK.6.CSBT"],["和合本修訂版．神版 · 路 6","https://www.bible.com/zh-TW/bible/2625/LUK.6.RCUV"],["新譯本 · 路 6","https://www.bible.com/zh-TW/bible/40/LUK.6.CNV"],["SBLGNT · MorphGNT · 路 6:43–45","https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"],["Thayer · σῦκον，無花果","https://biblehub.com/greek/4810.htm"],["F. W. Farrar · 路 6:43–45，樹和果子","https://biblehub.com/commentaries/cambridge/luke/6.htm"],["The Met · 27.3.415","https://www.metmuseum.org/art/collection/search/548795"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+palDescriptions.opencat="銀藍白相間的短尾貓穿磚紅織邊袍，張開兩臂，腳旁放着一把陶壺。"
+exhibits.lkHost=["luke-welcome.jpg","帶柄陶壺｜羅馬，主後一世紀。留意壺口和把手，想想倒水時手拿在哪裏。它只用來想像盛水的器具，不能說這件壺本為洗腳所用，更不是西門家的遺物。","The Met · 17.194.886 · Gift of J. Pierpont Morgan, 1917 · CC0","https://www.metmuseum.org/art/collection/search/250112"]
+registerStudyExtras([
+ ["opencat","接待旅伴",[11091,11095],"lkHost","路加福音 7:44–46","LUK/7","進了門，就一定受到接待嗎？",
+  "看一看西門的家。房子是他的，客人已經進來。耶穌說起水的時候，眼睛望着誰？祂向誰說話？",
+  "到了第九章，耶穌先讓一個小孩子站在身旁，說到接納這孩子。沒過幾節，一個村莊不接待祂。和修的「接納」和「接待」，用的是同一個希臘動詞 δέχομαι（dechomai）。剛才還要學習怎樣做主人的門徒，這一次卻成了不受歡迎的客人。",
+  "再讀 9:54–56。門徒想怎樣處理這一次拒絕？耶穌責備了誰？留意他們後來往哪裏去。",
+  "小水壺讓我們回想第七章沒有送來的水。衣袍、花紋與張開雙臂的動作是想像。經文沒有說村民拿着水壺。",
+  [["中文標準譯本 · 路 7","https://www.bible.com/zh-TW/bible/312/LUK.7.CSBT"],["和合本修訂版．神版 · 路 7","https://www.bible.com/zh-TW/bible/2625/LUK.7.RCUV"],["新譯本 · 路 7","https://www.bible.com/zh-TW/bible/40/LUK.7.CNV"],["中文標準譯本 · 路 9","https://www.bible.com/zh-TW/bible/312/LUK.9.CSBT"],["和合本修訂版．神版 · 路 9","https://www.bible.com/zh-TW/bible/2625/LUK.9.RCUV"],["新譯本 · 路 9","https://www.bible.com/zh-TW/bible/40/LUK.9.CNV"],["SBLGNT · MorphGNT · 路 7:44–46、9:46–56","https://raw.githubusercontent.com/morphgnt/sblgnt/master/63-Lk-morphgnt.txt"],["Thayer · δέχομαι，接受、接待","https://biblehub.com/greek/1209.htm"],["F. W. Farrar · 路 7:44–46，水和接待","https://biblehub.com/commentaries/cambridge/luke/7.htm"],["F. W. Farrar · 路 9:48、53–56，孩子和村莊","https://biblehub.com/commentaries/cambridge/luke/9.htm"],["The Met · 17.194.886","https://www.metmuseum.org/art/collection/search/250112"],["The Met · 開放授權","https://www.metmuseum.org/hubs/open-access"]]]
+])
+const postReadingKinds=new Set(['opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
 for(const i of guides)notesFor(i).forEach(([label,ids],part)=>{
@@ -1556,14 +2206,44 @@ for(const i of guides)notesFor(i).forEach(([label,ids],part)=>{
 })
 function asGuide(i,j=0){return 'learn:'+i+'-'+j}
 function articleGuides(id){
- const list=topicsByLesson.get(id)
- if(!list)return ''
+ const list=topicsByLesson.get(id)?.filter(([i])=>!afterReading(i))
+ if(!list?.length)return ''
  return '<aside class="lesson-guides"><b>'+icon('books')+'研讀小知識</b><div class="piece-list">'+list.map(([i,j,t])=>btn(asGuide(i,j),t,'pill')).join('')+'</div></aside>'
+}
+function companionUnitName(r){
+ if(r[2]==='lake')return markGroups[0][2]
+ if(typeof r[1]==='string')return units[Number(r[1].slice(1))][0]
+ return companionUnits[r[2]].name
+}
+function unitProgress(r){
+ const ids=needed(r)
+ return '已讀 '+ids.filter(done).length+' / '+ids.length+' 篇'
+}
+function companionChecklist(i,folded=false){
+ const r=rewards[i],owned=got(i),name=esc(companionUnitName(r))
+ const heading=(owned?'閱讀單元 · ':'怎樣收藏？')+name
+ const entries=ids=>ids.map(n=>entry(by(n))).join('')
+ const ids=needed(r),left=missing(r)
+ let body
+ if(owned)body=entries(ids.filter(n=>page!=='read'||n!==selected))
+ else{
+  body=txt(unitProgress(r)+'。讀齊這個單元，旅伴就會加入。次序不限。')
+  if(left.length<ids.length)body+='<h3>尚欠 '+left.length+' 篇</h3>'+entries(left)+
+   '<details><summary>已讀篇目</summary>'+entries(ids.filter(done))+'</details>'
+  else body+=entries(ids)
+ }
+ return folded?'<details class="soft gap"><summary>'+heading+'</summary>'+body+'</details>':
+  '<h3>怎樣收藏？</h3>'+txt('閱讀單元 · '+name)+body
 }
 function knowledge(i,j=0,present=modal){
  const r=rewards[i],cards=notesFor(i)
  if(!cards?.[j])return
  const [part,ids,key,passage,code,question,body,ask,references=[]]=cards[j]
+ if(afterReading(i)){
+  const how=r[4]?companionChecklist(i):'<h3>怎樣收藏？</h3>'+txt('完成以下研讀，就可以打開這份小知識。')+ids.map(id=>entry(by(id))).join('')
+  const head=r[4]?'<div class="guide-head">'+drawGift(i)+'<b>'+r[0]+'</b></div>':row(drawGift(i),'<b>'+r[0]+'</b>')
+  return present('研讀小知識',head+how)
+ }
  const [path,label]=exhibits[key],obj='https://www.metmuseum.org/art/collection/search/'+path.split('/')[0]
  const file='https://collectionapi.metmuseum.org/api/collection/v1/iiif/'+path+'/main-image'
  const design=costumes[r[2]]||'小圖為手帳插畫。館藏照片來自紐約大都會藝術博物館，供比較實物。'
@@ -1574,6 +2254,41 @@ function knowledge(i,j=0,present=modal){
   crown:['列王紀上 11:5','1KI/11'],
   ark:['出埃及記 40:20–21','EXO/40'],shard:['約伯記 3:1–3','JOB/3'],starcat:['約伯記 9:9–16','JOB/9'],deercat:['詩篇 43:1–5','PSA/43'],
   oilcat:['列王紀下 8:1–6','2KI/8'],pledgecoat:['出埃及記 22:26–27','EXO/22'],figcat:['阿摩司書 7:14–15','AMO/7'],
+  seasoncat:["耶利米書 8:7–9","JER/8"],
+  splitcistern:["耶利米書 17:13–14","JER/17"],
+  shardflask:["耶利米書 20:1–2","JER/20"],
+  citytower:["詩篇 74:3–11","PSA/74"],
+  baruchdeed:["耶利米書 36:14–32","JER/36"],
+  grainstone:["耶利米哀歌 5:4–14","LAM/5"],
+  crossroadcat:["俄巴底亞書 1:3–14","OBA/1"],
+  brickcity:["以西結書 12:3–12","EZK/12"],
+  windowcat:["但以理書 6:7–11","DAN/6"],
+  watchcat:["以西結書 33:1–9","EZK/33"],
+  reedline:["以西結書 47:3–5","EZK/47"],
+  cradlecat:["以賽亞書 46:3–4","ISA/46"],
+  clapcat:["詩篇 100:1–4","PSA/100"],
+  earthstool:["以賽亞書 66:18–21","ISA/66"],
+  basincat:["以斯拉記 6:3–5","EZR/6"],
+  bronzepair:["以斯拉記 8:33–34","EZR/8"],
+  cordcat:["撒迦利亞書 8:4–5","ZEC/8"],
+  feastcat:["以斯帖記 9:19、22","EST/9"],
+  stepscat:["詩篇 134:1–3","PSA/134"],
+  masoncat:["尼希米記 7:1–3","NEH/7"],
+  tellcat:["約珥書 3:20","JOL/3"],
+  heedcat:["瑪拉基書 3:16–17","MAL/3"],
+  cupcat:["詩篇 116:13–18","PSA/116"],
+  unrollcat:["路加福音 4:16–21","LUK/4"],
+  waxcat:["路加福音 2:21","LUK/2"],
+  opencat:["路加福音 9:46–56","LUK/9"],
+  spicebed:['歷代志下 21:19–20','2CH/21'],
+  wallbeam:['哈巴谷書 2:19–20','HAB/2'],
+  pausecat:['哈巴谷書 1:13','HAB/1'],
+  stonesill:['西番雅書 2:13–15','ZEP/2'],
+  palmscat:['歷代志下 7:3、6','2CH/7'],
+  framedrum:['以賽亞書 30:29–32','ISA/30'],
+  brickmould:['那鴻書 3:15','NAM/3'],
+  surveyorcat:['彌迦書 2:2','MIC/2'],scantephah:['彌迦書 6:11','MIC/6'],
+  troughcat:['以賽亞書 1:4','ISA/1'],vinehook:['以賽亞書 2:20','ISA/2'],brokenyoke:['以賽亞書 10:24–27','ISA/10'],reedboat:['出埃及記 2:3–5','EXO/2'],cargoamphora:['約拿書 1:3–5','JON/1'],
   lilycat:['何西阿書 6:4–6','HOS/6'],sailcat:['約拿書 2:1–10','JON/2'],eastbooth:['約拿書 3:10','JON/3'],
   gatecat:['歷代志上 26:12–19','1CH/26'],craftcat:['列王紀上 5:13–18','1KI/5'],vinecat:['雅歌 2:10–15','SNG/2'],
   marketcat:['箴言 20:10、23','PRO/20'],seedcat:['傳道書 3:1–2','ECC/3'],prophetcat:['列王紀上 19:4–8','1KI/19'],
@@ -1589,24 +2304,25 @@ function knowledge(i,j=0,present=modal){
  const seeAlso=alsoByItem[r[2]]?.map(v=>scripture(v)).join('')||(cross?scripture(cross):'')
  const linked=ids.filter(id=>page!=='read'||id!==selected)
  present('研讀小知識', '<div class="field-guide"><div class="guide-head">'+drawGift(i)+'<div><h3>'+r[0]+'</h3><small>'+(!collectible(i)?'歷史文化':got(i)?'已收藏　'+esc(dateOf(i)):'可先研讀 · 尚未收藏')+'</small></div></div>'+
+ (r[4]?companionChecklist(i,true):'')+
  pieces+'<h3 class="guide-q">'+question+'</h3>'+txt(body,'guide-copy')+
  '<div class="soft gap">'+txt(ask,'guide-copy')+'<div class="piece-list">'+scripture([passage,code])+seeAlso+'</div></div>'+
- '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones','crown'].includes(r[2])?religionNotice:'')+
+ '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones','crown','pausecat','wallbeam'].includes(r[2])?religionNotice:'')+
  '<p class="muted"><b>插畫演繹</b>　'+design+'</p>'+
  (references.length?'<div class="piece-list">'+references.map(([title,url])=>link(url,esc(title)+' ↗','pill')).join('')+'</div>':'')+
  (linked.length?'<details><summary>相關研讀 · '+linked.length+' 篇</summary>'+linked.map(id=>entry(by(id))).join('')+'</details>':'')+
- (!collectible(i)||got(i)?'':'<details><summary>怎樣收藏？尚欠 '+left.length+' 篇</summary>'+txt('完成以下研讀後，圖鑑會自動上色。閱讀小知識不會變更你的進度。','muted')+left.map(n=>entry(by(n))).join('')+'</details>')+
+ (!collectible(i)||got(i)||r[4]?'':'<details><summary>怎樣收藏？尚欠 '+left.length+' 篇</summary>'+txt('完成以下研讀後，圖鑑會自動上色。閱讀小知識不會變更你的進度。','muted')+left.map(n=>entry(by(n))).join('')+'</details>')+
  (page==='read'?btn('close',present===modal?'返回原文':'返回收藏','btn wide top'):'')+'</div>')
 }
 function guideShelf(){
- return '<div class="guide-shelf">'+txt('服飾、工具與日常生活 · 點選物件，對照經文、館藏實物和後世畫作。全部可隨時閱讀。','muted')+
+ return '<div class="guide-shelf">'+txt('服飾、工具與日常生活 · 點選物件，對照經文、館藏實物和後世畫作。標有「讀後開啟」的小知識會在完成相關研讀後出現。','muted')+
  [true,false].map(companion=>{
   const list=guides.filter(i=>!!rewards[i][4]===companion)
   return '<h2 class="top">'+(companion?'旅伴的衣着與行裝':'歷史道具與印章')+'</h2>'+list.map(i=>{
    const r=rewards[i],cards=notesFor(i)
    return '<div class="paper top guide-row">'+btn(asGuide(i),drawGift(i)+'<span class="sr-text">'+r[0]+'小知識</span>','guide-icon')+
     '<div class="stretch"><b>'+r[0]+'</b>'+(collectible(i)&&got(i)?'<small>　✓ 已收藏</small>':'')+
-    (companion?'<div class="piece-list">'+cards.map(([name],j)=>btn(asGuide(i,j),name,'pill')).join('')+'</div>':btn(asGuide(i),cards[0][5],'guide-link'))+'</div></div>'
+    (afterReading(i)?btn(asGuide(i),companion?'讀後開啟 · '+unitProgress(r):'讀後開啟 · 第 '+needed(r).map(dayOf).join('、')+' 日','guide-link'):companion?'<div class="piece-list">'+cards.map(([name],j)=>btn(asGuide(i,j),name,'pill')).join('')+'</div>':btn(asGuide(i),cards[0][5],'guide-link'))+'</div></div>'
   }).join('')
  }).join('')+'</div>'
 }
@@ -1627,10 +2343,10 @@ function bag(){
  const group=i=>rewards[i][4]?1:2
  const grid=n=>{
   const list=ids.filter(i=>!['leg','book'].includes(rewards[i][2])&&group(i)===n).sort((a,b)=>Math.max(...needed(rewards[a]).map(dayOf))-Math.max(...needed(rewards[b]).map(dayOf)))
-  return '<h3 class="top collection-heading">'+['','旅伴造型','歷史道具'][n]+'　'+list.filter(got).length+' / '+list.length+'</h3><div class="rewardgrid gap'+(n===1?' pal-grid':'')+'">'+list.map(i=>btn('gift:'+i,drawGift(i)+rewards[i][0]+'<small>'+(got(i)?'✓ 已收藏':'看小知識')+'</small>','collect paper '+(got(i)?'':'unfilled'))).join('')+'</div>'
+  return '<h3 class="top collection-heading">'+['','旅伴造型','歷史道具'][n]+'　'+list.filter(got).length+' / '+list.length+'</h3><div class="rewardgrid gap'+(n===1?' pal-grid':'')+'">'+list.map(i=>btn('gift:'+i,drawGift(i)+rewards[i][0]+'<small>'+(got(i)?'✓ 已收藏':rewards[i][4]?unitProgress(rewards[i]):afterReading(i)?'讀後開啟':'看小知識')+'</small>','collect paper '+(got(i)?'':'unfilled'))).join('')+'</div>'
  }
  let out=menu+row('<b>已收藏 '+state.prizes.filter(collectible).length+' 組</b>',btn('journey','前往旅程'))
- if(!cat||cat===1||cat===2)out+=btn('cat:4',icon('books')+'研讀小知識 · 未收藏也可閱讀','btn wide top')
+ if(!cat||cat===1||cat===2)out+=btn('cat:4',icon('books')+'研讀小知識 · 查看圖鑑','btn wide top')
  if(!cat||cat===3){
   out+='<section class="passport top">'+row('<h2>貓咪郵票與護照</h2>','<b>'+albumCount()+' / 66 卷</b>')+
   txt('讀齊一卷的主讀經文，郵票便會上色。段數不包括導論、專題和回顧。輕按郵票，查看護照章或補讀。','muted gap')+
@@ -1638,11 +2354,33 @@ function bag(){
   '<h3 class="top">旅程紀念章　'+legLists.filter((_,k)=>got(legId(k))).length+' / '+legLists.length+'</h3>'+txt('Day 1–744 · 按章查看每段的銜接及進度。')+
   '<div class="rewardgrid gap">'+firstLegs.map(([name],k)=>btn('gift:'+legId(k),legSeal(k)+'<span class="sr-text">'+name+'</span><span>'+(k===24?'第一年紀念':k===8?'全段紀念':'Day '+legLists[k][0].day+'–'+legLists[k].at(-1).day)+'</span>','collect paper '+(got(legId(k))?'':'unfilled'))).join('')+'</div>'
  }
- if(!cat||cat===1)out+=grid(1)
+ if(!cat||cat===1)out+=txt('讀齊一個閱讀單元，旅伴就會加入。點選旅伴可查看篇目及補讀。','muted gap')+grid(1)
  if(!cat||cat===2)out+=grid(2)
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
+ if(l.book==='耶利米書'&&got(companionIds.seasoncat))return companionIds.seasoncat
+ if(l.book==='但以理書'&&got(companionIds.windowcat))return companionIds.windowcat
+ if(l.book==='以西結書'&&got(companionIds.watchcat))return companionIds.watchcat
+ if(l.book==='以賽亞書'&&l.segment===63&&got(companionIds.cradlecat))return companionIds.cradlecat
+ if(l.book==='詩篇'&&l.segment===64&&got(companionIds.clapcat))return companionIds.clapcat
+ if(l.book==='以斯拉記'&&l.segment===66&&got(companionIds.basincat))return companionIds.basincat
+ if(companionUnits.cordcat.ids.includes(l.id)&&got(companionIds.cordcat))return companionIds.cordcat
+ if(companionUnits.feastcat.ids.includes(l.id)&&got(companionIds.feastcat))return companionIds.feastcat
+ if(companionUnits.stepscat.ids.includes(l.id)&&got(companionIds.stepscat))return companionIds.stepscat
+ if(companionUnits.masoncat.ids.includes(l.id)&&got(companionIds.masoncat))return companionIds.masoncat
+ if(companionUnits.tellcat.ids.includes(l.id)&&got(companionIds.tellcat))return companionIds.tellcat
+ if(companionUnits.heedcat.ids.includes(l.id)&&got(companionIds.heedcat))return companionIds.heedcat
+ if(companionUnits.cupcat.ids.includes(l.id)&&got(companionIds.cupcat))return companionIds.cupcat
+ if(companionUnits.unrollcat.ids.includes(l.id)&&got(companionIds.unrollcat))return companionIds.unrollcat
+ if(companionUnits.waxcat.ids.includes(l.id)&&got(companionIds.waxcat))return companionIds.waxcat
+ if(companionUnits.opencat.ids.includes(l.id)&&got(companionIds.opencat))return companionIds.opencat
+ if(l.segment===59&&got(companionIds.crossroadcat))return companionIds.crossroadcat
+ if(l.segment===54&&got(companionIds.pausecat))return companionIds.pausecat
+ if(l.book==='歷代志下'&&got(companionIds.palmscat))return companionIds.palmscat
+ if(l.book==='彌迦書'&&got(companionIds.surveyorcat))return companionIds.surveyorcat
+ if(l.book==='以賽亞書'&&got(companionIds.troughcat))return companionIds.troughcat
+ if(l.segment===57&&isPsalmStudy(l)&&got(companionIds.deercat))return companionIds.deercat
  if(l.day>744&&!volume(l))return
  if(l.segment>=42)return companionIds[({'約伯記':'starcat','詩篇':'deercat','列王紀下':'oilcat','阿摩司書':'figcat','何西阿書':'lilycat','約拿書':'sailcat'})[l.book]]
  const kind=({'利未記':'priestcat','民數記':'scoutcat','申命記':'scrollcat','約書亞記':'horncat',
@@ -1692,7 +2430,7 @@ function itinerary(){
   return '<div class="route">'+btn('gift:'+legId(k),'<span class="num '+(l.segment===k-2?'active':'')+'">'+(got(legId(k))?'✓':pad(k-1))+'</span>')+btn('gift:'+legId(k),'<span class="stretch"><small>Day '+s.start+'–'+s.end+' · '+s.label+'</small>'+s.title+'</span><small>'+c+' / '+list.length+'</small>','line')+'</div>'
  }).join('')+ btn('gift:'+legId(51),'第二年紀念章　'+legLists[51].filter(l=>done(l.id)).length+' / 365 日　›','wide top')+
  btn('route:'+l.id,'查看四年全程','primary wide top')+
- '<details class="paper top"><summary>按書卷與單元研讀</summary>'+volLinks()+btn('mark','馬可福音 · '+markDone()+' / 41 篇','btn wide top')+btn('psalms','詩篇選讀 · '+psalmDone()+' / 59 篇','btn wide top')+btn('james','雅各書 · '+jamesDone()+' / 11 篇','btn wide top')+
+ '<details class="paper top"><summary>按書卷與單元研讀</summary>'+volLinks()+btn('mark','馬可福音 · '+markDone()+' / 41 篇','btn wide top')+btn('psalms','詩篇選讀 · '+psalmDone()+' / '+psalmItems.length+' 篇','btn wide top')+btn('james','雅各書 · '+jamesDone()+' / 11 篇','btn wide top')+
  units.map(([name,range],j)=>btn('unit:'+j,'創世記 '+range+'　'+name,'line wide')).join('')+'</details>'
 }
 function journey(){
@@ -1723,6 +2461,7 @@ function revealRewards(ids){
    <div class="reward-stage${postal?' postal-stage':''}"><div class="reward-art">${drawGift(i)}</div><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i></div>
    <h2 id="reward-title" tabindex="-1">${esc(r[0])}</h2>
    <div class="reward-info">
+   ${r[4]?txt('完成閱讀單元 · '+esc(companionUnitName(r))):''}
    ${r[4]||(!cards.length&&!postal&&r[3])?txt(esc(r[3]),'muted'):''}
    ${cards.length?'<div class="reward-questions"><b>'+icon('books')+'研讀小知識</b>'+cards.map(([name,,,,,q],j)=>btn(asGuide(i,j),'<span>'+(cards.length>1?esc(name)+' · ':'')+esc(q)+'</span><span aria-hidden="true">›</span>')).join('')+'</div>':''}
    </div><div class="reward-foot"><button class="wide primary" data-step="pack">${icon('bag')}${action}</button></div>
@@ -1789,7 +2528,7 @@ function complete(n){
 }
 
 function settings(){
- modal('設定與備份',`<div class="stack"><div class="row"><img style="width:56px;border-radius:14px" src="icon-180.png" alt=""><div><b>我的讀經手帳</b>${txt('進度及筆記預設儲存於本機')}</div></div>${btn('schedule',state.start?'重設日期 · '+state.start:'設定開始日期','btn wide')}${btn('size','Aa　閱讀字體大小','btn wide')}${btn('offline','離線閱讀','btn wide')}<h3>進度及私人手帳</h3>${txt('切換裝置或清除瀏覽器資料前，請先下載備份。備份包括私人筆記及禱告，請妥善保存。')}${pair(btn('backup','下載備份','primary'),btn('import','匯入備份','btn'))}<input type="file" accept=".json" id="file" hidden><div class="stack" id="cloud-panel">${cloudPanel()}</div><a class="small" href="privacy.html" target="_blank" rel="noopener">私隱說明及刪除資料方法</a><p class="small">全程分段已編排，第 1–730 日提供深度研讀，包括七組詩篇及列王紀下 1–17 章。舊網址的進度可透過「匯入備份」合併。</p></div>`)
+ modal('設定與備份',`<div class="stack"><div class="row"><img style="width:56px;border-radius:14px" src="icon-180.png" alt=""><div><b>我的讀經手帳</b>${txt('進度及筆記預設儲存於本機')}</div></div>${btn('schedule',state.start?'重設日期 · '+state.start:'設定開始日期','btn wide')}${btn('size','Aa　閱讀字體大小','btn wide')}${btn('offline','離線閱讀','btn wide')}<h3>進度及私人手帳</h3>${txt('切換裝置或清除瀏覽器資料前，請先下載備份。備份包括私人筆記及禱告，請妥善保存。')}${pair(btn('backup','下載備份','primary'),btn('import','匯入備份','btn'))}<input type="file" accept=".json" id="file" hidden><div class="stack" id="cloud-panel">${cloudPanel()}</div><a class="small" href="privacy.html" target="_blank" rel="noopener">私隱說明及刪除資料方法</a><p class="small">全程分段已編排，已有 ${all.filter(deep).length} 日提供深度研讀，其他日子可按原定日程閱讀經文。舊網址的進度可透過「匯入備份」合併。</p></div>`)
 }
 function fontSize(){
  modal('閱讀字體大小',`<p style="font-size:${18+state.font*2}px" class="soft">讀經時，留意經文中重複出現的字句。</p>${pair(btn('font:-1','字 −','btn'),btn('font:1','字 ＋','btn'))}${btn('close','完成','primary wide top')}`)
@@ -1859,12 +2598,23 @@ async function recent(id){
  const saved=await cache.match('recent.json'), old=saved?await saved.json():[]
  const recentData=[lesson(id),...old.filter(l=>l.id!==id).map(l=>lesson(l.id)||l)].slice(0,7)
  await cache.put('recent.json',new Response(JSON.stringify(recentData)))
- if(!file.startsWith('https:')&&!state.pinned)await cache.add('study/'+file)
+ if(!file.startsWith('https:')&&(!by(id).gen||!state.pinned))await cache.add('study/'+file)
  }catch{}
 }
 const markAssets=['study/mark.json'],jamesAssets=['study/james.json'],psalmAssets=['study/psalms.json']
-const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6,11).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json'],...vols.slice(11).map(v=>['study/'+v.slug+'.json']),['study/psalms5.json']]
-const bookLists=[items,markItems,jamesItems,psalmItems.slice(0,8),psalmItems.slice(8,15),...vols.slice(0,6).map(v=>v.code==='LEV'?v.items.slice(0,17):v.items),vols[2].items.slice(17),psalmItems.slice(15,27),...vols.slice(6,11).map(v=>v.items),psalmItems.slice(27,49),...vols.slice(11).map(v=>v.items),psalmItems.slice(49)]
+function stagedFiles(v){
+ const files=['study/'+v.slug+'.json']
+ for(const l of v.items){
+  if(l.localImage)files.push('study/'+l.localImage)
+  for(const [i,j] of topicsByLesson.get(l.id)||[]){
+   const [file]=exhibits[notesFor(i)[j][2]]
+   if(!file.includes('/'))files.push('study/'+file)
+  }
+ }
+ return [...new Set(files)]
+}
+const bookFiles=[assets,markAssets,jamesAssets,psalmAssets,['study/psalms2.json'],...vols.slice(0,6).map(v=>['study/'+v.slug+'.json']),['study/leviticus2.json'],['study/psalms3.json'],...vols.slice(6,11).map(v=>['study/'+v.slug+'.json']),['study/psalms4.json'],...vols.slice(11,21).map(stagedFiles),['study/psalms5.json'],...vols.slice(21,28).map(stagedFiles),stagedFiles(zionPsalms),...vols.slice(28).map(stagedFiles)]
+const bookLists=[items,markItems,jamesItems,psalmItems.slice(0,8),psalmItems.slice(8,15),...vols.slice(0,6).map(v=>v.code==='LEV'?v.items.slice(0,17):v.items),vols[2].items.slice(17),psalmItems.slice(15,27),...vols.slice(6,11).map(v=>v.items),psalmItems.slice(27,49),...vols.slice(11,21).map(v=>v.items),psalmItems.slice(49,59),...vols.slice(21,28).map(v=>v.items),zionPsalms.items,...vols.slice(28).map(v=>v.items)]
 // Pinned copies from the previous release stored a full introduction inside
 // the first reading. Split it when offline, using the same keys as fresh packs.
 function unpack(list){
@@ -1878,18 +2628,36 @@ function unpack(list){
   return [{...preface,...intro,readings:preface.readings},row]
  })
 }
-const validBook=(list,i)=>Array.isArray(list)&&list.length===bookLists[i].length&&list.every((l,j)=>l.id===bookLists[i][j].id)
-function offline(){
- const section=(m,pinned,title,n)=>'<h3>'+title+' · '+n+(m===0?' 段':' 篇')+'</h3>'+btn('pin:'+m,pinned?'移除'+title+'下載':'下載'+title,'primary wide')+txt(pinned?'✓ 已下載':'尚未下載')
- modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏及註釋連結需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',8)+section(4,newPins[0],'詩篇選讀（二）',7)+section(12,newPins[8],'詩篇選讀（三、四）',12)+section(18,newPins[14],'詩篇選讀（五、六）',22)+section(29,newPins[25],'詩篇選讀（七）',10)+vols.map((v,j)=>section(v.pack,newPins[v.pack-4],v.name+(j===2?' 1–16 章':''),bookLists[v.pack].length)+(j===2?section(11,newPins[7],'利未記 17–27 章',12):'')).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
+const validBook=(list,i)=>Array.isArray(list)&&list.length===bookLists[i].length&&list.every((l,j)=>{
+ const d=bookLists[i][j]
+ return l?.id===d.id&&(!d.studyFile||l.book===d.book&&l.kind===d.kind)
+})
+// A reader may reopen an earlier download offline, or get a newer pack
+// just before a shell upgrade. Only accept an exact prefix of this book.
+function stagedPack(list,i){
+ const v=i===zionPsalms.pack?zionPsalms:vols.find(v=>v.staged&&v.pack===i)
+ if(!v||!Array.isArray(list)||!list.length||list.length>v.schedule.length)return null
+ if(!list.every((l,j)=>l.id===v.schedule[j].id&&l.book===v.name&&l.kind===v.schedule[j].kind))return null
+ return list.slice(0,v.items.length)
 }
-async function pin(iBook){
- const msg=$('#offlineMsg'),files=bookFiles[iBook],enabled=[state.pinned,markPinned,jamesPinned,psalmPinned,...newPins][iBook]
- const buttons=$$('dialog [data-a^="pin:"]')
+// Older downloads may contain the text without newly added photos.
+// Offer an in-place refresh without discarding the saved book on failure.
+const incompletePacks=new Set()
+function offline(){
+ const section=(m,pinned,title,n)=>'<h3>'+title+' · '+n+(m===0?' 段':' 篇')+'</h3>'+btn('pin:'+m,pinned?'移除'+title+'下載':'下載'+title,'primary wide')+(pinned&&incompletePacks.has(m)?btn('refreshpack:'+m,'補下載'+title+'圖片','btn wide')+txt('已下載文字，部分圖片仍需連線。'):txt(pinned?'✓ 已下載':'尚未下載'))
+ modal('離線閱讀','<div class="stack"><p>本機自動保留最近 7 篇深度研讀。以下各組研讀文字及站內圖片可分別下載，方便離線使用。</p>'+txt('YouVersion、外部館藏及註釋連結需要網絡。瀏覽器可能在空間不足時清除快取。')+section(0,state.pinned,'創世記',95)+section(1,markPinned,'馬可福音',41)+section(3,psalmPinned,'詩篇選讀（一）',8)+section(4,newPins[0],'詩篇選讀（二）',7)+section(12,newPins[8],'詩篇選讀（三、四）',12)+section(18,newPins[14],'詩篇選讀（五、六）',22)+section(29,newPins[25],'詩篇選讀（七）',10)+section(37,newPins[33],'詩篇選讀（八至十一）',bookLists[37].length)+vols.map((v,j)=>section(v.pack,newPins[v.pack-4],v.name+(j===2?' 1–16 章':''),bookLists[v.pack].length)+(j===2?section(11,newPins[7],'利未記 17–27 章',12):'')).join('')+section(2,jamesPinned,'雅各書',11)+'<p id="offlineMsg" role="status" class="muted"></p></div>')
+}
+async function pin(iBook,refresh=false){
+ const msg=$('#offlineMsg'),files=bookFiles[iBook],pins=[state.pinned,markPinned,jamesPinned,psalmPinned,...newPins],enabled=pins[iBook]&&!refresh
+ const buttons=$$('dialog [data-a^="pin:"],dialog [data-a^="refreshpack:"]')
  buttons.forEach(b=>b.disabled=true)
  try{
   const cache=await caches.open(cacheName)
-  if(enabled)await Promise.all(files.map(f=>cache.delete(f)))
+  if(enabled){
+   // A collection image may belong to more than one pinned book.
+   const keep=new Set(bookFiles.flatMap((group,j)=>j!==iBook&&pins[j]?group:[]))
+   await Promise.all(files.filter(f=>!keep.has(f)).map(f=>cache.delete(f)))
+  }
   else{
    msg.textContent='正在下載…'
    const responses=await Promise.all(files.map(f=>fetch(f,{cache:'no-store',redirect:'error'})))
@@ -1898,6 +2666,7 @@ async function pin(iBook){
    if(!validBook(list,iBook))throw Error()
    await Promise.all(files.map((f,i)=>cache.put(f,responses[i])))
   }
+  incompletePacks.delete(iBook)
   if(iBook>=4)newPins[iBook-4]=!enabled;else if(iBook===3)psalmPinned=!enabled;else if(iBook===2)jamesPinned=!enabled;else if(iBook===1)markPinned=!enabled;else state.pinned=!enabled
   save(false);if(dialog.open&&msg.isConnected)offline();if(page==='bible')draw()
  }catch{msg.textContent='未能完成下載。請確認網絡正常及允許離線儲存，重新開啟後再試。'}
@@ -1908,7 +2677,7 @@ function act(command){
  const [a,arg]=command.split(':'),n=Number(arg)
  if(pages.includes(a)){lib=notetab=mode=cat=0;yearIndex=openSegment=-1;return go(a)}
  switch(a){
- case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':lib=vols.find(v=>v.slug===a).lib;return go('bible')
+ case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':case 'nahum':case 'chronicles2':case 'zephaniah':case 'habakkuk':case 'jeremiah':case 'lamentations':case 'obadiah':case 'ezekiel':case 'daniel':case 'luke':case 'between':case 'malachi':case 'joel':case 'nehemiah':case 'esther':case 'zechariah':case 'haggai':case 'ezra':lib=vols.find(v=>v.slug===a).lib;return go('bible')
  case 'psalms':lib=5;return go('bible')
  case 'james':lib=4;return go('bible')
  case 'mark':lib=3;return go('bible')
@@ -1968,7 +2737,8 @@ function act(command){
  case 'complete':return complete(n)
  case 'undo':delete state.done[n];save();close();$('[data-a^="complete:"]').textContent='完成今日研讀';return toast('已取消標記')
  case 'offline':return offline()
- case 'pin':return pin(n)
+ case 'refreshpack':return pin(n,true)
+  case 'pin':return pin(n)
  case 'export':if(!all.some(l=>hasNote(l.id)))return toast('手帳暫時沒有筆記');return download('讀經筆記-'+today+'.txt',notebook())
  case 'print':if(!all.some(l=>hasNote(l.id)))return toast('手帳暫時沒有筆記');$('#printing').textContent=notebook();return window.print()
  case 'backup':return backup()
@@ -2037,6 +2807,8 @@ async function init(){
   if(!response.ok)throw Error()
   const list=unpack(await response.json())
   if(!validBook(list,i)){
+   const prior=stagedPack(list,i)
+   if(prior)return prior
    // A pinned first edition still has only the introduction and chapters 1–17.
    if(url==='study/kings2.json'&&Array.isArray(list)&&list.length===18&&list.every((l,j)=>l.id===bookLists[i][j].id))return list
    throw Error()
@@ -2044,6 +2816,16 @@ async function init(){
   return list
  }))
  data=results.flatMap(r=>r.status==='fulfilled'?r.value:[])
+ // When offline, keep the original plan usable beyond the saved prefix.
+ for(const v of [zionPsalms,...vols.filter(v=>v.staged)]){
+  if(results[v.pack]?.status==='fulfilled'&&results[v.pack].value.length<v.items.length){
+   const n=results[v.pack].value.length
+   for(const l of v.items.slice(n))delete l.studyFile
+   if(v===zionPsalms)psalmItems.splice(59+n)
+   v.items=v.items.slice(0,n)
+   warning(v.name+'目前顯示較早下載的研讀，連線後重開即可更新。')
+  }
+ }
  if(results.some(r=>r.status==='rejected')){
   try{
    const prior=await (await (await caches.open(recentCache)).match('recent.json')).json()
@@ -2052,10 +2834,16 @@ async function init(){
   warning('未能載入部分書卷。現可閱讀本機已保留的篇章。')
  }
  loaded=true
- unlock()
+ const restored=unlock()
+ if(restored.some(i=>postReadingKinds.has(rewards[i][2])))save(false)
  if(window.caches)try{
   const cache=await caches.open(cacheName)
-  state.pinned=!!await cache.match(assets[0]);markPinned=!!await cache.match(markAssets[0]);jamesPinned=!!await cache.match(jamesAssets[0]);psalmPinned=!!await cache.match(psalmAssets[0]);for(let j=0;j<newPins.length;j++)newPins[j]=!!await cache.match(bookFiles[j+4][0])
+  state.pinned=!!await cache.match(assets[0]);markPinned=!!await cache.match(markAssets[0]);jamesPinned=!!await cache.match(jamesAssets[0]);psalmPinned=!!await cache.match(psalmAssets[0]);const saved=new Set((await cache.keys()).map(r=>r.url))
+  for(let j=0;j<newPins.length;j++){
+   const files=bookFiles[j+4],has=f=>saved.has(new URL(f,document.baseURI).href)
+   newPins[j]=has(files[0])
+   if(newPins[j]&&!files.every(has))incompletePacks.add(j+4)
+  }
  }catch{}
  if(state.reading&&!lesson(state.last))state.reading=false
  if(state.last&&data.length&&!lesson(state.last))state.last=data[0].id
