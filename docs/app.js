@@ -573,6 +573,7 @@ function article(){
  }
  if(vbook){
   if(g&&vbook.code==='EXO')out+=section('從創世記到出埃及記',entry(by(95))+entry(all[156]))
+  if(l.day===1095)out+=section('回望第三年',txt('選一段重讀，留意誰在看，誰在聽，誰還在等候。')+entry(all[730])+entry(all[742])+entry(all[899])+entry(all[963])+entry(all[999])+entry(all[1076])+btn('edit:'+l.id,'寫下第三年回顧','btn wide top'),'','',false)
   if(l.day===730)out+=section('回望第二年',entry(all[365])+entry(all[551])+entry(all[646])+btn('gift:'+legId(51),'查看第二年紀念章　›','wide gap'))
   if(l.day===365)out+=section('回望第一年',txt('翻開手帳，挑一條線索，記下一個今年才留意到的細節。下面的篇章可以留待日後重溫。')+
    section('一頓飯，誰預備給誰？',txt('創世記說上帝把食物賜給誰？馬可怎樣寫耶穌和門徒分餅？雅各又向誰追問一句平安的用處？')+entry(all[6])+entry(all[41])+entry(all[123]),'','',false)+
