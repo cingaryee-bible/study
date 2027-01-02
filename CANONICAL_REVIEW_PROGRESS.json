@@ -35,7 +35,7 @@
     ],
     [
       1096,
-      1145
+      1155
     ]
   ],
   "revised": [
@@ -53,25 +53,25 @@
     ],
     [
       1096,
-      1145
+      1155
     ]
   ],
   "pendingFullText": [
     [
-      1146,
+      1156,
       1460
     ]
   ],
   "next": {
-    "day": 1146,
-    "id": 11146,
-    "book": "路加福音",
+    "day": 1156,
+    "id": 11156,
+    "book": "使徒行傳",
     "kind": "經文",
-    "name": "路加福音 23:1–25"
+    "name": "使徒行傳 2:1–21"
   },
   "queue": [
     [
-      1146,
+      1156,
       1460
     ]
   ],
@@ -47816,6 +47816,601 @@
         ]
       },
       "tests": 71,
+      "commit": "61778e65b0eb100a05f6fc29f1682b054a563396"
+    },
+    {
+      "range": [
+        1146,
+        1155
+      ],
+      "date": "2027-01-02",
+      "theme": "誰看見了，誰要作見證？",
+      "base": "61778e65b0eb100a05f6fc29f1682b054a563396",
+      "build": "15deafd0f855b549",
+      "entries": [
+        {
+          "day": 1146,
+          "focus": "眾人要求放人，彼拉多究竟放了誰？",
+          "reading": "查出、釋放兩個動詞帶讀三次審訊結果與最終處置。",
+          "observation": "2 控罪與 3 的選擇，14 當眾陳詞，23 複數聲音、24 單數動詞歸回彼拉多。",
+          "meditation": "默想由明知無罪走到決斷。整理聯署和區分證據與要求同向。",
+          "example": "整理聯署意見",
+          "response": "分開已知事實與希望結果",
+          "religion": "分清羅馬、地方統治者和在場眾人，不以族群定罪。",
+          "voice": "我們，保留記錄者對當事人的責任。",
+          "relation": "路 9 希律想見耶穌，20 納稅答語，22 議會的問題。徒 4:24–28 先引詩 2 萬民敵擋神所膏者，繼而以希律、彼拉多等解讀受難。",
+          "debate": "第 17 節位置及有無不一，保留兩讀。未完成式表述進程，不獨立說明程度。",
+          "sourcesChecked": "三譯 16–18、24–25、SBLGNT、Bible Hub 2、4、14、22–25 及 2147、2729、1948，Farrar、Bolt、NET 44–45、USCCB 17、路 9、20、22、徒 4。Met 19.73.7 版畫年份、署名、實圖、CC0。另核 Museumsquartier Osnabrück 杜勒目錄 1512 年 Christus vor Pilatus 為 Kupferstich。",
+          "edited": true,
+          "id": 11146,
+          "book": "路加福音",
+          "range": "23:1–25",
+          "passage": "路加福音 23:1–25",
+          "revision": 2,
+          "fingerprint": "3f78c66f1dbd52c3c598a736a056525b654f8ab27707407c5e6192a981123768",
+          "minutes": 25,
+          "chars": 268,
+          "comparison": [
+            "23:16",
+            "23:24"
+          ],
+          "fields": [
+            "revision",
+            "sections",
+            "words"
+          ],
+          "open": [],
+          "acceptedBuild": "15deafd0f855b549",
+          "screenChars": [
+            2899,
+            4171
+          ]
+        },
+        {
+          "day": 1147,
+          "focus": "三次挑戰耶穌救自己之後，誰得到救恩的應許？",
+          "reading": "由西門、婦女、百姓移到官長、士兵及兩個犯人。同一個我們有不同所指。",
+          "observation": "35、37、39 三次救自己，39、41 兩個我們，42–43 記念和同在。",
+          "meditation": "兩題就 39–43 可答，交託不能追回的事與仍可補償的責任並存。",
+          "example": "錯過了當面道歉的機會",
+          "response": "承認責任，求主記念",
+          "religion": "何 10 伯亞文牛犢和祭壇只按先知對北國的控訴說明。",
+          "voice": "我們，顧及從未生育、遭遇苦難的人。",
+          "relation": "第三年何 10:5–8 大山遮蓋、小山倒下，七十士譯本亦如此。路 23:30 對調動詞，警告耶路撒冷。路 22:37 直引賽 53，分衣與醋分別呼應詩 22、69，路沒有寫喊渴。",
+          "debate": "34a 赦免禱告抄本有別，與徒 7:60 相似不足定案。42 SBL 用 ἐν，另有 εἰς，43 今日按上下文連同在，保留和修異讀。",
+          "sourcesChecked": "三譯 34、42–43 及附註，SBLGNT、NET 81、100、102–104、Farrar、Bolt、Bible Hub 32、35、39、42、43 及 2557、3403、3857、3690。何 10 及詩 69 希臘文，賽 53、詩 22、路 6、19、21、22、徒 7，Met 41.1.32 第三版、年份、實圖、CC0。",
+          "edited": true,
+          "id": 11147,
+          "book": "路加福音",
+          "range": "23:26–43",
+          "passage": "路加福音 23:26–43",
+          "revision": 2,
+          "fingerprint": "cfcd0abee99685de5fadf5e89e65e74310c5726cad0d672fad7adcca88b9ecf4",
+          "minutes": 28,
+          "chars": 270,
+          "comparison": [
+            "23:42",
+            "23:43"
+          ],
+          "fields": [
+            "revision",
+            "sections",
+            "devotion"
+          ],
+          "open": [],
+          "acceptedBuild": "15deafd0f855b549",
+          "screenChars": [
+            2997,
+            4532
+          ]
+        },
+        {
+          "day": 1148,
+          "focus": "遠遠站着的婦女，跟到哪裏，又看見甚麼？",
+          "reading": "先聽耶穌向父交託，留意各人的看見。53 約瑟安放，55 轉為婦女所見的安放。",
+          "observation": "49 陰性複數 ὁρῶσαι，53 αὐτό 轉 αὐτόν，55 兩個賓語。",
+          "meditation": "兩題就十架下和墓旁各人的行動作答，留出經文沒有說的事。",
+          "example": "送別親人後收拾遺物",
+          "response": "分開可辦與可延後的事，允許歇息",
+          "religion": "幔子在聖殿的確切位置不定。",
+          "voice": "我們，讓哀痛的人決定當下能做多少，刪去斷定婦女無話可說。",
+          "relation": "詩 31 危難中求救，希臘譯本將來式與路 23 現在式有別。摩 8 審判意象是背景。申 21 先處死再懸屍，勿跟羅馬刑法混成一例。下接婦女清早帶香料來。",
+          "debate": "不據日光消失斷定日蝕。δίκαιος 保留義人及無辜的語境。",
+          "sourcesChecked": "三譯 47、50、53，SBLGNT、Bible Hub 46–47、49–50、53、55–56 和 3908、1342、2300，NET 108–109、Farrar、Bolt。詩 31 和修及希臘譯本、摩 8、申 21、路 8。Met 59.534.52 實圖、年份、CC0，另核 Museumsquartier Osnabrück 杜勒目錄 1512 年 Die Grablegung 為 Kupferstich。",
+          "edited": true,
+          "id": 11148,
+          "book": "路加福音",
+          "range": "23:44–56",
+          "passage": "路加福音 23:44–56",
+          "revision": 2,
+          "fingerprint": "c9129b50d47c19e290172e60352f5788bccebebdab531532151ab185effee62c",
+          "minutes": 22,
+          "chars": 257,
+          "comparison": [
+            "23:47",
+            "23:50"
+          ],
+          "fields": [
+            "revision",
+            "title",
+            "sections",
+            "study"
+          ],
+          "open": [],
+          "acceptedBuild": "15deafd0f855b549",
+          "screenChars": [
+            2900,
+            4191
+          ]
+        },
+        {
+          "day": 1149,
+          "focus": "她們想起耶穌的話，為甚麼使徒卻把她們的話當作胡言？",
+          "reading": "從預備到帶來香料，讀兩次找到、要記得與想起來、祂的話與這些話。",
+          "observation": "6 留意有聽過預告的婦女，10 補名字，11 不信的對象，12 彼得驚訝。",
+          "meditation": "兩題重讀 5–11，能分辨當事人困惑與不信。重述再翻查回應這一天的記得。",
+          "example": "籌備復活節聚會時錯過經文",
+          "response": "放下工作，重述三事後再核對",
+          "religion": "香水瓶只是同期器物，不能指定婦女所拿的容器。",
+          "voice": "我們，避免把使徒這一刻不信報信的人推成對人的普遍評價。",
+          "relation": "路 9:22、44 受難預告，8:1–3 提到抹大拉的馬利亞及約亞拿，23:55–56 的香料，徒 2:32 彼得公開見證神叫耶穌復活。",
+          "debate": "3 SBL 短讀，三譯及 P75 長讀。6、12 留意 D 等少數抄本，主段照三譯保留。",
+          "sourcesChecked": "三譯 3–6、10–12、SBLGNT、NET 6、16、34、Bolt、Farrar、Bible Hub 2–3、5–11 及 1453、3403、4487、569。路 8、9、23、徒 2。Met 91.1.1356 高 8.1 厘米、羅馬一世紀實圖及 CC0。",
+          "edited": true,
+          "id": 11149,
+          "book": "路加福音",
+          "range": "24:1–12",
+          "passage": "路加福音 24:1–12",
+          "revision": 2,
+          "fingerprint": "31593f6befe1931f5a6727d6e9a13f7ee8496aa240f0371661e53b57c5feb9df",
+          "minutes": 22,
+          "chars": 272,
+          "comparison": [
+            "24:4",
+            "24:11"
+          ],
+          "fields": [
+            "revision",
+            "words",
+            "questions"
+          ],
+          "open": [],
+          "acceptedBuild": "15deafd0f855b549",
+          "screenChars": [
+            2731,
+            4158
+          ]
+        },
+        {
+          "day": 1150,
+          "focus": "那兩個人說還未見到誰？當時誰正在聽他們說話？",
+          "reading": "從 15 的讀者所知，連到 24 他們的遺憾，再到 31–32 眼睛與經書兩次打開。",
+          "observation": "25–27 從受苦到榮耀，33–35 回程先聽誰說。",
+          "meditation": "兩題由 21、25–27、31–32 可答，行動由未竟盼望帶入再讀。",
+          "example": "陪伴放榜失望的孩子",
+          "response": "說出盼望，聆聽未解之處",
+          "religion": "席上的擘餅與主餐可以互照，不憑圖中埃及餅推論形式。",
+          "voice": "我們，把失望與復活主的解經接上，不暗示放榜失落必有更好安排。",
+          "relation": "路 1 以色列的救贖，9、22 的餅與這一餐相照，27 從摩西和先知解經，沒有擅補經節。32 開經書接下日 45 開心竅。",
+          "debate": "路程從和修六十斯他迪。未完成式不等於放棄盼望，32 內在短語有異文，34 分詞是受格複數。",
+          "sourcesChecked": "三譯 16、31–34 及和修 13 旁註，SBLGNT、NET 36–37、87、91、Bolt、Farrar、Bible Hub 16、21、26、30–35 及 2902、1679、1272、1921。路 1、9、22。Met 36.3.73 底比斯墓葬、年代、實圖、CC0。",
+          "edited": true,
+          "id": 11150,
+          "book": "路加福音",
+          "range": "24:13–35",
+          "passage": "路加福音 24:13–35",
+          "revision": 2,
+          "fingerprint": "27633c1d39984a4d335c0ad4dbbbd58b58a03456c9b539b97c39f042ac6e0057",
+          "minutes": 26,
+          "chars": 291,
+          "comparison": [
+            "24:16",
+            "24:34"
+          ],
+          "fields": [
+            "revision",
+            "observe",
+            "devotion",
+            "action"
+          ],
+          "open": [],
+          "acceptedBuild": "15deafd0f855b549",
+          "screenChars": [
+            3112,
+            4787
+          ]
+        },
+        {
+          "day": 1151,
+          "focus": "先請門徒看祂手腳的主，離去時雙手正做甚麼？",
+          "reading": "驚懼、歡喜、疑惑與領受見證身分，跟着手腳、經書、等候及祝福讀到聖殿。",
+          "observation": "39–43 看與吃，未寫誰摸過。45 開心竅，46–47 三個不定式，50–53 同一動詞由祝福到稱頌。",
+          "meditation": "兩題就 39–49 判讀作見證的基礎及能力，行動兼顧復活與向萬邦宣講。",
+          "example": "午飯桌上有人問起復活",
+          "response": "口述親歷者的見證，辨明我們轉述的內容",
+          "religion": "聖殿首尾呼應，魂和有骨有肉依這段對話解釋。",
+          "voice": "我們，沒有把自己寫作在場者。",
+          "relation": "回收第三年所留開心竅、見證與路 9:22、31、44。先前不明白，如今由復活主開啟，承接以馬忤斯打開經書。徒 1:3–11 另述四十天、聖靈和見證路向，路 24 沒說當日升天。",
+          "debate": "36 SBL 無問安，40、51、52 有括號，46、47、53 逐處核本。47 SBL καί，另有 εἰς，保留兩讀。",
+          "sourcesChecked": "三譯及旁註 36–53，SBLGNT、NET 95–136 相關註、Bolt、Farrar、Bible Hub 36、39、41、45–51、53 及 1272、3144、1746、2127，路 1、9，徒 1，Met 19.73.204 杜勒木刻及實圖、署名、年份、CC0。",
+          "edited": true,
+          "id": 11151,
+          "book": "路加福音",
+          "range": "24:36–53",
+          "passage": "路加福音 24:36–53",
+          "revision": 2,
+          "fingerprint": "a37dfce9521f53ae818313e0daf46ffb8f4761be19e31d1aa9562432d5891c24",
+          "minutes": 25,
+          "chars": 259,
+          "comparison": [
+            "24:41",
+            "24:47"
+          ],
+          "fields": [
+            "revision",
+            "observe",
+            "words",
+            "compareGroups",
+            "questions",
+            "action",
+            "image"
+          ],
+          "open": [],
+          "acceptedBuild": "15deafd0f855b549",
+          "screenChars": [
+            3106,
+            4821
+          ]
+        },
+        {
+          "day": 1152,
+          "focus": "三次回去，各人看見甚麼？又有甚麼話可以帶回去？",
+          "reading": "依整合選段按捶胸、折返、歡喜回城連讀，最後回到聖殿。接下日再讀路上的話。",
+          "observation": "23:48 未說目的地，24:33、52 都到耶路撒冷。34 說話的是先聚集的人，非剛回來的兩位。",
+          "meditation": "兩題可由 23:47–49、24:33–35 直接回答，回程的回應不強求哀痛者開心。",
+          "example": "聚會後各自回去",
+          "response": "回程或在家入夜時選一幅回去的畫面禱告",
+          "religion": "區分殿區與聖所，不指定撕裂幔子的位置。",
+          "voice": "我們，不代入群眾出發地，不替人物推斷是否認信。",
+          "relation": "路 1 親見與傳述，路 2 牧羊人回去，路 24 主祝福與人稱頌，徒 1:9–14 接城裏禱告。",
+          "debate": "ὑπέστρεφον 和 ὑπέστρεψαν 說明動作，心情由語境判斷。51、52 括號與 53 讀法有別。",
+          "sourcesChecked": "路 21、23、24 三譯及 SBLGNT，Bible Hub 23:48、24:33–34、50、52–53，Thayer 5290、2127，NET 路 23 註 113、路 24 註 130–135，Farrar、Bolt，路 1、2，徒 1。Met 53.601.15(59) 年份、兩位作者分工、實圖、CC0。",
+          "edited": true,
+          "id": 11152,
+          "book": "路加福音",
+          "range": "路加福音 21:37–38、路加福音 23:44–49、路加福音 24:13–17、路加福音 24:28–35、路加福音 24:46–53",
+          "passage": "路加福音整合",
+          "revision": 2,
+          "fingerprint": "0a87587a7f15993182ed112a58cb44d5093d9aa101ffb3d2807337aa7c27e16b",
+          "minutes": 26,
+          "chars": 306,
+          "comparison": [
+            "23:48",
+            "24:52"
+          ],
+          "fields": [
+            "sections",
+            "study",
+            "devotion",
+            "action",
+            "sources",
+            "revision"
+          ],
+          "open": [],
+          "acceptedBuild": "15deafd0f855b549",
+          "screenChars": [
+            3253,
+            4452
+          ]
+        },
+        {
+          "day": 1153,
+          "focus": "席上明引的一句，和路上沒有記下的經節，怎樣分開？",
+          "reading": "路 22 聯賽 53，路 24 三次開啟，46–49 由受苦與復活讀到要被宣講的消息。",
+          "observation": "μετά 加屬格與 ἐν 加與格，開眼、開經書、開心思，三個不定詞和等候。",
+          "meditation": "由 22:37、24:27 和 24:46–49 讀出明言與留白。兩題不需要另查經文。",
+          "example": "聖經頁邊的問號",
+          "response": "在懸而未決的問題旁記下主已說明的話",
+          "religion": "以賽亞木雕可能屬敬虔圖像或聖物匣配件，不視作第一世紀肖像。",
+          "voice": "我們，把未明的交託，回應悔改赦罪的好消息。",
+          "relation": "賽 53:9–12 受苦的義僕與罪犯同列，另有擔罪。路 22:37 僅明引一節中的一句，路 24 沒有沿途經節清單。路 4 展卷，徒 8 另引賽 53:7–8，不能倒填回以馬忤斯。",
+          "debate": "Litwak 與其引述的 Hooker 對是否藉此表明耶穌以僕人的死解釋自己有分歧。24:46–47 區分 SBL 和行間本。",
+          "sourcesChecked": "三譯、SBLGNT、賽 53 和修、Swete、希伯來文 נִמְנָה，Bible Hub 詞形、1329、1272，NET 路 22 註 98、路 24 註 111、114、Bolt。JETS 原 PDF 頁 385、390 註 37 及以色列博物館展覽 PDF 頁 2 實看，7.34 米、54 欄、約主前 125。Met 41.190.235 年代、材質、館方推論、實圖、CC0。",
+          "edited": true,
+          "id": 11153,
+          "book": "路加福音",
+          "range": "路加福音 22:35–38、以賽亞書 53:9–12、路加福音 24:25–27、路加福音 24:30–32、路加福音 24:44–49",
+          "passage": "路加福音專題",
+          "revision": 2,
+          "fingerprint": "a8b62cc6341d35ba426a8aaf387c145129d543efc91b3b4fffc9e04104ebc4f3",
+          "minutes": 25,
+          "chars": 259,
+          "comparison": [
+            "22:37",
+            "24:45"
+          ],
+          "fields": [
+            "sections",
+            "action",
+            "revision"
+          ],
+          "open": [
+            "JETS PDF 文字擷取只有網址，改用原頁影像讀核。Hooker 的意見據 Litwak 註 37 轉述。"
+          ],
+          "acceptedBuild": "15deafd0f855b549",
+          "screenChars": [
+            3209,
+            4716
+          ]
+        },
+        {
+          "day": 1154,
+          "focus": "一部寫給提阿非羅的前書，以升天作結。第二卷回望升天以前四十天，先交代見證人要等候誰。",
+          "reading": "把 1:1 的開始和 1:2 的直到連讀，再以主開呂底亞的心檢驗升天後仍作工的解釋。導論試讀與跨章問題保留自選。",
+          "observation": "前卷受教、考察，今卷開頭提阿非羅、前書、升天與四十天。手帳分三次進卷，地圖列四段，首兩段連讀。",
+          "meditation": "長途見證之前要先領受。轉車焦急的生活場景讓讀者選一段等候空檔。",
+          "example": "轉車時留意列車還有多少站",
+          "response": "等候中留一分鐘為想起的人祈禱",
+          "religion": "卷首傳統與內文分開，晚期拜占庭路加彩飾是後世記念。克勞第命令、帳棚同業和羅馬看守均有經文根據。",
+          "voice": "我們。未替讀者宣稱等候必有特定結果。",
+          "relation": "1153 以馬忤斯回程。1171–1180 加拉太，1181 回徒 13。1196 起帖前後書、兩度約翰、林前後與羅馬，1302 回徒 21。插讀次序不定保羅寫信年代。",
+          "debate": "主後六十年代初止筆和較後成書的解釋都有依據，不能單憑止筆定年。十六章「我們」與第二世紀後期教會傳統不能相互代替。",
+          "sourcesChecked": "原註 1–29。三譯、SBLGNT、Bible Hub、Thayer、Thompson、NET、USCCB 徒與路導論、ESV、路 1、24、西 4、十二組徒互文、日序，The Met 473633 實圖、館錄與 CC0。",
+          "edited": true,
+          "id": 11154,
+          "book": "使徒行傳",
+          "range": "全卷",
+          "passage": "使徒行傳導論",
+          "revision": 2,
+          "fingerprint": "d59332b5d19b3db7cb34d8c7bd04c227a2751e6e66b0532b6fd743e0ce476f9b",
+          "minutes": 18,
+          "chars": 256,
+          "comparison": [
+            "1:1"
+          ],
+          "fields": [
+            "revision",
+            "sources",
+            "guide",
+            "outline",
+            "questions"
+          ],
+          "open": [
+            "2、13–27 原 RCUV 短碼未能直取，經同版全名網址查繁中。"
+          ],
+          "acceptedBuild": "15deafd0f855b549",
+          "screenChars": [
+            2850,
+            4347
+          ],
+          "alternatives": {
+            "2": "https://www.bible.com/zh-TW/bible/2625/ACT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "13": "https://www.bible.com/zh-TW/bible/2625/LUK.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "14": "https://www.bible.com/ja/bible/2625/LUK.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "15": "https://www.bible.com/ja/bible/2625/COL.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "16": "https://www.bible.com/zh-TW/bible/2625/ACT.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "17": "https://www.bible.com/zh-TW/bible/2625/ACT.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "18": "https://www.bible.com/zh-TW/bible/2625/ACT.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "19": "https://www.bible.com/ja/bible/2625/ACT.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "20": "https://www.bible.com/ja/bible/2625/ACT.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "21": "https://www.bible.com/ja/bible/2625/ACT.28.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "22": "https://www.bible.com/zh-TW/bible/2625/ACT.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "23": "https://www.bible.com/zh-TW/bible/2625/ACT.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "24": "https://www.bible.com/ja/bible/2625/ACT.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "25": "https://www.bible.com/zh-TW/bible/2625/ACT.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "26": "https://www.bible.com/zh-TW/bible/2625/ACT.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "27": "https://www.bible.com/zh-TW/bible/2625/ACT.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          }
+        },
+        {
+          "day": 1155,
+          "focus": "門徒還在等候聖靈，彼得已從兩句詩說明為甚麼復活的見證人要補上一位。",
+          "reading": "住處可以無人居住，職分須由另一人接下。兩個必須連起聖經應驗和同行者同作見證。",
+          "observation": "8 節的複數見證人，22 節加入一位，2、24 節同一揀選動詞。和修 7–8 節有三個「你們」，不用錯誤計數引讀。",
+          "meditation": "彼得沒有隱去曾與猶大同工，也沒有抹去他的背叛。留給受傷者選擇和安全界線。",
+          "example": "整理團體舊照時怎樣交代曾一同事奉的人",
+          "response": "選一件可安全記錄的事，分清親見和轉述，不必交出私人筆記",
+          "religion": "安息日路程約一公里，不推算升天日。補選十二的象徵可參路 22，不推成常設搖籤規條。",
+          "voice": "我們。舊照只作條件例子，沒有替受傷的人講述往事。",
+          "relation": "第三年所留徒 1 雙引與復活見證。詩 69:25 和 Swete 68 的「他們」變「他」，詩 109:8 下半從受誣告及審判的詩中取出，轉向一位同行者承接作證。賽 49 復興與地極，與路 6、22、24 互照。",
+          "debate": "1:4 聚集與吃飯，1:24 主所指依近文讀耶穌。太 27 和徒 1 購田與死亡的主體、動作分述，先後拼合只屬可能。",
+          "sourcesChecked": "原註 1–28。三譯、SBLGNT、Bible Hub、Thayer、Swete 詩 68、108（頁 69、109）、Thompson、Lumby、NET、NABRE 1:18、26 註、七處互文。The Met 286912、實圖及 CC0。",
+          "edited": true,
+          "id": 11155,
+          "book": "使徒行傳",
+          "range": "1",
+          "passage": "使徒行傳 1",
+          "revision": 2,
+          "fingerprint": "10bec2b26ecd071bddc0972db947a6269c47f4afa8a8a6ec055748a0013d7710",
+          "minutes": 29,
+          "chars": 262,
+          "comparison": [
+            "1:4",
+            "1:8"
+          ],
+          "fields": [
+            "revision",
+            "sources",
+            "sections",
+            "study",
+            "devotion",
+            "questions",
+            "action"
+          ],
+          "open": [
+            "2、18–22、25–26 原 RCUV 短碼未能直取，以同版全名網址核清。"
+          ],
+          "acceptedBuild": "15deafd0f855b549",
+          "screenChars": [
+            3486,
+            4853
+          ],
+          "alternatives": {
+            "2": "https://www.bible.com/zh-TW/bible/2625/ACT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "18": "https://www.bible.com/ja/bible/2625/LUK.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "19": "https://www.bible.com/zh-TW/bible/2625/LUK.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "20": "https://www.bible.com/ja/bible/2625/LUK.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "21": "https://www.bible.com/ja/bible/2625/PSA.69.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "22": "https://www.bible.com/zh-TW/bible/2625/PSA.109.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "25": "https://www.bible.com/ja/bible/2625/MAT.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "26": "https://www.bible.com/ja/bible/2625/ISA.49.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          }
+        }
+      ],
+      "translationGroups": 19,
+      "phraseChecks": 57,
+      "sourceCount": 273,
+      "checks": "本批估時 18–29 分鐘。路 23:34、24:3、47、51–53 分清 SBL、行間本和三譯讀法。第 1153 日按原 PDF 影像查 Litwak，Hooker 屬轉引。第 1154、1155 日改用同版繁中可讀的全名網址。原來第 1150–1153 日連續要寫，保留第 1150 日寫下素來的盼望，第 1151 日口述復活見證，第 1152 日在回程或家中禱告，第 1153 日才回到頁邊筆記。第 1155 日不要求受傷者重述往事。上批第 1145 日回查紀錄補全詩 110:1–2 節號。",
+      "transition": "第 1145 日議會的問題，到了彼拉多面前成了三項控告。從安葬時觀看的婦女，跟到清早帶着香料、聽見提醒、回去傳話的婦女。第 1152 日以三次回去重讀路加，第 1153 日只辨認作者明說和留下的經文線索。路 24 留在城裏的吩咐，引出徒 1 的應許。導論分清四段閱讀地圖與三次讀卷，標出第 1181 及 1302 日回來的地方。",
+      "technology": "第 273 號捧盤旅伴按 11142–11151 十篇解鎖。獨立試缺最後一篇、領取、再進背包和離線重開。首尾兩席對看，三譯、行間本、SBL 與 Bolt 連讀。路 22:19 耶穌拿餅給門徒，24:42–43 門徒給魚，耶穌接過來吃。兩處都有 λαβών，24:30 還有一次拿餅。核對 The Met 06.1021.241 署名、年代、CC0 與實圖三魚及蝦。這件南意大利魚盤只作比較。導論另驗可選試讀、最大字級下的圖說、三譯和深入研讀收展。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 273,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 273,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 273,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 273,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium320Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 273,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium390Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 273,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit320Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 273,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit390Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 273,
+          "imageCount": 10,
+          "closedBibliography": 10
+        }
+      },
+      "offline": {
+        "version": "15deafd0f855b549",
+        "start": 1146,
+        "end": 1155,
+        "days": [
+          [
+            1146,
+            11146,
+            405
+          ],
+          [
+            1147,
+            11147,
+            599
+          ],
+          [
+            1148,
+            11148,
+            396
+          ],
+          [
+            1149,
+            11149,
+            468
+          ],
+          [
+            1150,
+            11150,
+            600
+          ],
+          [
+            1151,
+            11151,
+            478
+          ],
+          [
+            1152,
+            11152,
+            487
+          ],
+          [
+            1153,
+            11153,
+            522
+          ],
+          [
+            1154,
+            11154,
+            441
+          ],
+          [
+            1155,
+            11155,
+            600
+          ]
+        ],
+        "rewards": [
+          [
+            273,
+            "捧盤旅伴",
+            "fishdish",
+            "luke-fish-plate.jpg",
+            [
+              11142,
+              11143,
+              11144,
+              11145,
+              11146,
+              11147,
+              11148,
+              11149,
+              11150,
+              11151
+            ]
+          ]
+        ],
+        "packs": [
+          50,
+          52
+        ]
+      },
+      "tests": 71,
       "commit": null
     }
   ],
@@ -77141,8 +77736,8 @@
     "baseline": "e0d4156a003f229220a4438a50df6ad565e4af26",
     "main": "4227392c328c5f7276e013ee955c8bcabe751ed2",
     "date": "2027-01-02",
-    "days": 50,
-    "batches": 5,
+    "days": 60,
+    "batches": 6,
     "acceptance": {
       "fullTextComplete": false,
       "editorialComplete": false,
@@ -77163,7 +77758,12 @@
       {
         "day": 1147,
         "id": 11147,
-        "task": "路 23:30 取用何 10:8"
+        "task": "路 23:30 取用何 10:8",
+        "result": "第 734 日何 10:5–8 說到北國牛犢與丘壇。何西阿書及其希臘譯本向大山求遮蓋、小山求倒下，路 23:30 反轉這兩個請求，警告耶路撒冷。",
+        "resolvedIn": [
+          1146,
+          1155
+        ]
       },
       {
         "day": 1244,
@@ -77644,7 +78244,7 @@
         "day": 1145,
         "id": 11145,
         "task": "受審中的右邊",
-        "result": "詩 110:1 從錫安掌權，但 7 人子到亙古常在者前得國。路 22:69 在議會說坐在右邊，沒有太 26 和可 14 同句的雲。",
+        "result": "詩 110:1–2 坐在右邊，從錫安掌權，但 7 人子到亙古常在者前得國。路 22:69 在議會說坐在右邊，沒有太 26 和可 14 同句的雲。",
         "resolvedIn": [
           1136,
           1145
@@ -78028,7 +78628,12 @@
       {
         "day": 1155,
         "id": 11155,
-        "task": "徒 1 雙引與復活見證"
+        "task": "徒 1 雙引與復活見證",
+        "result": "第 1132 日詩 69:25 複數的住處變為單數，第 1064 日詩 109:8 下半的職分由別人接替。徒 1:16、21–22 兩次必須，指向補上一同見證復活的人。",
+        "resolvedIn": [
+          1146,
+          1155
+        ]
       },
       {
         "day": 1138,
@@ -78078,7 +78683,12 @@
       {
         "day": 1151,
         "id": 11151,
-        "task": "見證及開啟心竅"
+        "task": "見證及開啟心竅",
+        "result": "路 24:31、32、45 由眼睛、經書到心竅。主親自給人看，開啟他們明白經書，叫見證人留城等候能力。",
+        "resolvedIn": [
+          1146,
+          1155
+        ]
       },
       {
         "day": 1096,
@@ -78113,7 +78723,12 @@
       {
         "day": 1151,
         "id": 11151,
-        "task": "受苦與復活見證回讀 9:22、31、44"
+        "task": "受苦與復活見證回讀 9:22、31、44",
+        "result": "第 1094–1095 日，路 9:22 涉及受苦與第三日復活，31 談在耶路撒冷成就的去世，44–45 再提被交和不明白。24:45–49 同讀復活、傳講和見證。",
+        "resolvedIn": [
+          1146,
+          1155
+        ]
       }
     ],
     "preflight": {
@@ -78126,15 +78741,15 @@
     "fullTextRead": [
       [
         1096,
-        1145
+        1155
       ]
     ],
     "pending": [
       [
-        1146,
+        1156,
         1460
       ]
     ],
-    "version": "cec5c68c5fd2b913"
+    "version": "15deafd0f855b549"
   }
 }
