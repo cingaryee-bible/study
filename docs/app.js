@@ -669,6 +669,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // Companions mark a reading unit. Store stable lesson IDs, never day numbers.
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
+ trackpaws:{name:"從蒙召到亞伯拉罕的足跡，誰因信成為一家？",ids:[11281,11282,11283,11284,11285,11286,11287]},
  frondpaws:{name:"從拉撒路的墳墓到棕枝下的歡呼，誰信所聽見的？",ids:[11275,11276,11277,11278,11279,11280]},
  lambpaws:{name:"從有人被趕出去，到羊聽見牧人的聲音跟他走",ids:[11271,11272,11273,11274]},
  lenspaws:{name:"從節期裏的議論到聖殿裏的爭辯，誰肯先聽？",ids:[11265,11266,11267,11268,11269,11270]},
@@ -2344,7 +2345,12 @@ exhibits.romanOpening=["romans-court.jpg","耶路撒冷墓院｜Auguste Salzmann
 registerStudyExtras([
  ["openvoice","敞開的墳墓",[11285],"romanOpening","羅馬書 3:13–19","ROM/3","敞開的和塞住的","哪一張口明明塞滿了東西，還需要堵住？","原文把「敞開的墳墓」放在句首。讀下去才看見，保羅要我們看的竟是人的喉嚨。舌頭玩弄詭詐，嘴唇底下還藏着毒液。到了第 14 節，嘴巴裏已經塞滿咒罵和苦毒。滿了，這些話還會不斷說出來。","試找第 14、19 節兩次出現的 στόμα（stoma，口）。先看「他們」的口裏有甚麼，再看律法說話，要塞住誰的口。讀到「各人」，我們還能站在旁邊，光數別人說錯了幾句話嗎？","經文用敞開的墳墓比喻喉嚨。小圖參考照片中岩壁下的暗處，畫出一個敞着的入口。石階、野草和顏色是想像的，沒有按某一座墓重建。",[["和合本修訂版・神版｜羅馬書 3","https://www.bible.com/bible/2625/ROM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜羅馬書 3","https://biblehub.com/sbl/romans/3.htm"],["Bible Hub｜羅 3:13，詞序及分詞形態","https://biblehub.com/interlinear/romans/3-13.htm"],["Thayer｜τάφος 第 2 義，羅 3:13 的比喻","https://biblehub.com/greek/5028.htm"],["Bible Hub｜羅 3:14，口裏充滿","https://biblehub.com/interlinear/romans/3-14.htm"],["Bible Hub｜羅 3:19，各人的口","https://biblehub.com/interlinear/romans/3-19.htm"]]]
 ])
-const postReadingKinds=new Set(['openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.trackpaws="奶油色暹羅貓，面罩、耳朵和尾巴深啡，披綠色短斗篷，低頭提起前掌，跟着兩枚金色爪印走。"
+exhibits.romanStep=["romans-foot.jpg","青銅左腳｜羅馬帝國時期，公元一至二世紀，長 23.7 厘米。先看腳趾後方，腳面上還看得出涼鞋帶的痕跡。這件殘件保留了鞋帶留在腳上的印子。羅 4:12 借用的，卻是走過以後留給別人跟隨的足跡。","The Met · Rogers Fund, 1918 · 18.145.24 · CC0","https://www.metmuseum.org/art/collection/search/250689"]
+registerStudyExtras([
+ ["trackpaws","尋蹤旅伴",[11285,11287],"romanStep","羅馬書 3:15–17","ROM/3","腳走得多快，跟誰走","有一雙走得很快的腳，為甚麼還找不到路？","羅馬書第三章提到「他們的腳」，接着是「他們的路」。這些腳急着流人的血，所走過的路留下了毀滅和苦難。偏偏還有一條路，是這些走得飛快的人不認識的。第 17 節叫它做「和平的路」。","翻到 4:12，這裏的 ἴχνεσιν（ichnesin）指腳踏過留下的足跡。試把手指停在「足跡」旁，往前找出這份信心屬於誰，又是在甚麼時候有的。假如要跟他走，我們該從他人生的哪一段開始找腳印？","小貓低頭跟着兩枚金色爪印，想像它把腳掌放在前一位走過的地方。短斗篷、毛色和爪印都是插畫的安排。館藏的銅腳讓我們看腳面，真正留在地上的足跡卻要從腳底去想。",[["和合本修訂版・神版｜羅馬書 3","https://www.bible.com/bible/2625/ROM.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜羅馬書 3","https://biblehub.com/sbl/romans/3.htm"],["和合本修訂版・神版｜羅馬書 4","https://www.bible.com/bible/2625/ROM.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜羅馬書 4","https://biblehub.com/sbl/romans/4.htm"],["Thayer｜ἴχνος，腳印和羅 4:12 的用法","https://biblehub.com/greek/2487.htm"],["Thayer｜στοιχέω，羅 4:12 的跟隨","https://biblehub.com/greek/4748.htm"],["H. C. G. Moule｜羅 4:9–12，割禮與信心的先後","https://biblehub.com/commentaries/cambridge/romans/4.htm"]]]
+])
+const postReadingKinds=new Set(['trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2401,6 +2407,7 @@ function knowledge(i,j=0,present=modal){
  const left=missing(r)
  const museum=exhibits[key].length>2?figure([path,label,label,exhibits[key][2],exhibits[key][3],'']):figure([file,label,label,'The Met · 公有領域 · 查看館藏及出處',obj,''])
  const parallels={
+  trackpaws:["羅馬書 4:9–12","ROM/4"],
   frondpaws:["約翰福音 12:37–43","JHN/12"],
   lambpaws:["約翰福音 10:3–5","JHN/10"],
   lenspaws:["約翰福音 8:15–18","JHN/8"],
@@ -2532,6 +2539,7 @@ function bag(){
  return out+txt('收藏依閱讀進度解鎖，可跳讀或補讀。已取得的收藏會保留。插畫為創作演繹。','preview')
 }
 function trailCompanion(l){
+ if(companionUnits.trackpaws.ids.includes(l.id)&&got(companionIds.trackpaws))return companionIds.trackpaws
  if(companionUnits.frondpaws.ids.includes(l.id)&&got(companionIds.frondpaws))return companionIds.frondpaws
  if(companionUnits.lambpaws.ids.includes(l.id)&&got(companionIds.lambpaws))return companionIds.lambpaws
  if(companionUnits.lenspaws.ids.includes(l.id)&&got(companionIds.lenspaws))return companionIds.lenspaws

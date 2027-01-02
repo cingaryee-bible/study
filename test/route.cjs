@@ -107,6 +107,11 @@ for(const [i,l] of all.entries()){
     checkPassage(comp,'1CH/22','22:9',['312','2625'],l.day)
     checkPassage(comp,'1CH/22','22:8',['40'],l.day)
     assert(comp.includes('新譯本 22:8')&&!comp.includes('/40/1CH.22.9.CNV'))
+   }else if(l.day===1284&&ref==='3:25'){
+    // The RCUV reader groups ROM.3.25+ROM.3.26 in one verse block.
+    checkPassage(comp,'ROM/3','3:25',['312','40'],l.day)
+    checkPassage(comp,'ROM/3','3:25–26',['2625'],l.day)
+    assert(comp.includes('和合本修訂版 3:25–26')&&!comp.includes('/2625/ROM.3.25.'))
    }else if(l.day===905&&ref==='5:22'){
     // YouVersion CNV presents Lam 5:21 and 5:22 together, starting at 5:21.
     checkPassage(comp,'LAM/5','5:22',['312','2625'],l.day)

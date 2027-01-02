@@ -267,6 +267,9 @@ dialog.reward-box{width:min(calc(100% - 28px),370px);margin:auto;padding:0;borde
 @keyframes intoBag{40%{transform:translateY(-12px) rotate(8deg) scale(.78)}100%{transform:translate(var(--fly-x),var(--fly-y)) scale(.05);opacity:0}}
 @media(prefers-reduced-motion:no-preference){
 .playing .skip-reveal{display:flex;position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:var(--hint);font-size:14px;z-index:3}
+/* Hide skip at the first frame of the controls' fade-in. */
+.playing .skip-reveal{animation:hideSkip 1.38s steps(1,end) forwards}
+@keyframes hideSkip{from{visibility:visible}to{visibility:hidden}}
 .playing .reward-info,.playing .reward-foot{animation:rewardInfo .32s 1.38s both}
 .playing .reward-stage:not(.postal-stage) .reward-art{animation:uncover 1.4s both}
 .playing .reward-stage i{animation:glint .72s .65s both}
