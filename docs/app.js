@@ -716,6 +716,7 @@ const companionUnits={
  guestpaws:{name:"從分散各地到末了的問安，寄居的人怎樣一同站穩？",ids:[11388,11389,11390,11391,11392,11393,11394,31395,11397]},
  guardpaws:{name:"兩封信都提醒人，知道以後怎樣防備，又靠誰站立？",ids:[21398,31398,11400,11401,21402,11402,11403,11404]},
  givepaws:{name:"從生命的見證讀到眼前的弟兄，怎樣知道自己在愛裏？",ids:[11405,11406,11407,11408,11409,11410,31411,11413,11414,11415]},
+ namepaws:{name:"兩封短信從哪裏來？真理與愛把哪些人連在一起？",ids:[21416,11416,21417,11417,11418]},
  frondpaws:{name:"從拉撒路的墳墓到棕枝下的歡呼，誰信所聽見的？",ids:[11275,11276,11277,11278,11279,11280]},
  lambpaws:{name:"從有人被趕出去，到羊聽見牧人的聲音跟他走",ids:[11271,11272,11273,11274]},
  lenspaws:{name:"從節期裏的議論到聖殿裏的爭辯，誰肯先聽？",ids:[11265,11266,11267,11268,11269,11270]},
@@ -2531,7 +2532,12 @@ exhibits.jnSheet=["john2-sheet.jpg","用僧侶體書寫的紙草信件｜埃及�
 registerStudyExtras([
  ["inkpause","還有空白的紙",[11416],"jnSheet","約翰二書 1:12–13","2JN/1","有紙有墨，為何先停筆？","紙和墨都出現了，下一個畫面卻有兩張嘴。試在第 12 節，把這兩組配對的詞找出來。","原文 διὰ χάρτου καὶ μέλανος（dia chartou kai melanos）說到用紙和墨。下一句說 στόμα πρὸς στόμα（stoma pros stoma），直譯是口對着口，意思是當面談話。長老知道有些話可以寫，有些話想等對方也在場，再一起說。","讀完第 12 節，好像已經要把紙收起來了。可是下一節，還有一群人把問候託在這封信裏。長老希望親自去，哪些人的問候卻可以比他早一步到達？","插畫留了半張空白，讓人想起長老還有許多事想說。紙張的形狀、墨水瓶的顏色和剩下多少空間都是想像。",[["和合本修訂版・神版｜約翰二書 1","https://www.bible.com/bible/2625/2JN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜約翰二書 1","https://biblehub.com/sbl/2_john/1.htm"],["Bible Hub｜約二 1:12 原文對照","https://biblehub.com/interlinear/2_john/1-12.htm"],["Bible Hub｜約二 1:13 原文對照","https://biblehub.com/interlinear/2_john/1-13.htm"],["Thayer｜χάρτης，紙、紙草紙","https://biblehub.com/greek/5489.htm"],["Thayer｜μέλαν，墨","https://biblehub.com/greek/3188.htm"],["Thayer｜στόμα，口","https://biblehub.com/greek/4750.htm"],["NET Bible｜約二 12，當面說話","https://www.biblegateway.com/passage/?search=2+John+1&version=NET"]]]
 ])
-const postReadingKinds=new Set(['inkpause','givepaws','scentvial','guardpaws','drymouth','guestpaws','copyline','winterpaws','troascloak','pearlpendant','loafpaws','truthcolumn','peacepaws','sealedbox','braidpaws','newtunic','writerpaws','shoreembers','vinelovepaws','girdedtowel','accountstylus','stridepaws','driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.namepaws="穿藍色上衣的橘貓背着黃色小袋，一爪放在嘴邊，另一爪高高揚起。"
+exhibits.jnFriend=["john3-name.jpg","青銅印模｜羅馬，公元一世紀，長約 8.7 厘米。館方從印文辨認出 Lucius Herennius Florus 的名字，估計印模曾標記家中物資。照片所見的圓面還刻有古代雙蛇杖圖案。這裏只作歷史比較，並非該猶的印章，信裏也沒有要求以印章問安。","The Met · Fletcher Fund, 1930 · 30.11.2 · CC0","https://www.metmuseum.org/art/collection/search/253046"]
+registerStudyExtras([
+ ["namepaws","指名旅伴",[11416,11417],"jnFriend","約翰三書 1:13–15","3JN/1","最後一句，還有一件事要做","兩封信末都有人託長老問安。哪一封還要收信的人，把問候接着送下去？","約二 13 找得到問候你的兒女們。到約三末句，先是朋友們向你問安，再讀 ἀσπάζου（aspazou，你要問候），又有一群朋友等你去問安。這個動詞只向一個人說，接下來卻要按名字逐一去做。","試把兩封信的最後一句各念一次。若你是那位帶信的人，哪一封信讀完就可以等候主人的回應，哪一封讀完，還會看見主人忙着去找別人？經文沒有交代他用多少時間才問候完每個人。","小貓一爪揮手，一爪放在嘴旁，想像遇見朋友時叫他名字的姿勢。斜背包和衣服屬插畫想像。館藏印模只供比較記下人名的方式。",[["和合本修訂版・神版｜約翰二書 1","https://www.bible.com/bible/2625/2JN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜約翰二書 1","https://biblehub.com/sbl/2_john/1.htm"],["Bible Hub｜約二 1:12 原文對照","https://biblehub.com/interlinear/2_john/1-12.htm"],["Bible Hub｜約二 1:13 原文對照","https://biblehub.com/interlinear/2_john/1-13.htm"],["和合本修訂版・神版｜約翰三書 1","https://www.bible.com/bible/2625/3JN.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜約翰三書 1","https://biblehub.com/sbl/3_john/1.htm"],["Bible Hub｜約三 1:13 原文對照","https://biblehub.com/interlinear/3_john/1-13.htm"],["Bible Hub｜約三 1:14 原文對照","https://biblehub.com/interlinear/3_john/1-14.htm"],["Thayer｜φίλος，朋友","https://biblehub.com/greek/5384.htm"],["Thayer｜ἀσπάζομαι，問候","https://biblehub.com/greek/782.htm"],["Thayer｜ὄνομα，名字","https://biblehub.com/greek/3686.htm"],["NET Bible｜約三 15，兩地朋友的稱呼","https://www.biblegateway.com/passage/?search=3+John+1&version=NET"]]]
+])
+const postReadingKinds=new Set(['namepaws','inkpause','givepaws','scentvial','guardpaws','drymouth','guestpaws','copyline','winterpaws','troascloak','pearlpendant','loafpaws','truthcolumn','peacepaws','sealedbox','braidpaws','newtunic','writerpaws','shoreembers','vinelovepaws','girdedtowel','accountstylus','stridepaws','driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2607,6 +2613,7 @@ function knowledge(i,j=0,present=modal){
   drymouth:["猶大書 1:12","JUD/1"],
   guardpaws:["猶大書 1:24–25","JUD/1"],
   givepaws:["約翰一書 4:19–21","1JN/4"],
+  namepaws:["約翰二書 1:12–13","2JN/1"],
   frondpaws:["約翰福音 12:37–43","JHN/12"],
   lambpaws:["約翰福音 10:3–5","JHN/10"],
   lenspaws:["約翰福音 8:15–18","JHN/8"],
@@ -2686,7 +2693,7 @@ function knowledge(i,j=0,present=modal){
  (r[4]?companionChecklist(i,true):'')+
  pieces+'<h3 class="guide-q">'+question+'</h3>'+txt(body,'guide-copy')+
  '<div class="soft gap">'+txt(ask,'guide-copy')+'<div class="piece-list">'+scripture([passage,code])+seeAlso+'</div></div>'+
- '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones','crown','pausecat','wallbeam','graftshoot'].includes(r[2])?religionNotice:'')+
+ '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones','crown','pausecat','wallbeam','graftshoot','namepaws'].includes(r[2])?religionNotice:'')+
  '<p class="muted"><b>插畫演繹</b>　'+design+'</p>'+
  (references.length?'<div class="piece-list">'+references.map(([title,url])=>link(url,esc(title)+' ↗','pill')).join('')+'</div>':'')+
  (linked.length?'<details><summary>相關研讀 · '+linked.length+' 篇</summary>'+linked.map(id=>entry(by(id))).join('')+'</details>':'')+
@@ -2751,6 +2758,7 @@ function trailCompanion(l){
  if(companionUnits.guestpaws.ids.includes(l.id)&&got(companionIds.guestpaws))return companionIds.guestpaws
  if(companionUnits.guardpaws.ids.includes(l.id)&&got(companionIds.guardpaws))return companionIds.guardpaws
  if(companionUnits.givepaws.ids.includes(l.id)&&got(companionIds.givepaws))return companionIds.givepaws
+ if(companionUnits.namepaws.ids.includes(l.id)&&got(companionIds.namepaws))return companionIds.namepaws
  if(companionUnits.frondpaws.ids.includes(l.id)&&got(companionIds.frondpaws))return companionIds.frondpaws
  if(companionUnits.lambpaws.ids.includes(l.id)&&got(companionIds.lambpaws))return companionIds.lambpaws
  if(companionUnits.lenspaws.ids.includes(l.id)&&got(companionIds.lenspaws))return companionIds.lenspaws
