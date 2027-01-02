@@ -53,6 +53,18 @@ for(const id of revPair.parts){
  for(const part of revPair.parts)v.done[part]='2026-12-03'
  assert.equal(validate(v).done[revPair.id],'2026-12-03')
 }
+const oldNotes=initial()
+const [firstPart,secondPart]=revPair.parts
+oldNotes.notes[firstPart]={lines:['海邊','','記念',''],time:11}
+oldNotes.notes[secondPart]={lines:['地上','有耳可聽','記念','禱告'],time:12}
+oldNotes.stars[secondPart]=true
+oldNotes.last=firstPart
+const restored=validate(oldNotes)
+assert.equal(restored.notes[31445].time,12)
+assert.deepEqual(restored.notes[31445].lines,['海邊'+String.fromCharCode(10,10)+'〔合讀筆記〕'+String.fromCharCode(10)+'地上','有耳可聽','記念','禱告'])
+assert.equal(restored.last,31445)
+assert(restored.stars[31445])
+assert.deepEqual(validate(restored).notes,restored.notes)
 const shelf=volumeLibrary(c)
 location.hash='#intro-1419';routing(true);assert.equal(selected,11419)
 act('revelation');assert.equal(lib,c.lib)
