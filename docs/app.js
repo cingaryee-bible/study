@@ -675,6 +675,7 @@ const companionUnits={
  westwardpaws:{name:"在神的憐憫裏，怎樣用身體彼此服事？",ids:[11297,11298,11299,11300,11301,11302,11303]},
  pleapaws:{name:"從腰帶到鎖鏈，被拘押的人怎樣為主作證？",ids:[11304,11305,11306,11307,11308,11309,11310,11311,11312]},
  stridepaws:{name:"從第一天起，誰和保羅一起為福音出力？",ids:[11318,11319,11320,11321,31322,11324,11325,11326,11327,11328,11329]},
+ vinelovepaws:{name:"從洗腳到為後來相信的人禱告，主怎樣愛到底？",ids:[11332,11333,11334,11335,11336,11337,11338,11339,11340,11341]},
  frondpaws:{name:"從拉撒路的墳墓到棕枝下的歡呼，誰信所聽見的？",ids:[11275,11276,11277,11278,11279,11280]},
  lambpaws:{name:"從有人被趕出去，到羊聽見牧人的聲音跟他走",ids:[11271,11272,11273,11274]},
  lenspaws:{name:"從節期裏的議論到聖殿裏的爭辯，誰肯先聽？",ids:[11265,11266,11267,11268,11269,11270]},
@@ -2395,7 +2396,12 @@ exhibits.johnTowel=["john-fringe.jpg","帶流蘇的亞麻布｜埃及，約主�
 registerStudyExtras([
  ["girdedtowel","束腰的手巾",[11332],"johnTowel","約翰福音 13:4–5","JHN/13","手巾還在身上","剛說完耶穌拿手巾束腰，下一句說他擦腳，為何還要再提一次「束腰」？","用手指跟着耶穌的動作讀。第 4 節的 διέζωσεν（diezōsen）說他把手巾束在自己身上。到了第 5 節，水已倒進盆裏，門徒的腳也開始洗了。該擦乾的時候，手巾在哪裏？","這次讀到 ἦν διεζωσμένος（ēn diezōsmenos），原文換了個說法，讓我們看到束好了的手巾仍在他身上。留心這一小段怎樣寫得很慢，再讀第 12 節。這一次，耶穌穿上衣服，回到席間，請門徒說說他們明白剛才發生了甚麼沒有。","把手巾搭在盆沿，好讓我們同時看見兩件物品。手巾的流蘇借自亞麻布，盆色和織紋是想像的。經文說洗腳時手巾束在耶穌腰間。",[["和合本修訂版・神版｜約翰福音 13","https://www.bible.com/bible/2625/JHN.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜約翰福音 13","https://biblehub.com/sbl/john/13.htm"],["Bible Hub｜約 13:4 原文對照","https://biblehub.com/interlinear/john/13-4.htm"],["Bible Hub｜約 13:5 原文對照","https://biblehub.com/interlinear/john/13-5.htm"],["Bible Hub｜約 13:12 原文對照","https://biblehub.com/interlinear/john/13-12.htm"],["Thayer｜διαζώννυμι，束在身上的動作和狀態","https://biblehub.com/greek/1241.htm"],["Thayer｜λέντιον，手巾","https://biblehub.com/greek/3012.htm"]]]
 ])
-const postReadingKinds=new Set(['girdedtowel','accountstylus','stridepaws','driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.vinelovepaws="穿紫披肩的奶白花貓閉眼微笑，兩隻前爪抱着葡萄枝，藤蔓在頭頂繞成一顆心。"
+exhibits.johnLoveVine=["john-vine-scroll.jpg","葡萄藤蔓石板｜埃及，六至七世紀。順着石灰岩上刻出來的曲線走一遍，看看每一串葡萄怎樣連回主枝。這是後世的裝飾圖案，可幫助觀察枝子的走向，無從得知工匠想的是否這段經文。","The Met · Rogers Fund, 1910 · 10.176.16 · CC0","https://www.metmuseum.org/art/collection/search/456094"]
+registerStudyExtras([
+ ["vinelovepaws","常在旅伴",[11336,11341],"johnLoveVine","約翰福音 15:9–12","JHN/15","同一份愛，兩個方向","耶穌先請門徒住在他的愛裏。等到他向父禱告，請再找一次「愛」和「裏面」。這一回，誰在誰裏面？","在葡萄樹旁，先聽耶穌向門徒說的話。第 9 節的 μείνατε（meinate，常在）是向一班人發出的吩咐。枝子連着樹，原來連着一段關係。耶穌怎樣愛他們？他請他們先看父怎樣愛他。再讀三節，他們又聽見要怎樣彼此相愛。","到禱告最後一句，耶穌向父提起那份愛。請慢慢讀，前面是「你們」在愛裏，這裏卻是父愛子的愛在「他們」裏面，耶穌也在他們裏面。回到第 20 節看看，當天沒有坐在席上的哪些人，也可以在這個「他們」裏面找到自己？","小貓捧着葡萄枝，藤蔓繞回來，彎成心形。藤葉和果串參考埃及石雕，心形和紫披肩是插畫的想像。",[["和合本修訂版・神版｜約翰福音 15","https://www.bible.com/bible/2625/JHN.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜約翰福音 15","https://biblehub.com/sbl/john/15.htm"],["Bible Hub｜約 15:4 原文對照","https://biblehub.com/interlinear/john/15-4.htm"],["Bible Hub｜約 15:9 原文對照","https://biblehub.com/interlinear/john/15-9.htm"],["Bible Hub｜約 15:12 原文對照","https://biblehub.com/interlinear/john/15-12.htm"],["和合本修訂版・神版｜約翰福音 17","https://www.bible.com/bible/2625/JHN.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜約翰福音 17","https://biblehub.com/sbl/john/17.htm"],["Bible Hub｜約 17:23 原文對照","https://biblehub.com/interlinear/john/17-23.htm"],["Bible Hub｜約 17:26 原文對照","https://biblehub.com/interlinear/john/17-26.htm"],["Thayer｜μένω，留下、住在其中","https://biblehub.com/greek/3306.htm"],["Thayer｜ἀγαπάω，愛","https://biblehub.com/greek/25.htm"]]]
+])
+const postReadingKinds=new Set(['vinelovepaws','girdedtowel','accountstylus','stridepaws','driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2458,6 +2464,7 @@ function knowledge(i,j=0,present=modal){
   driftingboat:["使徒行傳 27:30–32","ACT/27"],
   stridepaws:["腓立比書 4:1","PHP/4"],
   accountstylus:["腓利門書 18–19 節","PHM/1"],
+  vinelovepaws:["約翰福音 17:20–26","JHN/17"],
   frondpaws:["約翰福音 12:37–43","JHN/12"],
   lambpaws:["約翰福音 10:3–5","JHN/10"],
   lenspaws:["約翰福音 8:15–18","JHN/8"],
@@ -2593,6 +2600,7 @@ function trailCompanion(l){
  if(companionUnits.westwardpaws.ids.includes(l.id)&&got(companionIds.westwardpaws))return companionIds.westwardpaws
  if(companionUnits.pleapaws.ids.includes(l.id)&&got(companionIds.pleapaws))return companionIds.pleapaws
  if(companionUnits.stridepaws.ids.includes(l.id)&&got(companionIds.stridepaws))return companionIds.stridepaws
+ if(companionUnits.vinelovepaws.ids.includes(l.id)&&got(companionIds.vinelovepaws))return companionIds.vinelovepaws
  if(companionUnits.frondpaws.ids.includes(l.id)&&got(companionIds.frondpaws))return companionIds.frondpaws
  if(companionUnits.lambpaws.ids.includes(l.id)&&got(companionIds.lambpaws))return companionIds.lambpaws
  if(companionUnits.lenspaws.ids.includes(l.id)&&got(companionIds.lenspaws))return companionIds.lenspaws
