@@ -720,6 +720,7 @@ const companionUnits={
  guardpaws:{name:"兩封信都提醒人，知道以後怎樣防備，又靠誰站立？",ids:[21398,31398,11400,11401,21402,11402,11403,11404]},
  givepaws:{name:"從生命的見證讀到眼前的弟兄，怎樣知道自己在愛裏？",ids:[11405,11406,11407,11408,11409,11410,31411,11413,11414,11415]},
  namepaws:{name:"兩封短信從哪裏來？真理與愛把哪些人連在一起？",ids:[21416,11416,21417,11417,11418]},
+ bowlofpraise:{name:"從眾教會的耳朵到萬物的頌讚",ids:[11419,11420,11421,11422,11423,11424,11425,11426]},
  frondpaws:{name:"從拉撒路的墳墓到棕枝下的歡呼，誰信所聽見的？",ids:[11275,11276,11277,11278,11279,11280]},
  lambpaws:{name:"從有人被趕出去，到羊聽見牧人的聲音跟他走",ids:[11271,11272,11273,11274]},
  lenspaws:{name:"從節期裏的議論到聖殿裏的爭辯，誰肯先聽？",ids:[11265,11266,11267,11268,11269,11270]},
@@ -2545,7 +2546,12 @@ exhibits.revCounter=["revelation-counter.jpg","石製算子或遊戲棋子｜寬
 registerStudyExtras([
  ["hiddenstone","寫了新名的白石",[11421],"revCounter","啟示錄 2:13–17","REV/2","有一個名字，旁人沒有讀到","這一封短短的信，有一個人的名字讓所有教會聽見了。另有一個名字，只有一位知道。是哪兩個？","別迦摩的人堅守主的名。說到在他們中間被殺的見證人，主還叫出安提帕的名字。到第 17 節，白石上又有一個新名。希臘文的「那個」是中性，跟前面的「名」相配。只有領受的人知道的，是那個名。至於寫的是誰的名，這一節沒有直接說明。ψῆφος（psēphos）可以指投票的小石，有人也聯想到入場的憑證。兩種比喻都不能解釋所有細節。無論怎樣想像，兩次「我要賜給他」都值得慢慢讀。","第一次，得勝的人可以吃甚麼？第二次，他拿到的東西上面寫着甚麼？","插畫把白石翻到背面，讓新名留在看不見的一邊。星光表達禮物的珍貴。經文沒有交代石頭大小、形狀或寫在哪一面。",[["和合本修訂版・神版｜啟示錄 2","https://www.bible.com/bible/2625/REV.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜啟示錄 2","https://biblehub.com/sbl/revelation/2.htm"],["Bible Hub｜啟 2:13 原文對照","https://biblehub.com/interlinear/revelation/2-13.htm"],["Bible Hub｜啟 2:17 原文對照","https://biblehub.com/interlinear/revelation/2-17.htm"],["Thayer｜ψῆφος，小石","https://biblehub.com/greek/5586.htm"],["NET Bible｜Revelation 2 譯者註","https://www.biblegateway.com/passage/?search=Revelation+2&version=NET"],["W. H. Simcox｜Cambridge Bible for Schools and Colleges，啟 2","https://biblehub.com/commentaries/cambridge/revelation/2.htm"]]]
 ])
-const postReadingKinds=new Set(['hiddenstone','namepaws','inkpause','givepaws','scentvial','guardpaws','drymouth','guestpaws','copyline','winterpaws','troascloak','pearlpendant','loafpaws','truthcolumn','peacepaws','sealedbox','braidpaws','newtunic','writerpaws','shoreembers','vinelovepaws','girdedtowel','accountstylus','stridepaws','driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.bowlofpraise="白貓一邊耳朵和眼睛有深色斑，披紫色小斗篷，雙爪捧着一個冒出縷縷香煙的金碗。"
+exhibits.revBowl=["revelation-phiale.jpg","古希臘金質奠酒碗｜主前四至三世紀。寬敞的碗口、中間的凸起和四周一圈圈紋飾，可以幫助想像器形。這件器物有自己的祭祀用途，年代和信仰背景有別，並非異象中的器物。","The Met · Rogers Fund, 1962 · 62.11.1 · CC0","https://www.metmuseum.org/art/collection/search/255122"]
+registerStudyExtras([
+ ["bowlofpraise","捧香旅伴",[11425,11426],"revBowl","啟示錄 5:6–10","REV/5","從寶座前到羔羊面前","第四章長老俯伏，從頭上取下甚麼？到了第五章，約翰又寫長老俯伏，手裏多了甚麼？","第 4 章，長老向坐寶座的俯伏，把冠冕放在寶座前。到了第 5 章，羔羊剛接過書卷，四活物和長老就俯伏在他面前。這一回，約翰讓我們看見琴和盛滿香的金器。「金爐」的原文 φιάλας（phialas）指敞口的碗。末句的「這些」按字形可接回金碗，和修等三個中文譯本都把讀者的眼光帶到碗裏的香。還未聽見新歌，原來眾聖徒的祈禱已在羔羊面前。","兩次頌讚各有一個「因為」。把它們接起來讀，天上的敬拜讓人記起神為世界做過哪兩件事？","小貓捧着一個敞口的金碗。香煙和衣服顏色是插畫想像。經文沒有吩咐信徒照樣備辦器具，也沒有交代每個人怎樣把琴和碗一起拿着。",[["和合本修訂版・神版｜啟示錄 4","https://www.bible.com/bible/2625/REV.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜啟示錄 4","https://biblehub.com/sbl/revelation/4.htm"],["Bible Hub｜啟 4:10 原文對照","https://biblehub.com/interlinear/revelation/4-10.htm"],["Bible Hub｜啟 4:11 原文對照","https://biblehub.com/interlinear/revelation/4-11.htm"],["和合本修訂版・神版｜啟示錄 5","https://www.bible.com/bible/2625/REV.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜啟示錄 5","https://biblehub.com/sbl/revelation/5.htm"],["Bible Hub｜啟 5:6 原文對照","https://biblehub.com/interlinear/revelation/5-6.htm"],["Bible Hub｜啟 5:7 原文對照","https://biblehub.com/interlinear/revelation/5-7.htm"],["Bible Hub｜啟 5:8 原文對照","https://biblehub.com/interlinear/revelation/5-8.htm"],["Bible Hub｜啟 5:9 原文對照","https://biblehub.com/interlinear/revelation/5-9.htm"],["中文標準譯本｜啟 5","https://www.bible.com/bible/312/REV.5.CSBT"],["新譯本｜啟 5","https://www.bible.com/bible/40/REV.5.CNV"],["Thayer｜φιάλη，碗","https://biblehub.com/greek/5357.htm"],["W. H. Simcox｜Cambridge Bible for Schools and Colleges，啟 5","https://biblehub.com/commentaries/cambridge/revelation/5.htm"]]]
+])
+const postReadingKinds=new Set(['bowlofpraise','hiddenstone','namepaws','inkpause','givepaws','scentvial','guardpaws','drymouth','guestpaws','copyline','winterpaws','troascloak','pearlpendant','loafpaws','truthcolumn','peacepaws','sealedbox','braidpaws','newtunic','writerpaws','shoreembers','vinelovepaws','girdedtowel','accountstylus','stridepaws','driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2622,6 +2628,7 @@ function knowledge(i,j=0,present=modal){
   guardpaws:["猶大書 1:24–25","JUD/1"],
   givepaws:["約翰一書 4:19–21","1JN/4"],
   namepaws:["約翰二書 1:12–13","2JN/1"],
+  bowlofpraise:["啟示錄 4:9–11","REV/4"],
   frondpaws:["約翰福音 12:37–43","JHN/12"],
   lambpaws:["約翰福音 10:3–5","JHN/10"],
   lenspaws:["約翰福音 8:15–18","JHN/8"],
@@ -2701,7 +2708,7 @@ function knowledge(i,j=0,present=modal){
  (r[4]?companionChecklist(i,true):'')+
  pieces+'<h3 class="guide-q">'+question+'</h3>'+txt(body,'guide-copy')+
  '<div class="soft gap">'+txt(ask,'guide-copy')+'<div class="piece-list">'+scripture([passage,code])+seeAlso+'</div></div>'+
- '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones','crown','pausecat','wallbeam','graftshoot','namepaws'].includes(r[2])?religionNotice:'')+
+ '<h3 class="top">館藏'+(references.length?'':exhibits[key][2]?.includes('Rijksmuseum')?'版畫':'實物')+'對照</h3>'+museum+(['star','tablet','frog','altar','firepan','riverstones','crown','pausecat','wallbeam','graftshoot','bowlofpraise','namepaws'].includes(r[2])?religionNotice:'')+
  '<p class="muted"><b>插畫演繹</b>　'+design+'</p>'+
  (references.length?'<div class="piece-list">'+references.map(([title,url])=>link(url,esc(title)+' ↗','pill')).join('')+'</div>':'')+
  (linked.length?'<details><summary>相關研讀 · '+linked.length+' 篇</summary>'+linked.map(id=>entry(by(id))).join('')+'</details>':'')+
@@ -2767,6 +2774,7 @@ function trailCompanion(l){
  if(companionUnits.guardpaws.ids.includes(l.id)&&got(companionIds.guardpaws))return companionIds.guardpaws
  if(companionUnits.givepaws.ids.includes(l.id)&&got(companionIds.givepaws))return companionIds.givepaws
  if(companionUnits.namepaws.ids.includes(l.id)&&got(companionIds.namepaws))return companionIds.namepaws
+ if(companionUnits.bowlofpraise.ids.includes(l.id)&&got(companionIds.bowlofpraise))return companionIds.bowlofpraise
  if(companionUnits.frondpaws.ids.includes(l.id)&&got(companionIds.frondpaws))return companionIds.frondpaws
  if(companionUnits.lambpaws.ids.includes(l.id)&&got(companionIds.lambpaws))return companionIds.lambpaws
  if(companionUnits.lenspaws.ids.includes(l.id)&&got(companionIds.lenspaws))return companionIds.lenspaws
