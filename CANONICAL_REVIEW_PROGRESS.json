@@ -35,7 +35,7 @@
     ],
     [
       1096,
-      1155
+      1165
     ]
   ],
   "revised": [
@@ -53,25 +53,25 @@
     ],
     [
       1096,
-      1155
+      1165
     ]
   ],
   "pendingFullText": [
     [
-      1156,
+      1166,
       1460
     ]
   ],
   "next": {
-    "day": 1156,
-    "id": 11156,
+    "day": 1166,
+    "id": 11166,
     "book": "使徒行傳",
     "kind": "經文",
-    "name": "使徒行傳 2:1–21"
+    "name": "使徒行傳 9"
   },
   "queue": [
     [
-      1156,
+      1166,
       1460
     ]
   ],
@@ -48411,6 +48411,685 @@
         ]
       },
       "tests": 71,
+      "commit": "9077add334ef2a9a5e05684cc8efad901baaaabf"
+    },
+    {
+      "range": [
+        1156,
+        1165
+      ],
+      "date": "2027-01-02",
+      "theme": "聽懂了，還問這是甚麼意思",
+      "base": "9077add334ef2a9a5e05684cc8efad901baaaabf",
+      "build": "71c1b50ac50db141",
+      "entries": [
+        {
+          "day": 1156,
+          "focus": "各人已經聽懂神的大作為，還要問事情的意思。彼得引約珥回答，指向凡求告主名的人。",
+          "reading": "第 4、14 節同一發言動詞讓人再聽彼得。17、18 節說預言出現兩次，第二次落在僕人和婢女身上。",
+          "observation": "先有響聲充滿屋子，隨後聖靈充滿人。第 13 節有人說新酒灌滿，彼得指明約珥。",
+          "meditation": "分辨聽見的語言和領會的意思。試着在家重述聽過的話，給尚未解開的問題留餘地。",
+          "example": "用家裏慣用的語言重述講道",
+          "response": "用家中慣用的話說出聽眾為何詫異，再向主說自己的疑問",
+          "religion": "利 23 與申 16 的五十天、七七節和僕婢同樂分別看。羅馬玻璃碗的圖案不能回推一世紀鄉談。",
+          "voice": "我們。刪除替讀者推斷不發問理由的描述。",
+          "relation": "第三年三項。徒 2:16 明引約珥，四面趕散的以攔人列於聽眾不等於耶 49:39 已應驗。先知受感發言，奴僕婢女也說預言，21 節引至求告句。林前 14 是另一聚會的秩序。",
+          "debate": "按希伯來文和 Swete 讀約珥，『以後』在引文成末後日子，僕婢受靈後增說預言。不同鄉談和聽者辨認俱在，不把天象逐項指定當日已發生。",
+          "sourcesChecked": "原註 1–24。三譯、WLC、Swete 珥 2:28–32、SBLGNT、Bible Hub、Thayer、Thompson、NET、NABRE、徒 1、利 23、申 16、耶 49、林前 14。The Met 465921、CC0 與實圖。",
+          "edited": true,
+          "id": 11156,
+          "book": "使徒行傳",
+          "range": "2:1–21",
+          "passage": "使徒行傳 2:1–21",
+          "revision": 2,
+          "fingerprint": "ba81dc82fe57b2bd052a0b6d65a6a36f2520ff7292df498fac67d67814b11798",
+          "minutes": 26,
+          "chars": 277,
+          "comparison": [
+            "2:8",
+            "2:18"
+          ],
+          "fields": [
+            "revision",
+            "sources",
+            "sections",
+            "study",
+            "devotion"
+          ],
+          "open": [
+            "2、14–16、20、21 以同版全名網址重核，7 經 Bible Gateway 同版 NABRE。"
+          ],
+          "acceptedBuild": "71c1b50ac50db141",
+          "screenChars": [
+            3313,
+            4568
+          ],
+          "alternatives": {
+            "2": "https://www.bible.com/ja/bible/2625/ACT.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "7": "https://www.biblegateway.com/passage/?search=Acts+2&version=NABRE",
+            "14": "https://www.bible.com/zh-TW/bible/2625/ACT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "15": "https://www.bible.com/ja/bible/2625/LEV.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "16": "https://www.bible.com/ja/bible/2625/DEU.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "20": "https://www.bible.com/ja/bible/2625/JER.49.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "21": "https://www.bible.com/id/bible/2625/1CO.14.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          }
+        },
+        {
+          "day": 1157,
+          "focus": "大衛墳墓和今日所見所聞同在講章裏。復活的見證人解釋，是被高舉的耶穌從父領受聖靈後澆灌下來。",
+          "reading": "由一群人問該怎樣做，讀到每個人受洗，主把得救的人天天加進來，並看他們怎樣生活。",
+          "observation": "大衛已死而埋葬，沒有升天。32 節我們證明復活，33 節你們見聞澆灌。39 節應許臨到 36 節剛聽見指控的人。",
+          "meditation": "照各人所需分給人，把歡迎新成員的願望落在通道與座位。免與 1118 再寫替最忙碌的人接手碗碟。",
+          "example": "安排多人聚餐時輪椅能否真正入席",
+          "response": "實際查看通道和桌旁空間，不把工作推給最難到場的人",
+          "religion": "指控限於彼得面前的聽者，不擴至整個族群。聖殿聚會與家裏用飯並存。佩特拉雙耳陶鍋僅助想像生活。",
+          "voice": "我們。歡迎人也顧及各人可以帶來的一份。",
+          "relation": "第三年起誓及詩 16。詩 132 是耶和華向大衛起誓，撒下 7 後裔與王位，詩 16 和修地府、古譯朽壞，詩 110 在右邊。第三年澆灌與神所召。珥 2 的澆灌在 33 節由耶穌施行，39 節與珥 2:32 後半呼應。",
+          "debate": "悔改與受洗命令數不同，不能據此抽走洗禮。徒 10 次序有別，赦罪與信靠相連。40 節被動命令不指人自救。",
+          "sourcesChecked": "原註 1–30。三譯、SBLGNT、兩篇 Swete、Bible Hub、Thayer、Thompson、NET 註 82、NABRE、詩 16、132、110、撒下 7、珥 2、路 2、20、徒 1、5、10。The Met 325902、CC0 與實圖。",
+          "edited": true,
+          "id": 11157,
+          "book": "使徒行傳",
+          "range": "2:22–47",
+          "passage": "使徒行傳 2:22–47",
+          "revision": 2,
+          "fingerprint": "fe2ce4767cefa8f700a5064a91b80248d151ac5fb55734273e037fbee424a66f",
+          "minutes": 31,
+          "chars": 285,
+          "comparison": [
+            "2:33",
+            "2:40"
+          ],
+          "fields": [
+            "revision",
+            "sources",
+            "sections",
+            "study",
+            "devotion",
+            "action"
+          ],
+          "open": [
+            "2、17、19、20、22、23、25–28 以同版全名網址，7 以 Bible Gateway 同版檢閱。"
+          ],
+          "acceptedBuild": "71c1b50ac50db141",
+          "screenChars": [
+            3801,
+            5199
+          ],
+          "alternatives": {
+            "2": "https://www.bible.com/ja/bible/2625/ACT.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "7": "https://www.biblegateway.com/passage/?search=Acts+2&version=NABRE",
+            "17": "https://www.bible.com/zh-TW/bible/2625/PSA.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "19": "https://www.bible.com/ja/bible/2625/PSA.132.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "20": "https://www.bible.com/ja/bible/2625/PSA.110.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "22": "https://www.bible.com/ja/bible/2625/LUK.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "23": "https://www.bible.com/zh-TW/bible/2625/LUK.20.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "25": "https://www.bible.com/zh-TW/bible/2625/ACT.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "26": "https://www.bible.com/zh-TW/bible/2625/ACT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "27": "https://www.bible.com/ja/bible/2625/ACT.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "28": "https://www.bible.com/zh-TW/bible/2625/2SA.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          }
+        },
+        {
+          "day": 1158,
+          "focus": "彼得請人看他們，卻不讓看的人把醫治歸給使徒的本領。神叫耶穌復活，藉祂的名使人健壯。",
+          "reading": "看門口等候的人與進殿者怎樣同行，跟到廊下，看聽眾又在注視誰。",
+          "observation": "第 7 節彼得拉住那人的右手，11 節換了那人拉住兩位使徒。7、15 節用同一動詞形式，主語卻不同，16 節明說使人健壯的是祂的名。",
+          "meditation": "不要只熟悉一個人的需要。聽見一起敬拜的人想說的話，容他有傷痛，也容他感謝。",
+          "example": "常在門口碰見，卻未必知道對方的名字",
+          "response": "先自我介紹，記下對方喜歡的稱呼",
+          "religion": "九時禱告與聖殿同行。美門位置不定，不推說瘸腿者一向禁入。駁回從病況推斷信心的說法。",
+          "voice": "我們。聽他自己開口，留出沉默與代禱的餘地。",
+          "relation": "賽 35 神來拯救與跳躍相應。申 18 替代占卜的真先知、利 23 贖罪日剪除的措辭、創 12 的萬族和 22 的後裔在講章裏各有位置。",
+          "debate": "長短讀法分屬經文考證，勿與 7 節扶起混淆。安舒與將來復興的時序容不同看法，不以此斷言人人得救。",
+          "sourcesChecked": "原註 1–26。三譯、SBLGNT、逐詞形態與詞典、Thompson、NET 註 16、67、NABRE、徒 2、路 23、賽 35、申 18、利 23、創 12、22。The Met 371743 及 CC0、實圖。",
+          "edited": true,
+          "id": 11158,
+          "book": "使徒行傳",
+          "range": "3",
+          "passage": "使徒行傳 3",
+          "revision": 2,
+          "fingerprint": "e1ef1985e27220983a4d9b2e8b057ad0a08d97c41940de27ea0de9ef3d22c097",
+          "minutes": 32,
+          "chars": 266,
+          "comparison": [
+            "3:6",
+            "3:16"
+          ],
+          "fields": [
+            "revision",
+            "sections",
+            "study",
+            "studyNotes",
+            "devotion",
+            "sources"
+          ],
+          "open": [
+            "5 補網址末斜線，7 改用同版 Bible Gateway 核。"
+          ],
+          "acceptedBuild": "71c1b50ac50db141",
+          "screenChars": [
+            3371,
+            4776
+          ],
+          "alternatives": {
+            "5": "https://www.thegospelcoalition.org/commentary/acts/",
+            "7": "https://www.biblegateway.com/passage/?search=Acts+3&version=NABRE"
+          }
+        },
+        {
+          "day": 1159,
+          "focus": "議會查問這人靠誰痊癒。彼得連自己也算進需要這位救主的我們。",
+          "reading": "先看誰站着，聽兩邊說不能，再讀信徒引詩 2 的禱告和復活見證前後的分配。",
+          "observation": "9 節一人的得醫治與 12 節我們得救用了同一個動詞。16、20 節兩個否定，第二句又加 μή。33 節能力、恩典都有大字。",
+          "meditation": "用一家人看到報名費的難處連到按各人所需分配，排除揣度婉拒邀請的人隱情。",
+          "example": "一家人合計報名費，才看見給家計的壓力",
+          "response": "為聚會費用設立私下申請減免或捐助的途徑",
+          "religion": "撒都該人的復活爭議見路 20，守殿官有警衛職責。議會的估量不足裁定二人識字程度。十九世紀金門相片只作對照。",
+          "voice": "我們。顧及家境的私隱。",
+          "relation": "詩 118 的拯救、匠人與石頭，詩 2 君王與耶路撒冷聚集的人，申 15:4–5 與 11 照應缺乏者。巴拿巴在徒 5 前先出場。",
+          "debate": "五千為約數，毋須加作當晚歸信人數。神的定旨不等於稱許暴行。田地與價銀可自主。",
+          "sourcesChecked": "原註 1–27。三譯、SBLGNT、逐詞、詞典、Thompson、NET 註 36、NABRE。徒 1–3、5、路 20、23、詩 118、2、申 15。The Met 286917、CC0 與實圖。",
+          "edited": true,
+          "id": 11159,
+          "book": "使徒行傳",
+          "range": "4",
+          "passage": "使徒行傳 4",
+          "revision": 2,
+          "fingerprint": "8d67dfe8037cfe255406b4f01461f81191106d12c743bed9a4eeac5f09981aee",
+          "minutes": 34,
+          "chars": 283,
+          "comparison": [
+            "4:2",
+            "4:12"
+          ],
+          "fields": [
+            "revision",
+            "sections",
+            "studyNotes",
+            "devotion",
+            "sources"
+          ],
+          "open": [
+            "5 補網址末斜線，7 以同版 Bible Gateway 核。"
+          ],
+          "acceptedBuild": "71c1b50ac50db141",
+          "screenChars": [
+            3759,
+            5157
+          ],
+          "alternatives": {
+            "5": "https://www.thegospelcoalition.org/commentary/acts/",
+            "7": "https://www.biblegateway.com/passage/?search=Acts+4&version=NABRE"
+          }
+        },
+        {
+          "day": 1160,
+          "focus": "賣地的價款由誰支配，見證人聽誰的話。兩番問答讓人分辨向神誠實與順服的具體處境。",
+          "reading": "彼得問丈夫田和錢屬誰，問妻子實際賣價。使者、警衛、報信的人、議會輪流說到站立的人。",
+          "observation": "5:8 告訴我是對一個人說，賣了卻指兩個人。20、23、25、27 節同一動詞，最後是叫人站。28 節 SBL 正文沒有反問的 οὐ。",
+          "meditation": "昨日從參加者看費用壓力，今日因彼得說田、價銀可自主，想到填當值表可以說清能付出的時間。重點在誠實，沒有為出力多少定額。",
+          "example": "當值表上只填能夠到場的一晚",
+          "response": "及早把能履行的部分告訴負責人",
+          "religion": "影子是眾人的期望，畫名屬後世解讀。兩人猝死不作判罪工具。禁令直接抵觸使者吩咐，勿擴作宗教領袖的命令有絕對權柄。",
+          "voice": "我們。讓人坦白說出家計與能力。",
+          "relation": "書 7 七十士本與私留同詞，亞干所取是當滅之物，田價性質不同。路 24 悔改、赦罪與見證延到徒 5:31–32。",
+          "debate": "約瑟夫《猶太古史》卷十八、二十可辨杜達在法杜斯任內及猶大起事回述。與徒 5 次序有別，另有同名者屬假說。",
+          "sourcesChecked": "原註 1–35。三譯、SBLGNT、逐詞、Thayer、Cambridge、NABRE、Bible.org、NET 註 71、路 2 註 5、Guzik。徒 3、4、路 24、書 7 和修與 Swete、約瑟夫兩卷。The Met 337483、CC0 與實圖。",
+          "edited": true,
+          "id": 11160,
+          "book": "使徒行傳",
+          "range": "5",
+          "passage": "使徒行傳 5",
+          "revision": 2,
+          "fingerprint": "ee892991d9dd700cedf9d1395bac677cacf7a37fe09917133ea671accf04fe67",
+          "minutes": 31,
+          "chars": 267,
+          "comparison": [
+            "5:4",
+            "5:28"
+          ],
+          "fields": [
+            "revision",
+            "sections",
+            "compareGroups",
+            "devotion",
+            "sources"
+          ],
+          "open": [
+            "6 以同版 Bible Gateway 核，7 補網址末斜線。"
+          ],
+          "acceptedBuild": "71c1b50ac50db141",
+          "screenChars": [
+            3777,
+            5575
+          ],
+          "alternatives": {
+            "6": "https://www.biblegateway.com/passage/?search=Acts+5&version=NABRE",
+            "7": "https://bible.org/seriespage/acts-5/"
+          }
+        },
+        {
+          "day": 1161,
+          "focus": "在兩次門徒增多之間，看忽略怎樣被聽見。獲得好見證的司提反要面對假見證。",
+          "reading": "重返 1073 的七人與寡婦，這回讀過第 7 節，將選人的條件與 8–15 節議會中的司提反對照。",
+          "observation": "日常與話語的服事同詞同形。6、13 節同有讓人站出的動作。3 節要求智慧和聖靈，10 節對手抵擋不住的正是智慧和聖靈。",
+          "meditation": "送餐有記錄，長者卻可能還在等待。把回應怨言的第一步放在實際收到了沒有。",
+          "example": "門鈴失靈，送飯和等飯的人彼此錯過",
+          "response": "確認一次送交是否實際到達，先補上遺漏，再和同伴改善做法",
+          "religion": "第三年 1073 七人與希臘話。希臘名字不足斷母語和出生地，不能混同兩群猶太門徒與外邦人，也不能歸咎言語不通。重看家書轉問收件者。",
+          "voice": "我們。先聽受忽略的人，不替任何人斷定內心。",
+          "relation": "申 24 遺忘的一捆，出 18 與申 1 分擔審判，出 34 摩西的臉。徒 21:8 三譯補出執事，原文七人之一。",
+          "debate": "職責不等於已有職銜。管理飯食可含會計，沒有日常操作紀錄。會堂列舉有不同分法，控告出自假見證。",
+          "sourcesChecked": "原註 1–29。三譯、SBLGNT 徒 6、21、Thayer、逐詞、Thompson、NET、NABRE、Lumby。徒 4、5、申 24、1、出 18、34。The Met 251788、CC0、實圖並比對 1073。",
+          "edited": true,
+          "id": 11161,
+          "book": "使徒行傳",
+          "range": "6",
+          "passage": "使徒行傳 6",
+          "revision": 2,
+          "fingerprint": "f3dd59d5d2a5a10d5e2db68b743b6ebe7e8272b4dc3326db44794466c76999e5",
+          "minutes": 28,
+          "chars": 256,
+          "comparison": [
+            "6:1",
+            "6:3"
+          ],
+          "fields": [
+            "revision",
+            "sections",
+            "compareGroups",
+            "devotion",
+            "sources",
+            "image"
+          ],
+          "open": [
+            "5 補網址末斜線。"
+          ],
+          "acceptedBuild": "71c1b50ac50db141",
+          "screenChars": [
+            3261,
+            4748
+          ],
+          "alternatives": {
+            "5": "https://www.thegospelcoalition.org/commentary/acts/"
+          }
+        },
+        {
+          "day": 1162,
+          "focus": "離開故土的亞伯拉罕與遠在埃及的約瑟都經歷神的同在。被賣的弟兄後來接來全家。",
+          "reading": "從議會的質問聽到米甸。先讀約瑟怎樣相認，再辨摩西以為弟兄會明白甚麼。",
+          "observation": "10、11 節苦難同詞，10、27 節委任同形。第 25 節有摩西的期待和講者的更正，29 節又有寄居一詞。",
+          "meditation": "晚輩問到親人，從慣說他走了，到向神說清自己做過甚麼。沒有要求公開他人的私事。",
+          "example": "晚輩問起久未回家的親人",
+          "response": "禱告中認回自己的責任，尊重別人的私隱和距離",
+          "religion": "司提反以共同的祖宗作答。穀倉模型容人看量糧與記帳，不為約瑟定年。",
+          "voice": "我們。不要求受傷者和解或交代。",
+          "relation": "徒 6 指控引出講詞，創 11、12、15、17、出 3 與講詞的地方。重讀詩 105 與創 37、45。明日 35 節再有誰立你。",
+          "debate": "70 與 75 有古譯差別，並非一切七十士譯本章節都寫 75。麥比拉與示劍、他拉年數、400 與 430 各按原段交代，不添購地交易。",
+          "sourcesChecked": "原註 1–42。三譯、SBLGNT、Thompson、NET、NABRE、Lumby、Thayer、逐詞。創 11、12、15、17、23、33、37、41、45、46、49、50，出 1–3、12，書 24、詩 105、申 2 及 Swete 五處。The Met 545281、CC0、實圖。",
+          "edited": true,
+          "id": 11162,
+          "book": "使徒行傳",
+          "range": "7:1–29",
+          "passage": "使徒行傳 7:1–29",
+          "revision": 2,
+          "fingerprint": "07d6a0048a4247b52593f355f4a340e18032bbc3bb6864fec905fcda874f4f0f",
+          "minutes": 34,
+          "chars": 262,
+          "comparison": [
+            "7:13",
+            "7:25"
+          ],
+          "fields": [
+            "revision",
+            "sections",
+            "compareGroups",
+            "studyNotes",
+            "devotion",
+            "sources"
+          ],
+          "open": [
+            "5 補網址末斜線，7 以同版 Bible Gateway 核。"
+          ],
+          "acceptedBuild": "71c1b50ac50db141",
+          "screenChars": [
+            3402,
+            5478
+          ],
+          "alternatives": {
+            "5": "https://www.thegospelcoalition.org/commentary/acts/",
+            "7": "https://www.biblegateway.com/passage/?search=Acts+7&version=NABRE"
+          }
+        },
+        {
+          "day": 1163,
+          "focus": "司提反說到人硬心摀耳，卻仍為向他擲石的人呼求。從地上的人手，望見天上站在神右邊的耶穌。",
+          "reading": "順着議會的控告重看摩西、會幕和所羅門，再聽 57、60 節兩次大喊。",
+          "observation": "27、39 節推開，39、42 節轉向，43、44 節同詞指兩種形像。50 節以反問收住引文，52 節另有關於先知的反問。",
+          "meditation": "被傷害的人自己開口代求，旁觀者先檢視自己有否加入圍攻。",
+          "example": "在同聲指責中聽不到那人想說甚麼",
+          "response": "聽兩次喊聲，為受圍攻的人禱告，按安全情況陪他離開求助",
+          "religion": "天使傳律法有第二聖殿時期傳統。營外石刑及證人先動手須分案件。四世紀長衣不是復原外衣的證物。",
+          "voice": "我們。絕不催受害者寬恕，也不向後代猶太人追討。",
+          "relation": "第三年 810 司提反引賽 66，995 誰的手。代下 6 與王上 8 是所羅門禱告，徒 7:49–50 明引賽 66:1–2，希臘古譯造物的直述改反問，止於神的手。賽 66:2 下半說困苦、痛悔、因話戰兢的人，20 節仍有奉到殿中的供物。",
+          "debate": "摩 5 大馬士革改巴比倫，南國說屬 Thompson 解讀。46 節雅各的神與家各有抄本。耶穌站立原因未明，路 23:34 異文不影響徒 7:60。",
+          "sourcesChecked": "原註 1–45。三譯、SBLGNT、逐詞與詞典、Thompson、NET 註 146、163、170、NABRE。出 3、20、25、32、40、利 24、申 10、17、18、詩 31、132、王上 8、代下 6、耶 6、摩 5、賽 66、路 22–23、來 2、徒 3、6、22。希臘古譯四處。The Met 444377、CC0、實圖，回讀 810、995。",
+          "edited": true,
+          "id": 11163,
+          "book": "使徒行傳",
+          "range": "7:30–60",
+          "passage": "使徒行傳 7:30–60",
+          "revision": 2,
+          "fingerprint": "8e4345f1cf36014fcaa90cdbb2af2f493b787a3a59dde6866a93aa84122edda8",
+          "minutes": 36,
+          "chars": 260,
+          "comparison": [
+            "7:46",
+            "7:60"
+          ],
+          "fields": [
+            "revision",
+            "studyNotes",
+            "parallel",
+            "action",
+            "sources"
+          ],
+          "open": [
+            "5 補網址末斜線，7 以同版 Bible Gateway 核。"
+          ],
+          "acceptedBuild": "71c1b50ac50db141",
+          "screenChars": [
+            3459,
+            5959
+          ],
+          "alternatives": {
+            "5": "https://www.thegospelcoalition.org/commentary/acts/",
+            "7": "https://www.biblegateway.com/passage/?search=Acts+7&version=NABRE"
+          }
+        },
+        {
+          "day": 1164,
+          "focus": "使徒祈求別人領受聖靈，西門卻求取得按手的權柄，彼得把他帶回賜恩的神面前。",
+          "reading": "逐一聽誰求誰、所求的是甚麼，對照從分散出去傳道到回程也在傳道。",
+          "observation": "6、10、11 節留心同形，主語所注視的對象改變。22 節你求，24 節你們為我求，西門的回話沒有提起赦免心中意念。",
+          "meditation": "將工作疏漏、評核的憂慮與希望同事替自己承擔分開看。",
+          "example": "工作交得倉促，等候會議時擔心評核",
+          "response": "重讀代禱事項，親自把擔心的後果和起過的念頭分開向主說",
+          "religion": "不可稱迫害為善。西門求買的是按手使別人領受的權柄。古幣幣種與面額不代入經文。另對讀館方兩面記載與本站實圖。文章只示亞歷山大的側像，交代實物的角，沒有使用背面雅典娜的圖或談神話信仰。",
+          "voice": "我們。容許人帶着對後果的恐懼禱告。",
+          "relation": "徒 1 的路線、6 的腓利和 7 的掃羅，路 9 約翰求降火與今為撒瑪利亞人禱告。五旬節與哥尼流家次序有別。",
+          "debate": "聖靈何以等到使徒來才賜下，經文未明。既記西門相信，又記彼得警告，不補信仰結局。",
+          "sourcesChecked": "原註 1–29。三譯、SBLGNT、逐詞、Thayer、NET 註 12、42、NABRE、Larkin 三段、Guzik。徒 1、2、6、7、10、21 與路 9。The Met 247148、CC0、實圖。",
+          "edited": true,
+          "id": 11164,
+          "book": "使徒行傳",
+          "range": "8:1–25",
+          "passage": "使徒行傳 8:1–25",
+          "revision": 2,
+          "fingerprint": "1e68e656b7185f719d9306d1621e8314bb4be26b62e59dd0abf75d793a0e6ef1",
+          "minutes": 27,
+          "chars": 272,
+          "comparison": [
+            "8:19",
+            "8:21"
+          ],
+          "fields": [
+            "revision",
+            "sources",
+            "words",
+            "compareNote",
+            "study",
+            "studyNotes",
+            "action"
+          ],
+          "open": [
+            "2、18–24 以同版全名網址，7 以同版 Bible Gateway 核。"
+          ],
+          "acceptedBuild": "71c1b50ac50db141",
+          "screenChars": [
+            3297,
+            4799
+          ],
+          "alternatives": {
+            "2": "https://www.bible.com/zh-TW/bible/2625/ACT.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "7": "https://www.biblegateway.com/passage/?search=Acts+8&version=NABRE",
+            "18": "https://www.bible.com/zh-TW/bible/2625/ACT.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "19": "https://www.bible.com/zh-TW/bible/2625/ACT.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "20": "https://www.bible.com/ja/bible/2625/ACT.7.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "21": "https://www.bible.com/zh-TW/bible/2625/LUK.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "22": "https://www.bible.com/zh-TW/bible/2625/ACT.10.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "23": "https://www.bible.com/ja/bible/2625/ACT.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "24": "https://www.bible.com/ja/bible/2625/ACT.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          }
+        },
+        {
+          "day": 1165,
+          "focus": "僕人不開口，腓利從讀到的那一段開口講耶穌。太監由問他指誰到問甚麼攔阻我。",
+          "reading": "聽見念書，受邀同坐，兩人下到水裏。回到路上，太監歡喜而行，腓利繼續傳福音。",
+          "observation": "γινώσκεις 與 ἀναγινώσκεις 的聲音接近。32、35 節開口同根，33 節兩次被奪，36 節提問中的我和甚麼。",
+          "meditation": "一起查考時保留讓人停下來的那個問題，從所念的一句認識主。",
+          "example": "查經桌上資料越來越多，問題卻被遺忘",
+          "response": "出聲讀 32–35 節，說出從沉默僕人認識到耶穌的甚麼",
+          "religion": "甘大基較可能是稱號，背景為埃及以南古代麥羅埃地區。太監是否已入教及在殿中待遇未明，申 23、賽 56 只供對讀。",
+          "voice": "我們。留位置給尚未明白的人和他的問題。",
+          "relation": "第三年 856 腓利講以賽亞，976 腓利開口。耶 11 先知不知陰謀，後求伸冤。徒 8 明引賽 53 希臘文，受屈時公道被奪，引至生命從地上被奪，停在因百姓罪過下句之前。腓利開口傳耶穌，未詳述講章。",
+          "debate": "向南與正午，受洗認信問答在三譯本正文、旁註的位置不同。路 23 呼應審訊不是腓利講章逐句復原。",
+          "sourcesChecked": "原註 1–28，加 29 耶 11:18–20。三譯、SBLGNT、逐詞、Thayer、NET 註 56、63–66、86、89、NABRE、Larkin 三段。WLC 與 Swete 賽 53、賽 56、申 23、路 23–24。The Met 240076、CC0、實圖及 856、976。",
+          "additionalSources": [
+            [
+              "和合本修訂版・神版｜耶 11:18–20，先知得知陰謀後的禱告",
+              "https://www.bible.com/ja/bible/2625/JER.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+              "經文對讀"
+            ]
+          ],
+          "edited": true,
+          "id": 11165,
+          "book": "使徒行傳",
+          "range": "8:26–40",
+          "passage": "使徒行傳 8:26–40",
+          "revision": 2,
+          "fingerprint": "48c990ecb3ac8be3381f823aefa91cdf16f74ec4e755d4387b58289810ec54b2",
+          "minutes": 24,
+          "chars": 257,
+          "comparison": [
+            "8:33",
+            "8:35"
+          ],
+          "fields": [
+            "revision",
+            "sources",
+            "sections",
+            "study",
+            "parallel"
+          ],
+          "open": [
+            "2、18、21–24 以同版全名網址，7 以同版 Bible Gateway 核。"
+          ],
+          "acceptedBuild": "71c1b50ac50db141",
+          "screenChars": [
+            3327,
+            4946
+          ],
+          "alternatives": {
+            "2": "https://www.bible.com/zh-TW/bible/2625/ACT.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "7": "https://www.biblegateway.com/passage/?search=Acts+8&version=NABRE",
+            "18": "https://www.bible.com/ja/bible/2625/ISA.53.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "21": "https://www.bible.com/ja/bible/2625/ISA.56.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "22": "https://www.bible.com/zh-TW/bible/2625/DEU.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "23": "https://www.bible.com/zh-TW/bible/2625/LUK.23.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "24": "https://www.bible.com/ja/bible/2625/LUK.24.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          }
+        }
+      ],
+      "translationGroups": 20,
+      "phraseChecks": 60,
+      "sourceCount": 316,
+      "checks": "徒 3–5 及司提反講詞較長。第 1162 日估時 34 分鐘，第 1163 日 36 分鐘。先聽誰拒絕了誰、誰摀耳，安葬地點、古譯數目和先知書長段對讀可另展開。第 1159 日報名費之後改用當值表談誠實。第 1161 日刪去虛構的心聲，第 1162 日改從晚輩問起久未回家的親人說起，避開第 1155 日舊照片。第 1163 日留意旁觀者怎樣保護受圍攻的人。註釋按實讀改同版 Bible Gateway 的 NABRE 或補原頁末斜線。",
+      "transition": "從第 1155 日父的應許，跟着聽眾由各自的鄉談聽到同一位復活的主。一天加添約三千人，到了第六章，增多的門徒要面對分配中被遺忘的人。重讀第 1073 日七人名單與家書，繼續看誰站在議會前。再從司提反講述離鄉的人，轉到四散的見證人，回接第 1095 日的撒瑪利亞村莊。",
+      "technology": "第 274 號如火的舌頭用 11156。γλῶσσαι 到 γλώσσαις，再讀 11 節 ταῖς ἡμετέραις γλώσσαις。第 275 號同心旅伴要讀 11154–11160 七篇。知識比較徒 1:14 和 4:24，ὁμοθυμαδόν 說同心，ἦραν 複數、φωνήν 單數，未規定齊聲誦讀。第 276 號展開的一段經文用 11165。περιοχή 所指為所讀的一段，以色列博物館展覽資料第 2 頁說大以賽亞卷有 54 欄。三件均查三譯、原文、圖說、CC0 及實圖。杜勒的鴿子、范・萊登畫大衛、十八世紀的以斯帖卷分辨圖像與經文，The Met 19.73.205、33.56.17、2025.335a, b。解鎖、缺一及離線重開分測。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 316,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 316,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 316,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 316,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium320Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 316,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium390Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 316,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit320Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 316,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit390Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 316,
+          "imageCount": 10,
+          "closedBibliography": 10
+        }
+      },
+      "offline": {
+        "version": "71c1b50ac50db141",
+        "start": 1156,
+        "end": 1165,
+        "days": [
+          [
+            1156,
+            11156,
+            600
+          ],
+          [
+            1157,
+            11157,
+            600
+          ],
+          [
+            1158,
+            11158,
+            1536
+          ],
+          [
+            1159,
+            11159,
+            430
+          ],
+          [
+            1160,
+            11160,
+            418
+          ],
+          [
+            1161,
+            11161,
+            466
+          ],
+          [
+            1162,
+            11162,
+            600
+          ],
+          [
+            1163,
+            11163,
+            357
+          ],
+          [
+            1164,
+            11164,
+            600
+          ],
+          [
+            1165,
+            11165,
+            600
+          ]
+        ],
+        "rewards": [
+          [
+            274,
+            "如火的舌頭",
+            "tongueflame",
+            "acts-pentecost.jpg",
+            [
+              11156
+            ]
+          ],
+          [
+            275,
+            "同心旅伴",
+            "prayerpaws",
+            "acts-david-praying.jpg",
+            [
+              11154,
+              11155,
+              11156,
+              11157,
+              11158,
+              11159,
+              11160
+            ]
+          ],
+          [
+            276,
+            "展開的一段經文",
+            "columnroll",
+            "acts-esther-roll.jpg",
+            [
+              11165
+            ]
+          ]
+        ],
+        "packs": [
+          52
+        ]
+      },
+      "tests": 71,
       "commit": null
     }
   ],
@@ -77736,8 +78415,8 @@
     "baseline": "e0d4156a003f229220a4438a50df6ad565e4af26",
     "main": "4227392c328c5f7276e013ee955c8bcabe751ed2",
     "date": "2027-01-02",
-    "days": 60,
-    "batches": 6,
+    "days": 70,
+    "batches": 7,
     "acceptance": {
       "fullTextComplete": false,
       "editorialComplete": false,
@@ -77898,12 +78577,22 @@
       {
         "day": 1163,
         "id": 11163,
-        "task": "司提反引賽 66"
+        "task": "司提反引賽 66",
+        "result": "第 810 日代下 6 與王上 8 所羅門禱告，天也容納不下神。徒 7:49–50 直接引賽 66:1–2，雖提所羅門，仍要分清引文來源。",
+        "resolvedIn": [
+          1156,
+          1165
+        ]
       },
       {
         "day": 1156,
         "id": 11156,
-        "task": "約珥明引和不同鄉談"
+        "task": "約珥明引和不同鄉談",
+        "result": "彼得指名約珥。珥 2:28 的以後在徒 2:17 是末後的日子。第 6、8、11 節由聽眾說自己辨認出鄉談。",
+        "resolvedIn": [
+          1156,
+          1165
+        ]
       },
       {
         "day": 1096,
@@ -78003,7 +78692,12 @@
       {
         "day": 1165,
         "id": 11165,
-        "task": "腓利講以賽亞"
+        "task": "腓利講以賽亞",
+        "result": "第 856 日耶 11 受害的耶利米把自己比作羊，求神伸冤。徒 8 讀的是賽 53:7–8。經文未逐句交代腓利如何講解。",
+        "resolvedIn": [
+          1156,
+          1165
+        ]
       },
       {
         "day": 1202,
@@ -78093,7 +78787,12 @@
       {
         "day": 1156,
         "id": 11156,
-        "task": "以攔與聽見"
+        "task": "以攔與聽見",
+        "result": "耶 49 給以攔的話有趕散也有回轉。徒 2:9 只把以攔人列為在場聽見的人，這不是耶利米引文。",
+        "resolvedIn": [
+          1156,
+          1165
+        ]
       },
       {
         "day": 1271,
@@ -78423,7 +79122,12 @@
       {
         "day": 1165,
         "id": 11165,
-        "task": "腓利開口"
+        "task": "腓利開口",
+        "result": "第 976 日賽 53 與徒 8:32–35 比讀。希臘文引至生命從地上被奪，下一句因百姓罪過被帶到死裏未引。僕人不開口，腓利開口，從這段經文傳耶穌。",
+        "resolvedIn": [
+          1156,
+          1165
+        ]
       },
       {
         "day": 1177,
@@ -78488,7 +79192,12 @@
       {
         "day": 1163,
         "id": 11163,
-        "task": "誰的手"
+        "task": "誰的手",
+        "result": "第 995 日賽 66:2 希臘古譯直述，徒 7:50 轉成反問，止於神的手。對看 41、44、48 節與賽 66:2 下半、20 節，沒有把會幕和供物一概當作偶像。",
+        "resolvedIn": [
+          1156,
+          1165
+        ]
       },
       {
         "day": 1227,
@@ -78593,7 +79302,12 @@
       {
         "day": 1157,
         "id": 11157,
-        "task": "起誓及詩 16"
+        "task": "起誓及詩 16",
+        "result": "第 1038 日詩 132:11 是神向大衛起誓。撒下 7 提後裔與王位，詩 16 的死亡與朽壞、詩 110 的右邊在彼得講詞中分別用於復活與高舉。",
+        "resolvedIn": [
+          1156,
+          1165
+        ]
       },
       {
         "day": 1239,
@@ -78608,12 +79322,22 @@
       {
         "day": 1156,
         "id": 11156,
-        "task": "默示、僕婢和求告"
+        "task": "默示、僕婢和求告",
+        "result": "與約珥的希伯來文和古希臘譯本對讀，徒 2:18 多一句說預言。引文在 21 節停於求告主名。未列當日逐位發言者的身分。",
+        "resolvedIn": [
+          1156,
+          1165
+        ]
       },
       {
         "day": 1157,
         "id": 11157,
-        "task": "澆灌與神所召"
+        "task": "澆灌與神所召",
+        "result": "珥 2 的澆灌與徒 2:33 耶穌從父領受後澆灌相連。第 39 節呼應珥 2:32 下半神所召的人，也讓讀者看到和修旁註的另一讀法。",
+        "resolvedIn": [
+          1156,
+          1165
+        ]
       },
       {
         "day": 1232,
@@ -78648,7 +79372,12 @@
       {
         "day": 1161,
         "id": 11161,
-        "task": "七人與希臘話"
+        "task": "七人與希臘話",
+        "result": "第 1073 日讀希臘文家書與徒 6:1–7。七人有希臘名字，不能由此推斷全部出身。重讀教導與供給兩種服事，再到第 8–15 節看司提反怎樣說話。",
+        "resolvedIn": [
+          1156,
+          1165
+        ]
       },
       {
         "day": 1255,
@@ -78741,15 +79470,15 @@
     "fullTextRead": [
       [
         1096,
-        1155
+        1165
       ]
     ],
     "pending": [
       [
-        1156,
+        1166,
         1460
       ]
     ],
-    "version": "15deafd0f855b549"
+    "version": "71c1b50ac50db141"
   }
 }
