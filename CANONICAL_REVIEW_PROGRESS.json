@@ -35,7 +35,7 @@
     ],
     [
       1096,
-      1165
+      1175
     ]
   ],
   "revised": [
@@ -53,25 +53,25 @@
     ],
     [
       1096,
-      1165
+      1175
     ]
   ],
   "pendingFullText": [
     [
-      1166,
+      1176,
       1460
     ]
   ],
   "next": {
-    "day": 1166,
-    "id": 11166,
-    "book": "使徒行傳",
+    "day": 1176,
+    "id": 11177,
+    "book": "加拉太書",
     "kind": "經文",
-    "name": "使徒行傳 9"
+    "name": "加拉太書 4:1–20"
   },
   "queue": [
     [
-      1166,
+      1176,
       1460
     ]
   ],
@@ -49090,6 +49090,650 @@
         ]
       },
       "tests": 71,
+      "commit": "045c5ed9dcb99e85b8a73e2240175e65f0f883a7"
+    },
+    {
+      "range": [
+        1166,
+        1175
+      ],
+      "date": "2027-01-02",
+      "theme": "從彼得進屋到磯法退席",
+      "base": "045c5ed9dcb99e85b8a73e2240175e65f0f883a7",
+      "build": "c52b7926a2fdf05e",
+      "entries": [
+        {
+          "day": 1166,
+          "focus": "原要把門徒捆走的人，靠人領進城，又由巴拿巴領去見使徒。耶穌把迫害門徒看作迫害自己。",
+          "reading": "跟隨帶領和扶起的動作，留心主呼召一位門徒去找掃羅，又在約帕看見一位女門徒。",
+          "observation": "14–16 節先捆綁求告主名者，再帶着主名出發，終要為這名受苦。亞拿尼亞說聽來的事，巴拿巴說後來的事。",
+          "meditation": "寡婦讓人看見多加留下的衣服，容許喪親者決定何時願意拿出所愛之人的舊物。",
+          "example": "翻起磨薄的袖口看見熟悉的針線",
+          "response": "拿一件日用品，為預備修補它的人感恩",
+          "religion": "大馬士革會堂書信、約帕海港與皮革匠。七世紀上衣殘片不可斷為當地服飾。呼召亞拿尼亞不是命受害人冒險接近加害者。",
+          "voice": "我們。不替每個哀傷家庭應許今世復生。",
+          "relation": "核 1172 加 1。保羅說福音來源、去阿拉伯又回大馬士革、過了三年見磯法，也見雅各。路加寫好些日子，重在門徒接待。徒 13:9 又名保羅，1304、1309 回讀徒 22、26。",
+          "debate": "同行者聽見或聽懂，兩處有張力，NET 徒 22 註 35 列語義可能。9:12 異象異文與 26 的刺棒分開。",
+          "sourcesChecked": "原註 1–29。三譯、SBLGNT 徒 9、22、逐詞、Thayer、Larkin 五段、NET 9 註 16、26，22 註 35、NABRE。徒 6、8、13、22、26、王上 17、加 1:11–20。The Met 444336、CC0、實圖及 1172。",
+          "edited": true,
+          "id": 11166,
+          "book": "使徒行傳",
+          "range": "9",
+          "passage": "使徒行傳 9",
+          "revision": 2,
+          "fingerprint": "2a1bbffa7a73652c14af11aad8a7c9dbb596aa2e37da9b0edda3901b67be8f7d",
+          "minutes": 32,
+          "chars": 272,
+          "comparison": [
+            "9:4",
+            "9:15"
+          ],
+          "fields": [
+            "revision",
+            "sources",
+            "sections",
+            "compareNote"
+          ],
+          "open": [
+            "1、2、15–18、21–23 以同版替代網址核。"
+          ],
+          "acceptedBuild": "c52b7926a2fdf05e",
+          "screenChars": [
+            3635,
+            5165
+          ],
+          "alternatives": {
+            "1": "https://www.bible.com/ja/bible/312/ACT.9.CSBT",
+            "2": "https://www.bible.com/zh-TW/bible/2625/ACT.9.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "15": "https://www.bible.com/zh-TW/bible/2625/ACT.8.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "16": "https://www.bible.com/zh-TW/bible/2625/ACT.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "17": "https://www.bible.com/ja/bible/2625/ACT.22.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "18": "https://www.bible.com/ja/bible/2625/ACT.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "21": "https://www.bible.com/zh-TW/bible/2625/1KI.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "22": "https://www.bible.com/ja/bible/2625/GAL.1.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "23": "https://www.bible.com/zh-TW/bible/2625/ACT.6.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          }
+        },
+        {
+          "day": 1167,
+          "focus": "在皮革匠家作客的西門，自己也接待叩門的三個人。聖靈說是我差他們來的。",
+          "reading": "從凱撒利亞到約帕，核對兩次異象、兩位西門和兩個不同地點的時間。",
+          "observation": "8、20 節差派同詞不同主語。6、18 節現在式說作客，23 節不定過去主動式說接待。彼得還未解釋異象已招待來人。",
+          "meditation": "由彼得下樓問話、聆聽到讓來客住宿，回想自己還在學習時已能陪另一個人走一小段路。",
+          "example": "初到社區中心上課，也可以領人找到課室",
+          "response": "主動問找路的人是否需要幫忙，可以一同去問",
+          "religion": "凱撒利亞的行政地位、意大利營、利 11 食物分別與詩 141 禱告如香各按經文。沒有補說彼得吃了甚麼。",
+          "voice": "我們。在陌生地方也能接待人。",
+          "relation": "多加的賙濟與哥尼流的賙濟。第 23 節止於起行，下一日由彼得講明所學到的事。",
+          "debate": "11 節中文標準譯本正文寫捆住，和修放旁註，新譯本寫綁着。19 節 SBL 缺數詞，逐詞另列三，7 節可確知同行三人。",
+          "sourcesChecked": "原註 1–27。三譯、SBLGNT、Bible Hub 希臘各版與逐詞、Thayer、Cambridge、NABRE、NET、Bible.org。徒 9、利 11、詩 141。The Met 244238、CC0、實圖。",
+          "edited": true,
+          "id": 11167,
+          "book": "使徒行傳",
+          "range": "10:1–23",
+          "passage": "使徒行傳 10:1–23",
+          "revision": 2,
+          "fingerprint": "4fa02f3a37043384d7c49463dbcfa09fee32db7bb2e0c587a073edccbf625609",
+          "minutes": 24,
+          "chars": 271,
+          "comparison": [
+            "10:15",
+            "10:20"
+          ],
+          "fields": [
+            "revision",
+            "words",
+            "studyNotes",
+            "devotion",
+            "sources"
+          ],
+          "open": [
+            "8 補網址末斜線。"
+          ],
+          "acceptedBuild": "c52b7926a2fdf05e",
+          "screenChars": [
+            3037,
+            4755
+          ],
+          "alternatives": {
+            "8": "https://bible.org/seriespage/acts-10/"
+          }
+        },
+        {
+          "day": 1168,
+          "focus": "在外邦人的家裏，彼得說出自己對神不偏待人的領會。他還在講，來聽道的人已經開口稱頌神。",
+          "reading": "留意兩邊換作聽眾。第 33 節邀請聽完，到 44 節講話尚未結束，最後又有一份邀請。",
+          "observation": "26、28 節都說到人，33 節我們都與一切話同詞不同形，43、47 節赦罪與聖靈都說領受。46 節彼得回答一件剛聽見的事。",
+          "meditation": "讓探訪中原先預留的節目可以挪動，給主人挑選自己喜歡的詩歌。",
+          "example": "帶詩歌紙到別人家裏，請主人挑歌一起唱",
+          "response": "讓對方自選願意分享的感恩事，回家也為這件事感恩",
+          "religion": "親近外族人的顧忌，不當作律法明文禁止一切往來。不按族群決定蒙悅納，也不略過 43 節信靠主名得赦免。",
+          "voice": "我們。上門探望也能受邀聆聽。",
+          "relation": "申 10 不看情面及愛護寄居者，路 24 復活後在門徒面前吃魚。徒 8 撒瑪利亞人受洗次序、太監的攔阻之問在此換了說話的人。",
+          "debate": "聖靈先降才吩咐受洗。48 節被動不定詞沒有指定施洗者，圖名和鴿子出於畫家詮釋。",
+          "sourcesChecked": "原註 1–28。三譯、SBLGNT、逐詞、Thayer、Cambridge、NABRE、NET 註 72–76、132–135、Bible.org。申 10、路 24、徒 8。The Met 338202、CC0 與實圖。",
+          "edited": true,
+          "id": 11168,
+          "book": "使徒行傳",
+          "range": "10:24–48",
+          "passage": "使徒行傳 10:24–48",
+          "revision": 2,
+          "fingerprint": "fe49ec8f61b6e8acdbda3d6a4a69a0b6d56c8bb3b0577dfd00bcf205b6f2e524",
+          "minutes": 25,
+          "chars": 261,
+          "comparison": [
+            "10:28",
+            "10:47"
+          ],
+          "fields": [
+            "revision",
+            "sections",
+            "words",
+            "action",
+            "sources"
+          ],
+          "open": [
+            "8 補網址末斜線。"
+          ],
+          "acceptedBuild": "c52b7926a2fdf05e",
+          "screenChars": [
+            3240,
+            4767
+          ],
+          "alternatives": {
+            "8": "https://bible.org/seriespage/acts-10/"
+          }
+        },
+        {
+          "day": 1169,
+          "focus": "從質問和外邦人一起吃飯，到為神賜他們生命而稱頌。一章末了，安提阿也為猶太弟兄的生活作打算。",
+          "reading": "比較進入一詞先後指人進屋、食物入口。再由爭論轉向安提阿，分辨兩處手指誰。",
+          "observation": "3 節你進入，8 節從未進過我的口，12 節我們進了家。18 節安靜指停止異議，仍然開口稱頌神。",
+          "meditation": "放下隨便把自己人和別人分開的成見，先聽共同午飯怎樣開始，不假定受排斥的人曾經得罪同桌的人。",
+          "example": "經常一起吃午飯的同事邀了另一組同事同席",
+          "response": "先聽未曾聽見的一方，若有誤會，收回自己的指責",
+          "religion": "克勞第在位年與海倫娜賑災有據，不認作安提阿的送款或帝國同時普遍受災。金幣只供辨年代。",
+          "voice": "我們。既願聽人解釋，也能承認是自己先入為主。",
+          "relation": "徒 10 同吃、攔阻，徒 1–2 聖靈應許及澆灌。巴拿巴帶掃羅到安提阿，又同送賑濟。第 1171、1173 日對讀加 2:1–10，送款行程與徒 15 兩說未決。",
+          "debate": "11、12 節主語數與分詞語態各有異文，20 節 SBL 寫說希臘話者，19 節轉折支持包括外邦人的理解。",
+          "sourcesChecked": "原註 1–36。三譯、SBLGNT、三處異文、逐詞、Thayer、Cambridge、NABRE、NET、Bible.org。徒 1、2、6、8、9、10、約瑟夫《猶太古史》20。The Met 246874、CC0、實圖。對讀 1171、1173 及加 2 和修與 TGC Harmon、Sloat。 37 牛津 CHRE 217983，兩面同銘 TI CLAVD CAESAR AVG P M TR P IIII 和 PACI AVGVSTAE，手杖向蛇的圖像也相合。",
+          "additionalSources": [
+            [
+              "University of Oxford｜Coin Hoards of the Roman Empire 217983，克勞第同銘同圖式金幣，RIC 第二版 27，主後 44 年",
+              "https://chre.ashmus.ox.ac.uk/coin/217983",
+              "錢幣對讀"
+            ]
+          ],
+          "edited": true,
+          "id": 11169,
+          "book": "使徒行傳",
+          "range": "11",
+          "passage": "使徒行傳 11",
+          "revision": 2,
+          "fingerprint": "be24ba55742ef8f6581968bc260d7208bd071b39f543fa3f85b16b1a92ea90ea",
+          "minutes": 28,
+          "chars": 274,
+          "comparison": [
+            "11:11",
+            "11:18"
+          ],
+          "fields": [
+            "revision",
+            "words",
+            "study",
+            "devotion",
+            "image",
+            "sources"
+          ],
+          "open": [
+            "6 以同版 Bible Gateway，8 補網址末斜線。 館標 41–42，CHRE 同型另一枚定 44 年。無從以另一件藏品改訂此幣，只用主後一世紀，1188 圖題同步。"
+          ],
+          "acceptedBuild": "c52b7926a2fdf05e",
+          "screenChars": [
+            3490,
+            5762
+          ],
+          "alternatives": {
+            "6": "https://www.biblegateway.com/passage/?search=Acts+11&version=NABRE",
+            "8": "https://bible.org/seriespage/acts-11/"
+          }
+        },
+        {
+          "day": 1170,
+          "focus": "鐵門自己開，為彼得禱告的人卻要等到開門才相信羅大的話。雅各之死並未因此被遺忘。",
+          "reading": "由兩道門前的動作及兩個聽見聲音的場面，回到彼得說誰救他和希律沒有歸給神的榮耀。",
+          "observation": "14、17 節先是羅大報信，後是大家受託報信。7、23 節使者用了同根擊打的動詞。24 節兩個未完成時留下神的道繼續增長。",
+          "meditation": "同一張代禱表上，有人平安歸來，也有人失去親人。容歡喜與哀哭並存。",
+          "example": "代禱表上一個名字移到感恩欄，另一個名字不知放在哪裏",
+          "response": "為喜樂和傷痛各留一點禱告時間，容許靜默",
+          "religion": "凱撒利亞群眾將王抬為神明的呼聲歸於現場說話的人，第四段補研究說明。約瑟夫銀衣、稱頌與五日腹痛不填回路加記載。不可從疾病倒推審判。彼得的天使是屋裏人推測。",
+          "voice": "我們。禱告沒有按所盼實現，不能歸咎當事人信心。",
+          "relation": "徒 11 送款、徒 12:25 馬可，1181 徒 13 安提阿名單。明日先往加拉太書，承接同席、雅各與送款問題。1181 開篇核有重提。",
+          "debate": "雅各兩人分清，後者較可能是主兄弟。NET 85 文本略取 εἰς，86 仍說從耶路撒冷到安提阿。SBL 在回去後斷句，介詞與斷句應分辨，勿定訪城次數。",
+          "sourcesChecked": "原註 1–27。三譯、SBLGNT、Bible Hub 分列版本和逐詞、Thayer、NET 註 85–87、Lumby、Cole、約瑟夫《猶太古史》19.8.2。徒 11、13、加 1:18–24。The Met 32831、CC0、實圖。另讀 1171、1173 與 1181 銜接段。",
+          "edited": true,
+          "id": 11170,
+          "book": "使徒行傳",
+          "range": "12",
+          "passage": "使徒行傳 12",
+          "revision": 2,
+          "fingerprint": "01b6c32922e4ae94ad0248cb755480c6461cbe5c7bb81b18562b16678e0f40b3",
+          "minutes": 28,
+          "chars": 268,
+          "comparison": [
+            "12:14",
+            "12:25"
+          ],
+          "fields": [
+            "revision",
+            "sources",
+            "religionNote",
+            "religionSection",
+            "sections",
+            "studyNotes",
+            "devotion"
+          ],
+          "open": [
+            "原來源均可檢讀。"
+          ],
+          "acceptedBuild": "c52b7926a2fdf05e",
+          "screenChars": [
+            3742,
+            5086
+          ]
+        },
+        {
+          "day": 1171,
+          "focus": "導論從磯法退席進入福音問題。基督為罪捨己，信的人怎樣稱義，同席為何顯出所信的？",
+          "reading": "以加 2:11–14 四節試讀，18 分鐘標示。保留 1–2、3–4、5–6 三段閱讀地圖和九日安排，兩套地區和年表留在選讀。用原文書題引出眾教會。",
+          "observation": "來人前後誰和誰一起？未完成時配合轉折顯示常態，不推斷餐數。",
+          "meditation": "第一題回到 11–14，第二題從 12 節怕人推進，不依賴徒 11 選讀。",
+          "example": "走廊談得投契，另一班朋友走來時卻急於離開",
+          "response": "關心那次沒有談完的事。和後面同席之爭主題銜接。",
+          "religion": "創 17 割禮包括買回的家僕，先交代立約記號，再問外邦信徒身分。青銅匙同時代，無從推得用餐的情況。",
+          "voice": "我們。收窄「從此」的永久性，補福音的內容，避免以好客概括稱義。",
+          "relation": "讀完全卷和修，核第 1170 徒 12 到書信及 1181 返回徒 13。徒 11 彼得同席、加 2 他退席，徒 13–14 兩座安提阿，徒 16、18 地名不能獨證北部。",
+          "debate": "南部說約 48–49，北部說可到 54–55。Harmon、Sloat 與 ESV 取早，NABRE 導言偏北。加 2 同行者、記念窮人可連徒 11，也有割禮議題連徒 15。讀經次序不能定年。",
+          "sourcesChecked": "1–25，三譯，SBL 加 1–2、逐字、Thayer、Cambridge、NET、NABRE、Harmon 與 Sloat、ESV，和修加 1–6、創 17、徒 11、13–16、18，Met 250593 實圖與 CC0。新增 26 NABRE 導言。",
+          "additionalSources": [
+            [
+              "USCCB｜NABRE，The Letter to the Galatians，收信人與兩種定年",
+              "https://bible.usccb.org/bible/galatians/0",
+              "書卷導論"
+            ]
+          ],
+          "edited": true,
+          "id": 11171,
+          "book": "加拉太書",
+          "range": "全卷",
+          "passage": "加拉太書導論",
+          "revision": 2,
+          "fingerprint": "e984ac3c2de992cdaeda3b073917f27c5756944dc3d8220f5a87193d272b71b4",
+          "minutes": 18,
+          "chars": 260,
+          "comparison": [
+            "2:12"
+          ],
+          "fields": [
+            "revision",
+            "lead",
+            "guide",
+            "questions",
+            "sources"
+          ],
+          "open": [],
+          "acceptedBuild": "c52b7926a2fdf05e",
+          "screenChars": [
+            2701,
+            4365
+          ]
+        },
+        {
+          "day": 1172,
+          "focus": "加 1 加拉太人和猶太各教會聽見的往事。13、23 逼迫與殘害重現，6、15 兩次施恩呼召。",
+          "reading": "和修 1–2 合排改了語序，23 是眾教會聽說的消息，不斷定這是他們親口說的話。13、23 同詞從壓迫教會到摧殘信仰，24 榮耀神。",
+          "observation": "按兩次聽說找出重複的動作和對象，避免只准一個答案。",
+          "meditation": "8–9 以先傳、已領受的福音判別講者，23 留意受逼者的我們。",
+          "example": "聽見一個人的轉變，也記掛曾被他傷害的人",
+          "response": "安靜為受傷的人禱告，無須代述經歷。",
+          "religion": "8–9 交神審判，警告包含保羅本人。墨水瓶和銅筆為不同編號。",
+          "voice": "我們。容讓受傷者未能為對方感謝，不把兩地都說成目擊者。",
+          "relation": "回查第三年蒙召。賽 49:1 希臘文本與加 1:15 同有從母腹，歸回雅各和萬邦之光；耶 1:5 則在成形前已認識、立為列國先知。保羅特指向外邦人傳神兒子。徒 9 不補阿拉伯年期。",
+          "debate": "6 有無基督，15 SBL 省神。12 主客兩讀依 16 優先取啟示內容。",
+          "sourcesChecked": "1–30 三譯、SBL、Cambridge、NET、TGC、十處行間本及 Thayer，耶 1、賽 49 和修與 Swete、徒 9；Met 252501 原圖及 CC0。",
+          "edited": true,
+          "id": 11172,
+          "book": "加拉太書",
+          "range": "1",
+          "passage": "加拉太書 1",
+          "revision": 2,
+          "fingerprint": "86c15c63fe1314ce74edc064961ea8e7840fe62e525cac567e006448fc62f84e",
+          "minutes": 27,
+          "chars": 276,
+          "comparison": [
+            "1:6",
+            "1:16"
+          ],
+          "fields": [
+            "revision",
+            "observe",
+            "sections",
+            "compareGroups",
+            "compareNote",
+            "study",
+            "devotion"
+          ],
+          "open": [],
+          "acceptedBuild": "c52b7926a2fdf05e",
+          "screenChars": [
+            3557,
+            5362
+          ]
+        },
+        {
+          "day": 1173,
+          "focus": "加 2 提多沒有受勉強，磯法退席卻令外邦人受壓。誰能因甚麼稱義，決定同席的意義。",
+          "reading": "加 2 全章合讀，現用 31173，舊連結 11173、11174 同到該篇。第 3、14 節被動及主動的勉強，5、14 節福音真理。第 16、20 節誰信，19–20 同釘分節，20 四次活。",
+          "observation": "當眾質問對象是磯法一人，沒有記下攔住巴拿巴。15 起我們，18 轉我。",
+          "meditation": "16、20 主愛我與我們信了同讀。14 由退席壓力問到今天的群體習慣。",
+          "example": "家庭聚餐定日子，輪班的人是否每次都要遷就",
+          "response": "願意改動自己的時間。清楚區分日常遷就和要求信徒改變身分的壓力。",
+          "religion": "羅馬婚禮浮雕下方人物依 The Met 18.145.52 館方辨認，標明神話背景和稱謂。圖說後補獨立研究說明。加 2:9 握手的意義以保羅所述為準。",
+          "voice": "我們，縮去未經指明的生日次數與經歷。",
+          "relation": "徒 11、12 救濟和徒 15 議決各有相合與不同處，14 年起算未定。詩 143:2 七十士本不稱義對讀加 2:16 增加律法行為。",
+          "debate": "2:5 否定、2:16 ἐπιστεύσαμεν 與兩種屬格，17 同席之罪為脈絡判斷，19 因律法而死不排他，14 後引語終點未明。",
+          "sourcesChecked": "1–29，三譯、SBL、逐字及 Thayer、NABRE、NET、Harmon 與 Sloat、Cambridge、詩 143 和修及 Swete、徒 11、12、15，Met 250712 實圖與 CC0。另核 [30] The Met 的 Sleeping Eros 展覽原文。",
+          "additionalSources": [
+            [
+              "The Met｜Sleeping Eros，希臘神話中的「愛神」厄洛斯",
+              "https://www.metmuseum.org/exhibitions/listings/2013/sleeping-eros",
+              "歷史及釋經"
+            ]
+          ],
+          "edited": true,
+          "id": 31173,
+          "book": "加拉太書",
+          "range": "2",
+          "passage": "加拉太書 2",
+          "revision": 2,
+          "fingerprint": "e795d53249d35a9d4e113a2c6fa222c58134b898482dd54a782f23f9f2c40cb1",
+          "minutes": 30,
+          "chars": 279,
+          "comparison": [
+            "2:9",
+            "2:17"
+          ],
+          "fields": [
+            "revision",
+            "lead",
+            "religionNote",
+            "compareGroups",
+            "compareNote",
+            "devotion",
+            "image",
+            "sources"
+          ],
+          "open": [],
+          "acceptedBuild": "c52b7926a2fdf05e",
+          "screenChars": [
+            4143,
+            5999
+          ]
+        },
+        {
+          "day": 1174,
+          "focus": "加 3:1–14 聽信領受聖靈，亞伯拉罕的福藉掛在木頭上的基督臨到外邦人。",
+          "reading": "2、5 前半句「你們」與賜下者，後半句重複。9、14 重提亞伯拉罕，10–13 先查四處引經。",
+          "observation": "兩次 ἀκοῆς πίστεως，8 τὰ ἔθνη 第二次前有 πάντα，14 兩個目的句轉到我們。",
+          "meditation": "領受聖靈的起點與今天，誇忙碌會把服事變成親近神的條件。",
+          "example": "教會服事排滿手帳，回家照顧親人後少了外出記錄",
+          "response": "讀 13、14，把能做與做不到的事都帶到神面前。",
+          "religion": "區別在神前稱義和已蒙召的百姓怎樣生活。保留 5:13 愛心服事，沒有把猶太人的順服一概貶為自義。",
+          "voice": "我們，以假設代替替讀者編排過去的經歷。",
+          "relation": "回應第三年哈 2、利 18。哈巴谷在暴力下等候，和修註他的信實、希臘舊約我的信實，加 3:11 無代詞。利 18:5 連出埃及與在地上生活。創 12、15、18，申 27 群眾回應及 21 處死後掛起再葬。",
+          "debate": "聽信或聽見的信息，受苦或經歷，因信修飾義人或得生，10 加入稱義屬譯者明示。2:14 引語終點沿上日留白。",
+          "sourcesChecked": "1–26，三譯同版（和修另用 2625 正名網址）、SBL、Harmon 與 Sloat、NET、USCCB 同章 bible.usccb.org、Bible Hub 詞形及 Thayer、加 2、5 及所引舊約上下文，Met 347371 第三版與 CC0，核實實圖。",
+          "edited": true,
+          "id": 11175,
+          "book": "加拉太書",
+          "range": "3:1–14",
+          "passage": "加拉太書 3:1–14",
+          "revision": 2,
+          "fingerprint": "58f78c4cdc2672e0f23b664f38ada2db3ce5164d5d9f5404a26b3e9c74c17f41",
+          "minutes": 25,
+          "chars": 288,
+          "comparison": [
+            "3:2",
+            "3:13"
+          ],
+          "fields": [
+            "revision",
+            "sources",
+            "sections",
+            "study",
+            "devotion"
+          ],
+          "open": [],
+          "acceptedBuild": "c52b7926a2fdf05e",
+          "screenChars": [
+            3458,
+            4733
+          ],
+          "alternatives": {
+            "2": "https://www.bible.com/zh-TW/bible/2625/GAL.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "16": "https://www.bible.com/zh-TW/bible/2625/GAL.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "17": "https://www.bible.com/zh-TW/bible/2625/GEN.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "18": "https://www.bible.com/zh-TW/bible/2625/GEN.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "19": "https://www.bible.com/zh-TW/bible/2625/GEN.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "20": "https://www.bible.com/ja/bible/2625/DEU.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "21": "https://www.bible.com/ja/bible/2625/HAB.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "22": "https://www.bible.com/zh-TW/bible/2625/LEV.18.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "23": "https://www.bible.com/ja/bible/2625/DEU.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "24": "https://www.bible.com/ja/bible/2625/GAL.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          }
+        },
+        {
+          "day": 1175,
+          "focus": "加 3:15–29 從一位後裔讀到屬基督的眾人，律法後來的看管未更改應許。",
+          "reading": "16、19、23–25、28–29 追問誰來、甚麼時候、一和眾。",
+          "observation": "διαθήκη 在 15、17 可譯遺囑與約。29 σπέρμα 單數與動詞、繼承人複數同句。",
+          "meditation": "在基督裏同承應許，禱告中有沒有和自己語言不同的信徒？",
+          "example": "共用一張洗禮程序表，兩位不同堂次的受洗者",
+          "response": "學讀名字，留意對方的喜樂或需要，一起感恩。",
+          "religion": "洗禮衣服作圖像提示，未將四世紀埃及長衣當作受洗禮服證據。",
+          "voice": "我們，將陌生者的語言背景保留為可能的生活情境。",
+          "relation": "創 13:15–16 單數後裔如塵沙，創 17 立約與世代，出 12:40 兩個希臘文本及和修。加 2:11–16 安提阿退席。",
+          "debate": "3:20 中保解法、22 基督的信、24 終點或引領；430 年與 435 年明列版本，並不以外邦人承受應許消除原來受約者。",
+          "sourcesChecked": "1–26 三譯（和修另經 2625 正名頁）、SBL、Bible Hub 詞形與 Thayer、TGC 3:15–29、NET、NABRE 同章 bible.usccb.org、Perowne、創 13 希伯來及 Swete、出 12 Elpenor 430 與 Swete 435、Met 444377 及 CC0 本圖。",
+          "edited": true,
+          "id": 11176,
+          "book": "加拉太書",
+          "range": "3:15–29",
+          "passage": "加拉太書 3:15–29",
+          "revision": 2,
+          "fingerprint": "c74a23e36efc8f5b39975e3069341ac3edb1761cef2f2ce305882380649e49e6",
+          "minutes": 26,
+          "chars": 273,
+          "comparison": [
+            "3:15",
+            "3:24"
+          ],
+          "fields": [
+            "revision",
+            "sources",
+            "sections",
+            "studyNotes",
+            "devotion"
+          ],
+          "open": [],
+          "acceptedBuild": "c52b7926a2fdf05e",
+          "screenChars": [
+            3265,
+            4780
+          ],
+          "alternatives": {
+            "2": "https://www.bible.com/zh-TW/bible/2625/GAL.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "16": "https://www.bible.com/ja/bible/2625/GEN.13.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "17": "https://www.bible.com/zh-TW/bible/2625/GEN.17.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "21": "https://www.bible.com/ja/bible/2625/EXO.12.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+            "24": "https://www.bible.com/zh-TW/bible/2625/GAL.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"
+          }
+        }
+      ],
+      "translationGroups": 19,
+      "phraseChecks": 57,
+      "sourceCount": 286,
+      "checks": "估時 18–32 分鐘。第 1167 日刪去虛構的上課細節。第 1170 日容許為雅各哀痛和為彼得感恩，群眾對王的稱頌附研究說明。第 1173 日辨明羅馬浮雕與希臘神話人物，另核館方展覽，圖說後補研究說明。兩頁各見一次。第 1169 日採用主後一世紀，保留館方 41–42 年與牛津所錄另一枚同型幣 44 年的差異。第 1175 日分讀出 12:40–41 兩個希臘文本的 430 及 435 年。第 1174–1175 日按同版繁中章頁更換短址。",
+      "transition": "第 1166 日徒 9 講門徒怎樣接待掃羅，第 1172 日加 1 讓保羅自己說明福音的來源。徒 10–11 由進屋讀到同吃，徒 12 記送款的人。第 1171 日先讀加拉太書，讓讀者帶着同席的爭議去聽加 2。送款及耶路撒冷會議兩種對照各有難處，不按插讀次序定年。第 1181 日回徒 13 時再查安提阿名單。",
+      "technology": "新葉旅伴第 277 號以 11161–11170 十日解鎖，測欠一日、領取及離線重開。核三譯、原文、詞典及 The Met 2009.381 實圖和 CC0。徒 6:7 和 12:24 同用 ηὔξανεν 與 ἐπληθύνετο，後者兩個動詞都以神的道為主語。第 1173 日合讀編號 31173，測舊連結 11173、11174、單邊完成、兩份筆記合併及收藏，下一日沿用 11175。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 286,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 286,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 286,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 286,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium320Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 286,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium390Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 286,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit320Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 286,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit390Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 57,
+          "references": 286,
+          "imageCount": 10,
+          "closedBibliography": 10
+        }
+      },
+      "offline": {
+        "version": "c52b7926a2fdf05e",
+        "start": 1166,
+        "end": 1175,
+        "days": [
+          [
+            1166,
+            11166,
+            339
+          ],
+          [
+            1167,
+            11167,
+            590
+          ],
+          [
+            1168,
+            11168,
+            390
+          ],
+          [
+            1169,
+            11169,
+            600
+          ],
+          [
+            1170,
+            11170,
+            503
+          ],
+          [
+            1171,
+            11171,
+            600
+          ],
+          [
+            1172,
+            11172,
+            600
+          ],
+          [
+            1173,
+            31173,
+            520
+          ],
+          [
+            1174,
+            11175,
+            599
+          ],
+          [
+            1175,
+            11176,
+            357
+          ]
+        ],
+        "rewards": [
+          [
+            277,
+            "新葉旅伴",
+            "sproutpaws",
+            "acts-whitebeam.jpg",
+            [
+              11161,
+              11162,
+              11163,
+              11164,
+              11165,
+              11166,
+              11167,
+              11168,
+              11169,
+              11170
+            ]
+          ]
+        ],
+        "packs": [
+          52,
+          53
+        ]
+      },
+      "tests": 71,
       "commit": null
     }
   ],
@@ -78415,8 +79059,8 @@
     "baseline": "e0d4156a003f229220a4438a50df6ad565e4af26",
     "main": "4227392c328c5f7276e013ee955c8bcabe751ed2",
     "date": "2027-01-02",
-    "days": 70,
-    "batches": 7,
+    "days": 80,
+    "batches": 8,
     "acceptance": {
       "fullTextComplete": false,
       "editorialComplete": false,
@@ -78617,7 +79261,12 @@
       {
         "day": 1174,
         "id": 11175,
-        "task": "加拉太書明引哈巴谷"
+        "task": "加拉太書明引哈巴谷",
+        "result": "哈 2:4 在暴力仍然得勢時等候神的回答。和修旁註列他的信實和希臘譯本我的信實，加 3:11 省代詞，連到人在神面前怎樣稱義。",
+        "resolvedIn": [
+          1166,
+          1175
+        ]
       },
       {
         "day": 1182,
@@ -78667,7 +79316,12 @@
       {
         "day": 1172,
         "id": 11172,
-        "task": "蒙召"
+        "task": "蒙召",
+        "result": "耶 1:5 在成形之前已認識，立為列國先知。賽 49:1、5–6 從母腹蒙召，涉及雅各歸回與萬國之光。加 1:15–16 指明向外邦人傳神的兒子，保留先知蒙召的回聲。",
+        "resolvedIn": [
+          1166,
+          1175
+        ]
       },
       {
         "day": 1214,
@@ -78892,7 +79546,12 @@
       {
         "day": 1174,
         "id": 11175,
-        "task": "利 18 引文"
+        "task": "利 18 引文",
+        "result": "利 18:5 關乎出埃及的百姓在迦南怎樣生活。加 3:12 與前節的得生相對讀，不把遵行本身說成詛咒。",
+        "resolvedIn": [
+          1166,
+          1175
+        ]
       },
       {
         "day": 1249,
@@ -79470,15 +80129,15 @@
     "fullTextRead": [
       [
         1096,
-        1165
+        1175
       ]
     ],
     "pending": [
       [
-        1166,
+        1176,
         1460
       ]
     ],
-    "version": "71c1b50ac50db141"
+    "version": "c52b7926a2fdf05e"
   }
 }
