@@ -100,10 +100,10 @@ if(audit.year2){
 if(audit.year3){
  const y=audit.year3,[first,last]=y.scope
  assert.deepEqual([first,last],[731,1095])
- const batches=audit.batches.filter(b=>b.range[0]>=first)
+ const batches=audit.batches.filter(b=>b.range[0]>=first&&b.range[1]<=last)
  const entries=batches.flatMap(b=>b.entries),reviewed=entries.map(x=>x.day)
  assert.deepEqual(reviewed,y.fullTextRead.flatMap(span))
- assert.deepEqual(y.pending,audit.queue)
+ assert.deepEqual(y.pending,audit.queue.filter(([a,b])=>a>=first&&b<=last))
  assert.deepEqual([...reviewed,...y.pending.flatMap(span)],span(y.scope))
  assert.equal(y.batches,batches.length)
  assert.equal(y.days,reviewed.length)
@@ -204,6 +204,62 @@ if(audit.year3){
   console.log('第三年轉卷',y.transitions.length,'對讀入口',y.phraseChecks,'外站直取待驗',y.sources.retry)
  }
  console.log('第三年全文登記',reviewed.length,'尚餘',y.pending.flatMap(span).length)
+}
+// Year four is a separate assignment. A writing-stage pass or an earlier
+// year's list of questions never counts as a completed annual reading.
+if(audit.year4){
+ const y=audit.year4,bs=audit.batches.filter(b=>b.range[0]>=1096)
+ const es=bs.flatMap(b=>b.entries),ns=es.map(r=>r.day)
+ assert.deepEqual(y.scope,[1096,1460])
+ assert.deepEqual(ns,y.fullTextRead.flatMap(span))
+ assert.deepEqual(y.pending,audit.queue)
+ assert.deepEqual(ns.concat(y.pending.flatMap(span)),span(y.scope))
+ assert.deepEqual([y.batches,y.days],[bs.length,ns.length])
+ if(y.pending.length)assert(!y.acceptance.annualComplete&&!y.acceptance.editorialComplete&&!y.acceptance.fullTextComplete)
+ const source=audit.year3.deferred.filter(r=>r.day>1095)
+ assert.equal(source.length,164)
+ assert.deepEqual(y.deferred.map(({day,id,task})=>({day,id,task})),source.map(({day,id,task})=>({day,id,task})))
+ for(const r of y.deferred){
+  assert.equal(days[r.day-1].id,r.id)
+  assert.equal(Boolean(r.result),ns.includes(r.day))
+  if(r.result)assert(bs.some(b=>b.range[0]===r.resolvedIn[0]&&b.range[1]===r.resolvedIn[1]&&b.entries.some(e=>e.id===r.id)))
+ }
+ for(const [i,b] of bs.entries()){
+  const src=b.entries.map(e=>drafts.get(e.id))
+  assert.equal(b.base,i===0?y.baseline:bs[i-1].commit)
+  assert.match(b.base,/^[0-9a-f]{40}$/)
+  assert.equal(b.sourceCount,src.reduce((s,x)=>s+x.sources.length,0))
+  assert.equal(b.translationGroups,src.reduce((s,x)=>s+x.compareGroups.length,0))
+  assert.equal(b.phraseChecks,3*b.translationGroups)
+  assert.deepEqual(b.offline.days.map(x=>x[0]),b.entries.map(x=>x.day))
+  assert.equal(b.offline.version,b.build)
+  for(const v of ['chromium320','chromium390','webkit320','webkit390'])for(const suffix of ['','Open']){
+   const d=b.mobile[v+suffix]
+   assert.deepEqual([d.days,d.overflow,d.threeVersionLinks,d.references,d.imageCount,d.closedBibliography],[src.length,0,b.phraseChecks,b.sourceCount,src.length,src.length])
+  }
+  for(const r of b.entries){
+   const a=drafts.get(r.id),ix=articles[r.id]
+   assert.equal(r.minutes,a.minutes)
+   assert(r.chars>=250&&r.chars<=350||r.lengthNote)
+   assert(r.meditation&&r.reading&&r.response&&r.debate&&r.sourcesChecked)
+   assert.equal(r.chars,ix.devotionalLength)
+   assert.deepEqual(ix.images,[a.image])
+   assert.deepEqual(ix.words,a.words)
+   assert.deepEqual(ix.sources.map(s=>s.url),a.sources.map(s=>s[1]))
+   assert.deepEqual([ix.studyFocus,ix.meditation,ix.annual4.action],[r.focus,r.meditation,r.response])
+   assert(canonical.relations.some(v=>v.id===r.id&&v.scope&&v.relation))
+   assert(canonical.themes.some(t=>t.year4?.some(s=>s.evidence.some(e=>e.id===r.id))))
+  }
+ }
+ for(const t of canonical.themes)for(const step of t.year4||[]){
+  const b=bs.find(x=>x.range[0]===step.batch[0]&&x.range[1]===step.batch[1])
+  assert(b&&step.claim&&step.recheck&&step.evidence.length)
+  for(const e of step.evidence){
+   identify(e)
+   assert(t.read.some(x=>x.id===e.id)&&b.entries.some(x=>x.id===e.id&&x.passage===e.passage))
+  }
+ }
+ console.log('第四年全文登記',ns.length,'尚餘',y.pending.flatMap(span).length,'跨年已回查',y.deferred.filter(r=>r.result).length)
 }
 // Keep the year-two publication and its acceptance checks independent.
 const group=(by)=>{const m=new Map();for(const a of year){const k=by(a);if(!k)continue;if(!m.has(k))m.set(k,[]);m.get(k).push(a.day)}return [...m.values()].filter(v=>v.length>1)}
