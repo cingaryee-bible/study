@@ -107,6 +107,11 @@ for(const [i,l] of all.entries()){
     checkPassage(comp,'1CH/22','22:9',['312','2625'],l.day)
     checkPassage(comp,'1CH/22','22:8',['40'],l.day)
     assert(comp.includes('新譯本 22:8')&&!comp.includes('/40/1CH.22.9.CNV'))
+   }else if(l.day===1362&&ref==='3:18'){
+    // The revised Chinese Union text combines verses 18 and 19.
+    checkPassage(comp,'EPH/3','3:18',['312','40'],l.day)
+    checkPassage(comp,'EPH/3','3:18–19',['2625'],l.day)
+    assert(!comp.includes('/2625/EPH.3.18.'))
    }else if(l.day===1328&&ref==='1:5'){
     // CNV prints Philemon vv. 4–5 as one text block.
     checkPassage(comp,'PHM/1','1:5',['312','2625'],l.day)
