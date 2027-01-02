@@ -29,7 +29,7 @@ for(const [j,s] of route.segments.entries()){
 const lastVerse=new Map(all.flatMap(d=>d.refs.map(r=>[r[1],r[4]])))
 function checkPassage(html,path,ref,versions,day){
  const m=ref.match(/:([0-9–、-]+)$/)
- const verses=m?m[1].replaceAll('–','-').replaceAll('、',','):ref==='腓利門書 15–17'?'15-17':''
+ const verses=m?m[1].replaceAll('–','-').replaceAll('、',','):/^(腓利門書|俄巴底亞書|猶大書|約翰二書|約翰三書) [0-9]+[–-][0-9]+$/.test(ref)?ref.split(' ').pop().replace('–','-'):''
  const suffix=verses&&verses!=='1-'+lastVerse.get(path)?'.'+encodeURIComponent(verses):''
  for(const id of versions){
   const end=id==='312'?'CSBT':id==='40'?'CNV':encodeURIComponent('和合本2010 - 神版')
