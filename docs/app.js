@@ -671,6 +671,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 const companionUnits={
  trackpaws:{name:"從蒙召到亞伯拉罕的足跡，誰因信成為一家？",ids:[11281,11282,11283,11284,11285,11286,11287]},
  westwardpaws:{name:"在神的憐憫裏，怎樣用身體彼此服事？",ids:[11297,11298,11299,11300,11301,11302,11303]},
+ pleapaws:{name:"從腰帶到鎖鏈，被拘押的人怎樣為主作證？",ids:[11304,11305,11306,11307,11308,11309,11310,11311,11312]},
  frondpaws:{name:"從拉撒路的墳墓到棕枝下的歡呼，誰信所聽見的？",ids:[11275,11276,11277,11278,11279,11280]},
  lambpaws:{name:"從有人被趕出去，到羊聽見牧人的聲音跟他走",ids:[11271,11272,11273,11274]},
  lenspaws:{name:"從節期裏的議論到聖殿裏的爭辯，誰肯先聽？",ids:[11265,11266,11267,11268,11269,11270]},
@@ -2366,7 +2367,12 @@ exhibits.actsBelt=["acts-belt.jpg","織成的腰帶｜約公元四世紀，埃�
 registerStudyExtras([
  ["boundbelt","亞迦布手上的腰帶",[11304],"actsBelt","使徒行傳 21:10–13","ACT/21","腰帶在誰手上？","找出三次「捆綁」，哪一次是腰帶的主人親口說的？","亞迦布拿起保羅的腰帶。隨後有三個動作，都用到 δέω（deō，捆綁）這個動詞。第一個是亞迦布當場做給人看的，他綁住自己的手腳。第二個在他轉述的預告裏，將要被綁的是腰帶的主人。兩次「捆綁」，對象已經換了人。","讀到第 13 節，試把保羅的答話接在這兩句後面。他說自己預備好「被捆綁」，這一次動詞用了被動式。腰帶從此沒有再提，主人卻親口接過了先知用動作表達的那個字。再看看他為了誰的名願意這樣做。","經文提到腰帶，沒有交代怎樣繫上。小圖借用館藏織物上成組的深色線條，顏色、捲放的形狀和末端都是想像的。",[["和合本修訂版・神版｜使徒行傳 21","https://www.bible.com/bible/2625/ACT.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜使徒行傳 21","https://biblehub.com/sbl/acts/21.htm"],["Bible Hub｜徒 21:11，兩個主動式","https://biblehub.com/interlinear/acts/21-11.htm"],["Bible Hub｜徒 21:13，被動不定詞","https://biblehub.com/interlinear/acts/21-13.htm"],["Thayer｜δέω，捆住手腳","https://biblehub.com/greek/1210.htm"],["Thayer｜ζώνη，腰帶","https://biblehub.com/greek/2223.htm"]]]
 ])
-const postReadingKinds=new Set(['boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.pleapaws="披藍色金邊斗篷的橘白貓站在石階上，舉起一隻前掌要向眾人說話。"
+exhibits.actsSpeech=["acts-orator.jpg","希臘男子銅像｜約公元前二世紀中葉至前一世紀。留意從衣褶裏伸出來的右手，手指微微彎曲。館方把這個姿勢理解為演說的動作。這件早於保羅時代的作品讓人想像，當眾說話時，身體也參與其中。","The Met · Gift of Renée E. and Robert A. Belfer, 2001 · 2001.443 · CC0","https://www.metmuseum.org/art/collection/search/257580"]
+registerStudyExtras([
+ ["pleapaws","申辯旅伴",[11305,11311],"actsSpeech","使徒行傳 21:40","ACT/21","說話以前，先看他的手","兩次發言，保羅都先動了手。哪一次，路加還記下了他怎樣爭取開口的機會？","在耶路撒冷，保羅剛被人抬上臺階，卻向千夫長請求，讓他向身後的百姓說話。千夫長准了，他站在臺階上向百姓做了個手勢。到凱撒利亞，亞基帕一開口就准他申訴。這回我們讀到保羅伸手，接着便聽見他稱呼眼前這位王。","兩處「准」用的是同一個動詞 ἐπιτρέπω（epitrepō，允許），寫手的動作卻換了字。把第 21 章最後兩節和第 26 章頭兩節並排看看。哪一次批准他說話的人，正是他開口要向對方說話的人？","貓咪在兩級石階上舉起前掌。石階和手勢來自第 21 章，姿勢借鏡銅像，披肩和花紋由畫者設計。經文沒有交代保羅伸出哪隻手。",[["和合本修訂版・神版｜使徒行傳 21","https://www.bible.com/bible/2625/ACT.21.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜使徒行傳 21","https://biblehub.com/sbl/acts/21.htm"],["和合本修訂版・神版｜使徒行傳 26","https://www.bible.com/bible/2625/ACT.26.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜使徒行傳 26","https://biblehub.com/sbl/acts/26.htm"],["Bible Hub｜徒 21:40，批准及做手勢","https://biblehub.com/interlinear/acts/21-40.htm"],["Bible Hub｜徒 26:1，獲准和伸手","https://biblehub.com/interlinear/acts/26-1.htm"],["Bible Hub｜徒 26:2，稱呼亞基帕","https://biblehub.com/interlinear/acts/26-2.htm"],["Thayer｜κατασείω，以手示意","https://biblehub.com/greek/2678.htm"],["Thayer｜ἐκτείνω，伸出","https://biblehub.com/greek/1614.htm"]]]
+])
+const postReadingKinds=new Set(['pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2425,6 +2431,7 @@ function knowledge(i,j=0,present=modal){
  const parallels={
   trackpaws:["羅馬書 4:9–12","ROM/4"],
   westwardpaws:["羅馬書 16:1–2","ROM/16"],
+  pleapaws:["使徒行傳 26:1–2","ACT/26"],
   frondpaws:["約翰福音 12:37–43","JHN/12"],
   lambpaws:["約翰福音 10:3–5","JHN/10"],
   lenspaws:["約翰福音 8:15–18","JHN/8"],
@@ -2558,6 +2565,7 @@ function bag(){
 function trailCompanion(l){
  if(companionUnits.trackpaws.ids.includes(l.id)&&got(companionIds.trackpaws))return companionIds.trackpaws
  if(companionUnits.westwardpaws.ids.includes(l.id)&&got(companionIds.westwardpaws))return companionIds.westwardpaws
+ if(companionUnits.pleapaws.ids.includes(l.id)&&got(companionIds.pleapaws))return companionIds.pleapaws
  if(companionUnits.frondpaws.ids.includes(l.id)&&got(companionIds.frondpaws))return companionIds.frondpaws
  if(companionUnits.lambpaws.ids.includes(l.id)&&got(companionIds.lambpaws))return companionIds.lambpaws
  if(companionUnits.lenspaws.ids.includes(l.id)&&got(companionIds.lenspaws))return companionIds.lenspaws
