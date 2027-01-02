@@ -79,7 +79,8 @@ const vols=[
  ['titus','提多書','TIT','多',[92],true],
  ['timothy2','提摩太後書','2TI','提後',[92],true],
  ['peter1','彼得前書','1PE','彼前',[93],true],
- ['peter2','彼得後書','2PE','彼後',[93],true]
+ ['peter2','彼得後書','2PE','彼後',[93],true],
+ ['jude','猶大書','JUD','猶',[93],true]
 ].map(([slug,name,code,abbr,steps,staged=false],i)=>{
  // Extra Psalm packs occupy slots 29, 37 and 51. Preserve the positions of saved downloads.
  const pack=i<6?i+5:i<11?i+7:i<21?i+8:i<28?i+9:i<41?i+10:i+11
@@ -3034,7 +3035,7 @@ function act(command){
  const [a,arg]=command.split(':'),n=Number(arg)
  if(pages.includes(a)){lib=notetab=mode=cat=0;yearIndex=openSegment=-1;return go(a)}
  switch(a){
- case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':case 'nahum':case 'chronicles2':case 'zephaniah':case 'habakkuk':case 'jeremiah':case 'lamentations':case 'obadiah':case 'ezekiel':case 'daniel':case 'thessalonians2':case 'peter2':case 'peter1':case 'timothy2':case 'titus':case 'timothy1':case 'ephesians':case 'colossians':case 'philemon':case 'philippians':case 'romans':case 'corinthians2':case 'corinthians1':case 'john':case 'thessalonians1':case 'galatians':case 'acts':case 'luke':case 'between':case 'malachi':case 'joel':case 'nehemiah':case 'esther':case 'zechariah':case 'haggai':case 'ezra':lib=vols.find(v=>v.slug===a).lib;return go('bible')
+ case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':case 'nahum':case 'chronicles2':case 'zephaniah':case 'habakkuk':case 'jeremiah':case 'lamentations':case 'obadiah':case 'ezekiel':case 'daniel':case 'thessalonians2':case 'jude':case 'peter2':case 'peter1':case 'timothy2':case 'titus':case 'timothy1':case 'ephesians':case 'colossians':case 'philemon':case 'philippians':case 'romans':case 'corinthians2':case 'corinthians1':case 'john':case 'thessalonians1':case 'galatians':case 'acts':case 'luke':case 'between':case 'malachi':case 'joel':case 'nehemiah':case 'esther':case 'zechariah':case 'haggai':case 'ezra':lib=vols.find(v=>v.slug===a).lib;return go('bible')
  case 'psalms':lib=5;return go('bible')
  case 'james':lib=4;return go('bible')
  case 'mark':lib=3;return go('bible')
