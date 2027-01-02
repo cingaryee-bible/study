@@ -673,6 +673,7 @@ const companionUnits={
  trackpaws:{name:"從蒙召到亞伯拉罕的足跡，誰因信成為一家？",ids:[11281,11282,11283,11284,11285,11286,11287]},
  westwardpaws:{name:"在神的憐憫裏，怎樣用身體彼此服事？",ids:[11297,11298,11299,11300,11301,11302,11303]},
  pleapaws:{name:"從腰帶到鎖鏈，被拘押的人怎樣為主作證？",ids:[11304,11305,11306,11307,11308,11309,11310,11311,11312]},
+ stridepaws:{name:"從第一天起，誰和保羅一起為福音出力？",ids:[11318,11319,11320,11321,31322,11324,11325,11326,11327,11328,11329]},
  frondpaws:{name:"從拉撒路的墳墓到棕枝下的歡呼，誰信所聽見的？",ids:[11275,11276,11277,11278,11279,11280]},
  lambpaws:{name:"從有人被趕出去，到羊聽見牧人的聲音跟他走",ids:[11271,11272,11273,11274]},
  lenspaws:{name:"從節期裏的議論到聖殿裏的爭辯，誰肯先聽？",ids:[11265,11266,11267,11268,11269,11270]},
@@ -2378,7 +2379,12 @@ exhibits.actsBoat=["acts-dinghy.jpg","商船與小艇｜老威廉・范德費爾
 registerStudyExtras([
  ["driftingboat","漂去的救生艇",[11313,11314],"actsBoat","使徒行傳 27:16–17","ACT/27","好不容易才保住的","第 16 節用力保住的東西，第 32 節又讓它漂去，這一回想留住的是誰？","船來到小島背風的一面，「我們」才勉強保住救生艇。接着看見兩種動作，拉上來的是小艇，用纜索捆住船底的是大船。再往下讀，風浪中還有機會把小艇放下去，這一回水手卻想丟下全船的人，自己離開。","試把第 31 節的「這些人」換成他們在船上的職務。留下誰，才關乎大家能不能獲救？士兵聽了，砍斷繫住小艇的繩子。第 17 節的大船仍在漂，第 32 節卻有另一樣東西漂出了畫面。","插畫保留船旁的小艇和已斷的繩子。木板、座位和船身顏色屬想像。大船省去了，好讓人看清楚漂走的是哪一艘。",[["和合本修訂版・神版｜使徒行傳 27","https://www.bible.com/bible/2625/ACT.27.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜使徒行傳 27","https://biblehub.com/sbl/acts/27.htm"],["Bible Hub｜徒 27:16，勉強保住","https://biblehub.com/interlinear/acts/27-16.htm"],["Bible Hub｜徒 27:17，小艇與船底","https://biblehub.com/interlinear/acts/27-17.htm"],["Bible Hub｜徒 27:30，水手的打算","https://biblehub.com/interlinear/acts/27-30.htm"],["Bible Hub｜徒 27:31，這些人若不留下","https://biblehub.com/interlinear/acts/27-31.htm"],["Bible Hub｜徒 27:32，砍斷繩子","https://biblehub.com/interlinear/acts/27-32.htm"],["Thayer｜σκάφη，船上所帶的小艇","https://biblehub.com/greek/4627.htm"]]]
 ])
-const postReadingKinds=new Set(['driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.stridepaws="長毛灰白貓繫着黃色頭帶，穿上綠色短衣，抱着一圈綠葉向前奔跑。"
+exhibits.philPrize=["philippians-leaves.jpg","金冠｜伊特魯里亞，主前四至三世紀。中間幾朵花最搶眼，細看兩旁，連葉脈也做了出來。這件比保羅早幾百年的飾物讓我們看看工匠怎樣用金片做出枝葉。它的用途不能從保羅的比喻推斷。","The Met · Purchase by subscription, 1895 · 95.15.251 · CC0","https://www.metmuseum.org/art/collection/search/245998"]
+registerStudyExtras([
+ ["stridepaws","陪跑旅伴",[11326,11327],"philPrize","腓立比書 3:14","PHP/3","跑到下一章","跑的人想得獎賞。等他再說到自己的冠冕，怎麼會說起收信的那一群人？","保羅向着標竿跑，寫的是 βραβεῖον（brabeion），賽事的獎賞。跑道上有目標，獎賞在前面。讀到這裏，我們大概會等他說起，跑到終點時會得到怎樣的獎賞。","把手指放在第四章開頭，找出夾在兩次「親愛的」中間的一個比喻。這次保羅用了 στέφανος（stephanos，冠冕）。第三章還在說自己要追求的，這裏已經能說「你們就是」。跟着讀下去，這些讓他引以為榮的人，今天要怎樣站立？","貓咪把葉冠抱在胸前，邁開腳步。姿勢取自奔跑的比喻，葉形借鏡古代金冠，綠衣和頭帶出於想像。經文沒有說獎賞就是一頂葉冠。",[["和合本修訂版・神版｜腓立比書 3","https://www.bible.com/bible/2625/PHP.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜腓立比書 3","https://biblehub.com/sbl/philippians/3.htm"],["和合本修訂版・神版｜腓立比書 4","https://www.bible.com/bible/2625/PHP.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜腓立比書 4","https://biblehub.com/sbl/philippians/4.htm"],["Bible Hub｜腓 3:14，標竿和獎賞","https://biblehub.com/interlinear/philippians/3-14.htm"],["Thayer｜βραβεῖον，競賽所得的獎賞","https://biblehub.com/greek/1017.htm"],["Bible Hub｜腓 4:1，親愛的和冠冕","https://biblehub.com/interlinear/philippians/4-1.htm"],["Thayer｜στέφανος，以人為榮，腓 4:1","https://biblehub.com/greek/4735.htm"],["H. C. G. Moule｜腓 4:1 的喜樂和冠冕","https://biblehub.com/commentaries/cambridge/philippians/4.htm"]]]
+])
+const postReadingKinds=new Set(['stridepaws','driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2439,6 +2445,7 @@ function knowledge(i,j=0,present=modal){
   westwardpaws:["羅馬書 16:1–2","ROM/16"],
   pleapaws:["使徒行傳 26:1–2","ACT/26"],
   driftingboat:["使徒行傳 27:30–32","ACT/27"],
+  stridepaws:["腓立比書 4:1","PHP/4"],
   frondpaws:["約翰福音 12:37–43","JHN/12"],
   lambpaws:["約翰福音 10:3–5","JHN/10"],
   lenspaws:["約翰福音 8:15–18","JHN/8"],
@@ -2573,6 +2580,7 @@ function trailCompanion(l){
  if(companionUnits.trackpaws.ids.includes(l.id)&&got(companionIds.trackpaws))return companionIds.trackpaws
  if(companionUnits.westwardpaws.ids.includes(l.id)&&got(companionIds.westwardpaws))return companionIds.westwardpaws
  if(companionUnits.pleapaws.ids.includes(l.id)&&got(companionIds.pleapaws))return companionIds.pleapaws
+ if(companionUnits.stridepaws.ids.includes(l.id)&&got(companionIds.stridepaws))return companionIds.stridepaws
  if(companionUnits.frondpaws.ids.includes(l.id)&&got(companionIds.frondpaws))return companionIds.frondpaws
  if(companionUnits.lambpaws.ids.includes(l.id)&&got(companionIds.lambpaws))return companionIds.lambpaws
  if(companionUnits.lenspaws.ids.includes(l.id)&&got(companionIds.lenspaws))return companionIds.lenspaws
