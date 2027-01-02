@@ -687,6 +687,7 @@ const companionUnits={
  peacepaws:{name:"基督使雙方和好，這群人怎樣一起站穩？",ids:[21359,11359,11360,11361,11362,11363,11364,11365,11366,11367,11368]},
  loafpaws:{name:"從留下的託付到末後的叮囑，誰來照料神的家？",ids:[11369,11370,11371,11372,11373,11374,11375,31376]},
  winterpaws:{name:"從克里特的託付到最後的叮囑，誰能接替，誰能同行？",ids:[21378,11378,11379,11380,21381,11381,11382,11383,11384,11385,11386,11387]},
+ guestpaws:{name:"從分散各地到末了的問安，寄居的人怎樣一同站穩？",ids:[11388,11389,11390,11391,11392,11393,11394,31395,11397]},
  frondpaws:{name:"從拉撒路的墳墓到棕枝下的歡呼，誰信所聽見的？",ids:[11275,11276,11277,11278,11279,11280]},
  lambpaws:{name:"從有人被趕出去，到羊聽見牧人的聲音跟他走",ids:[11271,11272,11273,11274]},
  lenspaws:{name:"從節期裏的議論到聖殿裏的爭辯，誰肯先聽？",ids:[11265,11266,11267,11268,11269,11270]},
@@ -2472,7 +2473,12 @@ exhibits.peCopy=["peter1-copy-board.jpg","學寫字的書記用板｜埃及，�
 registerStudyExtras([
  ["copyline","習字的範本",[11392],"peCopy","彼得前書 2:21–24","1PE/2","眼睛看字，雙腳跟着走","一句話裏，先請人看榜樣，又請人跟腳蹤。把這兩個畫面分開看，眼前各有甚麼動作？","「榜樣」的原文 ὑπογραμμός（hypogrammos）可以指給人臨摹的字樣。在這裏，基督留下榜樣，接下來要人做的卻是跟着他的腳印走。讀到第 22 節，彼得先請我們看基督沒有做甚麼，連他口裏沒有甚麼也說了。","把第 23 節讀慢。受辱罵而不還口，受害而不威嚇，接着還有一件他主動做的事。他把自己交給誰？再讀第 24 節，哪一件事是他親自為我們做的？跟隨主的人可以求助和離開危險，也無須替別人背負罪責。","用木板上一行字和下面的仿寫表現臨摹。希臘字母、書寫方向與筆都是畫者安排。圖中的木板並非經文描述的器具。",[["和合本修訂版・神版｜彼得前書 2","https://www.bible.com/bible/2625/1PE.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜彼得前書 2","https://biblehub.com/sbl/1_peter/2.htm"],["Bible Hub｜彼前 2:21 原文對照","https://biblehub.com/interlinear/1_peter/2-21.htm"],["Thayer｜ὑπογραμμός，臨摹的字樣、榜樣","https://biblehub.com/greek/5261.htm"],["Cambridge Bible for Schools and Colleges｜彼前 2:21，供人仿效的圖樣","https://biblehub.com/commentaries/cambridge/1_peter/2.htm"]]]
 ])
-const postReadingKinds=new Set(['copyline','winterpaws','troascloak','pearlpendant','loafpaws','truthcolumn','peacepaws','sealedbox','braidpaws','newtunic','writerpaws','shoreembers','vinelovepaws','girdedtowel','accountstylus','stridepaws','driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.guestpaws="戴圓眼鏡的黑白貓背着行囊，扶着一張小摺凳，伸出白爪請人坐下。"
+exhibits.peSeat=["peter1-folding-stool.jpg","摺凳｜埃及，約主前 2030 至 1640 年。以木、皮革及青銅或銅合金製成，高約 36 厘米。看看兩條凳腳交疊的位置。這種古老的設計便於移動，不能用來推斷彼得的讀者家裏有哪些家具。","The Met · Rogers Fund, 1912 · 12.182.58 · CC0","https://www.metmuseum.org/art/collection/search/544252"]
+registerStudyExtras([
+ ["guestpaws","寄居旅伴",[11392,31395],"peSeat","彼得前書 2:11–12","1PE/2","寄居的人也能作東","在第二章聽見自己是客旅的人，到第四章會聽到哪一句跟待客有關的話？","在 2:11，彼得稱讀者是客旅、是寄居的。第 12 節還有一群在旁邊看他們怎樣生活的人。換到 4:9，請看指向誰的方向。這次原文有 εἰς ἀλλήλους（eis allēlous），意思是彼此、互相。打開家門和走進來的，原來都可以是這一群人。","讀第 9 節的末尾，留意那幾個說到怨言的字。再往下一節看看，各人有甚麼可用來服事別人？若我們也是初來的人，有沒有一個空位，可以先留給另一個人？","背着行囊的貓把便攜的摺凳讓出來。交叉凳腳參考埃及木凳。圓眼鏡、背囊和讓座的情景屬今日想像。",[["和合本修訂版・神版｜彼得前書 2","https://www.bible.com/bible/2625/1PE.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜彼得前書 2","https://biblehub.com/sbl/1_peter/2.htm"],["Bible Hub｜彼前 2:11 原文對照","https://biblehub.com/interlinear/1_peter/2-11.htm"],["和合本修訂版・神版｜彼得前書 4","https://www.bible.com/bible/2625/1PE.4.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜彼得前書 4","https://biblehub.com/sbl/1_peter/4.htm"],["Bible Hub｜彼前 4:9 原文對照","https://biblehub.com/interlinear/1_peter/4-9.htm"],["Bible Hub｜彼前 4:10 原文對照","https://biblehub.com/interlinear/1_peter/4-10.htm"],["Thayer｜παρεπίδημος，寄居的人","https://biblehub.com/greek/3927.htm"],["Thayer｜πάροικος，客旅","https://biblehub.com/greek/3941.htm"],["Thayer｜φιλόξενος，樂意款待","https://biblehub.com/greek/5382.htm"]]]
+])
+const postReadingKinds=new Set(['guestpaws','copyline','winterpaws','troascloak','pearlpendant','loafpaws','truthcolumn','peacepaws','sealedbox','braidpaws','newtunic','writerpaws','shoreembers','vinelovepaws','girdedtowel','accountstylus','stridepaws','driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2544,6 +2550,7 @@ function knowledge(i,j=0,present=modal){
   loafpaws:["提摩太前書 5:4–16","1TI/5"],
   pearlpendant:["提摩太前書 2:9–10","1TI/2"],
   winterpaws:["提摩太後書 4:9–21","2TI/4"],
+  guestpaws:["彼得前書 4:8–10","1PE/4"],
   frondpaws:["約翰福音 12:37–43","JHN/12"],
   lambpaws:["約翰福音 10:3–5","JHN/10"],
   lenspaws:["約翰福音 8:15–18","JHN/8"],
@@ -2685,6 +2692,7 @@ function trailCompanion(l){
  if(companionUnits.peacepaws.ids.includes(l.id)&&got(companionIds.peacepaws))return companionIds.peacepaws
  if(companionUnits.loafpaws.ids.includes(l.id)&&got(companionIds.loafpaws))return companionIds.loafpaws
  if(companionUnits.winterpaws.ids.includes(l.id)&&got(companionIds.winterpaws))return companionIds.winterpaws
+ if(companionUnits.guestpaws.ids.includes(l.id)&&got(companionIds.guestpaws))return companionIds.guestpaws
  if(companionUnits.frondpaws.ids.includes(l.id)&&got(companionIds.frondpaws))return companionIds.frondpaws
  if(companionUnits.lambpaws.ids.includes(l.id)&&got(companionIds.lambpaws))return companionIds.lambpaws
  if(companionUnits.lenspaws.ids.includes(l.id)&&got(companionIds.lenspaws))return companionIds.lenspaws
