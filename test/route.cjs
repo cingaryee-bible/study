@@ -107,6 +107,11 @@ for(const [i,l] of all.entries()){
     checkPassage(comp,'1CH/22','22:9',['312','2625'],l.day)
     checkPassage(comp,'1CH/22','22:8',['40'],l.day)
     assert(comp.includes('新譯本 22:8')&&!comp.includes('/40/1CH.22.9.CNV'))
+   }else if(l.day===1328&&ref==='1:5'){
+    // CNV prints Philemon vv. 4–5 as one text block.
+    checkPassage(comp,'PHM/1','1:5',['312','2625'],l.day)
+    checkPassage(comp,'PHM/1','1:4–5',['40'],l.day)
+    assert(comp.includes('新譯本 1:4–5')&&!comp.includes('/40/PHM.1.5.CNV'))
    }else if(l.day===1284&&ref==='3:25'){
     // The RCUV reader groups ROM.3.25+ROM.3.26 in one verse block.
     checkPassage(comp,'ROM/3','3:25',['312','40'],l.day)
