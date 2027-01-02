@@ -82,7 +82,8 @@ const vols=[
  ['peter2','彼得後書','2PE','彼後',[93],true],
  ['jude','猶大書','JUD','猶',[93],true],
  ['john1','約翰一書','1JN','約一',[94],true],
- ['john2','約翰二書','2JN','約二',[94],true]
+ ['john2','約翰二書','2JN','約二',[94],true],
+ ['john3','約翰三書','3JN','約三',[94],true]
 ].map(([slug,name,code,abbr,steps,staged=false],i)=>{
  // Extra Psalm packs occupy slots 29, 37 and 51. Preserve the positions of saved downloads.
  const pack=i<6?i+5:i<11?i+7:i<21?i+8:i<28?i+9:i<41?i+10:i+11
@@ -426,6 +427,9 @@ const lesson=n=>{
 }
 // Reading labels carry the exact verses. Keep full chapters in YouVersion's chapter reader.
 const chapterEnds=new Map(route.days.flatMap(d=>d.refs.map(([,path,,,last])=>[path,last])))
+// The saved plan counts the greeting together with 14. The three linked texts
+// number it as 15. Keep the daily reading ID and route record unchanged.
+chapterEnds.set('3JN/1',15)
 function scripture([name,path],id='312',ref=name){
  const [book,chapter]=path.split('/')
  const range=ref.replace(/[–—]/g,'-').replace(/、/g,',')
@@ -441,7 +445,13 @@ function scripture([name,path],id='312',ref=name){
  }
  const match=range.match(/(?:^|\D)(\d+):(\d+(?:-\d+)?(?:,\d+(?:-\d+)?)*)$/)
  let verses=match?.[1]===chapter?match[2]:''
- if(!match&&['OBA','PHM','2JN','3JN','JUD'].includes(book))verses=range.match(/\s(\d+-\d+)$/)?.[1]||''
+ if(!match&&['OBA','PHM','2JN','3JN','JUD'].includes(book)){
+  const single=range.match(/(?:^|\s)(\d+(?:-\d+)?(?:,\d+(?:-\d+)?)*)(?:\s*節)?$/)
+  // Keep a bare chapter 1 in the chapter reader. Explicit verse labels take priority.
+  if(single&&(single[1]!=='1'||range.endsWith('節')))verses=single[1]
+ }
+ // The RCUV web reader combines Romans 1:3–4 and leaves the 1:4 anchor empty.
+ if(id==='2625'&&path==='ROM/1'&&verses==='4')verses='3-4'
  const end=chapterEnds.get(path)
  const valid=verses&&verses.split(',').every(part=>{
   const [lo,hi=lo]=part.split('-').map(Number)
@@ -523,9 +533,21 @@ function familyTree([heading,...notes]){
  const branch=(name,relation)=>'<li><b>'+name+'</b><small>'+relation+'</small></li>'
  return section(heading,'<div class="family"><b>他拉</b><ul>'+branch('亞伯蘭','妻子撒萊')+branch('拿鶴','亞伯蘭的兄弟')+branch('哈蘭','兒子羅得')+'</ul></div>'+paras(notes))
 }
+// CNV groups the following verses inside a note on the first verse in some readers.
+const cnvPassageNote=path=>({
+ 'ROM/16':'讀《新譯本》時，若看不見第 22 節，請按該節的註號，讀代筆者的問安。',
+ 'JHN/13':'讀《新譯本》第 32 節時，請按節首的註號看第一句，並留意後面的抄本說明。',
+ 'EPH/3':'讀《新譯本》時，若看不見第 15 節，請按該節的註號，讀天上地上的家族怎樣得名。',
+ '1TI/3':'讀《新譯本》時，若看不見第 5 節，請按該節的註號，讀照料教會的問題。',
+ '2PE/2':'讀《新譯本》時，若看不見第 8 節，請按該節的註號，讀這位義人為何傷痛。',
+ 'REV/16':'讀《新譯本》時，若看不見第 15 節，請按該節的註號，讀警醒的人有福的話。',
+ 'EPH/4':'讀《新譯本》時，若第 9–10 節沒有展開，請按第 9 節的註號，讀完關於降下和升上的兩句話。',
+ 'TIT/1':'讀《新譯本》時，若第 1 節直接跳到第 4 節，請按第 1 節的註號，讀完第 1 節後半至第 3 節。'
+})[path]||''
 function translationComparison(l,vbook){
  const [code,abbr]=vbook?[vbook.code,vbook.abbr]:({'詩篇':['PSA','詩'],'雅各書':['JAS','雅'],'馬可福音':['MRK','可']})[l.book]||['GEN','創']
  const prompt=l.compareNote||l.comparePrompt
+ const textNote=[1300,1331,1362,1363,1371,1377,1399,1449].includes(l.day)?cnvPassageNote(l.readings[0][1]):''
  const versions=[['中文標準譯本','312'],['和合本修訂版','2625'],['新譯本','40']]
  if(l.compareGroups?.length){
   const groups=l.compareGroups.map(({ref,question,phrases,explanation,path:crossPath,versionRefs})=>{
@@ -542,7 +564,7 @@ function translationComparison(l,vbook){
     '<h4>細讀譯文</h4>'+paras([explanation])+'</div>'
   })
   return '<details class="compare grouped" open><summary>三譯本對讀 · '+esc(l.compareHeading||l.book)+'</summary>'+
-   txt(l.day>=731?'按譯本名稱可閱讀所列經節。預計時間包括讀經、研讀和簡短回應。逐項對讀和延伸研究可以另留時間。':'按譯本名稱可閱讀所列經節。')+groups.join('')+(l.compareCitations?paras([l.compareCitations]):'')+'</details>'
+   txt(l.day>=731?'按譯本名稱可閱讀所列經節。預計時間包括讀經、研讀和簡短回應。逐項對讀和延伸研究可以另留時間。':'按譯本名稱可閱讀所列經節。')+(textNote?txt(textNote):'')+groups.join('')+(l.compareCitations?paras([l.compareCitations]):'')+'</details>'
  }
  const refs=l.compareRefs||[l.words[0][3].match(/\d+:\d+/)[0]]
  const links=refs.map(ref=>{
@@ -3069,7 +3091,7 @@ function act(command){
  const [a,arg]=command.split(':'),n=Number(arg)
  if(pages.includes(a)){lib=notetab=mode=cat=0;yearIndex=openSegment=-1;return go(a)}
  switch(a){
- case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':case 'nahum':case 'chronicles2':case 'zephaniah':case 'habakkuk':case 'jeremiah':case 'lamentations':case 'obadiah':case 'ezekiel':case 'daniel':case 'thessalonians2':case 'john2':case 'john1':case 'jude':case 'peter2':case 'peter1':case 'timothy2':case 'titus':case 'timothy1':case 'ephesians':case 'colossians':case 'philemon':case 'philippians':case 'romans':case 'corinthians2':case 'corinthians1':case 'john':case 'thessalonians1':case 'galatians':case 'acts':case 'luke':case 'between':case 'malachi':case 'joel':case 'nehemiah':case 'esther':case 'zechariah':case 'haggai':case 'ezra':lib=vols.find(v=>v.slug===a).lib;return go('bible')
+ case 'exodus':case 'hebrews':case 'leviticus':case 'numbers':case 'deuteronomy':case 'joshua':case 'judges':case 'ruth':case 'matthew':case 'samuel1':case 'samuel2':case 'chronicles1':case 'kings1':case 'proverbs':case 'song':case 'ecclesiastes':case 'job':case 'kings2':case 'amos':case 'hosea':case 'jonah':case 'isaiah':case 'micah':case 'nahum':case 'chronicles2':case 'zephaniah':case 'habakkuk':case 'jeremiah':case 'lamentations':case 'obadiah':case 'ezekiel':case 'daniel':case 'thessalonians2':case 'john3':case 'john2':case 'john1':case 'jude':case 'peter2':case 'peter1':case 'timothy2':case 'titus':case 'timothy1':case 'ephesians':case 'colossians':case 'philemon':case 'philippians':case 'romans':case 'corinthians2':case 'corinthians1':case 'john':case 'thessalonians1':case 'galatians':case 'acts':case 'luke':case 'between':case 'malachi':case 'joel':case 'nehemiah':case 'esther':case 'zechariah':case 'haggai':case 'ezra':lib=vols.find(v=>v.slug===a).lib;return go('bible')
  case 'psalms':lib=5;return go('bible')
  case 'james':lib=4;return go('bible')
  case 'mark':lib=3;return go('bible')
@@ -3124,7 +3146,8 @@ function act(command){
     chapters+=section('第 '+ch+' 章全文',names.map((v,i)=>'<div class="gap">'+scripture([v,path],ids[i])+'</div>').join(''),'','',false)
    }
   }
-  return modal(r[0],links+txt('按譯本名稱，在 YouVersion 閱讀所列經文。')+chapters)
+  const note=cnvPassageNote(r[1])
+  return modal(r[0],links+txt('按譯本名稱，在 YouVersion 閱讀所列經文。')+(note?txt(note):'')+chapters)
  }
  case 'complete':return complete(n)
  case 'undo':delete state.done[n];save();close();$('[data-a^="complete:"]').textContent='完成今日研讀';return toast('已取消標記')

@@ -1,6 +1,6 @@
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict')
 const node={addEventListener(){},showModal(){},close(){},querySelector(){return this},querySelectorAll(){return []}}
-const ctx=vm.createContext({reviewed:require('../CANONICAL_REVIEW_PROGRESS.json').fullTextRead.at(-1)[1],document:node,window:node,history:{},localStorage:{getItem(){return null},setItem(){}},console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum','chronicles2','zephaniah','habakkuk','jeremiah','psalms6','lamentations','obadiah','ezekiel','daniel','ezra','haggai','zechariah','esther','nehemiah','joel','malachi','between','luke','psalms7','acts','galatians','thessalonians1','thessalonians2','john','corinthians1','corinthians2','romans','philippians','philemon','colossians','ephesians','timothy1','titus','timothy2','peter1','peter2','jude','john1','john2'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
+const ctx=vm.createContext({reviewed:require('../CANONICAL_REVIEW_PROGRESS.json').fullTextRead.at(-1)[1],document:node,window:node,history:{},localStorage:{getItem(){return null},setItem(){}},console,setTimeout,clearTimeout,assert,src:[...require('../docs/study/genesis.json'),...require('../docs/study/mark.json'),...require('../docs/study/james.json'),...require('../docs/study/psalms.json'),...require('../docs/study/exodus.json'),...require('../docs/study/psalms2.json'),...require('../docs/study/hebrews.json'),...require('../docs/study/leviticus.json'),...require('../docs/study/numbers.json'),...require('../docs/study/deuteronomy.json'),...require('../docs/study/joshua.json'),...require('../docs/study/leviticus2.json'),...require('../docs/study/psalms3.json'),...['judges','ruth','matthew','samuel1','samuel2','psalms4','chronicles1','kings1','proverbs','song','ecclesiastes','job','kings2','amos','hosea','jonah','psalms5','isaiah','micah','nahum','chronicles2','zephaniah','habakkuk','jeremiah','psalms6','lamentations','obadiah','ezekiel','daniel','ezra','haggai','zechariah','esther','nehemiah','joel','malachi','between','luke','psalms7','acts','galatians','thessalonians1','thessalonians2','john','corinthians1','corinthians2','romans','philippians','philemon','colossians','ephesians','timothy1','titus','timothy2','peter1','peter2','jude','john1','john2','john3'].flatMap(f=>require('../docs/study/'+f+'.json'))]})
 for(const f of ['art','plan','route','cloud','app'])vm.runInContext(fs.readFileSync('docs/'+f+'.js','utf8').replace(/\ninit\(\)\s*$/,''),ctx)
 vm.runInContext(`
 data=src;loaded=true
@@ -29,9 +29,14 @@ for(const [j,s] of route.segments.entries()){
 const lastVerse=new Map(all.flatMap(d=>d.refs.map(r=>[r[1],r[4]])))
 function checkPassage(html,path,ref,versions,day){
  const m=ref.match(/:([0-9–、-]+)$/)
- const verses=m?m[1].replaceAll('–','-').replaceAll('、',','):/^(腓利門書|俄巴底亞書|猶大書|約翰二書|約翰三書) [0-9]+[–-][0-9]+$/.test(ref)?ref.split(' ').pop().replace('–','-'):''
- const suffix=verses&&verses!=='1-'+lastVerse.get(path)?'.'+encodeURIComponent(verses):''
+ const one=ref.match(/^(?:腓利門書|俄巴底亞書|猶大書|約翰二書|約翰三書) ([0-9–、-]+)(?: *節)?$/)
+ const range=m?.[1]||(one&&(one[1]!=='1'||ref.endsWith('節'))?one[1]:'')
+ const verses=range.replaceAll('–','-').replaceAll('、',',')
+ // The plan uses fourteen verse slots for 3 John, the web texts number the final greeting 15.
+ const last=path==='3JN/1'&&!ref.startsWith('chapter:')?15:lastVerse.get(path)
  for(const id of versions){
+  const target=id==='2625'&&path==='ROM/1'&&verses==='4'?'3-4':verses
+  const suffix=target&&target!=='1-'+last?'.'+encodeURIComponent(target):''
   const end=id==='312'?'CSBT':id==='40'?'CNV':encodeURIComponent('和合本2010 - 神版')
   assert(html.includes('bible/'+id+'/'+path.replace('/','.')+suffix+'.'+end+'"'),'verse link Day '+day+' '+ref+' '+id)
  }
