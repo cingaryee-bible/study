@@ -1389,6 +1389,11 @@ for(const id of [11126,11127,11128,11129,11130,11131,11132,11133,11134,11135,111
 assert.equal(validate(JSON.parse(JSON.stringify(state))).collected[270],'2027-01-02')
 for(const id of [11126,11127,11128,11129,11130,11131,11132,11133,11134,11135,11136,11137])assert.equal(trailCompanion(by(id)),270)
 assert(drawGift(270).includes(palDescriptions.dawnshawl))
+gift(270)
+assert(dialog.innerHTML.includes("古埃及人所敬拜的荷魯斯"))
+assert.equal(dialog.innerHTML.split(religionNotice).length,2)
+gift(269)
+assert(!dialog.innerHTML.includes(religionNotice))
 
 assert.equal(rewards[271][2],'earlystep')
 assert.deepEqual(needed(rewards[271]),[11125,11138,11139,11140,11141])

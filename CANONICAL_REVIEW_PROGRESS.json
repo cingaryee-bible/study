@@ -35,7 +35,7 @@
     ],
     [
       1096,
-      1125
+      1135
     ]
   ],
   "revised": [
@@ -53,25 +53,25 @@
     ],
     [
       1096,
-      1125
+      1135
     ]
   ],
   "pendingFullText": [
     [
-      1126,
+      1136,
       1460
     ]
   ],
   "next": {
-    "day": 1126,
-    "id": 11126,
+    "day": 1136,
+    "id": 11136,
     "book": "詩篇",
     "kind": "經文",
-    "name": "詩篇 61–62"
+    "name": "詩篇 138"
   },
   "queue": [
     [
-      1126,
+      1136,
       1460
     ]
   ],
@@ -46613,6 +46613,581 @@
         ]
       },
       "tests": 71,
+      "commit": "5b19654a1d94a82e86c2d7ddd657939d5c68a2eb"
+    },
+    {
+      "range": [
+        1126,
+        1135
+      ],
+      "date": "2027-01-02",
+      "theme": "從地極的呼求到巴比倫河邊的沉默",
+      "base": "5b19654a1d94a82e86c2d7ddd657939d5c68a2eb",
+      "build": "5cda279c16557635",
+      "entries": [
+        {
+          "day": 1126,
+          "focus": "詩 61 求領到磐石，62 稱神為磐石。安靜與傾心相容，8、10 同問倚靠誰。",
+          "reading": "61:4、7 住在神面前，5–8 王的日子、還願的日子。62:1 名詞，5 陰性單數命令，7、8 從我的到我們的避難所。",
+          "observation": "兩遍說話有救恩和盼望、動搖程度、語氣之差。兩篇共讀，在重讀題點明篇號。",
+          "meditation": "61:2–4 三幅圖，62:5、8 由心安靜到說出掛慮。",
+          "example": "收到津貼後，手指仍想再按一次計算機",
+          "response": "查看一筆收支，把想保住的東西告訴神。與之前交代功勞、分擔家事不同。",
+          "religion": "天平出自拜占庭時代埃及。看圖可辨左高右低。",
+          "voice": "我們，禱告從我的心到我們的避難所。",
+          "relation": "保留路 19:46 禱告的殿，帶到地極的禱告。詩 60 也曾向神呼求，103 向自己的心說話。撒下 7 與王年日相應，路 19:38 沒有引詩 61。",
+          "debate": "王用第三身或加上一把代禱的聲音。62:10 和修譯作仗勢欺人，其他譯本及原文可讀出倚靠的對照。",
+          "sourcesChecked": "1–27，兩篇三譯，WLC、Mechon Mamre、六處分析與三詞 BDB，Kirkpatrick、Waltke，詩 60、103、路 19、撒下 7，Met 473394 實圖及 CC0。CSBT 61、和修經 id 同號頁。",
+          "edited": true,
+          "id": 11126,
+          "book": "詩篇",
+          "range": "61、62",
+          "passage": "詩篇 61–62",
+          "revision": 2,
+          "fingerprint": "bf4e2b99734889d666bdfbfec9eb0fa3771bbf102c2e1d018eec4d0fd1cf7a6d",
+          "minutes": 29,
+          "chars": 271,
+          "comparison": [
+            "61:7",
+            "62:5"
+          ],
+          "fields": [
+            "revision",
+            "lead",
+            "rereadHint",
+            "sections",
+            "compareGroups",
+            "study",
+            "devotion"
+          ],
+          "open": [],
+          "acceptedBuild": "5cda279c16557635",
+          "screenChars": [
+            3049,
+            4385
+          ]
+        },
+        {
+          "day": 1127,
+          "focus": "詩 63:8 聲稱自己跟隨，帶出神右手扶持。9 敵人要的命就是先前渴慕、飽足的我。",
+          "reading": "和修把 5–6 排成記念、飽足。依原文詞序看，先有如筵席的比喻，後到床上。11 神或王保留代詞問題。",
+          "observation": "雙手、右手與末後說謊的口，重讀生命及活着。",
+          "meditation": "第 3–4 節要把日子用來稱頌神，8 節兩行分別我和神作主語。",
+          "example": "半夜口渴，喝過水還未睡着",
+          "response": "躺下讀兩行禱告，想不起曾得的幫助也可借詩人的話。",
+          "religion": "東希臘飲杯僅借作想像，詩人舉手沒有說舉杯。",
+          "voice": "我們，刪去「日間」推測。",
+          "relation": "詩 62 能力與慈愛，詩 42 渴想。申 10:20 同時有緊跟和奉名起誓，照亮詩 63:8、11。撒上 23、撒下 17 作背景比較。",
+          "debate": "חֲזִיתִיךָ 完成式與記念連讀，不聲稱時態決定時間。不確定追兵，保留 9–11 節追殺的威脅。",
+          "sourcesChecked": "1–22，三譯、WLC、Mechon Mamre、逐字和 BDB，Kirkpatrick、Waltke，申 10:20 加查行間本，詩 42、62、撒上 23、撒下 17，Met 240950 實圖和 CC0。CSBT、和修經 id 同版頁。",
+          "edited": true,
+          "id": 11127,
+          "book": "詩篇",
+          "range": "63",
+          "passage": "詩篇 63",
+          "revision": 2,
+          "fingerprint": "70d51fe6f183f448f14a3c5ead62b7c9f4c334d88c04cc049b58473b320f490d",
+          "minutes": 24,
+          "chars": 276,
+          "comparison": [
+            "63:2",
+            "63:11"
+          ],
+          "fields": [
+            "revision",
+            "sections",
+            "compareGroups",
+            "study",
+            "devotion"
+          ],
+          "open": [],
+          "acceptedBuild": "5cda279c16557635",
+          "screenChars": [
+            2746,
+            4171
+          ]
+        },
+        {
+          "day": 1128,
+          "focus": "詩 64 求被隱藏和埋伏傷人的用字相呼應。敵人以為無人看見，末後有人搖頭、眾人敬畏。",
+          "reading": "4、7 同副詞異拼，第一次突然射人，第二次分行有別。4、9 兩次懼怕為同一字根，1 驚嚇另字。",
+          "observation": "兩處藏身、射手和對象互換。重讀提示把中文標準譯本的突然也列明。",
+          "meditation": "1、4、9 的恐懼各異。5 互勉設計，9 傳述神的作為，避免把兩組都說成彼此鼓勵。",
+          "example": "同事聚餐時附和取笑缺席者",
+          "response": "不接話，停止助長嘲弄，求保護受威嚇的人。與半夜獨處不同。",
+          "religion": "新亞述尼姆魯德箭頭作比喻參照，不能代詩篇定年。",
+          "voice": "我們。日常附和與蓄意串謀有別，關注施言者和聽者。",
+          "relation": "承接詩 63 說謊的口。詩 57 網羅和跌入自挖的坑，賽 29 陶匠與泥的詰問。",
+          "debate": "3、5 דָּבָר 的辭義和 8 使跌倒者未明。希伯來重音分行和中譯 7 不同。",
+          "sourcesChecked": "1–21，三譯，WLC、Mechon Mamre、分析及 BDB，Kirkpatrick 3、7–8、Waltke，詩 63、57、賽 29，Met 324377 實圖和 CC0。CSBT、和修經 id 同版頁。",
+          "edited": true,
+          "id": 11128,
+          "book": "詩篇",
+          "range": "64",
+          "passage": "詩篇 64",
+          "revision": 2,
+          "fingerprint": "bb09c8d2c200488e4a4f2d47786cd7633f816c497d191f67de1ae6d003369eac",
+          "minutes": 23,
+          "chars": 264,
+          "comparison": [
+            "64:4",
+            "64:9"
+          ],
+          "fields": [
+            "revision",
+            "rereadHint",
+            "words",
+            "compareGroups",
+            "questions"
+          ],
+          "open": [],
+          "acceptedBuild": "5cda279c16557635",
+          "screenChars": [
+            2857,
+            4055
+          ]
+        },
+        {
+          "day": 1129,
+          "focus": "詩 65 從錫安聽到地極的歡呼，從神以大能束腰轉到小山以歡樂束腰。",
+          "reading": "3 單數轉複數，神親自赦免，4 揀選親近的人；7 平靜海和喧嘩的萬民，9–10 澆透犁溝。",
+          "observation": "3 人稱，6、12 兩個動詞與同一畫面，7、13 音響轉折。",
+          "meditation": "3–4 人不勝罪，仍蒙赦免親近。9–10 田地的工作連到一餐。",
+          "example": "洗米時顧念早已滲入田地的水",
+          "response": "飯前感謝供應，為耕作者全家夠吃禱告。",
+          "religion": "埃及浮雕辨認大麥長芒，非詩中穀物鑑定。",
+          "voice": "我們，飲食感恩兼顧農戶，不推論欠收是未蒙赦免。",
+          "relation": "詩 61 遠處呼求，62 靜默，64 懼怕。詩 46 海、河、萬邦；賽 55 雨雪及受造物的歡欣。",
+          "debate": "1 靜默等候或理當讚美；3 第一人稱可代表整體。節期之說列明兩位作者的理據，保留未決。",
+          "sourcesChecked": "1–22，三譯含 CSBT 註、WLC、Mechon Mamre、BDB、分析，Kirkpatrick、Waltke 另核 Swete 七十士本，詩 61、62、64、46，賽 55，Met 544065 實圖和 CC0。CSBT、和修經 id 同版頁。",
+          "edited": true,
+          "id": 11129,
+          "book": "詩篇",
+          "range": "65",
+          "passage": "詩篇 65",
+          "revision": 2,
+          "fingerprint": "99fe3fcba45faf2fd9fe49a2729aee38dfb8f1bf76f75a5ed2f7d1745688cf52",
+          "minutes": 24,
+          "chars": 255,
+          "comparison": [
+            "65:1",
+            "65:3"
+          ],
+          "fields": [
+            "revision",
+            "lead",
+            "sections",
+            "studyNotes"
+          ],
+          "open": [],
+          "acceptedBuild": "5cda279c16557635",
+          "screenChars": [
+            2844,
+            3975
+          ]
+        },
+        {
+          "day": 1130,
+          "focus": "詩 66 來看、來聽，聽眾由全地到敬畏神的人；67 由求福到全地認識。",
+          "reading": "腳未搖動仍經水火，還願追述急難。67 祝福裏的代詞改變，3、5 圍着公正的治理和引導。",
+          "observation": "66:5、16 邀請，13 主語轉為我。67:4 歡呼的理由。",
+          "meditation": "口舌和心按 66:13–19 可答；67:1–4 所受的福與萬族得知的救恩。",
+          "example": "從傳譯中聽懂另一種語言的禱告，記住一個地名",
+          "response": "按詩 67:3–5 為當地的人求公正和引導。",
+          "religion": "燔祭與還願並讀。Davies 墓畫摹本看穀物。",
+          "voice": "我們。重寫與第 1120 日重複的翻閱代禱訊息，從聽一人的見證到聽各族為何歡呼。",
+          "relation": "詩 65 田野歌唱。出 14 步行過海，詩 66 河名不定。民 6:22–27 亞倫與兒子向以色列祝福，詩 67 轉向群體祈求。核日序 171、275。",
+          "debate": "代表或個人，祈求或宣認並存。不能從 66:18 反推他人未蒙垂聽的原因。",
+          "sourcesChecked": "1–24，兩篇三譯、WLC、Kirkpatrick、NET、行間本與 BDB，民 6、詩 65、出 14，Met 544555 實圖及 CC0。",
+          "edited": true,
+          "id": 11130,
+          "book": "詩篇",
+          "range": "66、67",
+          "passage": "詩篇 66–67",
+          "revision": 2,
+          "fingerprint": "ac028c57326bf2629ea711a8eabd8a4ba77cde22e434adc094c6360cf119cf26",
+          "minutes": 26,
+          "chars": 280,
+          "comparison": [
+            "67:2",
+            "67:4"
+          ],
+          "fields": [
+            "revision",
+            "lead",
+            "sections",
+            "words",
+            "compareGroups",
+            "studyNotes",
+            "devotion",
+            "action"
+          ],
+          "open": [],
+          "acceptedBuild": "5cda279c16557635",
+          "screenChars": [
+            3181,
+            4264
+          ]
+        },
+        {
+          "day": 1131,
+          "focus": "詩 68 主出行也使人安居，受供獻也背重擔。18 收取、35 賜給、弗 4:8 賜給不能互換。",
+          "reading": "11 報信婦女為陰性複數，12 君王奔逃。17 原文難句、19 背負對象、22 帶回誰、30 誰被趕散都保留差別。",
+          "observation": "由照料孤兒、寡婦、孤獨者、被囚者到傳報、分掠物和擊鼓，18、29、35 給受方向清楚。",
+          "meditation": "5–6、19 讓讀者重讀 35，三處婦女沒有一概排進進殿隊伍。",
+          "example": "散會後有人在門邊等，邀請同行",
+          "response": "打招呼，同行前先詢意願，尊重獨處。",
+          "religion": "民 10 約櫃出發的祈求、士 5 西奈與羊圈互照。塞浦路斯鼓手姿勢不證以色列服飾。",
+          "voice": "我們。把「天天」連到恆常的關心。",
+          "relation": "詩 67 邀萬民唱。詩 68:18 受禮物，34 承認大能，35 給力量。弗 4:7–16 從基督賜人到全身受裝備，舉 11 節第二次「給」為證。",
+          "debate": "七十士本 ἔλαβες、弗 4:8 ἔδωκεν 人稱動詞方向俱變。Baugh 全詩解讀與 NET 異本、詩歌可能性並列，不斷定中介。",
+          "sourcesChecked": "1–22，三譯正文和註、WLC、逐字、BDB，Kirkpatrick、NET 詩和弗、Swete、SBL、Baugh，民 10、士 5、詩 67、弗 4，Met 241236 實圖與 CC0。",
+          "edited": true,
+          "id": 11131,
+          "book": "詩篇",
+          "range": "68",
+          "passage": "詩篇 68",
+          "revision": 2,
+          "fingerprint": "da10218c7b3845e6e690f6685c564ce0c3cdabbc094bb225b1d8ea8b980f57d2",
+          "minutes": 33,
+          "chars": 258,
+          "comparison": [
+            "68:18",
+            "68:35"
+          ],
+          "fields": [
+            "revision",
+            "sections",
+            "compareGroups",
+            "studyNotes",
+            "questions"
+          ],
+          "open": [],
+          "acceptedBuild": "5cda279c16557635",
+          "screenChars": [
+            3484,
+            4692
+          ]
+        },
+        {
+          "day": 1132,
+          "focus": "詩 69:4–5 一件遭誣的事與承認自己有罪同時成立。5、19 兩處「你知道」連起。",
+          "reading": "無故限定恨意，受欺者不必先自證一生無罪。3、21 乾渴，6、32 記掛別人的心，12、30 歌聲互換。28 的申訴保留嚴厲程度。",
+          "observation": "和修 5「你原知道」、19「你知道」，不把中文短語誤作逐字重複。",
+          "meditation": "兩次知道，6、20、32 從別人受影響到自己的心受傷、盼他人的心甦醒。",
+          "example": "願為一句重話道歉，也希望澄清自己沒說過的話",
+          "response": "可只向神說出委屈，沒有強迫受害者配上一項過失。",
+          "religion": "生命冊在此有求仇敵死亡的分量，不能逕作末後判決。亞述渡河圖看水勢，不定歷史現場。",
+          "voice": "我們，私下分辨，避免把澄清責任加到受害者身上。",
+          "relation": "回查第三年無故與認罪。哀 3:52–55 無故、眾水、求告可對讀，並非確定引文。詩 35:19 與 69:4 同表無故，約 15:25 不獨定一處。約 2、羅 15 各取 9 半行，來 4 區分無罪基督。約 19 喝醋，徒 1:20 前句由複轉單，後句詩 109:8，羅 11 有餘民、頑梗與禁止誇口。",
+          "debate": "希伯來文 חִנָּם 及兩處七十士本 δωρεάν 同義。徒 1:20 不把詩 69 和 109 全部咒願套入猶大，羅 11 不轉成民族咒詛。",
+          "sourcesChecked": "1–24，三譯、WLC、BDB、行間本、Kirkpatrick、NET、Köstenberger 與全部對讀。另查哀 3、詩 109、Swete 詩 35、69、SBL 約 2、15、羅 11、15、徒 1。Met 322612 實圖與 CC0。",
+          "edited": true,
+          "id": 11132,
+          "book": "詩篇",
+          "range": "69",
+          "passage": "詩篇 69",
+          "revision": 2,
+          "fingerprint": "6d4e09659f6bf8a95b878d48be20aaa546282ed4ca99534dc6bc582465b7b208",
+          "minutes": 32,
+          "chars": 259,
+          "comparison": [
+            "69:5",
+            "69:19"
+          ],
+          "fields": [
+            "revision",
+            "observe",
+            "sections",
+            "studyNotes",
+            "action"
+          ],
+          "open": [],
+          "acceptedBuild": "5cda279c16557635",
+          "screenChars": [
+            3277,
+            4563
+          ]
+        },
+        {
+          "day": 1133,
+          "focus": "詩 70、71 快來與常常同在。71:9、18 的我在祈求，11 他遭神離棄是仇敵判斷。",
+          "reading": "求救急而仍懷念後世的人。71:3、6、14 תָמִיד 與 70:4 常說相應。17–18 直到如今、直到我宣揚。",
+          "observation": "分辨尋索性命、尋求神，並聽清誰把顧慮說成定論。",
+          "meditation": "70:5 想聽見哪一句，71:9、18 比較第二次的盼望。",
+          "example": "讓家人講完說過許多次的舊事",
+          "response": "聽完再問今天的感受，求神讓年長者有時間和聽者。",
+          "religion": "豎琴只供觀察形制。71 無希伯來詩題，沒有假設 70 的大衛也是 71 的說話人。",
+          "voice": "我們，讓長者自己決定重述往事的原因。",
+          "relation": "由 69:29、30 困苦轉稱謝。核第 671 日詩 40 顧念、第 531 日詩 31 巖石。",
+          "debate": "71:12、20 寫讀傳統，20 前二動詞雙形，末句單數。許多苦難以後再活不單憑此節斷言某種復活教義。",
+          "sourcesChecked": "1–27，兩篇三譯、WLC、Mechon Mamre 71:12、20、BDB、行間本、Kirkpatrick、NET，詩 40、69、31，Met 555866 實圖及 CC0。",
+          "edited": true,
+          "id": 11133,
+          "book": "詩篇",
+          "range": "70、71",
+          "passage": "詩篇 70–71",
+          "revision": 2,
+          "fingerprint": "2b5870fa6d59bfa5a10acfbaf664248c2631b2a49ac3257c58668d9c7f3e1635",
+          "minutes": 26,
+          "chars": 254,
+          "comparison": [
+            "71:18",
+            "71:20"
+          ],
+          "fields": [
+            "revision",
+            "sections",
+            "words",
+            "compareGroups"
+          ],
+          "open": [],
+          "acceptedBuild": "5cda279c16557635",
+          "screenChars": [
+            3310,
+            4510
+          ]
+        },
+        {
+          "day": 1134,
+          "focus": "詩 135 風與氣息同字，法老的臣僕和耶和華的僕人同詞不同主。",
+          "reading": "7 和 17 兩處 רוּחַ，天邊的風和口裏的氣息。115 沒有氣息一句，135 添加，切勿說是留下。",
+          "observation": "1–2 和修合節。9、14 屬誰，15–20 偶像缺氣，四組人開口。",
+          "meditation": "14 憐憫僕人，18 倚靠的後果。",
+          "example": "下班後轉車走樓梯趕到聚會，先聽別人唱",
+          "response": "讀四次邀請，疲倦時可只為神憐憫感謝。",
+          "religion": "以色列敬拜中的偶像批判，慎待長子死亡，不拿得地敘事替殺戮背書。日本《庄野驟雨》藉傘和樹辨風。",
+          "voice": "我們，留意沒力氣唱的人。",
+          "relation": "核第 1104 日詩 72、第 1038 日詩 134、第 181 日詩 136。由 71 的口唱到 135 侍立者。申 32:36 憐憫無助者，出 12 在囚者，耶 10 風和氣息，詩 115 倚靠和稱頌。",
+          "debate": "4 寶貴產業和 12 得地為業原文異詞。14 伸冤依平行句取義。Waltke 本頁誤標申 32:26，對照原章確認應為 32:36。",
+          "sourcesChecked": "1–21，三譯、WLC、逐字及 BDB、Kirkpatrick、Waltke（以搜尋進入原頁），詩 134、115、136，出 12、申 32、耶 10，Met 36521 實圖及 CC0。",
+          "edited": true,
+          "id": 11134,
+          "book": "詩篇",
+          "range": "135",
+          "passage": "詩篇 135",
+          "revision": 2,
+          "fingerprint": "f12e0593c81246b7070b0784fbba23f956dc4afcb1355fa2ed8d78a2271f4a68",
+          "minutes": 24,
+          "chars": 252,
+          "comparison": [
+            "135:7",
+            "135:17"
+          ],
+          "fields": [
+            "revision",
+            "lead",
+            "sections",
+            "studyNotes",
+            "devotion"
+          ],
+          "open": [],
+          "acceptedBuild": "5cda279c16557635",
+          "screenChars": [
+            2670,
+            3764
+          ]
+        },
+        {
+          "day": 1135,
+          "focus": "詩 137 由追想錫安、誓不忘記到求神記得城破之日。詩中有福兩次對準願意報復者，保留哀歌的衝擊。",
+          "reading": "河邊點歌者和呼喊拆城者分屬巴比倫與以東，7 命令式向神，8–9 轉向巴比倫。右手和舌頭連回琴與歌。",
+          "observation": "1、6、7 記憶的主體不同，3、4 同一歌兩種稱呼。避免題目先說有兩個歌名。",
+          "meditation": "受逼唱歌，仍可向神申訴。保留第 7 節為讀者自選的停留點，不迫使重述創傷。",
+          "example": "追思聚會有些人未必能聽完熟悉的歌",
+          "response": "只向神說出一件不願被忘記的事。禱告求神止暴、保護孩子、保守我們不動手。",
+          "religion": "塞浦路斯琴手只看姿勢。俄、賽 13 與城破哀聲並讀；路 6 愛敵、羅 12 伸冤不抹掉追討的禱告。",
+          "voice": "我們。剔除對方必然看見琴的細節，保留不唱和離場的自由。",
+          "relation": "年三 776 王席和河邊各有視角；879 耶 29 信在先，為寄居城求平安和思念故城並存；896 耶 51:50–51 追想城與辱，906 哀 5:1 求顧念，909 俄 11 旁觀和哄嚷。詩中未命名河流，不指定結 1 迦巴魯河。",
+          "debate": "5 忘記、補詞技巧或改讀枯萎；河邊追述不指定寫作地。8–9 即使按 Simango 提到的戰爭誇張語理解，也不抹掉仇敵孩子死亡，未說詩人自己的孩子遭害。",
+          "sourcesChecked": "1–24，三譯、WLC、分析及 BDB，Kirkpatrick、Waltke（搜尋進入原頁）、Simango D.2–3 E.2、van Rooy 詩 137 及結論，王下 25、俄、賽 13、耶 29、路 6、羅 12；補 25、26 耶 51 和哀 5，另核結 1。Met 241227 實圖及 CC0。",
+          "additionalSources": [
+            [
+              "和合本修訂版・神版｜耶 51:50–51，遠方的追想",
+              "https://www.bible.com/id/bible/2625/JER.51.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+              "經文對讀"
+            ],
+            [
+              "和合本修訂版・神版｜哀 5:1，求耶和華顧念",
+              "https://www.bible.com/id/bible/2625/LAM.5.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88",
+              "經文對讀"
+            ]
+          ],
+          "edited": true,
+          "id": 11135,
+          "book": "詩篇",
+          "range": "137",
+          "passage": "詩篇 137",
+          "revision": 2,
+          "fingerprint": "aa4c6b9fec7ff2a62c0ead601cb3febc803d949e7c3252167cfbcfbae80ca43d",
+          "minutes": 23,
+          "chars": 271,
+          "comparison": [
+            "137:5",
+            "137:7"
+          ],
+          "fields": [
+            "revision",
+            "lead",
+            "sections",
+            "study",
+            "studyNotes",
+            "devotion",
+            "questions",
+            "sources"
+          ],
+          "open": [],
+          "acceptedBuild": "5cda279c16557635",
+          "screenChars": [
+            2983,
+            4308
+          ]
+        }
+      ],
+      "translationGroups": 20,
+      "phraseChecks": 60,
+      "sourceCount": 236,
+      "checks": "第 1131、1132 日估時 33 和 32 分鐘。詩 68 可在 18 節升高與 19 節天天負重之間稍歇，詩 69 先讀兩個「知道」，新約對讀另收。第 1130 日改寫翻閱代禱訊息的例子，避開第 1120 日，從傳譯聽懂地名，跟不同族群一同為公義祈求。第 1134 日改作下班趕路，保留聽別人唱的選擇。第 1135 日兩句有福仍完整討論，默想可只到第 7 節。譯本相同而介面語區有別的回查按篇記。第 1134 日以申 32:36 核對註釋誤標。",
+      "transition": "第 1125 日耶穌說禱告的殿，次日聽見從地極而來的祈禱。十二日詩篇中，先讀 61–71、135 及 137。補明第 1104 日已讀 72，第 1038 日讀過 134，第 181 日讀過 136。由殿院中人人受邀的頌讚，轉到被擄者被逼唱歌，詩人的沉默也值得尊重。",
+      "technology": "第 269 號向上升的秤盤按 11126 獨立解鎖。核直譯和補詞「這端」、句末 יַחַד 及 Kirkpatrick 對比較讀法的異議，另核拜占庭時期天平 14.2.2a-e。晨光旅伴尚欠兩篇，另用獨立已讀資料測第 270 號在 11126 的小知識。核 The Met 26.7.991 的年代與 Horus Behdety，修正文化歸屬，補獨立研究說明。Chromium 390 和 WebKit 320 各由第 1126 日文章及背包點開，圖說、兩段經文、研究說明一次及收起返回通過。另測天平無需說明。先核兩首三譯、四處希伯來文、Kirkpatrick 及館藏與授權。詩 61:2 與 139:10 的 תַנְחֵנִי 在此分別按第二人稱陽性單數、第三人稱陰性單數讀。完成單元的實際觸發和離線重開留待第 1137 日驗收。",
+      "mobile": {
+        "chromium320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 236,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 236,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit320": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 236,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit390": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 236,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium320Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 236,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "chromium390Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 236,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit320Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 236,
+          "imageCount": 10,
+          "closedBibliography": 10
+        },
+        "webkit390Open": {
+          "days": 10,
+          "overflow": 0,
+          "threeVersionLinks": 60,
+          "references": 236,
+          "imageCount": 10,
+          "closedBibliography": 10
+        }
+      },
+      "offline": {
+        "version": "5cda279c16557635",
+        "start": 1126,
+        "end": 1135,
+        "days": [
+          [
+            1126,
+            11126,
+            600
+          ],
+          [
+            1127,
+            11127,
+            600
+          ],
+          [
+            1128,
+            11128,
+            482
+          ],
+          [
+            1129,
+            11129,
+            600
+          ],
+          [
+            1130,
+            11130,
+            599
+          ],
+          [
+            1131,
+            11131,
+            600
+          ],
+          [
+            1132,
+            11132,
+            574
+          ],
+          [
+            1133,
+            11133,
+            600
+          ],
+          [
+            1134,
+            11134,
+            599
+          ],
+          [
+            1135,
+            11135,
+            600
+          ]
+        ],
+        "rewards": [
+          [
+            269,
+            "向上升的秤盤",
+            "breathscale",
+            "psalms-1064-473394.jpg",
+            [
+              11126
+            ]
+          ]
+        ],
+        "packs": [
+          51
+        ]
+      },
+      "tests": 71,
       "commit": null
     }
   ],
@@ -75938,8 +76513,8 @@
     "baseline": "e0d4156a003f229220a4438a50df6ad565e4af26",
     "main": "4227392c328c5f7276e013ee955c8bcabe751ed2",
     "date": "2027-01-02",
-    "days": 30,
-    "batches": 3,
+    "days": 40,
+    "batches": 4,
     "acceptance": {
       "fullTextComplete": false,
       "editorialComplete": false,
@@ -76230,7 +76805,12 @@
       {
         "day": 1135,
         "id": 11135,
-        "task": "向神申訴"
+        "task": "向神申訴",
+        "result": "哀 5:1 求顧念遭遇，詩 137:7 求神記得以東的喊聲。連讀俄 11–12，8–9 節的報復願望不可作為傷人的命令。",
+        "resolvedIn": [
+          1126,
+          1135
+        ]
       },
       {
         "day": 1290,
@@ -76250,7 +76830,12 @@
       {
         "day": 1135,
         "id": 11135,
-        "task": "思鄉與平安"
+        "task": "思鄉與平安",
+        "result": "耶 29 的信先於城破。為寄居地求平安，仍可如耶 51:50–51 所說在遠方追想耶路撒冷。",
+        "resolvedIn": [
+          1126,
+          1135
+        ]
       },
       {
         "day": 1142,
@@ -76305,12 +76890,22 @@
       {
         "day": 1132,
         "id": 11132,
-        "task": "無故與認罪"
+        "task": "無故與認罪",
+        "result": "哀 3:52–55 可比詩 69 的無故受追和眾水。第 4 節拒認誣告，第 5 節承認愚昧，19 節神知道羞辱。不要求受傷者先列自己的過失。",
+        "resolvedIn": [
+          1126,
+          1135
+        ]
       },
       {
         "day": 1135,
         "id": 11135,
-        "task": "河邊與記憶"
+        "task": "河邊與記憶",
+        "result": "王下 25 末有王席，詩 137 的流亡者在河邊追思。不能指定為結 1 的迦巴魯河，不能由回憶的口吻確定寫作地點。",
+        "resolvedIn": [
+          1126,
+          1135
+        ]
       },
       {
         "day": 1295,
@@ -76863,15 +77458,15 @@
     "fullTextRead": [
       [
         1096,
-        1125
+        1135
       ]
     ],
     "pending": [
       [
-        1126,
+        1136,
         1460
       ]
     ],
-    "version": "adc4d9199cfd7d07"
+    "version": "5cda279c16557635"
   }
 }
