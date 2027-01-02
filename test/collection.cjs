@@ -2225,6 +2225,7 @@ assert(guideShelf().includes("兩封信都說要記賬。收到禮物的是保�
 for(const id of [11328,11331])assert.equal(articleGuides(id).includes(asGuide(309)),[11328,11331].includes(id))
 assert.equal(validate(JSON.parse(JSON.stringify(state))).collected[309],'2027-01-02')
 assert(drawGift(309).includes('<svg'))
+assert(scripture(['腓利門書 18–19','PHM/1']).includes('/312/PHM.1.18-19.CSBT'))
 
 // 束腰的手巾 · Unit completion and article links have different scopes.
 assert.equal(rewards[310][2],'girdedtowel')

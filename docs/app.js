@@ -2487,7 +2487,7 @@ function knowledge(i,j=0,present=modal){
   pleapaws:["使徒行傳 26:1–2","ACT/26"],
   driftingboat:["使徒行傳 27:30–32","ACT/27"],
   stridepaws:["腓立比書 4:1","PHP/4"],
-  accountstylus:["腓利門書 18–19 節","PHM/1"],
+  accountstylus:["腓利門書 18–19","PHM/1"],
   vinelovepaws:["約翰福音 17:20–26","JHN/17"],
   shoreembers:["約翰福音 21:9–12","JHN/21"],
   writerpaws:["約翰福音 21:24–25","JHN/21"],
