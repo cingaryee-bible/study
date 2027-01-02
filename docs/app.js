@@ -670,6 +670,7 @@ function notebook(){return '我的讀經手帳\n\n'+all.filter(l=>hasNote(l.id))
 // The much shorter field-note lists are still used for links and museum notes.
 const companionUnits={
  trackpaws:{name:"從蒙召到亞伯拉罕的足跡，誰因信成為一家？",ids:[11281,11282,11283,11284,11285,11286,11287]},
+ westwardpaws:{name:"在神的憐憫裏，怎樣用身體彼此服事？",ids:[11297,11298,11299,11300,11301,11302,11303]},
  frondpaws:{name:"從拉撒路的墳墓到棕枝下的歡呼，誰信所聽見的？",ids:[11275,11276,11277,11278,11279,11280]},
  lambpaws:{name:"從有人被趕出去，到羊聽見牧人的聲音跟他走",ids:[11271,11272,11273,11274]},
  lenspaws:{name:"從節期裏的議論到聖殿裏的爭辯，誰肯先聽？",ids:[11265,11266,11267,11268,11269,11270]},
@@ -2355,7 +2356,12 @@ exhibits.romanGraft=["romans-olive.jpg","手握橄欖枝｜埃及阿瑪爾納時
 registerStudyExtras([
  ["graftshoot","接上的野橄欖枝",[11295],"romanGraft","羅馬書 11:17–24","ROM/11","誰的手在接枝？","八節裏說了六次「接」，哪一次看得見接枝的人？","先讀第 17、19 節。新來的枝子說起自己給接了上去，又想出一個理由，別的枝子是為了給它騰出位置才折下來的。到第 23 節，先讀到原來的枝子也可以被接上去。這一節還有第二個「接」字，說到神能重新把它們接上。讀到這裏，接枝的那雙手終於出現了。","把第 17、19、23、24 節的「接」字圈起來。希臘文六次用同一個動詞，五次是被動，只有一次是主動。再看看自己的手。如果我們是給接上去的枝子，有權指着旁邊的位置，說哪一枝不能再接回來嗎？","插畫有兩種顏色的枝條，讓我們找出接駁的地方。細長的葉子參考古埃及浮雕，綁帶和接縫是示意。保羅說到野橄欖枝和栽種的樹，沒有說用哪種嫁接方法。單看葉色也分不出哪枝是野生的。",[["和合本修訂版・神版｜羅馬書 11","https://www.bible.com/bible/2625/ROM.11.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜羅馬書 11","https://biblehub.com/sbl/romans/11.htm"],["Bible Hub｜羅 11:17 逐詞形態，含接枝動詞","https://biblehub.com/interlinear/romans/11-17.htm"],["Bible Hub｜羅 11:19 逐詞形態，含接枝動詞","https://biblehub.com/interlinear/romans/11-19.htm"],["Bible Hub｜羅 11:23 逐詞形態，含接枝動詞","https://biblehub.com/interlinear/romans/11-23.htm"],["Bible Hub｜羅 11:24 逐詞形態，含接枝動詞","https://biblehub.com/interlinear/romans/11-24.htm"],["Thayer｜ἐγκεντρίζω，嫁接及羅 11 的用法","https://biblehub.com/greek/1461.htm"],["Philip F. Esler｜Ancient Oleiculture and Ethnic Differentiation，栽培慣例與比喻方向，僅用公開摘要","https://journals.sagepub.com/doi/10.1177/0142064X0302600106"]]]
 ])
-const postReadingKinds=new Set(['graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.westwardpaws="藍灰白貓繫着珊瑚紅領巾，兩隻前掌向右捧出一個打了結的金黃色包袱。"
+exhibits.romanCarrier=["romans-carrier.jpg","斯特凡諾・德拉貝拉《風景組畫》第七幅｜約 1641 年，蝕刻版畫。從左邊的帆船沿岸望向右邊的大樹，兩者中間有個背着我們走的人。他拿着的袋子垂在哪一邊？這是後世畫家眼中的旅途，不能據此推算非比走過哪條路。","The Met · The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1960 · 60.623.18(7) · CC0","https://www.metmuseum.org/art/collection/search/377358"]
+registerStudyExtras([
+ ["westwardpaws","送行旅伴",[11301,11302],"romanCarrier","羅馬書 15:24","ROM/15","幫助過他的人","保羅還沒到羅馬，已經請人為誰開門？","保羅盼望路過羅馬，讓當地信徒送他繼續上路。原文 προπεμφθῆναι（propemphthēnai）是被動的，說他盼望由別人送行。送行可以包括幫忙預備旅途所需，這裏沒有列出他想請人預備甚麼。","先把手指停在第十五章的「你們」。翻到 16:1–2，還是這群「你們」，現在保羅請他們接待誰？試在和修第 2 節找出四次「幫助」。讀到末尾才發現，保羅自己也曾受過非比的幫助。你能從句末倒讀回去，說出這份幫助經過了哪些人嗎？","小貓把一個紮緊的布包送到前面。版畫裏的旅人帶着一袋行李，我們把這個細節畫成一個快要交到別人手上的金黃包袱。經文沒有提到非比或保羅帶着這個包袱。",[["和合本修訂版・神版｜羅馬書 15","https://www.bible.com/bible/2625/ROM.15.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜羅馬書 15","https://biblehub.com/sbl/romans/15.htm"],["和合本修訂版・神版｜羅馬書 16","https://www.bible.com/bible/2625/ROM.16.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜羅馬書 16","https://biblehub.com/sbl/romans/16.htm"],["Thayer｜προπέμπω，送行與預備路上所需","https://biblehub.com/greek/4311.htm"],["Bible Hub｜羅 15:24，送行的不定詞","https://biblehub.com/interlinear/romans/15-24.htm"],["Bible Hub｜羅 16:2，請求與理由","https://biblehub.com/interlinear/romans/16-2.htm"],["H. C. G. Moule｜羅 16:2，幫助她與她素來幫助人","https://biblehub.com/commentaries/cambridge/romans/16.htm"]]]
+])
+const postReadingKinds=new Set(['westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2413,6 +2419,7 @@ function knowledge(i,j=0,present=modal){
  const museum=exhibits[key].length>2?figure([path,label,label,exhibits[key][2],exhibits[key][3],'']):figure([file,label,label,'The Met · 公有領域 · 查看館藏及出處',obj,''])
  const parallels={
   trackpaws:["羅馬書 4:9–12","ROM/4"],
+  westwardpaws:["羅馬書 16:1–2","ROM/16"],
   frondpaws:["約翰福音 12:37–43","JHN/12"],
   lambpaws:["約翰福音 10:3–5","JHN/10"],
   lenspaws:["約翰福音 8:15–18","JHN/8"],
@@ -2545,6 +2552,7 @@ function bag(){
 }
 function trailCompanion(l){
  if(companionUnits.trackpaws.ids.includes(l.id)&&got(companionIds.trackpaws))return companionIds.trackpaws
+ if(companionUnits.westwardpaws.ids.includes(l.id)&&got(companionIds.westwardpaws))return companionIds.westwardpaws
  if(companionUnits.frondpaws.ids.includes(l.id)&&got(companionIds.frondpaws))return companionIds.frondpaws
  if(companionUnits.lambpaws.ids.includes(l.id)&&got(companionIds.lambpaws))return companionIds.lambpaws
  if(companionUnits.lenspaws.ids.includes(l.id)&&got(companionIds.lenspaws))return companionIds.lenspaws
