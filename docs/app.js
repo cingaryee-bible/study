@@ -678,6 +678,7 @@ const companionUnits={
  stridepaws:{name:"從第一天起，誰和保羅一起為福音出力？",ids:[11318,11319,11320,11321,31322,11324,11325,11326,11327,11328,11329]},
  vinelovepaws:{name:"從洗腳到為後來相信的人禱告，主怎樣愛到底？",ids:[11332,11333,11334,11335,11336,11337,11338,11339,11340,11341]},
  writerpaws:{name:"從被捕到海邊，誰看見、作證，又把事情寫下來？",ids:[11342,11343,11344,11345,11346,11347,11348,11349,11350,11351]},
+ braidpaws:{name:"從聽見福音到傳閱書信，誰使眾人連在一起？",ids:[11352,11353,11354,11355,11356,11357,11358]},
  frondpaws:{name:"從拉撒路的墳墓到棕枝下的歡呼，誰信所聽見的？",ids:[11275,11276,11277,11278,11279,11280]},
  lambpaws:{name:"從有人被趕出去，到羊聽見牧人的聲音跟他走",ids:[11271,11272,11273,11274]},
  lenspaws:{name:"從節期裏的議論到聖殿裏的爭辯，誰肯先聽？",ids:[11265,11266,11267,11268,11269,11270]},
@@ -2418,7 +2419,12 @@ exhibits.colRobe=["colossians-wool.jpg","羊毛長衣｜一般認為來自埃及
 registerStudyExtras([
  ["newtunic","穿上的新衣",[11356],"colRobe","歌羅西書 3:9–12","COL/3","穿好了，還要再穿？","早上穿好衣服，通常不會再有人叫我們穿一次。這裏相隔兩節，為甚麼又叫我們「穿上」？","第 9 節說不要彼此說謊，接着給出理由。舊人已經脫下，新人已經穿上。這一次的「穿上」是 ἐνδυσάμενοι（endysamenoi），一個分詞，跟前面的「脫去」挨在一起，說明他們已經有了怎樣的改變。","第 12 節給眾人的吩咐也用這個動詞 ἐνδύσασθε（endysasthe）。請先讀一遍吩咐前的三個稱呼，再讀要穿的五樣東西。假如明天需要對一個人多一點忍耐，這件衣服是讓我們換取蒙愛的資格，還是讓已經蒙愛的人穿出門？","袍子有兩條縱紋和圓形花飾。紋飾借自埃及羊毛長衣，短袖、衣領和配色是想像的。書信借用了穿衣的動作，沒有指定必須穿哪種袍子。",[["和合本修訂版・神版｜歌羅西書 3","https://www.bible.com/bible/2625/COL.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜歌羅西書 3","https://biblehub.com/sbl/colossians/3.htm"],["Bible Hub｜西 3:9 原文對照","https://biblehub.com/interlinear/colossians/3-9.htm"],["Bible Hub｜西 3:10 原文對照","https://biblehub.com/interlinear/colossians/3-10.htm"],["Bible Hub｜西 3:12 原文對照","https://biblehub.com/interlinear/colossians/3-12.htm"],["Thayer｜ἐνδύω，穿上衣服，比喻穿上新人和品格","https://biblehub.com/greek/1746.htm"]]]
 ])
-const postReadingKinds=new Set(['newtunic','writerpaws','shoreembers','vinelovepaws','girdedtowel','accountstylus','stridepaws','driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
+palDescriptions.braidpaws="白底灰紋小貓穿淡黃色短衣，兩爪把紅、黃、藍綠三條帶子編在一起，帶尾向兩邊散開。"
+exhibits.colBinding=["colossians-braid.jpg","棗椰葉編帶｜拜占庭時期埃及，約公元 580–640 年。長 35 厘米。沿着一條纖維看下去，看它在哪裏走到另一條的底下，又從哪裏露出來。這段編帶能讓人看清交錯的方向，不用來推斷歌羅西人的衣飾。","The Met · Rogers Fund, 1914 · 14.1.564 · CC0","https://www.metmuseum.org/art/collection/search/475029"]
+registerStudyExtras([
+ ["braidpaws","編帶旅伴",[11355,11356],"colBinding","歌羅西書 2:2、19","COL/2","愛怎樣把人連起來？","讀到身體，會想到筋絡。讀到愛，怎麼又遇見同一個字？","第 2 節說起人的心，第 19 節說起整個身體。兩處都用 συμβιβάζω（symbibazō）說彼此連在一起。這次請找出第 19 節跟關節並排的另一樣東西。那是「筋絡」，希臘文用複數 συνδέσμων（syndesmōn）。","到了 3:14，筋絡這個字換作單數 σύνδεσμος（syndesmos），說到把事物維繫起來的力量。和修說愛是「貫通全德的」。試把前面的溫柔和忍耐放在一起。若欠了愛，忍了很久才說的一句話，聽起來就一定溫柔嗎？","小貓把散開的三條彩帶編在一起，參考棕葉交織的方向。編帶是把「聯絡」畫出來的一個辦法。經文用的是身體和穿衣的圖像，沒有要求讀者編帶。",[["和合本修訂版・神版｜歌羅西書 2","https://www.bible.com/bible/2625/COL.2.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜歌羅西書 2","https://biblehub.com/sbl/colossians/2.htm"],["Bible Hub｜西 2:2 原文對照","https://biblehub.com/interlinear/colossians/2-2.htm"],["Bible Hub｜西 2:19 原文對照","https://biblehub.com/interlinear/colossians/2-19.htm"],["和合本修訂版・神版｜歌羅西書 3","https://www.bible.com/bible/2625/COL.3.%E5%92%8C%E5%90%88%E6%9C%AC2010%20-%20%E7%A5%9E%E7%89%88"],["SBL Greek New Testament｜歌羅西書 3","https://biblehub.com/sbl/colossians/3.htm"],["Bible Hub｜西 3:12 原文對照","https://biblehub.com/interlinear/colossians/3-12.htm"],["Bible Hub｜西 3:14 原文對照","https://biblehub.com/interlinear/colossians/3-14.htm"],["Thayer｜συμβιβάζω，連在一起","https://biblehub.com/greek/4822.htm"],["Thayer｜σύνδεσμος，筋與聯結","https://biblehub.com/greek/4886.htm"]]]
+])
+const postReadingKinds=new Set(['braidpaws','newtunic','writerpaws','shoreembers','vinelovepaws','girdedtowel','accountstylus','stridepaws','driftingboat','pleapaws','boundbelt','westwardpaws','graftshoot','trackpaws','openvoice','frondpaws','unboundcloth','lambpaws','lenspaws','mendpaws','wallbasket','visitpaws','earthenpair','loadpaws','placepaws','boxingwraps','roundcanpaws','staycatpaws','garlandpaws','sixstonejars','doughpaws','greetreed','meetpaws','summoncall','silvershrine','voiceletter','twinbasket','runnerjar','sproutpaws','columnroll','prayerpaws','tongueflame','fishdish','courtfire','earlystep','dawnshawl','breathscale','findpaw','roomcouch','lampwatch','listenpaw','tearpouch','opencat','pickedfig','waxcat','unrollcat','walkporch','cupcat','turnstone','heedcat','refinepot','tellcat','zionhorn','readstage','masoncat','stepscat','roofsprout','feastcat','sceptretip','staffpair','cordcat','bronzepair','piercedpurse','basincat','earthstool','clapcat','swallownest','hiddenarrow','cradlecat','reedline','watchcat','windowcat','wallwords','brickcity','crossroadcat','grainstone','baruchdeed','citytower','shardflask','splitcistern','seasoncat','sharepot','troughcat','vinehook','brokenyoke','reedboat','cargoamphora','surveyorcat','scantephah','brickmould','framedrum','palmscat','stonesill','pausecat','wallbeam','spicebed'])
 const afterReading=i=>postReadingKinds.has(rewards[i]?.[2])&&!got(i)
 const topicsByLesson=new Map()
 const guides=rewards.map((r,i)=>i).filter(i=>notesFor(i)?.length).sort((a,b)=>dayOf(notesFor(a)[0][1][0])-dayOf(notesFor(b)[0][1][0]))
@@ -2484,6 +2490,7 @@ function knowledge(i,j=0,present=modal){
   vinelovepaws:["約翰福音 17:20–26","JHN/17"],
   shoreembers:["約翰福音 21:9–12","JHN/21"],
   writerpaws:["約翰福音 21:24–25","JHN/21"],
+  braidpaws:["歌羅西書 3:12–14","COL/3"],
   frondpaws:["約翰福音 12:37–43","JHN/12"],
   lambpaws:["約翰福音 10:3–5","JHN/10"],
   lenspaws:["約翰福音 8:15–18","JHN/8"],
@@ -2621,6 +2628,7 @@ function trailCompanion(l){
  if(companionUnits.stridepaws.ids.includes(l.id)&&got(companionIds.stridepaws))return companionIds.stridepaws
  if(companionUnits.vinelovepaws.ids.includes(l.id)&&got(companionIds.vinelovepaws))return companionIds.vinelovepaws
  if(companionUnits.writerpaws.ids.includes(l.id)&&got(companionIds.writerpaws))return companionIds.writerpaws
+ if(companionUnits.braidpaws.ids.includes(l.id)&&got(companionIds.braidpaws))return companionIds.braidpaws
  if(companionUnits.frondpaws.ids.includes(l.id)&&got(companionIds.frondpaws))return companionIds.frondpaws
  if(companionUnits.lambpaws.ids.includes(l.id)&&got(companionIds.lambpaws))return companionIds.lambpaws
  if(companionUnits.lenspaws.ids.includes(l.id)&&got(companionIds.lenspaws))return companionIds.lenspaws
