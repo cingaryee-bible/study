@@ -112,6 +112,11 @@ for(const [i,l] of all.entries()){
     checkPassage(comp,'EPH/3','3:18',['312','40'],l.day)
     checkPassage(comp,'EPH/3','3:18–19',['2625'],l.day)
     assert(!comp.includes('/2625/EPH.3.18.'))
+   }else if(l.day===1403&&ref==='1:24'){
+    // The Chinese New Version text combines verses 24 and 25.
+    checkPassage(comp,'JUD/1','1:24',['312','2625'],l.day)
+    checkPassage(comp,'JUD/1','1:24–25',['40'],l.day)
+    assert(!comp.includes('/40/JUD.1.24.'))
    }else if(l.day===1328&&ref==='1:5'){
     // CNV prints Philemon vv. 4–5 as one text block.
     checkPassage(comp,'PHM/1','1:5',['312','2625'],l.day)
