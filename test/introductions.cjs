@@ -70,7 +70,7 @@ for(const b of required){
  assert(!s.includes('不另計日數'))
  checked.add(b)
 }
-assert.equal(checked.size,55)
+assert.equal(checked.size,56)
 assert.equal(firstBooks.size,66)
 assert.equal(all.filter(l=>l.kind==='書卷導論').length,66)
 for(const b of books){
