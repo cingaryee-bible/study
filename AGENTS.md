@@ -32,3 +32,9 @@ Before publishing edits run `node release.cjs` then `node test/check.cjs` and `n
 - 寫稿、當批驗收、總審及發佈前必讀 EDITORIAL_STANDARD.md〈默想題須從當日主經文出發〉。逐題核對當日實列的主經文，跳過一切選讀仍須能回應。留意同卷越界、未標章節的故事及明日預讀，核對觀察與實踐，按日記錄。
 
 - 全四年撰稿、修訂及當批驗收、年度及全書總審都須讀 EDITORIAL_STANDARD.md〈深入研讀以當日主經文為中心〉，與默想題分項核對。逐篇檢查標題、篇幅、推論及落點。獨立的跨卷細解宜轉到該卷研讀日，需要留在本頁的補充可用 studyNotes（首項為標題，其後逐段，預設收合）。保留本段論證必需的引文及辨析，逐日記錄並試讀收合和展開兩種狀態。
+
+### 讀取神學索引（2027-01-02 起）
+
+[THEOLOGY_INDEX.json](THEOLOGY_INDEX.json) 按固定 ID 保存逐篇索引及跨卷資料。為免單檔超過傳送上限，第 1–1095 日的來源明細按相同 ID 保存在 [THEOLOGY_SOURCES_1-3.json](THEOLOGY_SOURCES_1-3.json)，原條目以 `sourceCount` 記錄筆數。第四年的來源保留在各篇 `sources`。修改首三年的來源時，請同步核對筆數。
+
+以 `node tools/theology-index.cjs` 輸出完整合併 JSON，或在專案根目錄用 `require('./tools/theology-index.cjs')()` 讀取。兩者均還原原有的 schema 1 結構。這個輸出供查閱，不要覆蓋兩份分存檔。逐篇與全年驗收使用相同讀取方式。

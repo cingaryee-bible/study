@@ -4,7 +4,7 @@ process.chdir(require('node:path').resolve(__dirname,'..'))
 const read=f=>fs.readFileSync(f,'utf8'),json=f=>JSON.parse(read(f))
 const path='REVIEW_PROGRESS.json', sync=process.argv.includes('--sync')
 const old=fs.existsSync(path)?json(path).articles:{}
-const topics=json('THEOLOGY_INDEX.json').articles
+const topics=require('./theology-index.cjs')().articles
 const days=JSON.parse(read('docs/route.js').replace(/^const route\s*=\s*/,'').replace(/;?\s*$/,'')).days
 const drafts=new Map(), articles={}
 for(const f of fs.readdirSync('docs/study').filter(s=>s.endsWith('.json'))){
